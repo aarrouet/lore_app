@@ -140,6 +140,12 @@ export const WORLD_MIGRATIONS: readonly string[] = [
     tokenize = 'unicode61 remove_diacritics 2'
   );
   `,
+  /* 2: relation kinds are permanent (parent of) or lasting (friend of) */ `
+  ALTER TABLE relation_kinds ADD COLUMN persistence TEXT NOT NULL DEFAULT 'lasting'
+    CHECK (persistence IN ('permanent', 'lasting'));
+  UPDATE relation_kinds SET persistence = 'permanent'
+    WHERE id IN ('parent_of', 'sibling_of', 'born_in', 'created', 'caused', 'participated_in');
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [

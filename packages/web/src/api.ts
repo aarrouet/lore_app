@@ -35,6 +35,10 @@ export interface WorldDetail extends WorldInfo {
   fields: FieldDef[];
   relationKinds: RelationKind[];
   counts: Record<string, number>;
+  /** Years the date slider covers: first to last event. */
+  span: { start: number | null; end: number | null };
+  /** How many in-world entries still lack a start date. */
+  missingStart: number;
   tags: { tag: string; count: number }[];
 }
 export interface EntrySummary {
@@ -57,6 +61,20 @@ export interface Shown {
   text: string;
   ref?: Ref;
   time: string | null;
+}
+export interface RelationView {
+  id: string;
+  kind: string;
+  category: string;
+  label: string;
+  other: Ref;
+  /** False when the other entry no longer (or not yet) exists, though the relation holds. */
+  otherExists: boolean;
+  role: string | null;
+  note: string | null;
+  /** Dates, clipped to the lifespans of both ends, e.g. "1526 – 1804". */
+  time: string | null;
+  current: boolean;
 }
 export interface EntryView {
   entry: {
@@ -84,16 +102,12 @@ export interface EntryView {
     current: Shown | null;
     history: (Shown & { current: boolean })[];
   }[];
-  relations: {
-    id: string;
-    kind: string;
-    category: string;
-    label: string;
-    other: Ref;
-    role: string | null;
-    note: string | null;
-    time: string | null;
-  }[];
+  /** Relations that hold at the time cursor (both ends exist and the dates match). */
+  relations: RelationView[];
+  /** Every relation, whatever the date; `current` marks those that hold at the cursor. */
+  allRelations: RelationView[];
+  /** Events this entry took part in, or the participants of this event, oldest first. */
+  participation: RelationView[];
   children: Ref[];
   events: (Ref & { date: string | null })[];
   location: Ref | null;
@@ -141,13 +155,23 @@ export const api = {
       { definition: calendar, mode },
     ),
 
-  entries: (world: string, q: { type?: string; tag?: string; limit?: number; offset?: number } = {}) => {
+  counts: (world: string, t?: number) =>
+    request<Record<string, number>>("GET", `${w(world)}/counts${t === undefined ? "" : `?t=${t}`}`),
+  entries: (
+    world: string,
+    q: { type?: string; tag?: string; at?: number; limit?: number; offset?: number } = {},
+  ) => {
     const params = new URLSearchParams();
     for (const [k, v] of Object.entries(q)) if (v !== undefined && v !== "") params.set(k, String(v));
     return request<{ items: EntrySummary[]; total: number }>("GET", `${w(world)}/entries?${params}`);
   },
-  search: (world: string, q: string, limit = 10) =>
-    request<SearchHit[]>("GET", `${w(world)}/search?q=${encodeURIComponent(q)}&limit=${limit}`),
+  /** Search; with `at`, only among entries that exist then, and `hidden` counts the rest. */
+  search: (world: string, q: string, limit = 10, at?: number) =>
+    request<{ hits: SearchHit[]; hidden: number }>(
+      "GET",
+      `${w(world)}/search?q=${encodeURIComponent(q)}&limit=${limit}${at === undefined ? "" : `&at=${at}`}`,
+    ),
+  missingStart: (world: string) => request<EntrySummary[]>("GET", `${w(world)}/missing-start`),
   view: (world: string, id: string, t: number) => request<EntryView>("GET", `${e(world, id)}/view?t=${t}`),
   entry: (world: string, id: string) => request<EntryState & { id: string }>("GET", e(world, id)),
   createEntry: (world: string, input: EntryPatch & { id?: string; type: string; title: string }) =>

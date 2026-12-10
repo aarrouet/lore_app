@@ -11,6 +11,7 @@ import { DateSpanSchema } from "./dates.js";
 import { EntryTypeSchema, FieldDefSchema, FieldValueSchema, RelationKindSchema } from "./defaults.js";
 import { type Filter, resolveTimeRef } from "./filter.js";
 import { type TimeRange, TimeRangeSchema, isValidAt, overlaps } from "./time.js";
+import { type Persistence, type RelationHolding, relationRange } from "./relations.js";
 
 export const STATUSES = ["idea", "draft", "canon", "retconned"] as const;
 
@@ -151,10 +152,12 @@ export class WorldIndex {
   private readonly relationsByEntry = new Map<string, Relation[]>();
   private readonly eventDetails = new Map<string, EventDetail>();
   private readonly subEvents = new Map<string, string[]>();
+  private readonly persistence = new Map<string, Persistence>();
 
   constructor(data: WorldData) {
     this.data = data;
     for (const t of data.types) this.typeParent.set(t.id, t.parent);
+    for (const k of data.relationKinds) this.persistence.set(k.id, k.persistence);
     for (const e of data.entries) {
       if (this.entries.has(e.id)) throw new Error(`Duplicate entry id ${e.id}`);
       this.entries.set(e.id, e);
@@ -260,9 +263,24 @@ export class WorldIndex {
 
   /* ---------------------------- relations -------------------------- */
 
+  /** When a relation holds, given its own dates, its entries' lifespans and its kind. */
+  relationRange(r: Relation): RelationHolding {
+    return relationRange(
+      r.valid,
+      this.get(r.from)?.time,
+      this.get(r.to)?.time,
+      this.persistence.get(r.kind) ?? "lasting",
+    );
+  }
+
+  /** Every relation of `id`, whatever the date. */
+  relationsOf(id: string): Relation[] {
+    return this.relationsByEntry.get(id) ?? [];
+  }
+
   relationsAt(id: string, t: number, kind?: string): Relation[] {
-    return (this.relationsByEntry.get(id) ?? []).filter(
-      (r) => isValidAt(r.valid, t) && (kind === undefined || r.kind === kind),
+    return this.relationsOf(id).filter(
+      (r) => (kind === undefined || r.kind === kind) && isValidAt(this.relationRange(r).range, t),
     );
   }
 

@@ -6,6 +6,8 @@ import { WorldIndex, bodyFromMarkup, fromCalendarDate } from "@lore/core";
 import { loadEarth } from "@lore/fixtures";
 import { blankWorld } from "./registry.js";
 import { WorldDb } from "./world-db.js";
+import { WORLD_MIGRATIONS, migrate } from "./schema.js";
+import Database from "better-sqlite3";
 
 const dir = mkdtempSync(join(tmpdir(), "lore-db-"));
 let n = 0;
@@ -95,11 +97,12 @@ describe("entries", () => {
       id: "vel-amara",
       type: "city",
       title: "Vel Amara",
+      time: "900..",
       summary: "White city",
       tags: ["Coastal"],
     });
     expect(city).toBe("vel-amara");
-    const random = w.createEntry({ type: "character", title: "Aria" });
+    const random = w.createEntry({ type: "character", title: "Aria", time: "1001.." });
     expect(random).toMatch(/^[0-9a-z]{26}$/);
     w.updateEntry(random, {
       importance: 5,
@@ -139,6 +142,7 @@ describe("entries", () => {
       id: "district",
       type: "district",
       title: "Old Port",
+      time: "950..",
       parents: [{ parent: "vel-amara" }],
     });
     expect(() => w.updateEntry("vel-amara", { parents: [{ parent: "district" }] })).toThrow(/inside itself/);
@@ -146,7 +150,7 @@ describe("entries", () => {
   });
 
   it("keeps time-varying field values", () => {
-    w.createEntry({ id: "realm", type: "state", title: "Sunward Reach" });
+    w.createEntry({ id: "realm", type: "state", title: "Sunward Reach", time: "1000.." });
     w.updateEntry("realm", {
       fields: [
         { field: "capital", value: { entry: "vel-amara" }, time: "1000..1200" },
@@ -236,5 +240,29 @@ describe("editing calendars", () => {
     expect(() => w.saveCalendar({ ...julian, id: "second", isStandard: true }, "keep-labels")).toThrow(
       /exactly one/,
     );
+  });
+});
+
+describe("upgrading older world files", () => {
+  it("adds relation persistence to a world saved before it existed", () => {
+    const file = join(mkdtempSync(join(tmpdir(), "lore-old-")), "old.sqlite");
+    const old = new Database(file);
+    migrate(old, WORLD_MIGRATIONS.slice(0, 1));
+    old
+      .prepare(
+        "INSERT INTO relation_kinds (id, forward, reverse, category, symmetric) VALUES (?, ?, ?, ?, ?)",
+      )
+      .run("parent_of", "parent of", "child of", "family", 0);
+    old
+      .prepare(
+        "INSERT INTO relation_kinds (id, forward, reverse, category, symmetric) VALUES (?, ?, ?, ?, ?)",
+      )
+      .run("friend_of", "friend of", "friend of", "social", 1);
+    old.close();
+
+    const upgraded = WorldDb.open(file);
+    const kinds = Object.fromEntries(upgraded.relationKinds().map((k) => [k.id, k.persistence]));
+    expect(kinds).toEqual({ parent_of: "permanent", friend_of: "lasting" });
+    upgraded.close();
   });
 });

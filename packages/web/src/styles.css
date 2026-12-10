@@ -291,3 +291,52 @@ ul.inline {
   grid-template-columns: 18em 1fr;
   gap: 1em;
 }
+.relations dd.not-current {
+  opacity: 0.6;
+}
+.all-relations {
+  margin: 0.8em 0;
+}
+.all-relations summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+
+/* Timeline */
+.year-slider {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  padding: 0.2em 1em 0.4em;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 2.9em;
+  background: Canvas;
+  z-index: 4;
+}
+.year-slider input[type="range"] {
+  flex: 1;
+  margin: 0;
+}
+.year-slider.disabled {
+  opacity: 0.45;
+}
+.year-value {
+  min-width: 5em;
+  font-weight: 600;
+  text-align: right;
+}
+.all-dates {
+  white-space: nowrap;
+}
+.sidebar .warning {
+  color: #b9770e;
+}
+.picker-list .hidden-count {
+  font-size: 0.85em;
+  border-top: 1px solid var(--line);
+}
+.relations .gone a {
+  opacity: 0.55;
+  font-style: italic;
+}

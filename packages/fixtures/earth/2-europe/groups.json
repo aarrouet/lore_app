@@ -3,6 +3,7 @@
     "key": "house-of-habsburg",
     "type": "dynasty",
     "title": "House of Habsburg",
+    "time": "c.1020..",
     "importance": 4,
     "summary": "Dynasty ruling Spain, Austria and the Empire."
   },
@@ -18,6 +19,7 @@
     "key": "house-of-stuart",
     "type": "dynasty",
     "title": "House of Stuart",
+    "time": "1371..",
     "importance": 3,
     "summary": "Royal house of Scotland, then of England."
   },
@@ -25,6 +27,7 @@
     "key": "house-of-vasa",
     "type": "dynasty",
     "title": "House of Vasa",
+    "time": "1523..",
     "importance": 3,
     "summary": "Royal house of Sweden and Poland."
   },
@@ -32,6 +35,7 @@
     "key": "house-of-medici",
     "type": "dynasty",
     "title": "House of Medici",
+    "time": "c.1230..",
     "importance": 3,
     "summary": "Florentine bankers who became grand dukes and popes."
   },
@@ -39,14 +43,15 @@
     "key": "house-of-jagiellon",
     "type": "dynasty",
     "title": "House of Jagiellon",
+    "time": "1386..1572",
     "importance": 2,
-    "time": "..1572",
     "summary": "Royal house of Poland-Lithuania, extinct in the male line in 1572."
   },
   {
     "key": "house-of-hohenzollern",
     "type": "dynasty",
     "title": "House of Hohenzollern",
+    "time": "c.1061..",
     "importance": 3,
     "summary": "Electors of Brandenburg, later kings of Prussia."
   },
@@ -54,6 +59,7 @@
     "key": "house-of-orange-nassau",
     "type": "dynasty",
     "title": "House of Orange-Nassau",
+    "time": "1544..",
     "importance": 3,
     "summary": "Stadtholders of the Dutch Republic."
   },
@@ -61,10 +67,19 @@
     "key": "catholicism",
     "type": "religion",
     "title": "Catholic Church",
-    "aliases": [{ "name": "Catholicism" }],
+    "time": "c.30..",
+    "aliases": [
+      {
+        "name": "Catholicism"
+      }
+    ],
     "importance": 4,
     "parents": [],
-    "fields": { "seat": { "entry": "rome" } },
+    "fields": {
+      "seat": {
+        "entry": "rome"
+      }
+    },
     "summary": "The Roman Catholic Church led by the pope."
   },
   {
@@ -79,10 +94,21 @@
     "key": "society-of-jesus",
     "type": "organization",
     "title": "Society of Jesus",
-    "aliases": [{ "name": "Jesuits" }],
+    "aliases": [
+      {
+        "name": "Jesuits"
+      }
+    ],
     "importance": 3,
     "time": "julian:1540-09-27..",
-    "fields": { "founder": { "entry": "ignatius-of-loyola" }, "seat": { "entry": "rome" } },
+    "fields": {
+      "founder": {
+        "entry": "ignatius-of-loyola"
+      },
+      "seat": {
+        "entry": "rome"
+      }
+    },
     "summary": "Catholic religious order founded by Ignatius of Loyola."
   }
 ]

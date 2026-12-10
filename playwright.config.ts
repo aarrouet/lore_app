@@ -15,6 +15,8 @@ export default defineConfig({
   workers: 1,
   use: {
     baseURL: `http://127.0.0.1:${WEB_PORT}`,
+    // On CI, keep a trace of failed tests; the workflow uploads it.
+    trace: process.env.CI ? "retain-on-failure" : "off",
     // Optional: use an already installed Chromium instead of Playwright's download.
     launchOptions: process.env.PW_CHROMIUM_PATH ? { executablePath: process.env.PW_CHROMIUM_PATH } : {},
   },

@@ -59,6 +59,8 @@ export function worldRoutes(registry: WorldRegistry): FastifyPluginAsync {
         fields: w.fieldDefs(),
         relationKinds: w.relationKinds(),
         counts: w.countByType(),
+        span: w.timeSpan(),
+        missingStart: w.missingStartDates().length,
         tags: w.tags(),
       };
     });

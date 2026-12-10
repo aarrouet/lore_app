@@ -13,6 +13,23 @@ async function setDate(page: Page, text: string) {
   const box = page.getByLabel("Date", { exact: true });
   await box.fill(text);
   await box.press("Enter");
+  // The date lives in the address, so wait until the app has taken it.
+  await expect(page).toHaveURL((url) => url.searchParams.get("at") === text);
+}
+
+/** Tick or untick "All dates" and wait for the address to follow. */
+async function allDates(page: Page, on: boolean) {
+  const box = page.getByLabel("All dates");
+  await box.click();
+  await expect(box).toBeChecked({ checked: on });
+  await expect(page).toHaveURL((url) => (url.searchParams.get("all") === "1") === on);
+}
+
+/** Open an entry that may not exist at the current date: search with "All dates" on. */
+async function openAnyDate(page: Page, query: string, title: string) {
+  await allDates(page, true);
+  await open(page, query, title);
+  await allDates(page, false);
 }
 
 async function open(page: Page, query: string, title: string) {
@@ -33,7 +50,7 @@ test("write the Roman Empire page, link Julius Caesar, and see the ruler change 
   await open(page, "Roman Empire", "Roman Empire");
   await expect(page.getByRole("heading", { level: 1, name: "Roman Empire" })).toBeVisible();
 
-  const relations = page.getByRole("region", { name: "Relations" });
+  const relations = page.getByTestId("current-relations");
   await expect(relations).toContainText("Constantine the Great");
   await expect(page.getByTestId("field-capital")).toContainText("Rome");
 
@@ -81,7 +98,7 @@ test("names, existence and breadcrumbs follow the date", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Constantinople");
   await expect(page.getByRole("navigation", { name: "Location" })).toContainText("Earth");
 
-  await open(page, "Roman Empire", "Roman Empire");
+  await openAnyDate(page, "Roman Empire", "Roman Empire");
   await expect(page.getByRole("note")).toContainText("Does not exist in 1500");
 
   await setDate(page, "julian:1453-05-29");
@@ -131,8 +148,86 @@ test("a dated relation added on a page only shows in its years", async ({ page }
     .click();
   await page.getByLabel("Relation time").fill("43 BC..40 BC");
   await page.getByRole("button", { name: "Add", exact: true }).click();
-  const relations = page.getByRole("region", { name: "Relations" });
+  const relations = page.getByTestId("current-relations");
   await expect(relations).toContainText("friend of");
   await setDate(page, "35 BC");
   await expect(relations).not.toContainText("friend of");
+  await page.getByText(/All relations, at any date/).click();
+  await expect(page.locator(".all-relations")).toContainText("43 BC – 40 BC");
+
+  // A relation added outside the current date says why it is not shown.
+  await page.getByRole("button", { name: "Add a relation" }).click();
+  await page.getByLabel("Relation", { exact: true }).selectOption({ label: "enemy of" });
+  await page.getByRole("combobox", { name: "Other entry" }).fill("Pompey");
+  await page
+    .getByRole("option", { name: /^Pompey/ })
+    .first()
+    .click();
+  await page.getByLabel("Relation time").fill("49 BC..48 BC");
+  await page.getByRole("button", { name: "Add", exact: true }).click();
+  await expect(page.getByRole("status")).toContainText("does not show on 35 BC");
+  await expect(relations).not.toContainText("Pompey");
+});
+
+test("lists, counts and search follow the date; All dates shows everything", async ({ page }) => {
+  await openEarth(page, "Earth lists");
+  await setDate(page, "1600");
+  await page.getByRole("link", { name: /^Character/ }).click();
+  const list = page.locator(".entry-list");
+  await expect(list).toContainText("Galileo Galilei");
+  await expect(list).not.toContainText("Julius Caesar");
+  await expect(page.getByTestId("list-count")).toContainText("that exist on 1600");
+
+  // No Roman Empire in 1800, and no Napoleon in 420.
+  await setDate(page, "1800");
+  const search = page.getByRole("combobox", { name: "Search" });
+  await search.fill("Roman Empire");
+  await expect(page.locator(".picker-list")).toContainText("at other dates");
+  await expect(page.getByRole("option", { name: /^Roman Empire/ })).toHaveCount(0);
+  await setDate(page, "420");
+  await search.fill("Napoleon");
+  await expect(page.locator(".picker-list")).toContainText("at other dates");
+
+  // "All dates" brings everything back, in lists and in search.
+  await allDates(page, true);
+  await expect(list).toContainText("Charles V");
+  await expect(list).toContainText("Julius Caesar");
+  await expect(page.getByRole("slider", { name: "Year" })).toBeDisabled();
+  await search.fill("Napoleon");
+  await page
+    .getByRole("option", { name: /^Napoleon/ })
+    .first()
+    .click();
+  await expect(page.getByRole("heading", { level: 1, name: "Napoleon" })).toBeVisible();
+  await allDates(page, false);
+});
+
+test("the year slider moves the date", async ({ page }) => {
+  await openEarth(page, "Earth slider");
+  await setDate(page, "1600");
+  const slider = page.getByRole("slider", { name: "Year" });
+  await slider.fill("1453");
+  await expect(page).toHaveURL((url) => url.searchParams.get("at") === "1453");
+  await expect(page.getByTestId("cursor-label")).toHaveText("1453");
+  await slider.fill("-43");
+  await expect(page.getByTestId("cursor-label")).toHaveText("44 BC");
+  await slider.focus();
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByTestId("cursor-label")).toHaveText("43 BC");
+});
+
+test("permanent relations outlive the people, lasting ones end with them", async ({ page }) => {
+  await openEarth(page, "Earth relations kinds");
+  await setDate(page, "1600");
+  await openAnyDate(page, "Charles V", "Charles V");
+  await expect(page.getByRole("note")).toContainText("Does not exist in 1600");
+  const relations = page.getByTestId("current-relations");
+  // Still Philip II's father (permanent), but no longer a Habsburg member (lasting).
+  await expect(relations).toContainText("Philip II of Spain");
+  await expect(relations.locator(".gone", { hasText: "Philip II of Spain" })).toHaveCount(1);
+  await expect(relations).not.toContainText("House of Habsburg");
+  await expect(page.getByRole("region", { name: "Took part in" })).toContainText("Battle of Pavia");
+  await allDates(page, true);
+  await expect(relations).toContainText("House of Habsburg");
+  await expect(relations).toContainText(/1500 – .*1558/);
 });

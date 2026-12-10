@@ -145,7 +145,8 @@ describe("filters", () => {
   });
 
   it("finds members of a dynasty and rulers by relation", () => {
-    expect(run({ related: { kind: "member_of", to: "house-of-borjigin" } }, 0)).toEqual([
+    // Membership is lasting: it only holds while the member is alive (both were in 1220).
+    expect(run({ related: { kind: "member_of", to: "house-of-borjigin" } }, at(1220))).toEqual([
       "genghis-khan",
       "kublai-khan",
     ]);

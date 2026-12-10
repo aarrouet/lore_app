@@ -8,14 +8,21 @@ const PAGE = 50;
 export function EntryList() {
   const world = useWorldId();
   const { data: info } = useWorld();
-  const { to } = useCursor();
+  const { to, cursor, filterAt: at, allDates } = useCursor();
   const [params, setParams] = useSearchParams();
   const type = params.get("type") ?? undefined;
   const tag = params.get("tag") ?? undefined;
   const page = Number(params.get("page") ?? 0);
+  const missing = params.get("missing") === "1";
+  // The list follows the date unless "All dates" is on.
   const { data, error } = useQuery({
-    queryKey: ["entries", world, type, tag, page],
-    queryFn: () => api.entries(world, { type, tag, limit: PAGE, offset: page * PAGE }),
+    queryKey: ["entries", world, type, tag, page, at, missing],
+    queryFn: async () => {
+      if (!missing) return api.entries(world, { type, tag, at, limit: PAGE, offset: page * PAGE });
+      const items = await api.missingStart(world);
+      return { items, total: items.length };
+    },
+    placeholderData: (prev) => prev,
   });
   const typeName = (id: string) => info?.types.find((t) => t.id === id)?.name ?? id;
   const go = (p: number) =>
@@ -26,11 +33,20 @@ export function EntryList() {
 
   return (
     <>
-      <h1>{type ? typeName(type) : tag ? `Tagged “${tag}”` : "All entries"}</h1>
+      <h1>
+        {missing ? "Needs a start date" : type ? typeName(type) : tag ? `Tagged “${tag}”` : "All entries"}
+      </h1>
       {error && <p className="error">{error.message}</p>}
       {data && (
         <>
-          <p className="muted">{data.total} entries</p>
+          <p className="muted" data-testid="list-count">
+            {data.total} entries
+            {missing
+              ? " without a start date. Open one and fill in when it began."
+              : allDates || !cursor.ok
+                ? ", at any date"
+                : ` that exist on ${cursor.label}`}
+          </p>
           <ul className="entry-list">
             {data.items.map((e) => (
               <li key={e.id}>

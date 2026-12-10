@@ -78,37 +78,65 @@ export function entryView(w: WorldDb, id: string, t: number) {
     };
   });
 
-  const relations = w.relationsAt(id, t).map((r) => {
+  // When a relation holds depends on its kind: permanent kinds (child of, born in) never end
+  // on their own, lasting ones (friend of, ruler of) end with the first of their two entries.
+  // See relationRange in @lore/core.
+  const spanOf = (json: string | null) => (json ? (JSON.parse(json) as DateSpan) : null);
+  const all = w.allRelations(id).map((r) => {
     const outgoing = r.from_id === id;
     const other = outgoing ? r.to_id : r.from_id;
+    const held = w.holding(r);
+    const pick = (source: string | null, which: "start" | "end") =>
+      source === "relation"
+        ? spanOf(which === "start" ? r.start_span : r.end_span)
+        : source === "from"
+          ? spanOf(which === "start" ? r.from_start_span : r.from_end_span)
+          : source === "to"
+            ? spanOf(which === "start" ? r.to_start_span : r.to_end_span)
+            : null;
+    const spans: RangeSpans = { start: pick(held.startSource, "start"), end: pick(held.endSource, "end") };
     return {
       id: r.id,
       kind: r.kind,
       category: r.category,
       label: outgoing || r.symmetric ? r.forward : r.reverse,
       other: ref(other),
+      /** The other entry no longer (or not yet) exists, though the relation holds: shown dimmed. */
+      otherExists: w.existsAt(other, t),
       role: r.role,
       note: r.note,
-      time: fmt.range(
-        r.start_span || r.end_span
-          ? {
-              start: r.start_span ? (JSON.parse(r.start_span) as DateSpan) : null,
-              end: r.end_span ? (JSON.parse(r.end_span) as DateSpan) : null,
-            }
-          : null,
+      time: fmt.range(spans),
+      /** The other entry's own dates: for "took part in", when the event happened. */
+      otherTime: fmt.range(
+        outgoing
+          ? { start: spanOf(r.to_start_span), end: spanOf(r.to_end_span) }
+          : { start: spanOf(r.from_start_span), end: spanOf(r.from_end_span) },
       ),
+      current: isValidAt(held.range, t),
+      start: held.range.start,
     };
   });
+  const isParticipation = (r: { kind: string }) => r.kind === "participated_in";
+  const allRelations = all.filter((r) => !isParticipation(r));
+  const relations = allRelations.filter((r) => r.current);
+  /** Events a character or group took part in, or the participants of an event; always all of them. */
+  const participation = all
+    .filter(isParticipation)
+    .map((r) => ({ ...r, time: r.otherTime }))
+    .sort((a, b) => (a.start ?? -Infinity) - (b.start ?? -Infinity));
 
   const detail = isEvent ? w.eventDetail(id) : undefined;
   const linkIds = extractMentions(e.body);
   const titles = w.titles(linkIds);
   const timeSpans: RangeSpans | null =
     e.timeStart || e.timeEnd ? { start: e.timeStart ?? null, end: e.timeEnd ?? null } : null;
-  const dated = (rows: { id: string; time_start_span: string | null }[]) =>
+  const dated = (rows: { id: string; time_start_span: string | null; time_end_span: string | null }[]) =>
     rows.map((r) => ({
       ...ref(r.id),
-      date: r.time_start_span ? fmt.span(JSON.parse(r.time_start_span) as DateSpan) : null,
+      date: fmt.range({
+        start: r.time_start_span ? (JSON.parse(r.time_start_span) as DateSpan) : null,
+        end: r.time_end_span ? (JSON.parse(r.time_end_span) as DateSpan) : null,
+      }),
     }));
 
   return {
@@ -131,6 +159,8 @@ export function entryView(w: WorldDb, id: string, t: number) {
     breadcrumb: w.breadcrumbAt(id, t).map(ref),
     fields,
     relations,
+    allRelations,
+    participation,
     children: isPlace ? w.childrenAt(id, t).map((c) => ref(c.id)) : [],
     events: isPlace ? dated(w.eventsInside(id)) : [],
     location: detail?.location ? ref(detail.location) : null,

@@ -3,6 +3,7 @@
     "key": "earth",
     "type": "world",
     "title": "Earth",
+    "time": "10000 BC..",
     "importance": 5,
     "summary": "The test world: our own planet, from 401 BC to 1900."
   },
@@ -10,226 +11,376 @@
     "key": "europe",
     "type": "continent",
     "title": "Europe",
+    "time": "10000 BC..",
     "importance": 5,
-    "parents": [{ "key": "earth" }],
+    "parents": [
+      {
+        "key": "earth"
+      }
+    ],
     "summary": "Western peninsula of Eurasia."
   },
   {
     "key": "asia",
     "type": "continent",
     "title": "Asia",
+    "time": "10000 BC..",
     "importance": 5,
-    "parents": [{ "key": "earth" }],
+    "parents": [
+      {
+        "key": "earth"
+      }
+    ],
     "summary": "Largest continent, from Anatolia to Japan."
   },
   {
     "key": "africa",
     "type": "continent",
     "title": "Africa",
+    "time": "10000 BC..",
     "importance": 5,
-    "parents": [{ "key": "earth" }],
+    "parents": [
+      {
+        "key": "earth"
+      }
+    ],
     "summary": "Continent south of the Mediterranean."
   },
   {
     "key": "americas",
     "type": "continent",
     "title": "The Americas",
+    "time": "10000 BC..",
     "importance": 5,
-    "parents": [{ "key": "earth" }],
+    "parents": [
+      {
+        "key": "earth"
+      }
+    ],
     "summary": "North, Central and South America."
   },
   {
     "key": "italy",
     "type": "region",
     "title": "Italy",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Peninsula at the heart of the Mediterranean, home of Rome."
   },
   {
     "key": "greece",
     "type": "region",
     "title": "Greece",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Southern Balkan peninsula and the Aegean islands."
   },
   {
     "key": "balkans",
     "type": "region",
     "title": "Balkans",
+    "time": "10000 BC..",
     "importance": 3,
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "South-eastern Europe, including Thrace."
   },
   {
     "key": "france",
     "type": "region",
     "title": "France",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "europe" }],
-    "aliases": [{ "name": "Gaul", "time": "..486" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "aliases": [
+      {
+        "name": "Gaul",
+        "time": "..486"
+      }
+    ],
     "summary": "Land between the Rhine, the Alps, the Pyrenees and the Atlantic; called Gaul in Antiquity."
   },
   {
     "key": "iberia",
     "type": "region",
     "title": "Iberian Peninsula",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Spain and Portugal."
   },
   {
     "key": "british-isles",
     "type": "region",
     "title": "British Isles",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Great Britain, Ireland and the smaller islands."
   },
   {
     "key": "germany",
     "type": "region",
     "title": "Germany",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "europe" }],
-    "aliases": [{ "name": "Germania", "time": "..476" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "aliases": [
+      {
+        "name": "Germania",
+        "time": "..476"
+      }
+    ],
     "summary": "Lands between the Rhine and the Oder."
   },
   {
     "key": "low-countries",
     "type": "region",
     "title": "Low Countries",
+    "time": "10000 BC..",
     "importance": 3,
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "The Rhine, Meuse and Scheldt delta."
   },
   {
     "key": "central-europe",
     "type": "region",
     "title": "Central Europe",
+    "time": "10000 BC..",
     "importance": 3,
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Austria, Bohemia and Hungary."
   },
   {
     "key": "russia",
     "type": "region",
     "title": "Russia",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Eastern European plain."
   },
   {
     "key": "anatolia",
     "type": "region",
     "title": "Anatolia",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Asia Minor, the peninsula between the Black Sea and the Mediterranean."
   },
   {
     "key": "levant",
     "type": "region",
     "title": "Levant",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Eastern Mediterranean coast."
   },
   {
     "key": "mesopotamia",
     "type": "region",
     "title": "Mesopotamia",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Land between the Tigris and the Euphrates."
   },
   {
     "key": "persia",
     "type": "region",
     "title": "Persia",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "The Iranian plateau."
   },
   {
     "key": "arabia",
     "type": "region",
     "title": "Arabia",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "The Arabian peninsula."
   },
   {
     "key": "india",
     "type": "region",
     "title": "India",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "The Indian subcontinent."
   },
   {
     "key": "china",
     "type": "region",
     "title": "China",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "East Asian heartland of the Yellow and Yangtze rivers."
   },
   {
     "key": "mongolia",
     "type": "region",
     "title": "Mongolia",
+    "time": "10000 BC..",
     "importance": 3,
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Steppe north of China."
   },
   {
     "key": "japan",
     "type": "region",
     "title": "Japan",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Island chain east of Korea."
   },
   {
     "key": "egypt",
     "type": "region",
     "title": "Egypt",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "africa" }],
+    "parents": [
+      {
+        "key": "africa"
+      }
+    ],
     "summary": "The lower Nile valley."
   },
   {
     "key": "north-africa",
     "type": "region",
     "title": "North Africa",
+    "time": "10000 BC..",
     "importance": 3,
-    "parents": [{ "key": "africa" }],
+    "parents": [
+      {
+        "key": "africa"
+      }
+    ],
     "summary": "The Maghreb, from Tunisia to Morocco."
   },
   {
     "key": "north-america",
     "type": "region",
     "title": "North America",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "americas" }],
+    "parents": [
+      {
+        "key": "americas"
+      }
+    ],
     "summary": "The continent north of Mexico."
   },
   {
     "key": "mesoamerica",
     "type": "region",
     "title": "Mesoamerica",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "americas" }],
+    "parents": [
+      {
+        "key": "americas"
+      }
+    ],
     "summary": "Central Mexico to Central America."
   },
   {
     "key": "andes",
     "type": "region",
     "title": "Andes",
+    "time": "10000 BC..",
     "importance": 4,
-    "parents": [{ "key": "americas" }],
+    "parents": [
+      {
+        "key": "americas"
+      }
+    ],
     "summary": "Mountain spine of western South America."
   },
   {
@@ -238,14 +389,27 @@
     "title": "Rome",
     "importance": 5,
     "time": "c.753 BC..",
-    "parents": [{ "key": "italy" }],
+    "parents": [
+      {
+        "key": "italy"
+      }
+    ],
     "tags": ["capital"],
     "summary": "City on the Tiber; capital of the Roman Republic and Empire, seat of the popes.",
     "fields": {
       "population": [
-        { "value": 1000000, "time": "c.1..c.300" },
-        { "value": 30000, "time": "c.600..c.1400" },
-        { "value": 55000, "time": "c.1500..c.1600" }
+        {
+          "value": 1000000,
+          "time": "c.1..c.300"
+        },
+        {
+          "value": 30000,
+          "time": "c.600..c.1400"
+        },
+        {
+          "value": 55000,
+          "time": "c.1500..c.1600"
+        }
       ]
     }
   },
@@ -255,7 +419,11 @@
     "title": "Venice",
     "importance": 3,
     "time": "c.421..",
-    "parents": [{ "key": "italy" }],
+    "parents": [
+      {
+        "key": "italy"
+      }
+    ],
     "tags": ["port"],
     "summary": "Lagoon city and maritime republic."
   },
@@ -263,8 +431,13 @@
     "key": "athens",
     "type": "city",
     "title": "Athens",
+    "time": "c.1400 BC..",
     "importance": 4,
-    "parents": [{ "key": "greece" }],
+    "parents": [
+      {
+        "key": "greece"
+      }
+    ],
     "summary": "Birthplace of democracy and classical philosophy."
   },
   {
@@ -273,10 +446,20 @@
     "title": "Constantinople",
     "importance": 5,
     "time": "c.657 BC..",
-    "parents": [{ "key": "balkans" }],
+    "parents": [
+      {
+        "key": "balkans"
+      }
+    ],
     "aliases": [
-      { "name": "Byzantium", "time": "..julian:330-05-10" },
-      { "name": "Istanbul", "time": "1930.." }
+      {
+        "name": "Byzantium",
+        "time": "..julian:330-05-10"
+      },
+      {
+        "name": "Istanbul",
+        "time": "1930.."
+      }
     ],
     "tags": ["capital", "port"],
     "summary": "City on the Bosporus; capital of the Byzantine and Ottoman empires."
@@ -287,14 +470,29 @@
     "title": "Paris",
     "importance": 5,
     "time": "c.250 BC..",
-    "parents": [{ "key": "france" }],
-    "aliases": [{ "name": "Lutetia", "time": "..c.360" }],
+    "parents": [
+      {
+        "key": "france"
+      }
+    ],
+    "aliases": [
+      {
+        "name": "Lutetia",
+        "time": "..c.360"
+      }
+    ],
     "tags": ["capital"],
     "summary": "City on the Seine; capital of the Kingdom of France.",
     "fields": {
       "population": [
-        { "value": 200000, "time": "c.1300..c.1500" },
-        { "value": 550000, "time": "c.1780..1800" }
+        {
+          "value": 200000,
+          "time": "c.1300..c.1500"
+        },
+        {
+          "value": 550000,
+          "time": "c.1780..1800"
+        }
       ]
     }
   },
@@ -302,8 +500,13 @@
     "key": "orleans",
     "type": "city",
     "title": "Orléans",
+    "time": "c.100 BC..",
     "importance": 3,
-    "parents": [{ "key": "france" }],
+    "parents": [
+      {
+        "key": "france"
+      }
+    ],
     "summary": "City on the Loire, besieged in 1428 and 1429."
   },
   {
@@ -312,8 +515,17 @@
     "title": "London",
     "importance": 5,
     "time": "c.47..",
-    "parents": [{ "key": "british-isles" }],
-    "aliases": [{ "name": "Londinium", "time": "c.47..500" }],
+    "parents": [
+      {
+        "key": "british-isles"
+      }
+    ],
+    "aliases": [
+      {
+        "name": "Londinium",
+        "time": "c.47..500"
+      }
+    ],
     "tags": ["capital", "port"],
     "summary": "City on the Thames; capital of England, then of the United Kingdom."
   },
@@ -321,40 +533,65 @@
     "key": "hastings",
     "type": "city",
     "title": "Hastings",
+    "time": "c.771..",
     "importance": 2,
-    "parents": [{ "key": "british-isles" }],
+    "parents": [
+      {
+        "key": "british-isles"
+      }
+    ],
     "summary": "Town on the English Channel coast."
   },
   {
     "key": "cordoba",
     "type": "city",
     "title": "Córdoba",
+    "time": "c.169 BC..",
     "importance": 3,
-    "parents": [{ "key": "iberia" }],
+    "parents": [
+      {
+        "key": "iberia"
+      }
+    ],
     "summary": "Capital of al-Andalus."
   },
   {
     "key": "wittenberg",
     "type": "city",
     "title": "Wittenberg",
+    "time": "1180..",
     "importance": 2,
-    "parents": [{ "key": "germany" }],
+    "parents": [
+      {
+        "key": "germany"
+      }
+    ],
     "summary": "University town on the Elbe where Luther taught."
   },
   {
     "key": "waterloo",
     "type": "city",
     "title": "Waterloo",
+    "time": "c.1102..",
     "importance": 2,
-    "parents": [{ "key": "low-countries" }],
+    "parents": [
+      {
+        "key": "low-countries"
+      }
+    ],
     "summary": "Village south of Brussels."
   },
   {
     "key": "vienna",
     "type": "city",
     "title": "Vienna",
+    "time": "c.15 BC..",
     "importance": 4,
-    "parents": [{ "key": "central-europe" }],
+    "parents": [
+      {
+        "key": "central-europe"
+      }
+    ],
     "tags": ["capital"],
     "summary": "City on the Danube, seat of the Habsburgs."
   },
@@ -364,7 +601,11 @@
     "title": "Moscow",
     "importance": 4,
     "time": "1147..",
-    "parents": [{ "key": "russia" }],
+    "parents": [
+      {
+        "key": "russia"
+      }
+    ],
     "tags": ["capital"],
     "summary": "Capital of the Tsardom of Russia."
   },
@@ -374,8 +615,17 @@
     "title": "Saint Petersburg",
     "importance": 4,
     "time": "1703-05-27..",
-    "parents": [{ "key": "russia" }],
-    "aliases": [{ "name": "Petrograd", "time": "1914..1923" }],
+    "parents": [
+      {
+        "key": "russia"
+      }
+    ],
+    "aliases": [
+      {
+        "name": "Petrograd",
+        "time": "1914..1923"
+      }
+    ],
     "tags": ["capital", "port"],
     "summary": "City founded by Peter the Great on the Neva; capital of the Russian Empire."
   },
@@ -383,16 +633,26 @@
     "key": "jerusalem",
     "type": "city",
     "title": "Jerusalem",
+    "time": "c.3000 BC..",
     "importance": 5,
-    "parents": [{ "key": "levant" }],
+    "parents": [
+      {
+        "key": "levant"
+      }
+    ],
     "summary": "Holy city of Judaism, Christianity and Islam."
   },
   {
     "key": "babylon",
     "type": "city",
     "title": "Babylon",
+    "time": "c.2300 BC..",
     "importance": 4,
-    "parents": [{ "key": "mesopotamia" }],
+    "parents": [
+      {
+        "key": "mesopotamia"
+      }
+    ],
     "summary": "Ancient city on the Euphrates where Alexander died."
   },
   {
@@ -401,7 +661,11 @@
     "title": "Baghdad",
     "importance": 4,
     "time": "762..",
-    "parents": [{ "key": "mesopotamia" }],
+    "parents": [
+      {
+        "key": "mesopotamia"
+      }
+    ],
     "tags": ["capital"],
     "summary": "Round City on the Tigris, capital of the Abbasid Caliphate."
   },
@@ -409,25 +673,45 @@
     "key": "mecca",
     "type": "city",
     "title": "Mecca",
+    "time": "c.400..",
     "importance": 4,
-    "parents": [{ "key": "arabia" }],
+    "parents": [
+      {
+        "key": "arabia"
+      }
+    ],
     "summary": "Birthplace of Muhammad and the holiest city of Islam."
   },
   {
     "key": "medina",
     "type": "city",
     "title": "Medina",
+    "time": "c.600 BC..",
     "importance": 3,
-    "parents": [{ "key": "arabia" }],
-    "aliases": [{ "name": "Yathrib", "time": "..621" }],
+    "parents": [
+      {
+        "key": "arabia"
+      }
+    ],
+    "aliases": [
+      {
+        "name": "Yathrib",
+        "time": "..621"
+      }
+    ],
     "summary": "Oasis city where Muhammad settled after the Hijra."
   },
   {
     "key": "delhi",
     "type": "city",
     "title": "Delhi",
+    "time": "c.736..",
     "importance": 4,
-    "parents": [{ "key": "india" }],
+    "parents": [
+      {
+        "key": "india"
+      }
+    ],
     "tags": ["capital"],
     "summary": "Capital of several Indian empires."
   },
@@ -435,20 +719,35 @@
     "key": "xianyang",
     "type": "city",
     "title": "Xianyang",
+    "time": "350 BC..206 BC",
     "importance": 3,
-    "time": "..206 BC",
-    "parents": [{ "key": "china" }],
+    "parents": [
+      {
+        "key": "china"
+      }
+    ],
     "summary": "Capital of the Qin dynasty, burned in 206 BC."
   },
   {
     "key": "beijing",
     "type": "city",
     "title": "Beijing",
+    "time": "c.1045 BC..",
     "importance": 4,
-    "parents": [{ "key": "china" }],
+    "parents": [
+      {
+        "key": "china"
+      }
+    ],
     "aliases": [
-      { "name": "Dadu", "time": "1271..1367" },
-      { "name": "Beiping", "time": "1368..1402" }
+      {
+        "name": "Dadu",
+        "time": "1271..1367"
+      },
+      {
+        "name": "Beiping",
+        "time": "1368..1402"
+      }
     ],
     "tags": ["capital"],
     "summary": "Northern capital of the Yuan, Ming and Qing dynasties."
@@ -459,7 +758,11 @@
     "title": "Karakorum",
     "importance": 3,
     "time": "1220..",
-    "parents": [{ "key": "mongolia" }],
+    "parents": [
+      {
+        "key": "mongolia"
+      }
+    ],
     "summary": "Capital of the Mongol Empire."
   },
   {
@@ -468,7 +771,11 @@
     "title": "Kyoto",
     "importance": 4,
     "time": "794..",
-    "parents": [{ "key": "japan" }],
+    "parents": [
+      {
+        "key": "japan"
+      }
+    ],
     "tags": ["capital"],
     "summary": "Imperial capital of Japan."
   },
@@ -478,7 +785,11 @@
     "title": "Alexandria",
     "importance": 4,
     "time": "c.331 BC..",
-    "parents": [{ "key": "egypt" }],
+    "parents": [
+      {
+        "key": "egypt"
+      }
+    ],
     "tags": ["port"],
     "summary": "City founded by Alexander; home of the great Library."
   },
@@ -488,8 +799,17 @@
     "title": "Mexico City",
     "importance": 4,
     "time": "1325..",
-    "parents": [{ "key": "mesoamerica" }],
-    "aliases": [{ "name": "Tenochtitlan", "time": "1325..julian:1521-08-13" }],
+    "parents": [
+      {
+        "key": "mesoamerica"
+      }
+    ],
+    "aliases": [
+      {
+        "name": "Tenochtitlan",
+        "time": "1325..julian:1521-08-13"
+      }
+    ],
     "tags": ["capital"],
     "summary": "Aztec capital on Lake Texcoco, rebuilt by the Spanish as Mexico City."
   },
@@ -497,8 +817,13 @@
     "key": "cusco",
     "type": "city",
     "title": "Cusco",
+    "time": "c.1100..",
     "importance": 3,
-    "parents": [{ "key": "andes" }],
+    "parents": [
+      {
+        "key": "andes"
+      }
+    ],
     "tags": ["capital"],
     "summary": "Capital of the Inca Empire."
   },
@@ -508,7 +833,11 @@
     "title": "Philadelphia",
     "importance": 3,
     "time": "1682..",
-    "parents": [{ "key": "north-america" }],
+    "parents": [
+      {
+        "key": "north-america"
+      }
+    ],
     "summary": "City where American independence was declared."
   },
   {
@@ -517,7 +846,11 @@
     "title": "Achaemenid Empire",
     "importance": 5,
     "time": "550 BC..330 BC",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "First Persian Empire, conquered by Alexander."
   },
   {
@@ -526,7 +859,11 @@
     "title": "Kingdom of Macedonia",
     "importance": 4,
     "time": "c.808 BC..168 BC",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Greek kingdom of Philip II and Alexander the Great."
   },
   {
@@ -535,7 +872,11 @@
     "title": "Carthage",
     "importance": 4,
     "time": "c.814 BC..146 BC",
-    "parents": [{ "key": "africa" }],
+    "parents": [
+      {
+        "key": "africa"
+      }
+    ],
     "summary": "Phoenician sea power, Rome's great rival."
   },
   {
@@ -544,9 +885,18 @@
     "title": "Roman Republic",
     "importance": 5,
     "time": "509 BC..julian:27-01-15 BC",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Rome governed by the Senate and elected magistrates.",
-    "fields": { "capital": { "entry": "rome" }, "government": "Republic" }
+    "fields": {
+      "capital": {
+        "entry": "rome"
+      },
+      "government": "Republic"
+    }
   },
   {
     "key": "roman-empire",
@@ -554,12 +904,26 @@
     "title": "Roman Empire",
     "importance": 5,
     "time": "julian:27-01-16 BC..julian:476-09-04",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Rome ruled by emperors, from Augustus to the fall of the West.",
     "fields": {
       "capital": [
-        { "value": { "entry": "rome" }, "time": "julian:27-01-16 BC..330" },
-        { "value": { "entry": "constantinople" }, "time": "julian:330-05-11..395" }
+        {
+          "value": {
+            "entry": "rome"
+          },
+          "time": "julian:27-01-16 BC..330"
+        },
+        {
+          "value": {
+            "entry": "constantinople"
+          },
+          "time": "julian:330-05-11..395"
+        }
       ],
       "government": "Empire"
     },
@@ -571,9 +935,18 @@
     "title": "Ptolemaic Kingdom",
     "importance": 4,
     "time": "305 BC..30 BC",
-    "parents": [{ "key": "africa" }],
+    "parents": [
+      {
+        "key": "africa"
+      }
+    ],
     "summary": "Greek dynasty ruling Egypt, ending with Cleopatra.",
-    "fields": { "capital": { "entry": "alexandria" }, "government": "Monarchy" }
+    "fields": {
+      "capital": {
+        "entry": "alexandria"
+      },
+      "government": "Monarchy"
+    }
   },
   {
     "key": "maurya-empire",
@@ -581,7 +954,11 @@
     "title": "Maurya Empire",
     "importance": 4,
     "time": "c.322 BC..c.185 BC",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "First empire to unite most of India."
   },
   {
@@ -590,9 +967,18 @@
     "title": "Qin dynasty",
     "importance": 4,
     "time": "221 BC..206 BC",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "First imperial dynasty of China.",
-    "fields": { "capital": { "entry": "xianyang" }, "government": "Empire" }
+    "fields": {
+      "capital": {
+        "entry": "xianyang"
+      },
+      "government": "Empire"
+    }
   },
   {
     "key": "han-dynasty",
@@ -600,7 +986,11 @@
     "title": "Han dynasty",
     "importance": 4,
     "time": "202 BC..220",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Long-lived Chinese dynasty after the Qin."
   },
   {
@@ -609,13 +999,26 @@
     "title": "Byzantine Empire",
     "importance": 5,
     "time": "395..julian:1453-05-29",
-    "parents": [{ "key": "europe" }],
-    "aliases": [{ "name": "Eastern Roman Empire", "time": "395..610" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "aliases": [
+      {
+        "name": "Eastern Roman Empire",
+        "time": "395..610"
+      }
+    ],
     "summary": "The eastern Roman Empire, ruled from Constantinople.",
     "fields": {
-      "capital": { "entry": "constantinople" },
+      "capital": {
+        "entry": "constantinople"
+      },
       "government": "Empire",
-      "religion": { "entry": "christianity" }
+      "religion": {
+        "entry": "christianity"
+      }
     },
     "body": "The eastern half of the [[roman-empire]], ruled from [[constantinople]] until [[mehmed-ii]] took the city in 1453."
   },
@@ -625,12 +1028,25 @@
     "title": "Abbasid Caliphate",
     "importance": 4,
     "time": "750..julian:1258-02-10",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Caliphate ruled from Baghdad.",
     "fields": {
-      "capital": [{ "value": { "entry": "baghdad" }, "time": "762..julian:1258-02-10" }],
+      "capital": [
+        {
+          "value": {
+            "entry": "baghdad"
+          },
+          "time": "762..julian:1258-02-10"
+        }
+      ],
       "government": "Theocracy",
-      "religion": { "entry": "islam" }
+      "religion": {
+        "entry": "islam"
+      }
     }
   },
   {
@@ -639,7 +1055,11 @@
     "title": "Carolingian Empire",
     "importance": 4,
     "time": "julian:800-12-25..888",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Frankish empire of Charlemagne and his heirs."
   },
   {
@@ -648,7 +1068,11 @@
     "title": "Holy Roman Empire",
     "importance": 4,
     "time": "962..1806",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Central European empire of German princes."
   },
   {
@@ -657,12 +1081,20 @@
     "title": "Kingdom of France",
     "importance": 5,
     "time": "987..1792-09-21",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "French monarchy from Hugh Capet to the Revolution.",
     "fields": {
-      "capital": { "entry": "paris" },
+      "capital": {
+        "entry": "paris"
+      },
       "government": "Monarchy",
-      "religion": { "entry": "christianity" }
+      "religion": {
+        "entry": "christianity"
+      }
     }
   },
   {
@@ -671,9 +1103,18 @@
     "title": "Kingdom of England",
     "importance": 4,
     "time": "927..1707-04-30",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "English kingdom until the union with Scotland.",
-    "fields": { "capital": { "entry": "london" }, "government": "Monarchy" }
+    "fields": {
+      "capital": {
+        "entry": "london"
+      },
+      "government": "Monarchy"
+    }
   },
   {
     "key": "united-kingdom",
@@ -681,10 +1122,24 @@
     "title": "United Kingdom",
     "importance": 5,
     "time": "1707-05-01..",
-    "parents": [{ "key": "europe" }],
-    "aliases": [{ "name": "Kingdom of Great Britain", "time": "1707-05-01..1800" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "aliases": [
+      {
+        "name": "Kingdom of Great Britain",
+        "time": "1707-05-01..1800"
+      }
+    ],
     "summary": "Great Britain from 1707, the United Kingdom from 1801.",
-    "fields": { "capital": { "entry": "london" }, "government": "Monarchy" }
+    "fields": {
+      "capital": {
+        "entry": "london"
+      },
+      "government": "Monarchy"
+    }
   },
   {
     "key": "spain",
@@ -692,7 +1147,11 @@
     "title": "Spain",
     "importance": 5,
     "time": "1479..",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Spanish Monarchy, from the union of Castile and Aragon."
   },
   {
@@ -701,12 +1160,26 @@
     "title": "Mongol Empire",
     "importance": 5,
     "time": "1206..1368",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Largest contiguous land empire in history.",
     "fields": {
       "capital": [
-        { "value": { "entry": "karakorum" }, "time": "1235..1260" },
-        { "value": { "entry": "beijing" }, "time": "1271..1368" }
+        {
+          "value": {
+            "entry": "karakorum"
+          },
+          "time": "1235..1260"
+        },
+        {
+          "value": {
+            "entry": "beijing"
+          },
+          "time": "1271..1368"
+        }
       ],
       "government": "Empire"
     }
@@ -717,12 +1190,25 @@
     "title": "Ottoman Empire",
     "importance": 5,
     "time": "c.1299..1922",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Turkish empire that took Constantinople in 1453.",
     "fields": {
-      "capital": [{ "value": { "entry": "constantinople" }, "time": "julian:1453-05-30.." }],
+      "capital": [
+        {
+          "value": {
+            "entry": "constantinople"
+          },
+          "time": "julian:1453-05-30.."
+        }
+      ],
       "government": "Empire",
-      "religion": { "entry": "islam" }
+      "religion": {
+        "entry": "islam"
+      }
     }
   },
   {
@@ -731,10 +1217,21 @@
     "title": "Ming dynasty",
     "importance": 4,
     "time": "1368..1644",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Chinese dynasty after the Mongols.",
     "fields": {
-      "capital": [{ "value": { "entry": "beijing" }, "time": "1421..1644" }],
+      "capital": [
+        {
+          "value": {
+            "entry": "beijing"
+          },
+          "time": "1421..1644"
+        }
+      ],
       "government": "Empire"
     }
   },
@@ -744,9 +1241,18 @@
     "title": "Qing dynasty",
     "importance": 4,
     "time": "1644..1912",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Last imperial dynasty of China.",
-    "fields": { "capital": { "entry": "beijing" }, "government": "Empire" }
+    "fields": {
+      "capital": {
+        "entry": "beijing"
+      },
+      "government": "Empire"
+    }
   },
   {
     "key": "mughal-empire",
@@ -754,9 +1260,18 @@
     "title": "Mughal Empire",
     "importance": 4,
     "time": "1526..1857",
-    "parents": [{ "key": "asia" }],
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
     "summary": "Empire ruling most of India from Delhi and Agra.",
-    "fields": { "capital": { "entry": "delhi" }, "government": "Empire" }
+    "fields": {
+      "capital": {
+        "entry": "delhi"
+      },
+      "government": "Empire"
+    }
   },
   {
     "key": "aztec-empire",
@@ -764,9 +1279,18 @@
     "title": "Aztec Empire",
     "importance": 4,
     "time": "1428..julian:1521-08-13",
-    "parents": [{ "key": "americas" }],
+    "parents": [
+      {
+        "key": "americas"
+      }
+    ],
     "summary": "Triple Alliance centred on Tenochtitlan.",
-    "fields": { "capital": { "entry": "mexico-city" }, "government": "Empire" }
+    "fields": {
+      "capital": {
+        "entry": "mexico-city"
+      },
+      "government": "Empire"
+    }
   },
   {
     "key": "inca-empire",
@@ -774,9 +1298,18 @@
     "title": "Inca Empire",
     "importance": 4,
     "time": "1438..1533",
-    "parents": [{ "key": "americas" }],
+    "parents": [
+      {
+        "key": "americas"
+      }
+    ],
     "summary": "Andean empire ruled from Cusco.",
-    "fields": { "capital": { "entry": "cusco" }, "government": "Empire" }
+    "fields": {
+      "capital": {
+        "entry": "cusco"
+      },
+      "government": "Empire"
+    }
   },
   {
     "key": "tsardom-of-russia",
@@ -784,9 +1317,18 @@
     "title": "Tsardom of Russia",
     "importance": 4,
     "time": "1547..1721",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Russia under the tsars, before the Empire.",
-    "fields": { "capital": { "entry": "moscow" }, "government": "Monarchy" }
+    "fields": {
+      "capital": {
+        "entry": "moscow"
+      },
+      "government": "Monarchy"
+    }
   },
   {
     "key": "russian-empire",
@@ -794,13 +1336,32 @@
     "title": "Russian Empire",
     "importance": 5,
     "time": "1721..1917",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Russia from Peter the Great's proclamation to the Revolution.",
     "fields": {
       "capital": [
-        { "value": { "entry": "saint-petersburg" }, "time": "1721..1727" },
-        { "value": { "entry": "moscow" }, "time": "1728..1731" },
-        { "value": { "entry": "saint-petersburg" }, "time": "1732..1917" }
+        {
+          "value": {
+            "entry": "saint-petersburg"
+          },
+          "time": "1721..1727"
+        },
+        {
+          "value": {
+            "entry": "moscow"
+          },
+          "time": "1728..1731"
+        },
+        {
+          "value": {
+            "entry": "saint-petersburg"
+          },
+          "time": "1732..1917"
+        }
       ],
       "government": "Empire"
     }
@@ -811,7 +1372,11 @@
     "title": "First French Empire",
     "importance": 4,
     "time": "1804-05-18..1815",
-    "parents": [{ "key": "europe" }],
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
     "summary": "Napoleon's empire."
   },
   {
@@ -820,10 +1385,21 @@
     "title": "United States",
     "importance": 5,
     "time": "1776-07-04..",
-    "parents": [{ "key": "americas" }],
+    "parents": [
+      {
+        "key": "americas"
+      }
+    ],
     "summary": "Republic founded by the Declaration of Independence.",
     "fields": {
-      "capital": [{ "value": { "entry": "philadelphia" }, "time": "1790..1800" }],
+      "capital": [
+        {
+          "value": {
+            "entry": "philadelphia"
+          },
+          "time": "1790..1800"
+        }
+      ],
       "government": "Republic"
     }
   }
