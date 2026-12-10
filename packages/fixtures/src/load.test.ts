@@ -2,7 +2,7 @@ import { mkdtempSync, mkdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { WorldIndex } from "@lore/core";
+import { WorldIndex, needsStartDate } from "@lore/core";
 import { checkConsistency, loadEarth, loadFixtureWorld } from "./index.js";
 
 function makeWorld(files: Record<string, unknown>): string {
@@ -23,7 +23,7 @@ describe("fixture loader", () => {
   });
 
   it("rejects duplicate keys, unknown types and broken references", () => {
-    const place = { key: "a", type: "city", title: "A" };
+    const place = { key: "a", type: "city", title: "A", time: "1000.." };
     expect(() => loadFixtureWorld(makeWorld({ "p.json": [place, place] }))).toThrow(/duplicate key/);
     expect(() => loadFixtureWorld(makeWorld({ "p.json": [{ ...place, type: "dragon" }] }))).toThrow(
       /unknown type/,
@@ -46,8 +46,8 @@ describe("fixture loader", () => {
 
   it("rejects locations on things that are not events", () => {
     const bad = [
-      { key: "a", type: "city", title: "A" },
-      { key: "b", type: "character", title: "B", location: "a" },
+      { key: "a", type: "city", title: "A", time: "1000.." },
+      { key: "b", type: "character", title: "B", time: "1000..1050", location: "a" },
     ];
     expect(() => loadFixtureWorld(makeWorld({ "p.json": bad }))).toThrow(/only events/);
   });
@@ -55,7 +55,7 @@ describe("fixture loader", () => {
   it("reports inconsistent lore", () => {
     const dir = makeWorld({
       "p.json": [
-        { key: "town", type: "city", title: "Town" },
+        { key: "town", type: "city", title: "Town", time: "900.." },
         { key: "hero", type: "character", title: "Hero", time: "1000..1050" },
         {
           key: "war",
@@ -70,5 +70,24 @@ describe("fixture loader", () => {
     });
     const codes = checkConsistency(new WorldIndex(loadFixtureWorld(dir).data)).map((i) => i.code);
     expect(codes.sort()).toEqual(["participant-not-alive", "sub-event-outside-parent"]);
+  });
+});
+
+describe("start dates", () => {
+  it("refuses an in-world entry without one, but not a note", () => {
+    expect(() => loadFixtureWorld(makeWorld({ "p.json": [{ key: "a", type: "city", title: "A" }] }))).toThrow(
+      /need a start date/,
+    );
+    expect(() =>
+      loadFixtureWorld(makeWorld({ "p.json": [{ key: "n", type: "note", title: "Ideas" }] })),
+    ).not.toThrow();
+  });
+
+  it("gives every in-world Earth entry a start date", () => {
+    const earth = loadEarth();
+    const missing = earth.data.entries.filter(
+      (e) => needsStartDate(e.type, earth.data.types) && e.time?.start == null,
+    );
+    expect(missing.map((e) => e.id)).toEqual([]);
   });
 });

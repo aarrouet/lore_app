@@ -14,6 +14,7 @@ import {
   DEFAULT_FIELDS,
   DEFAULT_RELATION_KINDS,
   DEFAULT_TYPES,
+  needsStartDate,
   type FieldValueRecord,
   FieldValueSchema,
   type RangeSpans,
@@ -191,6 +192,8 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     } catch (err) {
       throw new Error(`${file} (${f.key}) time: ${(err as Error).message}`, { cause: err });
     }
+    if (needsStartDate(f.type, DEFAULT_TYPES) && parsedTime?.range.start == null)
+      throw new Error(`${file} (${f.key}): in-world entries need a start date, e.g. "time": "1574.."`);
     const entry: Entry = {
       id: f.key,
       type: f.type,

@@ -1,5 +1,6 @@
 /** Types and relation kinds every new world starts with. Users can add their own. */
 import { z } from "zod";
+import { PERSISTENCES } from "./relations.js";
 
 export const FAMILIES = [
   "place",
@@ -91,6 +92,8 @@ export const RelationKindSchema = z.object({
   reverse: z.string().min(1),
   category: z.enum(RELATION_CATEGORIES),
   symmetric: z.boolean(),
+  /** Permanent kinds never end on their own; lasting ones end with the first entry to end. */
+  persistence: z.enum(PERSISTENCES).default("lasting"),
 });
 export type RelationKind = z.infer<typeof RelationKindSchema>;
 
@@ -100,7 +103,24 @@ const k = (
   reverse: string,
   category: RelationKind["category"],
   symmetric = false,
-): RelationKind => ({ id, forward, reverse, category, symmetric });
+): RelationKind => ({
+  id,
+  forward,
+  reverse,
+  category,
+  symmetric,
+  persistence: PERMANENT_KINDS.includes(id) ? "permanent" : "lasting",
+});
+
+/** Once true, always true: being someone's child, being born somewhere, having taken part. */
+export const PERMANENT_KINDS: readonly string[] = [
+  "parent_of",
+  "sibling_of",
+  "born_in",
+  "created",
+  "caused",
+  "participated_in",
+];
 
 export const DEFAULT_RELATION_KINDS: readonly RelationKind[] = [
   k("parent_of", "parent of", "child of", "family"),
@@ -197,4 +217,12 @@ export function fieldsForType(
   for (let t: string | undefined = type; t !== undefined && !chain.includes(t); t = parent.get(t))
     chain.unshift(t);
   return chain.flatMap((t) => fields.filter((d) => d.type === t).sort((a, b) => a.sort - b.sort));
+}
+
+/**
+ * In-world entries (everything but the meta family: notes, story arcs) must have a start date.
+ * Out-of-world entries have no dates and always show.
+ */
+export function needsStartDate(type: string, types: readonly EntryType[]): boolean {
+  return types.find((t) => t.id === type)?.family !== "meta";
 }

@@ -10,7 +10,7 @@ import { useCursor, useWorld, useWorldId } from "../hooks.js";
 export function EntryPage() {
   const world = useWorldId();
   const id = useParams().id!;
-  const { cursor, to } = useCursor();
+  const { cursor, to, allDates } = useCursor();
   const t = cursor.ok ? cursor.t : null;
   const { data: view, error } = useQuery({
     queryKey: ["view", world, id, t],
@@ -54,7 +54,7 @@ export function EntryPage() {
         {entry.name !== entry.title && <> · usually called {entry.title}</>}
         {entry.status !== "canon" && <span className={`status ${entry.status}`}>{entry.status}</span>}
       </p>
-      {!view.existsAtT && cursor.ok && (
+      {!view.existsAtT && cursor.ok && !allDates && (
         <p className="notice" role="note">
           Does not exist in {cursor.label}
           {entry.time ? ` (${entry.time})` : ""}.
@@ -153,7 +153,7 @@ function Infobox({ view, link }: { view: EntryView; link: (r: Ref) => React.Reac
 function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.ReactNode }) {
   const world = useWorldId();
   const { data: info } = useWorld();
-  const { cursor } = useCursor();
+  const { cursor, allDates } = useCursor();
   const qc = useQueryClient();
   const [adding, setAdding] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
@@ -177,26 +177,41 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
     <>
       <section aria-label="Relations">
         <h2>Relations</h2>
-        {view.relations.length === 0 && (
-          <p className="muted">
-            {view.existsAtT
-              ? `None on ${dateLabel}.`
-              : `None on ${dateLabel}: this entry does not exist then.`}
-          </p>
+        {allDates ? (
+          <>
+            <p className="muted">Every relation, at any date.</p>
+            <div data-testid="current-relations">
+              <RelationList relations={view.allRelations} link={link} onRemove={(id) => remove.mutate(id)} />
+            </div>
+          </>
+        ) : (
+          <>
+            {view.relations.length === 0 && (
+              <p className="muted">
+                {view.existsAtT
+                  ? `None on ${dateLabel}.`
+                  : `None on ${dateLabel}: this entry does not exist then.`}
+              </p>
+            )}
+            <div data-testid="current-relations">
+              <RelationList relations={view.relations} link={link} onRemove={(id) => remove.mutate(id)} />
+            </div>
+            {view.allRelations.length > view.relations.length && (
+              <details className="all-relations">
+                <summary>All relations, at any date ({view.allRelations.length})</summary>
+                <RelationList
+                  relations={view.allRelations}
+                  link={link}
+                  onRemove={(id) => remove.mutate(id)}
+                />
+              </details>
+            )}
+          </>
         )}
-        <div data-testid="current-relations">
-          <RelationList relations={view.relations} link={link} onRemove={(id) => remove.mutate(id)} />
-        </div>
         {notice && (
           <p className="notice" role="status">
             {notice}
           </p>
-        )}
-        {view.allRelations.length > view.relations.length && (
-          <details className="all-relations">
-            <summary>All relations, at any date ({view.allRelations.length})</summary>
-            <RelationList relations={view.allRelations} link={link} onRemove={(id) => remove.mutate(id)} />
-          </details>
         )}
         {adding && info ? (
           <AddRelation
@@ -286,7 +301,12 @@ function RelationList({
           <dt>{label}</dt>
           {rels.map((r) => (
             <dd key={r.id} className={r.current ? "" : "not-current"}>
-              {link(r.other)}
+              <span
+                className={r.otherExists ? "" : "gone"}
+                title={r.otherExists ? undefined : "Does not exist at this date"}
+              >
+                {link(r.other)}
+              </span>
               {r.role && <> ({r.role})</>}
               {r.time && <small className="muted"> {r.time}</small>}
               {r.note && <div className="muted">{r.note}</div>}

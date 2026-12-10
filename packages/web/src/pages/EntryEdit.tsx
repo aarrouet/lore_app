@@ -2,12 +2,12 @@
 import { useMemo, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router";
-import { type FieldDef, type FieldValue, STATUSES, fieldsForType } from "@lore/core";
+import { type FieldDef, type FieldValue, STATUSES, fieldsForType, needsStartDate } from "@lore/core";
 import { type EntryState, api } from "../api.js";
 import { Editor } from "../components/Editor.js";
 import { EntryPicker } from "../components/EntryPicker.js";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
-import { isA, typeTree } from "../time.js";
+import { isA, joinRange, splitRange, typeTree } from "../time.js";
 
 const blank = (type: string): EntryState => ({
   type,
@@ -52,6 +52,9 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
   const qc = useQueryClient();
   const [state, setState] = useState<EntryState>(initial);
   const [tagText, setTagText] = useState(initial.tags.join(", "));
+  // Start and end are edited as two boxes and joined into range text on save.
+  const [startText, setStartText] = useState(splitRange(initial.time).start);
+  const [endText, setEndText] = useState(splitRange(initial.time).end);
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
 
@@ -63,6 +66,7 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
   const set = <K extends keyof EntryState>(k: K, v: EntryState[K]) => setState({ ...state, [k]: v });
   const isPlace = isA(info.types, state.type, "place");
   const isEvent = isA(info.types, state.type, "event");
+  const dated = needsStartDate(state.type, info.types);
 
   const save = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -76,6 +80,7 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
       rows.map((r) => (r.time?.trim() ? r : { ...r, time: undefined }));
     const body: EntryState = {
       ...state,
+      time: joinRange(startText, endText, isEvent),
       tags,
       aliases: clean(state.aliases.filter((a) => a.name.trim())),
       fields: clean(
@@ -148,14 +153,31 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
           </select>
         </label>
       </div>
-      <label>
-        {isEvent ? "Date" : "Exists"}{" "}
-        <input
-          value={state.time}
-          onChange={(e) => set("time", e.target.value)}
-          placeholder="e.g. 27 BC..476-09-04, 1574, c.1440, julian:1453-05-29"
-        />
-      </label>
+      <fieldset className="dates">
+        <legend>{isEvent ? "When it happened" : "When it exists"}</legend>
+        <label>
+          {isEvent ? "Date or start" : "Start"}{" "}
+          <input
+            aria-label="Start"
+            value={startText}
+            required={dated}
+            onChange={(e) => setStartText(e.target.value)}
+            placeholder="e.g. 1574, 44 BC, c.1440, julian:1453-05-29"
+          />
+        </label>
+        <label>
+          End{" "}
+          <input
+            aria-label="End"
+            value={endText}
+            onChange={(e) => setEndText(e.target.value)}
+            placeholder={isEvent ? "empty for a single date" : "empty if it still exists"}
+          />
+        </label>
+        {!dated && (
+          <p className="muted">Notes and story arcs sit outside the world's history and need no dates.</p>
+        )}
+      </fieldset>
       <label>
         Summary <textarea rows={2} value={state.summary} onChange={(e) => set("summary", e.target.value)} />
       </label>

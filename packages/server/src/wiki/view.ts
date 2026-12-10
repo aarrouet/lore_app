@@ -78,43 +78,42 @@ export function entryView(w: WorldDb, id: string, t: number) {
     };
   });
 
-  // A relation only holds while both ends exist: a king stops ruling when he dies even if
-  // no end date was typed. If the dates do not overlap at all (a posthumous adoption, say),
-  // the relation keeps its own dates.
+  // When a relation holds depends on its kind: permanent kinds (child of, born in) never end
+  // on their own, lasting ones (friend of, ruler of) end with the first of their two entries.
+  // See relationRange in @lore/core.
+  const spanOf = (json: string | null) => (json ? (JSON.parse(json) as DateSpan) : null);
   const all = w.allRelations(id).map((r) => {
     const outgoing = r.from_id === id;
     const other = outgoing ? r.to_id : r.from_id;
-    const starts = [
-      { at: r.valid_start, span: r.start_span },
-      { at: r.from_start, span: r.from_start_span },
-      { at: r.to_start, span: r.to_start_span },
-    ].filter((x) => x.at !== null) as { at: number; span: string | null }[];
-    const ends = [
-      { at: r.valid_end, span: r.end_span },
-      { at: r.from_end, span: r.from_end_span },
-      { at: r.to_end, span: r.to_end_span },
-    ].filter((x) => x.at !== null) as { at: number; span: string | null }[];
-    const latestStart = starts.sort((a, b) => b.at - a.at)[0];
-    const earliestEnd = ends.sort((a, b) => a.at - b.at)[0];
-    const clipped = !latestStart || !earliestEnd || latestStart.at < earliestEnd.at;
-    const valid: TimeRange = clipped
-      ? { start: latestStart?.at ?? null, end: earliestEnd?.at ?? null }
-      : { start: r.valid_start, end: r.valid_end };
-    const spanOf = (json: string | null) => (json ? (JSON.parse(json) as DateSpan) : null);
-    const spans: RangeSpans = clipped
-      ? { start: spanOf(latestStart?.span ?? null), end: spanOf(earliestEnd?.span ?? null) }
-      : { start: spanOf(r.start_span), end: spanOf(r.end_span) };
+    const held = w.holding(r);
+    const pick = (source: string | null, which: "start" | "end") =>
+      source === "relation"
+        ? spanOf(which === "start" ? r.start_span : r.end_span)
+        : source === "from"
+          ? spanOf(which === "start" ? r.from_start_span : r.from_end_span)
+          : source === "to"
+            ? spanOf(which === "start" ? r.to_start_span : r.to_end_span)
+            : null;
+    const spans: RangeSpans = { start: pick(held.startSource, "start"), end: pick(held.endSource, "end") };
     return {
       id: r.id,
       kind: r.kind,
       category: r.category,
       label: outgoing || r.symmetric ? r.forward : r.reverse,
       other: ref(other),
+      /** The other entry no longer (or not yet) exists, though the relation holds: shown dimmed. */
+      otherExists: w.existsAt(other, t),
       role: r.role,
       note: r.note,
       time: fmt.range(spans),
-      current: isValidAt(valid, t),
-      start: valid.start,
+      /** The other entry's own dates: for "took part in", when the event happened. */
+      otherTime: fmt.range(
+        outgoing
+          ? { start: spanOf(r.to_start_span), end: spanOf(r.to_end_span) }
+          : { start: spanOf(r.from_start_span), end: spanOf(r.from_end_span) },
+      ),
+      current: isValidAt(held.range, t),
+      start: held.range.start,
     };
   });
   const isParticipation = (r: { kind: string }) => r.kind === "participated_in";
@@ -123,6 +122,7 @@ export function entryView(w: WorldDb, id: string, t: number) {
   /** Events a character or group took part in, or the participants of an event; always all of them. */
   const participation = all
     .filter(isParticipation)
+    .map((r) => ({ ...r, time: r.otherTime }))
     .sort((a, b) => (a.start ?? -Infinity) - (b.start ?? -Infinity));
 
   const detail = isEvent ? w.eventDetail(id) : undefined;

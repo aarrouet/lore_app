@@ -65,3 +65,25 @@ export function countWithChildren(
 ): number {
   return types.filter((t) => isA(types, t.id, id)).reduce((n, t) => n + (counts[t.id] ?? 0), 0);
 }
+
+/**
+ * Split stored range text into start and end boxes. "1519..1556" → ["1519", "1556"];
+ * "1519.." → ["1519", ""]; a single date "1453-05-29" → ["1453-05-29", ""].
+ */
+export function splitRange(text: string): { start: string; end: string } {
+  const i = text.indexOf("..");
+  if (i === -1) return { start: text.trim(), end: "" };
+  return { start: text.slice(0, i).trim(), end: text.slice(i + 2).trim() };
+}
+
+/**
+ * Join start and end boxes back into range text. An empty end means "still exists" for
+ * places, people and groups ("1519.."), but "on that date" for events ("1453-05-29").
+ */
+export function joinRange(start: string, end: string, isEvent: boolean): string {
+  const s = start.trim();
+  const e = end.trim();
+  if (!s && !e) return "";
+  if (!e) return isEvent ? s : `${s}..`;
+  return `${s}..${e}`;
+}

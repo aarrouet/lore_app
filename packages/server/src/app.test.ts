@@ -116,28 +116,31 @@ describe("entries", () => {
     expect((await view(331)).links["constantinople"].name).toBe("Constantinople");
   });
 
-  it("ends relations when either side stops existing, and fills in the end date", async () => {
+  it("keeps permanent relations, ends lasting ones with their entries, and shows the end date", async () => {
     const view = async (id: string, year: number) =>
       (await call("GET", url(`/entries/${id}/view?t=${t(year)}`))).body;
-    // Habsburg control of Bohemia was typed "from 1526" with no end date. The Habsburg Monarchy
-    // entry ends in 1804, so the relation ends then.
+    // "Controls, from 1526" is lasting: it ends with the Habsburg Monarchy entry in 1804.
     const habsburg1600 = await view("habsburg-monarchy", 1600);
     const bohemia = habsburg1600.relations.find((r: any) => r.other.id === "kingdom-of-bohemia");
     expect(bohemia.time).toMatch(/1526 – .*1804/);
 
-    // Charles V is dead in 1600: nothing holds at that date, but the full list keeps it all.
+    // Charles V died in 1558. In 1600 he is still Philip II's father (permanent), but no longer a
+    // Habsburg member or a ruler (lasting).
     const charles1600 = await view("charles-v", 1600);
     expect(charles1600.existsAtT).toBe(false);
-    expect(charles1600.relations).toEqual([]);
-    expect(charles1600.allRelations.length).toBeGreaterThan(5);
-    expect(charles1600.allRelations.every((r: any) => r.current === false)).toBe(true);
-    const father = charles1600.allRelations.find((r: any) => r.other.id === "philip-ii-of-spain");
-    expect(father.time).toMatch(/1527 – .*1558/);
+    const current = charles1600.relations.map((r: any) => r.kind);
+    expect(current).toContain("parent_of");
+    expect(current).not.toContain("member_of");
+    expect(current).not.toContain("ruler_of");
+    const son = charles1600.relations.find((r: any) => r.other.id === "philip-ii-of-spain");
+    expect(son.otherExists).toBe(false);
+    expect(son.time).toMatch(/^from .*1527$/);
+    expect(charles1600.allRelations.find((r: any) => r.kind === "member_of").time).toMatch(/1500 – .*1558/);
 
-    // A living person keeps relations with the living only.
-    const elizabeth = await view("elizabeth-i", 1580);
-    const names = elizabeth.relations.map((r: any) => r.other.id);
-    expect(names).toContain("mary-queen-of-scots");
+    // A typed end still wins: Elizabeth and Mary, Queen of Scots, stop being enemies in 1587.
+    expect((await view("elizabeth-i", 1580)).relations.map((r: any) => r.other.id)).toContain(
+      "mary-queen-of-scots",
+    );
     expect((await view("elizabeth-i", 1590)).relations.map((r: any) => r.other.id)).not.toContain(
       "mary-queen-of-scots",
     );
@@ -153,6 +156,38 @@ describe("entries", () => {
     const war = (await call("GET", url(`/entries/thirty-years-war/view?t=${t(1620)}`))).body;
     expect(war.subEvents.find((e: any) => e.id === "defenestration-of-prague").date).toBe("23 May 1618");
     expect(war.entry.time).toBe("1618 – 1648");
+  });
+
+  it("tells the slider which years the world covers", async () => {
+    const world = (await call("GET", url())).body;
+    // From the first event to the last, not from the 10000 BC start of the continents.
+    expect(world.span.start).toBeLessThan(t(-300));
+    expect(world.span.start).toBeGreaterThan(t(-1000));
+    expect(world.span.end).toBeGreaterThanOrEqual(t(1815));
+    expect(world.missingStart).toBe(0);
+  });
+
+  it("searches among what exists at a date and says how many matches it hid", async () => {
+    const at1800 = (await call("GET", url(`/search?q=roman&at=${t(1800)}`))).body;
+    expect(at1800.hits.map((h: { id: string }) => h.id)).not.toContain("roman-empire");
+    expect(at1800.hidden).toBeGreaterThan(0);
+    const all = (await call("GET", url(`/search?q=roman`))).body;
+    expect(all.hits.map((h: { id: string }) => h.id)).toContain("roman-empire");
+    expect(all.hidden).toBe(0);
+    const napoleon = (await call("GET", url(`/search?q=napoleon&at=${t(420)}`))).body;
+    expect(napoleon.hits).toEqual([]);
+  });
+
+  it("insists on a start date for in-world entries, not for notes", async () => {
+    const bad = await call("POST", url("/entries"), { type: "city", title: "Nowhere" });
+    expect(bad.status).toBe(400);
+    expect(bad.body.error).toMatch(/start date/);
+    expect((await call("POST", url("/entries"), { type: "note", title: "Ideas" })).status).toBe(201);
+    const ok = await call("POST", url("/entries"), { type: "city", title: "Somewhere", time: "1200.." });
+    expect(ok.status).toBe(201);
+    const cleared = await call("PATCH", url(`/entries/${ok.body.id}`), { time: "" });
+    expect(cleared.status).toBe(400);
+    expect((await call("GET", url("/missing-start"))).body).toEqual([]);
   });
 
   it("lists and counts only what exists at a date when asked", async () => {
@@ -221,7 +256,7 @@ describe("entries", () => {
     expect((await call("GET", url(`/entries/${id}/revisions/${first}`))).body.title).toBe("Bust of the King");
     const restored = await call("POST", url(`/entries/${id}/revisions/${first}/restore`));
     expect(restored.body.title).toBe("Bust of the King");
-    expect((await call("GET", url(`/search?q=bust`))).body[0].id).toBe(id);
+    expect((await call("GET", url(`/search?q=bust`))).body.hits[0].id).toBe(id);
 
     expect((await call("DELETE", url(`/entries/${id}`))).status).toBe(204);
     expect((await call("GET", url(`/entries/${id}/view`))).status).toBe(404);

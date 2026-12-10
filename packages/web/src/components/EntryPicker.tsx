@@ -19,6 +19,7 @@ export function EntryPicker({
   placeholder = "Search entries…",
   label,
   clearOnPick = false,
+  at,
 }: {
   world: string;
   value?: string | null;
@@ -26,6 +27,8 @@ export function EntryPicker({
   placeholder?: string;
   label?: string;
   clearOnPick?: boolean;
+  /** Only offer entries that exist at this moment, and say how many others match. */
+  at?: number;
 }) {
   const [text, setText] = useState(value ?? "");
   const [open, setOpen] = useState(false);
@@ -44,12 +47,14 @@ export function EntryPicker({
     setShownValue(value);
     setText(value ?? "");
   }
-  const { data: hits = [], isFetched } = useQuery({
-    queryKey: ["search", world, q],
-    queryFn: () => api.search(world, q, 8),
+  const { data, isFetched } = useQuery({
+    queryKey: ["search", world, q, at],
+    queryFn: () => api.search(world, q, 8, at),
     enabled: open && q.length > 0,
   });
 
+  const hits = data?.hits ?? [];
+  const hidden = data?.hidden ?? 0;
   const pick = (hit: SearchHit) => {
     onPick(hit);
     setText(clearOnPick ? "" : hit.id);
@@ -88,7 +93,9 @@ export function EntryPicker({
       {open && q.length > 0 && isFetched && hits.length === 0 && (
         <ul className="picker-list" role="listbox" id={listId}>
           <li className="muted" aria-disabled="true">
-            No entry matches “{q}”.
+            {hidden > 0
+              ? `Nothing matching “${q}” exists at this date (${hidden} at other dates: tick “All dates”).`
+              : `No entry matches “${q}”.`}
           </li>
         </ul>
       )}
@@ -109,6 +116,11 @@ export function EntryPicker({
               {h.summary && <div className="muted">{h.summary}</div>}
             </li>
           ))}
+          {hidden > 0 && (
+            <li className="muted hidden-count" aria-disabled="true">
+              {hidden} more at other dates
+            </li>
+          )}
         </ul>
       )}
     </div>

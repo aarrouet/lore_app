@@ -8,17 +8,20 @@ const PAGE = 50;
 export function EntryList() {
   const world = useWorldId();
   const { data: info } = useWorld();
-  const { to, cursor } = useCursor();
+  const { to, cursor, filterAt: at, allDates } = useCursor();
   const [params, setParams] = useSearchParams();
   const type = params.get("type") ?? undefined;
   const tag = params.get("tag") ?? undefined;
   const page = Number(params.get("page") ?? 0);
-  // By default the list follows the date box; "all=1" shows every entry whatever its dates.
-  const showAll = params.get("all") === "1" || !cursor.ok;
-  const at = showAll || !cursor.ok ? undefined : cursor.t;
+  const missing = params.get("missing") === "1";
+  // The list follows the date unless "All dates" is on.
   const { data, error } = useQuery({
-    queryKey: ["entries", world, type, tag, page, at],
-    queryFn: () => api.entries(world, { type, tag, at, limit: PAGE, offset: page * PAGE }),
+    queryKey: ["entries", world, type, tag, page, at, missing],
+    queryFn: async () => {
+      if (!missing) return api.entries(world, { type, tag, at, limit: PAGE, offset: page * PAGE });
+      const items = await api.missingStart(world);
+      return { items, total: items.length };
+    },
     placeholderData: (prev) => prev,
   });
   const typeName = (id: string) => info?.types.find((t) => t.id === id)?.name ?? id;
@@ -30,27 +33,19 @@ export function EntryList() {
 
   return (
     <>
-      <h1>{type ? typeName(type) : tag ? `Tagged “${tag}”` : "All entries"}</h1>
+      <h1>
+        {missing ? "Needs a start date" : type ? typeName(type) : tag ? `Tagged “${tag}”` : "All entries"}
+      </h1>
       {error && <p className="error">{error.message}</p>}
       {data && (
         <>
-          <p className="muted">
-            {data.total} entries{" "}
-            <label>
-              <input
-                type="checkbox"
-                checked={!showAll}
-                disabled={!cursor.ok}
-                onChange={(e) => {
-                  const next = new URLSearchParams(params);
-                  if (e.target.checked) next.delete("all");
-                  else next.set("all", "1");
-                  next.delete("page");
-                  setParams(next);
-                }}
-              />{" "}
-              only those that exist on {cursor.ok ? cursor.label : "the chosen date"}
-            </label>
+          <p className="muted" data-testid="list-count">
+            {data.total} entries
+            {missing
+              ? " without a start date. Open one and fill in when it began."
+              : allDates || !cursor.ok
+                ? ", at any date"
+                : ` that exist on ${cursor.label}`}
           </p>
           <ul className="entry-list">
             {data.items.map((e) => (

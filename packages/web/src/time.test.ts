@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { DEFAULT_TYPES, GREGORIAN_STANDARD, type Calendar } from "@lore/core";
-import { countWithChildren, dateContext, isA, parseCursor, typeTree } from "./time.js";
+import { countWithChildren, dateContext, isA, joinRange, parseCursor, splitRange, typeTree } from "./time.js";
 
 const julian: Calendar = {
   ...GREGORIAN_STANDARD,
@@ -49,5 +49,17 @@ describe("types", () => {
 
   it("counts sub-types with their parent", () => {
     expect(countWithChildren(DEFAULT_TYPES, { city: 3, region: 2, character: 4 }, "place")).toBe(5);
+  });
+});
+
+describe("start and end boxes", () => {
+  it("splits and joins range text", () => {
+    expect(splitRange("1519..1556")).toEqual({ start: "1519", end: "1556" });
+    expect(splitRange("1519..")).toEqual({ start: "1519", end: "" });
+    expect(splitRange("1453-05-29")).toEqual({ start: "1453-05-29", end: "" });
+    expect(joinRange("1519", "", false)).toBe("1519..");
+    expect(joinRange("1453-05-29", "", true)).toBe("1453-05-29");
+    expect(joinRange("44 BC", "14", false)).toBe("44 BC..14");
+    expect(joinRange("", "", false)).toBe("");
   });
 });

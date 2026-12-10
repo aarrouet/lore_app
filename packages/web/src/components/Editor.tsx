@@ -47,7 +47,10 @@ export function Editor({
           items: async ({ query }): Promise<Item[]> => {
             const q = query.trim();
             if (!q) return [];
-            const hits = await api.search(world, q, 6).catch(() => []);
+            const hits = await api
+              .search(world, q, 6)
+              .then((r) => r.hits)
+              .catch(() => []);
             const items: Item[] = hits.map((h) => ({ id: h.id, label: h.title, detail: h.type }));
             if (!hits.some((h) => h.title.toLowerCase() === q.toLowerCase()))
               items.push({ id: "", label: q, detail: "create a draft", create: true });

@@ -15,6 +15,8 @@ import {
   type FieldDef,
   type FieldValue,
   type RangeSpans,
+  type Persistence,
+  type RelationHolding,
   type RelationKind,
   type TimeRange,
   type WorldData,
@@ -23,9 +25,12 @@ import {
   extractMentions,
   extractText,
   fieldsForType,
+  isValidAt,
+  needsStartDate,
   parseRange,
   rangeToText,
   reencodeSpan,
+  relationRange,
 } from "@lore/core";
 import { InputError, NotFoundError } from "../errors.js";
 import { type EntryCreate, type EntryPatch, type EntryState, type RelationInput } from "./input.js";
@@ -181,10 +186,10 @@ export class WorldDb {
       for (const f of data.fields)
         insField.run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, json(f.options), f.sort);
       const insKind = this.db.prepare(
-        "INSERT INTO relation_kinds (id, forward, reverse, category, symmetric) VALUES (?, ?, ?, ?, ?)",
+        "INSERT INTO relation_kinds (id, forward, reverse, category, symmetric, persistence) VALUES (?, ?, ?, ?, ?, ?)",
       );
       for (const k of data.relationKinds)
-        insKind.run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0);
+        insKind.run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0, k.persistence);
 
       const insEntry = this.db.prepare(`INSERT INTO entries
         (id, type, title, summary, body, body_text, importance, status, time_start, time_end, time_start_span, time_end_span, created_at, updated_at)
@@ -492,6 +497,7 @@ export class WorldDb {
         reverse: string;
         category: RelationKind["category"];
         symmetric: number;
+        persistence: Persistence;
       }[]
     ).map((k) => ({ ...k, symmetric: k.symmetric === 1 }));
   }
@@ -502,6 +508,14 @@ export class WorldDb {
     const row = this.db.prepare("SELECT * FROM entries WHERE id = ?").get(id) as EntryRow | undefined;
     if (!row) throw new NotFoundError(`No entry "${id}"`);
     return row;
+  }
+
+  /** Whether an entry exists at t (an entry with no dates always does). */
+  existsAt(id: string, t: number): boolean {
+    return (
+      this.db.prepare(`SELECT 1 FROM entries e WHERE e.id = @id AND ${existsAt("e")}`).get({ id, t }) !==
+      undefined
+    );
   }
 
   exists(id: string): boolean {
@@ -612,13 +626,62 @@ export class WorldDb {
         .run(id, input.type, input.title, at, at);
       const { id: _id, ...patch } = input;
       this.applyPatch(id, patch);
+      this.requireStartDate(id);
     })();
     return id;
   }
 
   updateEntry(id: string, patch: EntryPatch): void {
     this.entryRow(id);
-    this.db.transaction(() => this.applyPatch(id, patch))();
+    this.db.transaction(() => {
+      this.applyPatch(id, patch);
+      // Older entries may lack a start; only insist when the dates or the type are being edited.
+      if (patch.time !== undefined || patch.type !== undefined) this.requireStartDate(id);
+    })();
+  }
+
+  private requireStartDate(id: string): void {
+    const row = this.db.prepare("SELECT type, time_start FROM entries WHERE id = ?").get(id) as {
+      type: string;
+      time_start: number | null;
+    };
+    if (row.time_start === null && needsStartDate(row.type, this.types()))
+      throw new InputError(
+        "An in-world entry needs a start date, for example 1574, 44 BC or c.1440. Leave the end empty if it still exists.",
+      );
+  }
+
+  /**
+   * The years the date slider covers: from the first to the last event, since events are what
+   * makes history. Natural places that started in 10000 BC would otherwise squash the slider.
+   * A world without dated events falls back to every entry's dates.
+   */
+  timeSpan(): { start: number | null; end: number | null } {
+    const span = (where: string, params: unknown[]) =>
+      this.db
+        .prepare(
+          `SELECT min(time_start) AS start, max(coalesce(time_end, time_start)) AS end FROM entries ${where}`,
+        )
+        .get(...params) as { start: number | null; end: number | null };
+    const events = this.typeAndDescendants("event");
+    const fromEvents = events.length
+      ? span(`WHERE type IN (${events.map(() => "?").join(", ")})`, events)
+      : { start: null, end: null };
+    return fromEvents.start !== null ? fromEvents : span("", []);
+  }
+
+  /** In-world entries with no start date: older data to fix. */
+  missingStartDates(): EntrySummary[] {
+    const meta = this.types()
+      .filter((t) => !needsStartDate(t.id, this.types()))
+      .map((t) => t.id);
+    return this.db
+      .prepare(
+        `SELECT id, type, title, summary, importance, status FROM entries
+         WHERE time_start IS NULL AND type NOT IN (${meta.map(() => "?").join(", ") || "''"})
+         ORDER BY title COLLATE NOCASE`,
+      )
+      .all(...meta) as EntrySummary[];
   }
 
   /** Apply a patch and record the resulting state as a new revision. Runs inside a transaction. */
@@ -904,20 +967,26 @@ export class WorldDb {
    * Full-text search: every word must match the start of a word in a title,
    * alias, summary or body. Exact and prefix title matches come first.
    */
-  search(query: string, limit = 20): SearchHit[] {
+  search(query: string, limit = 20, at?: number): SearchHit[] {
+    return this.searchAt(query, limit, at).hits;
+  }
+
+  /** Search, optionally among entries that exist at `at`; also says how many matches that hid. */
+  searchAt(query: string, limit = 20, at?: number): { hits: SearchHit[]; hidden: number } {
     const words = query.match(/[\p{L}\p{N}]+/gu) ?? [];
-    if (!words.length) return [];
+    if (!words.length) return { hits: [], hidden: 0 };
     const match = words.map((w) => `"${w}"*`).join(" ");
     const hits = this.db
       .prepare(
         `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status,
-                snippet(entries_fts, 4, '[', ']', '…', 12) AS snippet
+                snippet(entries_fts, 4, '[', ']', '…', 12) AS snippet,
+                (${at === undefined ? "1" : existsAt("e")}) AS present
          FROM entries_fts JOIN entries e ON e.id = entries_fts.id
-         WHERE entries_fts MATCH ?
+         WHERE entries_fts MATCH @match
          ORDER BY bm25(entries_fts, 0, 10, 8, 3, 1), e.importance DESC
-         LIMIT ?`,
+         LIMIT @limit`,
       )
-      .all(match, Math.max(limit, 100)) as SearchHit[];
+      .all({ match, limit: Math.max(limit, 100), t: at ?? 0 }) as (SearchHit & { present: number })[];
     const fold = (s: string) =>
       s
         .normalize("NFD")
@@ -933,11 +1002,15 @@ export class WorldDb {
       if (names.some((n) => n.startsWith(q))) return 1;
       return 2;
     };
-    return hits
-      .map((h, i) => ({ h, i, s: score(h) }))
-      .sort((a, b) => a.s - b.s || a.i - b.i)
-      .slice(0, limit)
-      .map((x) => x.h);
+    const shown = hits.filter((h) => h.present === 1);
+    return {
+      hits: shown
+        .map((h, i) => ({ h, i, s: score(h) }))
+        .sort((a, b) => a.s - b.s || a.i - b.i)
+        .slice(0, limit)
+        .map(({ h: { present: _present, ...hit } }) => hit),
+      hidden: hits.length - shown.length,
+    };
   }
 
   /* ---------------------------- revisions --------------------------- */
@@ -1010,32 +1083,26 @@ export class WorldDb {
       .all({ id, t }) as EntrySummary[];
   }
 
+  /** Relations of an entry that hold at t (see relationRange in @lore/core for the rule). */
   relationsAt(id: string, t: number) {
-    return this.db
-      .prepare(
-        `SELECT r.*, k.forward, k.reverse, k.category, k.symmetric FROM relations r JOIN relation_kinds k ON k.id = r.kind
-         WHERE (r.from_id = @id OR r.to_id = @id) AND ${validAt("r")}
-         ORDER BY k.category, r.kind, r.valid_start`,
-      )
-      .all({ id, t }) as (SpannedRow & {
-      id: string;
-      kind: string;
-      from_id: string;
-      to_id: string;
-      role: string | null;
-      note: string | null;
-      forward: string;
-      reverse: string;
-      category: string;
-      symmetric: number;
-    })[];
+    return this.allRelations(id).filter((r) => isValidAt(this.holding(r).range, t));
+  }
+
+  /** When a relation from allRelations holds. */
+  holding(r: ReturnType<WorldDb["allRelations"]>[number]): RelationHolding {
+    return relationRange(
+      { start: r.valid_start, end: r.valid_end },
+      { start: r.from_start, end: r.from_end },
+      { start: r.to_start, end: r.to_end },
+      r.persistence,
+    );
   }
 
   /** Every relation of an entry, whatever its dates, with the lifespans of both ends. */
   allRelations(id: string) {
     return this.db
       .prepare(
-        `SELECT r.*, k.forward, k.reverse, k.category, k.symmetric,
+        `SELECT r.*, k.forward, k.reverse, k.category, k.symmetric, k.persistence,
                 f.time_start AS from_start, f.time_end AS from_end, f.time_start_span AS from_start_span, f.time_end_span AS from_end_span,
                 o.time_start AS to_start, o.time_end AS to_end, o.time_start_span AS to_start_span, o.time_end_span AS to_end_span
          FROM relations r JOIN relation_kinds k ON k.id = r.kind
@@ -1054,6 +1121,7 @@ export class WorldDb {
       reverse: string;
       category: string;
       symmetric: number;
+      persistence: Persistence;
       from_start: number | null;
       from_end: number | null;
       from_start_span: string | null;

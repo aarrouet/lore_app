@@ -109,10 +109,19 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
     });
 
     app.get("/api/worlds/:world/search", async (request) => {
-      const { q, limit } = z
-        .object({ q: z.string().default(""), limit: z.coerce.number().int().min(1).max(100).default(20) })
+      const { q, limit, at } = z
+        .object({
+          q: z.string().default(""),
+          limit: z.coerce.number().int().min(1).max(100).default(20),
+          /** Only entries that exist at this moment; the answer says how many matches that hid. */
+          at: z.coerce.number().int().optional(),
+        })
         .parse(request.query);
-      return world(request.params).w.search(q, limit);
+      return world(request.params).w.searchAt(q, limit, at);
     });
+
+    app.get("/api/worlds/:world/missing-start", async (request) =>
+      world(request.params).w.missingStartDates(),
+    );
   };
 }
