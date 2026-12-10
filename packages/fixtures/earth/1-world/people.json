@@ -66,7 +66,11 @@
     "key": "julius-caesar",
     "type": "character",
     "title": "Julius Caesar",
-    "aliases": [{ "name": "Gaius Julius Caesar" }],
+    "aliases": [
+      {
+        "name": "Gaius Julius Caesar"
+      }
+    ],
     "importance": 5,
     "time": "100 BC..julian:44-03-15 BC",
     "tags": ["general", "ruler"],
@@ -96,7 +100,12 @@
     "title": "Augustus",
     "importance": 5,
     "time": "julian:63-09-23 BC..julian:14-08-19",
-    "aliases": [{ "name": "Octavian", "time": "julian:63-09-23 BC..julian:27-01-15 BC" }],
+    "aliases": [
+      {
+        "name": "Octavian",
+        "time": "julian:63-09-23 BC..julian:27-01-15 BC"
+      }
+    ],
     "tags": ["ruler"],
     "summary": "Caesar's adopted heir and first Roman emperor."
   },
@@ -126,6 +135,15 @@
     "time": "c.570..julian:632-06-08",
     "tags": ["religious-figure"],
     "summary": "Prophet of Islam."
+  },
+  {
+    "key": "pepin-the-short",
+    "type": "character",
+    "title": "Pepin the Short",
+    "importance": 3,
+    "time": "c.714..julian:768-09-24",
+    "tags": ["ruler"],
+    "summary": "First Carolingian king of the Franks, father of Charlemagne."
   },
   {
     "key": "charlemagne",
@@ -158,7 +176,12 @@
     "key": "genghis-khan",
     "type": "character",
     "title": "Genghis Khan",
-    "aliases": [{ "name": "Temüjin", "time": "c.1162..1205" }],
+    "aliases": [
+      {
+        "name": "Temüjin",
+        "time": "c.1162..1205"
+      }
+    ],
     "importance": 5,
     "time": "c.1162..1227",
     "tags": ["ruler", "conqueror"],
@@ -195,7 +218,12 @@
     "key": "mehmed-ii",
     "type": "character",
     "title": "Mehmed II",
-    "aliases": [{ "name": "Mehmed the Conqueror", "time": "julian:1453-05-29.." }],
+    "aliases": [
+      {
+        "name": "Mehmed the Conqueror",
+        "time": "julian:1453-05-29.."
+      }
+    ],
     "importance": 4,
     "time": "julian:1432-03-30..julian:1481-05-03",
     "tags": ["ruler", "conqueror"],
@@ -277,7 +305,11 @@
     "key": "louis-xiv",
     "type": "character",
     "title": "Louis XIV",
-    "aliases": [{ "name": "The Sun King" }],
+    "aliases": [
+      {
+        "name": "The Sun King"
+      }
+    ],
     "importance": 4,
     "time": "1638-09-05..1715-09-01",
     "tags": ["ruler"],
@@ -314,7 +346,12 @@
     "key": "napoleon",
     "type": "character",
     "title": "Napoleon Bonaparte",
-    "aliases": [{ "name": "Napoleon I", "time": "1804-05-18.." }],
+    "aliases": [
+      {
+        "name": "Napoleon I",
+        "time": "1804-05-18.."
+      }
+    ],
     "importance": 5,
     "time": "1769-08-15..1821-05-05",
     "tags": ["general", "ruler", "conqueror"],

@@ -5,6 +5,7 @@ import { Link, useParams } from "react-router";
 import { type EntryView, type Ref, type RelationView, api } from "../api.js";
 import { Body } from "../body.js";
 import { EntryPicker } from "../components/EntryPicker.js";
+import { TransitionSentence, TransitionsSection } from "../components/Transitions.js";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 
 export function EntryPage() {
@@ -82,6 +83,22 @@ function Infobox({ view, link }: { view: EntryView; link: (r: Ref) => React.Reac
           <>
             <dt>Time</dt>
             <dd>{entry.time}</dd>
+          </>
+        )}
+        {view.origin && (
+          <>
+            <dt>Began</dt>
+            <dd data-testid="origin">
+              <TransitionSentence tr={view.origin} self={entry.id} link={link} />
+            </dd>
+          </>
+        )}
+        {view.fate && (
+          <>
+            <dt>Ended</dt>
+            <dd data-testid="fate">
+              <TransitionSentence tr={view.fate} self={entry.id} link={link} />
+            </dd>
           </>
         )}
         {view.location && (
@@ -171,6 +188,7 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
     </ul>
   );
   const isEvent = view.participation.some((p) => p.label === "had participant");
+  const family = info?.types.find((ty) => ty.id === view.entry.type)?.family;
   const dateLabel = cursor.ok ? cursor.label : "this date";
 
   return (
@@ -233,6 +251,7 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
           </button>
         )}
       </section>
+      <TransitionsSection view={view} link={link} canAdd={family === "place" || family === "group"} />
       {view.participation.length > 0 && (
         <section aria-label={isEvent ? "Participants" : "Took part in"}>
           <h2>{isEvent ? "Participants" : "Took part in"}</h2>

@@ -1,0 +1,43 @@
+[
+  {
+    "kind": "absorption",
+    "date": "julian:1532-08-13",
+    "before": ["duchy-of-brittany"],
+    "after": ["kingdom-of-france"],
+    "note": "Edict of Union."
+  },
+  {
+    "kind": "merger",
+    "date": "julian:1569-07-01",
+    "before": ["kingdom-of-poland", "grand-duchy-of-lithuania"],
+    "after": ["polish-lithuanian-commonwealth"],
+    "event": "union-of-lublin"
+  },
+  {
+    "kind": "breakaway",
+    "date": "1581-07-26",
+    "before": ["spain"],
+    "after": ["dutch-republic"],
+    "event": "act-of-abjuration"
+  },
+  {
+    "kind": "merger",
+    "date": "1707-05-01",
+    "before": ["kingdom-of-england", "kingdom-of-scotland"],
+    "after": ["united-kingdom"],
+    "note": "Acts of Union."
+  },
+  {
+    "kind": "succession",
+    "date": "1701-01-18",
+    "before": ["brandenburg-prussia"],
+    "after": ["kingdom-of-prussia"]
+  },
+  {
+    "kind": "partition",
+    "date": "1795-10-24",
+    "before": ["polish-lithuanian-commonwealth"],
+    "after": ["russian-empire", "kingdom-of-prussia", "habsburg-monarchy"],
+    "note": "Third Partition of Poland."
+  }
+]

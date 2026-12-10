@@ -231,3 +231,38 @@ test("permanent relations outlive the people, lasting ones end with them", async
   await expect(relations).toContainText("House of Habsburg");
   await expect(relations).toContainText(/1500 – .*1558/);
 });
+
+test("transitions: a split shows on both sides, and a new absorption can be added", async ({ page }) => {
+  await openEarth(page, "Earth transitions");
+  await setDate(page, "820");
+  await open(page, "Carolingian", "Carolingian Empire");
+  await expect(page.getByTestId("fate")).toContainText(
+    "Split into West Francia, Middle Francia and East Francia (10 August 843), at Treaty of Verdun.",
+  );
+  await page.getByTestId("fate").getByRole("link", { name: "West Francia" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "West Francia" })).toBeVisible();
+  await expect(page.getByTestId("origin")).toContainText("Formed when Carolingian Empire split");
+  await expect(page.getByRole("definition").filter({ hasText: "Kingdom of France" }).first()).toBeVisible();
+
+  // Venice is absorbed by the Habsburg Monarchy, which carries on.
+  await setDate(page, "1700");
+  await open(page, "Venice", "Republic of Venice");
+  const section = page.getByRole("region", { name: "Transitions" });
+  await section.getByRole("button", { name: "Add a transition" }).click();
+  await page.getByLabel("Kind of transition").selectOption("absorption");
+  await expect(page.getByTestId("transition-explain")).toContainText("absorbed by one that already exists");
+  await page.getByLabel("Transition date").fill("1797-05-12");
+  await page.getByRole("combobox", { name: "Takes over 1", exact: true }).fill("Habsburg");
+  await page
+    .getByRole("option", { name: /^Habsburg Monarchy/ })
+    .first()
+    .click();
+  await section.getByRole("button", { name: "Add", exact: true }).click();
+  await expect(section.getByRole("status")).toContainText("Transition added.");
+  await expect(page.getByTestId("fate")).toContainText("Absorbed by Habsburg Monarchy (12 May 1797).");
+
+  await page.getByTestId("fate").getByRole("link", { name: "Habsburg Monarchy" }).click();
+  await expect(
+    page.getByTestId("transition-gained").filter({ hasText: "Absorbed Republic of Venice" }),
+  ).toBeVisible();
+});

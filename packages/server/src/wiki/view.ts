@@ -10,6 +10,7 @@ import {
   formatSpan,
   isValidAt,
   rangeToText,
+  transitionRole,
 } from "@lore/core";
 import type { WorldDb } from "../db/world-db.js";
 
@@ -139,6 +140,34 @@ export function entryView(w: WorldDb, id: string, t: number) {
       }),
     }));
 
+  // Transitions: how this entry began and ended, and what it lost or gained on the way.
+  // Entries in a transition are named as they were at that date.
+  const transitions = w.transitions(id).map((tr) => {
+    const m = tr.valid.start as number;
+    const side = (xs: { entry: string; note?: string }[], when: number) =>
+      xs.map((x) => ({ ...ref(x.entry), name: w.nameAt(x.entry, when), note: x.note ?? null }));
+    return {
+      id: tr.id,
+      kind: tr.kind,
+      role: transitionRole(tr, id)!,
+      date: tr.span ? fmt.span(tr.span) : null,
+      dateText: tr.span ? fmt.text({ start: tr.span, end: tr.span }) : "",
+      before: side(tr.before, m - 1),
+      after: side(tr.after, m),
+      event: tr.event ? { ...ref(tr.event), name: w.nameAt(tr.event, m) } : null,
+      note: tr.note ?? null,
+    };
+  });
+  const lineage = w.lineage(id);
+  const datedRefs = (ids: string[]) =>
+    ids.map((x) => {
+      const other = w.getEntry(x);
+      return {
+        ...ref(x),
+        date: fmt.range({ start: other.timeStart ?? null, end: other.timeEnd ?? null }),
+      };
+    });
+
   return {
     entry: {
       id: e.id,
@@ -166,6 +195,11 @@ export function entryView(w: WorldDb, id: string, t: number) {
     location: detail?.location ? ref(detail.location) : null,
     parentEvent: detail?.parentEvent ? ref(detail.parentEvent) : null,
     subEvents: isEvent ? dated(w.subEvents(id)) : [],
+    origin: transitions.find((x) => x.role === "origin") ?? null,
+    fate: transitions.find((x) => x.role === "fate") ?? null,
+    /** Territory or members lost to breakaways, or gained by absorbing others. */
+    changes: transitions.filter((x) => x.role === "lost" || x.role === "gained"),
+    lineage: { predecessors: datedRefs(lineage.predecessors), successors: datedRefs(lineage.successors) },
     backlinks: w.backlinks(id).map((b) => ref(b.id)),
     links: Object.fromEntries(
       linkIds.map((lid) => [

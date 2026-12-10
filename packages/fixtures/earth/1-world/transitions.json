@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "succession",
+    "date": "julian:27-01-16 BC",
+    "before": ["roman-republic"],
+    "after": ["roman-empire"],
+    "note": "Octavian receives the name Augustus."
+  },
+  {
+    "kind": "breakaway",
+    "date": "395",
+    "before": ["roman-empire"],
+    "after": [
+      {
+        "key": "byzantine-empire",
+        "note": "the eastern provinces"
+      }
+    ],
+    "event": "division-of-the-roman-empire"
+  },
+  {
+    "kind": "dissolution",
+    "date": "julian:476-09-04",
+    "before": ["roman-empire"],
+    "event": "fall-of-the-western-roman-empire"
+  },
+  {
+    "kind": "split",
+    "date": "julian:843-08-10",
+    "before": ["carolingian-empire"],
+    "after": ["west-francia", "middle-francia", "east-francia"],
+    "event": "treaty-of-verdun"
+  },
+  {
+    "kind": "succession",
+    "date": "julian:962-02-02",
+    "before": ["east-francia"],
+    "after": ["holy-roman-empire"],
+    "note": "Otto I is crowned emperor."
+  },
+  {
+    "kind": "succession",
+    "date": "julian:987-07-03",
+    "before": ["west-francia"],
+    "after": ["kingdom-of-france"],
+    "note": "Hugh Capet is crowned."
+  },
+  {
+    "kind": "absorption",
+    "date": "julian:1453-05-29",
+    "before": ["byzantine-empire"],
+    "after": ["ottoman-empire"],
+    "event": "fall-of-constantinople"
+  },
+  {
+    "kind": "succession",
+    "date": "1721-11-02",
+    "before": ["tsardom-of-russia"],
+    "after": ["russian-empire"],
+    "note": "Peter I proclaims the empire."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1806-08-06",
+    "before": ["holy-roman-empire"],
+    "note": "Francis II lays down the imperial crown."
+  }
+]

@@ -1,7 +1,12 @@
 import type { FastifyPluginAsync } from "fastify";
 import { z } from "zod";
 import { STATUSES } from "@lore/core";
-import { EntryCreateSchema, EntryPatchSchema, RelationInputSchema } from "../db/input.js";
+import {
+  EntryCreateSchema,
+  EntryPatchSchema,
+  RelationInputSchema,
+  TransitionInputSchema,
+} from "../db/input.js";
 import type { WorldRegistry } from "../db/registry.js";
 import { entryView } from "../wiki/view.js";
 
@@ -104,6 +109,35 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
       const { id } = EntryParams.parse(request.params);
       const { id: worldId, w } = world(request.params);
       w.deleteRelation(id);
+      registry.touch(worldId);
+      return reply.code(204).send();
+    });
+
+    app.get("/api/worlds/:world/transitions", async (request) => {
+      const { entry } = z.object({ entry: z.string().optional() }).parse(request.query);
+      return world(request.params).w.transitions(entry);
+    });
+
+    /** Add a transition. The entries' dates follow it unless syncDates is false. */
+    app.post("/api/worlds/:world/transitions", async (request, reply) => {
+      const { id: worldId, w } = world(request.params);
+      const result = w.createTransition(TransitionInputSchema.parse(request.body));
+      registry.touch(worldId);
+      return reply.code(201).send(result);
+    });
+
+    app.put("/api/worlds/:world/transitions/:id", async (request) => {
+      const { id } = EntryParams.parse(request.params);
+      const { id: worldId, w } = world(request.params);
+      const result = w.updateTransition(id, TransitionInputSchema.parse(request.body));
+      registry.touch(worldId);
+      return result;
+    });
+
+    app.delete("/api/worlds/:world/transitions/:id", async (request, reply) => {
+      const { id } = EntryParams.parse(request.params);
+      const { id: worldId, w } = world(request.params);
+      w.deleteTransition(id);
       registry.touch(worldId);
       return reply.code(204).send();
     });

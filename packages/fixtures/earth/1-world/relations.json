@@ -1,5 +1,6 @@
 [
   { "kind": "parent_of", "from": "philip-ii-of-macedon", "to": "alexander-the-great" },
+  { "kind": "parent_of", "from": "pepin-the-short", "to": "charlemagne" },
   {
     "kind": "parent_of",
     "from": "julius-caesar",
@@ -104,8 +105,8 @@
     "time": "julian:1558-11-17..julian:1603-03-24"
   },
   { "kind": "ruler_of", "from": "louis-xiv", "to": "kingdom-of-france", "time": "1643-05-14..1715-09-01" },
-  { "kind": "ruler_of", "from": "peter-the-great", "to": "tsardom-of-russia", "time": "1682..1721" },
-  { "kind": "ruler_of", "from": "peter-the-great", "to": "russian-empire", "time": "1721..1725" },
+  { "kind": "ruler_of", "from": "peter-the-great", "to": "tsardom-of-russia", "time": "1682..1721-11-01" },
+  { "kind": "ruler_of", "from": "peter-the-great", "to": "russian-empire", "time": "1721-11-02..1725-02-08" },
   {
     "kind": "leader_of",
     "from": "george-washington",

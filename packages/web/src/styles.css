@@ -340,3 +340,26 @@ ul.inline {
   opacity: 0.55;
   font-style: italic;
 }
+
+.transitions {
+  padding-left: 1.2em;
+}
+.transitions li {
+  margin-bottom: 0.3em;
+}
+.lineage dt {
+  font-weight: 600;
+}
+.lineage dd {
+  margin: 0 0 0.4em;
+}
+.transition-form fieldset {
+  border: 1px solid var(--border, #ddd);
+  margin: 0.5em 0;
+}
+.transition-form .row {
+  display: flex;
+  gap: 0.4em;
+  align-items: center;
+  margin-bottom: 0.3em;
+}

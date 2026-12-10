@@ -14,7 +14,10 @@ import {
   DEFAULT_FIELDS,
   DEFAULT_RELATION_KINDS,
   DEFAULT_TYPES,
+  TRANSITION_KINDS,
+  type Transition,
   needsStartDate,
+  parseDate,
   type FieldValueRecord,
   FieldValueSchema,
   type RangeSpans,
@@ -84,6 +87,20 @@ const RelationFixtureSchema = z
   .strict();
 export type RelationFixture = z.infer<typeof RelationFixtureSchema>;
 
+const TransitionSideFixture = z.union([KeySchema, z.object({ key: KeySchema, note: z.string() }).strict()]);
+const TransitionFixtureSchema = z
+  .object({
+    kind: z.enum(TRANSITION_KINDS),
+    /** A date such as "1993-01-01" or "julian:843-08-10". */
+    date: z.string().min(1),
+    before: z.array(TransitionSideFixture).default([]),
+    after: z.array(TransitionSideFixture).default([]),
+    event: KeySchema.optional(),
+    note: z.string().optional(),
+  })
+  .strict();
+export type TransitionFixture = z.infer<typeof TransitionFixtureSchema>;
+
 const WorldFixtureSchema = z
   .object({
     name: z.string().min(1),
@@ -129,6 +146,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
 
   const entryFixtures: { fixture: EntryFixture; level: string; file: string }[] = [];
   const relationFixtures: { fixture: RelationFixture; file: string }[] = [];
+  const transitionFixtures: { fixture: TransitionFixture; file: string }[] = [];
   for (const level of levels) {
     const dir = join(worldDir, level);
     for (const file of readdirSync(dir)
@@ -138,7 +156,11 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       if (!Array.isArray(raw)) throw new Error(`${level}/${file} must contain a list`);
       raw.forEach((item, i) => {
         const where = `${level}/${file} item ${i}`;
-        if (file === "relations.json") {
+        if (file === "transitions.json") {
+          const parsed = TransitionFixtureSchema.safeParse(item);
+          if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
+          transitionFixtures.push({ fixture: parsed.data, file: where });
+        } else if (file === "relations.json") {
           const parsed = RelationFixtureSchema.safeParse(item);
           if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
           relationFixtures.push({ fixture: parsed.data, file: where });
@@ -263,6 +285,32 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
   const missing = (key: string, where: string) => {
     if (!keys.has(key)) throw new Error(`${where} refers to unknown key "${key}"`);
   };
+  const transitions: Transition[] = transitionFixtures.map(({ fixture: f, file }) => {
+    let span;
+    try {
+      span = parseDate(f.date, dateContext);
+    } catch (err) {
+      throw new Error(`${file} date: ${(err as Error).message}`, { cause: err });
+    }
+    const side = (s: z.infer<typeof TransitionSideFixture>) => {
+      const key = typeof s === "string" ? s : s.key;
+      missing(key, file);
+      return typeof s === "string" ? { entry: key } : { entry: key, note: s.note };
+    };
+    const before = f.before.map(side);
+    const after = f.after.map(side);
+    if (f.event) missing(f.event, file);
+    return {
+      id: `${f.kind}:${[...before, ...after].map((x) => x.entry).join("+")}`,
+      kind: f.kind,
+      valid: { start: span.start, end: span.end },
+      span,
+      before,
+      after,
+      ...(f.event ? { event: f.event } : {}),
+      ...(f.note ? { note: f.note } : {}),
+    };
+  });
   for (const p of placements) missing(p.parent, `Placement of ${p.entry}`);
   for (const e of events) {
     if (e.location) missing(e.location, `Location of ${e.entry}`);
@@ -310,6 +358,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     relations,
     placements,
     events,
+    transitions,
   });
   return { data, calendars, dateContext, levelOf };
 }

@@ -7,3 +7,4 @@ export * from "./time.js";
 export * from "./world.js";
 export * from "./body.js";
 export * from "./relations.js";
+export * from "./transitions.js";

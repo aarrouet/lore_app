@@ -176,7 +176,7 @@ describe("chronology: scope and automatic detail", () => {
     expect(shown).toContain("fall-of-constantinople");
     expect(shown).not.toContain("travels-of-marco-polo");
     expect(shown).not.toContain("revolutions-of-1848");
-    expect(r.hiddenCount).toBe(3);
+    expect(r.hiddenCount).toBe(4);
   });
 
   it("returns events in chronological order", () => {
@@ -203,6 +203,7 @@ describe("chronology: scope and automatic detail", () => {
       "hundred-years-war",
       "siege-of-orleans",
       "storming-of-the-bastille",
+      "treaty-of-verdun",
     ]);
     const paris = world.eventsInScope({ ...range, scope: "paris" });
     expect(paris.threshold).toBe(1);
@@ -261,5 +262,36 @@ describe("relationship graph", () => {
       "philip-ii-of-macedon",
     ]);
     expect(g.edges).toHaveLength(2);
+  });
+});
+
+describe("transitions", () => {
+  it("are all consistent with the dates of their entries", () => {
+    expect(checkConsistency(world).filter((i) => i.code.startsWith("transition"))).toEqual([]);
+    expect(earth.data.transitions.length).toBeGreaterThanOrEqual(9);
+  });
+
+  it("splits the Carolingian Empire in three at Verdun", () => {
+    const fate = world.fateOf("carolingian-empire")!;
+    expect(fate.kind).toBe("split");
+    expect(fate.after.map((s) => s.entry)).toEqual(["west-francia", "middle-francia", "east-francia"]);
+    expect(world.originOf("east-francia")?.id).toBe(fate.id);
+    expect(world.existsAt("carolingian-empire", at(843, 9))).toBe(false);
+    expect(world.existsAt("west-francia", at(843, 9))).toBe(true);
+  });
+
+  it("traces the lineage of the Byzantine Empire", () => {
+    expect(world.lineage("byzantine-empire")).toEqual({
+      predecessors: ["roman-empire", "roman-republic"],
+      successors: ["ottoman-empire"],
+    });
+  });
+
+  it("keeps Charlemagne as Pepin's son long after Pepin's death", () => {
+    const parents = world
+      .relationsAt("charlemagne", at(800))
+      .filter((r) => r.kind === "parent_of")
+      .map((r) => r.from);
+    expect(parents).toContain("pepin-the-short");
   });
 });

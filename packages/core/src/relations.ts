@@ -6,7 +6,7 @@
  * the end is missing it depends on the kind:
  * - permanent kinds (parent of, born in…) never end: Charlemagne stays Pepin's son;
  * - lasting kinds (friend of, ruler of…) end when the first of the two entries ends.
- * A typed end always wins.
+ * A typed end can stop a relation earlier, and for permanent kinds it is the only end.
  */
 import type { TimeRange } from "./time.js";
 import { isValidAt } from "./time.js";
@@ -41,7 +41,7 @@ export function relationRange(
 
   let end: { at: number; source: BoundSource } | null = null;
   if (relation?.end != null) end = { at: relation.end, source: "relation" };
-  else if (persistence === "lasting") {
+  if (persistence === "lasting") {
     for (const [r, source] of [
       [from, "from"],
       [to, "to"],

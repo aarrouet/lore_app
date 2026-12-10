@@ -2,7 +2,7 @@
  * Lore consistency checks. They run on fixtures in tests and will later power
  * the app's "consistency checks" panel for any world.
  */
-import { type WorldIndex, containsRange, overlaps } from "@lore/core";
+import { type WorldIndex, checkTransition, containsRange, overlaps } from "@lore/core";
 
 export interface Issue {
   code: string;
@@ -59,6 +59,23 @@ export function checkConsistency(world: WorldIndex): Issue[] {
         `${child.title} is placed in ${parent.title}, but both must be places`,
       );
     }
+  }
+
+  for (const t of world.data.transitions) {
+    for (const issue of checkTransition(
+      t,
+      (id) => world.get(id),
+      (id) => world.get(id)?.title ?? id,
+    ))
+      add(`transition-${issue.code}`, issue.entry ?? t.before[0]?.entry ?? t.id, `${t.id}: ${issue.message}`);
+  }
+  // An entry can end through at most one transition and begin from at most one.
+  for (const e of world.all()) {
+    const roles = world.transitionsOf(e.id).map((x) => x.role);
+    if (roles.filter((r) => r === "origin").length > 1)
+      add("transition-two-origins", e.id, `${e.title} begins from two transitions`);
+    if (roles.filter((r) => r === "fate").length > 1)
+      add("transition-two-fates", e.id, `${e.title} ends in two transitions`);
   }
 
   return issues;

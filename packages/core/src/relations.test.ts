@@ -64,3 +64,14 @@ describe("when a relation holds", () => {
     expect(p("spouse_of")).toBe("lasting");
   });
 });
+
+describe("typed ends on lasting relations", () => {
+  it("cannot outlive the entries", () => {
+    // Peter the Great ruled the Tsardom "1682..1721", but the Tsardom ended in November 1721.
+    const tsardom = { start: 1547, end: 1721.8 };
+    const peter = { start: 1672, end: 1725 };
+    const r = relationRange({ start: 1682, end: 1722 }, peter, tsardom, "lasting");
+    expect(r.range.end).toBe(1721.8);
+    expect(r.endSource).toBe("to");
+  });
+});
