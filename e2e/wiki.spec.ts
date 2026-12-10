@@ -13,6 +13,8 @@ async function setDate(page: Page, text: string) {
   const box = page.getByLabel("Date", { exact: true });
   await box.fill(text);
   await box.press("Enter");
+  // The date lives in the address, so wait until the app has taken it.
+  await expect(page).toHaveURL((url) => url.searchParams.get("at") === text);
 }
 
 async function open(page: Page, query: string, title: string) {

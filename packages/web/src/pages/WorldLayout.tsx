@@ -54,13 +54,16 @@ export function WorldLayout() {
           className="cursor"
           onSubmit={(e) => {
             e.preventDefault();
-            setText(draft.trim());
+            // Read the box itself: on a fast type-then-Enter, `draft` may not have re-rendered yet.
+            const box = e.currentTarget.elements.namedItem("date") as HTMLInputElement | null;
+            setText((box?.value ?? draft).trim());
           }}
         >
           <label>
             Date{" "}
             <input
               aria-label="Date"
+              name="date"
               value={draft}
               onChange={(e) => setDraft(e.target.value)}
               onBlur={() => draft.trim() !== text && setText(draft.trim())}
