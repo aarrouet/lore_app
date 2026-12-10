@@ -67,6 +67,12 @@ export function WorldLayout() {
               name="date"
               value={draft}
               onChange={(e) => setDraft(e.target.value)}
+              onKeyDown={(e) => {
+                // Take the date on Enter directly, without relying on the browser submitting the form.
+                if (e.key !== "Enter") return;
+                e.preventDefault();
+                setText(e.currentTarget.value.trim());
+              }}
               onBlur={() => draft.trim() !== text && setText(draft.trim())}
               size={14}
             />
