@@ -100,8 +100,11 @@ function rowRange(row: SpannedRow): { valid?: TimeRange; spans?: RangeSpans } {
 
 export class WorldDb {
   readonly db: Database.Database;
-  private calendarCache: { defs: Calendar[]; compiled: Map<string, CompiledCalendar>; ctx: DateTextContext } | null =
-    null;
+  private calendarCache: {
+    defs: Calendar[];
+    compiled: Map<string, CompiledCalendar>;
+    ctx: DateTextContext;
+  } | null = null;
   private typeCache: EntryType[] | null = null;
 
   private constructor(db: Database.Database) {
@@ -123,11 +126,16 @@ export class WorldDb {
   /* ------------------------------ meta ------------------------------ */
 
   getMeta(key: string): string | undefined {
-    return (this.db.prepare("SELECT value FROM meta WHERE key = ?").get(key) as { value: string } | undefined)?.value;
+    return (this.db.prepare("SELECT value FROM meta WHERE key = ?").get(key) as { value: string } | undefined)
+      ?.value;
   }
 
   setMeta(key: string, value: string): void {
-    this.db.prepare("INSERT INTO meta (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").run(key, value);
+    this.db
+      .prepare(
+        "INSERT INTO meta (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+      )
+      .run(key, value);
   }
 
   get name(): string {
@@ -140,7 +148,8 @@ export class WorldDb {
   importData(input: WorldData): void {
     const data = WorldDataSchema.parse(input);
     const standard = data.calendars.filter((c) => c.isStandard);
-    if (standard.length !== 1) throw new InputError(`A world needs exactly one standard calendar, found ${standard.length}`);
+    if (standard.length !== 1)
+      throw new InputError(`A world needs exactly one standard calendar, found ${standard.length}`);
     const count = (this.db.prepare("SELECT count(*) AS n FROM entries").get() as { n: number }).n;
     if (count > 0) throw new InputError("This world already has entries");
 
@@ -149,7 +158,9 @@ export class WorldDb {
       const insCal = this.db.prepare("INSERT INTO calendars (id, definition, sort) VALUES (?, ?, ?)");
       data.calendars.forEach((c, i) => insCal.run(c.id, JSON.stringify(c), i));
 
-      const insType = this.db.prepare("INSERT INTO entry_types (id, name, family, parent) VALUES (?, ?, ?, ?)");
+      const insType = this.db.prepare(
+        "INSERT INTO entry_types (id, name, family, parent) VALUES (?, ?, ?, ?)",
+      );
       // Parents first so the foreign key holds.
       const pending = [...data.types];
       const done = new Set<string>();
@@ -163,11 +174,13 @@ export class WorldDb {
       const insField = this.db.prepare(
         "INSERT INTO field_defs (type, key, label, kind, time_varying, options, sort) VALUES (?, ?, ?, ?, ?, ?, ?)",
       );
-      for (const f of data.fields) insField.run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, json(f.options), f.sort);
+      for (const f of data.fields)
+        insField.run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, json(f.options), f.sort);
       const insKind = this.db.prepare(
         "INSERT INTO relation_kinds (id, forward, reverse, category, symmetric) VALUES (?, ?, ?, ?, ?)",
       );
-      for (const k of data.relationKinds) insKind.run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0);
+      for (const k of data.relationKinds)
+        insKind.run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0);
 
       const insEntry = this.db.prepare(`INSERT INTO entries
         (id, type, title, summary, body, body_text, importance, status, time_start, time_end, time_start_span, time_end_span, created_at, updated_at)
@@ -192,20 +205,39 @@ export class WorldDb {
         this.insertAliases(e.id, e.aliases);
         this.insertTags(e.id, e.tags);
       }
-      const insValue = this.db.prepare(`INSERT INTO field_values (entry_id, field, value, valid_start, valid_end, start_span, end_span)
+      const insValue = this.db
+        .prepare(`INSERT INTO field_values (entry_id, field, value, valid_start, valid_end, start_span, end_span)
         VALUES (@entry, @field, @value, @valid_start, @valid_end, @start_span, @end_span)`);
       for (const v of data.fieldValues) {
-        insValue.run({ entry: v.entry, field: v.field, value: JSON.stringify(v.value), ...spanColumns(v.valid, v.spans) });
+        insValue.run({
+          entry: v.entry,
+          field: v.field,
+          value: JSON.stringify(v.value),
+          ...spanColumns(v.valid, v.spans),
+        });
       }
-      const insRel = this.db.prepare(`INSERT INTO relations (id, kind, from_id, to_id, role, note, valid_start, valid_end, start_span, end_span)
+      const insRel = this.db
+        .prepare(`INSERT INTO relations (id, kind, from_id, to_id, role, note, valid_start, valid_end, start_span, end_span)
         VALUES (@id, @kind, @from, @to, @role, @note, @valid_start, @valid_end, @start_span, @end_span)`);
       for (const r of data.relations) {
-        insRel.run({ id: r.id, kind: r.kind, from: r.from, to: r.to, role: r.role ?? null, note: r.note ?? null, ...spanColumns(r.valid, r.spans) });
+        insRel.run({
+          id: r.id,
+          kind: r.kind,
+          from: r.from,
+          to: r.to,
+          role: r.role ?? null,
+          note: r.note ?? null,
+          ...spanColumns(r.valid, r.spans),
+        });
       }
-      const insPlace = this.db.prepare(`INSERT INTO placements (entry_id, parent_id, valid_start, valid_end, start_span, end_span)
+      const insPlace = this.db
+        .prepare(`INSERT INTO placements (entry_id, parent_id, valid_start, valid_end, start_span, end_span)
         VALUES (@entry, @parent, @valid_start, @valid_end, @start_span, @end_span)`);
-      for (const p of data.placements) insPlace.run({ entry: p.entry, parent: p.parent, ...spanColumns(p.valid, p.spans) });
-      const insEvent = this.db.prepare("INSERT INTO event_details (entry_id, location_id, parent_event_id) VALUES (?, ?, ?)");
+      for (const p of data.placements)
+        insPlace.run({ entry: p.entry, parent: p.parent, ...spanColumns(p.valid, p.spans) });
+      const insEvent = this.db.prepare(
+        "INSERT INTO event_details (entry_id, location_id, parent_event_id) VALUES (?, ?, ?)",
+      );
       for (const d of data.events) insEvent.run(d.entry, d.location ?? null, d.parent ?? null);
       for (const e of data.entries) {
         this.writeMentions(e.id, e.body);
@@ -219,8 +251,8 @@ export class WorldDb {
 
   /** Everything in the world, in the same shape importData accepts. */
   exportData(): WorldData {
-    const entries: Entry[] = (this.db.prepare("SELECT * FROM entries ORDER BY id").all() as EntryRow[]).map((row) =>
-      this.rowToEntry(row),
+    const entries: Entry[] = (this.db.prepare("SELECT * FROM entries ORDER BY id").all() as EntryRow[]).map(
+      (row) => this.rowToEntry(row),
     );
     const spanned = <T extends SpannedRow>(sql: string) => this.db.prepare(sql).all() as T[];
     return WorldDataSchema.parse({
@@ -231,11 +263,23 @@ export class WorldDb {
       fields: this.fieldDefs(),
       fieldValues: spanned<SpannedRow & { entry_id: string; field: string; value: string }>(
         "SELECT * FROM field_values ORDER BY id",
-      ).map((r) => ({ entry: r.entry_id, field: r.field, value: JSON.parse(r.value) as FieldValue, ...rowRange(r) })),
-      entries,
-      relations: spanned<SpannedRow & { id: string; kind: string; from_id: string; to_id: string; role: string | null; note: string | null }>(
-        "SELECT * FROM relations ORDER BY rowid",
       ).map((r) => ({
+        entry: r.entry_id,
+        field: r.field,
+        value: JSON.parse(r.value) as FieldValue,
+        ...rowRange(r),
+      })),
+      entries,
+      relations: spanned<
+        SpannedRow & {
+          id: string;
+          kind: string;
+          from_id: string;
+          to_id: string;
+          role: string | null;
+          note: string | null;
+        }
+      >("SELECT * FROM relations ORDER BY rowid").map((r) => ({
         id: r.id,
         kind: r.kind,
         from: r.from_id,
@@ -244,9 +288,9 @@ export class WorldDb {
         ...(r.note ? { note: r.note } : {}),
         ...rowRange(r),
       })),
-      placements: spanned<SpannedRow & { entry_id: string; parent_id: string }>("SELECT * FROM placements ORDER BY id").map(
-        (r) => ({ entry: r.entry_id, parent: r.parent_id, ...rowRange(r) }),
-      ),
+      placements: spanned<SpannedRow & { entry_id: string; parent_id: string }>(
+        "SELECT * FROM placements ORDER BY id",
+      ).map((r) => ({ entry: r.entry_id, parent: r.parent_id, ...rowRange(r) })),
       events: (
         this.db.prepare("SELECT * FROM event_details ORDER BY entry_id").all() as {
           entry_id: string;
@@ -265,9 +309,11 @@ export class WorldDb {
 
   private loadCalendars() {
     if (!this.calendarCache) {
-      const defs = (this.db.prepare("SELECT definition FROM calendars ORDER BY sort, id").all() as { definition: string }[]).map(
-        (r) => CalendarSchema.parse(JSON.parse(r.definition)),
-      );
+      const defs = (
+        this.db.prepare("SELECT definition FROM calendars ORDER BY sort, id").all() as {
+          definition: string;
+        }[]
+      ).map((r) => CalendarSchema.parse(JSON.parse(r.definition)));
       const compiled = new Map(defs.map((d) => [d.id, compileCalendar(d)]));
       const standard = defs.find((d) => d.isStandard);
       if (!standard) throw new Error("World has no standard calendar");
@@ -295,7 +341,8 @@ export class WorldDb {
    */
   saveCalendar(input: unknown, mode: "keep-moments" | "keep-labels"): { reencoded: number } {
     const parsed = CalendarSchema.safeParse(input);
-    if (!parsed.success) throw new InputError(`Invalid calendar: ${parsed.error.issues[0]?.message ?? "unknown error"}`);
+    if (!parsed.success)
+      throw new InputError(`Invalid calendar: ${parsed.error.issues[0]?.message ?? "unknown error"}`);
     const def = parsed.data;
     let compiled: CompiledCalendar;
     try {
@@ -304,15 +351,21 @@ export class WorldDb {
       throw new InputError((err as Error).message);
     }
     const existing = this.calendars().find((c) => c.id === def.id);
-    if (existing && existing.isStandard !== def.isStandard) throw new InputError("The standard calendar cannot be changed to another one");
+    if (existing && existing.isStandard !== def.isStandard)
+      throw new InputError("The standard calendar cannot be changed to another one");
     if (!existing && def.isStandard) throw new InputError("A world has exactly one standard calendar");
 
     let reencoded = 0;
     const tx = this.db.transaction(() => {
-      if (existing) this.db.prepare("UPDATE calendars SET definition = ? WHERE id = ?").run(JSON.stringify(def), def.id);
+      if (existing)
+        this.db.prepare("UPDATE calendars SET definition = ? WHERE id = ?").run(JSON.stringify(def), def.id);
       else {
-        const sort = (this.db.prepare("SELECT coalesce(max(sort), 0) + 1 AS s FROM calendars").get() as { s: number }).s;
-        this.db.prepare("INSERT INTO calendars (id, definition, sort) VALUES (?, ?, ?)").run(def.id, JSON.stringify(def), sort);
+        const sort = (
+          this.db.prepare("SELECT coalesce(max(sort), 0) + 1 AS s FROM calendars").get() as { s: number }
+        ).s;
+        this.db
+          .prepare("INSERT INTO calendars (id, definition, sort) VALUES (?, ?, ?)")
+          .run(def.id, JSON.stringify(def), sort);
       }
       if (!existing || mode === "keep-moments") return;
       const fix = (span: DateSpan | null): DateSpan | null => {
@@ -321,11 +374,15 @@ export class WorldDb {
         try {
           return reencodeSpan(span, compiled);
         } catch {
-          throw new InputError(`A date typed as ${JSON.stringify(span.entered)} no longer exists in this calendar`);
+          throw new InputError(
+            `A date typed as ${JSON.stringify(span.entered)} no longer exists in this calendar`,
+          );
         }
       };
       const rows = this.db
-        .prepare("SELECT id, time_start_span, time_end_span FROM entries WHERE time_start_span IS NOT NULL OR time_end_span IS NOT NULL")
+        .prepare(
+          "SELECT id, time_start_span, time_end_span FROM entries WHERE time_start_span IS NOT NULL OR time_end_span IS NOT NULL",
+        )
         .all() as { id: string; time_start_span: string | null; time_end_span: string | null }[];
       const upd = this.db.prepare(
         "UPDATE entries SET time_start = ?, time_end = ?, time_start_span = ?, time_end_span = ? WHERE id = ?",
@@ -337,7 +394,9 @@ export class WorldDb {
       }
       for (const table of SPANNED_TABLES) {
         const list = this.db
-          .prepare(`SELECT rowid AS rid, start_span, end_span FROM ${table} WHERE start_span IS NOT NULL OR end_span IS NOT NULL`)
+          .prepare(
+            `SELECT rowid AS rid, start_span, end_span FROM ${table} WHERE start_span IS NOT NULL OR end_span IS NOT NULL`,
+          )
           .all() as { rid: number; start_span: string | null; end_span: string | null }[];
         const u = this.db.prepare(
           `UPDATE ${table} SET valid_start = ?, valid_end = ?, start_span = ?, end_span = ? WHERE rowid = ?`,
@@ -365,7 +424,11 @@ export class WorldDb {
           family: EntryType["family"];
           parent: string | null;
         }[]
-      ).map((t) => (t.parent ? { id: t.id, name: t.name, family: t.family, parent: t.parent } : { id: t.id, name: t.name, family: t.family }));
+      ).map((t) =>
+        t.parent
+          ? { id: t.id, name: t.name, family: t.family, parent: t.parent }
+          : { id: t.id, name: t.name, family: t.family },
+      );
     }
     return this.typeCache;
   }
@@ -380,7 +443,8 @@ export class WorldDb {
 
   typeIsA(type: string, ancestor: string): boolean {
     const parent = new Map(this.types().map((t) => [t.id, t.parent]));
-    for (let t: string | undefined = type; t !== undefined; t = parent.get(t)) if (t === ancestor) return true;
+    for (let t: string | undefined = type; t !== undefined; t = parent.get(t))
+      if (t === ancestor) return true;
     return false;
   }
 
@@ -435,12 +499,18 @@ export class WorldDb {
   }
 
   private rowToEntry(row: EntryRow): Entry {
-    const aliases = (this.db.prepare("SELECT * FROM entry_aliases WHERE entry_id = ? ORDER BY id").all(row.id) as (SpannedRow & {
-      name: string;
-    })[]).map((a) => ({ name: a.name, ...rowRange(a) }));
-    const tags = (this.db.prepare("SELECT tag FROM entry_tags WHERE entry_id = ? ORDER BY tag").all(row.id) as { tag: string }[]).map(
-      (t) => t.tag,
-    );
+    const aliases = (
+      this.db
+        .prepare("SELECT * FROM entry_aliases WHERE entry_id = ? ORDER BY id")
+        .all(row.id) as (SpannedRow & {
+        name: string;
+      })[]
+    ).map((a) => ({ name: a.name, ...rowRange(a) }));
+    const tags = (
+      this.db.prepare("SELECT tag FROM entry_tags WHERE entry_id = ? ORDER BY tag").all(row.id) as {
+        tag: string;
+      }[]
+    ).map((t) => t.tag);
     const entry: Entry = {
       id: row.id,
       type: row.type,
@@ -451,7 +521,8 @@ export class WorldDb {
       tags,
       aliases,
     };
-    if (row.time_start !== null || row.time_end !== null) entry.time = { start: row.time_start, end: row.time_end };
+    if (row.time_start !== null || row.time_end !== null)
+      entry.time = { start: row.time_start, end: row.time_end };
     const ts = parseSpan(row.time_start_span);
     const te = parseSpan(row.time_end_span);
     if (ts) entry.timeStart = ts;
@@ -474,16 +545,19 @@ export class WorldDb {
       const t = text(spans);
       return t ? { ...obj, time: t } : obj;
     };
-    const values = this.db.prepare("SELECT * FROM field_values WHERE entry_id = ? ORDER BY field, valid_start").all(id) as (SpannedRow & {
+    const values = this.db
+      .prepare("SELECT * FROM field_values WHERE entry_id = ? ORDER BY field, valid_start")
+      .all(id) as (SpannedRow & {
       field: string;
       value: string;
     })[];
-    const parents = this.db.prepare("SELECT * FROM placements WHERE entry_id = ? ORDER BY valid_start").all(id) as (SpannedRow & {
+    const parents = this.db
+      .prepare("SELECT * FROM placements WHERE entry_id = ? ORDER BY valid_start")
+      .all(id) as (SpannedRow & {
       parent_id: string;
     })[];
     const detail = this.db.prepare("SELECT * FROM event_details WHERE entry_id = ?").get(id) as
-      | { location_id: string | null; parent_event_id: string | null }
-      | undefined;
+      { location_id: string | null; parent_event_id: string | null } | undefined;
     return {
       type: e.type,
       title: e.title,
@@ -494,7 +568,9 @@ export class WorldDb {
       tags: e.tags,
       time: rangeToText(e.timeStart, e.timeEnd, ctx),
       aliases: e.aliases.map((a) => withTime({ name: a.name }, a.spans)),
-      fields: values.map((v) => withTime({ field: v.field, value: JSON.parse(v.value) as FieldValue }, rowRange(v).spans)),
+      fields: values.map((v) =>
+        withTime({ field: v.field, value: JSON.parse(v.value) as FieldValue }, rowRange(v).spans),
+      ),
       parents: parents.map((p) => withTime({ parent: p.parent_id }, rowRange(p).spans)),
       location: detail?.location_id ?? null,
       parentEvent: detail?.parent_event_id ?? null,
@@ -544,7 +620,8 @@ export class WorldDb {
       params[col] = value;
     };
     if (patch.type !== undefined) {
-      if (!this.types().some((t) => t.id === patch.type)) throw new InputError(`Unknown type "${patch.type}"`);
+      if (!this.types().some((t) => t.id === patch.type))
+        throw new InputError(`Unknown type "${patch.type}"`);
       set("type", patch.type);
     }
     if (patch.title !== undefined) set("title", patch.title);
@@ -580,7 +657,8 @@ export class WorldDb {
     if (patch.fields !== undefined) {
       const defs = new Map(this.fieldsFor(type).map((d) => [d.key, d]));
       this.db.prepare("DELETE FROM field_values WHERE entry_id = ?").run(id);
-      const ins = this.db.prepare(`INSERT INTO field_values (entry_id, field, value, valid_start, valid_end, start_span, end_span)
+      const ins = this.db
+        .prepare(`INSERT INTO field_values (entry_id, field, value, valid_start, valid_end, start_span, end_span)
         VALUES (@entry, @field, @value, @valid_start, @valid_end, @start_span, @end_span)`);
       for (const v of patch.fields) {
         const def = defs.get(v.field);
@@ -588,12 +666,18 @@ export class WorldDb {
         this.checkFieldValue(def, v.value);
         const r = this.parseTime(v.time, `${def.label}`);
         if (r && !def.timeVarying) throw new InputError(`${def.label} does not change over time`);
-        ins.run({ entry: id, field: v.field, value: JSON.stringify(v.value), ...spanColumns(r?.valid, r?.spans) });
+        ins.run({
+          entry: id,
+          field: v.field,
+          value: JSON.stringify(v.value),
+          ...spanColumns(r?.valid, r?.spans),
+        });
       }
     }
     if (patch.parents !== undefined) {
       this.db.prepare("DELETE FROM placements WHERE entry_id = ?").run(id);
-      const ins = this.db.prepare(`INSERT INTO placements (entry_id, parent_id, valid_start, valid_end, start_span, end_span)
+      const ins = this.db
+        .prepare(`INSERT INTO placements (entry_id, parent_id, valid_start, valid_end, start_span, end_span)
         VALUES (@entry, @parent, @valid_start, @valid_end, @start_span, @end_span)`);
       for (const p of patch.parents) {
         this.requireEntry(p.parent, "Parent place");
@@ -601,14 +685,15 @@ export class WorldDb {
         const r = this.parseTime(p.time, "Parent place");
         ins.run({ entry: id, parent: p.parent, ...spanColumns(r?.valid, r?.spans) });
       }
-      if (this.ancestorsAny(id).includes(id)) throw new InputError("These parents would put the place inside itself");
+      if (this.ancestorsAny(id).includes(id))
+        throw new InputError("These parents would put the place inside itself");
     }
     if (this.typeIsA(type, "event")) {
       const current = this.db.prepare("SELECT * FROM event_details WHERE entry_id = ?").get(id) as
-        | { location_id: string | null; parent_event_id: string | null }
-        | undefined;
+        { location_id: string | null; parent_event_id: string | null } | undefined;
       const location = patch.location !== undefined ? patch.location : (current?.location_id ?? null);
-      const parentEvent = patch.parentEvent !== undefined ? patch.parentEvent : (current?.parent_event_id ?? null);
+      const parentEvent =
+        patch.parentEvent !== undefined ? patch.parentEvent : (current?.parent_event_id ?? null);
       if (location) this.requireEntry(location, "Location");
       if (parentEvent) {
         this.requireEntry(parentEvent, "Parent event");
@@ -631,7 +716,8 @@ export class WorldDb {
   }
 
   private checkFieldValue(def: FieldDef, value: FieldValue): void {
-    if (def.kind === "number" && typeof value !== "number") throw new InputError(`${def.label} must be a number`);
+    if (def.kind === "number" && typeof value !== "number")
+      throw new InputError(`${def.label} must be a number`);
     if (def.kind === "text" && typeof value !== "string") throw new InputError(`${def.label} must be text`);
     if (def.kind === "choice" && !def.options?.includes(String(value))) {
       throw new InputError(`${def.label} must be one of: ${def.options?.join(", ")}`);
@@ -669,8 +755,12 @@ export class WorldDb {
     for (const t of tags) ins.run(id, t.trim().toLowerCase());
   }
 
-  private insertAliases(id: string, aliases: readonly { name: string; valid?: TimeRange; spans?: RangeSpans }[]): void {
-    const ins = this.db.prepare(`INSERT INTO entry_aliases (entry_id, name, valid_start, valid_end, start_span, end_span)
+  private insertAliases(
+    id: string,
+    aliases: readonly { name: string; valid?: TimeRange; spans?: RangeSpans }[],
+  ): void {
+    const ins = this.db
+      .prepare(`INSERT INTO entry_aliases (entry_id, name, valid_start, valid_end, start_span, end_span)
       VALUES (@entry, @name, @valid_start, @valid_end, @start_span, @end_span)`);
     for (const a of aliases) ins.run({ entry: id, name: a.name, ...spanColumns(a.valid, a.spans) });
   }
@@ -683,11 +773,12 @@ export class WorldDb {
 
   private refreshSearch(id: string): void {
     const row = this.db.prepare("SELECT title, summary, body_text FROM entries WHERE id = ?").get(id) as
-      | { title: string; summary: string; body_text: string }
-      | undefined;
+      { title: string; summary: string; body_text: string } | undefined;
     this.db.prepare("DELETE FROM entries_fts WHERE id = ?").run(id);
     if (!row) return;
-    const aliases = (this.db.prepare("SELECT name FROM entry_aliases WHERE entry_id = ?").all(id) as { name: string }[])
+    const aliases = (
+      this.db.prepare("SELECT name FROM entry_aliases WHERE entry_id = ?").all(id) as { name: string }[]
+    )
       .map((a) => a.name)
       .join(" ");
     this.db
@@ -697,7 +788,14 @@ export class WorldDb {
 
   /* ------------------------- lists and search ----------------------- */
 
-  listEntries(q: { type?: string; tag?: string; status?: string; title?: string; limit?: number; offset?: number }): {
+  listEntries(q: {
+    type?: string;
+    tag?: string;
+    status?: string;
+    title?: string;
+    limit?: number;
+    offset?: number;
+  }): {
     items: EntrySummary[];
     total: number;
   } {
@@ -721,7 +819,9 @@ export class WorldDb {
       params.title = `%${q.title.replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
     }
     const clause = where.length ? `WHERE ${where.join(" AND ")}` : "";
-    const total = (this.db.prepare(`SELECT count(*) AS n FROM entries e ${clause}`).get(params) as { n: number }).n;
+    const total = (
+      this.db.prepare(`SELECT count(*) AS n FROM entries e ${clause}`).get(params) as { n: number }
+    ).n;
     const items = this.db
       .prepare(
         `SELECT id, type, title, summary, importance, status FROM entries e ${clause}
@@ -733,12 +833,17 @@ export class WorldDb {
 
   /** Number of entries per type (own type only). */
   countByType(): Record<string, number> {
-    const rows = this.db.prepare("SELECT type, count(*) AS n FROM entries GROUP BY type").all() as { type: string; n: number }[];
+    const rows = this.db.prepare("SELECT type, count(*) AS n FROM entries GROUP BY type").all() as {
+      type: string;
+      n: number;
+    }[];
     return Object.fromEntries(rows.map((r) => [r.type, r.n]));
   }
 
   tags(): { tag: string; count: number }[] {
-    return this.db.prepare("SELECT tag, count(*) AS count FROM entry_tags GROUP BY tag ORDER BY tag").all() as {
+    return this.db
+      .prepare("SELECT tag, count(*) AS count FROM entry_tags GROUP BY tag ORDER BY tag")
+      .all() as {
       tag: string;
       count: number;
     }[];
@@ -788,13 +893,15 @@ export class WorldDb {
 
   revisions(id: string): RevisionInfo[] {
     this.entryRow(id);
-    return this.db.prepare("SELECT id, at FROM revisions WHERE entry_id = ? ORDER BY id DESC").all(id) as RevisionInfo[];
+    return this.db
+      .prepare("SELECT id, at FROM revisions WHERE entry_id = ? ORDER BY id DESC")
+      .all(id) as RevisionInfo[];
   }
 
   revision(id: string, revisionId: number): EntryState {
-    const row = this.db.prepare("SELECT snapshot FROM revisions WHERE entry_id = ? AND id = ?").get(id, revisionId) as
-      | { snapshot: string }
-      | undefined;
+    const row = this.db
+      .prepare("SELECT snapshot FROM revisions WHERE entry_id = ? AND id = ?")
+      .get(id, revisionId) as { snapshot: string } | undefined;
     if (!row) throw new NotFoundError(`No revision ${revisionId} for "${id}"`);
     return JSON.parse(row.snapshot) as EntryState;
   }
@@ -830,7 +937,11 @@ export class WorldDb {
   /** From the root down to the entry itself. */
   breadcrumbAt(id: string, t: number): string[] {
     const chain = [id];
-    for (let p = this.parentAt(id, t); p !== undefined && !chain.includes(p) && chain.length < 100; p = this.parentAt(p, t)) {
+    for (
+      let p = this.parentAt(id, t);
+      p !== undefined && !chain.includes(p) && chain.length < 100;
+      p = this.parentAt(p, t)
+    ) {
       chain.unshift(p);
     }
     return chain;
@@ -871,7 +982,9 @@ export class WorldDb {
 
   fieldValues(id: string) {
     return (
-      this.db.prepare("SELECT * FROM field_values WHERE entry_id = ? ORDER BY field, coalesce(valid_start, -9e18)").all(id) as (SpannedRow & {
+      this.db
+        .prepare("SELECT * FROM field_values WHERE entry_id = ? ORDER BY field, coalesce(valid_start, -9e18)")
+        .all(id) as (SpannedRow & {
         field: string;
         value: string;
       })[]
@@ -888,9 +1001,9 @@ export class WorldDb {
   }
 
   eventDetail(id: string): { location: string | null; parentEvent: string | null } | undefined {
-    const d = this.db.prepare("SELECT location_id, parent_event_id FROM event_details WHERE entry_id = ?").get(id) as
-      | { location_id: string | null; parent_event_id: string | null }
-      | undefined;
+    const d = this.db
+      .prepare("SELECT location_id, parent_event_id FROM event_details WHERE entry_id = ?")
+      .get(id) as { location_id: string | null; parent_event_id: string | null } | undefined;
     return d && { location: d.location_id, parentEvent: d.parent_event_id };
   }
 

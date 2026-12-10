@@ -123,7 +123,9 @@ export class WorldRegistry {
     this.open.set(id, w);
     const at = new Date().toISOString();
     this.db
-      .prepare("INSERT INTO worlds (id, name, owner_id, folder, created_at, updated_at) VALUES (?, ?, 'local', ?, ?, ?)")
+      .prepare(
+        "INSERT INTO worlds (id, name, owner_id, folder, created_at, updated_at) VALUES (?, ?, 'local', ?, ?, ?)",
+      )
       .run(id, trimmed, folder, at, at);
     return this.info(id);
   }
@@ -133,7 +135,9 @@ export class WorldRegistry {
     if (!trimmed) throw new InputError("A world needs a name");
     this.row(id);
     this.world(id).setMeta("name", trimmed);
-    this.db.prepare("UPDATE worlds SET name = ?, updated_at = ? WHERE id = ?").run(trimmed, new Date().toISOString(), id);
+    this.db
+      .prepare("UPDATE worlds SET name = ?, updated_at = ? WHERE id = ?")
+      .run(trimmed, new Date().toISOString(), id);
     return this.info(id);
   }
 

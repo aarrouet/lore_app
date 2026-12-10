@@ -22,7 +22,8 @@ afterAll(() => db.close());
 
 describe("importing and exporting", () => {
   it("stores every entry, relation, placement and value", () => {
-    const count = (table: string) => (db.db.prepare(`SELECT count(*) AS n FROM ${table}`).get() as { n: number }).n;
+    const count = (table: string) =>
+      (db.db.prepare(`SELECT count(*) AS n FROM ${table}`).get() as { n: number }).n;
     expect(count("entries")).toBe(earth.data.entries.length);
     expect(count("relations")).toBe(earth.data.relations.length);
     expect(count("placements")).toBe(earth.data.placements.length);
@@ -62,15 +63,26 @@ describe("SQL time queries agree with the reference implementation", () => {
     for (const year of years) {
       const t = at(year);
       for (const id of ["augustus", "cleopatra", "ottoman-empire", "italy", "mehmed-ii", "peter-the-great"]) {
-        const sql = db.relationsAt(id, t).map((r) => r.id).sort();
-        const mem = ref.relationsAt(id, t).map((r) => r.id).sort();
+        const sql = db
+          .relationsAt(id, t)
+          .map((r) => r.id)
+          .sort();
+        const mem = ref
+          .relationsAt(id, t)
+          .map((r) => r.id)
+          .sort();
         expect(sql, `${id} in ${year}`).toEqual(mem);
       }
     }
   });
 
   it("for children of a place", () => {
-    expect(db.childrenAt("china", at(1500)).map((c) => c.id).sort()).toEqual(ref.childrenAt("china", at(1500)).sort());
+    expect(
+      db
+        .childrenAt("china", at(1500))
+        .map((c) => c.id)
+        .sort(),
+    ).toEqual(ref.childrenAt("china", at(1500)).sort());
   });
 });
 
@@ -79,11 +91,21 @@ describe("entries", () => {
   w.importData(blankWorld("Scratch"));
 
   it("creates, edits and lists entries", () => {
-    const city = w.createEntry({ id: "vel-amara", type: "city", title: "Vel Amara", summary: "White city", tags: ["Coastal"] });
+    const city = w.createEntry({
+      id: "vel-amara",
+      type: "city",
+      title: "Vel Amara",
+      summary: "White city",
+      tags: ["Coastal"],
+    });
     expect(city).toBe("vel-amara");
     const random = w.createEntry({ type: "character", title: "Aria" });
     expect(random).toMatch(/^[0-9a-z]{26}$/);
-    w.updateEntry(random, { importance: 5, time: "1001..1060", aliases: [{ name: "The Grey", time: "1040..1060" }] });
+    w.updateEntry(random, {
+      importance: 5,
+      time: "1001..1060",
+      aliases: [{ name: "The Grey", time: "1040..1060" }],
+    });
     const aria = w.getEntry(random);
     expect(aria.importance).toBe(5);
     expect(aria.time).toEqual({ start: at(1001), end: at(1061) });
@@ -98,18 +120,27 @@ describe("entries", () => {
     expect(() => w.createEntry({ type: "dragon", title: "X" })).toThrow(/Unknown type/);
     expect(() => w.createEntry({ id: "vel-amara", type: "city", title: "X" })).toThrow(/already exists/);
     expect(() => w.updateEntry("vel-amara", { time: "1900-02-29" })).toThrow(/Date: Day 29/);
-    expect(() => w.updateEntry("vel-amara", { fields: [{ field: "population", value: "many" }] })).toThrow(/must be a number/);
-    expect(() => w.updateEntry("vel-amara", { fields: [{ field: "capital", value: "x" }] })).toThrow(/no field "capital"/);
-    expect(() => w.updateEntry("vel-amara", { fields: [{ field: "climate", value: "Mild", time: "1000..1100" }] })).toThrow(
-      /does not change over time/,
+    expect(() => w.updateEntry("vel-amara", { fields: [{ field: "population", value: "many" }] })).toThrow(
+      /must be a number/,
     );
+    expect(() => w.updateEntry("vel-amara", { fields: [{ field: "capital", value: "x" }] })).toThrow(
+      /no field "capital"/,
+    );
+    expect(() =>
+      w.updateEntry("vel-amara", { fields: [{ field: "climate", value: "Mild", time: "1000..1100" }] }),
+    ).toThrow(/does not change over time/);
     expect(() => w.updateEntry("vel-amara", { parents: [{ parent: "vel-amara" }] })).toThrow(/inside itself/);
     expect(() => w.updateEntry("vel-amara", { location: "vel-amara" })).toThrow(/Only events/);
     expect(() => w.updateEntry("nobody", { title: "X" })).toThrow(/No entry/);
   });
 
   it("refuses place cycles", () => {
-    w.createEntry({ id: "district", type: "district", title: "Old Port", parents: [{ parent: "vel-amara" }] });
+    w.createEntry({
+      id: "district",
+      type: "district",
+      title: "Old Port",
+      parents: [{ parent: "vel-amara" }],
+    });
     expect(() => w.updateEntry("vel-amara", { parents: [{ parent: "district" }] })).toThrow(/inside itself/);
     expect(w.breadcrumbAt("district", 0)).toEqual(["vel-amara", "district"]);
   });
@@ -126,7 +157,9 @@ describe("entries", () => {
       { field: "capital", value: { entry: "vel-amara" }, time: "1000..1200" },
       { field: "government", value: "Monarchy" },
     ]);
-    expect(() => w.updateEntry("realm", { fields: [{ field: "government", value: "Anarchy" }] })).toThrow(/one of/);
+    expect(() => w.updateEntry("realm", { fields: [{ field: "government", value: "Anarchy" }] })).toThrow(
+      /one of/,
+    );
   });
 
   it("records links between pages and shows backlinks", () => {
@@ -200,6 +233,8 @@ describe("editing calendars", () => {
     w.saveCalendar({ ...julian, id: "liturgical", name: "Liturgical" }, "keep-labels");
     expect(w.calendars().map((c) => c.id)).toContain("liturgical");
     expect(() => w.saveCalendar({ ...julian, weekdays: [] }, "keep-labels")).toThrow(/Invalid calendar/);
-    expect(() => w.saveCalendar({ ...julian, id: "second", isStandard: true }, "keep-labels")).toThrow(/exactly one/);
+    expect(() => w.saveCalendar({ ...julian, id: "second", isStandard: true }, "keep-labels")).toThrow(
+      /exactly one/,
+    );
   });
 });

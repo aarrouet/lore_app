@@ -65,7 +65,10 @@ export function worldRoutes(registry: WorldRegistry): FastifyPluginAsync {
 
     app.patch("/api/worlds/:id", async (request) => {
       const { id } = IdParams.parse(request.params);
-      const { name } = z.object({ name: z.string().trim().min(1).max(200) }).strict().parse(request.body);
+      const { name } = z
+        .object({ name: z.string().trim().min(1).max(200) })
+        .strict()
+        .parse(request.body);
       return registry.rename(id, name);
     });
 
@@ -89,17 +92,26 @@ export function worldRoutes(registry: WorldRegistry): FastifyPluginAsync {
       const info = registry.info(id);
       const file = `${info.name.replace(/[^\p{L}\p{N}-]+/gu, "_")}.lore.json`;
       reply.header("Content-Disposition", `attachment; filename="${encodeURIComponent(file)}"`);
-      return { format: EXPORT_FORMAT, version: EXPORT_VERSION, exportedAt: new Date().toISOString(), data: registry.world(id).exportData() };
+      return {
+        format: EXPORT_FORMAT,
+        version: EXPORT_VERSION,
+        exportedAt: new Date().toISOString(),
+        data: registry.world(id).exportData(),
+      };
     });
 
     app.put("/api/worlds/:id/calendars/:calendarId", async (request) => {
       const { id, calendarId } = z.object({ id: z.string(), calendarId: z.string() }).parse(request.params);
       const body = z
-        .object({ definition: z.unknown(), mode: z.enum(["keep-moments", "keep-labels"]).default("keep-labels") })
+        .object({
+          definition: z.unknown(),
+          mode: z.enum(["keep-moments", "keep-labels"]).default("keep-labels"),
+        })
         .strict()
         .parse(request.body);
       const def = body.definition as { id?: unknown };
-      if (!def || typeof def !== "object" || def.id !== calendarId) throw new InputError("The calendar id must match the URL");
+      if (!def || typeof def !== "object" || def.id !== calendarId)
+        throw new InputError("The calendar id must match the URL");
       const result = registry.world(id).saveCalendar(body.definition, body.mode);
       registry.touch(id);
       return { ...result, calendars: registry.world(id).calendars() };

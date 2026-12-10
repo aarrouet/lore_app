@@ -15,9 +15,13 @@ export const EntryPatchSchema = z
     tags: z.array(z.string().trim().min(1).max(60)).max(100).optional(),
     /** Lifespan or date, e.g. "356 BC..323 BC". Empty text clears it. */
     time: timeText.optional(),
-    aliases: z.array(z.object({ name: z.string().trim().min(1).max(300), time: timeText.optional() }).strict()).optional(),
+    aliases: z
+      .array(z.object({ name: z.string().trim().min(1).max(300), time: timeText.optional() }).strict())
+      .optional(),
     fields: z
-      .array(z.object({ field: z.string().min(1), value: FieldValueSchema, time: timeText.optional() }).strict())
+      .array(
+        z.object({ field: z.string().min(1), value: FieldValueSchema, time: timeText.optional() }).strict(),
+      )
       .optional(),
     parents: z.array(z.object({ parent: z.string().min(1), time: timeText.optional() }).strict()).optional(),
     location: z.string().min(1).nullable().optional(),

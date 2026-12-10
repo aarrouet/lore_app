@@ -1,0 +1,150 @@
+/**
+ * Feature tests on Earth level 2: Europe from 1500 to 1700, loaded on top of level 1.
+ * They check dated capitals, rulers with gaps, religion changes, Julian versus
+ * Gregorian dates, and how much of the chronology each zoom level shows.
+ */
+import { describe, expect, it } from "vitest";
+import { WorldIndex, formatSpan, fromCalendarDate, isValidAt } from "@lore/core";
+import { checkConsistency, loadEarth } from "./index.js";
+
+const earth = loadEarth({ upTo: "2-europe" });
+const world = new WorldIndex(earth.data);
+const standard = earth.calendars.get("standard")!;
+const at = (year: number, month = 1, day = 1) => fromCalendarDate({ year, month, day }, standard);
+const ids = (entries: { id: string }[]) => entries.map((e) => e.id).sort();
+
+/** The value of a field on an entry at time t, as the stored record. */
+const fieldAt = (entry: string, field: string, t: number) =>
+  earth.data.fieldValues
+    .filter((v) => v.entry === entry && v.field === field && isValidAt(v.valid, t))
+    .map((v) => v.value);
+
+describe("loading level 2", () => {
+  it("adds Europe 1500 to 1700 on top of the world level", () => {
+    const level1 = new WorldIndex(loadEarth({ upTo: "1-world" }).data);
+    expect(world.all().length - level1.all().length).toBeGreaterThanOrEqual(120);
+    expect(level1.get("charles-v")).toBeUndefined();
+    expect(world.get("charles-v")).toBeDefined();
+  });
+
+  it("is consistent", () => {
+    expect(checkConsistency(world)).toEqual([]);
+  });
+});
+
+describe("capitals that move", () => {
+  it("moves the Habsburg capital to Prague under Rudolf II", () => {
+    expect(fieldAt("habsburg-monarchy", "capital", at(1570))).toEqual([{ entry: "vienna" }]);
+    expect(fieldAt("habsburg-monarchy", "capital", at(1600))).toEqual([{ entry: "prague" }]);
+    expect(fieldAt("habsburg-monarchy", "capital", at(1650))).toEqual([{ entry: "vienna" }]);
+  });
+
+  it("moves the Polish-Lithuanian capital from Krakow to Warsaw", () => {
+    expect(fieldAt("polish-lithuanian-commonwealth", "capital", at(1580))).toEqual([{ entry: "krakow" }]);
+    expect(fieldAt("polish-lithuanian-commonwealth", "capital", at(1650))).toEqual([{ entry: "warsaw" }]);
+  });
+
+  it("turns Brandenburg-Prussia into the Kingdom of Prussia in 1701", () => {
+    expect(world.existsAt("brandenburg-prussia", at(1650))).toBe(true);
+    expect(world.existsAt("kingdom-of-prussia", at(1650))).toBe(false);
+    expect(world.existsAt("kingdom-of-prussia", at(1701, 2, 1))).toBe(true);
+  });
+});
+
+describe("rulers and allegiances over time", () => {
+  it("leaves a gap in Ferdinand II's rule over Bohemia during the revolt", () => {
+    const rules = (y: number, m = 1) => world.outgoingAt("ferdinand-ii", "ruler_of", at(y, m));
+    expect(rules(1618)).toEqual(["kingdom-of-bohemia"]);
+    expect(rules(1620, 1)).toEqual(["holy-roman-empire"]);
+    expect(rules(1625).sort()).toEqual(["holy-roman-empire", "kingdom-of-bohemia"]);
+  });
+
+  it("follows the English crown from Henry VIII to Charles II, with a gap", () => {
+    const king = (y: number) => world.incomingAt("kingdom-of-england", "ruler_of", at(y));
+    expect(king(1540)).toEqual(["henry-viii"]);
+    expect(king(1555)).toEqual(["mary-i-of-england"]);
+    expect(king(1610)).toEqual(["james-i"]);
+    expect(king(1655)).toEqual([]);
+    expect(world.incomingAt("commonwealth-of-england", "ruler_of", at(1655))).toEqual(["oliver-cromwell"]);
+    expect(king(1670)).toEqual(["charles-ii-of-england"]);
+  });
+
+  it("changes Queen Christina's church after her abdication", () => {
+    const church = (y: number) =>
+      world.outgoingAt("christina-of-sweden", "member_of", at(y)).filter((g) => g !== "house-of-vasa");
+    expect(church(1640)).toEqual(["protestantism"]);
+    expect(church(1660)).toEqual(["catholicism"]);
+  });
+
+  it("hands Hungary from the Ottomans to the Habsburgs in 1699", () => {
+    expect(world.incomingAt("kingdom-of-hungary", "controls", at(1600))).toEqual(["ottoman-empire"]);
+    expect(world.incomingAt("kingdom-of-hungary", "controls", at(1700))).toEqual(["habsburg-monarchy"]);
+  });
+
+  it("shows the Habsburg family in the graph", () => {
+    const g = world.graphNeighborhood("charles-v", at(1550), { kinds: ["parent_of", "member_of"] });
+    const nodes = g.nodes.map((n) => n.entry.id);
+    expect(nodes).toEqual(
+      expect.arrayContaining(["philip-ii-of-spain", "don-john-of-austria", "house-of-habsburg"]),
+    );
+  });
+});
+
+describe("Julian and Gregorian dates", () => {
+  it("knows Shakespeare and Cervantes did not die on the same day", () => {
+    const shakespeare = world.require("shakespeare").time!.end!;
+    const cervantes = world.require("cervantes").time!.end!;
+    expect(formatSpan(world.require("shakespeare").timeEnd!, earth)).toBe("23 April 1616");
+    expect(formatSpan(world.require("cervantes").timeEnd!, earth)).toBe("22 April 1616");
+    expect((shakespeare - cervantes) / 86400).toBe(11);
+  });
+
+  it("skips ten days at the Gregorian reform", () => {
+    const reform = world.require("gregorian-reform").timeStart!;
+    expect(formatSpan(reform, earth, { calendarId: "julian" })).toBe("5 October 1582");
+    expect(formatSpan(reform, earth)).toBe("15 October 1582");
+  });
+
+  it("places Lepanto on 7 October 1571 in the Julian calendar", () => {
+    expect(formatSpan(world.require("battle-of-lepanto").timeStart!, earth)).toBe("7 October 1571");
+    expect(formatSpan(world.require("battle-of-lepanto").timeStart!, earth, { calendarId: "standard" })).toBe(
+      "17 October 1571",
+    );
+  });
+});
+
+describe("chronology at Europe scale", () => {
+  const range = { from: at(1500), to: at(1700) };
+
+  it("shows only the major events for the whole continent", () => {
+    const r = world.eventsInScope({ ...range, scope: "europe" });
+    expect(r.threshold).toBe(4);
+    const shown = ids(r.events);
+    expect(shown).toEqual(
+      expect.arrayContaining(["battle-of-lepanto", "battle-of-vienna", "thirty-years-war"]),
+    );
+    expect(shown).not.toContain("battle-of-pavia");
+    expect(r.hiddenCount).toBeGreaterThan(20);
+  });
+
+  it("shows more detail when zoomed on Italy", () => {
+    const r = world.eventsInScope({ ...range, scope: "italy" });
+    expect(r.threshold).toBe(3);
+    expect(ids(r.events)).toEqual(
+      expect.arrayContaining(["battle-of-pavia", "sack-of-rome", "council-of-trent"]),
+    );
+    expect(ids(r.events)).not.toContain("battle-of-vienna");
+  });
+
+  it("nests battles inside their wars", () => {
+    expect(world.subEventsOf("thirty-years-war")).toEqual(
+      expect.arrayContaining(["defenestration-of-prague", "battle-of-white-mountain", "battle-of-lutzen"]),
+    );
+    expect(world.subEventsOf("eighty-years-war")).toContain("act-of-abjuration");
+  });
+
+  it("puts Galileo's trial in Rome and Rome in Italy", () => {
+    expect(world.locationOf("trial-of-galileo")).toBe("rome");
+    expect(world.isInsideAt("rome", "italy", at(1633))).toBe(true);
+  });
+});

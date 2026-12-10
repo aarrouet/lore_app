@@ -1,0 +1,445 @@
+[
+  {
+    "key": "italian-wars",
+    "type": "war",
+    "title": "Italian Wars",
+    "importance": 3,
+    "time": "1494..julian:1559-04-03",
+    "location": "italy",
+    "participants": [
+      { "key": "kingdom-of-france", "role": "belligerent" },
+      { "key": "spain", "role": "belligerent" },
+      { "key": "holy-roman-empire", "role": "belligerent" }
+    ],
+    "summary": "France and the Habsburgs fight for control of Italy."
+  },
+  {
+    "key": "battle-of-pavia",
+    "type": "battle",
+    "title": "Battle of Pavia",
+    "importance": 3,
+    "time": "julian:1525-02-24",
+    "location": "pavia",
+    "parent": "italian-wars",
+    "participants": [
+      { "key": "charles-v", "role": "victor" },
+      { "key": "francis-i", "role": "captured" }
+    ],
+    "summary": "Imperial troops rout the French; Francis I is taken prisoner."
+  },
+  {
+    "key": "sack-of-rome",
+    "type": "battle",
+    "title": "Sack of Rome",
+    "importance": 3,
+    "time": "julian:1527-05-06",
+    "location": "rome",
+    "parent": "italian-wars",
+    "participants": [
+      { "key": "charles-v", "role": "sovereign of the attackers" },
+      { "key": "papal-states", "role": "victim" }
+    ],
+    "summary": "Unpaid imperial troops plunder Rome."
+  },
+  {
+    "key": "treaty-of-cateau-cambresis",
+    "type": "treaty",
+    "title": "Peace of Cateau-Cambrésis",
+    "importance": 3,
+    "time": "julian:1559-04-03",
+    "location": "france",
+    "parent": "italian-wars",
+    "participants": [
+      { "key": "henry-ii-of-france", "role": "signatory" },
+      { "key": "philip-ii-of-spain", "role": "signatory" }
+    ],
+    "summary": "Ends the Italian Wars in Spain's favour."
+  },
+  {
+    "key": "diet-of-worms",
+    "type": "event",
+    "title": "Diet of Worms",
+    "importance": 3,
+    "time": "julian:1521-01-28..julian:1521-05-25",
+    "location": "worms",
+    "parent": "reformation",
+    "participants": [
+      { "key": "martin-luther", "role": "accused" },
+      { "key": "charles-v", "role": "presiding" }
+    ],
+    "summary": "Luther refuses to recant before the emperor."
+  },
+  {
+    "key": "german-peasants-war",
+    "type": "war",
+    "title": "German Peasants' War",
+    "importance": 2,
+    "time": "1524..1525",
+    "location": "germany",
+    "parent": "reformation",
+    "summary": "Mass peasant revolt crushed by the princes."
+  },
+  {
+    "key": "battle-of-mohacs",
+    "type": "battle",
+    "title": "Battle of Mohács",
+    "importance": 3,
+    "time": "julian:1526-08-29",
+    "location": "mohacs",
+    "participants": [
+      { "key": "suleiman", "role": "victor" },
+      { "key": "ottoman-empire", "role": "victor" },
+      { "key": "kingdom-of-hungary", "role": "defeated" }
+    ],
+    "summary": "The Ottomans destroy the Hungarian army; the Habsburgs inherit Hungary's crown."
+  },
+  {
+    "key": "founding-of-the-jesuits",
+    "type": "event",
+    "title": "Founding of the Jesuits",
+    "importance": 2,
+    "time": "julian:1540-09-27",
+    "location": "rome",
+    "participants": [
+      { "key": "ignatius-of-loyola", "role": "founder" },
+      { "key": "society-of-jesus", "role": "founded" }
+    ],
+    "summary": "Pope Paul III approves the Society of Jesus."
+  },
+  {
+    "key": "de-revolutionibus",
+    "type": "event",
+    "title": "Copernicus publishes De revolutionibus",
+    "importance": 3,
+    "time": "1543",
+    "location": "nuremberg",
+    "participants": [{ "key": "copernicus", "role": "author" }],
+    "summary": "The heliocentric system is printed in Nuremberg."
+  },
+  {
+    "key": "council-of-trent",
+    "type": "event",
+    "title": "Council of Trent",
+    "importance": 3,
+    "time": "julian:1545-12-13..julian:1563-12-04",
+    "location": "trento",
+    "participants": [{ "key": "catholicism", "role": "convener" }],
+    "summary": "The Catholic Church answers the Reformation."
+  },
+  {
+    "key": "peace-of-augsburg",
+    "type": "treaty",
+    "title": "Peace of Augsburg",
+    "importance": 3,
+    "time": "julian:1555-09-25",
+    "location": "augsburg",
+    "parent": "reformation",
+    "participants": [{ "key": "ferdinand-i", "role": "negotiator" }],
+    "summary": "Each prince chooses the religion of his lands."
+  },
+  {
+    "key": "eighty-years-war",
+    "type": "war",
+    "title": "Eighty Years' War",
+    "aliases": [{ "name": "Dutch Revolt" }],
+    "importance": 4,
+    "time": "1568..1648",
+    "location": "low-countries",
+    "participants": [
+      { "key": "william-the-silent", "role": "leader" },
+      { "key": "spain", "role": "defeated" },
+      { "key": "dutch-republic", "role": "victor" }
+    ],
+    "summary": "The northern Netherlands win independence from Spain."
+  },
+  {
+    "key": "act-of-abjuration",
+    "type": "treaty",
+    "title": "Act of Abjuration",
+    "importance": 3,
+    "time": "1581-07-26",
+    "location": "the-hague",
+    "parent": "eighty-years-war",
+    "participants": [{ "key": "dutch-republic", "role": "declared" }],
+    "summary": "The northern provinces renounce Philip II."
+  },
+  {
+    "key": "assassination-of-william-the-silent",
+    "type": "event",
+    "title": "Assassination of William the Silent",
+    "importance": 2,
+    "time": "1584-07-10",
+    "location": "delft",
+    "parent": "eighty-years-war",
+    "participants": [{ "key": "william-the-silent", "role": "victim" }],
+    "summary": "William is shot in his house in Delft."
+  },
+  {
+    "key": "union-of-lublin",
+    "type": "treaty",
+    "title": "Union of Lublin",
+    "importance": 3,
+    "time": "julian:1569-07-01",
+    "location": "poland",
+    "participants": [
+      { "key": "sigismund-ii-augustus", "role": "king" },
+      { "key": "polish-lithuanian-commonwealth", "role": "founded" }
+    ],
+    "summary": "Poland and Lithuania become one Commonwealth."
+  },
+  {
+    "key": "battle-of-lepanto",
+    "type": "battle",
+    "title": "Battle of Lepanto",
+    "importance": 4,
+    "time": "julian:1571-10-07",
+    "location": "gulf-of-patras",
+    "participants": [
+      { "key": "don-john-of-austria", "role": "commander" },
+      { "key": "pius-v", "role": "organizer" },
+      { "key": "cervantes", "role": "soldier" },
+      { "key": "spain", "role": "victor" },
+      { "key": "republic-of-venice", "role": "victor" },
+      { "key": "ottoman-empire", "role": "defeated" }
+    ],
+    "body": "The Holy League gathered by [[pius-v]] and led by [[don-john-of-austria]] destroyed the Ottoman fleet. A young [[cervantes]] lost the use of his left hand there.",
+    "summary": "The Holy League's galleys defeat the Ottoman fleet."
+  },
+  {
+    "key": "st-bartholomews-day-massacre",
+    "type": "event",
+    "title": "St. Bartholomew's Day massacre",
+    "importance": 3,
+    "time": "julian:1572-08-24",
+    "location": "paris",
+    "participants": [
+      { "key": "catherine-de-medici", "role": "instigator" },
+      { "key": "henry-iv-of-france", "role": "survivor" }
+    ],
+    "summary": "Thousands of Huguenots are killed in Paris."
+  },
+  {
+    "key": "gregorian-reform",
+    "type": "event",
+    "title": "Introduction of the Gregorian calendar",
+    "importance": 3,
+    "time": "1582-10-15",
+    "location": "rome",
+    "participants": [
+      { "key": "papal-states", "role": "promulgator" },
+      { "key": "catholicism", "role": "promulgator" }
+    ],
+    "summary": "Thursday 4 October 1582 (Julian) is followed by Friday 15 October 1582 (Gregorian)."
+  },
+  {
+    "key": "execution-of-mary-queen-of-scots",
+    "type": "event",
+    "title": "Execution of Mary, Queen of Scots",
+    "importance": 2,
+    "time": "julian:1587-02-08",
+    "location": "british-isles",
+    "participants": [
+      { "key": "mary-queen-of-scots", "role": "executed" },
+      { "key": "elizabeth-i", "role": "signed the warrant" }
+    ],
+    "summary": "Mary is beheaded at Fotheringhay."
+  },
+  {
+    "key": "edict-of-nantes",
+    "type": "treaty",
+    "title": "Edict of Nantes",
+    "importance": 3,
+    "time": "1598-04-13",
+    "location": "france",
+    "participants": [{ "key": "henry-iv-of-france", "role": "issuer" }],
+    "summary": "Henry IV grants rights to Protestants."
+  },
+  {
+    "key": "union-of-the-crowns",
+    "type": "event",
+    "title": "Union of the Crowns",
+    "importance": 3,
+    "time": "julian:1603-03-24",
+    "location": "british-isles",
+    "participants": [{ "key": "james-i", "role": "king" }],
+    "summary": "James VI of Scotland inherits the English throne."
+  },
+  {
+    "key": "gunpowder-plot",
+    "type": "event",
+    "title": "Gunpowder Plot",
+    "importance": 2,
+    "time": "julian:1605-11-05",
+    "location": "london",
+    "participants": [{ "key": "james-i", "role": "target" }],
+    "summary": "A Catholic plot to blow up Parliament is foiled."
+  },
+  {
+    "key": "galileo-telescope",
+    "type": "event",
+    "title": "Galileo's first telescope observations",
+    "importance": 2,
+    "time": "1609..1610",
+    "location": "italy",
+    "participants": [{ "key": "galileo", "role": "observer" }],
+    "summary": "Moons of Jupiter, phases of Venus, mountains on the Moon."
+  },
+  {
+    "key": "defenestration-of-prague",
+    "type": "event",
+    "title": "Defenestration of Prague",
+    "importance": 3,
+    "time": "1618-05-23",
+    "location": "prague",
+    "parent": "thirty-years-war",
+    "summary": "Bohemian nobles throw imperial officials from a window."
+  },
+  {
+    "key": "battle-of-white-mountain",
+    "type": "battle",
+    "title": "Battle of White Mountain",
+    "importance": 3,
+    "time": "1620-11-08",
+    "location": "white-mountain",
+    "parent": "thirty-years-war",
+    "participants": [{ "key": "ferdinand-ii", "role": "victor" }],
+    "summary": "Catholic armies crush the Bohemian revolt."
+  },
+  {
+    "key": "battle-of-breitenfeld",
+    "type": "battle",
+    "title": "Battle of Breitenfeld (1631)",
+    "importance": 3,
+    "time": "1631-09-17",
+    "location": "breitenfeld",
+    "parent": "thirty-years-war",
+    "participants": [{ "key": "gustavus-adolphus", "role": "victor" }],
+    "summary": "First great Protestant victory of the war."
+  },
+  {
+    "key": "battle-of-lutzen",
+    "type": "battle",
+    "title": "Battle of Lützen (1632)",
+    "importance": 3,
+    "time": "1632-11-16",
+    "location": "lutzen",
+    "parent": "thirty-years-war",
+    "participants": [{ "key": "gustavus-adolphus", "role": "killed" }],
+    "summary": "A Swedish victory that costs Gustavus Adolphus his life."
+  },
+  {
+    "key": "trial-of-galileo",
+    "type": "event",
+    "title": "Trial of Galileo",
+    "importance": 2,
+    "time": "1633-04-12..1633-06-22",
+    "location": "rome",
+    "participants": [{ "key": "galileo", "role": "accused" }],
+    "summary": "The Inquisition forces Galileo to recant."
+  },
+  {
+    "key": "battle-of-rocroi",
+    "type": "battle",
+    "title": "Battle of Rocroi",
+    "importance": 2,
+    "time": "1643-05-19",
+    "location": "france",
+    "participants": [
+      { "key": "kingdom-of-france", "role": "victor" },
+      { "key": "spain", "role": "defeated" }
+    ],
+    "summary": "French victory over the Spanish tercios."
+  },
+  {
+    "key": "english-civil-war",
+    "type": "war",
+    "title": "English Civil War",
+    "importance": 4,
+    "time": "1642..1651",
+    "location": "british-isles",
+    "participants": [
+      { "key": "charles-i-of-england", "role": "royalist leader" },
+      { "key": "oliver-cromwell", "role": "parliamentarian commander" }
+    ],
+    "summary": "King and Parliament fight for control of England."
+  },
+  {
+    "key": "execution-of-charles-i",
+    "type": "event",
+    "title": "Execution of Charles I",
+    "importance": 3,
+    "time": "julian:1649-01-30",
+    "location": "london",
+    "parent": "english-civil-war",
+    "participants": [
+      { "key": "charles-i-of-england", "role": "executed" },
+      { "key": "oliver-cromwell", "role": "signatory" }
+    ],
+    "summary": "The king is beheaded at Whitehall."
+  },
+  {
+    "key": "peace-of-the-pyrenees",
+    "type": "treaty",
+    "title": "Peace of the Pyrenees",
+    "importance": 3,
+    "time": "1659-11-07",
+    "location": "france",
+    "participants": [
+      { "key": "kingdom-of-france", "role": "signatory" },
+      { "key": "spain", "role": "signatory" }
+    ],
+    "summary": "Ends the war between France and Spain."
+  },
+  {
+    "key": "restoration",
+    "type": "event",
+    "title": "Restoration of the monarchy",
+    "importance": 3,
+    "time": "julian:1660-05-29",
+    "location": "london",
+    "participants": [{ "key": "charles-ii-of-england", "role": "king" }],
+    "summary": "Charles II returns to London."
+  },
+  {
+    "key": "great-plague-of-london",
+    "type": "event",
+    "title": "Great Plague of London",
+    "importance": 2,
+    "time": "julian:1665..julian:1666",
+    "location": "london",
+    "summary": "The last major plague epidemic in England."
+  },
+  {
+    "key": "great-fire-of-london",
+    "type": "event",
+    "title": "Great Fire of London",
+    "importance": 3,
+    "time": "julian:1666-09-02..julian:1666-09-06",
+    "location": "london",
+    "summary": "Fire destroys the medieval City of London."
+  },
+  {
+    "key": "battle-of-vienna",
+    "type": "battle",
+    "title": "Battle of Vienna",
+    "importance": 4,
+    "time": "1683-09-12",
+    "location": "vienna",
+    "participants": [
+      { "key": "john-iii-sobieski", "role": "commander" },
+      { "key": "kara-mustafa", "role": "defeated" },
+      { "key": "leopold-i", "role": "relieved" },
+      { "key": "ottoman-empire", "role": "defeated" }
+    ],
+    "summary": "A relief army breaks the Ottoman siege of Vienna."
+  },
+  {
+    "key": "glorious-revolution",
+    "type": "event",
+    "title": "Glorious Revolution",
+    "importance": 3,
+    "time": "julian:1688..julian:1689",
+    "location": "british-isles",
+    "summary": "James II is replaced by William III and Mary II."
+  }
+]

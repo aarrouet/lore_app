@@ -271,7 +271,13 @@ export function rangeToText(
   ctx: { defaultCalendarId: string },
 ): string {
   if (!start && !end) return "";
-  if (start && end && start.start === end.start && start.end === end.end && start.calendarId === end.calendarId) {
+  if (
+    start &&
+    end &&
+    start.start === end.start &&
+    start.end === end.end &&
+    start.calendarId === end.calendarId
+  ) {
     return spanToText(start, ctx);
   }
   return `${start ? spanToText(start, ctx) : ""}..${end ? spanToText(end, ctx) : ""}`;

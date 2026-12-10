@@ -142,7 +142,11 @@ export const FieldDefSchema = z.object({
 export type FieldDef = z.infer<typeof FieldDefSchema>;
 
 /** A field value: text, a number, or a link to another entry. */
-export const FieldValueSchema = z.union([z.string(), z.number(), z.object({ entry: z.string().min(1) }).strict()]);
+export const FieldValueSchema = z.union([
+  z.string(),
+  z.number(),
+  z.object({ entry: z.string().min(1) }).strict(),
+]);
 export type FieldValue = z.infer<typeof FieldValueSchema>;
 
 const f = (
@@ -153,7 +157,10 @@ const f = (
   timeVarying: boolean,
   sort: number,
   options?: string[],
-): FieldDef => (options ? { type, key, label, kind, timeVarying, sort, options } : { type, key, label, kind, timeVarying, sort });
+): FieldDef =>
+  options
+    ? { type, key, label, kind, timeVarying, sort, options }
+    : { type, key, label, kind, timeVarying, sort };
 
 export const DEFAULT_FIELDS: readonly FieldDef[] = [
   f("place", "population", "Population", "number", true, 10),
@@ -187,6 +194,7 @@ export function fieldsForType(
 ): FieldDef[] {
   const parent = new Map(types.map((t) => [t.id, t.parent]));
   const chain: string[] = [];
-  for (let t: string | undefined = type; t !== undefined && !chain.includes(t); t = parent.get(t)) chain.unshift(t);
+  for (let t: string | undefined = type; t !== undefined && !chain.includes(t); t = parent.get(t))
+    chain.unshift(t);
   return chain.flatMap((t) => fields.filter((d) => d.type === t).sort((a, b) => a.sort - b.sort));
 }

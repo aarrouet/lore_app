@@ -10,8 +10,16 @@ const app = buildApp({ worldsDir });
 const standard = compileCalendar(GREGORIAN_STANDARD);
 const t = (year: number) => fromCalendarDate({ year }, standard);
 
-async function call<T = any>(method: "GET" | "POST" | "PATCH" | "PUT" | "DELETE", url: string, payload?: unknown) {
-  const res = await app.inject({ method, url, ...(payload === undefined ? {} : { payload: payload as object }) });
+async function call<T = any>(
+  method: "GET" | "POST" | "PATCH" | "PUT" | "DELETE",
+  url: string,
+  payload?: unknown,
+) {
+  const res = await app.inject({
+    method,
+    url,
+    ...(payload === undefined ? {} : { payload: payload as object }),
+  });
   return { status: res.statusCode, body: (res.body ? res.json() : undefined) as T, headers: res.headers };
 }
 
@@ -65,9 +73,9 @@ describe("worlds", () => {
 
   it("refuses bad requests with a readable message", async () => {
     expect((await call("POST", "/api/worlds", { name: "" })).status).toBe(400);
-    expect((await call("POST", "/api/worlds", { name: "X", template: "earth", level: "atlantis" })).body.error).toMatch(
-      /Unknown level/,
-    );
+    expect(
+      (await call("POST", "/api/worlds", { name: "X", template: "earth", level: "atlantis" })).body.error,
+    ).toMatch(/Unknown level/);
     expect((await call("POST", "/api/worlds/import", { format: "zip" })).status).toBe(400);
     expect((await call("GET", "/api/worlds/nope")).status).toBe(404);
   });
@@ -85,9 +93,12 @@ describe("entries", () => {
   });
 
   it("shows the Roman Empire page with the ruler of the chosen year", async () => {
-    const view = async (year: number) => (await call("GET", url(`/entries/roman-empire/view?t=${t(year)}`))).body;
+    const view = async (year: number) =>
+      (await call("GET", url(`/entries/roman-empire/view?t=${t(year)}`))).body;
     const rulers = (v: any) =>
-      v.relations.filter((r: { label: string }) => r.label === "ruled by").map((r: { other: { id: string } }) => r.other.id);
+      v.relations
+        .filter((r: { label: string }) => r.label === "ruled by")
+        .map((r: { other: { id: string } }) => r.other.id);
     expect(rulers(await view(1))).toEqual(["augustus"]);
     expect(rulers(await view(200))).toEqual([]);
     expect(rulers(await view(320))).toEqual(["constantine-the-great"]);
@@ -96,7 +107,9 @@ describe("entries", () => {
     const capital = v320.fields.find((f: { key: string }) => f.key === "capital");
     expect(capital.current.text).toBe("Rome");
     expect(capital.history.map((h: { text: string }) => h.text)).toEqual(["Rome", "Constantinople"]);
-    expect((await view(331)).fields.find((f: { key: string }) => f.key === "capital").current.text).toBe("Constantinople");
+    expect((await view(331)).fields.find((f: { key: string }) => f.key === "capital").current.text).toBe(
+      "Constantinople",
+    );
     expect(v320.entry.time).toBe("16 January 27 BC – 4 September 476");
     expect(v320.links["julius-caesar"]).toEqual({ name: "Julius Caesar", exists: true });
     expect(v320.links["constantinople"].name).toBe("Byzantium");
@@ -105,8 +118,16 @@ describe("entries", () => {
 
   it("shows breadcrumbs, children, events and backlinks", async () => {
     const v = (await call("GET", url(`/entries/constantinople/view?t=${t(1500)}`))).body;
-    expect(v.breadcrumb.map((b: { id: string }) => b.id)).toEqual(["earth", "europe", "balkans", "constantinople"]);
-    expect(v.events.map((e: { id: string }) => e.id)).toEqual(["founding-of-constantinople", "fall-of-constantinople"]);
+    expect(v.breadcrumb.map((b: { id: string }) => b.id)).toEqual([
+      "earth",
+      "europe",
+      "balkans",
+      "constantinople",
+    ]);
+    expect(v.events.map((e: { id: string }) => e.id)).toEqual([
+      "founding-of-constantinople",
+      "fall-of-constantinople",
+    ]);
     expect(v.backlinks.map((b: { id: string }) => b.id).sort()).toEqual(["byzantine-empire", "roman-empire"]);
     expect(v.entry.aliases).toEqual([
       { name: "Byzantium", time: "until 10 May 330" },
@@ -119,7 +140,10 @@ describe("entries", () => {
 
   it("shows sub-events and the location of an event", async () => {
     const v = (await call("GET", url(`/entries/punic-wars/view?t=0`))).body;
-    expect(v.subEvents.map((e: { id: string }) => e.id)).toEqual(["second-punic-war", "destruction-of-carthage"]);
+    expect(v.subEvents.map((e: { id: string }) => e.id)).toEqual([
+      "second-punic-war",
+      "destruction-of-carthage",
+    ]);
     expect(v.location.id).toBe("europe");
     expect(v.relations.filter((r: { label: string }) => r.label === "had participant").length).toBe(2);
   });

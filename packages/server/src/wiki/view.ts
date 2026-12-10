@@ -41,7 +41,8 @@ export function entryView(w: WorldDb, id: string, t: number) {
   const fmt = makeFormatter(w);
   const types = new Map(w.types().map((ty) => [ty.id, ty]));
   const typeOf = (eid: string) =>
-    (w.db.prepare("SELECT type FROM entries WHERE id = ?").get(eid) as { type: string } | undefined)?.type ?? "note";
+    (w.db.prepare("SELECT type FROM entries WHERE id = ?").get(eid) as { type: string } | undefined)?.type ??
+    "note";
   const ref = (eid: string): Ref => ({ id: eid, name: w.nameAt(eid, t), type: typeOf(eid) });
   const isPlace = w.typeIsA(e.type, "place");
   const isEvent = w.typeIsA(e.type, "event");
@@ -49,7 +50,9 @@ export function entryView(w: WorldDb, id: string, t: number) {
   /** Linked entries are named as they were at `when` (the cursor, or the start of a past value). */
   const display = (v: FieldValue, when = t): { text: string; ref?: Ref } => {
     if (typeof v === "object") {
-      return w.exists(v.entry) ? { text: w.nameAt(v.entry, when), ref: { ...ref(v.entry), name: w.nameAt(v.entry, when) } } : { text: v.entry };
+      return w.exists(v.entry)
+        ? { text: w.nameAt(v.entry, when), ref: { ...ref(v.entry), name: w.nameAt(v.entry, when) } }
+        : { text: v.entry };
     }
     if (typeof v === "number") return { text: v.toLocaleString("en") };
     return { text: v };
@@ -88,7 +91,10 @@ export function entryView(w: WorldDb, id: string, t: number) {
       note: r.note,
       time: fmt.range(
         r.start_span || r.end_span
-          ? { start: r.start_span ? (JSON.parse(r.start_span) as DateSpan) : null, end: r.end_span ? (JSON.parse(r.end_span) as DateSpan) : null }
+          ? {
+              start: r.start_span ? (JSON.parse(r.start_span) as DateSpan) : null,
+              end: r.end_span ? (JSON.parse(r.end_span) as DateSpan) : null,
+            }
           : null,
       ),
     };
@@ -97,9 +103,13 @@ export function entryView(w: WorldDb, id: string, t: number) {
   const detail = isEvent ? w.eventDetail(id) : undefined;
   const linkIds = extractMentions(e.body);
   const titles = w.titles(linkIds);
-  const timeSpans: RangeSpans | null = e.timeStart || e.timeEnd ? { start: e.timeStart ?? null, end: e.timeEnd ?? null } : null;
+  const timeSpans: RangeSpans | null =
+    e.timeStart || e.timeEnd ? { start: e.timeStart ?? null, end: e.timeEnd ?? null } : null;
   const dated = (rows: { id: string; time_start_span: string | null }[]) =>
-    rows.map((r) => ({ ...ref(r.id), date: r.time_start_span ? fmt.span(JSON.parse(r.time_start_span) as DateSpan) : null }));
+    rows.map((r) => ({
+      ...ref(r.id),
+      date: r.time_start_span ? fmt.span(JSON.parse(r.time_start_span) as DateSpan) : null,
+    }));
 
   return {
     entry: {
@@ -127,7 +137,12 @@ export function entryView(w: WorldDb, id: string, t: number) {
     parentEvent: detail?.parentEvent ? ref(detail.parentEvent) : null,
     subEvents: isEvent ? dated(w.subEvents(id)) : [],
     backlinks: w.backlinks(id).map((b) => ref(b.id)),
-    links: Object.fromEntries(linkIds.map((lid) => [lid, titles.has(lid) ? { name: w.nameAt(lid, t), exists: true } : { name: lid, exists: false }])),
+    links: Object.fromEntries(
+      linkIds.map((lid) => [
+        lid,
+        titles.has(lid) ? { name: w.nameAt(lid, t), exists: true } : { name: lid, exists: false },
+      ]),
+    ),
   };
 }
 

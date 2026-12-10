@@ -1,0 +1,341 @@
+[
+  { "kind": "parent_of", "from": "charles-v", "to": "philip-ii-of-spain" },
+  { "kind": "parent_of", "from": "charles-v", "to": "don-john-of-austria", "role": "natural" },
+  { "kind": "parent_of", "from": "henry-viii", "to": "mary-i-of-england" },
+  { "kind": "parent_of", "from": "henry-viii", "to": "elizabeth-i" },
+  { "kind": "parent_of", "from": "mary-queen-of-scots", "to": "james-i" },
+  { "kind": "parent_of", "from": "james-i", "to": "charles-i-of-england" },
+  { "kind": "parent_of", "from": "charles-i-of-england", "to": "charles-ii-of-england" },
+  { "kind": "parent_of", "from": "henry-iv-of-france", "to": "louis-xiii" },
+  { "kind": "parent_of", "from": "louis-xiii", "to": "louis-xiv" },
+  { "kind": "parent_of", "from": "gustavus-adolphus", "to": "christina-of-sweden" },
+  {
+    "kind": "spouse_of",
+    "from": "henry-ii-of-france",
+    "to": "catherine-de-medici",
+    "time": "julian:1533-10-28..julian:1559-07-10"
+  },
+  {
+    "kind": "spouse_of",
+    "from": "philip-ii-of-spain",
+    "to": "mary-i-of-england",
+    "time": "julian:1554-07-25..julian:1558-11-17"
+  },
+  { "kind": "ruler_of", "from": "charles-v", "to": "spain", "time": "julian:1516-01-23..julian:1556-01-16" },
+  {
+    "kind": "ruler_of",
+    "from": "charles-v",
+    "to": "holy-roman-empire",
+    "time": "julian:1519-06-28..julian:1556-08-27"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "ferdinand-i",
+    "to": "holy-roman-empire",
+    "time": "julian:1556-08-27..julian:1564-07-25"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "ferdinand-i",
+    "to": "kingdom-of-bohemia",
+    "time": "julian:1526-10-24..julian:1564-07-25"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "ferdinand-i",
+    "to": "habsburg-monarchy",
+    "time": "julian:1526-10-24..julian:1564-07-25"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "philip-ii-of-spain",
+    "to": "spain",
+    "time": "julian:1556-01-16..1598-09-13"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "philip-ii-of-spain",
+    "to": "kingdom-of-portugal",
+    "time": "1581-03-25..1598-09-13"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "francis-i",
+    "to": "kingdom-of-france",
+    "time": "julian:1515-01-01..julian:1547-03-31"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "henry-ii-of-france",
+    "to": "kingdom-of-france",
+    "time": "julian:1547-03-31..julian:1559-07-10"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "henry-iv-of-france",
+    "to": "kingdom-of-france",
+    "time": "1589-08-02..1610-05-14"
+  },
+  { "kind": "ruler_of", "from": "louis-xiii", "to": "kingdom-of-france", "time": "1610-05-14..1643-05-14" },
+  {
+    "kind": "ruler_of",
+    "from": "henry-viii",
+    "to": "kingdom-of-england",
+    "time": "julian:1509-04-22..julian:1547-01-28"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "mary-i-of-england",
+    "to": "kingdom-of-england",
+    "time": "julian:1553-07-19..julian:1558-11-17"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "mary-queen-of-scots",
+    "to": "kingdom-of-scotland",
+    "time": "julian:1542-12-14..julian:1567-07-24"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "james-i",
+    "to": "kingdom-of-scotland",
+    "time": "julian:1567-07-24..julian:1625-03-27"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "james-i",
+    "to": "kingdom-of-england",
+    "time": "julian:1603-03-24..julian:1625-03-27"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "charles-i-of-england",
+    "to": "kingdom-of-england",
+    "time": "julian:1625-03-27..julian:1649-01-30"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "oliver-cromwell",
+    "to": "commonwealth-of-england",
+    "role": "Lord Protector",
+    "time": "julian:1653-12-16..julian:1658-09-03"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "charles-ii-of-england",
+    "to": "kingdom-of-england",
+    "time": "julian:1660-05-29..julian:1685-02-06"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "gustavus-adolphus",
+    "to": "kingdom-of-sweden",
+    "time": "1611-10-30..1632-11-16"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "christina-of-sweden",
+    "to": "kingdom-of-sweden",
+    "time": "1632-11-16..1654-06-16"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "ferdinand-ii",
+    "to": "kingdom-of-bohemia",
+    "time": "1617-06-29..1619-08-26",
+    "note": "Deposed by the Bohemian estates."
+  },
+  {
+    "kind": "ruler_of",
+    "from": "ferdinand-ii",
+    "to": "kingdom-of-bohemia",
+    "time": "1620-11-08..1637-02-15",
+    "note": "Restored after White Mountain."
+  },
+  { "kind": "ruler_of", "from": "ferdinand-ii", "to": "holy-roman-empire", "time": "1619-08-28..1637-02-15" },
+  { "kind": "ruler_of", "from": "leopold-i", "to": "holy-roman-empire", "time": "1658-07-18..1705-05-05" },
+  {
+    "kind": "ruler_of",
+    "from": "sigismund-ii-augustus",
+    "to": "polish-lithuanian-commonwealth",
+    "time": "julian:1569-07-01..julian:1572-07-07"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "john-iii-sobieski",
+    "to": "polish-lithuanian-commonwealth",
+    "time": "1674-05-21..1696-06-17"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "ivan-the-terrible",
+    "to": "tsardom-of-russia",
+    "time": "julian:1547-01-16..julian:1584-03-28"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "frederick-william",
+    "to": "brandenburg-prussia",
+    "time": "1640-12-01..1688-05-09"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "pius-v",
+    "to": "papal-states",
+    "time": "julian:1566-01-07..julian:1572-05-01"
+  },
+  {
+    "kind": "leader_of",
+    "from": "william-the-silent",
+    "to": "dutch-republic",
+    "role": "Stadtholder",
+    "time": "1581-07-26..1584-07-10"
+  },
+  {
+    "kind": "leader_of",
+    "from": "ignatius-of-loyola",
+    "to": "society-of-jesus",
+    "role": "Superior General",
+    "time": "julian:1541-04-19..julian:1556-07-31"
+  },
+  {
+    "kind": "serves",
+    "from": "richelieu",
+    "to": "louis-xiii",
+    "role": "Chief minister",
+    "time": "1624-08-12..1642-12-04"
+  },
+  {
+    "kind": "serves",
+    "from": "don-john-of-austria",
+    "to": "philip-ii-of-spain",
+    "role": "Commander",
+    "time": "1568..1578-10-01"
+  },
+  {
+    "kind": "serves",
+    "from": "kara-mustafa",
+    "to": "ottoman-empire",
+    "role": "Grand Vizier",
+    "time": "1676..1683-12-25"
+  },
+  { "kind": "mentor_of", "from": "descartes", "to": "christina-of-sweden", "time": "1649..1650-02-11" },
+  {
+    "kind": "rival_of",
+    "from": "francis-i",
+    "to": "charles-v",
+    "time": "julian:1519-06-28..julian:1547-03-31"
+  },
+  {
+    "kind": "enemy_of",
+    "from": "elizabeth-i",
+    "to": "mary-queen-of-scots",
+    "time": "julian:1568-05-16..julian:1587-02-08"
+  },
+  {
+    "kind": "enemy_of",
+    "from": "oliver-cromwell",
+    "to": "charles-i-of-england",
+    "time": "1642..julian:1649-01-30"
+  },
+  { "kind": "member_of", "from": "charles-v", "to": "house-of-habsburg" },
+  { "kind": "member_of", "from": "ferdinand-i", "to": "house-of-habsburg" },
+  { "kind": "member_of", "from": "philip-ii-of-spain", "to": "house-of-habsburg" },
+  { "kind": "member_of", "from": "ferdinand-ii", "to": "house-of-habsburg" },
+  { "kind": "member_of", "from": "leopold-i", "to": "house-of-habsburg" },
+  { "kind": "member_of", "from": "francis-i", "to": "house-of-valois" },
+  { "kind": "member_of", "from": "henry-ii-of-france", "to": "house-of-valois" },
+  { "kind": "member_of", "from": "henry-iv-of-france", "to": "house-of-bourbon" },
+  { "kind": "member_of", "from": "louis-xiii", "to": "house-of-bourbon" },
+  { "kind": "member_of", "from": "henry-viii", "to": "house-of-tudor" },
+  { "kind": "member_of", "from": "mary-i-of-england", "to": "house-of-tudor" },
+  { "kind": "member_of", "from": "mary-queen-of-scots", "to": "house-of-stuart" },
+  { "kind": "member_of", "from": "james-i", "to": "house-of-stuart" },
+  { "kind": "member_of", "from": "charles-i-of-england", "to": "house-of-stuart" },
+  { "kind": "member_of", "from": "charles-ii-of-england", "to": "house-of-stuart" },
+  { "kind": "member_of", "from": "gustavus-adolphus", "to": "house-of-vasa" },
+  { "kind": "member_of", "from": "christina-of-sweden", "to": "house-of-vasa" },
+  { "kind": "member_of", "from": "catherine-de-medici", "to": "house-of-medici" },
+  { "kind": "member_of", "from": "sigismund-ii-augustus", "to": "house-of-jagiellon" },
+  { "kind": "member_of", "from": "frederick-william", "to": "house-of-hohenzollern" },
+  { "kind": "member_of", "from": "william-the-silent", "to": "house-of-orange-nassau" },
+  {
+    "kind": "member_of",
+    "from": "christina-of-sweden",
+    "to": "protestantism",
+    "time": "1626-12-18..1654-11-02"
+  },
+  {
+    "kind": "member_of",
+    "from": "christina-of-sweden",
+    "to": "catholicism",
+    "time": "1654-11-02..1689-04-19",
+    "note": "Converted after abdicating."
+  },
+  {
+    "kind": "member_of",
+    "from": "henry-iv-of-france",
+    "to": "calvinism",
+    "time": "julian:1553-12-13..1593-07-25"
+  },
+  {
+    "kind": "member_of",
+    "from": "henry-iv-of-france",
+    "to": "catholicism",
+    "time": "1593-07-25..1610-05-14",
+    "note": "\"Paris is well worth a mass.\""
+  },
+  { "kind": "member_of", "from": "john-calvin", "to": "calvinism" },
+  { "kind": "member_of", "from": "ignatius-of-loyola", "to": "society-of-jesus" },
+  { "kind": "member_of", "from": "philip-ii-of-spain", "to": "catholicism" },
+  { "kind": "member_of", "from": "richelieu", "to": "catholicism" },
+  { "kind": "member_of", "from": "pius-v", "to": "catholicism" },
+  { "kind": "born_in", "from": "galileo", "to": "pisa" },
+  { "kind": "born_in", "from": "shakespeare", "to": "british-isles" },
+  { "kind": "born_in", "from": "rembrandt", "to": "low-countries" },
+  { "kind": "at_war_with", "from": "dutch-republic", "to": "spain", "time": "1581-07-26..1648-05-15" },
+  { "kind": "at_war_with", "from": "kingdom-of-france", "to": "spain", "time": "1635-05-19..1659-11-07" },
+  {
+    "kind": "at_war_with",
+    "from": "ottoman-empire",
+    "to": "habsburg-monarchy",
+    "time": "1683-07-14..1699-01-26"
+  },
+  {
+    "kind": "allied_with",
+    "from": "polish-lithuanian-commonwealth",
+    "to": "habsburg-monarchy",
+    "time": "1683-03-31..1699-01-26",
+    "note": "Holy League."
+  },
+  {
+    "kind": "allied_with",
+    "from": "kingdom-of-france",
+    "to": "kingdom-of-sweden",
+    "time": "1631-01-23..1648-10-24",
+    "note": "Treaty of Bärwalde."
+  },
+  {
+    "kind": "controls",
+    "from": "habsburg-monarchy",
+    "to": "kingdom-of-bohemia",
+    "time": "julian:1526-10-24.."
+  },
+  {
+    "kind": "controls",
+    "from": "ottoman-empire",
+    "to": "kingdom-of-hungary",
+    "time": "1541-08-29..1699-01-26",
+    "note": "Central Hungary."
+  },
+  { "kind": "controls", "from": "habsburg-monarchy", "to": "kingdom-of-hungary", "time": "1699-01-26.." },
+  {
+    "kind": "controls",
+    "from": "spain",
+    "to": "kingdom-of-portugal",
+    "time": "1581-03-25..1640-12-01",
+    "note": "Iberian Union."
+  },
+  { "kind": "controls", "from": "spain", "to": "kingdom-of-naples", "time": "1504.." },
+  { "kind": "controls", "from": "spain", "to": "duchy-of-milan", "time": "1535-11-01.." }
+]

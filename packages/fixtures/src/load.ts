@@ -213,7 +213,12 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     for (const [field, raw] of Object.entries(f.fields)) {
       const list = Array.isArray(raw) ? raw : [{ value: raw }];
       for (const item of list) {
-        fieldValues.push({ entry: f.key, field, value: item.value, ...range(item.time, `${file} field ${field}`) });
+        fieldValues.push({
+          entry: f.key,
+          field,
+          value: item.value,
+          ...range(item.time, `${file} field ${field}`),
+        });
       }
     }
     if (isEventType(f.type)) {
@@ -284,7 +289,8 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       if (typeof v.value !== "object") throw new Error(`Field ${v.entry}.${v.field} must link an entry`);
       missing(v.value.entry, `Field ${v.entry}.${v.field}`);
     }
-    if (def.kind === "number" && typeof v.value !== "number") throw new Error(`Field ${v.entry}.${v.field} must be a number`);
+    if (def.kind === "number" && typeof v.value !== "number")
+      throw new Error(`Field ${v.entry}.${v.field} must be a number`);
     if (def.kind === "choice" && !def.options?.includes(String(v.value))) {
       throw new Error(`Field ${v.entry}.${v.field}: "${String(v.value)}" is not one of its choices`);
     }

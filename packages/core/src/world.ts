@@ -15,7 +15,10 @@ import { type TimeRange, TimeRangeSchema, isValidAt, overlaps } from "./time.js"
 export const STATUSES = ["idea", "draft", "canon", "retconned"] as const;
 
 /** The typed dates behind a TimeRange, kept for display and re-encoding. */
-export const RangeSpansSchema = z.object({ start: DateSpanSchema.nullable(), end: DateSpanSchema.nullable() });
+export const RangeSpansSchema = z.object({
+  start: DateSpanSchema.nullable(),
+  end: DateSpanSchema.nullable(),
+});
 export type RangeSpans = z.infer<typeof RangeSpansSchema>;
 
 export const AliasSchema = z.object({
