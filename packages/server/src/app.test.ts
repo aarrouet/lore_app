@@ -1,32 +1,244 @@
-import { afterAll, describe, expect, it } from "vitest";
+import { existsSync, mkdtempSync, readdirSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { GREGORIAN_STANDARD, bodyFromMarkup, compileCalendar, fromCalendarDate } from "@lore/core";
 import { buildApp } from "./app.js";
 
-const app = buildApp();
+const worldsDir = mkdtempSync(join(tmpdir(), "lore-api-"));
+const app = buildApp({ worldsDir });
+const standard = compileCalendar(GREGORIAN_STANDARD);
+const t = (year: number) => fromCalendarDate({ year }, standard);
+
+async function call<T = any>(
+  method: "GET" | "POST" | "PATCH" | "PUT" | "DELETE",
+  url: string,
+  payload?: unknown,
+) {
+  const res = await app.inject({
+    method,
+    url,
+    ...(payload === undefined ? {} : { payload: payload as object }),
+  });
+  return { status: res.statusCode, body: (res.body ? res.json() : undefined) as T, headers: res.headers };
+}
+
+let earthId: string;
+beforeAll(async () => {
+  earthId = (await call("POST", "/api/worlds", { name: "Earth", template: "earth" })).body.id;
+});
 afterAll(() => app.close());
 
-describe("server", () => {
-  it("answers the health check", async () => {
-    const res = await app.inject({ method: "GET", url: "/api/health" });
-    expect(res.statusCode).toBe(200);
-    expect(res.json()).toMatchObject({ status: "ok" });
+describe("health", () => {
+  it("answers", async () => {
+    expect((await call("GET", "/api/health")).body).toMatchObject({ status: "ok" });
+  });
+});
+
+describe("worlds", () => {
+  it("creates a blank world with the default calendar, types and fields", async () => {
+    const created = await call("POST", "/api/worlds", { name: "  Aeloria  " });
+    expect(created.status).toBe(201);
+    expect(created.body.name).toBe("Aeloria");
+    const meta = await call("GET", `/api/worlds/${created.body.id}`);
+    expect(meta.body.calendars.map((c: { id: string }) => c.id)).toEqual(["standard"]);
+    expect(meta.body.types.length).toBeGreaterThan(30);
+    expect(meta.body.fields.some((f: { key: string }) => f.key === "capital")).toBe(true);
+    expect(meta.body.counts).toEqual({});
   });
 
-  it("previews the Earth world at a given year", async () => {
-    const res = await app.inject({ method: "GET", url: "/api/dev/earth?year=1453" });
-    expect(res.statusCode).toBe(200);
-    const body = res.json();
-    expect(body.alive.map((p: { id: string }) => p.id)).toContain("mehmed-ii");
-    expect(body.states.map((s: { id: string }) => s.id)).toContain("byzantine-empire");
-    expect(body.events.map((e: { id: string }) => e.id)).toContain("fall-of-constantinople");
+  it("lists, renames, duplicates and deletes worlds", async () => {
+    const { body: w } = await call("POST", "/api/worlds", { name: "Draft world" });
+    expect((await call("PATCH", `/api/worlds/${w.id}`, { name: "Renamed" })).body.name).toBe("Renamed");
+    const copy = await call("POST", `/api/worlds/${w.id}/duplicate`, {});
+    expect(copy.body.name).toBe("Renamed (copy)");
+    const names = (await call("GET", "/api/worlds")).body.map((x: { name: string }) => x.name);
+    expect(names).toEqual(expect.arrayContaining(["Renamed", "Renamed (copy)", "Earth"]));
+    expect((await call("DELETE", `/api/worlds/${w.id}`)).status).toBe(204);
+    expect((await call("GET", `/api/worlds/${w.id}`)).status).toBe(404);
+    expect(existsSync(join(worldsDir, ".trash"))).toBe(true);
+    expect(readdirSync(join(worldsDir, ".trash")).some((f) => f.startsWith(w.id))).toBe(true);
   });
 
-  it("uses names valid at the chosen year", async () => {
-    const res = await app.inject({ method: "GET", url: "/api/dev/earth?year=1750" });
-    expect(res.json().states.map((s: { name: string }) => s.name)).toContain("Kingdom of Great Britain");
+  it("exports a world and imports it back as a new one", async () => {
+    const exported = await call("GET", `/api/worlds/${earthId}/export`);
+    expect(exported.headers["content-disposition"]).toContain("Earth.lore.json");
+    expect(exported.body.format).toBe("lore-world");
+    const imported = await call("POST", "/api/worlds/import", { ...exported.body, name: "Earth again" });
+    expect(imported.status).toBe(201);
+    const a = (await call("GET", `/api/worlds/${earthId}`)).body.counts;
+    const b = (await call("GET", `/api/worlds/${imported.body.id}`)).body.counts;
+    expect(b).toEqual(a);
   });
 
-  it("rejects a year that is not a number", async () => {
-    const res = await app.inject({ method: "GET", url: "/api/dev/earth?year=soon" });
-    expect(res.statusCode).toBe(400);
+  it("refuses bad requests with a readable message", async () => {
+    expect((await call("POST", "/api/worlds", { name: "" })).status).toBe(400);
+    expect(
+      (await call("POST", "/api/worlds", { name: "X", template: "earth", level: "atlantis" })).body.error,
+    ).toMatch(/Unknown level/);
+    expect((await call("POST", "/api/worlds/import", { format: "zip" })).status).toBe(400);
+    expect((await call("GET", "/api/worlds/nope")).status).toBe(404);
+  });
+});
+
+describe("entries", () => {
+  const url = (path = "") => `/api/worlds/${earthId}${path}`;
+
+  it("lists entries by type, including sub-types", async () => {
+    const places = await call("GET", url("/entries?type=place&limit=500"));
+    expect(places.body.total).toBeGreaterThan(80);
+    const cities = await call("GET", url("/entries?type=city&limit=500"));
+    expect(cities.body.items.every((e: { type: string }) => e.type === "city")).toBe(true);
+    expect((await call("GET", url("/entries?tag=explorer"))).body.total).toBe(3);
+  });
+
+  it("shows the Roman Empire page with the ruler of the chosen year", async () => {
+    const view = async (year: number) =>
+      (await call("GET", url(`/entries/roman-empire/view?t=${t(year)}`))).body;
+    const rulers = (v: any) =>
+      v.relations
+        .filter((r: { label: string }) => r.label === "ruled by")
+        .map((r: { other: { id: string } }) => r.other.id);
+    expect(rulers(await view(1))).toEqual(["augustus"]);
+    expect(rulers(await view(200))).toEqual([]);
+    expect(rulers(await view(320))).toEqual(["constantine-the-great"]);
+
+    const v320 = await view(320);
+    const capital = v320.fields.find((f: { key: string }) => f.key === "capital");
+    expect(capital.current.text).toBe("Rome");
+    expect(capital.history.map((h: { text: string }) => h.text)).toEqual(["Rome", "Constantinople"]);
+    expect((await view(331)).fields.find((f: { key: string }) => f.key === "capital").current.text).toBe(
+      "Constantinople",
+    );
+    expect(v320.entry.time).toBe("16 January 27 BC – 4 September 476");
+    expect(v320.links["julius-caesar"]).toEqual({ name: "Julius Caesar", exists: true });
+    expect(v320.links["constantinople"].name).toBe("Byzantium");
+    expect((await view(331)).links["constantinople"].name).toBe("Constantinople");
+  });
+
+  it("shows breadcrumbs, children, events and backlinks", async () => {
+    const v = (await call("GET", url(`/entries/constantinople/view?t=${t(1500)}`))).body;
+    expect(v.breadcrumb.map((b: { id: string }) => b.id)).toEqual([
+      "earth",
+      "europe",
+      "balkans",
+      "constantinople",
+    ]);
+    expect(v.events.map((e: { id: string }) => e.id)).toEqual([
+      "founding-of-constantinople",
+      "fall-of-constantinople",
+    ]);
+    expect(v.backlinks.map((b: { id: string }) => b.id).sort()).toEqual(["byzantine-empire", "roman-empire"]);
+    expect(v.entry.aliases).toEqual([
+      { name: "Byzantium", time: "until 10 May 330" },
+      { name: "Istanbul", time: "from 1930" },
+    ]);
+    const europe = (await call("GET", url(`/entries/europe/view?t=${t(1500)}`))).body;
+    expect(europe.children.map((c: { id: string }) => c.id)).toContain("france");
+    expect(europe.children.map((c: { id: string }) => c.id)).not.toContain("roman-empire");
+  });
+
+  it("shows sub-events and the location of an event", async () => {
+    const v = (await call("GET", url(`/entries/punic-wars/view?t=0`))).body;
+    expect(v.subEvents.map((e: { id: string }) => e.id)).toEqual([
+      "second-punic-war",
+      "destruction-of-carthage",
+    ]);
+    expect(v.location.id).toBe("europe");
+    expect(v.relations.filter((r: { label: string }) => r.label === "had participant").length).toBe(2);
+  });
+
+  it("creates a page that links another, then edits it and keeps the history", async () => {
+    const body = bodyFromMarkup("Sculpted for [[louis-xiv]] in [[paris]].", () => undefined);
+    const created = await call("POST", url("/entries"), {
+      type: "artifact",
+      title: "Bust of the King",
+      time: "1665..",
+      body,
+      tags: ["art"],
+    });
+    expect(created.status).toBe(201);
+    const id = created.body.id;
+    const louis = (await call("GET", url(`/entries/louis-xiv/view?t=${t(1700)}`))).body;
+    expect(louis.backlinks.map((b: { id: string }) => b.id)).toContain(id);
+
+    const edited = await call("PATCH", url(`/entries/${id}`), { title: "Bust of Louis XIV", importance: 2 });
+    expect(edited.body).toMatchObject({ title: "Bust of Louis XIV", importance: 2, time: "1665.." });
+    const revs = (await call("GET", url(`/entries/${id}/revisions`))).body;
+    expect(revs).toHaveLength(2);
+    const first = revs.at(-1).id;
+    expect((await call("GET", url(`/entries/${id}/revisions/${first}`))).body.title).toBe("Bust of the King");
+    const restored = await call("POST", url(`/entries/${id}/revisions/${first}/restore`));
+    expect(restored.body.title).toBe("Bust of the King");
+    expect((await call("GET", url(`/search?q=bust`))).body[0].id).toBe(id);
+
+    expect((await call("DELETE", url(`/entries/${id}`))).status).toBe(204);
+    expect((await call("GET", url(`/entries/${id}/view`))).status).toBe(404);
+  });
+
+  it("gives every imported entry a first version to go back to", async () => {
+    const revs = (await call("GET", url("/entries/galileo/revisions"))).body;
+    expect(revs.length).toBeGreaterThanOrEqual(1);
+    const original = revs.at(-1).id;
+    await call("PATCH", url("/entries/galileo"), { summary: "Changed." });
+    await call("POST", url(`/entries/galileo/revisions/${original}/restore`));
+    expect((await call("GET", url("/entries/galileo"))).body.summary).toBe("Astronomer and physicist.");
+  });
+
+  it("adds a dated relation, shows it only in its years, then deletes it", async () => {
+    await call("POST", url("/entries"), {
+      id: "hadrian",
+      type: "character",
+      title: "Hadrian",
+      time: "76-01-24..138-07-10",
+    });
+    const created = await call("POST", url("/relations"), {
+      kind: "ruler_of",
+      from: "hadrian",
+      to: "roman-empire",
+      time: "117-08-08..138-07-10",
+      role: "Emperor",
+    });
+    expect(created.status).toBe(201);
+    const rulersAt = async (year: number) =>
+      (await call("GET", url(`/entries/roman-empire/view?t=${t(year)}`))).body.relations
+        .filter((r: { kind: string }) => r.kind === "ruler_of")
+        .map((r: { other: { id: string }; role: string }) => [r.other.id, r.role]);
+    expect(await rulersAt(120)).toEqual([["hadrian", "Emperor"]]);
+    expect(await rulersAt(200)).toEqual([]);
+    expect((await call("DELETE", url(`/relations/${created.body.id}`))).status).toBe(204);
+    expect(await rulersAt(120)).toEqual([]);
+    expect((await call("DELETE", url(`/relations/${created.body.id}`))).status).toBe(404);
+    const bad = await call("POST", url("/relations"), { kind: "ruler_of", from: "hadrian", to: "nowhere" });
+    expect(bad.status).toBe(400);
+    expect(bad.body.error).toMatch(/nowhere/);
+  });
+
+  it("rejects invalid entries with readable errors", async () => {
+    const bad = await call("POST", url("/entries"), { type: "city", title: "Atlantis", time: "1900-02-29" });
+    expect(bad.status).toBe(400);
+    expect(bad.body.error).toMatch(/Date: Day 29/);
+    expect((await call("POST", url("/entries"), { type: "city" })).body.error).toMatch(/^title/);
+    expect((await call("PATCH", url("/entries/paris"), { colour: "red" })).status).toBe(400);
+  });
+});
+
+describe("calendars", () => {
+  it("edits the Julian calendar keeping labels", async () => {
+    const meta = (await call("GET", `/api/worlds/${earthId}`)).body;
+    const julian = meta.calendars.find((c: { id: string }) => c.id === "julian");
+    const res = await call("PUT", `/api/worlds/${earthId}/calendars/julian`, {
+      definition: { ...julian, name: "Julian (Old Style)" },
+      mode: "keep-labels",
+    });
+    expect(res.status).toBe(200);
+    expect(res.body.calendars.find((c: { id: string }) => c.id === "julian").name).toBe("Julian (Old Style)");
+    const state = (await call("GET", `/api/worlds/${earthId}/entries/fall-of-constantinople`)).body;
+    expect(state.time).toBe("julian:1453-04-06..julian:1453-05-29");
+  });
+
+  it("refuses a calendar whose id does not match", async () => {
+    const res = await call("PUT", `/api/worlds/${earthId}/calendars/julian`, { definition: { id: "other" } });
+    expect(res.status).toBe(400);
   });
 });

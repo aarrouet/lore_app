@@ -6,7 +6,6 @@
     "importance": 5,
     "summary": "The test world: our own planet, from 401 BC to 1900."
   },
-
   {
     "key": "europe",
     "type": "continent",
@@ -39,7 +38,6 @@
     "parents": [{ "key": "earth" }],
     "summary": "North, Central and South America."
   },
-
   {
     "key": "italy",
     "type": "region",
@@ -234,7 +232,6 @@
     "parents": [{ "key": "americas" }],
     "summary": "Mountain spine of western South America."
   },
-
   {
     "key": "rome",
     "type": "city",
@@ -243,7 +240,14 @@
     "time": "c.753 BC..",
     "parents": [{ "key": "italy" }],
     "tags": ["capital"],
-    "summary": "City on the Tiber; capital of the Roman Republic and Empire, seat of the popes."
+    "summary": "City on the Tiber; capital of the Roman Republic and Empire, seat of the popes.",
+    "fields": {
+      "population": [
+        { "value": 1000000, "time": "c.1..c.300" },
+        { "value": 30000, "time": "c.600..c.1400" },
+        { "value": 55000, "time": "c.1500..c.1600" }
+      ]
+    }
   },
   {
     "key": "venice",
@@ -286,7 +290,13 @@
     "parents": [{ "key": "france" }],
     "aliases": [{ "name": "Lutetia", "time": "..c.360" }],
     "tags": ["capital"],
-    "summary": "City on the Seine; capital of the Kingdom of France."
+    "summary": "City on the Seine; capital of the Kingdom of France.",
+    "fields": {
+      "population": [
+        { "value": 200000, "time": "c.1300..c.1500" },
+        { "value": 550000, "time": "c.1780..1800" }
+      ]
+    }
   },
   {
     "key": "orleans",
@@ -501,7 +511,6 @@
     "parents": [{ "key": "north-america" }],
     "summary": "City where American independence was declared."
   },
-
   {
     "key": "achaemenid-empire",
     "type": "state",
@@ -536,7 +545,8 @@
     "importance": 5,
     "time": "509 BC..julian:27-01-15 BC",
     "parents": [{ "key": "europe" }],
-    "summary": "Rome governed by the Senate and elected magistrates."
+    "summary": "Rome governed by the Senate and elected magistrates.",
+    "fields": { "capital": { "entry": "rome" }, "government": "Republic" }
   },
   {
     "key": "roman-empire",
@@ -545,7 +555,15 @@
     "importance": 5,
     "time": "julian:27-01-16 BC..julian:476-09-04",
     "parents": [{ "key": "europe" }],
-    "summary": "Rome ruled by emperors, from Augustus to the fall of the West."
+    "summary": "Rome ruled by emperors, from Augustus to the fall of the West.",
+    "fields": {
+      "capital": [
+        { "value": { "entry": "rome" }, "time": "julian:27-01-16 BC..330" },
+        { "value": { "entry": "constantinople" }, "time": "julian:330-05-11..395" }
+      ],
+      "government": "Empire"
+    },
+    "body": "The Roman Empire began when the Senate named [[augustus]] emperor in 27 BC, ending the [[roman-republic]] that [[julius-caesar]] had shaken.\n\n[[constantine-the-great]] moved the capital to [[constantinople]] in 330. After 395 the eastern half lived on as the [[byzantine-empire]], while the West fell in 476."
   },
   {
     "key": "ptolemaic-kingdom",
@@ -554,7 +572,8 @@
     "importance": 4,
     "time": "305 BC..30 BC",
     "parents": [{ "key": "africa" }],
-    "summary": "Greek dynasty ruling Egypt, ending with Cleopatra."
+    "summary": "Greek dynasty ruling Egypt, ending with Cleopatra.",
+    "fields": { "capital": { "entry": "alexandria" }, "government": "Monarchy" }
   },
   {
     "key": "maurya-empire",
@@ -572,7 +591,8 @@
     "importance": 4,
     "time": "221 BC..206 BC",
     "parents": [{ "key": "asia" }],
-    "summary": "First imperial dynasty of China."
+    "summary": "First imperial dynasty of China.",
+    "fields": { "capital": { "entry": "xianyang" }, "government": "Empire" }
   },
   {
     "key": "han-dynasty",
@@ -591,7 +611,13 @@
     "time": "395..julian:1453-05-29",
     "parents": [{ "key": "europe" }],
     "aliases": [{ "name": "Eastern Roman Empire", "time": "395..610" }],
-    "summary": "The eastern Roman Empire, ruled from Constantinople."
+    "summary": "The eastern Roman Empire, ruled from Constantinople.",
+    "fields": {
+      "capital": { "entry": "constantinople" },
+      "government": "Empire",
+      "religion": { "entry": "christianity" }
+    },
+    "body": "The eastern half of the [[roman-empire]], ruled from [[constantinople]] until [[mehmed-ii]] took the city in 1453."
   },
   {
     "key": "abbasid-caliphate",
@@ -600,7 +626,12 @@
     "importance": 4,
     "time": "750..julian:1258-02-10",
     "parents": [{ "key": "asia" }],
-    "summary": "Caliphate ruled from Baghdad."
+    "summary": "Caliphate ruled from Baghdad.",
+    "fields": {
+      "capital": [{ "value": { "entry": "baghdad" }, "time": "762..julian:1258-02-10" }],
+      "government": "Theocracy",
+      "religion": { "entry": "islam" }
+    }
   },
   {
     "key": "carolingian-empire",
@@ -627,7 +658,12 @@
     "importance": 5,
     "time": "987..1792-09-21",
     "parents": [{ "key": "europe" }],
-    "summary": "French monarchy from Hugh Capet to the Revolution."
+    "summary": "French monarchy from Hugh Capet to the Revolution.",
+    "fields": {
+      "capital": { "entry": "paris" },
+      "government": "Monarchy",
+      "religion": { "entry": "christianity" }
+    }
   },
   {
     "key": "kingdom-of-england",
@@ -636,7 +672,8 @@
     "importance": 4,
     "time": "927..1707-04-30",
     "parents": [{ "key": "europe" }],
-    "summary": "English kingdom until the union with Scotland."
+    "summary": "English kingdom until the union with Scotland.",
+    "fields": { "capital": { "entry": "london" }, "government": "Monarchy" }
   },
   {
     "key": "united-kingdom",
@@ -646,7 +683,8 @@
     "time": "1707-05-01..",
     "parents": [{ "key": "europe" }],
     "aliases": [{ "name": "Kingdom of Great Britain", "time": "1707-05-01..1800" }],
-    "summary": "Great Britain from 1707, the United Kingdom from 1801."
+    "summary": "Great Britain from 1707, the United Kingdom from 1801.",
+    "fields": { "capital": { "entry": "london" }, "government": "Monarchy" }
   },
   {
     "key": "spain",
@@ -664,7 +702,14 @@
     "importance": 5,
     "time": "1206..1368",
     "parents": [{ "key": "asia" }],
-    "summary": "Largest contiguous land empire in history."
+    "summary": "Largest contiguous land empire in history.",
+    "fields": {
+      "capital": [
+        { "value": { "entry": "karakorum" }, "time": "1235..1260" },
+        { "value": { "entry": "beijing" }, "time": "1271..1368" }
+      ],
+      "government": "Empire"
+    }
   },
   {
     "key": "ottoman-empire",
@@ -673,7 +718,12 @@
     "importance": 5,
     "time": "c.1299..1922",
     "parents": [{ "key": "asia" }],
-    "summary": "Turkish empire that took Constantinople in 1453."
+    "summary": "Turkish empire that took Constantinople in 1453.",
+    "fields": {
+      "capital": [{ "value": { "entry": "constantinople" }, "time": "julian:1453-05-30.." }],
+      "government": "Empire",
+      "religion": { "entry": "islam" }
+    }
   },
   {
     "key": "ming-dynasty",
@@ -682,7 +732,11 @@
     "importance": 4,
     "time": "1368..1644",
     "parents": [{ "key": "asia" }],
-    "summary": "Chinese dynasty after the Mongols."
+    "summary": "Chinese dynasty after the Mongols.",
+    "fields": {
+      "capital": [{ "value": { "entry": "beijing" }, "time": "1421..1644" }],
+      "government": "Empire"
+    }
   },
   {
     "key": "qing-dynasty",
@@ -691,7 +745,8 @@
     "importance": 4,
     "time": "1644..1912",
     "parents": [{ "key": "asia" }],
-    "summary": "Last imperial dynasty of China."
+    "summary": "Last imperial dynasty of China.",
+    "fields": { "capital": { "entry": "beijing" }, "government": "Empire" }
   },
   {
     "key": "mughal-empire",
@@ -700,7 +755,8 @@
     "importance": 4,
     "time": "1526..1857",
     "parents": [{ "key": "asia" }],
-    "summary": "Empire ruling most of India from Delhi and Agra."
+    "summary": "Empire ruling most of India from Delhi and Agra.",
+    "fields": { "capital": { "entry": "delhi" }, "government": "Empire" }
   },
   {
     "key": "aztec-empire",
@@ -709,7 +765,8 @@
     "importance": 4,
     "time": "1428..julian:1521-08-13",
     "parents": [{ "key": "americas" }],
-    "summary": "Triple Alliance centred on Tenochtitlan."
+    "summary": "Triple Alliance centred on Tenochtitlan.",
+    "fields": { "capital": { "entry": "mexico-city" }, "government": "Empire" }
   },
   {
     "key": "inca-empire",
@@ -718,7 +775,8 @@
     "importance": 4,
     "time": "1438..1533",
     "parents": [{ "key": "americas" }],
-    "summary": "Andean empire ruled from Cusco."
+    "summary": "Andean empire ruled from Cusco.",
+    "fields": { "capital": { "entry": "cusco" }, "government": "Empire" }
   },
   {
     "key": "tsardom-of-russia",
@@ -727,7 +785,8 @@
     "importance": 4,
     "time": "1547..1721",
     "parents": [{ "key": "europe" }],
-    "summary": "Russia under the tsars, before the Empire."
+    "summary": "Russia under the tsars, before the Empire.",
+    "fields": { "capital": { "entry": "moscow" }, "government": "Monarchy" }
   },
   {
     "key": "russian-empire",
@@ -736,7 +795,15 @@
     "importance": 5,
     "time": "1721..1917",
     "parents": [{ "key": "europe" }],
-    "summary": "Russia from Peter the Great's proclamation to the Revolution."
+    "summary": "Russia from Peter the Great's proclamation to the Revolution.",
+    "fields": {
+      "capital": [
+        { "value": { "entry": "saint-petersburg" }, "time": "1721..1727" },
+        { "value": { "entry": "moscow" }, "time": "1728..1731" },
+        { "value": { "entry": "saint-petersburg" }, "time": "1732..1917" }
+      ],
+      "government": "Empire"
+    }
   },
   {
     "key": "french-empire",
@@ -754,6 +821,10 @@
     "importance": 5,
     "time": "1776-07-04..",
     "parents": [{ "key": "americas" }],
-    "summary": "Republic founded by the Declaration of Independence."
+    "summary": "Republic founded by the Declaration of Independence.",
+    "fields": {
+      "capital": [{ "value": { "entry": "philadelphia" }, "time": "1790..1800" }],
+      "government": "Republic"
+    }
   }
 ]

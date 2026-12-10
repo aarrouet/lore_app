@@ -102,7 +102,8 @@ describe("place tree", () => {
   });
 
   it("lists the children of a place", () => {
-    expect(world.childrenAt("china", at(1500)).sort()).toEqual(["beijing", "xianyang"]);
+    expect(world.childrenAt("china", at(1500)).sort()).toEqual(["beijing"]);
+    expect(world.childrenAt("china", at(-210)).sort()).toEqual(["beijing", "xianyang"]);
   });
 
   it("knows who controls a region at a given year", () => {

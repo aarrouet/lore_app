@@ -5,3 +5,4 @@ export * from "./filter.js";
 export * from "./math.js";
 export * from "./time.js";
 export * from "./world.js";
+export * from "./body.js";

@@ -15,7 +15,8 @@ Design: see the "Lore app design spec" and "Lore app implementation plan" docs.
 pnpm install          # install everything
 pnpm dev              # server on :3001 + web app on http://localhost:5173
 pnpm test             # unit and feature tests (Vitest)
-pnpm test:e2e         # browser tests (Playwright); run `pnpm exec playwright install chromium` once first
+pnpm test:e2e         # browser tests (Playwright) on ports 3101/5273 with a throwaway worlds folder;
+                      # run `pnpm exec playwright install chromium` once first
 pnpm lint             # ESLint
 pnpm format           # Prettier
 pnpm typecheck        # TypeScript in every package
@@ -27,9 +28,15 @@ pnpm typecheck        # TypeScript in every package
 | ------------------- | --------------------------------------------------------------------------------------------------------------- |
 | `packages/core`     | Calendar engine, date spans, time rule, filter language, world model and reference queries. No UI, no database. |
 | `packages/fixtures` | The Earth test world as JSON, its loader and consistency checks.                                                |
-| `packages/server`   | Fastify API.                                                                                                    |
+| `packages/server`   | Fastify API. One SQLite file per world in `worlds/`, plus `worlds/app.db` listing them.                         |
 | `packages/web`      | React app.                                                                                                      |
 | `e2e`               | Playwright feature tests.                                                                                       |
+
+## Using the app
+
+`pnpm dev` opens the world picker. The first start creates an "Earth (test world)" with levels 1 and 2 so there is something to explore (set `LORE_SEED_EARTH=0` to skip it). Worlds live in `worlds/` (change it with `LORE_WORLDS_DIR`); deleted worlds move to `worlds/.trash/`.
+
+Inside a world, the date box in the top bar sets the moment every page is shown at: names, capitals, rulers, borders and who is alive all follow it. In the editor, type `@` to link another entry, or to create a draft entry for a name that does not exist yet.
 
 ## Dates
 
@@ -52,7 +59,7 @@ Calendars can define their own weekdays, months (in days or weeks), year 0 and l
 | Level        | Scope      | Range               | Status |
 | ------------ | ---------- | ------------------- | ------ |
 | 1-world      | Earth      | -400 to 1900        | done   |
-| 2-europe     | Europe     | 1500 to 1700        | to do  |
+| 2-europe     | Europe     | 1500 to 1700        | done   |
 | 3-france     | France     | 1550 to 1600        | to do  |
 | 4-paris      | Paris      | 1574 to 1575        | to do  |
 | 5-notre-dame | Notre-Dame | 1 to 2 January 1574 | to do  |

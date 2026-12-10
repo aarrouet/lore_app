@@ -1,0 +1,1083 @@
+/**
+ * Access to one world's SQLite database. All SQL for a world lives here, so
+ * moving to PostgreSQL later means rewriting this file, not the routes.
+ */
+import Database from "better-sqlite3";
+import { ulid } from "ulid";
+import {
+  type Calendar,
+  CalendarSchema,
+  type CompiledCalendar,
+  type DateSpan,
+  type DateTextContext,
+  type Entry,
+  type EntryType,
+  type FieldDef,
+  type FieldValue,
+  type RangeSpans,
+  type RelationKind,
+  type TimeRange,
+  type WorldData,
+  WorldDataSchema,
+  compileCalendar,
+  extractMentions,
+  extractText,
+  fieldsForType,
+  parseRange,
+  rangeToText,
+  reencodeSpan,
+} from "@lore/core";
+import { InputError, NotFoundError } from "../errors.js";
+import { type EntryCreate, type EntryPatch, type EntryState, type RelationInput } from "./input.js";
+import { SPANNED_TABLES, WORLD_MIGRATIONS, migrate } from "./schema.js";
+
+/** SQL condition "row is valid at @t" for a table alias. */
+export const validAt = (alias: string) =>
+  `(${alias}.valid_start IS NULL OR ${alias}.valid_start <= @t) AND (${alias}.valid_end IS NULL OR ${alias}.valid_end > @t)`;
+
+interface EntryRow {
+  id: string;
+  type: string;
+  title: string;
+  summary: string;
+  body: string | null;
+  body_text: string;
+  importance: number;
+  status: string;
+  time_start: number | null;
+  time_end: number | null;
+  time_start_span: string | null;
+  time_end_span: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
+interface SpannedRow {
+  valid_start: number | null;
+  valid_end: number | null;
+  start_span: string | null;
+  end_span: string | null;
+}
+
+export interface EntrySummary {
+  id: string;
+  type: string;
+  title: string;
+  summary: string;
+  importance: number;
+  status: string;
+}
+
+export interface SearchHit extends EntrySummary {
+  snippet: string;
+}
+
+export interface RevisionInfo {
+  id: number;
+  at: string;
+}
+
+const now = () => new Date().toISOString();
+const json = (v: unknown) => (v === undefined || v === null ? null : JSON.stringify(v));
+const parseSpan = (s: string | null): DateSpan | null => (s ? (JSON.parse(s) as DateSpan) : null);
+
+function spanColumns(valid?: TimeRange, spans?: RangeSpans) {
+  return {
+    valid_start: valid?.start ?? null,
+    valid_end: valid?.end ?? null,
+    start_span: json(spans?.start),
+    end_span: json(spans?.end),
+  };
+}
+
+function rowRange(row: SpannedRow): { valid?: TimeRange; spans?: RangeSpans } {
+  if (row.valid_start === null && row.valid_end === null && !row.start_span && !row.end_span) return {};
+  return {
+    valid: { start: row.valid_start, end: row.valid_end },
+    spans: { start: parseSpan(row.start_span), end: parseSpan(row.end_span) },
+  };
+}
+
+export class WorldDb {
+  readonly db: Database.Database;
+  private calendarCache: {
+    defs: Calendar[];
+    compiled: Map<string, CompiledCalendar>;
+    ctx: DateTextContext;
+  } | null = null;
+  private typeCache: EntryType[] | null = null;
+
+  private constructor(db: Database.Database) {
+    this.db = db;
+  }
+
+  static open(file: string): WorldDb {
+    const db = new Database(file);
+    db.pragma("journal_mode = WAL");
+    db.pragma("foreign_keys = ON");
+    migrate(db, WORLD_MIGRATIONS);
+    return new WorldDb(db);
+  }
+
+  close(): void {
+    this.db.close();
+  }
+
+  /* ------------------------------ meta ------------------------------ */
+
+  getMeta(key: string): string | undefined {
+    return (this.db.prepare("SELECT value FROM meta WHERE key = ?").get(key) as { value: string } | undefined)
+      ?.value;
+  }
+
+  setMeta(key: string, value: string): void {
+    this.db
+      .prepare(
+        "INSERT INTO meta (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+      )
+      .run(key, value);
+  }
+
+  get name(): string {
+    return this.getMeta("name") ?? "Untitled world";
+  }
+
+  /* ---------------------------- importing --------------------------- */
+
+  /** Fill an empty database from WorldData (a template, a fixture world or an export). */
+  importData(input: WorldData): void {
+    const data = WorldDataSchema.parse(input);
+    const standard = data.calendars.filter((c) => c.isStandard);
+    if (standard.length !== 1)
+      throw new InputError(`A world needs exactly one standard calendar, found ${standard.length}`);
+    const count = (this.db.prepare("SELECT count(*) AS n FROM entries").get() as { n: number }).n;
+    if (count > 0) throw new InputError("This world already has entries");
+
+    const tx = this.db.transaction(() => {
+      this.setMeta("name", data.name);
+      const insCal = this.db.prepare("INSERT INTO calendars (id, definition, sort) VALUES (?, ?, ?)");
+      data.calendars.forEach((c, i) => insCal.run(c.id, JSON.stringify(c), i));
+
+      const insType = this.db.prepare(
+        "INSERT INTO entry_types (id, name, family, parent) VALUES (?, ?, ?, ?)",
+      );
+      // Parents first so the foreign key holds.
+      const pending = [...data.types];
+      const done = new Set<string>();
+      while (pending.length) {
+        const idx = pending.findIndex((t) => !t.parent || done.has(t.parent));
+        if (idx === -1) throw new InputError("Entry types have a missing or circular parent");
+        const [t] = pending.splice(idx, 1) as [EntryType];
+        insType.run(t.id, t.name, t.family, t.parent ?? null);
+        done.add(t.id);
+      }
+      const insField = this.db.prepare(
+        "INSERT INTO field_defs (type, key, label, kind, time_varying, options, sort) VALUES (?, ?, ?, ?, ?, ?, ?)",
+      );
+      for (const f of data.fields)
+        insField.run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, json(f.options), f.sort);
+      const insKind = this.db.prepare(
+        "INSERT INTO relation_kinds (id, forward, reverse, category, symmetric) VALUES (?, ?, ?, ?, ?)",
+      );
+      for (const k of data.relationKinds)
+        insKind.run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0);
+
+      const insEntry = this.db.prepare(`INSERT INTO entries
+        (id, type, title, summary, body, body_text, importance, status, time_start, time_end, time_start_span, time_end_span, created_at, updated_at)
+        VALUES (@id, @type, @title, @summary, @body, @body_text, @importance, @status, @time_start, @time_end, @time_start_span, @time_end_span, @at, @at)`);
+      const at = now();
+      for (const e of data.entries) {
+        insEntry.run({
+          id: e.id,
+          type: e.type,
+          title: e.title,
+          summary: e.summary,
+          body: json(e.body),
+          body_text: extractText(e.body),
+          importance: e.importance,
+          status: e.status,
+          time_start: e.time?.start ?? null,
+          time_end: e.time?.end ?? null,
+          time_start_span: json(e.timeStart),
+          time_end_span: json(e.timeEnd),
+          at,
+        });
+        this.insertAliases(e.id, e.aliases);
+        this.insertTags(e.id, e.tags);
+      }
+      const insValue = this.db
+        .prepare(`INSERT INTO field_values (entry_id, field, value, valid_start, valid_end, start_span, end_span)
+        VALUES (@entry, @field, @value, @valid_start, @valid_end, @start_span, @end_span)`);
+      for (const v of data.fieldValues) {
+        insValue.run({
+          entry: v.entry,
+          field: v.field,
+          value: JSON.stringify(v.value),
+          ...spanColumns(v.valid, v.spans),
+        });
+      }
+      const insRel = this.db
+        .prepare(`INSERT INTO relations (id, kind, from_id, to_id, role, note, valid_start, valid_end, start_span, end_span)
+        VALUES (@id, @kind, @from, @to, @role, @note, @valid_start, @valid_end, @start_span, @end_span)`);
+      for (const r of data.relations) {
+        insRel.run({
+          id: r.id,
+          kind: r.kind,
+          from: r.from,
+          to: r.to,
+          role: r.role ?? null,
+          note: r.note ?? null,
+          ...spanColumns(r.valid, r.spans),
+        });
+      }
+      const insPlace = this.db
+        .prepare(`INSERT INTO placements (entry_id, parent_id, valid_start, valid_end, start_span, end_span)
+        VALUES (@entry, @parent, @valid_start, @valid_end, @start_span, @end_span)`);
+      for (const p of data.placements)
+        insPlace.run({ entry: p.entry, parent: p.parent, ...spanColumns(p.valid, p.spans) });
+      const insEvent = this.db.prepare(
+        "INSERT INTO event_details (entry_id, location_id, parent_event_id) VALUES (?, ?, ?)",
+      );
+      for (const d of data.events) insEvent.run(d.entry, d.location ?? null, d.parent ?? null);
+      for (const e of data.entries) {
+        this.writeMentions(e.id, e.body);
+        this.refreshSearch(e.id);
+      }
+    });
+    tx();
+    this.calendarCache = null;
+    this.typeCache = null;
+    // Every imported entry starts with one version, so later edits can be undone back to it.
+    const insRev = this.db.prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)");
+    this.db.transaction(() => {
+      const at = now();
+      for (const e of data.entries) insRev.run(e.id, at, JSON.stringify(this.entryState(e.id)));
+    })();
+  }
+
+  /** Everything in the world, in the same shape importData accepts. */
+  exportData(): WorldData {
+    const entries: Entry[] = (this.db.prepare("SELECT * FROM entries ORDER BY id").all() as EntryRow[]).map(
+      (row) => this.rowToEntry(row),
+    );
+    const spanned = <T extends SpannedRow>(sql: string) => this.db.prepare(sql).all() as T[];
+    return WorldDataSchema.parse({
+      name: this.name,
+      calendars: this.calendars(),
+      types: this.types(),
+      relationKinds: this.relationKinds(),
+      fields: this.fieldDefs(),
+      fieldValues: spanned<SpannedRow & { entry_id: string; field: string; value: string }>(
+        "SELECT * FROM field_values ORDER BY id",
+      ).map((r) => ({
+        entry: r.entry_id,
+        field: r.field,
+        value: JSON.parse(r.value) as FieldValue,
+        ...rowRange(r),
+      })),
+      entries,
+      relations: spanned<
+        SpannedRow & {
+          id: string;
+          kind: string;
+          from_id: string;
+          to_id: string;
+          role: string | null;
+          note: string | null;
+        }
+      >("SELECT * FROM relations ORDER BY rowid").map((r) => ({
+        id: r.id,
+        kind: r.kind,
+        from: r.from_id,
+        to: r.to_id,
+        ...(r.role ? { role: r.role } : {}),
+        ...(r.note ? { note: r.note } : {}),
+        ...rowRange(r),
+      })),
+      placements: spanned<SpannedRow & { entry_id: string; parent_id: string }>(
+        "SELECT * FROM placements ORDER BY id",
+      ).map((r) => ({ entry: r.entry_id, parent: r.parent_id, ...rowRange(r) })),
+      events: (
+        this.db.prepare("SELECT * FROM event_details ORDER BY entry_id").all() as {
+          entry_id: string;
+          location_id: string | null;
+          parent_event_id: string | null;
+        }[]
+      ).map((d) => ({
+        entry: d.entry_id,
+        ...(d.location_id ? { location: d.location_id } : {}),
+        ...(d.parent_event_id ? { parent: d.parent_event_id } : {}),
+      })),
+    });
+  }
+
+  /* ---------------------------- calendars --------------------------- */
+
+  private loadCalendars() {
+    if (!this.calendarCache) {
+      const defs = (
+        this.db.prepare("SELECT definition FROM calendars ORDER BY sort, id").all() as {
+          definition: string;
+        }[]
+      ).map((r) => CalendarSchema.parse(JSON.parse(r.definition)));
+      const compiled = new Map(defs.map((d) => [d.id, compileCalendar(d)]));
+      const standard = defs.find((d) => d.isStandard);
+      if (!standard) throw new Error("World has no standard calendar");
+      this.calendarCache = { defs, compiled, ctx: { calendars: compiled, defaultCalendarId: standard.id } };
+    }
+    return this.calendarCache;
+  }
+
+  calendars(): Calendar[] {
+    return this.loadCalendars().defs;
+  }
+
+  dateContext(): DateTextContext {
+    return this.loadCalendars().ctx;
+  }
+
+  standardCalendar(): CompiledCalendar {
+    const { compiled, ctx } = this.loadCalendars();
+    return compiled.get(ctx.defaultCalendarId) as CompiledCalendar;
+  }
+
+  /**
+   * Add or replace a calendar. With "keep-labels", every date typed in this
+   * calendar is recomputed from its typed parts so it reads the same.
+   */
+  saveCalendar(input: unknown, mode: "keep-moments" | "keep-labels"): { reencoded: number } {
+    const parsed = CalendarSchema.safeParse(input);
+    if (!parsed.success)
+      throw new InputError(`Invalid calendar: ${parsed.error.issues[0]?.message ?? "unknown error"}`);
+    const def = parsed.data;
+    let compiled: CompiledCalendar;
+    try {
+      compiled = compileCalendar(def);
+    } catch (err) {
+      throw new InputError((err as Error).message);
+    }
+    const existing = this.calendars().find((c) => c.id === def.id);
+    if (existing && existing.isStandard !== def.isStandard)
+      throw new InputError("The standard calendar cannot be changed to another one");
+    if (!existing && def.isStandard) throw new InputError("A world has exactly one standard calendar");
+
+    let reencoded = 0;
+    const tx = this.db.transaction(() => {
+      if (existing)
+        this.db.prepare("UPDATE calendars SET definition = ? WHERE id = ?").run(JSON.stringify(def), def.id);
+      else {
+        const sort = (
+          this.db.prepare("SELECT coalesce(max(sort), 0) + 1 AS s FROM calendars").get() as { s: number }
+        ).s;
+        this.db
+          .prepare("INSERT INTO calendars (id, definition, sort) VALUES (?, ?, ?)")
+          .run(def.id, JSON.stringify(def), sort);
+      }
+      if (!existing || mode === "keep-moments") return;
+      const fix = (span: DateSpan | null): DateSpan | null => {
+        if (!span || span.calendarId !== def.id) return span;
+        reencoded++;
+        try {
+          return reencodeSpan(span, compiled);
+        } catch {
+          throw new InputError(
+            `A date typed as ${JSON.stringify(span.entered)} no longer exists in this calendar`,
+          );
+        }
+      };
+      const rows = this.db
+        .prepare(
+          "SELECT id, time_start_span, time_end_span FROM entries WHERE time_start_span IS NOT NULL OR time_end_span IS NOT NULL",
+        )
+        .all() as { id: string; time_start_span: string | null; time_end_span: string | null }[];
+      const upd = this.db.prepare(
+        "UPDATE entries SET time_start = ?, time_end = ?, time_start_span = ?, time_end_span = ? WHERE id = ?",
+      );
+      for (const r of rows) {
+        const s = fix(parseSpan(r.time_start_span));
+        const e = fix(parseSpan(r.time_end_span));
+        upd.run(s?.start ?? null, e?.end ?? null, json(s), json(e), r.id);
+      }
+      for (const table of SPANNED_TABLES) {
+        const list = this.db
+          .prepare(
+            `SELECT rowid AS rid, start_span, end_span FROM ${table} WHERE start_span IS NOT NULL OR end_span IS NOT NULL`,
+          )
+          .all() as { rid: number; start_span: string | null; end_span: string | null }[];
+        const u = this.db.prepare(
+          `UPDATE ${table} SET valid_start = ?, valid_end = ?, start_span = ?, end_span = ? WHERE rowid = ?`,
+        );
+        for (const r of list) {
+          const s = fix(parseSpan(r.start_span));
+          const e = fix(parseSpan(r.end_span));
+          u.run(s?.start ?? null, e?.end ?? null, json(s), json(e), r.rid);
+        }
+      }
+    });
+    tx();
+    this.calendarCache = null;
+    return { reencoded };
+  }
+
+  /* ------------------------- types and kinds ------------------------ */
+
+  types(): EntryType[] {
+    if (!this.typeCache) {
+      this.typeCache = (
+        this.db.prepare("SELECT id, name, family, parent FROM entry_types ORDER BY rowid").all() as {
+          id: string;
+          name: string;
+          family: EntryType["family"];
+          parent: string | null;
+        }[]
+      ).map((t) =>
+        t.parent
+          ? { id: t.id, name: t.name, family: t.family, parent: t.parent }
+          : { id: t.id, name: t.name, family: t.family },
+      );
+    }
+    return this.typeCache;
+  }
+
+  /** The type and all its sub-types. */
+  typeAndDescendants(type: string): string[] {
+    const types = this.types();
+    const out = [type];
+    for (let i = 0; i < out.length; i++) for (const t of types) if (t.parent === out[i]) out.push(t.id);
+    return out;
+  }
+
+  typeIsA(type: string, ancestor: string): boolean {
+    const parent = new Map(this.types().map((t) => [t.id, t.parent]));
+    for (let t: string | undefined = type; t !== undefined; t = parent.get(t))
+      if (t === ancestor) return true;
+    return false;
+  }
+
+  fieldDefs(): FieldDef[] {
+    return (
+      this.db.prepare("SELECT * FROM field_defs ORDER BY type, sort").all() as {
+        type: string;
+        key: string;
+        label: string;
+        kind: FieldDef["kind"];
+        time_varying: number;
+        options: string | null;
+        sort: number;
+      }[]
+    ).map((r) => ({
+      type: r.type,
+      key: r.key,
+      label: r.label,
+      kind: r.kind,
+      timeVarying: r.time_varying === 1,
+      sort: r.sort,
+      ...(r.options ? { options: JSON.parse(r.options) as string[] } : {}),
+    }));
+  }
+
+  fieldsFor(type: string): FieldDef[] {
+    return fieldsForType(type, this.types(), this.fieldDefs());
+  }
+
+  relationKinds(): RelationKind[] {
+    return (
+      this.db.prepare("SELECT * FROM relation_kinds ORDER BY rowid").all() as {
+        id: string;
+        forward: string;
+        reverse: string;
+        category: RelationKind["category"];
+        symmetric: number;
+      }[]
+    ).map((k) => ({ ...k, symmetric: k.symmetric === 1 }));
+  }
+
+  /* ----------------------------- entries ---------------------------- */
+
+  private entryRow(id: string): EntryRow {
+    const row = this.db.prepare("SELECT * FROM entries WHERE id = ?").get(id) as EntryRow | undefined;
+    if (!row) throw new NotFoundError(`No entry "${id}"`);
+    return row;
+  }
+
+  exists(id: string): boolean {
+    return this.db.prepare("SELECT 1 FROM entries WHERE id = ?").get(id) !== undefined;
+  }
+
+  private rowToEntry(row: EntryRow): Entry {
+    const aliases = (
+      this.db
+        .prepare("SELECT * FROM entry_aliases WHERE entry_id = ? ORDER BY id")
+        .all(row.id) as (SpannedRow & {
+        name: string;
+      })[]
+    ).map((a) => ({ name: a.name, ...rowRange(a) }));
+    const tags = (
+      this.db.prepare("SELECT tag FROM entry_tags WHERE entry_id = ? ORDER BY tag").all(row.id) as {
+        tag: string;
+      }[]
+    ).map((t) => t.tag);
+    const entry: Entry = {
+      id: row.id,
+      type: row.type,
+      title: row.title,
+      summary: row.summary,
+      importance: row.importance,
+      status: row.status as Entry["status"],
+      tags,
+      aliases,
+    };
+    if (row.time_start !== null || row.time_end !== null)
+      entry.time = { start: row.time_start, end: row.time_end };
+    const ts = parseSpan(row.time_start_span);
+    const te = parseSpan(row.time_end_span);
+    if (ts) entry.timeStart = ts;
+    if (te) entry.timeEnd = te;
+    if (row.body) entry.body = JSON.parse(row.body);
+    return entry;
+  }
+
+  getEntry(id: string): Entry & { createdAt: string; updatedAt: string } {
+    const row = this.entryRow(id);
+    return { ...this.rowToEntry(row), createdAt: row.created_at, updatedAt: row.updated_at };
+  }
+
+  /** Editable state of an entry, in the same shape as a patch (dates as text). */
+  entryState(id: string): EntryState {
+    const e = this.getEntry(id);
+    const ctx = this.dateContext();
+    const text = (spans?: RangeSpans) => (spans ? rangeToText(spans.start, spans.end, ctx) : undefined);
+    const withTime = <T extends object>(obj: T, spans?: RangeSpans) => {
+      const t = text(spans);
+      return t ? { ...obj, time: t } : obj;
+    };
+    const values = this.db
+      .prepare("SELECT * FROM field_values WHERE entry_id = ? ORDER BY field, valid_start")
+      .all(id) as (SpannedRow & {
+      field: string;
+      value: string;
+    })[];
+    const parents = this.db
+      .prepare("SELECT * FROM placements WHERE entry_id = ? ORDER BY valid_start")
+      .all(id) as (SpannedRow & {
+      parent_id: string;
+    })[];
+    const detail = this.db.prepare("SELECT * FROM event_details WHERE entry_id = ?").get(id) as
+      { location_id: string | null; parent_event_id: string | null } | undefined;
+    return {
+      type: e.type,
+      title: e.title,
+      summary: e.summary,
+      body: e.body ?? null,
+      importance: e.importance,
+      status: e.status,
+      tags: e.tags,
+      time: rangeToText(e.timeStart, e.timeEnd, ctx),
+      aliases: e.aliases.map((a) => withTime({ name: a.name }, a.spans)),
+      fields: values.map((v) =>
+        withTime({ field: v.field, value: JSON.parse(v.value) as FieldValue }, rowRange(v).spans),
+      ),
+      parents: parents.map((p) => withTime({ parent: p.parent_id }, rowRange(p).spans)),
+      location: detail?.location_id ?? null,
+      parentEvent: detail?.parent_event_id ?? null,
+    };
+  }
+
+  private parseTime(text: string | undefined, what: string) {
+    if (text === undefined || text.trim() === "") return undefined;
+    try {
+      const r = parseRange(text, this.dateContext());
+      return { valid: r.range, spans: { start: r.start, end: r.end } };
+    } catch (err) {
+      throw new InputError(`${what}: ${(err as Error).message}`);
+    }
+  }
+
+  private requireEntry(id: string, what: string): void {
+    if (!this.exists(id)) throw new InputError(`${what}: no entry "${id}"`);
+  }
+
+  createEntry(input: EntryCreate): string {
+    const id = input.id ?? ulid().toLowerCase();
+    if (this.exists(id)) throw new InputError(`An entry "${id}" already exists`);
+    if (!this.types().some((t) => t.id === input.type)) throw new InputError(`Unknown type "${input.type}"`);
+    const at = now();
+    this.db.transaction(() => {
+      this.db
+        .prepare("INSERT INTO entries (id, type, title, created_at, updated_at) VALUES (?, ?, ?, ?, ?)")
+        .run(id, input.type, input.title, at, at);
+      const { id: _id, ...patch } = input;
+      this.applyPatch(id, patch);
+    })();
+    return id;
+  }
+
+  updateEntry(id: string, patch: EntryPatch): void {
+    this.entryRow(id);
+    this.db.transaction(() => this.applyPatch(id, patch))();
+  }
+
+  /** Apply a patch and record the resulting state as a new revision. Runs inside a transaction. */
+  private applyPatch(id: string, patch: EntryPatch): void {
+    const sets: string[] = [];
+    const params: Record<string, unknown> = { id, at: now() };
+    const set = (col: string, value: unknown) => {
+      sets.push(`${col} = @${col}`);
+      params[col] = value;
+    };
+    if (patch.type !== undefined) {
+      if (!this.types().some((t) => t.id === patch.type))
+        throw new InputError(`Unknown type "${patch.type}"`);
+      set("type", patch.type);
+    }
+    if (patch.title !== undefined) set("title", patch.title);
+    if (patch.summary !== undefined) set("summary", patch.summary);
+    if (patch.importance !== undefined) set("importance", patch.importance);
+    if (patch.status !== undefined) set("status", patch.status);
+    if (patch.body !== undefined) {
+      set("body", json(patch.body));
+      set("body_text", extractText(patch.body));
+    }
+    if (patch.time !== undefined) {
+      const r = this.parseTime(patch.time, "Date");
+      set("time_start", r?.valid.start ?? null);
+      set("time_end", r?.valid.end ?? null);
+      set("time_start_span", json(r?.spans.start));
+      set("time_end_span", json(r?.spans.end));
+    }
+    sets.push("updated_at = @at");
+    this.db.prepare(`UPDATE entries SET ${sets.join(", ")} WHERE id = @id`).run(params);
+
+    if (patch.tags !== undefined) {
+      this.db.prepare("DELETE FROM entry_tags WHERE entry_id = ?").run(id);
+      this.insertTags(id, patch.tags);
+    }
+    if (patch.aliases !== undefined) {
+      this.db.prepare("DELETE FROM entry_aliases WHERE entry_id = ?").run(id);
+      this.insertAliases(
+        id,
+        patch.aliases.map((a) => ({ name: a.name, ...this.parseTime(a.time, `Alias "${a.name}"`) })),
+      );
+    }
+    const type = (this.db.prepare("SELECT type FROM entries WHERE id = ?").get(id) as { type: string }).type;
+    if (patch.fields !== undefined) {
+      const defs = new Map(this.fieldsFor(type).map((d) => [d.key, d]));
+      this.db.prepare("DELETE FROM field_values WHERE entry_id = ?").run(id);
+      const ins = this.db
+        .prepare(`INSERT INTO field_values (entry_id, field, value, valid_start, valid_end, start_span, end_span)
+        VALUES (@entry, @field, @value, @valid_start, @valid_end, @start_span, @end_span)`);
+      for (const v of patch.fields) {
+        const def = defs.get(v.field);
+        if (!def) throw new InputError(`This type has no field "${v.field}"`);
+        this.checkFieldValue(def, v.value);
+        const r = this.parseTime(v.time, `${def.label}`);
+        if (r && !def.timeVarying) throw new InputError(`${def.label} does not change over time`);
+        ins.run({
+          entry: id,
+          field: v.field,
+          value: JSON.stringify(v.value),
+          ...spanColumns(r?.valid, r?.spans),
+        });
+      }
+    }
+    if (patch.parents !== undefined) {
+      this.db.prepare("DELETE FROM placements WHERE entry_id = ?").run(id);
+      const ins = this.db
+        .prepare(`INSERT INTO placements (entry_id, parent_id, valid_start, valid_end, start_span, end_span)
+        VALUES (@entry, @parent, @valid_start, @valid_end, @start_span, @end_span)`);
+      for (const p of patch.parents) {
+        this.requireEntry(p.parent, "Parent place");
+        if (p.parent === id) throw new InputError("A place cannot be inside itself");
+        const r = this.parseTime(p.time, "Parent place");
+        ins.run({ entry: id, parent: p.parent, ...spanColumns(r?.valid, r?.spans) });
+      }
+      if (this.ancestorsAny(id).includes(id))
+        throw new InputError("These parents would put the place inside itself");
+    }
+    if (this.typeIsA(type, "event")) {
+      const current = this.db.prepare("SELECT * FROM event_details WHERE entry_id = ?").get(id) as
+        { location_id: string | null; parent_event_id: string | null } | undefined;
+      const location = patch.location !== undefined ? patch.location : (current?.location_id ?? null);
+      const parentEvent =
+        patch.parentEvent !== undefined ? patch.parentEvent : (current?.parent_event_id ?? null);
+      if (location) this.requireEntry(location, "Location");
+      if (parentEvent) {
+        this.requireEntry(parentEvent, "Parent event");
+        if (parentEvent === id) throw new InputError("An event cannot be part of itself");
+      }
+      this.db
+        .prepare(
+          `INSERT INTO event_details (entry_id, location_id, parent_event_id) VALUES (?, ?, ?)
+           ON CONFLICT(entry_id) DO UPDATE SET location_id = excluded.location_id, parent_event_id = excluded.parent_event_id`,
+        )
+        .run(id, location, parentEvent);
+    } else if (patch.location || patch.parentEvent) {
+      throw new InputError("Only events have a location or a parent event");
+    }
+    if (patch.body !== undefined) this.writeMentions(id, patch.body);
+    this.refreshSearch(id);
+    this.db
+      .prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)")
+      .run(id, params.at, JSON.stringify(this.entryState(id)));
+  }
+
+  private checkFieldValue(def: FieldDef, value: FieldValue): void {
+    if (def.kind === "number" && typeof value !== "number")
+      throw new InputError(`${def.label} must be a number`);
+    if (def.kind === "text" && typeof value !== "string") throw new InputError(`${def.label} must be text`);
+    if (def.kind === "choice" && !def.options?.includes(String(value))) {
+      throw new InputError(`${def.label} must be one of: ${def.options?.join(", ")}`);
+    }
+    if (def.kind === "entry") {
+      if (typeof value !== "object") throw new InputError(`${def.label} must link to an entry`);
+      this.requireEntry(value.entry, def.label);
+    }
+  }
+
+  /** Every place above this one at any time (used to refuse cycles). */
+  private ancestorsAny(id: string): string[] {
+    return (
+      this.db
+        .prepare(
+          `WITH RECURSIVE up(id, depth) AS (
+             SELECT parent_id, 1 FROM placements WHERE entry_id = ?
+             UNION SELECT p.parent_id, up.depth + 1 FROM placements p JOIN up ON p.entry_id = up.id WHERE up.depth < 100
+           ) SELECT DISTINCT id FROM up`,
+        )
+        .all(id) as { id: string }[]
+    ).map((r) => r.id);
+  }
+
+  deleteEntry(id: string): void {
+    this.entryRow(id);
+    this.db.transaction(() => {
+      this.db.prepare("DELETE FROM entries_fts WHERE id = ?").run(id);
+      this.db.prepare("DELETE FROM entries WHERE id = ?").run(id);
+    })();
+  }
+
+  /** Add a relation between two entries. Time is text such as "1519..1556". */
+  createRelation(input: RelationInput): string {
+    const kind = this.relationKinds().find((k) => k.id === input.kind);
+    if (!kind) throw new InputError(`Unknown relation kind "${input.kind}"`);
+    this.requireEntry(input.from, "Relation source");
+    this.requireEntry(input.to, "Relation target");
+    if (input.from === input.to) throw new InputError("A relation needs two different entries");
+    const id = ulid().toLowerCase();
+    const time = this.parseTime(input.time, "Relation time");
+    this.db
+      .prepare(
+        `INSERT INTO relations (id, kind, from_id, to_id, role, note, valid_start, valid_end, start_span, end_span)
+         VALUES (@id, @kind, @from, @to, @role, @note, @valid_start, @valid_end, @start_span, @end_span)`,
+      )
+      .run({
+        id,
+        kind: input.kind,
+        from: input.from,
+        to: input.to,
+        role: input.role?.trim() || null,
+        note: input.note?.trim() || null,
+        ...spanColumns(time?.valid, time?.spans),
+      });
+    return id;
+  }
+
+  deleteRelation(id: string): void {
+    const res = this.db.prepare("DELETE FROM relations WHERE id = ?").run(id);
+    if (res.changes === 0) throw new NotFoundError(`No relation "${id}"`);
+  }
+
+  private insertTags(id: string, tags: readonly string[]): void {
+    const ins = this.db.prepare("INSERT OR IGNORE INTO entry_tags (entry_id, tag) VALUES (?, ?)");
+    for (const t of tags) ins.run(id, t.trim().toLowerCase());
+  }
+
+  private insertAliases(
+    id: string,
+    aliases: readonly { name: string; valid?: TimeRange; spans?: RangeSpans }[],
+  ): void {
+    const ins = this.db
+      .prepare(`INSERT INTO entry_aliases (entry_id, name, valid_start, valid_end, start_span, end_span)
+      VALUES (@entry, @name, @valid_start, @valid_end, @start_span, @end_span)`);
+    for (const a of aliases) ins.run({ entry: id, name: a.name, ...spanColumns(a.valid, a.spans) });
+  }
+
+  private writeMentions(id: string, body: unknown): void {
+    this.db.prepare("DELETE FROM mentions WHERE from_id = ?").run(id);
+    const ins = this.db.prepare("INSERT OR IGNORE INTO mentions (from_id, to_id) VALUES (?, ?)");
+    for (const to of extractMentions(body)) if (to !== id && this.exists(to)) ins.run(id, to);
+  }
+
+  private refreshSearch(id: string): void {
+    const row = this.db.prepare("SELECT title, summary, body_text FROM entries WHERE id = ?").get(id) as
+      { title: string; summary: string; body_text: string } | undefined;
+    this.db.prepare("DELETE FROM entries_fts WHERE id = ?").run(id);
+    if (!row) return;
+    const aliases = (
+      this.db.prepare("SELECT name FROM entry_aliases WHERE entry_id = ?").all(id) as { name: string }[]
+    )
+      .map((a) => a.name)
+      .join(" ");
+    this.db
+      .prepare("INSERT INTO entries_fts (id, title, aliases, summary, body_text) VALUES (?, ?, ?, ?, ?)")
+      .run(id, row.title, aliases, row.summary, row.body_text);
+  }
+
+  /* ------------------------- lists and search ----------------------- */
+
+  listEntries(q: {
+    type?: string;
+    tag?: string;
+    status?: string;
+    title?: string;
+    limit?: number;
+    offset?: number;
+  }): {
+    items: EntrySummary[];
+    total: number;
+  } {
+    const where: string[] = [];
+    const params: Record<string, unknown> = { limit: q.limit ?? 50, offset: q.offset ?? 0 };
+    if (q.type) {
+      const types = this.typeAndDescendants(q.type);
+      where.push(`e.type IN (${types.map((_, i) => `@type${i}`).join(", ")})`);
+      types.forEach((t, i) => (params[`type${i}`] = t));
+    }
+    if (q.tag) {
+      where.push("EXISTS (SELECT 1 FROM entry_tags t WHERE t.entry_id = e.id AND t.tag = @tag)");
+      params.tag = q.tag.toLowerCase();
+    }
+    if (q.status) {
+      where.push("e.status = @status");
+      params.status = q.status;
+    }
+    if (q.title) {
+      where.push("e.title LIKE @title ESCAPE '\\'");
+      params.title = `%${q.title.replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
+    }
+    const clause = where.length ? `WHERE ${where.join(" AND ")}` : "";
+    const total = (
+      this.db.prepare(`SELECT count(*) AS n FROM entries e ${clause}`).get(params) as { n: number }
+    ).n;
+    const items = this.db
+      .prepare(
+        `SELECT id, type, title, summary, importance, status FROM entries e ${clause}
+         ORDER BY e.title COLLATE NOCASE LIMIT @limit OFFSET @offset`,
+      )
+      .all(params) as EntrySummary[];
+    return { items, total };
+  }
+
+  /** Number of entries per type (own type only). */
+  countByType(): Record<string, number> {
+    const rows = this.db.prepare("SELECT type, count(*) AS n FROM entries GROUP BY type").all() as {
+      type: string;
+      n: number;
+    }[];
+    return Object.fromEntries(rows.map((r) => [r.type, r.n]));
+  }
+
+  tags(): { tag: string; count: number }[] {
+    return this.db
+      .prepare("SELECT tag, count(*) AS count FROM entry_tags GROUP BY tag ORDER BY tag")
+      .all() as {
+      tag: string;
+      count: number;
+    }[];
+  }
+
+  /**
+   * Full-text search: every word must match the start of a word in a title,
+   * alias, summary or body. Exact and prefix title matches come first.
+   */
+  search(query: string, limit = 20): SearchHit[] {
+    const words = query.match(/[\p{L}\p{N}]+/gu) ?? [];
+    if (!words.length) return [];
+    const match = words.map((w) => `"${w}"*`).join(" ");
+    const hits = this.db
+      .prepare(
+        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status,
+                snippet(entries_fts, 4, '[', ']', '…', 12) AS snippet
+         FROM entries_fts JOIN entries e ON e.id = entries_fts.id
+         WHERE entries_fts MATCH ?
+         ORDER BY bm25(entries_fts, 0, 10, 8, 3, 1), e.importance DESC
+         LIMIT ?`,
+      )
+      .all(match, Math.max(limit, 100)) as SearchHit[];
+    const fold = (s: string) =>
+      s
+        .normalize("NFD")
+        .replace(/\p{M}/gu, "")
+        .toLowerCase()
+        .match(/[\p{L}\p{N}]+/gu)
+        ?.join(" ") ?? "";
+    const q = fold(words.join(" "));
+    const aliasStmt = this.db.prepare("SELECT name FROM entry_aliases WHERE entry_id = ?");
+    const score = (h: SearchHit) => {
+      const names = [h.title, ...(aliasStmt.all(h.id) as { name: string }[]).map((a) => a.name)].map(fold);
+      if (names.includes(q)) return 0;
+      if (names.some((n) => n.startsWith(q))) return 1;
+      return 2;
+    };
+    return hits
+      .map((h, i) => ({ h, i, s: score(h) }))
+      .sort((a, b) => a.s - b.s || a.i - b.i)
+      .slice(0, limit)
+      .map((x) => x.h);
+  }
+
+  /* ---------------------------- revisions --------------------------- */
+
+  revisions(id: string): RevisionInfo[] {
+    this.entryRow(id);
+    return this.db
+      .prepare("SELECT id, at FROM revisions WHERE entry_id = ? ORDER BY id DESC")
+      .all(id) as RevisionInfo[];
+  }
+
+  revision(id: string, revisionId: number): EntryState {
+    const row = this.db
+      .prepare("SELECT snapshot FROM revisions WHERE entry_id = ? AND id = ?")
+      .get(id, revisionId) as { snapshot: string } | undefined;
+    if (!row) throw new NotFoundError(`No revision ${revisionId} for "${id}"`);
+    return JSON.parse(row.snapshot) as EntryState;
+  }
+
+  /** Bring an old version back. This adds a new revision; nothing is lost. */
+  restoreRevision(id: string, revisionId: number): void {
+    const state = this.revision(id, revisionId);
+    this.updateEntry(id, { ...state, body: state.body ?? null });
+  }
+
+  /* --------------------------- time queries ------------------------- */
+
+  /** Name valid at t: the latest-starting dated alias valid at t, else the title. */
+  nameAt(id: string, t: number): string {
+    const alias = this.db
+      .prepare(
+        `SELECT a.name FROM entry_aliases a
+         WHERE a.entry_id = @id AND (a.valid_start IS NOT NULL OR a.valid_end IS NOT NULL) AND ${validAt("a")}
+         ORDER BY coalesce(a.valid_start, -9e18) DESC LIMIT 1`,
+      )
+      .get({ id, t }) as { name: string } | undefined;
+    return alias?.name ?? this.entryRow(id).title;
+  }
+
+  parentAt(id: string, t: number): string | undefined {
+    return (
+      this.db
+        .prepare(`SELECT p.parent_id FROM placements p WHERE p.entry_id = @id AND ${validAt("p")} LIMIT 1`)
+        .get({ id, t }) as { parent_id: string } | undefined
+    )?.parent_id;
+  }
+
+  /** From the root down to the entry itself. */
+  breadcrumbAt(id: string, t: number): string[] {
+    const chain = [id];
+    for (
+      let p = this.parentAt(id, t);
+      p !== undefined && !chain.includes(p) && chain.length < 100;
+      p = this.parentAt(p, t)
+    ) {
+      chain.unshift(p);
+    }
+    return chain;
+  }
+
+  /** Places directly inside this one at t, that exist at t. */
+  childrenAt(id: string, t: number): EntrySummary[] {
+    return this.db
+      .prepare(
+        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status FROM placements p JOIN entries e ON e.id = p.entry_id
+         WHERE p.parent_id = @id AND ${validAt("p")}
+           AND (e.time_start IS NULL OR e.time_start <= @t) AND (e.time_end IS NULL OR e.time_end > @t)
+         ORDER BY e.importance DESC, e.title COLLATE NOCASE`,
+      )
+      .all({ id, t }) as EntrySummary[];
+  }
+
+  relationsAt(id: string, t: number) {
+    return this.db
+      .prepare(
+        `SELECT r.*, k.forward, k.reverse, k.category, k.symmetric FROM relations r JOIN relation_kinds k ON k.id = r.kind
+         WHERE (r.from_id = @id OR r.to_id = @id) AND ${validAt("r")}
+         ORDER BY k.category, r.kind, r.valid_start`,
+      )
+      .all({ id, t }) as (SpannedRow & {
+      id: string;
+      kind: string;
+      from_id: string;
+      to_id: string;
+      role: string | null;
+      note: string | null;
+      forward: string;
+      reverse: string;
+      category: string;
+      symmetric: number;
+    })[];
+  }
+
+  fieldValues(id: string) {
+    return (
+      this.db
+        .prepare("SELECT * FROM field_values WHERE entry_id = ? ORDER BY field, coalesce(valid_start, -9e18)")
+        .all(id) as (SpannedRow & {
+        field: string;
+        value: string;
+      })[]
+    ).map((r) => ({ field: r.field, value: JSON.parse(r.value) as FieldValue, ...rowRange(r) }));
+  }
+
+  backlinks(id: string): EntrySummary[] {
+    return this.db
+      .prepare(
+        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status FROM mentions m JOIN entries e ON e.id = m.from_id
+         WHERE m.to_id = ? ORDER BY e.title COLLATE NOCASE`,
+      )
+      .all(id) as EntrySummary[];
+  }
+
+  eventDetail(id: string): { location: string | null; parentEvent: string | null } | undefined {
+    const d = this.db
+      .prepare("SELECT location_id, parent_event_id FROM event_details WHERE entry_id = ?")
+      .get(id) as { location_id: string | null; parent_event_id: string | null } | undefined;
+    return d && { location: d.location_id, parentEvent: d.parent_event_id };
+  }
+
+  subEvents(id: string) {
+    return this.db
+      .prepare(
+        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, e.time_start_span FROM event_details d
+         JOIN entries e ON e.id = d.entry_id WHERE d.parent_event_id = ? ORDER BY e.time_start`,
+      )
+      .all(id) as (EntrySummary & { time_start_span: string | null })[];
+  }
+
+  /** The most important events located in a place or anywhere inside it (at any time). */
+  eventsInside(placeId: string, limit = 30) {
+    return this.db
+      .prepare(
+        `WITH RECURSIVE sub(id, depth) AS (
+           SELECT @id, 0
+           UNION SELECT p.entry_id, sub.depth + 1 FROM placements p JOIN sub ON p.parent_id = sub.id WHERE sub.depth < 50
+         )
+         SELECT * FROM (
+           SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, e.time_start, e.time_start_span FROM event_details d
+           JOIN entries e ON e.id = d.entry_id WHERE d.location_id IN (SELECT id FROM sub)
+           ORDER BY e.importance DESC, e.time_start LIMIT @limit
+         ) ORDER BY time_start`,
+      )
+      .all({ id: placeId, limit }) as (EntrySummary & { time_start_span: string | null })[];
+  }
+
+  /** Titles of many entries at once (for links in a body). */
+  titles(ids: readonly string[]): Map<string, string> {
+    const out = new Map<string, string>();
+    const stmt = this.db.prepare("SELECT title FROM entries WHERE id = ?");
+    for (const id of ids) {
+      const r = stmt.get(id) as { title: string } | undefined;
+      if (r) out.set(id, r.title);
+    }
+    return out;
+  }
+}

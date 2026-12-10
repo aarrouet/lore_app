@@ -1,0 +1,495 @@
+[
+  {
+    "key": "portugal",
+    "type": "region",
+    "title": "Portugal",
+    "importance": 3,
+    "parents": [{ "key": "iberia" }],
+    "summary": "Western strip of the Iberian Peninsula."
+  },
+  {
+    "key": "scandinavia",
+    "type": "region",
+    "title": "Scandinavia",
+    "importance": 3,
+    "parents": [{ "key": "europe" }],
+    "summary": "Sweden, Denmark and Norway."
+  },
+  {
+    "key": "poland",
+    "type": "region",
+    "title": "Poland",
+    "importance": 3,
+    "parents": [{ "key": "europe" }],
+    "summary": "Lands of the Vistula."
+  },
+  {
+    "key": "bohemia",
+    "type": "region",
+    "title": "Bohemia",
+    "importance": 3,
+    "parents": [{ "key": "central-europe" }],
+    "summary": "Kingdom around Prague, in the upper Elbe basin."
+  },
+  {
+    "key": "hungary",
+    "type": "region",
+    "title": "Hungary",
+    "importance": 3,
+    "parents": [{ "key": "central-europe" }],
+    "summary": "The Carpathian basin."
+  },
+
+  {
+    "key": "lisbon",
+    "type": "city",
+    "title": "Lisbon",
+    "importance": 3,
+    "parents": [{ "key": "portugal" }],
+    "tags": ["capital", "port"],
+    "summary": "Atlantic port and capital of Portugal."
+  },
+  {
+    "key": "madrid",
+    "type": "city",
+    "title": "Madrid",
+    "importance": 4,
+    "time": "c.865..",
+    "parents": [{ "key": "iberia" }],
+    "tags": ["capital"],
+    "summary": "Castilian town made the seat of the court in 1561."
+  },
+  {
+    "key": "valladolid",
+    "type": "city",
+    "title": "Valladolid",
+    "importance": 2,
+    "parents": [{ "key": "iberia" }],
+    "summary": "Seat of the Spanish court from 1601 to 1606."
+  },
+  {
+    "key": "seville",
+    "type": "city",
+    "title": "Seville",
+    "importance": 3,
+    "parents": [{ "key": "iberia" }],
+    "tags": ["port"],
+    "summary": "River port with the monopoly of trade with the Americas."
+  },
+  {
+    "key": "amsterdam",
+    "type": "city",
+    "title": "Amsterdam",
+    "importance": 3,
+    "parents": [{ "key": "low-countries" }],
+    "tags": ["port"],
+    "summary": "Trading capital of the Dutch Golden Age."
+  },
+  {
+    "key": "antwerp",
+    "type": "city",
+    "title": "Antwerp",
+    "importance": 3,
+    "parents": [{ "key": "low-countries" }],
+    "tags": ["port"],
+    "summary": "Great port of the Spanish Netherlands."
+  },
+  {
+    "key": "brussels",
+    "type": "city",
+    "title": "Brussels",
+    "importance": 3,
+    "parents": [{ "key": "low-countries" }],
+    "summary": "Seat of the Habsburg governors of the Netherlands."
+  },
+  {
+    "key": "the-hague",
+    "type": "city",
+    "title": "The Hague",
+    "importance": 3,
+    "parents": [{ "key": "low-countries" }],
+    "summary": "Seat of the States General of the Dutch Republic."
+  },
+  {
+    "key": "delft",
+    "type": "city",
+    "title": "Delft",
+    "importance": 2,
+    "parents": [{ "key": "low-countries" }],
+    "summary": "Town where William the Silent was killed."
+  },
+  {
+    "key": "naples",
+    "type": "city",
+    "title": "Naples",
+    "importance": 3,
+    "parents": [{ "key": "italy" }],
+    "tags": ["capital", "port"],
+    "summary": "Largest city of Italy, ruled by Spanish viceroys."
+  },
+  {
+    "key": "milan",
+    "type": "city",
+    "title": "Milan",
+    "importance": 3,
+    "parents": [{ "key": "italy" }],
+    "tags": ["capital"],
+    "summary": "Lombard capital fought over in the Italian Wars."
+  },
+  {
+    "key": "florence",
+    "type": "city",
+    "title": "Florence",
+    "importance": 3,
+    "parents": [{ "key": "italy" }],
+    "tags": ["capital"],
+    "summary": "City of the Medici and of the Renaissance."
+  },
+  {
+    "key": "pisa",
+    "type": "city",
+    "title": "Pisa",
+    "importance": 2,
+    "parents": [{ "key": "italy" }],
+    "summary": "Tuscan city, birthplace of Galileo."
+  },
+  {
+    "key": "pavia",
+    "type": "city",
+    "title": "Pavia",
+    "importance": 2,
+    "parents": [{ "key": "italy" }],
+    "summary": "Lombard town where Francis I was captured."
+  },
+  {
+    "key": "trento",
+    "type": "city",
+    "title": "Trento",
+    "aliases": [{ "name": "Trent" }],
+    "importance": 2,
+    "parents": [{ "key": "italy" }],
+    "summary": "Alpine city that hosted the Council of Trent."
+  },
+  {
+    "key": "edinburgh",
+    "type": "city",
+    "title": "Edinburgh",
+    "importance": 3,
+    "parents": [{ "key": "british-isles" }],
+    "tags": ["capital"],
+    "summary": "Capital of the Kingdom of Scotland."
+  },
+  {
+    "key": "stockholm",
+    "type": "city",
+    "title": "Stockholm",
+    "importance": 3,
+    "parents": [{ "key": "scandinavia" }],
+    "tags": ["capital", "port"],
+    "summary": "Capital of Sweden."
+  },
+  {
+    "key": "copenhagen",
+    "type": "city",
+    "title": "Copenhagen",
+    "importance": 3,
+    "parents": [{ "key": "scandinavia" }],
+    "tags": ["capital", "port"],
+    "summary": "Capital of Denmark-Norway."
+  },
+  {
+    "key": "krakow",
+    "type": "city",
+    "title": "Kraków",
+    "importance": 3,
+    "parents": [{ "key": "poland" }],
+    "tags": ["capital"],
+    "summary": "Royal capital of Poland until the court moved to Warsaw."
+  },
+  {
+    "key": "warsaw",
+    "type": "city",
+    "title": "Warsaw",
+    "importance": 3,
+    "parents": [{ "key": "poland" }],
+    "tags": ["capital"],
+    "summary": "Seat of the Polish court from 1596."
+  },
+  {
+    "key": "prague",
+    "type": "city",
+    "title": "Prague",
+    "importance": 4,
+    "parents": [{ "key": "bohemia" }],
+    "tags": ["capital"],
+    "summary": "Capital of Bohemia and, under Rudolf II, of the Habsburgs."
+  },
+  {
+    "key": "berlin",
+    "type": "city",
+    "title": "Berlin",
+    "importance": 3,
+    "parents": [{ "key": "germany" }],
+    "tags": ["capital"],
+    "summary": "Residence of the Hohenzollern electors."
+  },
+  {
+    "key": "augsburg",
+    "type": "city",
+    "title": "Augsburg",
+    "importance": 2,
+    "parents": [{ "key": "germany" }],
+    "summary": "Imperial city where the Peace of 1555 was signed."
+  },
+  {
+    "key": "worms",
+    "type": "city",
+    "title": "Worms",
+    "importance": 2,
+    "parents": [{ "key": "germany" }],
+    "summary": "Rhine city of the 1521 Diet."
+  },
+  {
+    "key": "nuremberg",
+    "type": "city",
+    "title": "Nuremberg",
+    "importance": 2,
+    "parents": [{ "key": "germany" }],
+    "summary": "Imperial city and printing centre."
+  },
+  {
+    "key": "mohacs",
+    "type": "landmark",
+    "title": "Mohács",
+    "importance": 2,
+    "parents": [{ "key": "hungary" }],
+    "summary": "Plain on the Danube where Hungary's army was destroyed in 1526."
+  },
+  {
+    "key": "white-mountain",
+    "type": "landmark",
+    "title": "White Mountain",
+    "importance": 2,
+    "parents": [{ "key": "bohemia" }],
+    "summary": "Hill west of Prague, battlefield of 1620."
+  },
+  {
+    "key": "breitenfeld",
+    "type": "landmark",
+    "title": "Breitenfeld",
+    "importance": 2,
+    "parents": [{ "key": "germany" }],
+    "summary": "Village near Leipzig, battlefield of 1631."
+  },
+  {
+    "key": "lutzen",
+    "type": "landmark",
+    "title": "Lützen",
+    "importance": 2,
+    "parents": [{ "key": "germany" }],
+    "summary": "Town in Saxony where Gustavus Adolphus fell."
+  },
+  {
+    "key": "gulf-of-patras",
+    "type": "landmark",
+    "title": "Gulf of Patras",
+    "importance": 2,
+    "parents": [{ "key": "greece" }],
+    "summary": "Waters off western Greece where the battle of Lepanto was fought."
+  },
+
+  {
+    "key": "kingdom-of-portugal",
+    "type": "state",
+    "title": "Kingdom of Portugal",
+    "importance": 3,
+    "time": "c.1139..",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "lisbon" }, "government": "Monarchy" },
+    "summary": "Atlantic kingdom, in personal union with Spain from 1580 to 1640."
+  },
+  {
+    "key": "republic-of-venice",
+    "type": "state",
+    "title": "Republic of Venice",
+    "importance": 3,
+    "time": "c.697..1797",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "venice" }, "government": "Republic" },
+    "summary": "Maritime republic of the doges."
+  },
+  {
+    "key": "papal-states",
+    "type": "state",
+    "title": "Papal States",
+    "importance": 3,
+    "time": "c.756..1870",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "rome" }, "government": "Theocracy" },
+    "summary": "Central Italian lands ruled by the pope."
+  },
+  {
+    "key": "dutch-republic",
+    "type": "state",
+    "title": "Dutch Republic",
+    "aliases": [{ "name": "United Provinces" }],
+    "importance": 4,
+    "time": "1581-07-26..1795",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "the-hague" }, "government": "Republic" },
+    "summary": "Republic of the seven northern provinces that broke away from Spain."
+  },
+  {
+    "key": "kingdom-of-sweden",
+    "type": "state",
+    "title": "Sweden",
+    "importance": 4,
+    "time": "1523..",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "stockholm" }, "government": "Monarchy" },
+    "summary": "Baltic kingdom of the Vasa, a great power in the 17th century."
+  },
+  {
+    "key": "denmark-norway",
+    "type": "state",
+    "title": "Denmark-Norway",
+    "importance": 3,
+    "time": "1524..1814",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "copenhagen" }, "government": "Monarchy" },
+    "summary": "Union of the Danish and Norwegian crowns."
+  },
+  {
+    "key": "polish-lithuanian-commonwealth",
+    "type": "state",
+    "title": "Polish-Lithuanian Commonwealth",
+    "importance": 4,
+    "time": "julian:1569-07-01..1795",
+    "parents": [{ "key": "europe" }],
+    "fields": {
+      "capital": [
+        { "value": { "entry": "krakow" }, "time": "julian:1569-07-01..1595" },
+        { "value": { "entry": "warsaw" }, "time": "1596..1795" }
+      ],
+      "government": "Monarchy"
+    },
+    "summary": "Elective monarchy joining Poland and Lithuania."
+  },
+  {
+    "key": "kingdom-of-hungary",
+    "type": "state",
+    "title": "Kingdom of Hungary",
+    "importance": 3,
+    "time": "1000..1918",
+    "parents": [{ "key": "europe" }],
+    "fields": { "government": "Monarchy" },
+    "summary": "Kingdom of the Carpathian basin, split after Mohács."
+  },
+  {
+    "key": "habsburg-monarchy",
+    "type": "state",
+    "title": "Habsburg Monarchy",
+    "importance": 4,
+    "time": "1526..1804",
+    "parents": [{ "key": "europe" }],
+    "fields": {
+      "capital": [
+        { "value": { "entry": "vienna" }, "time": "1526..1582" },
+        { "value": { "entry": "prague" }, "time": "1583..1611" },
+        { "value": { "entry": "vienna" }, "time": "1612..1804" }
+      ],
+      "government": "Monarchy"
+    },
+    "summary": "Lands of the Austrian Habsburgs: Austria, Bohemia and Hungary."
+  },
+  {
+    "key": "kingdom-of-scotland",
+    "type": "state",
+    "title": "Kingdom of Scotland",
+    "importance": 3,
+    "time": "843..1707-04-30",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "edinburgh" }, "government": "Monarchy" },
+    "summary": "Northern British kingdom, joined to England in 1707."
+  },
+  {
+    "key": "kingdom-of-naples",
+    "type": "state",
+    "title": "Kingdom of Naples",
+    "importance": 3,
+    "time": "1282..1816",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "naples" }, "government": "Monarchy" },
+    "summary": "Southern Italian kingdom, Spanish from 1504."
+  },
+  {
+    "key": "duchy-of-milan",
+    "type": "state",
+    "title": "Duchy of Milan",
+    "importance": 2,
+    "time": "1395..1797",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "milan" }, "government": "Monarchy" },
+    "summary": "Lombard duchy, Spanish from 1535."
+  },
+  {
+    "key": "grand-duchy-of-tuscany",
+    "type": "state",
+    "title": "Grand Duchy of Tuscany",
+    "importance": 3,
+    "time": "1569..1859",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "florence" }, "government": "Monarchy" },
+    "summary": "Medici state centred on Florence."
+  },
+  {
+    "key": "kingdom-of-bohemia",
+    "type": "state",
+    "title": "Kingdom of Bohemia",
+    "importance": 3,
+    "time": "1198..1918",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "prague" }, "government": "Monarchy" },
+    "summary": "Crown of Bohemia, held by the Habsburgs from 1526."
+  },
+  {
+    "key": "brandenburg-prussia",
+    "type": "state",
+    "title": "Brandenburg-Prussia",
+    "importance": 3,
+    "time": "1618..1700",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "berlin" }, "government": "Monarchy" },
+    "summary": "Hohenzollern lands before the Kingdom of Prussia."
+  },
+  {
+    "key": "kingdom-of-prussia",
+    "type": "state",
+    "title": "Kingdom of Prussia",
+    "importance": 4,
+    "time": "1701-01-18..1918",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "berlin" }, "government": "Monarchy" },
+    "summary": "Kingdom proclaimed in Königsberg in 1701."
+  },
+  {
+    "key": "swiss-confederacy",
+    "type": "state",
+    "title": "Swiss Confederacy",
+    "importance": 2,
+    "time": "1291..1798",
+    "parents": [{ "key": "europe" }],
+    "fields": { "government": "Confederation" },
+    "summary": "League of Alpine cantons."
+  },
+  {
+    "key": "commonwealth-of-england",
+    "type": "state",
+    "title": "Commonwealth of England",
+    "importance": 3,
+    "time": "julian:1649-05-19..julian:1660-05-28",
+    "parents": [{ "key": "europe" }],
+    "fields": { "capital": { "entry": "london" }, "government": "Republic" },
+    "summary": "English republic between the execution of Charles I and the Restoration."
+  }
+]

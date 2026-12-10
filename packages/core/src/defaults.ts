@@ -125,3 +125,76 @@ export const DEFAULT_RELATION_KINDS: readonly RelationKind[] = [
   k("participated_in", "took part in", "had participant", "event"),
   k("caused", "caused", "caused by", "event"),
 ];
+
+export const FIELD_KINDS = ["text", "number", "entry", "choice"] as const;
+
+export const FieldDefSchema = z.object({
+  /** Type the field belongs to; sub-types inherit it. */
+  type: z.string().min(1),
+  key: z.string().regex(/^[a-z][a-z0-9_]*$/),
+  label: z.string().min(1),
+  kind: z.enum(FIELD_KINDS),
+  /** Can hold different values over time (a capital, a title). */
+  timeVarying: z.boolean().default(false),
+  options: z.array(z.string()).optional(),
+  sort: z.number().int().default(0),
+});
+export type FieldDef = z.infer<typeof FieldDefSchema>;
+
+/** A field value: text, a number, or a link to another entry. */
+export const FieldValueSchema = z.union([
+  z.string(),
+  z.number(),
+  z.object({ entry: z.string().min(1) }).strict(),
+]);
+export type FieldValue = z.infer<typeof FieldValueSchema>;
+
+const f = (
+  type: string,
+  key: string,
+  label: string,
+  kind: FieldDef["kind"],
+  timeVarying: boolean,
+  sort: number,
+  options?: string[],
+): FieldDef =>
+  options
+    ? { type, key, label, kind, timeVarying, sort, options }
+    : { type, key, label, kind, timeVarying, sort };
+
+export const DEFAULT_FIELDS: readonly FieldDef[] = [
+  f("place", "population", "Population", "number", true, 10),
+  f("place", "climate", "Climate", "text", false, 20),
+  f("state", "capital", "Capital", "entry", true, 1),
+  f("state", "government", "Government", "choice", true, 2, [
+    "Monarchy",
+    "Empire",
+    "Republic",
+    "Theocracy",
+    "Oligarchy",
+    "Confederation",
+    "Other",
+  ]),
+  f("state", "religion", "State religion", "entry", true, 3),
+  f("person", "titles", "Titles", "text", true, 1),
+  f("person", "occupation", "Occupation", "text", true, 2),
+  f("person", "species", "Species", "entry", false, 3),
+  f("group", "founder", "Founder", "entry", false, 1),
+  f("group", "seat", "Seat", "entry", true, 2),
+  f("event", "outcome", "Outcome", "text", false, 1),
+  f("thing", "material", "Material", "text", false, 1),
+  f("life", "habitat", "Habitat", "text", false, 1),
+];
+
+/** Fields that apply to a type: its own plus those of every parent type, parents first. */
+export function fieldsForType(
+  type: string,
+  types: readonly EntryType[],
+  fields: readonly FieldDef[],
+): FieldDef[] {
+  const parent = new Map(types.map((t) => [t.id, t.parent]));
+  const chain: string[] = [];
+  for (let t: string | undefined = type; t !== undefined && !chain.includes(t); t = parent.get(t))
+    chain.unshift(t);
+  return chain.flatMap((t) => fields.filter((d) => d.type === t).sort((a, b) => a.sort - b.sort));
+}

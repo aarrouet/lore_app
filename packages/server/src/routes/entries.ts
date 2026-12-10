@@ -1,0 +1,111 @@
+import type { FastifyPluginAsync } from "fastify";
+import { z } from "zod";
+import { STATUSES } from "@lore/core";
+import { EntryCreateSchema, EntryPatchSchema, RelationInputSchema } from "../db/input.js";
+import type { WorldRegistry } from "../db/registry.js";
+import { entryView } from "../wiki/view.js";
+
+const WorldParams = z.object({ world: z.string().min(1) });
+const EntryParams = WorldParams.extend({ id: z.string().min(1) });
+const RevisionParams = EntryParams.extend({ rev: z.coerce.number().int().positive() });
+
+/** The time cursor, in seconds since the standard epoch (0 = 1 January of year 0). */
+const TimeQuery = z.object({ t: z.coerce.number().int().default(0) });
+
+const ListQuery = z.object({
+  type: z.string().optional(),
+  tag: z.string().optional(),
+  status: z.enum(STATUSES).optional(),
+  title: z.string().optional(),
+  limit: z.coerce.number().int().min(1).max(500).default(50),
+  offset: z.coerce.number().int().min(0).default(0),
+});
+
+export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
+  return async (app) => {
+    const world = (params: unknown) => {
+      const { world: id } = WorldParams.parse(params);
+      return { id, w: registry.world(id) };
+    };
+
+    app.get("/api/worlds/:world/entries", async (request) => {
+      const { w } = world(request.params);
+      return w.listEntries(ListQuery.parse(request.query));
+    });
+
+    app.post("/api/worlds/:world/entries", async (request, reply) => {
+      const { id: worldId, w } = world(request.params);
+      const id = w.createEntry(EntryCreateSchema.parse(request.body));
+      registry.touch(worldId);
+      return reply.code(201).send({ id });
+    });
+
+    app.get("/api/worlds/:world/entries/:id", async (request) => {
+      const { id } = EntryParams.parse(request.params);
+      const { w } = world(request.params);
+      return { id, ...w.entryState(id) };
+    });
+
+    app.get("/api/worlds/:world/entries/:id/view", async (request) => {
+      const { id } = EntryParams.parse(request.params);
+      const { t } = TimeQuery.parse(request.query);
+      return entryView(world(request.params).w, id, t);
+    });
+
+    app.patch("/api/worlds/:world/entries/:id", async (request) => {
+      const { id } = EntryParams.parse(request.params);
+      const { id: worldId, w } = world(request.params);
+      w.updateEntry(id, EntryPatchSchema.parse(request.body));
+      registry.touch(worldId);
+      return { id, ...w.entryState(id) };
+    });
+
+    app.delete("/api/worlds/:world/entries/:id", async (request, reply) => {
+      const { id } = EntryParams.parse(request.params);
+      const { id: worldId, w } = world(request.params);
+      w.deleteEntry(id);
+      registry.touch(worldId);
+      return reply.code(204).send();
+    });
+
+    app.get("/api/worlds/:world/entries/:id/revisions", async (request) => {
+      const { id } = EntryParams.parse(request.params);
+      return world(request.params).w.revisions(id);
+    });
+
+    app.get("/api/worlds/:world/entries/:id/revisions/:rev", async (request) => {
+      const { id, rev } = RevisionParams.parse(request.params);
+      return world(request.params).w.revision(id, rev);
+    });
+
+    app.post("/api/worlds/:world/entries/:id/revisions/:rev/restore", async (request) => {
+      const { id, rev } = RevisionParams.parse(request.params);
+      const { id: worldId, w } = world(request.params);
+      w.restoreRevision(id, rev);
+      registry.touch(worldId);
+      return { id, ...w.entryState(id) };
+    });
+
+    app.post("/api/worlds/:world/relations", async (request, reply) => {
+      const { id: worldId, w } = world(request.params);
+      const id = w.createRelation(RelationInputSchema.parse(request.body));
+      registry.touch(worldId);
+      return reply.code(201).send({ id });
+    });
+
+    app.delete("/api/worlds/:world/relations/:id", async (request, reply) => {
+      const { id } = EntryParams.parse(request.params);
+      const { id: worldId, w } = world(request.params);
+      w.deleteRelation(id);
+      registry.touch(worldId);
+      return reply.code(204).send();
+    });
+
+    app.get("/api/worlds/:world/search", async (request) => {
+      const { q, limit } = z
+        .object({ q: z.string().default(""), limit: z.coerce.number().int().min(1).max(100).default(20) })
+        .parse(request.query);
+      return world(request.params).w.search(q, limit);
+    });
+  };
+}

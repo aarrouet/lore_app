@@ -15,10 +15,13 @@
   "dependencies": {
     "@lore/core": "workspace:*",
     "@lore/fixtures": "workspace:*",
+    "better-sqlite3": "^13.2.0",
     "fastify": "^5.12.8",
+    "ulid": "^3.0.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
     "tsx": "^4.23.15"
   }
 }
