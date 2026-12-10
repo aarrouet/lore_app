@@ -8,13 +8,21 @@
 import { z } from "zod";
 import { CalendarSchema } from "./calendar.js";
 import { DateSpanSchema } from "./dates.js";
-import { EntryTypeSchema, RelationKindSchema } from "./defaults.js";
+import { EntryTypeSchema, FieldDefSchema, FieldValueSchema, RelationKindSchema } from "./defaults.js";
 import { type Filter, resolveTimeRef } from "./filter.js";
 import { type TimeRange, TimeRangeSchema, isValidAt, overlaps } from "./time.js";
 
 export const STATUSES = ["idea", "draft", "canon", "retconned"] as const;
 
-export const AliasSchema = z.object({ name: z.string().min(1), valid: TimeRangeSchema.optional() });
+/** The typed dates behind a TimeRange, kept for display and re-encoding. */
+export const RangeSpansSchema = z.object({ start: DateSpanSchema.nullable(), end: DateSpanSchema.nullable() });
+export type RangeSpans = z.infer<typeof RangeSpansSchema>;
+
+export const AliasSchema = z.object({
+  name: z.string().min(1),
+  valid: TimeRangeSchema.optional(),
+  spans: RangeSpansSchema.optional(),
+});
 
 export const EntrySchema = z.object({
   id: z.string().min(1),
@@ -30,6 +38,8 @@ export const EntrySchema = z.object({
   /** The dates as typed, for display. */
   timeStart: DateSpanSchema.optional(),
   timeEnd: DateSpanSchema.optional(),
+  /** Rich text body (TipTap / ProseMirror JSON). */
+  body: z.unknown().optional(),
 });
 export type Entry = z.infer<typeof EntrySchema>;
 
@@ -41,6 +51,7 @@ export const RelationSchema = z.object({
   role: z.string().optional(),
   note: z.string().optional(),
   valid: TimeRangeSchema.optional(),
+  spans: RangeSpansSchema.optional(),
 });
 export type Relation = z.infer<typeof RelationSchema>;
 
@@ -48,6 +59,7 @@ export const PlacementSchema = z.object({
   entry: z.string().min(1),
   parent: z.string().min(1),
   valid: TimeRangeSchema.optional(),
+  spans: RangeSpansSchema.optional(),
 });
 export type Placement = z.infer<typeof PlacementSchema>;
 
@@ -58,11 +70,22 @@ export const EventDetailSchema = z.object({
 });
 export type EventDetail = z.infer<typeof EventDetailSchema>;
 
+export const FieldValueRecordSchema = z.object({
+  entry: z.string().min(1),
+  field: z.string().min(1),
+  value: FieldValueSchema,
+  valid: TimeRangeSchema.optional(),
+  spans: RangeSpansSchema.optional(),
+});
+export type FieldValueRecord = z.infer<typeof FieldValueRecordSchema>;
+
 export const WorldDataSchema = z.object({
   name: z.string().min(1),
   calendars: z.array(CalendarSchema).min(1),
   types: z.array(EntryTypeSchema),
   relationKinds: z.array(RelationKindSchema),
+  fields: z.array(FieldDefSchema).default([]),
+  fieldValues: z.array(FieldValueRecordSchema).default([]),
   entries: z.array(EntrySchema),
   relations: z.array(RelationSchema),
   placements: z.array(PlacementSchema),
@@ -225,9 +248,10 @@ export class WorldIndex {
     return id === place || this.ancestorsAt(id, t).includes(place);
   }
 
+  /** Entries directly inside `place` at t that exist at t. */
   childrenAt(place: string, t: number): string[] {
     return (this.placementsByParent.get(place) ?? [])
-      .filter((p) => isValidAt(p.valid, t))
+      .filter((p) => isValidAt(p.valid, t) && this.existsAt(p.entry, t))
       .map((p) => p.entry);
   }
 

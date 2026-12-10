@@ -246,3 +246,33 @@ export function formatSpan(
 export function daysInMonth(cal: CompiledCalendar, year: number, month: number): number {
   return monthLength(cal, year, month);
 }
+
+/* ------------------------------------------------------------------ */
+/* Back to text (the inverse of parseDate / parseRange)                */
+/* ------------------------------------------------------------------ */
+
+/** Write a span in the text format, so it can be edited and parsed again. */
+export function spanToText(span: DateSpan, ctx: { defaultCalendarId: string }): string {
+  const e = span.entered;
+  let text = String(e.year);
+  if (e.month !== undefined) text += `-${pad(e.month)}`;
+  if (e.day !== undefined) text += `-${pad(e.day)}`;
+  if (e.hour !== undefined) text += `T${pad(e.hour)}:${pad(e.minute ?? 0)}`;
+  if (e.second !== undefined) text += `:${pad(e.second)}`;
+  if (span.circa) text = `c.${text}`;
+  if (span.calendarId !== ctx.defaultCalendarId) text = `${span.calendarId}:${text}`;
+  return text;
+}
+
+/** Inverse of parseRange. A single date whose start and end are the same span is written once. */
+export function rangeToText(
+  start: DateSpan | null | undefined,
+  end: DateSpan | null | undefined,
+  ctx: { defaultCalendarId: string },
+): string {
+  if (!start && !end) return "";
+  if (start && end && start.start === end.start && start.end === end.end && start.calendarId === end.calendarId) {
+    return spanToText(start, ctx);
+  }
+  return `${start ? spanToText(start, ctx) : ""}..${end ? spanToText(end, ctx) : ""}`;
+}

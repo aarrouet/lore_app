@@ -11,8 +11,12 @@ import { z } from "zod";
 import {
   type CompiledCalendar,
   type DateTextContext,
+  DEFAULT_FIELDS,
   DEFAULT_RELATION_KINDS,
   DEFAULT_TYPES,
+  type FieldValueRecord,
+  FieldValueSchema,
+  type RangeSpans,
   type Calendar,
   CalendarSchema,
   type Entry,
@@ -24,7 +28,9 @@ import {
   type TimeRange,
   WorldDataSchema,
   type WorldData,
+  bodyFromMarkup,
   compileCalendar,
+  extractMentions,
   parseRange,
 } from "@lore/core";
 
@@ -49,6 +55,18 @@ const EntryFixtureSchema = z
     parent: KeySchema.optional(),
     participants: z.array(z.object({ key: KeySchema, role: z.string().min(1) }).strict()).default([]),
     causes: z.array(KeySchema).default([]),
+    /** Page text; paragraphs separated by blank lines, links as [[key]] or [[key|label]]. */
+    body: z.string().optional(),
+    /** Infobox values: a plain value, or a list of values with time ranges. */
+    fields: z
+      .record(
+        z.string(),
+        z.union([
+          FieldValueSchema,
+          z.array(z.object({ value: FieldValueSchema, time: z.string().optional() }).strict()),
+        ]),
+      )
+      .default({}),
   })
   .strict();
 export type EntryFixture = z.infer<typeof EntryFixtureSchema>;
@@ -132,10 +150,14 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     }
   }
 
-  const range = (text: string | undefined, where: string): TimeRange | undefined => {
+  const range = (
+    text: string | undefined,
+    where: string,
+  ): { valid: TimeRange; spans: RangeSpans } | undefined => {
     if (text === undefined) return undefined;
     try {
-      return parseRange(text, dateContext).range;
+      const parsed = parseRange(text, dateContext);
+      return { valid: parsed.range, spans: { start: parsed.start, end: parsed.end } };
     } catch (err) {
       throw new Error(`${where}: ${(err as Error).message}`, { cause: err });
     }
@@ -154,6 +176,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
   const placements: Placement[] = [];
   const events: EventDetail[] = [];
   const relations: Relation[] = [];
+  const fieldValues: FieldValueRecord[] = [];
   const levelOf = new Map<string, string>();
   const keys = new Set<string>();
 
@@ -172,10 +195,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       id: f.key,
       type: f.type,
       title: f.title,
-      aliases: f.aliases.map((a) => {
-        const valid = range(a.time, `${file} alias "${a.name}"`);
-        return valid ? { name: a.name, valid } : { name: a.name };
-      }),
+      aliases: f.aliases.map((a) => ({ name: a.name, ...range(a.time, `${file} alias "${a.name}"`) })),
       summary: f.summary,
       importance: f.importance,
       tags: f.tags,
@@ -188,8 +208,13 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     }
     entries.push(entry);
     for (const p of f.parents) {
-      const valid = range(p.time, `${file} parent ${p.key}`);
-      placements.push(valid ? { entry: f.key, parent: p.key, valid } : { entry: f.key, parent: p.key });
+      placements.push({ entry: f.key, parent: p.key, ...range(p.time, `${file} parent ${p.key}`) });
+    }
+    for (const [field, raw] of Object.entries(f.fields)) {
+      const list = Array.isArray(raw) ? raw : [{ value: raw }];
+      for (const item of list) {
+        fieldValues.push({ entry: f.key, field, value: item.value, ...range(item.time, `${file} field ${field}`) });
+      }
     }
     if (isEventType(f.type)) {
       const detail: EventDetail = { entry: f.key };
@@ -215,9 +240,13 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
 
   relationFixtures.forEach(({ fixture: r, file }, i) => {
     if (!kindIds.has(r.kind)) throw new Error(`${file}: unknown relation kind "${r.kind}"`);
-    const rel: Relation = { id: `${r.kind}:${r.from}:${r.to}:${i}`, kind: r.kind, from: r.from, to: r.to };
-    const valid = range(r.time, file);
-    if (valid) rel.valid = valid;
+    const rel: Relation = {
+      id: `${r.kind}:${r.from}:${r.to}:${i}`,
+      kind: r.kind,
+      from: r.from,
+      to: r.to,
+      ...range(r.time, file),
+    };
     if (r.role) rel.role = r.role;
     if (r.note) rel.note = r.note;
     relations.push(rel);
@@ -235,12 +264,39 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     missing(r.from, `Relation ${r.id}`);
     missing(r.to, `Relation ${r.id}`);
   }
+  const titleOf = new Map(entries.map((e) => [e.id, e.title]));
+  for (const { fixture: f } of entryFixtures) {
+    if (f.body === undefined) continue;
+    const body = bodyFromMarkup(f.body, (id) => titleOf.get(id));
+    for (const id of extractMentions(body)) missing(id, `Body of ${f.key}`);
+    const entry = entries.find((e) => e.id === f.key) as Entry;
+    entry.body = body;
+  }
+  const fieldKeys = new Map(DEFAULT_FIELDS.map((d) => [`${d.type}:${d.key}`, d]));
+  const typeOf = new Map(entries.map((e) => [e.id, e.type]));
+  for (const v of fieldValues) {
+    let def;
+    for (let t: string | undefined = typeOf.get(v.entry); t !== undefined && !def; t = typeParent.get(t)) {
+      def = fieldKeys.get(`${t}:${v.field}`);
+    }
+    if (!def) throw new Error(`Entry ${v.entry} has no field "${v.field}"`);
+    if (def.kind === "entry") {
+      if (typeof v.value !== "object") throw new Error(`Field ${v.entry}.${v.field} must link an entry`);
+      missing(v.value.entry, `Field ${v.entry}.${v.field}`);
+    }
+    if (def.kind === "number" && typeof v.value !== "number") throw new Error(`Field ${v.entry}.${v.field} must be a number`);
+    if (def.kind === "choice" && !def.options?.includes(String(v.value))) {
+      throw new Error(`Field ${v.entry}.${v.field}: "${String(v.value)}" is not one of its choices`);
+    }
+  }
 
   const data = WorldDataSchema.parse({
     name: world.name,
     calendars: calendarDefs,
     types: DEFAULT_TYPES,
     relationKinds: DEFAULT_RELATION_KINDS,
+    fields: DEFAULT_FIELDS,
+    fieldValues,
     entries,
     relations,
     placements,

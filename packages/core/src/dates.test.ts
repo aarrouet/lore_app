@@ -136,3 +136,31 @@ describe("editing a calendar after dates exist", () => {
     expect(kept.entered).toEqual(span.entered);
   });
 });
+
+describe("writing dates back as text", () => {
+  it("round-trips every supported form", async () => {
+    const { rangeToText } = await import("./index.js");
+    for (const text of [
+      "1574",
+      "1574-05-30",
+      "1574-01-01T10:30",
+      "1574-01-01T10:30:15",
+      "-400",
+      "c.1440",
+      "julian:1453-05-29",
+      "julian:c.1453",
+      "1618..1648",
+      "1707..",
+      "..-145",
+    ]) {
+      const parsed = parseRange(text, ctx);
+      expect(rangeToText(parsed.start, parsed.end, ctx)).toBe(text);
+    }
+  });
+
+  it("writes BC input in astronomical years", async () => {
+    const { rangeToText } = await import("./index.js");
+    const parsed = parseRange("44-03-15 BC", ctx);
+    expect(rangeToText(parsed.start, parsed.end, ctx)).toBe("-43-03-15");
+  });
+});
