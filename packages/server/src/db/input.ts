@@ -42,3 +42,15 @@ export type EntryCreate = z.infer<typeof EntryCreateSchema>;
 
 /** The full editable state of an entry, as stored in revisions. */
 export type EntryState = Required<Omit<EntryPatch, "body">> & { body: unknown };
+
+export const RelationInputSchema = z
+  .object({
+    kind: z.string().min(1),
+    from: z.string().min(1),
+    to: z.string().min(1),
+    role: z.string().max(200).optional(),
+    note: z.string().max(2000).optional(),
+    time: timeText.optional(),
+  })
+  .strict();
+export type RelationInput = z.infer<typeof RelationInputSchema>;

@@ -1,0 +1,383 @@
+/** Create or edit an entry. Dates are typed as text, e.g. "1519..1556", "44 BC" or "julian:1453-05-29". */
+import { useMemo, useState } from "react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { Link, useNavigate, useParams, useSearchParams } from "react-router";
+import { type FieldDef, type FieldValue, STATUSES, fieldsForType } from "@lore/core";
+import { type EntryState, api } from "../api.js";
+import { Editor } from "../components/Editor.js";
+import { EntryPicker } from "../components/EntryPicker.js";
+import { useCursor, useWorld, useWorldId } from "../hooks.js";
+import { isA, typeTree } from "../time.js";
+
+const blank = (type: string): EntryState => ({
+  type,
+  title: "",
+  summary: "",
+  body: null,
+  importance: 3,
+  status: "canon",
+  tags: [],
+  time: "",
+  aliases: [],
+  fields: [],
+  parents: [],
+  location: null,
+  parentEvent: null,
+});
+
+export function EntryEdit() {
+  const world = useWorldId();
+  const id = useParams().id;
+  const [params] = useSearchParams();
+  const { data: info } = useWorld();
+  const { data: saved, error: loadError } = useQuery({
+    queryKey: ["entry", world, id],
+    queryFn: () => api.entry(world, id!),
+    enabled: !!id,
+    // Always start editing from what is stored now.
+    staleTime: 0,
+  });
+  if (loadError) return <p className="error">{loadError.message}</p>;
+  if (!info || (id && !saved)) return <p>Loading…</p>;
+  if (!saved) return <EntryForm key="new" initial={blank(params.get("type") ?? "note")} />;
+  const { id: savedId, ...initial } = saved;
+  return <EntryForm key={savedId} id={savedId} initial={initial} />;
+}
+
+function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
+  const world = useWorldId();
+  const { data: info } = useWorld();
+  const { to } = useCursor();
+  const navigate = useNavigate();
+  const qc = useQueryClient();
+  const [state, setState] = useState<EntryState>(initial);
+  const [tagText, setTagText] = useState(initial.tags.join(", "));
+  const [error, setError] = useState<string | null>(null);
+  const [saving, setSaving] = useState(false);
+
+  const fieldDefs = useMemo(
+    () => (info ? fieldsForType(state.type, info.types, info.fields) : []),
+    [info, state.type],
+  );
+  if (!info) return null;
+  const set = <K extends keyof EntryState>(k: K, v: EntryState[K]) => setState({ ...state, [k]: v });
+  const isPlace = isA(info.types, state.type, "place");
+  const isEvent = isA(info.types, state.type, "event");
+
+  const save = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSaving(true);
+    setError(null);
+    const tags = tagText
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const clean = <T extends { time?: string }>(rows: T[]) =>
+      rows.map((r) => (r.time?.trim() ? r : { ...r, time: undefined }));
+    const body: EntryState = {
+      ...state,
+      tags,
+      aliases: clean(state.aliases.filter((a) => a.name.trim())),
+      fields: clean(
+        state.fields.filter((f) => f.value !== "" && !(typeof f.value === "object" && !f.value.entry)),
+      ),
+      parents: clean(state.parents.filter((p) => p.parent)),
+      location: isEvent ? state.location : null,
+      parentEvent: isEvent ? state.parentEvent : null,
+    };
+    if (!isPlace) body.parents = [];
+    try {
+      const savedId = id
+        ? (await api.updateEntry(world, id, body)).id
+        : (await api.createEntry(world, body)).id;
+      await qc.invalidateQueries({ queryKey: ["view", world] });
+      await qc.invalidateQueries({ queryKey: ["entry", world] });
+      await qc.invalidateQueries({ queryKey: ["world", world] });
+      void navigate(to(`/e/${savedId}`));
+    } catch (ex) {
+      setError((ex as Error).message);
+      setSaving(false);
+    }
+  };
+
+  const remove = async () => {
+    if (!id) return;
+    await api.deleteEntry(world, id);
+    await qc.invalidateQueries({ queryKey: ["world", world] });
+    void navigate(to("/list"));
+  };
+
+  return (
+    <form className="edit" onSubmit={save}>
+      <h1>{id ? `Edit ${initial.title}` : "New entry"}</h1>
+      <div className="row">
+        <label>
+          Title <input value={state.title} onChange={(e) => set("title", e.target.value)} required />
+        </label>
+        <label>
+          Type{" "}
+          <select value={state.type} onChange={(e) => set("type", e.target.value)}>
+            {typeTree(info.types).map(({ type, depth }) => (
+              <option key={type.id} value={type.id}>
+                {"  ".repeat(depth)}
+                {type.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Status{" "}
+          <select value={state.status} onChange={(e) => set("status", e.target.value)}>
+            {STATUSES.map((s) => (
+              <option key={s}>{s}</option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Importance{" "}
+          <select value={state.importance} onChange={(e) => set("importance", Number(e.target.value))}>
+            {[1, 2, 3, 4, 5].map((n) => (
+              <option key={n} value={n}>
+                {n}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+      <label>
+        {isEvent ? "Date" : "Exists"}{" "}
+        <input
+          value={state.time}
+          onChange={(e) => set("time", e.target.value)}
+          placeholder="e.g. 27 BC..476-09-04, 1574, c.1440, julian:1453-05-29"
+        />
+      </label>
+      <label>
+        Summary <textarea rows={2} value={state.summary} onChange={(e) => set("summary", e.target.value)} />
+      </label>
+      <label>
+        Tags{" "}
+        <input value={tagText} onChange={(e) => setTagText(e.target.value)} placeholder="comma, separated" />
+      </label>
+
+      <fieldset>
+        <legend>Body</legend>
+        <p className="muted">Type @ to link another entry.</p>
+        <Editor world={world} value={state.body} onChange={(doc) => set("body", doc)} />
+      </fieldset>
+
+      {fieldDefs.length > 0 && (
+        <fieldset>
+          <legend>Facts</legend>
+          {fieldDefs.map((def) => (
+            <FieldRows
+              key={`${def.type}.${def.key}`}
+              world={world}
+              def={def}
+              rows={state.fields.filter((f) => f.field === def.key)}
+              onChange={(rows) =>
+                set("fields", [...state.fields.filter((f) => f.field !== def.key), ...rows])
+              }
+            />
+          ))}
+        </fieldset>
+      )}
+
+      <Rows
+        legend="Other names"
+        rows={state.aliases}
+        empty={{ name: "" }}
+        onChange={(rows) => set("aliases", rows)}
+        render={(row, update) => (
+          <input
+            aria-label="Other name"
+            value={row.name}
+            onChange={(e) => update({ ...row, name: e.target.value })}
+          />
+        )}
+      />
+
+      {isPlace && (
+        <Rows
+          legend="Inside"
+          rows={state.parents}
+          empty={{ parent: "" }}
+          onChange={(rows) => set("parents", rows)}
+          render={(row, update) => (
+            <EntryPicker
+              world={world}
+              label="Parent place"
+              value={row.parent}
+              onPick={(h) => update({ ...row, parent: h?.id ?? "" })}
+            />
+          )}
+        />
+      )}
+
+      {isEvent && (
+        <fieldset>
+          <legend>Event</legend>
+          <label>
+            Where{" "}
+            <EntryPicker
+              world={world}
+              label="Where"
+              value={state.location}
+              onPick={(h) => set("location", h?.id ?? null)}
+            />
+          </label>
+          <label>
+            Part of{" "}
+            <EntryPicker
+              world={world}
+              label="Part of"
+              value={state.parentEvent}
+              onPick={(h) => set("parentEvent", h?.id ?? null)}
+            />
+          </label>
+        </fieldset>
+      )}
+
+      {error && (
+        <p className="error" role="alert">
+          {error}
+        </p>
+      )}
+      <div className="row">
+        <button type="submit" disabled={saving}>
+          Save
+        </button>
+        <Link to={id ? to(`/e/${id}`) : to("")}>Cancel</Link>
+        {id && <DeleteButton onConfirm={remove} />}
+      </div>
+    </form>
+  );
+}
+
+function DeleteButton({ onConfirm }: { onConfirm: () => void }) {
+  const [asking, setAsking] = useState(false);
+  return asking ? (
+    <span role="alert">
+      Delete this entry for good?{" "}
+      <button type="button" className="danger" onClick={onConfirm}>
+        Yes, delete
+      </button>
+      <button type="button" onClick={() => setAsking(false)}>
+        Cancel
+      </button>
+    </span>
+  ) : (
+    <button type="button" className="danger" onClick={() => setAsking(true)}>
+      Delete entry
+    </button>
+  );
+}
+
+/** A list of rows, each with an optional time range, that can be added and removed. */
+function Rows<T extends { time?: string }>({
+  legend,
+  rows,
+  empty,
+  onChange,
+  render,
+  timed = true,
+}: {
+  legend: string;
+  rows: T[];
+  empty: T;
+  onChange: (rows: T[]) => void;
+  render: (row: T, update: (row: T) => void) => React.ReactNode;
+  timed?: boolean;
+}) {
+  const update = (i: number) => (row: T) => onChange(rows.map((r, j) => (j === i ? row : r)));
+  return (
+    <fieldset>
+      <legend>{legend}</legend>
+      {rows.map((row, i) => (
+        <div className="row" key={i}>
+          {render(row, update(i))}
+          {timed && (
+            <input
+              aria-label={`${legend} time`}
+              placeholder="when, e.g. 330..1453"
+              value={row.time ?? ""}
+              onChange={(e) => update(i)({ ...row, time: e.target.value })}
+            />
+          )}
+          <button type="button" aria-label="Remove" onClick={() => onChange(rows.filter((_, j) => j !== i))}>
+            ×
+          </button>
+        </div>
+      ))}
+      <button type="button" onClick={() => onChange([...rows, { ...empty }])}>
+        Add
+      </button>
+    </fieldset>
+  );
+}
+
+type FieldRow = { field: string; value: FieldValue; time?: string };
+
+function FieldRows({
+  world,
+  def,
+  rows,
+  onChange,
+}: {
+  world: string;
+  def: FieldDef;
+  rows: FieldRow[];
+  onChange: (rows: FieldRow[]) => void;
+}) {
+  const empty: FieldRow = { field: def.key, value: def.kind === "entry" ? { entry: "" } : "" };
+  const shown = rows.length > 0 || def.timeVarying ? rows : [empty];
+  const input = (row: FieldRow, update: (r: FieldRow) => void) => {
+    const label = def.label;
+    if (def.kind === "entry")
+      return (
+        <EntryPicker
+          world={world}
+          label={label}
+          value={typeof row.value === "object" ? row.value.entry : ""}
+          onPick={(h) => update({ ...row, value: { entry: h?.id ?? "" } })}
+        />
+      );
+    if (def.kind === "choice")
+      return (
+        <select
+          aria-label={label}
+          value={String(row.value)}
+          onChange={(e) => update({ ...row, value: e.target.value })}
+        >
+          <option value="">—</option>
+          {def.options?.map((o) => (
+            <option key={o}>{o}</option>
+          ))}
+        </select>
+      );
+    if (def.kind === "number")
+      return (
+        <input
+          aria-label={label}
+          type="number"
+          value={row.value === "" ? "" : Number(row.value)}
+          onChange={(e) => update({ ...row, value: e.target.value === "" ? "" : Number(e.target.value) })}
+        />
+      );
+    return (
+      <input
+        aria-label={label}
+        value={String(row.value)}
+        onChange={(e) => update({ ...row, value: e.target.value })}
+      />
+    );
+  };
+
+  if (!def.timeVarying)
+    return (
+      <label className="field">
+        {def.label} {input(shown[0] ?? empty, (r) => onChange([r]))}
+      </label>
+    );
+  return <Rows legend={def.label} rows={shown} empty={empty} onChange={onChange} render={input} />;
+}

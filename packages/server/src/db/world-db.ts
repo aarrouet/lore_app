@@ -28,7 +28,7 @@ import {
   reencodeSpan,
 } from "@lore/core";
 import { InputError, NotFoundError } from "../errors.js";
-import { type EntryCreate, type EntryPatch, type EntryState } from "./input.js";
+import { type EntryCreate, type EntryPatch, type EntryState, type RelationInput } from "./input.js";
 import { SPANNED_TABLES, WORLD_MIGRATIONS, migrate } from "./schema.js";
 
 /** SQL condition "row is valid at @t" for a table alias. */
@@ -247,6 +247,12 @@ export class WorldDb {
     tx();
     this.calendarCache = null;
     this.typeCache = null;
+    // Every imported entry starts with one version, so later edits can be undone back to it.
+    const insRev = this.db.prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)");
+    this.db.transaction(() => {
+      const at = now();
+      for (const e of data.entries) insRev.run(e.id, at, JSON.stringify(this.entryState(e.id)));
+    })();
   }
 
   /** Everything in the world, in the same shape importData accepts. */
@@ -748,6 +754,37 @@ export class WorldDb {
       this.db.prepare("DELETE FROM entries_fts WHERE id = ?").run(id);
       this.db.prepare("DELETE FROM entries WHERE id = ?").run(id);
     })();
+  }
+
+  /** Add a relation between two entries. Time is text such as "1519..1556". */
+  createRelation(input: RelationInput): string {
+    const kind = this.relationKinds().find((k) => k.id === input.kind);
+    if (!kind) throw new InputError(`Unknown relation kind "${input.kind}"`);
+    this.requireEntry(input.from, "Relation source");
+    this.requireEntry(input.to, "Relation target");
+    if (input.from === input.to) throw new InputError("A relation needs two different entries");
+    const id = ulid().toLowerCase();
+    const time = this.parseTime(input.time, "Relation time");
+    this.db
+      .prepare(
+        `INSERT INTO relations (id, kind, from_id, to_id, role, note, valid_start, valid_end, start_span, end_span)
+         VALUES (@id, @kind, @from, @to, @role, @note, @valid_start, @valid_end, @start_span, @end_span)`,
+      )
+      .run({
+        id,
+        kind: input.kind,
+        from: input.from,
+        to: input.to,
+        role: input.role?.trim() || null,
+        note: input.note?.trim() || null,
+        ...spanColumns(time?.valid, time?.spans),
+      });
+    return id;
+  }
+
+  deleteRelation(id: string): void {
+    const res = this.db.prepare("DELETE FROM relations WHERE id = ?").run(id);
+    if (res.changes === 0) throw new NotFoundError(`No relation "${id}"`);
   }
 
   private insertTags(id: string, tags: readonly string[]): void {

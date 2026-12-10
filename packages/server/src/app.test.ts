@@ -176,6 +176,44 @@ describe("entries", () => {
     expect((await call("GET", url(`/entries/${id}/view`))).status).toBe(404);
   });
 
+  it("gives every imported entry a first version to go back to", async () => {
+    const revs = (await call("GET", url("/entries/galileo/revisions"))).body;
+    expect(revs.length).toBeGreaterThanOrEqual(1);
+    const original = revs.at(-1).id;
+    await call("PATCH", url("/entries/galileo"), { summary: "Changed." });
+    await call("POST", url(`/entries/galileo/revisions/${original}/restore`));
+    expect((await call("GET", url("/entries/galileo"))).body.summary).toBe("Astronomer and physicist.");
+  });
+
+  it("adds a dated relation, shows it only in its years, then deletes it", async () => {
+    await call("POST", url("/entries"), {
+      id: "hadrian",
+      type: "character",
+      title: "Hadrian",
+      time: "76-01-24..138-07-10",
+    });
+    const created = await call("POST", url("/relations"), {
+      kind: "ruler_of",
+      from: "hadrian",
+      to: "roman-empire",
+      time: "117-08-08..138-07-10",
+      role: "Emperor",
+    });
+    expect(created.status).toBe(201);
+    const rulersAt = async (year: number) =>
+      (await call("GET", url(`/entries/roman-empire/view?t=${t(year)}`))).body.relations
+        .filter((r: { kind: string }) => r.kind === "ruler_of")
+        .map((r: { other: { id: string }; role: string }) => [r.other.id, r.role]);
+    expect(await rulersAt(120)).toEqual([["hadrian", "Emperor"]]);
+    expect(await rulersAt(200)).toEqual([]);
+    expect((await call("DELETE", url(`/relations/${created.body.id}`))).status).toBe(204);
+    expect(await rulersAt(120)).toEqual([]);
+    expect((await call("DELETE", url(`/relations/${created.body.id}`))).status).toBe(404);
+    const bad = await call("POST", url("/relations"), { kind: "ruler_of", from: "hadrian", to: "nowhere" });
+    expect(bad.status).toBe(400);
+    expect(bad.body.error).toMatch(/nowhere/);
+  });
+
   it("rejects invalid entries with readable errors", async () => {
     const bad = await call("POST", url("/entries"), { type: "city", title: "Atlantis", time: "1900-02-29" });
     expect(bad.status).toBe(400);

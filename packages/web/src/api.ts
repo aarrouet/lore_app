@@ -1,0 +1,170 @@
+/** Typed calls to the local server. Every path starts with /api, which Vite proxies in development. */
+import type { Calendar, EntryType, FieldDef, FieldValue, RelationKind } from "@lore/core";
+
+export class ApiError extends Error {
+  constructor(
+    message: string,
+    readonly status: number,
+  ) {
+    super(message);
+  }
+}
+
+async function request<T>(method: string, path: string, body?: unknown): Promise<T> {
+  const res = await fetch(`/api${path}`, {
+    method,
+    headers: body === undefined ? {} : { "Content-Type": "application/json" },
+    body: body === undefined ? undefined : JSON.stringify(body),
+  });
+  if (res.status === 204) return undefined as T;
+  const data = (await res.json().catch(() => ({}))) as { error?: string };
+  if (!res.ok) throw new ApiError(data.error ?? `Request failed (${res.status})`, res.status);
+  return data as T;
+}
+
+export interface WorldInfo {
+  id: string;
+  name: string;
+  createdAt: string;
+  updatedAt: string;
+}
+export interface WorldDetail extends WorldInfo {
+  calendars: Calendar[];
+  standardCalendarId: string;
+  types: EntryType[];
+  fields: FieldDef[];
+  relationKinds: RelationKind[];
+  counts: Record<string, number>;
+  tags: { tag: string; count: number }[];
+}
+export interface EntrySummary {
+  id: string;
+  type: string;
+  title: string;
+  summary: string;
+  importance: number;
+  status: string;
+}
+export interface SearchHit extends EntrySummary {
+  snippet: string;
+}
+export interface Ref {
+  id: string;
+  name: string;
+  type: string;
+}
+export interface Shown {
+  text: string;
+  ref?: Ref;
+  time: string | null;
+}
+export interface EntryView {
+  entry: {
+    id: string;
+    type: string;
+    typeName: string;
+    title: string;
+    name: string;
+    summary: string;
+    body: unknown;
+    importance: number;
+    status: string;
+    tags: string[];
+    aliases: { name: string; time: string | null }[];
+    time: string | null;
+    updatedAt: string;
+  };
+  existsAtT: boolean;
+  breadcrumb: Ref[];
+  fields: {
+    key: string;
+    label: string;
+    kind: string;
+    timeVarying: boolean;
+    current: Shown | null;
+    history: (Shown & { current: boolean })[];
+  }[];
+  relations: {
+    id: string;
+    kind: string;
+    category: string;
+    label: string;
+    other: Ref;
+    role: string | null;
+    note: string | null;
+    time: string | null;
+  }[];
+  children: Ref[];
+  events: (Ref & { date: string | null })[];
+  location: Ref | null;
+  parentEvent: Ref | null;
+  subEvents: (Ref & { date: string | null })[];
+  backlinks: Ref[];
+  links: Record<string, { name: string; exists: boolean }>;
+}
+/** The editable state of an entry. Dates are text such as "1519..1556" or "44 BC". */
+export interface EntryState {
+  type: string;
+  title: string;
+  summary: string;
+  body: unknown;
+  importance: number;
+  status: string;
+  tags: string[];
+  time: string;
+  aliases: { name: string; time?: string }[];
+  fields: { field: string; value: FieldValue; time?: string }[];
+  parents: { parent: string; time?: string }[];
+  location: string | null;
+  parentEvent: string | null;
+}
+export type EntryPatch = Partial<EntryState>;
+
+const w = (world: string) => `/worlds/${encodeURIComponent(world)}`;
+const e = (world: string, id: string) => `${w(world)}/entries/${encodeURIComponent(id)}`;
+
+export const api = {
+  worlds: () => request<WorldInfo[]>("GET", "/worlds"),
+  createWorld: (name: string, template: "blank" | "earth") =>
+    request<WorldInfo>("POST", "/worlds", { name, template }),
+  importWorld: (file: unknown, name?: string) =>
+    request<WorldInfo>("POST", "/worlds/import", { ...(file as object), ...(name ? { name } : {}) }),
+  world: (id: string) => request<WorldDetail>("GET", w(id)),
+  renameWorld: (id: string, name: string) => request<WorldInfo>("PATCH", w(id), { name }),
+  duplicateWorld: (id: string) => request<WorldInfo>("POST", `${w(id)}/duplicate`, {}),
+  deleteWorld: (id: string) => request<void>("DELETE", w(id)),
+  exportUrl: (id: string) => `/api${w(id)}/export`,
+  saveCalendar: (world: string, calendar: unknown, mode: "keep-labels" | "keep-moments") =>
+    request<{ reencoded: number }>(
+      "PUT",
+      `${w(world)}/calendars/${encodeURIComponent((calendar as { id: string }).id)}`,
+      { definition: calendar, mode },
+    ),
+
+  entries: (world: string, q: { type?: string; tag?: string; limit?: number; offset?: number } = {}) => {
+    const params = new URLSearchParams();
+    for (const [k, v] of Object.entries(q)) if (v !== undefined && v !== "") params.set(k, String(v));
+    return request<{ items: EntrySummary[]; total: number }>("GET", `${w(world)}/entries?${params}`);
+  },
+  search: (world: string, q: string, limit = 10) =>
+    request<SearchHit[]>("GET", `${w(world)}/search?q=${encodeURIComponent(q)}&limit=${limit}`),
+  view: (world: string, id: string, t: number) => request<EntryView>("GET", `${e(world, id)}/view?t=${t}`),
+  entry: (world: string, id: string) => request<EntryState & { id: string }>("GET", e(world, id)),
+  createEntry: (world: string, input: EntryPatch & { id?: string; type: string; title: string }) =>
+    request<{ id: string }>("POST", `${w(world)}/entries`, input),
+  updateEntry: (world: string, id: string, patch: EntryPatch) =>
+    request<EntryState & { id: string }>("PATCH", e(world, id), patch),
+  deleteEntry: (world: string, id: string) => request<void>("DELETE", e(world, id)),
+  revisions: (world: string, id: string) =>
+    request<{ id: number; at: string }[]>("GET", `${e(world, id)}/revisions`),
+  revision: (world: string, id: string, rev: number) =>
+    request<EntryState>("GET", `${e(world, id)}/revisions/${rev}`),
+  restore: (world: string, id: string, rev: number) =>
+    request<EntryState>("POST", `${e(world, id)}/revisions/${rev}/restore`),
+  addRelation: (
+    world: string,
+    input: { kind: string; from: string; to: string; role?: string; note?: string; time?: string },
+  ) => request<{ id: string }>("POST", `${w(world)}/relations`, input),
+  deleteRelation: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/relations/${encodeURIComponent(id)}`),
+};

@@ -1,7 +1,7 @@
 import type { FastifyPluginAsync } from "fastify";
 import { z } from "zod";
 import { STATUSES } from "@lore/core";
-import { EntryCreateSchema, EntryPatchSchema } from "../db/input.js";
+import { EntryCreateSchema, EntryPatchSchema, RelationInputSchema } from "../db/input.js";
 import type { WorldRegistry } from "../db/registry.js";
 import { entryView } from "../wiki/view.js";
 
@@ -84,6 +84,21 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
       w.restoreRevision(id, rev);
       registry.touch(worldId);
       return { id, ...w.entryState(id) };
+    });
+
+    app.post("/api/worlds/:world/relations", async (request, reply) => {
+      const { id: worldId, w } = world(request.params);
+      const id = w.createRelation(RelationInputSchema.parse(request.body));
+      registry.touch(worldId);
+      return reply.code(201).send({ id });
+    });
+
+    app.delete("/api/worlds/:world/relations/:id", async (request, reply) => {
+      const { id } = EntryParams.parse(request.params);
+      const { id: worldId, w } = world(request.params);
+      w.deleteRelation(id);
+      registry.touch(worldId);
+      return reply.code(204).send();
     });
 
     app.get("/api/worlds/:world/search", async (request) => {
