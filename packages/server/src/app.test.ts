@@ -116,6 +116,56 @@ describe("entries", () => {
     expect((await view(331)).links["constantinople"].name).toBe("Constantinople");
   });
 
+  it("ends relations when either side stops existing, and fills in the end date", async () => {
+    const view = async (id: string, year: number) =>
+      (await call("GET", url(`/entries/${id}/view?t=${t(year)}`))).body;
+    // Habsburg control of Bohemia was typed "from 1526" with no end date. The Habsburg Monarchy
+    // entry ends in 1804, so the relation ends then.
+    const habsburg1600 = await view("habsburg-monarchy", 1600);
+    const bohemia = habsburg1600.relations.find((r: any) => r.other.id === "kingdom-of-bohemia");
+    expect(bohemia.time).toMatch(/1526 – .*1804/);
+
+    // Charles V is dead in 1600: nothing holds at that date, but the full list keeps it all.
+    const charles1600 = await view("charles-v", 1600);
+    expect(charles1600.existsAtT).toBe(false);
+    expect(charles1600.relations).toEqual([]);
+    expect(charles1600.allRelations.length).toBeGreaterThan(5);
+    expect(charles1600.allRelations.every((r: any) => r.current === false)).toBe(true);
+    const father = charles1600.allRelations.find((r: any) => r.other.id === "philip-ii-of-spain");
+    expect(father.time).toMatch(/1527 – .*1558/);
+
+    // A living person keeps relations with the living only.
+    const elizabeth = await view("elizabeth-i", 1580);
+    const names = elizabeth.relations.map((r: any) => r.other.id);
+    expect(names).toContain("mary-queen-of-scots");
+    expect((await view("elizabeth-i", 1590)).relations.map((r: any) => r.other.id)).not.toContain(
+      "mary-queen-of-scots",
+    );
+  });
+
+  it("lists the events someone took part in with full date ranges", async () => {
+    const view = (await call("GET", url(`/entries/charles-v/view?t=${t(1520)}`))).body;
+    const events = view.participation.map((p: any) => p.other.id);
+    expect(events.indexOf("diet-of-worms")).toBeLessThan(events.indexOf("battle-of-pavia"));
+    const worms = view.participation.find((p: any) => p.other.id === "diet-of-worms");
+    expect(worms.time).toBe("28 January 1521 – 25 May 1521");
+    expect(view.relations.some((r: any) => r.kind === "participated_in")).toBe(false);
+    const war = (await call("GET", url(`/entries/thirty-years-war/view?t=${t(1620)}`))).body;
+    expect(war.subEvents.find((e: any) => e.id === "defenestration-of-prague").date).toBe("23 May 1618");
+    expect(war.entry.time).toBe("1618 – 1648");
+  });
+
+  it("lists and counts only what exists at a date when asked", async () => {
+    const at1600 = (await call("GET", url(`/entries?type=character&at=${t(1600)}&limit=500`))).body;
+    const ids = at1600.items.map((e: { id: string }) => e.id);
+    expect(ids).toContain("galileo");
+    expect(ids).not.toContain("julius-caesar");
+    const all = (await call("GET", url(`/entries?type=character&limit=500`))).body;
+    expect(all.total).toBeGreaterThan(at1600.total);
+    const counts = (await call("GET", url(`/counts?t=${t(1600)}`))).body;
+    expect(counts.character).toBe(at1600.total);
+  });
+
   it("shows breadcrumbs, children, events and backlinks", async () => {
     const v = (await call("GET", url(`/entries/constantinople/view?t=${t(1500)}`))).body;
     expect(v.breadcrumb.map((b: { id: string }) => b.id)).toEqual([
@@ -145,7 +195,8 @@ describe("entries", () => {
       "destruction-of-carthage",
     ]);
     expect(v.location.id).toBe("europe");
-    expect(v.relations.filter((r: { label: string }) => r.label === "had participant").length).toBe(2);
+    expect(v.participation.filter((r: { label: string }) => r.label === "had participant").length).toBe(2);
+    expect(v.relations.some((r: { kind: string }) => r.kind === "participated_in")).toBe(false);
   });
 
   it("creates a page that links another, then edits it and keeps the history", async () => {

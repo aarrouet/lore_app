@@ -33,7 +33,7 @@ test("write the Roman Empire page, link Julius Caesar, and see the ruler change 
   await open(page, "Roman Empire", "Roman Empire");
   await expect(page.getByRole("heading", { level: 1, name: "Roman Empire" })).toBeVisible();
 
-  const relations = page.getByRole("region", { name: "Relations" });
+  const relations = page.getByTestId("current-relations");
   await expect(relations).toContainText("Constantine the Great");
   await expect(page.getByTestId("field-capital")).toContainText("Rome");
 
@@ -131,8 +131,47 @@ test("a dated relation added on a page only shows in its years", async ({ page }
     .click();
   await page.getByLabel("Relation time").fill("43 BC..40 BC");
   await page.getByRole("button", { name: "Add", exact: true }).click();
-  const relations = page.getByRole("region", { name: "Relations" });
+  const relations = page.getByTestId("current-relations");
   await expect(relations).toContainText("friend of");
   await setDate(page, "35 BC");
   await expect(relations).not.toContainText("friend of");
+  await page.getByText(/All relations, at any date/).click();
+  await expect(page.locator(".all-relations")).toContainText("43 BC – 40 BC");
+
+  // A relation added outside the current date says why it is not shown.
+  await page.getByRole("button", { name: "Add a relation" }).click();
+  await page.getByLabel("Relation", { exact: true }).selectOption({ label: "enemy of" });
+  await page.getByRole("combobox", { name: "Other entry" }).fill("Pompey");
+  await page
+    .getByRole("option", { name: /^Pompey/ })
+    .first()
+    .click();
+  await page.getByLabel("Relation time").fill("49 BC..48 BC");
+  await page.getByRole("button", { name: "Add", exact: true }).click();
+  await expect(page.getByRole("status")).toContainText("does not show on 35 BC");
+  await expect(relations).not.toContainText("Pompey");
+});
+
+test("lists, counts and relations follow the date", async ({ page }) => {
+  await openEarth(page, "Earth lists");
+  await setDate(page, "1600");
+  await page.getByRole("link", { name: /^Character/ }).click();
+  const list = page.locator(".entry-list");
+  await expect(list).toContainText("Galileo Galilei");
+  await expect(list).not.toContainText("Julius Caesar");
+  const onlyExisting = page.getByLabel(/only those that exist on 1600/);
+  await onlyExisting.click();
+  await expect(onlyExisting).not.toBeChecked();
+  await expect(list).toContainText("Charles V");
+
+  // Charles V died in 1558: in 1600 nothing holds, but his whole story is one click away.
+  await open(page, "Charles V", "Charles V");
+  await expect(page.getByRole("note")).toContainText("Does not exist in 1600");
+  await expect(page.getByRole("region", { name: "Relations" })).toContainText(
+    "this entry does not exist then",
+  );
+  await expect(page.getByRole("region", { name: "Took part in" })).toContainText("Battle of Pavia");
+  await setDate(page, "1540");
+  await expect(page.getByTestId("current-relations")).toContainText("Philip II of Spain");
+  await expect(page.getByTestId("current-relations")).toContainText(/1527 – .*1558/);
 });

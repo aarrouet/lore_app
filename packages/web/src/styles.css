@@ -291,3 +291,13 @@ ul.inline {
   grid-template-columns: 18em 1fr;
   gap: 1em;
 }
+.relations dd.not-current {
+  opacity: 0.6;
+}
+.all-relations {
+  margin: 0.8em 0;
+}
+.all-relations summary {
+  cursor: pointer;
+  color: var(--muted);
+}

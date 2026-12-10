@@ -58,6 +58,18 @@ export interface Shown {
   ref?: Ref;
   time: string | null;
 }
+export interface RelationView {
+  id: string;
+  kind: string;
+  category: string;
+  label: string;
+  other: Ref;
+  role: string | null;
+  note: string | null;
+  /** Dates, clipped to the lifespans of both ends, e.g. "1526 – 1804". */
+  time: string | null;
+  current: boolean;
+}
 export interface EntryView {
   entry: {
     id: string;
@@ -84,16 +96,12 @@ export interface EntryView {
     current: Shown | null;
     history: (Shown & { current: boolean })[];
   }[];
-  relations: {
-    id: string;
-    kind: string;
-    category: string;
-    label: string;
-    other: Ref;
-    role: string | null;
-    note: string | null;
-    time: string | null;
-  }[];
+  /** Relations that hold at the time cursor (both ends exist and the dates match). */
+  relations: RelationView[];
+  /** Every relation, whatever the date; `current` marks those that hold at the cursor. */
+  allRelations: RelationView[];
+  /** Events this entry took part in, or the participants of this event, oldest first. */
+  participation: RelationView[];
   children: Ref[];
   events: (Ref & { date: string | null })[];
   location: Ref | null;
@@ -141,7 +149,12 @@ export const api = {
       { definition: calendar, mode },
     ),
 
-  entries: (world: string, q: { type?: string; tag?: string; limit?: number; offset?: number } = {}) => {
+  counts: (world: string, t?: number) =>
+    request<Record<string, number>>("GET", `${w(world)}/counts${t === undefined ? "" : `?t=${t}`}`),
+  entries: (
+    world: string,
+    q: { type?: string; tag?: string; at?: number; limit?: number; offset?: number } = {},
+  ) => {
     const params = new URLSearchParams();
     for (const [k, v] of Object.entries(q)) if (v !== undefined && v !== "") params.set(k, String(v));
     return request<{ items: EntrySummary[]; total: number }>("GET", `${w(world)}/entries?${params}`);

@@ -93,6 +93,8 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
       await qc.invalidateQueries({ queryKey: ["view", world] });
       await qc.invalidateQueries({ queryKey: ["entry", world] });
       await qc.invalidateQueries({ queryKey: ["world", world] });
+      await qc.invalidateQueries({ queryKey: ["counts", world] });
+      await qc.invalidateQueries({ queryKey: ["entries", world] });
       void navigate(to(`/e/${savedId}`));
     } catch (ex) {
       setError((ex as Error).message);
@@ -104,6 +106,8 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
     if (!id) return;
     await api.deleteEntry(world, id);
     await qc.invalidateQueries({ queryKey: ["world", world] });
+    await qc.invalidateQueries({ queryKey: ["counts", world] });
+    await qc.invalidateQueries({ queryKey: ["entries", world] });
     void navigate(to("/list"));
   };
 

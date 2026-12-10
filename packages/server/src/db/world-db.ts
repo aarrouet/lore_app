@@ -35,6 +35,10 @@ import { SPANNED_TABLES, WORLD_MIGRATIONS, migrate } from "./schema.js";
 export const validAt = (alias: string) =>
   `(${alias}.valid_start IS NULL OR ${alias}.valid_start <= @t) AND (${alias}.valid_end IS NULL OR ${alias}.valid_end > @t)`;
 
+/** SQL condition: the entry with this alias exists at @t. */
+export const existsAt = (alias: string) =>
+  `(${alias}.time_start IS NULL OR ${alias}.time_start <= @t) AND (${alias}.time_end IS NULL OR ${alias}.time_end > @t)`;
+
 interface EntryRow {
   id: string;
   type: string;
@@ -830,6 +834,8 @@ export class WorldDb {
     tag?: string;
     status?: string;
     title?: string;
+    /** Only entries that exist at this moment (entries without dates always do). */
+    at?: number;
     limit?: number;
     offset?: number;
   }): {
@@ -855,6 +861,10 @@ export class WorldDb {
       where.push("e.title LIKE @title ESCAPE '\\'");
       params.title = `%${q.title.replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
     }
+    if (q.at !== undefined) {
+      where.push(existsAt("e"));
+      params.t = q.at;
+    }
     const clause = where.length ? `WHERE ${where.join(" AND ")}` : "";
     const total = (
       this.db.prepare(`SELECT count(*) AS n FROM entries e ${clause}`).get(params) as { n: number }
@@ -869,8 +879,12 @@ export class WorldDb {
   }
 
   /** Number of entries per type (own type only). */
-  countByType(): Record<string, number> {
-    const rows = this.db.prepare("SELECT type, count(*) AS n FROM entries GROUP BY type").all() as {
+  countByType(at?: number): Record<string, number> {
+    const rows = this.db
+      .prepare(
+        `SELECT type, count(*) AS n FROM entries e ${at === undefined ? "" : `WHERE ${existsAt("e")}`} GROUP BY type`,
+      )
+      .all({ t: at }) as {
       type: string;
       n: number;
     }[];
@@ -1017,6 +1031,40 @@ export class WorldDb {
     })[];
   }
 
+  /** Every relation of an entry, whatever its dates, with the lifespans of both ends. */
+  allRelations(id: string) {
+    return this.db
+      .prepare(
+        `SELECT r.*, k.forward, k.reverse, k.category, k.symmetric,
+                f.time_start AS from_start, f.time_end AS from_end, f.time_start_span AS from_start_span, f.time_end_span AS from_end_span,
+                o.time_start AS to_start, o.time_end AS to_end, o.time_start_span AS to_start_span, o.time_end_span AS to_end_span
+         FROM relations r JOIN relation_kinds k ON k.id = r.kind
+         JOIN entries f ON f.id = r.from_id JOIN entries o ON o.id = r.to_id
+         WHERE r.from_id = @id OR r.to_id = @id
+         ORDER BY k.category, r.kind, COALESCE(r.valid_start, f.time_start, o.time_start)`,
+      )
+      .all({ id }) as (SpannedRow & {
+      id: string;
+      kind: string;
+      from_id: string;
+      to_id: string;
+      role: string | null;
+      note: string | null;
+      forward: string;
+      reverse: string;
+      category: string;
+      symmetric: number;
+      from_start: number | null;
+      from_end: number | null;
+      from_start_span: string | null;
+      from_end_span: string | null;
+      to_start: number | null;
+      to_end: number | null;
+      to_start_span: string | null;
+      to_end_span: string | null;
+    })[];
+  }
+
   fieldValues(id: string) {
     return (
       this.db
@@ -1047,10 +1095,10 @@ export class WorldDb {
   subEvents(id: string) {
     return this.db
       .prepare(
-        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, e.time_start_span FROM event_details d
+        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, e.time_start_span, e.time_end_span FROM event_details d
          JOIN entries e ON e.id = d.entry_id WHERE d.parent_event_id = ? ORDER BY e.time_start`,
       )
-      .all(id) as (EntrySummary & { time_start_span: string | null })[];
+      .all(id) as (EntrySummary & { time_start_span: string | null; time_end_span: string | null })[];
   }
 
   /** The most important events located in a place or anywhere inside it (at any time). */
@@ -1062,12 +1110,15 @@ export class WorldDb {
            UNION SELECT p.entry_id, sub.depth + 1 FROM placements p JOIN sub ON p.parent_id = sub.id WHERE sub.depth < 50
          )
          SELECT * FROM (
-           SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, e.time_start, e.time_start_span FROM event_details d
+           SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, e.time_start, e.time_start_span, e.time_end_span FROM event_details d
            JOIN entries e ON e.id = d.entry_id WHERE d.location_id IN (SELECT id FROM sub)
            ORDER BY e.importance DESC, e.time_start LIMIT @limit
          ) ORDER BY time_start`,
       )
-      .all({ id: placeId, limit }) as (EntrySummary & { time_start_span: string | null })[];
+      .all({ id: placeId, limit }) as (EntrySummary & {
+      time_start_span: string | null;
+      time_end_span: string | null;
+    })[];
   }
 
   /** Titles of many entries at once (for links in a body). */

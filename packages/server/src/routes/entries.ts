@@ -17,6 +17,8 @@ const ListQuery = z.object({
   tag: z.string().optional(),
   status: z.enum(STATUSES).optional(),
   title: z.string().optional(),
+  /** Only entries that exist at this moment. */
+  at: z.coerce.number().int().optional(),
   limit: z.coerce.number().int().min(1).max(500).default(50),
   offset: z.coerce.number().int().min(0).default(0),
 });
@@ -31,6 +33,11 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
     app.get("/api/worlds/:world/entries", async (request) => {
       const { w } = world(request.params);
       return w.listEntries(ListQuery.parse(request.query));
+    });
+
+    app.get("/api/worlds/:world/counts", async (request) => {
+      const { t } = z.object({ t: z.coerce.number().int().optional() }).parse(request.query);
+      return world(request.params).w.countByType(t);
     });
 
     app.post("/api/worlds/:world/entries", async (request, reply) => {

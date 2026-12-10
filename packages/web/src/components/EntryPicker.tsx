@@ -44,7 +44,7 @@ export function EntryPicker({
     setShownValue(value);
     setText(value ?? "");
   }
-  const { data: hits = [] } = useQuery({
+  const { data: hits = [], isFetched } = useQuery({
     queryKey: ["search", world, q],
     queryFn: () => api.search(world, q, 8),
     enabled: open && q.length > 0,
@@ -79,12 +79,19 @@ export function EntryPicker({
         onKeyDown={(e) => {
           if (e.key === "ArrowDown") setActive((a) => Math.min(a + 1, hits.length - 1));
           else if (e.key === "ArrowUp") setActive((a) => Math.max(a - 1, 0));
-          else if (e.key === "Enter" && hits[active]) {
+          else if (e.key === "Enter" && open && hits[active]) {
             e.preventDefault();
             pick(hits[active]);
           } else if (e.key === "Escape") setOpen(false);
         }}
       />
+      {open && q.length > 0 && isFetched && hits.length === 0 && (
+        <ul className="picker-list" role="listbox" id={listId}>
+          <li className="muted" aria-disabled="true">
+            No entry matches “{q}”.
+          </li>
+        </ul>
+      )}
       {open && hits.length > 0 && (
         <ul className="picker-list" role="listbox" id={listId}>
           {hits.map((h, i) => (

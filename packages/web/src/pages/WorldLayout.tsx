@@ -1,6 +1,8 @@
 /** Frame of a world: top bar with search and the time cursor, sidebar with entry types. */
 import { useState } from "react";
 import { Link, NavLink, Outlet, useNavigate } from "react-router";
+import { useQuery } from "@tanstack/react-query";
+import { api } from "../api.js";
 import { EntryPicker } from "../components/EntryPicker.js";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 import { countWithChildren, typeTree } from "../time.js";
@@ -11,6 +13,13 @@ export function WorldLayout() {
   const { text, cursor, setText, to } = useCursor();
   const [draft, setDraft] = useState(text);
   const navigate = useNavigate();
+  // Sidebar counts follow the date box.
+  const t = cursor.ok ? cursor.t : undefined;
+  const { data: countsAt } = useQuery({
+    queryKey: ["counts", worldId, t],
+    queryFn: () => api.counts(worldId, t),
+    placeholderData: (prev) => prev,
+  });
   const [shownText, setShownText] = useState(text);
   if (text !== shownText) {
     setShownText(text);
@@ -73,7 +82,7 @@ export function WorldLayout() {
             All entries
           </NavLink>
           {typeTree(world.types).map(({ type, depth }) => {
-            const n = countWithChildren(world.types, world.counts, type.id);
+            const n = countWithChildren(world.types, countsAt ?? world.counts, type.id);
             if (n === 0) return null;
             return (
               <Link

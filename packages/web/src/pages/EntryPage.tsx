@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useParams } from "react-router";
-import { type EntryView, type Ref, api } from "../api.js";
+import { type EntryView, type Ref, type RelationView, api } from "../api.js";
 import { Body } from "../body.js";
 import { EntryPicker } from "../components/EntryPicker.js";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
@@ -153,14 +153,14 @@ function Infobox({ view, link }: { view: EntryView; link: (r: Ref) => React.Reac
 function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.ReactNode }) {
   const world = useWorldId();
   const { data: info } = useWorld();
+  const { cursor } = useCursor();
   const qc = useQueryClient();
   const [adding, setAdding] = useState(false);
+  const [notice, setNotice] = useState<string | null>(null);
   const remove = useMutation({
     mutationFn: (rid: string) => api.deleteRelation(world, rid),
     onSuccess: () => qc.invalidateQueries({ queryKey: ["view", world] }),
   });
-  const groups = new Map<string, EntryView["relations"]>();
-  for (const r of view.relations) groups.set(r.label, [...(groups.get(r.label) ?? []), r]);
   const dated = (items: (Ref & { date: string | null })[]) => (
     <ul>
       {items.map((e) => (
@@ -170,40 +170,68 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
       ))}
     </ul>
   );
+  const isEvent = view.participation.some((p) => p.label === "had participant");
+  const dateLabel = cursor.ok ? cursor.label : "this date";
 
   return (
     <>
       <section aria-label="Relations">
         <h2>Relations</h2>
-        {groups.size === 0 && <p className="muted">None at this date.</p>}
-        <dl className="relations">
-          {[...groups].map(([label, rels]) => (
-            <div key={label}>
-              <dt>{label}</dt>
-              {rels.map((r) => (
-                <dd key={r.id}>
-                  {link(r.other)}
-                  {r.role && <> ({r.role})</>}
-                  {r.time && <small className="muted"> {r.time}</small>}
-                  {r.note && <div className="muted">{r.note}</div>}
-                  <button
-                    className="link"
-                    aria-label={`Remove ${label} ${r.other.name}`}
-                    onClick={() => remove.mutate(r.id)}
-                  >
-                    ×
-                  </button>
-                </dd>
-              ))}
-            </div>
-          ))}
-        </dl>
+        {view.relations.length === 0 && (
+          <p className="muted">
+            {view.existsAtT
+              ? `None on ${dateLabel}.`
+              : `None on ${dateLabel}: this entry does not exist then.`}
+          </p>
+        )}
+        <div data-testid="current-relations">
+          <RelationList relations={view.relations} link={link} onRemove={(id) => remove.mutate(id)} />
+        </div>
+        {notice && (
+          <p className="notice" role="status">
+            {notice}
+          </p>
+        )}
+        {view.allRelations.length > view.relations.length && (
+          <details className="all-relations">
+            <summary>All relations, at any date ({view.allRelations.length})</summary>
+            <RelationList relations={view.allRelations} link={link} onRemove={(id) => remove.mutate(id)} />
+          </details>
+        )}
         {adding && info ? (
-          <AddRelation entryId={view.entry.id} kinds={info.relationKinds} onDone={() => setAdding(false)} />
+          <AddRelation
+            entryId={view.entry.id}
+            kinds={info.relationKinds.filter((k) => k.id !== "participated_in")}
+            onDone={(message) => {
+              setAdding(false);
+              setNotice(message);
+            }}
+          />
         ) : (
-          <button onClick={() => setAdding(true)}>Add a relation</button>
+          <button
+            onClick={() => {
+              setAdding(true);
+              setNotice(null);
+            }}
+          >
+            Add a relation
+          </button>
         )}
       </section>
+      {view.participation.length > 0 && (
+        <section aria-label={isEvent ? "Participants" : "Took part in"}>
+          <h2>{isEvent ? "Participants" : "Took part in"}</h2>
+          <ul>
+            {view.participation.map((p) => (
+              <li key={p.id} className={p.current ? "current" : ""}>
+                {link(p.other)}
+                {p.role && <> ({p.role})</>}
+                {!isEvent && p.time && <small className="muted"> {p.time}</small>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {view.children.length > 0 && (
         <section>
           <h2>Places inside</h2>
@@ -240,6 +268,43 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
   );
 }
 
+function RelationList({
+  relations,
+  link,
+  onRemove,
+}: {
+  relations: RelationView[];
+  link: (r: Ref) => React.ReactNode;
+  onRemove: (id: string) => void;
+}) {
+  const groups = new Map<string, RelationView[]>();
+  for (const r of relations) groups.set(r.label, [...(groups.get(r.label) ?? []), r]);
+  return (
+    <dl className="relations">
+      {[...groups].map(([label, rels]) => (
+        <div key={label}>
+          <dt>{label}</dt>
+          {rels.map((r) => (
+            <dd key={r.id} className={r.current ? "" : "not-current"}>
+              {link(r.other)}
+              {r.role && <> ({r.role})</>}
+              {r.time && <small className="muted"> {r.time}</small>}
+              {r.note && <div className="muted">{r.note}</div>}
+              <button
+                className="link"
+                aria-label={`Remove ${label} ${r.other.name}`}
+                onClick={() => onRemove(r.id)}
+              >
+                ×
+              </button>
+            </dd>
+          ))}
+        </div>
+      ))}
+    </dl>
+  );
+}
+
 function AddRelation({
   entryId,
   kinds,
@@ -247,9 +312,10 @@ function AddRelation({
 }: {
   entryId: string;
   kinds: { id: string; forward: string; reverse: string; symmetric: boolean }[];
-  onDone: () => void;
+  onDone: (message: string | null) => void;
 }) {
   const world = useWorldId();
+  const { cursor } = useCursor();
   const qc = useQueryClient();
   // "ruler_of:out" means this entry is the ruler; "ruler_of:in" means it is ruled by the other.
   const [kind, setKind] = useState(`${kinds[0]?.id}:out`);
@@ -271,18 +337,31 @@ function AddRelation({
       className="card add-relation"
       onSubmit={async (e) => {
         e.preventDefault();
-        if (!other) return setErr("Pick the other entry");
+        if (!other) return setErr("Pick the other entry from the list that appears as you type.");
         const [k, dir] = kind.split(":") as [string, string];
         try {
-          await api.addRelation(world, {
+          const { id } = await api.addRelation(world, {
             kind: k,
             from: dir === "out" ? entryId : other,
             to: dir === "out" ? other : entryId,
             ...(time.trim() ? { time } : {}),
             ...(role.trim() ? { role } : {}),
           });
+          if (!cursor.ok) return onDone(null);
+          // Tell the user when the new relation is hidden at the current date.
+          const view = await qc.fetchQuery({
+            queryKey: ["view", world, entryId, cursor.t],
+            queryFn: () => api.view(world, entryId, cursor.t),
+            staleTime: 0,
+          });
           await qc.invalidateQueries({ queryKey: ["view", world] });
-          onDone();
+          const added = view.allRelations.find((r) => r.id === id);
+          onDone(
+            added && !added.current
+              ? `Added. It does not show on ${cursor.label} because it holds ${added.time ?? "at other dates"}` +
+                  " (a relation only holds while both entries exist). It is listed under “All relations”."
+              : null,
+          );
         } catch (ex) {
           setErr((ex as Error).message);
         }
@@ -312,7 +391,7 @@ function AddRelation({
         Role <input aria-label="Role" value={role} onChange={(e) => setRole(e.target.value)} />
       </label>
       <button type="submit">Add</button>
-      <button type="button" onClick={onDone}>
+      <button type="button" onClick={() => onDone(null)}>
         Cancel
       </button>
       {err && <p className="error">{err}</p>}
