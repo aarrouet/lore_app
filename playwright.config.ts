@@ -14,6 +14,11 @@ export default defineConfig({
       url: "http://127.0.0.1:3001/api/health",
       reuseExistingServer: true,
     },
-    { command: "pnpm --filter @lore/web dev", url: "http://127.0.0.1:5173", reuseExistingServer: true },
+    {
+      command: "pnpm --filter @lore/web dev",
+      url: "http://127.0.0.1:5173",
+      reuseExistingServer: !process.env.CI,
+      timeout: 120_000,
+    },
   ],
 });
