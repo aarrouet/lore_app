@@ -1,0 +1,174 @@
+[
+  { "kind": "parent_of", "from": "philip-ii-of-macedon", "to": "alexander-the-great" },
+  {
+    "kind": "parent_of",
+    "from": "julius-caesar",
+    "to": "augustus",
+    "role": "adoptive",
+    "time": "44 BC..",
+    "note": "Adopted in Caesar's will."
+  },
+
+  { "kind": "mentor_of", "from": "aristotle", "to": "alexander-the-great", "time": "343 BC..340 BC" },
+  {
+    "kind": "allied_with",
+    "from": "julius-caesar",
+    "to": "pompey",
+    "time": "60 BC..53 BC",
+    "note": "First Triumvirate."
+  },
+  {
+    "kind": "rival_of",
+    "from": "julius-caesar",
+    "to": "pompey",
+    "time": "49 BC..julian:48-09-28 BC",
+    "note": "Caesar's civil war."
+  },
+  { "kind": "lover_of", "from": "julius-caesar", "to": "cleopatra", "time": "48 BC..julian:44-03-15 BC" },
+  { "kind": "lover_of", "from": "mark-antony", "to": "cleopatra", "time": "41 BC..30 BC" },
+  {
+    "kind": "allied_with",
+    "from": "augustus",
+    "to": "mark-antony",
+    "time": "43 BC..33 BC",
+    "note": "Second Triumvirate."
+  },
+  { "kind": "enemy_of", "from": "augustus", "to": "mark-antony", "time": "32 BC..30 BC" },
+  { "kind": "enemy_of", "from": "hernan-cortes", "to": "moctezuma-ii", "time": "1519..1520" },
+
+  { "kind": "serves", "from": "marco-polo", "to": "kublai-khan", "time": "1275..1292" },
+  { "kind": "serves", "from": "joan-of-arc", "to": "kingdom-of-france", "time": "1429..julian:1431-05-30" },
+  {
+    "kind": "serves",
+    "from": "leonardo-da-vinci",
+    "to": "kingdom-of-france",
+    "time": "1516..julian:1519-05-02"
+  },
+  { "kind": "serves", "from": "christopher-columbus", "to": "spain", "time": "1492..1504" },
+  { "kind": "serves", "from": "hernan-cortes", "to": "spain", "time": "1519..1540" },
+
+  { "kind": "ruler_of", "from": "philip-ii-of-macedon", "to": "macedonia", "time": "359 BC..336 BC" },
+  { "kind": "ruler_of", "from": "alexander-the-great", "to": "macedonia", "time": "336 BC..323 BC" },
+  { "kind": "ruler_of", "from": "ashoka", "to": "maurya-empire", "time": "c.268 BC..232 BC" },
+  { "kind": "ruler_of", "from": "qin-shi-huang", "to": "qin-dynasty", "time": "221 BC..210 BC" },
+  { "kind": "ruler_of", "from": "cleopatra", "to": "ptolemaic-kingdom", "time": "51 BC..30 BC" },
+  {
+    "kind": "ruler_of",
+    "from": "augustus",
+    "to": "roman-empire",
+    "time": "julian:27-01-16 BC..julian:14-08-19"
+  },
+  {
+    "kind": "ruler_of",
+    "from": "constantine-the-great",
+    "to": "roman-empire",
+    "time": "306..julian:337-05-22"
+  },
+  { "kind": "ruler_of", "from": "justinian", "to": "byzantine-empire", "time": "527..julian:565-11-14" },
+  {
+    "kind": "ruler_of",
+    "from": "charlemagne",
+    "to": "carolingian-empire",
+    "time": "julian:800-12-25..julian:814-01-28"
+  },
+  { "kind": "ruler_of", "from": "harun-al-rashid", "to": "abbasid-caliphate", "time": "786..809" },
+  {
+    "kind": "ruler_of",
+    "from": "william-the-conqueror",
+    "to": "kingdom-of-england",
+    "time": "julian:1066-12-25..julian:1087-09-09"
+  },
+  { "kind": "ruler_of", "from": "genghis-khan", "to": "mongol-empire", "time": "1206..1227" },
+  { "kind": "ruler_of", "from": "kublai-khan", "to": "mongol-empire", "time": "1260..1294" },
+  {
+    "kind": "ruler_of",
+    "from": "mehmed-ii",
+    "to": "ottoman-empire",
+    "time": "1444..1446",
+    "note": "First reign."
+  },
+  {
+    "kind": "ruler_of",
+    "from": "mehmed-ii",
+    "to": "ottoman-empire",
+    "time": "1451..julian:1481-05-03",
+    "note": "Second reign."
+  },
+  { "kind": "ruler_of", "from": "moctezuma-ii", "to": "aztec-empire", "time": "1502..1520" },
+  { "kind": "ruler_of", "from": "suleiman", "to": "ottoman-empire", "time": "1520..1566" },
+  { "kind": "ruler_of", "from": "akbar", "to": "mughal-empire", "time": "1556..1605" },
+  {
+    "kind": "ruler_of",
+    "from": "elizabeth-i",
+    "to": "kingdom-of-england",
+    "time": "julian:1558-11-17..julian:1603-03-24"
+  },
+  { "kind": "ruler_of", "from": "louis-xiv", "to": "kingdom-of-france", "time": "1643-05-14..1715-09-01" },
+  { "kind": "ruler_of", "from": "peter-the-great", "to": "tsardom-of-russia", "time": "1682..1721" },
+  { "kind": "ruler_of", "from": "peter-the-great", "to": "russian-empire", "time": "1721..1725" },
+  {
+    "kind": "leader_of",
+    "from": "george-washington",
+    "to": "united-states",
+    "time": "1789-04-30..1797-03-04"
+  },
+  { "kind": "ruler_of", "from": "napoleon", "to": "french-empire", "time": "1804-05-18..1814-04-06" },
+  {
+    "kind": "ruler_of",
+    "from": "napoleon",
+    "to": "french-empire",
+    "time": "1815-03-20..1815-06-22",
+    "note": "The Hundred Days."
+  },
+  { "kind": "ruler_of", "from": "queen-victoria", "to": "united-kingdom", "time": "1837-06-20..1901-01-22" },
+
+  { "kind": "member_of", "from": "philip-ii-of-macedon", "to": "argead-dynasty" },
+  { "kind": "member_of", "from": "alexander-the-great", "to": "argead-dynasty" },
+  { "kind": "member_of", "from": "augustus", "to": "julio-claudian-dynasty" },
+  { "kind": "member_of", "from": "genghis-khan", "to": "house-of-borjigin" },
+  { "kind": "member_of", "from": "kublai-khan", "to": "house-of-borjigin" },
+  { "kind": "member_of", "from": "mehmed-ii", "to": "ottoman-dynasty" },
+  { "kind": "member_of", "from": "suleiman", "to": "ottoman-dynasty" },
+  { "kind": "member_of", "from": "elizabeth-i", "to": "house-of-tudor" },
+  { "kind": "member_of", "from": "louis-xiv", "to": "house-of-bourbon" },
+  { "kind": "member_of", "from": "peter-the-great", "to": "house-of-romanov" },
+  { "kind": "member_of", "from": "martin-luther", "to": "protestantism", "time": "1517..julian:1546-02-18" },
+  { "kind": "leader_of", "from": "muhammad", "to": "islam", "time": "610..julian:632-06-08" },
+
+  { "kind": "born_in", "from": "julius-caesar", "to": "rome" },
+  { "kind": "born_in", "from": "augustus", "to": "rome" },
+  { "kind": "born_in", "from": "muhammad", "to": "mecca" },
+  { "kind": "born_in", "from": "marco-polo", "to": "venice" },
+  { "kind": "born_in", "from": "elizabeth-i", "to": "london" },
+  { "kind": "born_in", "from": "moctezuma-ii", "to": "mexico-city" },
+  { "kind": "born_in", "from": "peter-the-great", "to": "moscow" },
+
+  { "kind": "controls", "from": "roman-republic", "to": "italy", "time": "c.264 BC..julian:27-01-15 BC" },
+  {
+    "kind": "controls",
+    "from": "roman-empire",
+    "to": "italy",
+    "time": "julian:27-01-16 BC..julian:476-09-04"
+  },
+  { "kind": "controls", "from": "roman-empire", "to": "france", "time": "julian:27-01-16 BC..c.476" },
+  { "kind": "controls", "from": "roman-empire", "to": "greece", "time": "julian:27-01-16 BC..394" },
+  { "kind": "controls", "from": "roman-empire", "to": "british-isles", "time": "43..c.410" },
+  { "kind": "controls", "from": "ptolemaic-kingdom", "to": "egypt", "time": "305 BC..30 BC" },
+  { "kind": "controls", "from": "roman-empire", "to": "egypt", "time": "julian:27-01-16 BC..394" },
+  { "kind": "controls", "from": "byzantine-empire", "to": "greece", "time": "395..1204" },
+  { "kind": "controls", "from": "byzantine-empire", "to": "egypt", "time": "395..641" },
+  {
+    "kind": "controls",
+    "from": "byzantine-empire",
+    "to": "constantinople",
+    "time": "395..julian:1453-05-29"
+  },
+  { "kind": "controls", "from": "ottoman-empire", "to": "constantinople", "time": "julian:1453-05-30.." },
+  { "kind": "controls", "from": "kingdom-of-france", "to": "france", "time": "987..1792-09-21" },
+  { "kind": "controls", "from": "qin-dynasty", "to": "china", "time": "221 BC..206 BC" },
+  { "kind": "controls", "from": "han-dynasty", "to": "china", "time": "202 BC..220" },
+  { "kind": "controls", "from": "ming-dynasty", "to": "china", "time": "1368..1644" },
+  { "kind": "controls", "from": "qing-dynasty", "to": "china", "time": "1644..1912" },
+  { "kind": "controls", "from": "mughal-empire", "to": "india", "time": "1526..1857" },
+  { "kind": "controls", "from": "spain", "to": "mesoamerica", "time": "julian:1521-08-14..1821" }
+]

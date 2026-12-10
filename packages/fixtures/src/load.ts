@@ -1,0 +1,257 @@
+/**
+ * Loads fixture worlds (JSON files) into the core WorldData model.
+ *
+ * Fixture files use readable keys ("place:paris" is just "paris") and the
+ * date text format from @lore/core (e.g. "julian:1453-05-29", "44 BC").
+ */
+import { readFileSync, readdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { z } from "zod";
+import {
+  type CompiledCalendar,
+  type DateTextContext,
+  DEFAULT_RELATION_KINDS,
+  DEFAULT_TYPES,
+  type Calendar,
+  CalendarSchema,
+  type Entry,
+  type EventDetail,
+  GREGORIAN_STANDARD,
+  type Placement,
+  type Relation,
+  STATUSES,
+  type TimeRange,
+  WorldDataSchema,
+  type WorldData,
+  compileCalendar,
+  parseRange,
+} from "@lore/core";
+
+const here = dirname(fileURLToPath(import.meta.url));
+export const FIXTURES_DIR = join(here, "..");
+
+const KeySchema = z.string().regex(/^[a-z0-9][a-z0-9-]*$/, "keys are lowercase words joined by dashes");
+
+const EntryFixtureSchema = z
+  .object({
+    key: KeySchema,
+    type: z.string().min(1),
+    title: z.string().min(1),
+    summary: z.string().default(""),
+    importance: z.number().int().min(1).max(5).default(3),
+    tags: z.array(z.string()).default([]),
+    status: z.enum(STATUSES).default("canon"),
+    time: z.string().optional(),
+    aliases: z.array(z.object({ name: z.string().min(1), time: z.string().optional() }).strict()).default([]),
+    parents: z.array(z.object({ key: KeySchema, time: z.string().optional() }).strict()).default([]),
+    location: KeySchema.optional(),
+    parent: KeySchema.optional(),
+    participants: z.array(z.object({ key: KeySchema, role: z.string().min(1) }).strict()).default([]),
+    causes: z.array(KeySchema).default([]),
+  })
+  .strict();
+export type EntryFixture = z.infer<typeof EntryFixtureSchema>;
+
+const RelationFixtureSchema = z
+  .object({
+    kind: z.string().min(1),
+    from: KeySchema,
+    to: KeySchema,
+    time: z.string().optional(),
+    role: z.string().optional(),
+    note: z.string().optional(),
+  })
+  .strict();
+export type RelationFixture = z.infer<typeof RelationFixtureSchema>;
+
+const WorldFixtureSchema = z
+  .object({
+    name: z.string().min(1),
+    levels: z.array(z.string().min(1)).min(1),
+    calendars: z.array(
+      z.union([z.object({ use: z.literal("gregorian-standard") }).strict(), CalendarSchema]),
+    ),
+  })
+  .strict();
+
+export interface LoadedWorld {
+  data: WorldData;
+  calendars: Map<string, CompiledCalendar>;
+  dateContext: DateTextContext;
+  /** Level folder each entry came from. */
+  levelOf: Map<string, string>;
+}
+
+function readJson(path: string): unknown {
+  try {
+    return JSON.parse(readFileSync(path, "utf8"));
+  } catch (err) {
+    throw new Error(`Cannot read ${path}: ${(err as Error).message}`, { cause: err });
+  }
+}
+
+/** Load a fixture world. `upTo` stops after the named level (levels are nested, broad to narrow). */
+export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = {}): LoadedWorld {
+  const world = WorldFixtureSchema.parse(readJson(join(worldDir, "world.json")));
+  const calendarDefs: Calendar[] = world.calendars.map((c) => ("use" in c ? GREGORIAN_STANDARD : c));
+  const calendars = new Map(calendarDefs.map((c) => [c.id, compileCalendar(c)]));
+  const standard = calendarDefs.filter((c) => c.isStandard);
+  if (standard.length !== 1)
+    throw new Error(`A world needs exactly one standard calendar, found ${standard.length}`);
+  const dateContext: DateTextContext = { calendars, defaultCalendarId: (standard[0] as Calendar).id };
+
+  let levels = world.levels;
+  if (options.upTo !== undefined) {
+    const idx = levels.indexOf(options.upTo);
+    if (idx === -1) throw new Error(`Unknown level "${options.upTo}"; levels are ${levels.join(", ")}`);
+    levels = levels.slice(0, idx + 1);
+  }
+
+  const entryFixtures: { fixture: EntryFixture; level: string; file: string }[] = [];
+  const relationFixtures: { fixture: RelationFixture; file: string }[] = [];
+  for (const level of levels) {
+    const dir = join(worldDir, level);
+    for (const file of readdirSync(dir)
+      .filter((f) => f.endsWith(".json"))
+      .sort()) {
+      const raw = readJson(join(dir, file));
+      if (!Array.isArray(raw)) throw new Error(`${level}/${file} must contain a list`);
+      raw.forEach((item, i) => {
+        const where = `${level}/${file} item ${i}`;
+        if (file === "relations.json") {
+          const parsed = RelationFixtureSchema.safeParse(item);
+          if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
+          relationFixtures.push({ fixture: parsed.data, file: where });
+        } else {
+          const parsed = EntryFixtureSchema.safeParse(item);
+          if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
+          entryFixtures.push({ fixture: parsed.data, level, file: where });
+        }
+      });
+    }
+  }
+
+  const range = (text: string | undefined, where: string): TimeRange | undefined => {
+    if (text === undefined) return undefined;
+    try {
+      return parseRange(text, dateContext).range;
+    } catch (err) {
+      throw new Error(`${where}: ${(err as Error).message}`, { cause: err });
+    }
+  };
+
+  const typeIds = new Set(DEFAULT_TYPES.map((t) => t.id));
+  const typeParent = new Map(DEFAULT_TYPES.map((t) => [t.id, t.parent]));
+  const isEventType = (type: string): boolean => {
+    for (let t: string | undefined = type; t !== undefined; t = typeParent.get(t))
+      if (t === "event") return true;
+    return false;
+  };
+  const kindIds = new Set(DEFAULT_RELATION_KINDS.map((k) => k.id));
+
+  const entries: Entry[] = [];
+  const placements: Placement[] = [];
+  const events: EventDetail[] = [];
+  const relations: Relation[] = [];
+  const levelOf = new Map<string, string>();
+  const keys = new Set<string>();
+
+  for (const { fixture: f, level, file } of entryFixtures) {
+    if (keys.has(f.key)) throw new Error(`${file}: duplicate key "${f.key}"`);
+    keys.add(f.key);
+    if (!typeIds.has(f.type)) throw new Error(`${file}: unknown type "${f.type}"`);
+    levelOf.set(f.key, level);
+    let parsedTime: ReturnType<typeof parseRange> | undefined;
+    try {
+      parsedTime = f.time === undefined ? undefined : parseRange(f.time, dateContext);
+    } catch (err) {
+      throw new Error(`${file} (${f.key}) time: ${(err as Error).message}`, { cause: err });
+    }
+    const entry: Entry = {
+      id: f.key,
+      type: f.type,
+      title: f.title,
+      aliases: f.aliases.map((a) => {
+        const valid = range(a.time, `${file} alias "${a.name}"`);
+        return valid ? { name: a.name, valid } : { name: a.name };
+      }),
+      summary: f.summary,
+      importance: f.importance,
+      tags: f.tags,
+      status: f.status,
+    };
+    if (parsedTime) {
+      entry.time = parsedTime.range;
+      if (parsedTime.start) entry.timeStart = parsedTime.start;
+      if (parsedTime.end) entry.timeEnd = parsedTime.end;
+    }
+    entries.push(entry);
+    for (const p of f.parents) {
+      const valid = range(p.time, `${file} parent ${p.key}`);
+      placements.push(valid ? { entry: f.key, parent: p.key, valid } : { entry: f.key, parent: p.key });
+    }
+    if (isEventType(f.type)) {
+      const detail: EventDetail = { entry: f.key };
+      if (f.location) detail.location = f.location;
+      if (f.parent) detail.parent = f.parent;
+      events.push(detail);
+    } else if (f.location || f.parent || f.participants.length || f.causes.length) {
+      throw new Error(`${file}: only events can have a location, parent event, participants or causes`);
+    }
+    f.participants.forEach((p, i) =>
+      relations.push({
+        id: `${f.key}#participant-${i}`,
+        kind: "participated_in",
+        from: p.key,
+        to: f.key,
+        role: p.role,
+      }),
+    );
+    f.causes.forEach((c, i) =>
+      relations.push({ id: `${f.key}#caused-${i}`, kind: "caused", from: f.key, to: c }),
+    );
+  }
+
+  relationFixtures.forEach(({ fixture: r, file }, i) => {
+    if (!kindIds.has(r.kind)) throw new Error(`${file}: unknown relation kind "${r.kind}"`);
+    const rel: Relation = { id: `${r.kind}:${r.from}:${r.to}:${i}`, kind: r.kind, from: r.from, to: r.to };
+    const valid = range(r.time, file);
+    if (valid) rel.valid = valid;
+    if (r.role) rel.role = r.role;
+    if (r.note) rel.note = r.note;
+    relations.push(rel);
+  });
+
+  const missing = (key: string, where: string) => {
+    if (!keys.has(key)) throw new Error(`${where} refers to unknown key "${key}"`);
+  };
+  for (const p of placements) missing(p.parent, `Placement of ${p.entry}`);
+  for (const e of events) {
+    if (e.location) missing(e.location, `Location of ${e.entry}`);
+    if (e.parent) missing(e.parent, `Parent event of ${e.entry}`);
+  }
+  for (const r of relations) {
+    missing(r.from, `Relation ${r.id}`);
+    missing(r.to, `Relation ${r.id}`);
+  }
+
+  const data = WorldDataSchema.parse({
+    name: world.name,
+    calendars: calendarDefs,
+    types: DEFAULT_TYPES,
+    relationKinds: DEFAULT_RELATION_KINDS,
+    entries,
+    relations,
+    placements,
+    events,
+  });
+  return { data, calendars, dateContext, levelOf };
+}
+
+export const EARTH_DIR = join(FIXTURES_DIR, "earth");
+
+/** The Earth test world. Levels: 1-world (more to come: europe, france, paris, notre-dame). */
+export function loadEarth(options: { upTo?: string } = {}): LoadedWorld {
+  return loadFixtureWorld(EARTH_DIR, options);
+}

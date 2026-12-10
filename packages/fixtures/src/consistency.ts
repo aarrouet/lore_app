@@ -1,0 +1,65 @@
+/**
+ * Lore consistency checks. They run on fixtures in tests and will later power
+ * the app's "consistency checks" panel for any world.
+ */
+import { type WorldIndex, containsRange, overlaps } from "@lore/core";
+
+export interface Issue {
+  code: string;
+  entry: string;
+  message: string;
+}
+
+export function checkConsistency(world: WorldIndex): Issue[] {
+  const issues: Issue[] = [];
+  const add = (code: string, entry: string, message: string) => issues.push({ code, entry, message });
+
+  for (const e of world.all()) {
+    if (world.isEvent(e.id) && !e.time) add("event-without-date", e.id, `${e.title} has no date`);
+  }
+
+  for (const r of world.data.relations) {
+    const from = world.require(r.from);
+    const to = world.require(r.to);
+    if (r.kind === "participated_in") {
+      // A participant must exist at some point during the event.
+      if (to.time && from.time && !overlaps(from.time, to.time.start ?? -Infinity, to.time.end ?? Infinity)) {
+        add("participant-not-alive", r.from, `${from.title} does not exist during ${to.title}`);
+      }
+      continue;
+    }
+    if (!r.valid || r.valid.start === null) continue;
+    for (const side of [from, to]) {
+      if (side.time && !overlaps(side.time, r.valid.start, r.valid.start + 1)) {
+        add(
+          "relation-outside-lifespan",
+          side.id,
+          `${r.kind} ${r.from} -> ${r.to} starts outside the life of ${side.title}`,
+        );
+      }
+    }
+  }
+
+  for (const d of world.data.events) {
+    if (!d.parent) continue;
+    const child = world.require(d.entry);
+    const parent = world.require(d.parent);
+    if (child.time && parent.time && !containsRange(parent.time, child.time)) {
+      add("sub-event-outside-parent", d.entry, `${child.title} is not within ${parent.title}`);
+    }
+  }
+
+  for (const p of world.data.placements) {
+    const child = world.require(p.entry);
+    const parent = world.require(p.parent);
+    if (!world.typeIsA(child.type, "place") || !world.typeIsA(parent.type, "place")) {
+      add(
+        "placement-not-place",
+        p.entry,
+        `${child.title} is placed in ${parent.title}, but both must be places`,
+      );
+    }
+  }
+
+  return issues;
+}

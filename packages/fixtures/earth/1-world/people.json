@@ -1,0 +1,332 @@
+[
+  {
+    "key": "philip-ii-of-macedon",
+    "type": "character",
+    "title": "Philip II of Macedon",
+    "importance": 3,
+    "time": "382 BC..336 BC",
+    "tags": ["ruler"],
+    "summary": "King of Macedonia who made it the leading Greek power; father of Alexander."
+  },
+  {
+    "key": "alexander-the-great",
+    "type": "character",
+    "title": "Alexander the Great",
+    "importance": 5,
+    "time": "356 BC..323 BC",
+    "tags": ["ruler", "conqueror"],
+    "summary": "King of Macedonia who conquered the Persian Empire."
+  },
+  {
+    "key": "aristotle",
+    "type": "character",
+    "title": "Aristotle",
+    "importance": 4,
+    "time": "384 BC..322 BC",
+    "tags": ["philosopher"],
+    "summary": "Greek philosopher and tutor of Alexander."
+  },
+  {
+    "key": "ashoka",
+    "type": "character",
+    "title": "Ashoka",
+    "importance": 4,
+    "time": "c.304 BC..232 BC",
+    "tags": ["ruler"],
+    "summary": "Maurya emperor who embraced Buddhism."
+  },
+  {
+    "key": "qin-shi-huang",
+    "type": "character",
+    "title": "Qin Shi Huang",
+    "importance": 4,
+    "time": "259 BC..210 BC",
+    "tags": ["ruler", "conqueror"],
+    "summary": "First emperor of a unified China."
+  },
+  {
+    "key": "hannibal",
+    "type": "character",
+    "title": "Hannibal",
+    "importance": 4,
+    "time": "c.247 BC..c.183 BC",
+    "tags": ["general"],
+    "summary": "Carthaginian general who crossed the Alps."
+  },
+  {
+    "key": "pompey",
+    "type": "character",
+    "title": "Pompey the Great",
+    "importance": 3,
+    "time": "106 BC..julian:48-09-28 BC",
+    "tags": ["general"],
+    "summary": "Roman general, Caesar's ally and then his enemy."
+  },
+  {
+    "key": "julius-caesar",
+    "type": "character",
+    "title": "Julius Caesar",
+    "aliases": [{ "name": "Gaius Julius Caesar" }],
+    "importance": 5,
+    "time": "100 BC..julian:44-03-15 BC",
+    "tags": ["general", "ruler"],
+    "summary": "Roman general and dictator, assassinated on the Ides of March."
+  },
+  {
+    "key": "cleopatra",
+    "type": "character",
+    "title": "Cleopatra VII",
+    "importance": 4,
+    "time": "69 BC..30 BC",
+    "tags": ["ruler"],
+    "summary": "Last active ruler of Ptolemaic Egypt."
+  },
+  {
+    "key": "mark-antony",
+    "type": "character",
+    "title": "Mark Antony",
+    "importance": 3,
+    "time": "83 BC..30 BC",
+    "tags": ["general"],
+    "summary": "Roman general, Cleopatra's partner, defeated at Actium."
+  },
+  {
+    "key": "augustus",
+    "type": "character",
+    "title": "Augustus",
+    "importance": 5,
+    "time": "julian:63-09-23 BC..julian:14-08-19",
+    "aliases": [{ "name": "Octavian", "time": "julian:63-09-23 BC..julian:27-01-15 BC" }],
+    "tags": ["ruler"],
+    "summary": "Caesar's adopted heir and first Roman emperor."
+  },
+  {
+    "key": "constantine-the-great",
+    "type": "character",
+    "title": "Constantine the Great",
+    "importance": 4,
+    "time": "c.272..julian:337-05-22",
+    "tags": ["ruler"],
+    "summary": "Roman emperor who founded Constantinople."
+  },
+  {
+    "key": "justinian",
+    "type": "character",
+    "title": "Justinian I",
+    "importance": 4,
+    "time": "482..julian:565-11-14",
+    "tags": ["ruler"],
+    "summary": "Byzantine emperor who reconquered Italy and codified Roman law."
+  },
+  {
+    "key": "muhammad",
+    "type": "character",
+    "title": "Muhammad",
+    "importance": 5,
+    "time": "c.570..julian:632-06-08",
+    "tags": ["religious-figure"],
+    "summary": "Prophet of Islam."
+  },
+  {
+    "key": "charlemagne",
+    "type": "character",
+    "title": "Charlemagne",
+    "importance": 5,
+    "time": "c.748..julian:814-01-28",
+    "tags": ["ruler", "conqueror"],
+    "summary": "King of the Franks, crowned emperor in Rome in 800."
+  },
+  {
+    "key": "harun-al-rashid",
+    "type": "character",
+    "title": "Harun al-Rashid",
+    "importance": 3,
+    "time": "c.763..809",
+    "tags": ["ruler"],
+    "summary": "Abbasid caliph of the golden age of Baghdad."
+  },
+  {
+    "key": "william-the-conqueror",
+    "type": "character",
+    "title": "William the Conqueror",
+    "importance": 4,
+    "time": "c.1028..julian:1087-09-09",
+    "tags": ["ruler", "conqueror"],
+    "summary": "Duke of Normandy who conquered England in 1066."
+  },
+  {
+    "key": "genghis-khan",
+    "type": "character",
+    "title": "Genghis Khan",
+    "aliases": [{ "name": "Temüjin", "time": "c.1162..1205" }],
+    "importance": 5,
+    "time": "c.1162..1227",
+    "tags": ["ruler", "conqueror"],
+    "summary": "Founder of the Mongol Empire."
+  },
+  {
+    "key": "kublai-khan",
+    "type": "character",
+    "title": "Kublai Khan",
+    "importance": 4,
+    "time": "1215..1294",
+    "tags": ["ruler"],
+    "summary": "Grandson of Genghis Khan, Great Khan and founder of the Yuan dynasty."
+  },
+  {
+    "key": "marco-polo",
+    "type": "character",
+    "title": "Marco Polo",
+    "importance": 3,
+    "time": "1254..1324",
+    "tags": ["explorer"],
+    "summary": "Venetian merchant who served at Kublai Khan's court."
+  },
+  {
+    "key": "joan-of-arc",
+    "type": "character",
+    "title": "Joan of Arc",
+    "importance": 4,
+    "time": "c.1412..julian:1431-05-30",
+    "tags": ["general", "religious-figure"],
+    "summary": "Peasant girl who lifted the siege of Orléans."
+  },
+  {
+    "key": "mehmed-ii",
+    "type": "character",
+    "title": "Mehmed II",
+    "aliases": [{ "name": "Mehmed the Conqueror", "time": "julian:1453-05-29.." }],
+    "importance": 4,
+    "time": "julian:1432-03-30..julian:1481-05-03",
+    "tags": ["ruler", "conqueror"],
+    "summary": "Ottoman sultan who took Constantinople."
+  },
+  {
+    "key": "christopher-columbus",
+    "type": "character",
+    "title": "Christopher Columbus",
+    "importance": 4,
+    "time": "1451..1506",
+    "tags": ["explorer"],
+    "summary": "Genoese navigator who reached the Americas for Spain."
+  },
+  {
+    "key": "leonardo-da-vinci",
+    "type": "character",
+    "title": "Leonardo da Vinci",
+    "importance": 4,
+    "time": "julian:1452-04-15..julian:1519-05-02",
+    "tags": ["artist", "scientist"],
+    "summary": "Painter, engineer and inventor of the Renaissance."
+  },
+  {
+    "key": "moctezuma-ii",
+    "type": "character",
+    "title": "Moctezuma II",
+    "importance": 4,
+    "time": "c.1466..1520",
+    "tags": ["ruler"],
+    "summary": "Aztec emperor when the Spanish arrived."
+  },
+  {
+    "key": "martin-luther",
+    "type": "character",
+    "title": "Martin Luther",
+    "importance": 4,
+    "time": "julian:1483-11-10..julian:1546-02-18",
+    "tags": ["religious-figure"],
+    "summary": "German monk whose theses started the Reformation."
+  },
+  {
+    "key": "hernan-cortes",
+    "type": "character",
+    "title": "Hernán Cortés",
+    "importance": 4,
+    "time": "1485..1547",
+    "tags": ["conqueror", "explorer"],
+    "summary": "Spanish conquistador who brought down the Aztec Empire."
+  },
+  {
+    "key": "suleiman",
+    "type": "character",
+    "title": "Suleiman the Magnificent",
+    "importance": 4,
+    "time": "1494..1566",
+    "tags": ["ruler", "conqueror"],
+    "summary": "Ottoman sultan at the height of the empire."
+  },
+  {
+    "key": "elizabeth-i",
+    "type": "character",
+    "title": "Elizabeth I",
+    "importance": 4,
+    "time": "julian:1533-09-07..julian:1603-03-24",
+    "tags": ["ruler"],
+    "summary": "Queen of England who faced the Spanish Armada."
+  },
+  {
+    "key": "akbar",
+    "type": "character",
+    "title": "Akbar",
+    "importance": 4,
+    "time": "1542..1605",
+    "tags": ["ruler"],
+    "summary": "Mughal emperor who expanded and unified the empire."
+  },
+  {
+    "key": "louis-xiv",
+    "type": "character",
+    "title": "Louis XIV",
+    "aliases": [{ "name": "The Sun King" }],
+    "importance": 4,
+    "time": "1638-09-05..1715-09-01",
+    "tags": ["ruler"],
+    "summary": "King of France for 72 years, builder of Versailles."
+  },
+  {
+    "key": "isaac-newton",
+    "type": "character",
+    "title": "Isaac Newton",
+    "importance": 4,
+    "time": "1643..1727",
+    "tags": ["scientist"],
+    "summary": "English physicist and mathematician."
+  },
+  {
+    "key": "peter-the-great",
+    "type": "character",
+    "title": "Peter the Great",
+    "importance": 4,
+    "time": "1672..1725",
+    "tags": ["ruler"],
+    "summary": "Tsar who modernized Russia and proclaimed the Empire."
+  },
+  {
+    "key": "george-washington",
+    "type": "character",
+    "title": "George Washington",
+    "importance": 4,
+    "time": "1732..1799",
+    "tags": ["general", "ruler"],
+    "summary": "Commander of the Continental Army and first US president."
+  },
+  {
+    "key": "napoleon",
+    "type": "character",
+    "title": "Napoleon Bonaparte",
+    "aliases": [{ "name": "Napoleon I", "time": "1804-05-18.." }],
+    "importance": 5,
+    "time": "1769-08-15..1821-05-05",
+    "tags": ["general", "ruler", "conqueror"],
+    "summary": "French general who became Emperor of the French."
+  },
+  {
+    "key": "queen-victoria",
+    "type": "character",
+    "title": "Queen Victoria",
+    "importance": 4,
+    "time": "1819-05-24..1901-01-22",
+    "tags": ["ruler"],
+    "summary": "Queen of the United Kingdom for 63 years."
+  }
+]

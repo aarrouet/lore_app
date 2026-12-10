@@ -1,0 +1,397 @@
+/**
+ * In-memory world model and the reference implementation of every query
+ * (filters, place tree over time, chronology scope, graph neighbourhood).
+ *
+ * The server will answer the same questions with SQL; its tests compare
+ * against these functions on the Earth test world.
+ */
+import { z } from "zod";
+import { CalendarSchema } from "./calendar.js";
+import { DateSpanSchema } from "./dates.js";
+import { EntryTypeSchema, RelationKindSchema } from "./defaults.js";
+import { type Filter, resolveTimeRef } from "./filter.js";
+import { type TimeRange, TimeRangeSchema, isValidAt, overlaps } from "./time.js";
+
+export const STATUSES = ["idea", "draft", "canon", "retconned"] as const;
+
+export const AliasSchema = z.object({ name: z.string().min(1), valid: TimeRangeSchema.optional() });
+
+export const EntrySchema = z.object({
+  id: z.string().min(1),
+  type: z.string().min(1),
+  title: z.string().min(1),
+  aliases: z.array(AliasSchema).default([]),
+  summary: z.string().default(""),
+  importance: z.number().int().min(1).max(5).default(3),
+  tags: z.array(z.string()).default([]),
+  status: z.enum(STATUSES).default("canon"),
+  /** Lifespan, or for an event: when it happened. */
+  time: TimeRangeSchema.optional(),
+  /** The dates as typed, for display. */
+  timeStart: DateSpanSchema.optional(),
+  timeEnd: DateSpanSchema.optional(),
+});
+export type Entry = z.infer<typeof EntrySchema>;
+
+export const RelationSchema = z.object({
+  id: z.string().min(1),
+  kind: z.string().min(1),
+  from: z.string().min(1),
+  to: z.string().min(1),
+  role: z.string().optional(),
+  note: z.string().optional(),
+  valid: TimeRangeSchema.optional(),
+});
+export type Relation = z.infer<typeof RelationSchema>;
+
+export const PlacementSchema = z.object({
+  entry: z.string().min(1),
+  parent: z.string().min(1),
+  valid: TimeRangeSchema.optional(),
+});
+export type Placement = z.infer<typeof PlacementSchema>;
+
+export const EventDetailSchema = z.object({
+  entry: z.string().min(1),
+  location: z.string().optional(),
+  parent: z.string().optional(),
+});
+export type EventDetail = z.infer<typeof EventDetailSchema>;
+
+export const WorldDataSchema = z.object({
+  name: z.string().min(1),
+  calendars: z.array(CalendarSchema).min(1),
+  types: z.array(EntryTypeSchema),
+  relationKinds: z.array(RelationKindSchema),
+  entries: z.array(EntrySchema),
+  relations: z.array(RelationSchema),
+  placements: z.array(PlacementSchema),
+  events: z.array(EventDetailSchema),
+});
+export type WorldData = z.infer<typeof WorldDataSchema>;
+
+/** Minimum importance shown by default, by depth of the scope in the place tree. */
+export const DEFAULT_DETAIL_BY_DEPTH: readonly number[] = [4, 4, 3, 1];
+
+export function detailThresholdForDepth(
+  depth: number,
+  table: readonly number[] = DEFAULT_DETAIL_BY_DEPTH,
+): number {
+  return table[Math.min(depth, table.length - 1)] as number;
+}
+
+export interface ScopeQuery {
+  /** Place id; omit for the whole world. */
+  scope?: string;
+  from: number;
+  to: number;
+  /** Override the automatic threshold. */
+  minImportance?: number;
+  /** Raise the threshold until at most this many events are returned. */
+  maxEvents?: number;
+  filter?: Filter;
+  /** Time cursor for "$t" in the filter. Defaults to `from`. */
+  t?: number;
+}
+
+export interface ScopeResult {
+  events: Entry[];
+  /** Big events from outside the scope, shown faded for context. */
+  context: Entry[];
+  threshold: number;
+  /** Events in scope and range that the threshold hid. */
+  hiddenCount: number;
+}
+
+export interface GraphNode {
+  entry: Entry;
+  /** Not alive or existing at t. */
+  faded: boolean;
+}
+export interface GraphEdge {
+  relation: Relation;
+}
+export interface GraphResult {
+  nodes: GraphNode[];
+  edges: GraphEdge[];
+}
+
+export class WorldIndex {
+  readonly data: WorldData;
+  private readonly entries = new Map<string, Entry>();
+  private readonly typeParent = new Map<string, string | undefined>();
+  private readonly placementsByEntry = new Map<string, Placement[]>();
+  private readonly placementsByParent = new Map<string, Placement[]>();
+  private readonly relationsByEntry = new Map<string, Relation[]>();
+  private readonly eventDetails = new Map<string, EventDetail>();
+  private readonly subEvents = new Map<string, string[]>();
+
+  constructor(data: WorldData) {
+    this.data = data;
+    for (const t of data.types) this.typeParent.set(t.id, t.parent);
+    for (const e of data.entries) {
+      if (this.entries.has(e.id)) throw new Error(`Duplicate entry id ${e.id}`);
+      this.entries.set(e.id, e);
+    }
+    for (const p of data.placements) {
+      push(this.placementsByEntry, p.entry, p);
+      push(this.placementsByParent, p.parent, p);
+    }
+    for (const r of data.relations) {
+      push(this.relationsByEntry, r.from, r);
+      if (r.to !== r.from) push(this.relationsByEntry, r.to, r);
+    }
+    for (const d of data.events) {
+      this.eventDetails.set(d.entry, d);
+      if (d.parent) push(this.subEvents, d.parent, d.entry);
+    }
+  }
+
+  get(id: string): Entry | undefined {
+    return this.entries.get(id);
+  }
+
+  require(id: string): Entry {
+    const e = this.entries.get(id);
+    if (!e) throw new Error(`Unknown entry ${id}`);
+    return e;
+  }
+
+  all(): Entry[] {
+    return [...this.entries.values()];
+  }
+
+  /* ----------------------------- types ----------------------------- */
+
+  typeIsA(type: string, ancestor: string): boolean {
+    let current: string | undefined = type;
+    const seen = new Set<string>();
+    while (current !== undefined && !seen.has(current)) {
+      if (current === ancestor) return true;
+      seen.add(current);
+      current = this.typeParent.get(current);
+    }
+    return false;
+  }
+
+  /* ------------------------- time and names ------------------------ */
+
+  existsAt(id: string, t: number): boolean {
+    return isValidAt(this.require(id).time, t);
+  }
+
+  /** The name valid at t: the latest-starting alias valid at t, else the title. */
+  nameAt(id: string, t: number): string {
+    const e = this.require(id);
+    let best: { name: string; start: number } | undefined;
+    for (const a of e.aliases) {
+      if (a.valid && isValidAt(a.valid, t)) {
+        const start = a.valid.start ?? Number.NEGATIVE_INFINITY;
+        if (!best || start > best.start) best = { name: a.name, start };
+      }
+    }
+    return best?.name ?? e.title;
+  }
+
+  /* --------------------------- place tree -------------------------- */
+
+  parentAt(id: string, t: number): string | undefined {
+    return this.placementsByEntry.get(id)?.find((p) => isValidAt(p.valid, t))?.parent;
+  }
+
+  /** Parents from nearest to the root. */
+  ancestorsAt(id: string, t: number): string[] {
+    const out: string[] = [];
+    const seen = new Set<string>([id]);
+    let current = this.parentAt(id, t);
+    while (current !== undefined && !seen.has(current)) {
+      out.push(current);
+      seen.add(current);
+      current = this.parentAt(current, t);
+    }
+    return out;
+  }
+
+  /** Breadcrumb from the root down to the entry itself. */
+  breadcrumbAt(id: string, t: number): string[] {
+    return [...this.ancestorsAt(id, t).reverse(), id];
+  }
+
+  depthAt(id: string, t: number): number {
+    return this.ancestorsAt(id, t).length;
+  }
+
+  isInsideAt(id: string, place: string, t: number): boolean {
+    return id === place || this.ancestorsAt(id, t).includes(place);
+  }
+
+  childrenAt(place: string, t: number): string[] {
+    return (this.placementsByParent.get(place) ?? [])
+      .filter((p) => isValidAt(p.valid, t))
+      .map((p) => p.entry);
+  }
+
+  /* ---------------------------- relations -------------------------- */
+
+  relationsAt(id: string, t: number, kind?: string): Relation[] {
+    return (this.relationsByEntry.get(id) ?? []).filter(
+      (r) => isValidAt(r.valid, t) && (kind === undefined || r.kind === kind),
+    );
+  }
+
+  /** The other end of each relation of `id` valid at t. */
+  relatedAt(id: string, t: number, kind?: string): string[] {
+    return this.relationsAt(id, t, kind).map((r) => (r.from === id ? r.to : r.from));
+  }
+
+  /** Entries this one has a forward `kind` relation to at t (e.g. whom X is ruler_of). */
+  outgoingAt(id: string, kind: string, t: number): string[] {
+    return this.relationsAt(id, t, kind)
+      .filter((r) => r.from === id)
+      .map((r) => r.to);
+  }
+
+  incomingAt(id: string, kind: string, t: number): string[] {
+    return this.relationsAt(id, t, kind)
+      .filter((r) => r.to === id)
+      .map((r) => r.from);
+  }
+
+  /* ----------------------------- filters --------------------------- */
+
+  matches(entry: Entry, filter: Filter, t: number): boolean {
+    if ("and" in filter) return filter.and.every((f) => this.matches(entry, f, t));
+    if ("or" in filter) return filter.or.some((f) => this.matches(entry, f, t));
+    if ("not" in filter) return !this.matches(entry, filter.not, t);
+    if ("type" in filter) return filter.type.some((ty) => this.typeIsA(entry.type, ty));
+    if ("tags" in filter) {
+      const { any, all } = filter.tags;
+      if (any && !any.some((tag) => entry.tags.includes(tag))) return false;
+      if (all && !all.every((tag) => entry.tags.includes(tag))) return false;
+      return true;
+    }
+    if ("inside" in filter) {
+      const at = resolveTimeRef(filter.at, t);
+      const located = this.locationOf(entry.id);
+      return located !== undefined && this.isInsideAt(located, filter.inside, at);
+    }
+    if ("existsAt" in filter) return isValidAt(entry.time, resolveTimeRef(filter.existsAt, t));
+    if ("existsBetween" in filter) {
+      const [a, b] = filter.existsBetween;
+      return overlaps(entry.time, resolveTimeRef(a, t), resolveTimeRef(b, t));
+    }
+    if ("importance" in filter) {
+      const { gte, lte } = filter.importance;
+      return (gte === undefined || entry.importance >= gte) && (lte === undefined || entry.importance <= lte);
+    }
+    if ("related" in filter) {
+      const at = resolveTimeRef(filter.related.at, t);
+      return this.relatedAt(entry.id, at, filter.related.kind).includes(filter.related.to);
+    }
+    if ("status" in filter) return filter.status.includes(entry.status);
+    if ("text" in filter) {
+      const q = filter.text.toLowerCase();
+      return [entry.title, entry.summary, ...entry.aliases.map((a) => a.name)].some((s) =>
+        s.toLowerCase().includes(q),
+      );
+    }
+    const unknown: never = filter;
+    throw new Error(`Unknown filter ${JSON.stringify(unknown)}`);
+  }
+
+  filter(filter: Filter, t: number): Entry[] {
+    return this.all().filter((e) => this.matches(e, filter, t));
+  }
+
+  /** Where an entry sits for "inside" filters: itself for places, its location for events. */
+  locationOf(id: string): string | undefined {
+    const detail = this.eventDetails.get(id);
+    if (detail) return detail.location;
+    if (this.placementsByEntry.has(id)) return id;
+    const e = this.get(id);
+    return e && this.typeIsA(e.type, "place") ? id : undefined;
+  }
+
+  /* ---------------------------- chronology ------------------------- */
+
+  isEvent(id: string): boolean {
+    return this.eventDetails.has(id);
+  }
+
+  eventDetail(id: string): EventDetail | undefined {
+    return this.eventDetails.get(id);
+  }
+
+  subEventsOf(id: string): string[] {
+    return this.subEvents.get(id) ?? [];
+  }
+
+  /** Is the event located inside `scope`, judged at the moment the event starts? */
+  private eventInScope(id: string, scope: string | undefined): boolean {
+    if (scope === undefined) return true;
+    const location = this.eventDetails.get(id)?.location;
+    if (location === undefined) return false;
+    const at = this.require(id).time?.start ?? 0;
+    return this.isInsideAt(location, scope, at);
+  }
+
+  eventsInScope(q: ScopeQuery): ScopeResult {
+    const t = q.t ?? q.from;
+    const depth = q.scope === undefined ? 0 : this.depthAt(q.scope, q.from);
+    const candidates: Entry[] = [];
+    const outside: Entry[] = [];
+    for (const id of this.eventDetails.keys()) {
+      const e = this.require(id);
+      if (!overlaps(e.time, q.from, q.to)) continue;
+      if (q.filter && !this.matches(e, q.filter, t)) continue;
+      (this.eventInScope(id, q.scope) ? candidates : outside).push(e);
+    }
+    let threshold = q.minImportance ?? detailThresholdForDepth(depth);
+    const visible = () => candidates.filter((e) => e.importance >= threshold);
+    while (q.maxEvents !== undefined && visible().length > q.maxEvents && threshold < 5) threshold++;
+    const events = visible().sort(byStart);
+    const context = q.scope === undefined ? [] : outside.filter((e) => e.importance >= 5).sort(byStart);
+    return { events, context, threshold, hiddenCount: candidates.length - events.length };
+  }
+
+  /* ------------------------------ graph ---------------------------- */
+
+  /** The focus entry and everything within `depth` relation steps at time t. */
+  graphNeighborhood(focus: string, t: number, opts: { depth?: number; kinds?: string[] } = {}): GraphResult {
+    const depth = opts.depth ?? 1;
+    const seen = new Set<string>([focus]);
+    const edges = new Map<string, Relation>();
+    let frontier = [focus];
+    for (let level = 0; level < depth; level++) {
+      const next: string[] = [];
+      for (const id of frontier) {
+        for (const r of this.relationsAt(id, t)) {
+          if (opts.kinds && !opts.kinds.includes(r.kind)) continue;
+          edges.set(r.id, r);
+          const other = r.from === id ? r.to : r.from;
+          if (!seen.has(other)) {
+            seen.add(other);
+            next.push(other);
+          }
+        }
+      }
+      frontier = next;
+    }
+    return {
+      nodes: [...seen].map((id) => ({ entry: this.require(id), faded: !this.existsAt(id, t) })),
+      edges: [...edges.values()].map((relation) => ({ relation })),
+    };
+  }
+}
+
+function push<K, V>(map: Map<K, V[]>, key: K, value: V): void {
+  const list = map.get(key);
+  if (list) list.push(value);
+  else map.set(key, [value]);
+}
+
+function byStart(a: Entry, b: Entry): number {
+  return (a.time?.start ?? Number.NEGATIVE_INFINITY) - (b.time?.start ?? Number.NEGATIVE_INFINITY);
+}
+
+export type { TimeRange };

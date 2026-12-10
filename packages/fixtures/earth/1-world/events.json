@@ -1,0 +1,658 @@
+[
+  {
+    "key": "classical-antiquity",
+    "type": "era",
+    "title": "Classical Antiquity",
+    "importance": 5,
+    "time": "..julian:476-09-04",
+    "summary": "Greek and Roman civilizations around the Mediterranean."
+  },
+  {
+    "key": "middle-ages",
+    "type": "era",
+    "title": "Middle Ages",
+    "importance": 5,
+    "time": "julian:476-09-05..julian:1453-05-29",
+    "summary": "From the fall of Rome in the West to the fall of Constantinople."
+  },
+  {
+    "key": "early-modern-period",
+    "type": "era",
+    "title": "Early modern period",
+    "importance": 5,
+    "time": "julian:1453-05-30..1789-07-13",
+    "summary": "Renaissance, Reformation, global exploration."
+  },
+  {
+    "key": "late-modern-period",
+    "type": "era",
+    "title": "Late modern period",
+    "importance": 5,
+    "time": "1789-07-14..",
+    "summary": "Revolutions and industrialization."
+  },
+
+  {
+    "key": "conquests-of-alexander",
+    "type": "war",
+    "title": "Conquests of Alexander the Great",
+    "importance": 5,
+    "time": "334 BC..323 BC",
+    "location": "asia",
+    "participants": [
+      { "key": "alexander-the-great", "role": "commander" },
+      { "key": "macedonia", "role": "attacker" },
+      { "key": "achaemenid-empire", "role": "defender" }
+    ],
+    "summary": "Alexander's campaign from Greece to the Indus."
+  },
+  {
+    "key": "battle-of-gaugamela",
+    "type": "battle",
+    "title": "Battle of Gaugamela",
+    "importance": 4,
+    "time": "julian:331-10-01 BC",
+    "location": "mesopotamia",
+    "parent": "conquests-of-alexander",
+    "participants": [{ "key": "alexander-the-great", "role": "victor" }],
+    "summary": "Decisive defeat of Darius III."
+  },
+  {
+    "key": "founding-of-alexandria",
+    "type": "event",
+    "title": "Founding of Alexandria",
+    "importance": 4,
+    "time": "c.331 BC",
+    "location": "alexandria",
+    "parent": "conquests-of-alexander",
+    "participants": [{ "key": "alexander-the-great", "role": "founder" }],
+    "summary": "Alexander founds a new city on the Nile delta."
+  },
+  {
+    "key": "death-of-alexander",
+    "type": "event",
+    "title": "Death of Alexander the Great",
+    "importance": 4,
+    "time": "julian:c.323-06-11 BC",
+    "location": "babylon",
+    "participants": [{ "key": "alexander-the-great", "role": "deceased" }],
+    "summary": "Alexander dies in Babylon aged 32."
+  },
+
+  {
+    "key": "punic-wars",
+    "type": "war",
+    "title": "Punic Wars",
+    "importance": 4,
+    "time": "264 BC..146 BC",
+    "location": "europe",
+    "participants": [
+      { "key": "roman-republic", "role": "victor" },
+      { "key": "carthage", "role": "defeated" }
+    ],
+    "summary": "Three wars between Rome and Carthage."
+  },
+  {
+    "key": "second-punic-war",
+    "type": "war",
+    "title": "Second Punic War",
+    "importance": 4,
+    "time": "218 BC..201 BC",
+    "location": "italy",
+    "parent": "punic-wars",
+    "participants": [{ "key": "hannibal", "role": "commander" }],
+    "summary": "Hannibal invades Italy across the Alps."
+  },
+  {
+    "key": "battle-of-cannae",
+    "type": "battle",
+    "title": "Battle of Cannae",
+    "importance": 4,
+    "time": "julian:216-08-02 BC",
+    "location": "italy",
+    "parent": "second-punic-war",
+    "participants": [{ "key": "hannibal", "role": "victor" }],
+    "summary": "Hannibal encircles and destroys a Roman army."
+  },
+  {
+    "key": "destruction-of-carthage",
+    "type": "event",
+    "title": "Destruction of Carthage",
+    "importance": 4,
+    "time": "146 BC",
+    "location": "north-africa",
+    "parent": "punic-wars",
+    "participants": [{ "key": "carthage", "role": "destroyed" }],
+    "summary": "Rome razes Carthage at the end of the Third Punic War."
+  },
+
+  {
+    "key": "qin-unification",
+    "type": "event",
+    "title": "Qin unification of China",
+    "importance": 5,
+    "time": "221 BC",
+    "location": "china",
+    "participants": [
+      { "key": "qin-shi-huang", "role": "unifier" },
+      { "key": "qin-dynasty", "role": "victor" }
+    ],
+    "summary": "The Qin conquer the last rival states."
+  },
+
+  {
+    "key": "assassination-of-caesar",
+    "type": "event",
+    "title": "Assassination of Julius Caesar",
+    "importance": 5,
+    "time": "julian:44-03-15 BC",
+    "location": "rome",
+    "participants": [{ "key": "julius-caesar", "role": "victim" }],
+    "summary": "Caesar is stabbed in the Senate on the Ides of March."
+  },
+  {
+    "key": "battle-of-actium",
+    "type": "battle",
+    "title": "Battle of Actium",
+    "importance": 4,
+    "time": "julian:31-09-02 BC",
+    "location": "greece",
+    "participants": [
+      { "key": "augustus", "role": "victor" },
+      { "key": "mark-antony", "role": "defeated" },
+      { "key": "cleopatra", "role": "defeated" }
+    ],
+    "summary": "Octavian's fleet defeats Antony and Cleopatra."
+  },
+  {
+    "key": "augustus-first-emperor",
+    "type": "event",
+    "title": "Augustus becomes emperor",
+    "importance": 5,
+    "time": "julian:27-01-16 BC",
+    "location": "rome",
+    "participants": [{ "key": "augustus", "role": "emperor" }],
+    "summary": "The Senate grants Octavian the name Augustus."
+  },
+  {
+    "key": "death-of-augustus",
+    "type": "event",
+    "title": "Death of Augustus",
+    "importance": 3,
+    "time": "julian:14-08-19",
+    "location": "italy",
+    "participants": [{ "key": "augustus", "role": "deceased" }],
+    "summary": "Augustus dies at Nola."
+  },
+
+  {
+    "key": "founding-of-constantinople",
+    "type": "event",
+    "title": "Founding of Constantinople",
+    "importance": 5,
+    "time": "julian:330-05-11",
+    "location": "constantinople",
+    "participants": [{ "key": "constantine-the-great", "role": "founder" }],
+    "summary": "Byzantium is refounded as the new capital."
+  },
+  {
+    "key": "division-of-the-roman-empire",
+    "type": "event",
+    "title": "Division of the Roman Empire",
+    "importance": 4,
+    "time": "395",
+    "location": "europe",
+    "participants": [{ "key": "roman-empire", "role": "divided" }],
+    "summary": "The empire is split between East and West for good."
+  },
+  {
+    "key": "fall-of-the-western-roman-empire",
+    "type": "event",
+    "title": "Fall of the Western Roman Empire",
+    "importance": 5,
+    "time": "julian:476-09-04",
+    "location": "italy",
+    "participants": [{ "key": "roman-empire", "role": "fallen" }],
+    "summary": "Odoacer deposes the last western emperor."
+  },
+
+  {
+    "key": "hijra",
+    "type": "event",
+    "title": "Hijra",
+    "importance": 5,
+    "time": "622",
+    "location": "arabia",
+    "participants": [{ "key": "muhammad", "role": "leader" }],
+    "summary": "Muhammad leaves Mecca for Medina; year 1 of the Islamic calendar."
+  },
+  {
+    "key": "battle-of-tours",
+    "type": "battle",
+    "title": "Battle of Tours",
+    "importance": 4,
+    "time": "julian:732-10-10",
+    "location": "france",
+    "summary": "Frankish victory over an Umayyad army."
+  },
+  {
+    "key": "founding-of-baghdad",
+    "type": "event",
+    "title": "Founding of Baghdad",
+    "importance": 4,
+    "time": "762",
+    "location": "baghdad",
+    "participants": [{ "key": "abbasid-caliphate", "role": "founder" }],
+    "summary": "Caliph al-Mansur builds the Round City."
+  },
+  {
+    "key": "coronation-of-charlemagne",
+    "type": "event",
+    "title": "Coronation of Charlemagne",
+    "importance": 5,
+    "time": "julian:800-12-25",
+    "location": "rome",
+    "participants": [{ "key": "charlemagne", "role": "crowned" }],
+    "summary": "Pope Leo III crowns Charlemagne emperor."
+  },
+
+  {
+    "key": "norman-conquest",
+    "type": "war",
+    "title": "Norman conquest of England",
+    "importance": 4,
+    "time": "1066..1071",
+    "location": "british-isles",
+    "participants": [{ "key": "william-the-conqueror", "role": "commander" }],
+    "summary": "William of Normandy takes the English throne."
+  },
+  {
+    "key": "battle-of-hastings",
+    "type": "battle",
+    "title": "Battle of Hastings",
+    "importance": 4,
+    "time": "julian:1066-10-14",
+    "location": "hastings",
+    "parent": "norman-conquest",
+    "participants": [{ "key": "william-the-conqueror", "role": "victor" }],
+    "summary": "Harold II is killed and the Normans win."
+  },
+  {
+    "key": "first-crusade",
+    "type": "war",
+    "title": "First Crusade",
+    "importance": 4,
+    "time": "1096..1099",
+    "location": "levant",
+    "participants": [{ "key": "christianity", "role": "cause" }],
+    "summary": "Western knights march to the Holy Land."
+  },
+  {
+    "key": "siege-of-jerusalem-1099",
+    "type": "battle",
+    "title": "Siege of Jerusalem (1099)",
+    "importance": 4,
+    "time": "julian:1099-06-07..julian:1099-07-15",
+    "location": "jerusalem",
+    "parent": "first-crusade",
+    "summary": "Crusaders storm Jerusalem."
+  },
+
+  {
+    "key": "mongol-conquests",
+    "type": "war",
+    "title": "Mongol conquests",
+    "importance": 5,
+    "time": "1206..1294",
+    "location": "asia",
+    "participants": [
+      { "key": "genghis-khan", "role": "commander" },
+      { "key": "kublai-khan", "role": "commander" },
+      { "key": "mongol-empire", "role": "attacker" }
+    ],
+    "summary": "The Mongols conquer most of Eurasia."
+  },
+  {
+    "key": "sack-of-baghdad",
+    "type": "battle",
+    "title": "Sack of Baghdad",
+    "importance": 4,
+    "time": "julian:1258-02-10",
+    "location": "baghdad",
+    "parent": "mongol-conquests",
+    "participants": [{ "key": "abbasid-caliphate", "role": "defeated" }],
+    "summary": "The Mongols destroy Baghdad and end the Abbasid Caliphate."
+  },
+  {
+    "key": "travels-of-marco-polo",
+    "type": "event",
+    "title": "Travels of Marco Polo",
+    "importance": 3,
+    "time": "1271..1295",
+    "location": "asia",
+    "participants": [{ "key": "marco-polo", "role": "traveller" }],
+    "summary": "Marco Polo travels to China and back."
+  },
+  {
+    "key": "black-death",
+    "type": "event",
+    "title": "Black Death",
+    "importance": 5,
+    "time": "1346..1353",
+    "location": "europe",
+    "summary": "Plague pandemic that kills a third of Europe."
+  },
+  {
+    "key": "founding-of-the-ming",
+    "type": "event",
+    "title": "Founding of the Ming dynasty",
+    "importance": 4,
+    "time": "1368",
+    "location": "china",
+    "participants": [{ "key": "ming-dynasty", "role": "founded" }],
+    "summary": "The Mongol Yuan are driven from China."
+  },
+
+  {
+    "key": "hundred-years-war",
+    "type": "war",
+    "title": "Hundred Years' War",
+    "importance": 4,
+    "time": "1337..1453",
+    "location": "france",
+    "participants": [
+      { "key": "kingdom-of-france", "role": "victor" },
+      { "key": "kingdom-of-england", "role": "defeated" }
+    ],
+    "summary": "England and France fight over the French crown."
+  },
+  {
+    "key": "siege-of-orleans",
+    "type": "battle",
+    "title": "Siege of Orléans",
+    "importance": 4,
+    "time": "julian:1428-10-12..julian:1429-05-08",
+    "location": "orleans",
+    "parent": "hundred-years-war",
+    "participants": [{ "key": "joan-of-arc", "role": "relief commander" }],
+    "summary": "Joan of Arc lifts the English siege."
+  },
+  {
+    "key": "printing-press",
+    "type": "event",
+    "title": "Invention of the printing press",
+    "importance": 5,
+    "time": "c.1440",
+    "location": "germany",
+    "summary": "Movable-type printing spreads from Mainz."
+  },
+  {
+    "key": "fall-of-constantinople",
+    "type": "battle",
+    "title": "Fall of Constantinople",
+    "importance": 5,
+    "time": "julian:1453-04-06..julian:1453-05-29",
+    "location": "constantinople",
+    "participants": [
+      { "key": "mehmed-ii", "role": "commander" },
+      { "key": "ottoman-empire", "role": "victor" },
+      { "key": "byzantine-empire", "role": "defeated" }
+    ],
+    "summary": "Ottoman forces take the Byzantine capital."
+  },
+
+  {
+    "key": "voyage-of-columbus",
+    "type": "event",
+    "title": "First voyage of Columbus",
+    "importance": 5,
+    "time": "julian:1492-08-03..julian:1493-03-15",
+    "location": "americas",
+    "participants": [
+      { "key": "christopher-columbus", "role": "captain" },
+      { "key": "spain", "role": "sponsor" }
+    ],
+    "causes": ["spanish-conquest-of-the-aztecs"],
+    "summary": "Columbus crosses the Atlantic and reaches the Caribbean."
+  },
+  {
+    "key": "reformation",
+    "type": "event",
+    "title": "Protestant Reformation",
+    "importance": 5,
+    "time": "1517..1648",
+    "location": "germany",
+    "participants": [
+      { "key": "martin-luther", "role": "leader" },
+      { "key": "protestantism", "role": "result" }
+    ],
+    "summary": "Split of Western Christianity."
+  },
+  {
+    "key": "ninety-five-theses",
+    "type": "event",
+    "title": "Ninety-five Theses",
+    "importance": 4,
+    "time": "julian:1517-10-31",
+    "location": "wittenberg",
+    "parent": "reformation",
+    "participants": [{ "key": "martin-luther", "role": "author" }],
+    "causes": ["reformation"],
+    "summary": "Luther publishes his theses against indulgences."
+  },
+  {
+    "key": "spanish-conquest-of-the-aztecs",
+    "type": "war",
+    "title": "Spanish conquest of the Aztec Empire",
+    "importance": 4,
+    "time": "1519..1521",
+    "location": "mesoamerica",
+    "participants": [
+      { "key": "hernan-cortes", "role": "commander" },
+      { "key": "moctezuma-ii", "role": "defender" },
+      { "key": "spain", "role": "attacker" },
+      { "key": "aztec-empire", "role": "defeated" }
+    ],
+    "summary": "Cortés and his allies bring down the Aztec Empire."
+  },
+  {
+    "key": "fall-of-tenochtitlan",
+    "type": "battle",
+    "title": "Fall of Tenochtitlan",
+    "importance": 4,
+    "time": "julian:1521-05-26..julian:1521-08-13",
+    "location": "mexico-city",
+    "parent": "spanish-conquest-of-the-aztecs",
+    "participants": [{ "key": "hernan-cortes", "role": "commander" }],
+    "summary": "The Aztec capital falls after a long siege."
+  },
+  {
+    "key": "first-battle-of-panipat",
+    "type": "battle",
+    "title": "First Battle of Panipat",
+    "importance": 4,
+    "time": "julian:1526-04-21",
+    "location": "india",
+    "participants": [{ "key": "mughal-empire", "role": "victor" }],
+    "summary": "Babur's victory founds the Mughal Empire."
+  },
+  {
+    "key": "siege-of-vienna-1529",
+    "type": "battle",
+    "title": "Siege of Vienna (1529)",
+    "importance": 4,
+    "time": "julian:1529-09-27..julian:1529-10-15",
+    "location": "vienna",
+    "participants": [
+      { "key": "suleiman", "role": "commander" },
+      { "key": "ottoman-empire", "role": "attacker" }
+    ],
+    "summary": "The Ottoman advance is stopped at Vienna."
+  },
+  {
+    "key": "spanish-conquest-of-the-inca",
+    "type": "war",
+    "title": "Spanish conquest of the Inca Empire",
+    "importance": 4,
+    "time": "1532..1533",
+    "location": "andes",
+    "participants": [
+      { "key": "spain", "role": "attacker" },
+      { "key": "inca-empire", "role": "defeated" }
+    ],
+    "summary": "Pizarro captures Atahualpa and takes Cusco."
+  },
+  {
+    "key": "spanish-armada",
+    "type": "battle",
+    "title": "Spanish Armada",
+    "importance": 4,
+    "time": "1588",
+    "location": "british-isles",
+    "participants": [
+      { "key": "elizabeth-i", "role": "defender" },
+      { "key": "kingdom-of-england", "role": "victor" },
+      { "key": "spain", "role": "defeated" }
+    ],
+    "summary": "Spain's invasion fleet is scattered."
+  },
+  {
+    "key": "battle-of-sekigahara",
+    "type": "battle",
+    "title": "Battle of Sekigahara",
+    "importance": 4,
+    "time": "1600-10-21",
+    "location": "japan",
+    "summary": "Tokugawa Ieyasu wins control of Japan."
+  },
+  {
+    "key": "thirty-years-war",
+    "type": "war",
+    "title": "Thirty Years' War",
+    "importance": 4,
+    "time": "1618..1648",
+    "location": "germany",
+    "participants": [{ "key": "holy-roman-empire", "role": "battleground" }],
+    "summary": "Religious and dynastic war ravages Germany."
+  },
+  {
+    "key": "peace-of-westphalia",
+    "type": "treaty",
+    "title": "Peace of Westphalia",
+    "importance": 4,
+    "time": "1648-10-24",
+    "location": "germany",
+    "parent": "thirty-years-war",
+    "summary": "Treaties end the Thirty Years' War."
+  },
+  {
+    "key": "founding-of-saint-petersburg",
+    "type": "event",
+    "title": "Founding of Saint Petersburg",
+    "importance": 4,
+    "time": "1703-05-27",
+    "location": "saint-petersburg",
+    "participants": [{ "key": "peter-the-great", "role": "founder" }],
+    "summary": "Peter the Great founds a new capital on the Baltic."
+  },
+  {
+    "key": "industrial-revolution",
+    "type": "event",
+    "title": "Industrial Revolution",
+    "importance": 5,
+    "time": "c.1760..c.1840",
+    "location": "british-isles",
+    "summary": "Mechanized industry transforms Britain, then the world."
+  },
+  {
+    "key": "american-revolution",
+    "type": "war",
+    "title": "American Revolutionary War",
+    "importance": 5,
+    "time": "1775..1783",
+    "location": "north-america",
+    "participants": [
+      { "key": "george-washington", "role": "commander" },
+      { "key": "united-states", "role": "victor" },
+      { "key": "united-kingdom", "role": "defeated" }
+    ],
+    "summary": "Thirteen colonies win independence."
+  },
+  {
+    "key": "declaration-of-independence",
+    "type": "event",
+    "title": "Declaration of Independence",
+    "importance": 4,
+    "time": "1776-07-04",
+    "location": "philadelphia",
+    "parent": "american-revolution",
+    "summary": "The colonies declare themselves independent."
+  },
+  {
+    "key": "french-revolution",
+    "type": "event",
+    "title": "French Revolution",
+    "importance": 5,
+    "time": "1789..1799",
+    "location": "france",
+    "causes": ["napoleonic-wars"],
+    "summary": "The monarchy falls and a republic is proclaimed."
+  },
+  {
+    "key": "storming-of-the-bastille",
+    "type": "event",
+    "title": "Storming of the Bastille",
+    "importance": 4,
+    "time": "1789-07-14",
+    "location": "paris",
+    "parent": "french-revolution",
+    "summary": "Parisians take the royal fortress."
+  },
+  {
+    "key": "napoleonic-wars",
+    "type": "war",
+    "title": "Napoleonic Wars",
+    "importance": 5,
+    "time": "1803..1815",
+    "location": "europe",
+    "participants": [
+      { "key": "napoleon", "role": "commander" },
+      { "key": "french-empire", "role": "belligerent" },
+      { "key": "united-kingdom", "role": "belligerent" }
+    ],
+    "summary": "France fights shifting European coalitions."
+  },
+  {
+    "key": "battle-of-waterloo",
+    "type": "battle",
+    "title": "Battle of Waterloo",
+    "importance": 4,
+    "time": "1815-06-18",
+    "location": "waterloo",
+    "parent": "napoleonic-wars",
+    "participants": [{ "key": "napoleon", "role": "defeated" }],
+    "summary": "Napoleon's final defeat."
+  },
+  {
+    "key": "first-opium-war",
+    "type": "war",
+    "title": "First Opium War",
+    "importance": 4,
+    "time": "1839..1842",
+    "location": "china",
+    "participants": [
+      { "key": "qing-dynasty", "role": "defeated" },
+      { "key": "united-kingdom", "role": "victor" }
+    ],
+    "summary": "Britain forces China to open its ports."
+  },
+  {
+    "key": "revolutions-of-1848",
+    "type": "event",
+    "title": "Revolutions of 1848",
+    "importance": 3,
+    "time": "1848",
+    "location": "europe",
+    "summary": "A wave of revolutions across Europe."
+  }
+]
