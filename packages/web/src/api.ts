@@ -1,5 +1,15 @@
 /** Typed calls to the local server. Every path starts with /api, which Vite proxies in development. */
-import type { Calendar, EntryType, FieldDef, FieldValue, RelationKind } from "@lore/core";
+import type {
+  Calendar,
+  EntryType,
+  FieldDef,
+  FieldValue,
+  RelationKind,
+  Transition,
+  TransitionIssue,
+  TransitionKind,
+  TransitionRole,
+} from "@lore/core";
 
 export class ApiError extends Error {
   constructor(
@@ -76,6 +86,36 @@ export interface RelationView {
   time: string | null;
   current: boolean;
 }
+/** A transition as one entry's page shows it. Entries are named as they were at its date. */
+export interface TransitionView {
+  id: string;
+  kind: TransitionKind;
+  /** What it means for this entry: how it began, how it ended, or what it lost or gained. */
+  role: TransitionRole;
+  date: string | null;
+  /** The date as editable text. */
+  dateText: string;
+  before: (Ref & { note: string | null })[];
+  after: (Ref & { note: string | null })[];
+  event: Ref | null;
+  note: string | null;
+}
+export interface TransitionInput {
+  kind: TransitionKind;
+  date: string;
+  before: { entry: string; note?: string }[];
+  after: { entry: string; note?: string }[];
+  event?: string | null;
+  note?: string;
+  syncDates?: boolean;
+}
+export interface TransitionResult {
+  id: string;
+  /** Date problems left after saving. */
+  issues: TransitionIssue[];
+  /** Entries whose dates were changed to agree. */
+  changed: string[];
+}
 export interface EntryView {
   entry: {
     id: string;
@@ -113,6 +153,12 @@ export interface EntryView {
   location: Ref | null;
   parentEvent: Ref | null;
   subEvents: (Ref & { date: string | null })[];
+  /** The transition this entry began with, and the one it ended with. */
+  origin: TransitionView | null;
+  fate: TransitionView | null;
+  /** Breakaways it lost and entries it absorbed while it carried on. */
+  changes: TransitionView[];
+  lineage: { predecessors: (Ref & { date: string | null })[]; successors: (Ref & { date: string | null })[] };
   backlinks: Ref[];
   links: Record<string, { name: string; exists: boolean }>;
 }
@@ -191,4 +237,15 @@ export const api = {
   ) => request<{ id: string }>("POST", `${w(world)}/relations`, input),
   deleteRelation: (world: string, id: string) =>
     request<void>("DELETE", `${w(world)}/relations/${encodeURIComponent(id)}`),
+  transitions: (world: string, entry?: string) =>
+    request<Transition[]>(
+      "GET",
+      `${w(world)}/transitions${entry ? `?entry=${encodeURIComponent(entry)}` : ""}`,
+    ),
+  addTransition: (world: string, input: TransitionInput) =>
+    request<TransitionResult>("POST", `${w(world)}/transitions`, input),
+  updateTransition: (world: string, id: string, input: TransitionInput) =>
+    request<TransitionResult>("PUT", `${w(world)}/transitions/${encodeURIComponent(id)}`, input),
+  deleteTransition: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/transitions/${encodeURIComponent(id)}`),
 };

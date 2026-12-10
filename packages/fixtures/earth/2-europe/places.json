@@ -594,6 +594,57 @@
     "summary": "Union of the Danish and Norwegian crowns."
   },
   {
+    "key": "kingdom-of-poland",
+    "type": "state",
+    "title": "Kingdom of Poland",
+    "time": "1025..julian:1569-06-30",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "fields": {
+      "capital": {
+        "entry": "krakow"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Crown of the Kingdom of Poland before the Union of Lublin."
+  },
+  {
+    "key": "grand-duchy-of-lithuania",
+    "type": "state",
+    "title": "Grand Duchy of Lithuania",
+    "time": "c.1236..julian:1569-06-30",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "fields": {
+      "government": "Monarchy"
+    },
+    "summary": "Vast eastern state ruled by the Jagiellons, joined to Poland in 1569."
+  },
+  {
+    "key": "duchy-of-brittany",
+    "type": "state",
+    "title": "Duchy of Brittany",
+    "time": "939..julian:1532-08-12",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "fields": {
+      "government": "Monarchy"
+    },
+    "summary": "Independent duchy in the west of France until its union with the French crown."
+  },
+  {
     "key": "polish-lithuanian-commonwealth",
     "type": "state",
     "title": "Polish-Lithuanian Commonwealth",
@@ -775,7 +826,7 @@
     "type": "state",
     "title": "Brandenburg-Prussia",
     "importance": 3,
-    "time": "1618..1700",
+    "time": "1618..1701-01-17",
     "parents": [
       {
         "key": "europe"

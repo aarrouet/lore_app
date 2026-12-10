@@ -19,6 +19,9 @@ import {
   type RelationHolding,
   type RelationKind,
   type TimeRange,
+  type Transition,
+  type TransitionIssue,
+  TRANSITION_RULES,
   type WorldData,
   WorldDataSchema,
   compileCalendar,
@@ -31,9 +34,20 @@ import {
   rangeToText,
   reencodeSpan,
   relationRange,
+  checkTransition,
+  spanFromParts,
+  toCalendarDate,
+  lineageOf,
 } from "@lore/core";
 import { InputError, NotFoundError } from "../errors.js";
-import { type EntryCreate, type EntryPatch, type EntryState, type RelationInput } from "./input.js";
+import {
+  type EntryCreate,
+  type EntryPatch,
+  type EntryState,
+  type RelationInput,
+  type TransitionInput,
+  TransitionInputSchema,
+} from "./input.js";
 import { SPANNED_TABLES, WORLD_MIGRATIONS, migrate } from "./schema.js";
 
 /** SQL condition "row is valid at @t" for a table alias. */
@@ -248,6 +262,7 @@ export class WorldDb {
         "INSERT INTO event_details (entry_id, location_id, parent_event_id) VALUES (?, ?, ?)",
       );
       for (const d of data.events) insEvent.run(d.entry, d.location ?? null, d.parent ?? null);
+      for (const t of data.transitions) this.insertTransition(t);
       for (const e of data.entries) {
         this.writeMentions(e.id, e.body);
         this.refreshSearch(e.id);
@@ -317,6 +332,7 @@ export class WorldDb {
         ...(d.location_id ? { location: d.location_id } : {}),
         ...(d.parent_event_id ? { parent: d.parent_event_id } : {}),
       })),
+      transitions: this.transitions(),
     });
   }
 
@@ -852,6 +868,209 @@ export class WorldDb {
   deleteRelation(id: string): void {
     const res = this.db.prepare("DELETE FROM relations WHERE id = ?").run(id);
     if (res.changes === 0) throw new NotFoundError(`No relation "${id}"`);
+  }
+
+  /* --------------------------- transitions -------------------------- */
+
+  private insertTransition(t: Transition): void {
+    this.db
+      .prepare(
+        `INSERT INTO transitions (id, kind, valid_start, valid_end, span, event_id, note)
+         VALUES (@id, @kind, @valid_start, @valid_end, @span, @event, @note)`,
+      )
+      .run({
+        id: t.id,
+        kind: t.kind,
+        valid_start: t.valid.start,
+        valid_end: t.valid.end,
+        span: json(t.span),
+        event: t.event ?? null,
+        note: t.note ?? null,
+      });
+    const ins = this.db.prepare(
+      "INSERT INTO transition_sides (transition_id, side, entry_id, note, sort) VALUES (?, ?, ?, ?, ?)",
+    );
+    t.before.forEach((x, i) => ins.run(t.id, "before", x.entry, x.note ?? null, i));
+    t.after.forEach((x, i) => ins.run(t.id, "after", x.entry, x.note ?? null, i));
+  }
+
+  /** Transitions, all of them or those an entry is part of, in date order. */
+  transitions(entry?: string): Transition[] {
+    const rows = this.db
+      .prepare(
+        `SELECT * FROM transitions
+         ${entry ? "WHERE id IN (SELECT transition_id FROM transition_sides WHERE entry_id = @entry)" : ""}
+         ORDER BY valid_start, id`,
+      )
+      .all(entry ? { entry } : {}) as {
+      id: string;
+      kind: Transition["kind"];
+      valid_start: number;
+      valid_end: number | null;
+      span: string | null;
+      event_id: string | null;
+      note: string | null;
+    }[];
+    if (!rows.length) return [];
+    const sides = this.db
+      .prepare(
+        `SELECT * FROM transition_sides WHERE transition_id IN (${rows.map(() => "?").join(", ")}) ORDER BY sort`,
+      )
+      .all(...rows.map((r) => r.id)) as {
+      transition_id: string;
+      side: "before" | "after";
+      entry_id: string;
+      note: string | null;
+    }[];
+    return rows.map((r) => {
+      const side = (which: "before" | "after") =>
+        sides
+          .filter((x) => x.transition_id === r.id && x.side === which)
+          .map((x) => ({ entry: x.entry_id, ...(x.note ? { note: x.note } : {}) }));
+      return {
+        id: r.id,
+        kind: r.kind,
+        valid: { start: r.valid_start, end: r.valid_end },
+        ...(r.span ? { span: JSON.parse(r.span) as DateSpan } : {}),
+        before: side("before"),
+        after: side("after"),
+        ...(r.event_id ? { event: r.event_id } : {}),
+        ...(r.note ? { note: r.note } : {}),
+      };
+    });
+  }
+
+  transition(id: string): Transition {
+    const t = this.transitions().find((x) => x.id === id);
+    if (!t) throw new NotFoundError(`No transition "${id}"`);
+    return t;
+  }
+
+  /** What a transition's checks need to know about an entry. */
+  private transitionInfo = (id: string) => {
+    const row = this.db.prepare("SELECT * FROM entries WHERE id = ?").get(id) as EntryRow | undefined;
+    if (!row) return undefined;
+    return {
+      time: { start: row.time_start, end: row.time_end },
+      timeStart: parseSpan(row.time_start_span) ?? undefined,
+      timeEnd: parseSpan(row.time_end_span) ?? undefined,
+    };
+  };
+
+  /** Problems with a transition: entries whose dates do not agree with it, and so on. */
+  checkTransition(t: Transition): TransitionIssue[] {
+    return checkTransition(t, this.transitionInfo, (id) => this.titles([id]).get(id) ?? id);
+  }
+
+  /** Build a transition from form input, refusing shapes that can never be right. */
+  private transitionFromInput(id: string, raw: TransitionInput): { t: Transition; syncDates: boolean } {
+    const input = TransitionInputSchema.parse(raw);
+    const time = this.parseTime(input.date, "Transition date");
+    if (!time?.valid || time.valid.start === null || !time.spans.start)
+      throw new InputError("A transition needs a date");
+    const t: Transition = {
+      id,
+      kind: input.kind,
+      valid: time.valid,
+      span: time.spans.start,
+      before: input.before.map((x) => ({
+        entry: x.entry,
+        ...(x.note?.trim() ? { note: x.note.trim() } : {}),
+      })),
+      after: input.after.map((x) => ({ entry: x.entry, ...(x.note?.trim() ? { note: x.note.trim() } : {}) })),
+      ...(input.event ? { event: input.event } : {}),
+      ...(input.note?.trim() ? { note: input.note.trim() } : {}),
+    };
+    for (const x of [...t.before, ...t.after]) this.requireEntry(x.entry, "Transition");
+    if (t.event) this.requireEntry(t.event, "Transition event");
+    const seen = new Set<string>();
+    for (const x of [...t.before, ...t.after]) {
+      if (seen.has(x.entry)) throw new InputError(`${this.titles([x.entry]).get(x.entry)} is listed twice`);
+      seen.add(x.entry);
+    }
+    const shape = this.checkTransition(t).find((i) => i.code === "side-count");
+    if (shape) throw new InputError(shape.message);
+    return { t, syncDates: input.syncDates };
+  }
+
+  /**
+   * Make the entries' dates agree with a transition: entries that end get it as their end, new
+   * entries get it as their start. A transition on a day ends the old entries the day before,
+   * so the two never exist at once. For a year or a month both sides share that span.
+   * Only entries that disagree are changed; each change is a new revision of the entry.
+   */
+  private syncTransitionDates(t: Transition): string[] {
+    const rule = TRANSITION_RULES[t.kind];
+    const span = t.span;
+    if (!span) return [];
+    const issues = this.checkTransition(t);
+    const changed: string[] = [];
+    const ctx = this.dateContext();
+    const cal = this.loadCalendars().compiled.get(span.calendarId);
+    if (!cal) return [];
+    const fine = ["day", "hour", "minute", "second"].includes(span.precision);
+    let endSpan = span;
+    if (fine) {
+      const d = toCalendarDate(span.start - 1, cal);
+      endSpan = spanFromParts({ year: d.year, month: d.month, day: d.day }, cal);
+    }
+    const update = (id: string, which: "start" | "end") => {
+      const row = this.entryRow(id);
+      const start = which === "start" ? span : parseSpan(row.time_start_span);
+      const end = which === "end" ? endSpan : parseSpan(row.time_end_span);
+      if (which === "start" && end && end.end <= span.start)
+        throw new InputError(`${row.title} ends before the transition, so it cannot begin there`);
+      if (which === "end" && start && start.start >= endSpan.end)
+        throw new InputError(`${row.title} begins after the transition, so it cannot end there`);
+      if (which === "end" && !start && row.time_start !== null)
+        throw new InputError(`${row.title} has a start with no typed date; set its dates by hand`);
+      this.applyPatch(id, { time: rangeToText(start, end, ctx) });
+      changed.push(id);
+    };
+    const wrong = (code: string, entry: string) => issues.some((i) => i.code === code && i.entry === entry);
+    if (rule.beforeEnds) for (const x of t.before) if (wrong("should-end", x.entry)) update(x.entry, "end");
+    if (rule.afterBegins)
+      for (const x of t.after) if (wrong("should-begin", x.entry)) update(x.entry, "start");
+    return changed;
+  }
+
+  /**
+   * Add a transition. Unless syncDates is false, the entries' dates are changed to agree with it.
+   * Date problems that remain come back as issues; they do not stop the save.
+   */
+  createTransition(input: TransitionInput): { id: string; issues: TransitionIssue[]; changed: string[] } {
+    const { t, syncDates } = this.transitionFromInput(ulid().toLowerCase(), input);
+    let changed: string[] = [];
+    this.db.transaction(() => {
+      this.insertTransition(t);
+      if (syncDates) changed = this.syncTransitionDates(t);
+    })();
+    return { id: t.id, issues: this.checkTransition(t), changed };
+  }
+
+  updateTransition(
+    id: string,
+    input: TransitionInput,
+  ): { id: string; issues: TransitionIssue[]; changed: string[] } {
+    this.transition(id);
+    const { t, syncDates } = this.transitionFromInput(id, input);
+    let changed: string[] = [];
+    this.db.transaction(() => {
+      this.db.prepare("DELETE FROM transitions WHERE id = ?").run(id);
+      this.insertTransition(t);
+      if (syncDates) changed = this.syncTransitionDates(t);
+    })();
+    return { id, issues: this.checkTransition(t), changed };
+  }
+
+  deleteTransition(id: string): void {
+    const res = this.db.prepare("DELETE FROM transitions WHERE id = ?").run(id);
+    if (res.changes === 0) throw new NotFoundError(`No transition "${id}"`);
+  }
+
+  /** Entries before this one (through its origins) and after it (through its fates). */
+  lineage(id: string): { predecessors: string[]; successors: string[] } {
+    return lineageOf(id, (x) => this.transitions(x));
   }
 
   private insertTags(id: string, tags: readonly string[]): void {

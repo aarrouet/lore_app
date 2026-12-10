@@ -31,6 +31,7 @@ describe("importing and exporting", () => {
     expect(count("placements")).toBe(earth.data.placements.length);
     expect(count("field_values")).toBe(earth.data.fieldValues.length);
     expect(count("event_details")).toBe(earth.data.events.length);
+    expect(count("transitions")).toBe(earth.data.transitions.length);
   });
 
   it("exports exactly what was imported", () => {
@@ -42,6 +43,7 @@ describe("importing and exporting", () => {
     expect(out.placements).toEqual(earth.data.placements);
     expect(out.calendars).toEqual(earth.data.calendars);
     expect(out.fieldValues).toEqual(earth.data.fieldValues);
+    expect(byId(out.transitions)).toEqual(byId(earth.data.transitions));
   });
 
   it("refuses to import into a world that already has entries", () => {

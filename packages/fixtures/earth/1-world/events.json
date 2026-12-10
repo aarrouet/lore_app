@@ -355,6 +355,29 @@
     "summary": "Pope Leo III crowns Charlemagne emperor."
   },
   {
+    "key": "treaty-of-verdun",
+    "type": "treaty",
+    "title": "Treaty of Verdun",
+    "time": "julian:843-08-10",
+    "importance": 3,
+    "location": "france",
+    "participants": [
+      {
+        "key": "west-francia",
+        "role": "created"
+      },
+      {
+        "key": "middle-francia",
+        "role": "created"
+      },
+      {
+        "key": "east-francia",
+        "role": "created"
+      }
+    ],
+    "summary": "Charlemagne's grandsons divide the Carolingian Empire into three kingdoms."
+  },
+  {
     "key": "norman-conquest",
     "type": "war",
     "title": "Norman conquest of England",

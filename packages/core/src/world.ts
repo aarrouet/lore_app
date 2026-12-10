@@ -12,6 +12,13 @@ import { EntryTypeSchema, FieldDefSchema, FieldValueSchema, RelationKindSchema }
 import { type Filter, resolveTimeRef } from "./filter.js";
 import { type TimeRange, TimeRangeSchema, isValidAt, overlaps } from "./time.js";
 import { type Persistence, type RelationHolding, relationRange } from "./relations.js";
+import {
+  type Transition,
+  type TransitionRole,
+  TransitionSchema,
+  lineageOf,
+  transitionRole,
+} from "./transitions.js";
 
 export const STATUSES = ["idea", "draft", "canon", "retconned"] as const;
 
@@ -94,6 +101,7 @@ export const WorldDataSchema = z.object({
   relations: z.array(RelationSchema),
   placements: z.array(PlacementSchema),
   events: z.array(EventDetailSchema),
+  transitions: z.array(TransitionSchema).default([]),
 });
 export type WorldData = z.infer<typeof WorldDataSchema>;
 
@@ -153,6 +161,7 @@ export class WorldIndex {
   private readonly eventDetails = new Map<string, EventDetail>();
   private readonly subEvents = new Map<string, string[]>();
   private readonly persistence = new Map<string, Persistence>();
+  private readonly transitionsByEntry = new Map<string, Transition[]>();
 
   constructor(data: WorldData) {
     this.data = data;
@@ -170,6 +179,8 @@ export class WorldIndex {
       push(this.relationsByEntry, r.from, r);
       if (r.to !== r.from) push(this.relationsByEntry, r.to, r);
     }
+    for (const tr of data.transitions)
+      for (const s of [...tr.before, ...tr.after]) push(this.transitionsByEntry, s.entry, tr);
     for (const d of data.events) {
       this.eventDetails.set(d.entry, d);
       if (d.parent) push(this.subEvents, d.parent, d.entry);
@@ -300,6 +311,33 @@ export class WorldIndex {
     return this.relationsAt(id, t, kind)
       .filter((r) => r.to === id)
       .map((r) => r.from);
+  }
+
+  /* --------------------------- transitions ------------------------- */
+
+  /** Every transition an entry takes part in, oldest first, with what it means for the entry. */
+  transitionsOf(id: string): { transition: Transition; role: TransitionRole }[] {
+    return (this.transitionsByEntry.get(id) ?? [])
+      .map((transition) => ({ transition, role: transitionRole(transition, id)! }))
+      .sort((a, b) => (a.transition.valid.start ?? 0) - (b.transition.valid.start ?? 0));
+  }
+
+  /** The transition an entry began with, if any. */
+  originOf(id: string): Transition | undefined {
+    return this.transitionsOf(id).find((x) => x.role === "origin")?.transition;
+  }
+
+  /** The transition an entry ended with, if any. */
+  fateOf(id: string): Transition | undefined {
+    return this.transitionsOf(id).find((x) => x.role === "fate")?.transition;
+  }
+
+  /**
+   * Predecessors and successors through origins and fates, nearest first.
+   * Roman Republic → Roman Empire: the Empire's predecessors are ["roman-republic"].
+   */
+  lineage(id: string, maxSteps = 20): { predecessors: string[]; successors: string[] } {
+    return lineageOf(id, (x) => this.transitionsOf(x).map((r) => r.transition), maxSteps);
   }
 
   /* ----------------------------- filters --------------------------- */

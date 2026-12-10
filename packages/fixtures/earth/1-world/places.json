@@ -1054,13 +1054,52 @@
     "type": "state",
     "title": "Carolingian Empire",
     "importance": 4,
-    "time": "julian:800-12-25..888",
+    "time": "julian:800-12-25..julian:843-08-09",
     "parents": [
       {
         "key": "europe"
       }
     ],
     "summary": "Frankish empire of Charlemagne and his heirs."
+  },
+  {
+    "key": "west-francia",
+    "type": "state",
+    "title": "West Francia",
+    "time": "julian:843-08-10..julian:987-07-02",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "summary": "Western kingdom of the Franks after the Treaty of Verdun; became the Kingdom of France."
+  },
+  {
+    "key": "middle-francia",
+    "type": "state",
+    "title": "Middle Francia",
+    "time": "julian:843-08-10..855",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "summary": "Lothair I's middle kingdom, from the Low Countries to Italy."
+  },
+  {
+    "key": "east-francia",
+    "type": "state",
+    "title": "East Francia",
+    "time": "julian:843-08-10..julian:962-02-01",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "europe"
+      }
+    ],
+    "summary": "Eastern kingdom of the Franks; its kings became Holy Roman Emperors."
   },
   {
     "key": "holy-roman-empire",
@@ -1316,7 +1355,7 @@
     "type": "state",
     "title": "Tsardom of Russia",
     "importance": 4,
-    "time": "1547..1721",
+    "time": "julian:1547-01-16..1721-11-01",
     "parents": [
       {
         "key": "europe"
@@ -1335,7 +1374,7 @@
     "type": "state",
     "title": "Russian Empire",
     "importance": 5,
-    "time": "1721..1917",
+    "time": "1721-11-02..1917-09-14",
     "parents": [
       {
         "key": "europe"

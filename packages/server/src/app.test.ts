@@ -328,3 +328,91 @@ describe("calendars", () => {
     expect(res.status).toBe(400);
   });
 });
+
+describe("transitions", () => {
+  const url = (path = "") => `/api/worlds/${earthId}${path}`;
+  const view = async (id: string, year: number) =>
+    (await call("GET", url(`/entries/${id}/view?t=${t(year)}`))).body;
+
+  it("shows how the Carolingian Empire ended and where West Francia came from", async () => {
+    const carolingian = await view("carolingian-empire", 820);
+    expect(carolingian.fate.kind).toBe("split");
+    expect(carolingian.fate.date).toBe("10 August 843");
+    expect(carolingian.fate.after.map((r: any) => r.id)).toEqual([
+      "west-francia",
+      "middle-francia",
+      "east-francia",
+    ]);
+    expect(carolingian.fate.event.id).toBe("treaty-of-verdun");
+    const west = await view("west-francia", 900);
+    expect(west.origin.kind).toBe("split");
+    expect(west.fate.after.map((r: any) => r.id)).toEqual(["kingdom-of-france"]);
+    expect(west.lineage.predecessors.map((r: any) => r.id)).toEqual(["carolingian-empire"]);
+    expect(west.lineage.successors.map((r: any) => r.id)).toEqual(["kingdom-of-france"]);
+  });
+
+  it("lists what an entry lost or gained while it carried on", async () => {
+    const france = await view("kingdom-of-france", 1600);
+    expect(france.fate).toBeNull();
+    expect(france.changes.map((c: any) => `${c.kind}:${c.role}:${c.before[0].id}`)).toContain(
+      "absorption:gained:duchy-of-brittany",
+    );
+  });
+
+  it("exports and lists transitions", async () => {
+    const exported = (await call("GET", url("/export"))).body;
+    expect(exported.data.transitions.length).toBeGreaterThanOrEqual(14);
+    const ofFrance = (await call("GET", url("/transitions?entry=kingdom-of-france"))).body;
+    expect(ofFrance.map((x: any) => x.kind).sort()).toEqual(["absorption", "succession"]);
+  });
+
+  it("adds a split and moves the entries' dates to agree with it", async () => {
+    const mk = async (id: string, time: string) =>
+      call("POST", url("/entries"), { id, type: "state", title: id, time });
+    await mk("test-federation", "1800..");
+    await mk("test-north", "1900..");
+    await mk("test-south", "1900..");
+    const res = await call("POST", url("/transitions"), {
+      kind: "split",
+      date: "1850-03-01",
+      before: [{ entry: "test-federation" }],
+      after: [{ entry: "test-north" }, { entry: "test-south", note: "keeps the coast" }],
+    });
+    expect(res.status).toBe(201);
+    expect(res.body.issues).toEqual([]);
+    expect(res.body.changed.sort()).toEqual(["test-federation", "test-north", "test-south"]);
+    // A transition on a day ends the old entry the day before.
+    expect((await call("GET", url("/entries/test-federation"))).body.time).toBe("1800..1850-02-28");
+    expect((await call("GET", url("/entries/test-north"))).body.time).toBe("1850-03-01..");
+    const federation = await view("test-federation", 1849);
+    expect(federation.fate.after[1].note).toBe("keeps the coast");
+    expect((await view("test-federation", 1851)).existsAtT).toBe(false);
+
+    // Without syncing, dates stay and the problems come back as issues.
+    await mk("test-east", "1700..");
+    const kept = await call("PUT", url(`/transitions/${res.body.id}`), {
+      kind: "split",
+      date: "1850-03-01",
+      before: [{ entry: "test-federation" }],
+      after: [{ entry: "test-north" }, { entry: "test-south" }, { entry: "test-east" }],
+      syncDates: false,
+    });
+    expect(kept.status).toBe(200);
+    expect(kept.body.issues.map((i: any) => `${i.code}:${i.entry}`)).toEqual(["should-begin:test-east"]);
+    expect((await call("GET", url("/entries/test-east"))).body.time).toBe("1700..");
+
+    expect((await call("DELETE", url(`/transitions/${res.body.id}`))).status).toBe(204);
+    expect((await view("test-federation", 1849)).fate).toBeNull();
+  });
+
+  it("refuses a transition with the wrong number of entries", async () => {
+    const res = await call("POST", url("/transitions"), {
+      kind: "merger",
+      date: "1900",
+      before: [{ entry: "test-north" }],
+      after: [{ entry: "test-south" }],
+    });
+    expect(res.status).toBe(400);
+    expect(res.body.error).toMatch(/merger needs at least 2/);
+  });
+});

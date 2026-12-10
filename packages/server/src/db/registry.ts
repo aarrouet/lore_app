@@ -56,6 +56,7 @@ export function blankWorld(name: string): WorldData {
     fieldValues: [],
     entries: [],
     relations: [],
+    transitions: [],
     placements: [],
     events: [],
   };

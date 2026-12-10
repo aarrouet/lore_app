@@ -146,6 +146,29 @@ export const WORLD_MIGRATIONS: readonly string[] = [
   UPDATE relation_kinds SET persistence = 'permanent'
     WHERE id IN ('parent_of', 'sibling_of', 'born_in', 'created', 'caused', 'participated_in');
   `,
+  /* 3: transitions link the end of entries to the start of others (splits, mergers...) */ `
+  CREATE TABLE transitions (
+    id TEXT PRIMARY KEY,
+    kind TEXT NOT NULL
+      CHECK (kind IN ('split', 'breakaway', 'absorption', 'merger', 'succession', 'partition', 'dissolution')),
+    valid_start INTEGER NOT NULL,
+    valid_end INTEGER,
+    span TEXT,
+    event_id TEXT REFERENCES entries(id) ON DELETE SET NULL,
+    note TEXT
+  );
+  CREATE INDEX transitions_time ON transitions(valid_start);
+
+  CREATE TABLE transition_sides (
+    transition_id TEXT NOT NULL REFERENCES transitions(id) ON DELETE CASCADE,
+    side TEXT NOT NULL CHECK (side IN ('before', 'after')),
+    entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    note TEXT,
+    sort INTEGER NOT NULL,
+    PRIMARY KEY (transition_id, side, entry_id)
+  );
+  CREATE INDEX transition_sides_entry ON transition_sides(entry_id);
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [

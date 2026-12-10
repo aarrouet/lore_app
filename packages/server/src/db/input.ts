@@ -1,6 +1,6 @@
 /** Shapes accepted by the API when creating or editing entries. Dates are text (see @lore/core dates). */
 import { z } from "zod";
-import { FieldValueSchema, STATUSES } from "@lore/core";
+import { FieldValueSchema, STATUSES, TRANSITION_KINDS } from "@lore/core";
 
 const timeText = z.string().max(200);
 
@@ -54,3 +54,22 @@ export const RelationInputSchema = z
   })
   .strict();
 export type RelationInput = z.infer<typeof RelationInputSchema>;
+
+const TransitionSideInputSchema = z
+  .object({ entry: z.string().min(1), note: z.string().max(2000).optional() })
+  .strict();
+
+export const TransitionInputSchema = z
+  .object({
+    kind: z.enum(TRANSITION_KINDS),
+    /** When it happened, such as "julian:843-08-10" or "1795". */
+    date: z.string().trim().min(1).max(200),
+    before: z.array(TransitionSideInputSchema).max(50),
+    after: z.array(TransitionSideInputSchema).max(50),
+    event: z.string().min(1).nullable().optional(),
+    note: z.string().max(2000).optional(),
+    /** Make the entries' own dates agree: ending entries end, new entries begin. */
+    syncDates: z.boolean().default(true),
+  })
+  .strict();
+export type TransitionInput = z.input<typeof TransitionInputSchema>;

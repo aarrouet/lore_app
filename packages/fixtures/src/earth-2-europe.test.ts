@@ -148,3 +148,26 @@ describe("chronology at Europe scale", () => {
     expect(world.isInsideAt("rome", "italy", at(1633))).toBe(true);
   });
 });
+
+describe("transitions in Europe", () => {
+  it("merges Poland and Lithuania at Lublin and partitions the Commonwealth", () => {
+    const origin = world.originOf("polish-lithuanian-commonwealth")!;
+    expect(origin.kind).toBe("merger");
+    expect(ids(origin.before.map((s) => ({ id: s.entry })))).toEqual([
+      "grand-duchy-of-lithuania",
+      "kingdom-of-poland",
+    ]);
+    expect(world.fateOf("polish-lithuanian-commonwealth")?.kind).toBe("partition");
+  });
+
+  it("lets France absorb Brittany and carry on", () => {
+    const changes = world.transitionsOf("kingdom-of-france").map((x) => `${x.transition.kind}:${x.role}`);
+    expect(changes).toContain("absorption:gained");
+    expect(world.fateOf("kingdom-of-france")).toBeUndefined();
+  });
+
+  it("lets the Dutch break away while Spain carries on", () => {
+    expect(world.originOf("dutch-republic")?.kind).toBe("breakaway");
+    expect(world.transitionsOf("spain").map((x) => x.role)).toContain("lost");
+  });
+});
