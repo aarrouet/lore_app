@@ -2,7 +2,14 @@
  * Lore consistency checks. They run on fixtures in tests and will later power
  * the app's "consistency checks" panel for any world.
  */
-import { type WorldIndex, checkCoverages, checkTransition, containsRange, overlaps } from "@lore/core";
+import {
+  type WorldIndex,
+  checkCoverages,
+  checkPolities,
+  checkTransition,
+  containsRange,
+  overlaps,
+} from "@lore/core";
 
 export interface Issue {
   code: string;
@@ -60,6 +67,14 @@ export function checkConsistency(world: WorldIndex): Issue[] {
       );
     }
   }
+
+  for (const issue of checkPolities(
+    world.data.polity,
+    (id) => world.get(id),
+    (t, a) => world.typeIsA(t, a),
+    (m, range) => world.livesThere(m, range),
+  ))
+    add(`polity-${issue.code}`, issue.polity, issue.message);
 
   for (const t of world.data.transitions) {
     for (const issue of checkTransition(

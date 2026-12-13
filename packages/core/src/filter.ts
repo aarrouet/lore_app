@@ -27,7 +27,13 @@ export type Filter =
   /** Places covered by a holder on a layer (inherited coverages count). */
   | { coveredBy: { holder: string; layer?: string; strength?: string[]; at?: TimeRef } }
   /** Holders covering a place on a layer (inherited coverages count). */
-  | { covers: { place: string; layer?: string; at?: TimeRef } };
+  | { covers: { place: string; layer?: string; at?: TimeRef } }
+  /** Rulers of a polity (in a reign at the date). */
+  | { rules: { polity: string; at?: TimeRef } }
+  /** Polities under an overlord at the date, directly or through other subjects. */
+  | { subjectOf: { overlord: string; kind?: string[]; at?: TimeRef } }
+  /** Members of a polity at the date, optionally with given standings. */
+  | { memberOf: { polity: string; standing?: string[]; at?: TimeRef } };
 
 export const FilterSchema: z.ZodType<Filter> = z.lazy(() =>
   z.union([
@@ -81,6 +87,31 @@ export const FilterSchema: z.ZodType<Filter> = z.lazy(() =>
       .object({
         covers: z
           .object({ place: z.string().min(1), layer: z.string().optional(), at: TimeRefSchema.optional() })
+          .strict(),
+      })
+      .strict(),
+    z
+      .object({ rules: z.object({ polity: z.string().min(1), at: TimeRefSchema.optional() }).strict() })
+      .strict(),
+    z
+      .object({
+        subjectOf: z
+          .object({
+            overlord: z.string().min(1),
+            kind: z.array(z.string()).optional(),
+            at: TimeRefSchema.optional(),
+          })
+          .strict(),
+      })
+      .strict(),
+    z
+      .object({
+        memberOf: z
+          .object({
+            polity: z.string().min(1),
+            standing: z.array(z.string()).optional(),
+            at: TimeRefSchema.optional(),
+          })
           .strict(),
       })
       .strict(),

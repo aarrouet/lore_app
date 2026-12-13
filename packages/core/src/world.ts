@@ -13,6 +13,16 @@ import { type Filter, resolveTimeRef } from "./filter.js";
 import { EndKindSchema, StartKindSchema } from "./bounds.js";
 import { PeopleDataSchema } from "./people.js";
 import { type Coverage, type Layer, TerritoryDataSchema, byStrength, coverageRange } from "./territory.js";
+import {
+  type Membership,
+  type Office,
+  PolityDataSchema,
+  type Reign,
+  type SubjectLink,
+  linkRange,
+  memberKind,
+  reignRange,
+} from "./polity.js";
 import { type TimeRange, TimeRangeSchema, isValidAt, overlaps } from "./time.js";
 import { type Persistence, type RelationHolding, relationRange } from "./relations.js";
 import {
@@ -106,6 +116,8 @@ export const WorldDataSchema = z.object({
   people: PeopleDataSchema.default(PeopleDataSchema.parse({})),
   /** Layers, zones and coverages: what covers each place. */
   territory: TerritoryDataSchema.default(TerritoryDataSchema.parse({})),
+  /** Members, reigns, offices and subject links of polities. */
+  polity: PolityDataSchema.default(PolityDataSchema.parse({})),
 });
 export type WorldData = z.infer<typeof WorldDataSchema>;
 
@@ -176,6 +188,10 @@ export class WorldIndex {
   private readonly layers = new Map<string, Layer>();
   private readonly coveragesByPlace = new Map<string, Coverage[]>();
   private readonly coveragesByHolder = new Map<string, Coverage[]>();
+  private readonly membershipsByPolity = new Map<string, Membership[]>();
+  private readonly reignsByPolity = new Map<string, Reign[]>();
+  private readonly officesByPolity = new Map<string, Office[]>();
+  private readonly subjectLinks: SubjectLink[] = [];
 
   constructor(data: WorldData) {
     this.data = data;
@@ -200,6 +216,10 @@ export class WorldIndex {
       push(this.coveragesByPlace, c.place, c);
       push(this.coveragesByHolder, c.holder, c);
     }
+    for (const m of data.polity.memberships) push(this.membershipsByPolity, m.polity, m);
+    for (const r of data.polity.reigns) push(this.reignsByPolity, r.polity, r);
+    for (const o of data.polity.offices) push(this.officesByPolity, o.polity, o);
+    this.subjectLinks.push(...data.polity.subjects);
     for (const d of data.events) {
       this.eventDetails.set(d.entry, d);
       if (d.parent) push(this.subEvents, d.parent, d.entry);
@@ -419,6 +439,106 @@ export class WorldIndex {
     );
   }
 
+  /* ----------------------------- polities -------------------------- */
+
+  /** The reign of a polity at t, if any (the first, when reigns overlap). */
+  reignAt(polity: string, t: number): Reign | undefined {
+    const life = this.get(polity)?.time;
+    return (this.reignsByPolity.get(polity) ?? []).find((r) => isValidAt(reignRange(r, life).range, t));
+  }
+
+  /** Every reign of a polity, oldest first. */
+  reignsOf(polity: string): Reign[] {
+    const life = this.get(polity)?.time;
+    return [...(this.reignsByPolity.get(polity) ?? [])].sort(
+      (a, b) =>
+        (reignRange(a, life).range.start ?? -Infinity) - (reignRange(b, life).range.start ?? -Infinity),
+    );
+  }
+
+  /** The polities an entry rules at t (alone or with co-rulers). */
+  ruledAt(ruler: string, t: number): string[] {
+    return [...this.reignsByPolity.keys()].filter((p) => this.reignAt(p, t)?.rulers.includes(ruler)).sort();
+  }
+
+  /** The members of a polity at t, with their standing then. */
+  membersAt(polity: string, t: number): Membership[] {
+    return (this.membershipsByPolity.get(polity) ?? []).filter((m) =>
+      isValidAt(linkRange(m, this.get(m.polity)?.time, this.get(m.member)?.time).range, t),
+    );
+  }
+
+  /** Who held which office in a polity at t. */
+  officesAt(polity: string, t: number): Office[] {
+    return (this.officesByPolity.get(polity) ?? []).filter((o) =>
+      isValidAt(linkRange(o, this.get(o.polity)?.time, this.get(o.holder)?.time).range, t),
+    );
+  }
+
+  private subjectRange(s: SubjectLink): TimeRange {
+    return linkRange(s, this.get(s.subject)?.time, this.get(s.overlord)?.time).range;
+  }
+
+  /** The polities directly under this one at t. */
+  subjectsAt(overlord: string, t: number): SubjectLink[] {
+    return this.subjectLinks.filter((s) => s.overlord === overlord && isValidAt(this.subjectRange(s), t));
+  }
+
+  /** The polities this one is directly under at t. */
+  overlordsAt(subject: string, t: number): SubjectLink[] {
+    return this.subjectLinks.filter((s) => s.subject === subject && isValidAt(this.subjectRange(s), t));
+  }
+
+  /** The places a polity holds at t through its subjects (their direct control, at any depth). */
+  heldThroughSubjectsAt(overlord: string, t: number): Coverage[] {
+    const out: Coverage[] = [];
+    const seen = new Set<string>([overlord]);
+    let frontier = this.subjectsAt(overlord, t).map((s) => s.subject);
+    while (frontier.length) {
+      const next: string[] = [];
+      for (const p of frontier) {
+        if (seen.has(p)) continue;
+        seen.add(p);
+        out.push(...this.heldAt(p, t, "control").filter((c) => c.strength === "direct"));
+        next.push(...this.subjectsAt(p, t).map((s) => s.subject));
+      }
+      frontier = next;
+    }
+    return out;
+  }
+
+  /**
+   * Does a culture or faith member cover any place the polity controls, at some moment of
+   * `range`? Undefined for other members, which have no layer to check.
+   */
+  livesThere(m: Membership, range: TimeRange): boolean | undefined {
+    const member = this.get(m.member);
+    if (!member) return undefined;
+    const kind = memberKind(member.type, (t, a) => this.typeIsA(t, a));
+    if (kind !== "culture" && kind !== "faith") return undefined;
+    const held = this.coveragesHeldBy(m.polity).filter((c) => c.layer === "control");
+    const lives = this.coveragesHeldBy(m.member);
+    const lo = range.start ?? -Infinity;
+    const hi = range.end ?? Infinity;
+    for (const pc of held) {
+      const pr = this.coverageRange(pc);
+      for (const mc of lives) {
+        const mr = this.coverageRange(mc);
+        const from = Math.max(lo, pr.start ?? -Infinity, mr.start ?? -Infinity);
+        const to = Math.min(hi, pr.end ?? Infinity, mr.end ?? Infinity);
+        if (from >= to && !(from === to && Number.isFinite(from))) continue;
+        const at = Number.isFinite(from) ? from : Number.isFinite(to) ? to - 1 : 0;
+        if (
+          pc.place === mc.place ||
+          this.isInsideAt(mc.place, pc.place, at) ||
+          this.isInsideAt(pc.place, mc.place, at)
+        )
+          return true;
+      }
+    }
+    return false;
+  }
+
   /* ----------------------------- filters --------------------------- */
 
   matches(entry: Entry, filter: Filter, t: number): boolean {
@@ -450,6 +570,37 @@ export class WorldIndex {
       const at = resolveTimeRef(filter.covers.at, t);
       return this.coveragesAt(filter.covers.place, at, filter.covers.layer).some(
         (x) => x.coverage.holder === entry.id,
+      );
+    }
+    if ("rules" in filter) {
+      const at = resolveTimeRef(filter.rules.at, t);
+      return this.reignAt(filter.rules.polity, at)?.rulers.includes(entry.id) ?? false;
+    }
+    if ("subjectOf" in filter) {
+      const { overlord, kind } = filter.subjectOf;
+      const at = resolveTimeRef(filter.subjectOf.at, t);
+      const seen = new Set<string>([overlord]);
+      let frontier = [overlord];
+      while (frontier.length) {
+        const next: string[] = [];
+        for (const p of frontier)
+          for (const s of this.subjectsAt(p, at)) {
+            if (kind && !kind.includes(s.kind)) continue;
+            if (s.subject === entry.id) return true;
+            if (!seen.has(s.subject)) {
+              seen.add(s.subject);
+              next.push(s.subject);
+            }
+          }
+        frontier = next;
+      }
+      return false;
+    }
+    if ("memberOf" in filter) {
+      const { polity, standing } = filter.memberOf;
+      const at = resolveTimeRef(filter.memberOf.at, t);
+      return this.membersAt(polity, at).some(
+        (m) => m.member === entry.id && (!standing || standing.includes(m.standing)),
       );
     }
     if ("existsAt" in filter) return isValidAt(entry.time, resolveTimeRef(filter.existsAt, t));

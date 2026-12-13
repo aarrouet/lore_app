@@ -272,8 +272,10 @@ describe("upgrading older world files", () => {
       { entry_id: "amara", parent_id: "world" },
       { entry_id: "vale", parent_id: "world" },
     ]);
-    expect(w.db.prepare("SELECT kind, from_id, to_id FROM relations").all()).toEqual([
-      { kind: "controls", from_id: "norvic", to_id: "march" },
+    // A polity inside a polity becomes a subject link.
+    expect(w.db.prepare("SELECT kind, from_id, to_id FROM relations").all()).toEqual([]);
+    expect(w.polity.subjects().map((s) => [s.subject, s.overlord, s.kind])).toEqual([
+      ["march", "norvic", "vassal"],
     ]);
     expect(
       w.territory

@@ -328,5 +328,38 @@
     "holder": "islam",
     "strength": "dominant",
     "time": "632.."
+  },
+  {
+    "layer": "culture",
+    "place": "france",
+    "holder": "french-culture",
+    "strength": "dominant"
+  },
+  {
+    "layer": "culture",
+    "place": "british-isles",
+    "holder": "english-culture",
+    "strength": "dominant",
+    "zone": "England"
+  },
+  {
+    "layer": "culture",
+    "place": "germany",
+    "holder": "german-culture",
+    "strength": "dominant"
+  },
+  {
+    "layer": "religion",
+    "place": "italy",
+    "holder": "christianity",
+    "strength": "underground",
+    "time": "c.50..julian:313-02-13"
+  },
+  {
+    "layer": "religion",
+    "place": "italy",
+    "holder": "christianity",
+    "strength": "minor",
+    "time": "julian:313-02-13..380"
   }
 ]

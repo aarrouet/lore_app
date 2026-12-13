@@ -61,6 +61,18 @@ A coverage says that a holder covers a place on a **layer**, with a strength, fr
 
 Worlds made before this change are upgraded when they open: countries leave the place tree, and the places that were inside them get a control coverage instead.
 
+## Polities
+
+A polity page (a country, a city-state, a tribe, a province) has three more sections:
+
+- **Rulership**: the ruler at the date shown, with their title and how they came to power (inheritance, election, conquest, appointment, usurpation, regency). Co-rulers share one reign. Offices list council seats and court positions with their holders, such as Richelieu as chief minister of France.
+- **Members**: cultures, faiths, estates, organizations, species and people, each with a dated standing. Suggested standings depend on the kind of member (a culture is primary, accepted, tolerated, marginalised or persecuted; a faith is the state faith, tolerated, restricted or banned), and any other word works too. A culture or faith also shows where it lives on the polity's territory.
+- **Overlords and subjects**: dated links such as vassal, tributary, protectorate, personal union, colony, puppet, or member of a confederation or an empire, with an obligation (low, normal, high) and terms. The direct control of a subject counts as land held through subjects for its overlord. The section also lists land the polity has lost.
+
+Factions are groups with fields for the polity they work within, their goal, leader, target and result. A person, a dynasty, a culture or a faith lists the reigns, offices and standings it holds.
+
+Warnings, never refusals: two reigns of one polity at once, a reign or standing outside someone's lifetime, a polity that ends up as its own overlord, or a culture or faith with a standing in a polity where it covers no place. Older worlds are upgraded when they open: "ruler of" relations become reigns, and a polity that "controls" another becomes its overlord.
+
 ## Dates
 
 Every moment is stored as seconds since 1 January of year 0 of the world's standard calendar. Years are astronomical: year 0 exists and `-400` is 401 BC. Fixture and input text accepts:

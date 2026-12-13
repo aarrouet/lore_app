@@ -63,6 +63,7 @@ export function blankWorld(name: string): WorldData {
     placements: [],
     events: [],
     territory: { layers: [...DEFAULT_LAYERS], zones: [], coverages: [] },
+    polity: { memberships: [], reigns: [], offices: [], subjects: [] },
   };
 }
 

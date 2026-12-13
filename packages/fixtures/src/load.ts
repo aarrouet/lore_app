@@ -11,7 +11,11 @@ import { z } from "zod";
 import {
   type CompiledCalendar,
   type DateTextContext,
+  ACCESSIONS,
   CERTAINTIES,
+  OBLIGATIONS,
+  type PolityData,
+  SUBJECT_KINDS,
   type Coverage,
   DEFAULT_FIELDS,
   DEFAULT_LAYERS,
@@ -107,6 +111,49 @@ const CoverageFixtureSchema = z
   .strict();
 export type CoverageFixture = z.infer<typeof CoverageFixtureSchema>;
 
+const dated = { time: z.string().optional(), note: z.string().optional() };
+/** governance.json: who ruled, who belonged, who held office, who stood under whom. */
+const GovernanceFixtureSchema = z
+  .object({
+    reigns: z
+      .array(
+        z
+          .object({
+            polity: KeySchema,
+            rulers: z.array(KeySchema).min(1),
+            title: z.string().optional(),
+            how: z.enum(ACCESSIONS).optional(),
+            ...dated,
+          })
+          .strict(),
+      )
+      .default([]),
+    members: z
+      .array(
+        z.object({ polity: KeySchema, member: KeySchema, standing: z.string().min(1), ...dated }).strict(),
+      )
+      .default([]),
+    offices: z
+      .array(z.object({ polity: KeySchema, office: z.string().min(1), holder: KeySchema, ...dated }).strict())
+      .default([]),
+    subjects: z
+      .array(
+        z
+          .object({
+            subject: KeySchema,
+            overlord: KeySchema,
+            kind: z.enum(SUBJECT_KINDS),
+            obligation: z.enum(OBLIGATIONS).optional(),
+            terms: z.string().optional(),
+            ...dated,
+          })
+          .strict(),
+      )
+      .default([]),
+  })
+  .strict();
+type GovernanceFixture = z.infer<typeof GovernanceFixtureSchema>;
+
 const TransitionSideFixture = z.union([KeySchema, z.object({ key: KeySchema, note: z.string() }).strict()]);
 const TransitionFixtureSchema = z
   .object({
@@ -168,12 +215,19 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
   const relationFixtures: { fixture: RelationFixture; file: string }[] = [];
   const transitionFixtures: { fixture: TransitionFixture; file: string }[] = [];
   const coverageFixtures: { fixture: CoverageFixture; file: string }[] = [];
+  const governanceFixtures: { fixture: GovernanceFixture; file: string }[] = [];
   for (const level of levels) {
     const dir = join(worldDir, level);
     for (const file of readdirSync(dir)
       .filter((f) => f.endsWith(".json"))
       .sort()) {
       const raw = readJson(join(dir, file));
+      if (file === "governance.json") {
+        const parsed = GovernanceFixtureSchema.safeParse(raw);
+        if (!parsed.success) throw new Error(`${level}/${file}: ${parsed.error.message}`);
+        governanceFixtures.push({ fixture: parsed.data, file: `${level}/${file}` });
+        continue;
+      }
       if (!Array.isArray(raw)) throw new Error(`${level}/${file} must contain a list`);
       raw.forEach((item, i) => {
         const where = `${level}/${file} item ${i}`;
@@ -365,6 +419,64 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       ...range(f.time, file),
     };
   });
+  const polity: PolityData = { memberships: [], reigns: [], offices: [], subjects: [] };
+  for (const { fixture: g, file } of governanceFixtures) {
+    const level = file.split("/")[0];
+    const extra = (x: { note?: string | undefined; time?: string | undefined }, where: string) => ({
+      ...(x.note ? { note: x.note } : {}),
+      ...range(x.time, where),
+    });
+    g.reigns.forEach((r, i) => {
+      const where = `${file} reign ${i}`;
+      for (const k of [r.polity, ...r.rulers]) missing(k, where);
+      polity.reigns.push({
+        id: `reign:${r.polity}:${r.rulers.join("+")}:${level}-${i}`,
+        polity: r.polity,
+        rulers: r.rulers,
+        ...(r.title ? { title: r.title } : {}),
+        ...(r.how ? { how: r.how } : {}),
+        ...extra(r, where),
+      });
+    });
+    g.members.forEach((m, i) => {
+      const where = `${file} member ${i}`;
+      missing(m.polity, where);
+      missing(m.member, where);
+      polity.memberships.push({
+        id: `member:${m.polity}:${m.member}:${level}-${i}`,
+        polity: m.polity,
+        member: m.member,
+        standing: m.standing,
+        ...extra(m, where),
+      });
+    });
+    g.offices.forEach((o, i) => {
+      const where = `${file} office ${i}`;
+      missing(o.polity, where);
+      missing(o.holder, where);
+      polity.offices.push({
+        id: `office:${o.polity}:${o.holder}:${level}-${i}`,
+        polity: o.polity,
+        office: o.office,
+        holder: o.holder,
+        ...extra(o, where),
+      });
+    });
+    g.subjects.forEach((x, i) => {
+      const where = `${file} subject ${i}`;
+      missing(x.subject, where);
+      missing(x.overlord, where);
+      polity.subjects.push({
+        id: `subject:${x.subject}:${x.overlord}:${level}-${i}`,
+        subject: x.subject,
+        overlord: x.overlord,
+        kind: x.kind,
+        obligation: x.obligation ?? "normal",
+        ...(x.terms ? { terms: x.terms } : {}),
+        ...extra(x, where),
+      });
+    });
+  }
   for (const p of placements) missing(p.parent, `Placement of ${p.entry}`);
   for (const e of events) {
     if (e.location) missing(e.location, `Location of ${e.entry}`);
@@ -414,6 +526,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     events,
     transitions,
     territory: { layers: DEFAULT_LAYERS, zones: [...zones.values()], coverages },
+    polity,
   });
   return { data, calendars, dateContext, levelOf };
 }

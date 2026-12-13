@@ -15,6 +15,7 @@ import {
 import type { WorldDb } from "../db/world-db.js";
 import { type PersonViewOptions, lifeText, personView } from "./person.js";
 import { territoryView } from "./territory.js";
+import { polityView } from "./polity.js";
 
 export interface Ref {
   id: string;
@@ -207,6 +208,8 @@ export function entryView(w: WorldDb, id: string, t: number, opts: PersonViewOpt
     backlinks: w.backlinks(id).map((b) => ref(b.id)),
     /** What covers this place, or which places this entry covers. */
     territory: territoryView(w, id, t, ref, fmt),
+    /** Rulers, members, offices and subjects of a polity; reigns and standings of anyone. */
+    polity: polityView(w, id, t, ref, fmt),
     /** Family, partners, bonds and roles, for people only. */
     person: w.isPerson(id) ? personView(w, id, t, opts) : null,
     links: Object.fromEntries(

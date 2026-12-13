@@ -333,6 +333,59 @@ export const WORLD_MIGRATIONS: readonly string[] = [
   CREATE INDEX coverages_holder ON coverages(holder_id, layer);
   CREATE INDEX coverages_zone ON coverages(zone_id);
   `,
+  /* 6: polities: members with standings, reigns, offices and subject links */ `
+  CREATE TABLE memberships (
+    id TEXT PRIMARY KEY,
+    polity_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    member_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    standing TEXT NOT NULL,
+    note TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX memberships_polity ON memberships(polity_id);
+  CREATE INDEX memberships_member ON memberships(member_id);
+
+  CREATE TABLE reigns (
+    id TEXT PRIMARY KEY,
+    polity_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    title TEXT,
+    how TEXT,
+    note TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX reigns_polity ON reigns(polity_id);
+  CREATE TABLE reign_rulers (
+    reign_id TEXT NOT NULL REFERENCES reigns(id) ON DELETE CASCADE,
+    ruler_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    position INTEGER NOT NULL,
+    PRIMARY KEY (reign_id, ruler_id)
+  );
+  CREATE INDEX reign_rulers_ruler ON reign_rulers(ruler_id);
+
+  CREATE TABLE offices (
+    id TEXT PRIMARY KEY,
+    polity_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    office TEXT NOT NULL,
+    holder_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    note TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX offices_polity ON offices(polity_id);
+  CREATE INDEX offices_holder ON offices(holder_id);
+
+  CREATE TABLE subject_links (
+    id TEXT PRIMARY KEY,
+    subject_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    overlord_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    kind TEXT NOT NULL,
+    obligation TEXT NOT NULL DEFAULT 'normal' CHECK (obligation IN ('low', 'normal', 'high')),
+    terms TEXT,
+    note TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX subject_links_subject ON subject_links(subject_id);
+  CREATE INDEX subject_links_overlord ON subject_links(overlord_id);
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [
@@ -369,4 +422,8 @@ export const SPANNED_TABLES = [
   "cohabitations",
   "role_links",
   "coverages",
+  "memberships",
+  "reigns",
+  "offices",
+  "subject_links",
 ] as const;

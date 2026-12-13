@@ -50,7 +50,7 @@ test("write the Roman Empire page, link Julius Caesar, and see the ruler change 
   await open(page, "Roman Empire", "Roman Empire");
   await expect(page.getByRole("heading", { level: 1, name: "Roman Empire" })).toBeVisible();
 
-  const relations = page.getByTestId("current-relations");
+  const relations = page.getByTestId("current-reign");
   await expect(relations).toContainText("Constantine the Great");
   await expect(page.getByTestId("field-capital")).toContainText("Rome");
 

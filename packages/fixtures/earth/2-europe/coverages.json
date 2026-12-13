@@ -243,5 +243,64 @@
     "holder": "catholicism",
     "strength": "major",
     "time": "1517.."
+  },
+  {
+    "layer": "religion",
+    "place": "british-isles",
+    "zone": "England",
+    "holder": "catholicism",
+    "strength": "state",
+    "time": "927..julian:1534-11-03"
+  },
+  {
+    "layer": "religion",
+    "place": "british-isles",
+    "zone": "England",
+    "holder": "protestantism",
+    "strength": "state",
+    "time": "julian:1534-11-03..julian:1553-07-19",
+    "note": "The Church of England."
+  },
+  {
+    "layer": "religion",
+    "place": "british-isles",
+    "zone": "England",
+    "holder": "catholicism",
+    "strength": "state",
+    "time": "julian:1553-07-19..julian:1558-11-17"
+  },
+  {
+    "layer": "religion",
+    "place": "british-isles",
+    "zone": "England",
+    "holder": "protestantism",
+    "strength": "state",
+    "time": "julian:1558-11-17..",
+    "note": "The Church of England."
+  },
+  {
+    "layer": "religion",
+    "place": "british-isles",
+    "zone": "England",
+    "holder": "catholicism",
+    "strength": "underground",
+    "time": "julian:1558-11-17..",
+    "note": "Recusants."
+  },
+  {
+    "layer": "religion",
+    "place": "germany",
+    "holder": "calvinism",
+    "strength": "minor",
+    "time": "1563..",
+    "note": "The Palatinate and other Reformed states."
+  },
+  {
+    "layer": "religion",
+    "place": "low-countries",
+    "zone": "Northern Netherlands",
+    "holder": "catholicism",
+    "strength": "minor",
+    "time": "1581-07-26.."
   }
 ]

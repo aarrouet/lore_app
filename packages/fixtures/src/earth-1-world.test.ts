@@ -33,7 +33,8 @@ describe("loading", () => {
     expect(count("event")).toBeGreaterThanOrEqual(50);
     expect(count("era")).toBe(4);
     expect(count("group")).toBeGreaterThanOrEqual(10);
-    expect(earth.data.relations.length).toBeGreaterThanOrEqual(130);
+    expect(earth.data.relations.length).toBeGreaterThanOrEqual(100);
+    expect(earth.data.polity.reigns.length).toBeGreaterThanOrEqual(25);
   });
 
   it("is consistent: participants alive, sub-events inside parents, relations inside lifespans", () => {
@@ -130,6 +131,7 @@ describe("place tree", () => {
     const paris = world.coveragesAt("paris", at(1600));
     expect(paris.map((x) => [x.coverage.layer, x.coverage.holder, x.inheritedFrom])).toEqual([
       ["control", "kingdom-of-france", "france"],
+      ["culture", "french-culture", "france"],
     ]);
     // A layer that does not inherit (claims) shows nothing; the city has nothing of its own.
     expect(world.coveragesAt("paris", at(1600), "claims")).toEqual([]);
@@ -178,15 +180,15 @@ describe("filters", () => {
     expect(run(filter, 0)).toEqual(["hundred-years-war", "siege-of-orleans"]);
   });
 
-  it("finds members of a dynasty and rulers by relation", () => {
+  it("finds members of a dynasty by relation, and rulers by reign", () => {
     // Membership is lasting: it only holds while the member is alive (both were in 1220).
     expect(run({ related: { kind: "member_of", to: "house-of-borjigin" } }, at(1220))).toEqual([
       "genghis-khan",
       "kublai-khan",
     ]);
-    expect(run({ related: { kind: "ruler_of", to: "ottoman-empire" } }, at(1445))).toEqual(["mehmed-ii"]);
-    expect(run({ related: { kind: "ruler_of", to: "ottoman-empire" } }, at(1448))).toEqual([]);
-    expect(run({ related: { kind: "ruler_of", to: "ottoman-empire" } }, at(1460))).toEqual(["mehmed-ii"]);
+    expect(run({ rules: { polity: "ottoman-empire" } }, at(1445))).toEqual(["mehmed-ii"]);
+    expect(run({ rules: { polity: "ottoman-empire" } }, at(1448))).toEqual([]);
+    expect(run({ rules: { polity: "ottoman-empire" } }, at(1460))).toEqual(["mehmed-ii"]);
   });
 
   it("combines tags, importance, text and negation", () => {
