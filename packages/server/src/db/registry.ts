@@ -11,6 +11,7 @@ import Database from "better-sqlite3";
 import { ulid } from "ulid";
 import {
   DEFAULT_FIELDS,
+  DEFAULT_LAYERS,
   EMPTY_PEOPLE,
   DEFAULT_RELATION_KINDS,
   DEFAULT_TYPES,
@@ -61,6 +62,7 @@ export function blankWorld(name: string): WorldData {
     people: EMPTY_PEOPLE,
     placements: [],
     events: [],
+    territory: { layers: [...DEFAULT_LAYERS], zones: [], coverages: [] },
   };
 }
 

@@ -142,34 +142,5 @@
   { "kind": "born_in", "from": "marco-polo", "to": "venice" },
   { "kind": "born_in", "from": "elizabeth-i", "to": "london" },
   { "kind": "born_in", "from": "moctezuma-ii", "to": "mexico-city" },
-  { "kind": "born_in", "from": "peter-the-great", "to": "moscow" },
-
-  { "kind": "controls", "from": "roman-republic", "to": "italy", "time": "c.264 BC..julian:27-01-15 BC" },
-  {
-    "kind": "controls",
-    "from": "roman-empire",
-    "to": "italy",
-    "time": "julian:27-01-16 BC..julian:476-09-04"
-  },
-  { "kind": "controls", "from": "roman-empire", "to": "france", "time": "julian:27-01-16 BC..c.476" },
-  { "kind": "controls", "from": "roman-empire", "to": "greece", "time": "julian:27-01-16 BC..394" },
-  { "kind": "controls", "from": "roman-empire", "to": "british-isles", "time": "43..c.410" },
-  { "kind": "controls", "from": "ptolemaic-kingdom", "to": "egypt", "time": "305 BC..30 BC" },
-  { "kind": "controls", "from": "roman-empire", "to": "egypt", "time": "julian:27-01-16 BC..394" },
-  { "kind": "controls", "from": "byzantine-empire", "to": "greece", "time": "395..1204" },
-  { "kind": "controls", "from": "byzantine-empire", "to": "egypt", "time": "395..641" },
-  {
-    "kind": "controls",
-    "from": "byzantine-empire",
-    "to": "constantinople",
-    "time": "395..julian:1453-05-29"
-  },
-  { "kind": "controls", "from": "ottoman-empire", "to": "constantinople", "time": "julian:1453-05-30.." },
-  { "kind": "controls", "from": "kingdom-of-france", "to": "france", "time": "987..1792-09-21" },
-  { "kind": "controls", "from": "qin-dynasty", "to": "china", "time": "221 BC..206 BC" },
-  { "kind": "controls", "from": "han-dynasty", "to": "china", "time": "202 BC..220" },
-  { "kind": "controls", "from": "ming-dynasty", "to": "china", "time": "1368..1644" },
-  { "kind": "controls", "from": "qing-dynasty", "to": "china", "time": "1644..1912" },
-  { "kind": "controls", "from": "mughal-empire", "to": "india", "time": "1526..1857" },
-  { "kind": "controls", "from": "spain", "to": "mesoamerica", "time": "julian:1521-08-14..1821" }
+  { "kind": "born_in", "from": "peter-the-great", "to": "moscow" }
 ]

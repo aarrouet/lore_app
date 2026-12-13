@@ -49,6 +49,18 @@ A person's page has its own sections:
 
 Starts can be "since the beginning", and ends "still existing", "unknown" or "no later than" a date.
 
+## Places and territory
+
+A place is only geography: a continent, a region, a river, a city. Countries, city-states, tribes and provinces are polities, and they sit on places through **coverages** rather than inside the place tree, so borders can change without moving any entry.
+
+A coverage says that a holder covers a place on a **layer**, with a strength, from one date to another. The default layers are political control, claims, culture, religion, language, biome, life, resources, magic, organizations, danger and knowledge, each with its own strengths (control: direct, through a subject, occupied, contested, nominal). A coverage can carry a share in percent, a certainty (certain, claimed, believed, disputed) and a note.
+
+- A place with nothing of its own on a layer shows what covers the place around it (Paris shows the Kingdom of France through France), except on claims, resources and organizations.
+- A coverage can cover only a **part** of a place, such as Royal Hungary from 1541 to 1699. A part has a name but no page until "Make it a place" turns it into a place inside the first one, taking its coverages along.
+- Problems are warnings, never refusals: shares above 100%, two direct rulers over the same area at once, a coverage outside the holder's lifetime, or a holder of a type the layer does not expect.
+
+Worlds made before this change are upgraded when they open: countries leave the place tree, and the places that were inside them get a control coverage instead.
+
 ## Dates
 
 Every moment is stored as seconds since 1 January of year 0 of the world's standard calendar. Years are astronomical: year 0 exists and `-400` is 401 BC. Fixture and input text accepts:

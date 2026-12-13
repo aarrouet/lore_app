@@ -296,6 +296,43 @@ export const WORLD_MIGRATIONS: readonly string[] = [
     PRIMARY KEY (a_id, b_id, kind)
   );
   `,
+  /* 5: territory: layers, zones (parts of a place) and coverages (what covers a place) */ `
+  CREATE TABLE layers (
+    id TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    holder_types TEXT NOT NULL DEFAULT '[]',
+    strengths TEXT NOT NULL,
+    adds_up INTEGER NOT NULL DEFAULT 0,
+    inherits INTEGER NOT NULL DEFAULT 1,
+    exclusive TEXT NOT NULL DEFAULT '[]',
+    sort INTEGER NOT NULL DEFAULT 0
+  );
+
+  CREATE TABLE zones (
+    id TEXT PRIMARY KEY,
+    place_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    name TEXT NOT NULL,
+    note TEXT
+  );
+  CREATE INDEX zones_place ON zones(place_id);
+
+  CREATE TABLE coverages (
+    id TEXT PRIMARY KEY,
+    layer TEXT NOT NULL REFERENCES layers(id) ON DELETE CASCADE,
+    place_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    zone_id TEXT REFERENCES zones(id) ON DELETE CASCADE,
+    holder_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    strength TEXT NOT NULL,
+    share REAL CHECK (share IS NULL OR (share >= 0 AND share <= 100)),
+    certainty TEXT NOT NULL DEFAULT 'certain'
+      CHECK (certainty IN ('certain', 'claimed', 'believed', 'disputed')),
+    note TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX coverages_place ON coverages(place_id, layer);
+  CREATE INDEX coverages_holder ON coverages(holder_id, layer);
+  CREATE INDEX coverages_zone ON coverages(zone_id);
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [
@@ -331,4 +368,5 @@ export const SPANNED_TABLES = [
   "partnerships",
   "cohabitations",
   "role_links",
+  "coverages",
 ] as const;

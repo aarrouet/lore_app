@@ -14,6 +14,7 @@ import {
 } from "@lore/core";
 import type { WorldDb } from "../db/world-db.js";
 import { type PersonViewOptions, lifeText, personView } from "./person.js";
+import { territoryView } from "./territory.js";
 
 export interface Ref {
   id: string;
@@ -204,6 +205,8 @@ export function entryView(w: WorldDb, id: string, t: number, opts: PersonViewOpt
     changes: transitions.filter((x) => x.role === "lost" || x.role === "gained"),
     lineage: { predecessors: datedRefs(lineage.predecessors), successors: datedRefs(lineage.successors) },
     backlinks: w.backlinks(id).map((b) => ref(b.id)),
+    /** What covers this place, or which places this entry covers. */
+    territory: territoryView(w, id, t, ref, fmt),
     /** Family, partners, bonds and roles, for people only. */
     person: w.isPerson(id) ? personView(w, id, t, opts) : null,
     links: Object.fromEntries(

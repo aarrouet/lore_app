@@ -1,0 +1,247 @@
+[
+  {
+    "layer": "control",
+    "place": "portugal",
+    "holder": "kingdom-of-portugal",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "portugal",
+    "holder": "spain",
+    "strength": "through a subject",
+    "time": "1581-03-25..1640-12-01",
+    "note": "Iberian Union: one king for both crowns."
+  },
+  {
+    "layer": "control",
+    "place": "venice",
+    "holder": "republic-of-venice",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "rome",
+    "holder": "papal-states",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "low-countries",
+    "holder": "dutch-republic",
+    "strength": "direct",
+    "zone": "Northern Netherlands"
+  },
+  {
+    "layer": "control",
+    "place": "low-countries",
+    "holder": "spain",
+    "strength": "direct",
+    "zone": "Southern Netherlands",
+    "time": "1556..1714"
+  },
+  {
+    "layer": "control",
+    "place": "scandinavia",
+    "holder": "kingdom-of-sweden",
+    "strength": "direct",
+    "zone": "Sweden"
+  },
+  {
+    "layer": "control",
+    "place": "scandinavia",
+    "holder": "denmark-norway",
+    "strength": "direct",
+    "zone": "Denmark and Norway"
+  },
+  {
+    "layer": "control",
+    "place": "poland",
+    "holder": "kingdom-of-poland",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "poland",
+    "holder": "polish-lithuanian-commonwealth",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "france",
+    "holder": "duchy-of-brittany",
+    "strength": "direct",
+    "zone": "Brittany"
+  },
+  {
+    "layer": "control",
+    "place": "hungary",
+    "holder": "kingdom-of-hungary",
+    "strength": "direct",
+    "time": "1000..1541-08-28"
+  },
+  {
+    "layer": "control",
+    "place": "hungary",
+    "holder": "kingdom-of-hungary",
+    "strength": "direct",
+    "zone": "Royal Hungary",
+    "time": "1541-08-29..1699-01-25",
+    "note": "The north and west, under Habsburg kings."
+  },
+  {
+    "layer": "control",
+    "place": "hungary",
+    "holder": "habsburg-monarchy",
+    "strength": "through a subject",
+    "zone": "Royal Hungary",
+    "time": "1541-08-29..1699-01-25"
+  },
+  {
+    "layer": "control",
+    "place": "hungary",
+    "holder": "ottoman-empire",
+    "strength": "direct",
+    "zone": "Central Hungary",
+    "time": "1541-08-29..1699-01-25",
+    "note": "The Ottoman eyalet of Buda."
+  },
+  {
+    "layer": "control",
+    "place": "hungary",
+    "holder": "kingdom-of-hungary",
+    "strength": "direct",
+    "time": "1699-01-26.."
+  },
+  {
+    "layer": "control",
+    "place": "hungary",
+    "holder": "habsburg-monarchy",
+    "strength": "through a subject",
+    "time": "1699-01-26.."
+  },
+  {
+    "layer": "control",
+    "place": "central-europe",
+    "holder": "habsburg-monarchy",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "central-europe",
+    "holder": "swiss-confederacy",
+    "strength": "direct",
+    "zone": "Switzerland"
+  },
+  {
+    "layer": "control",
+    "place": "british-isles",
+    "holder": "kingdom-of-scotland",
+    "strength": "direct",
+    "zone": "Scotland"
+  },
+  {
+    "layer": "control",
+    "place": "british-isles",
+    "holder": "commonwealth-of-england",
+    "strength": "direct",
+    "zone": "England"
+  },
+  {
+    "layer": "control",
+    "place": "naples",
+    "holder": "kingdom-of-naples",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "naples",
+    "holder": "spain",
+    "strength": "through a subject",
+    "time": "1504..1714"
+  },
+  {
+    "layer": "control",
+    "place": "milan",
+    "holder": "duchy-of-milan",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "milan",
+    "holder": "spain",
+    "strength": "through a subject",
+    "time": "1535-11-01..1714"
+  },
+  {
+    "layer": "control",
+    "place": "florence",
+    "holder": "grand-duchy-of-tuscany",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "bohemia",
+    "holder": "kingdom-of-bohemia",
+    "strength": "direct"
+  },
+  {
+    "layer": "control",
+    "place": "bohemia",
+    "holder": "habsburg-monarchy",
+    "strength": "through a subject",
+    "time": "julian:1526-10-24.."
+  },
+  {
+    "layer": "control",
+    "place": "germany",
+    "holder": "brandenburg-prussia",
+    "strength": "direct",
+    "zone": "Brandenburg and Prussia"
+  },
+  {
+    "layer": "control",
+    "place": "germany",
+    "holder": "kingdom-of-prussia",
+    "strength": "direct",
+    "zone": "Brandenburg and Prussia"
+  },
+  {
+    "layer": "religion",
+    "place": "france",
+    "holder": "catholicism",
+    "strength": "state",
+    "time": "987..1792-09-21"
+  },
+  {
+    "layer": "religion",
+    "place": "france",
+    "holder": "protestantism",
+    "strength": "minor",
+    "share": 10,
+    "time": "1560..1685-10-22",
+    "note": "Huguenots, tolerated by the Edict of Nantes from 1598."
+  },
+  {
+    "layer": "religion",
+    "place": "low-countries",
+    "holder": "calvinism",
+    "strength": "dominant",
+    "zone": "Northern Netherlands",
+    "time": "1581-07-26.."
+  },
+  {
+    "layer": "religion",
+    "place": "germany",
+    "holder": "protestantism",
+    "strength": "major",
+    "time": "1517.."
+  },
+  {
+    "layer": "religion",
+    "place": "germany",
+    "holder": "catholicism",
+    "strength": "major",
+    "time": "1517.."
+  }
+]

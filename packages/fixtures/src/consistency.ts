@@ -2,7 +2,7 @@
  * Lore consistency checks. They run on fixtures in tests and will later power
  * the app's "consistency checks" panel for any world.
  */
-import { type WorldIndex, checkTransition, containsRange, overlaps } from "@lore/core";
+import { type WorldIndex, checkCoverages, checkTransition, containsRange, overlaps } from "@lore/core";
 
 export interface Issue {
   code: string;
@@ -77,6 +77,13 @@ export function checkConsistency(world: WorldIndex): Issue[] {
     if (roles.filter((r) => r === "fate").length > 1)
       add("transition-two-fates", e.id, `${e.title} ends in two transitions`);
   }
+
+  for (const issue of checkCoverages(
+    world.data.territory,
+    (id) => world.get(id),
+    (type, anc) => world.typeIsA(type, anc),
+  ))
+    add(`coverage-${issue.code}`, issue.place, issue.message);
 
   return issues;
 }

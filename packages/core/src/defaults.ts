@@ -4,6 +4,7 @@ import { PERSISTENCES } from "./relations.js";
 
 export const FAMILIES = [
   "place",
+  "polity",
   "person",
   "group",
   "thing",
@@ -33,14 +34,27 @@ export const DEFAULT_TYPES: readonly EntryType[] = [
   t("world", "World", "place", "place"),
   t("continent", "Continent", "place", "place"),
   t("region", "Region", "place", "place"),
-  t("state", "State", "place", "place"),
+  t("island", "Island", "place", "place"),
+  t("sea", "Sea or lake", "place", "place"),
+  t("river", "River", "place", "place"),
+  t("mountains", "Mountain range", "place", "place"),
+  t("forest", "Forest", "place", "place"),
+  t("desert", "Desert", "place", "place"),
   t("city", "City", "place", "place"),
+  t("village", "Town or village", "place", "place"),
   t("district", "District", "place", "place"),
   t("street", "Street", "place", "place"),
   t("building", "Building", "place", "place"),
   t("floor", "Floor", "place", "place"),
   t("room", "Room", "place", "place"),
   t("landmark", "Landmark", "place", "place"),
+  t("ruin", "Ruin", "place", "place"),
+  // Polities: whoever rules land or people. A place is geography only; polities cover places.
+  t("polity", "Polity", "polity"),
+  t("state", "Country", "polity", "polity"),
+  t("city-state", "City-state", "polity", "polity"),
+  t("tribe", "Tribe or clan", "polity", "polity"),
+  t("province", "Province or vassal", "polity", "polity"),
   // People
   t("person", "Person", "person"),
   t("character", "Character", "person", "person"),
@@ -50,22 +64,26 @@ export const DEFAULT_TYPES: readonly EntryType[] = [
   t("faction", "Faction", "group", "group"),
   t("dynasty", "Dynasty or house", "group", "group"),
   t("religion", "Religion", "group", "group"),
+  t("culture", "Culture", "group", "group"),
   t("organization", "Organization", "group", "group"),
   // Things
   t("thing", "Thing", "thing"),
   t("object", "Object", "thing", "thing"),
   t("artifact", "Artifact", "thing", "thing"),
+  t("resource", "Resource", "thing", "thing"),
   // Life
   t("life", "Living thing", "life"),
   t("species", "Species", "life", "life"),
   t("flora", "Flora", "life", "life"),
   t("fauna", "Fauna", "life", "life"),
+  t("biome", "Biome", "life", "life"),
   // Ideas
   t("idea", "Idea", "idea"),
   t("concept", "Concept", "idea", "idea"),
   t("language", "Language", "idea", "idea"),
   t("technology", "Technology", "idea", "idea"),
   t("law", "Law", "idea", "idea"),
+  t("magic-tradition", "Magic tradition", "idea", "idea"),
   // Time
   t("event", "Event", "time"),
   t("war", "War", "time", "event"),
@@ -185,8 +203,8 @@ const f = (
 export const DEFAULT_FIELDS: readonly FieldDef[] = [
   f("place", "population", "Population", "number", true, 10),
   f("place", "climate", "Climate", "text", false, 20),
-  f("state", "capital", "Capital", "entry", true, 1),
-  f("state", "government", "Government", "choice", true, 2, [
+  f("polity", "capital", "Capital", "entry", true, 1),
+  f("polity", "government", "Government", "choice", true, 2, [
     "Monarchy",
     "Empire",
     "Republic",
@@ -195,7 +213,7 @@ export const DEFAULT_FIELDS: readonly FieldDef[] = [
     "Confederation",
     "Other",
   ]),
-  f("state", "religion", "State religion", "entry", true, 3),
+  f("polity", "religion", "State religion", "entry", true, 3),
   f("person", "titles", "Titles", "text", true, 1),
   f("person", "occupation", "Occupation", "text", true, 2),
   f("person", "species", "Species", "entry", false, 3),

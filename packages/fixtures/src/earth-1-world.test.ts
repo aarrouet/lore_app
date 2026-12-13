@@ -26,12 +26,14 @@ const ids = (entries: { id: string }[]) => entries.map((e) => e.id).sort();
 describe("loading", () => {
   it("loads a sizeable world with every kind of entry", () => {
     const count = (type: string) => world.all().filter((e) => world.typeIsA(e.type, type)).length;
-    expect(count("place")).toBeGreaterThanOrEqual(80);
+    expect(count("place")).toBeGreaterThanOrEqual(55);
+    expect(count("polity")).toBeGreaterThanOrEqual(30);
+    expect(earth.data.territory.coverages.length).toBeGreaterThanOrEqual(45);
     expect(count("character")).toBeGreaterThanOrEqual(30);
     expect(count("event")).toBeGreaterThanOrEqual(50);
     expect(count("era")).toBe(4);
     expect(count("group")).toBeGreaterThanOrEqual(10);
-    expect(earth.data.relations.length).toBeGreaterThanOrEqual(150);
+    expect(earth.data.relations.length).toBeGreaterThanOrEqual(130);
   });
 
   it("is consistent: participants alive, sub-events inside parents, relations inside lifespans", () => {
@@ -107,11 +109,41 @@ describe("place tree", () => {
   });
 
   it("knows who controls a region at a given year", () => {
-    expect(world.incomingAt("italy", "controls", at(100))).toEqual(["roman-empire"]);
-    expect(world.incomingAt("italy", "controls", at(-100))).toEqual(["roman-republic"]);
-    expect(world.incomingAt("china", "controls", at(1650))).toEqual(["qing-dynasty"]);
-    expect(world.incomingAt("constantinople", "controls", at(1453, 5, 1))).toEqual(["byzantine-empire"]);
-    expect(world.incomingAt("constantinople", "controls", at(1453, 7, 1))).toEqual(["ottoman-empire"]);
+    const control = (place: string, t: number) =>
+      world.coveragesAt(place, t, "control").map((x) => x.coverage.holder);
+    expect(control("italy", at(100))).toEqual(["roman-empire"]);
+    expect(control("italy", at(-100))).toEqual(["roman-republic"]);
+    expect(control("china", at(1650))).toEqual(["qing-dynasty"]);
+    // Between the fall of Beijing and the Qing entry, nobody holds China in this data.
+    expect(control("china", at(1644, 5, 1))).toEqual([]);
+    expect(control("constantinople", at(1453, 5, 1))).toEqual(["byzantine-empire"]);
+    expect(control("constantinople", at(1453, 7, 1))).toEqual(["ottoman-empire"]);
+  });
+
+  it("keeps countries out of the place tree", () => {
+    expect(world.parentAt("kingdom-of-france", at(1500))).toBeUndefined();
+    expect(world.typeIsA(world.require("kingdom-of-france").type, "place")).toBe(false);
+    expect(world.typeIsA(world.require("kingdom-of-france").type, "polity")).toBe(true);
+  });
+
+  it("shows what covers a city through the places above it", () => {
+    const paris = world.coveragesAt("paris", at(1600));
+    expect(paris.map((x) => [x.coverage.layer, x.coverage.holder, x.inheritedFrom])).toEqual([
+      ["control", "kingdom-of-france", "france"],
+    ]);
+    // A layer that does not inherit (claims) shows nothing; the city has nothing of its own.
+    expect(world.coveragesAt("paris", at(1600), "claims")).toEqual([]);
+  });
+
+  it("lists the territory of a polity at a date", () => {
+    const held = (id: string, t: number) =>
+      world
+        .heldAt(id, t, "control")
+        .map((c) => c.place)
+        .sort();
+    expect(held("roman-empire", at(100))).toEqual(["british-isles", "egypt", "france", "greece", "italy"]);
+    expect(held("roman-empire", at(450))).toEqual(["france", "italy"]);
+    expect(held("byzantine-empire", at(1400))).toEqual(["constantinople"]);
   });
 });
 
@@ -132,7 +164,9 @@ describe("filters", () => {
   it("includes sub-types when filtering on a parent type", () => {
     const places = world.filter({ type: ["place"] }, 0);
     expect(places.some((e) => e.type === "city")).toBe(true);
-    expect(places.some((e) => e.type === "state")).toBe(true);
+    expect(places.some((e) => e.type === "region")).toBe(true);
+    expect(places.some((e) => e.type === "state")).toBe(false);
+    expect(run({ type: ["polity"] }, 0)).toContain("kingdom-of-france");
     expect(run({ type: ["battle"] }, 0)).toContain("battle-of-waterloo");
     expect(run({ type: ["event"] }, 0)).toContain("battle-of-waterloo");
   });
@@ -159,9 +193,26 @@ describe("filters", () => {
     const explorers = run({ and: [{ tags: { any: ["explorer"] } }, { not: { importance: { gte: 4 } } }] }, 0);
     expect(explorers).toEqual(["marco-polo"]);
     expect(run({ text: "sun king" }, 0)).toEqual(["louis-xiv"]);
+    // A polity is inside the places it controls.
     expect(run({ and: [{ type: ["state"] }, { existsAt: "$t" }, { inside: "americas" }] }, at(1500))).toEqual(
       ["aztec-empire", "inca-empire"],
     );
+  });
+
+  it("finds places by what covers them, and holders by where they are", () => {
+    expect(
+      run(
+        {
+          and: [
+            { type: ["city"] },
+            { existsAt: "$t" },
+            { coveredBy: { holder: "roman-empire", layer: "control" } },
+          ],
+        },
+        at(100),
+      ),
+    ).toEqual(["alexandria", "athens", "london", "orleans", "paris", "rome"]);
+    expect(run({ covers: { place: "london", layer: "control" } }, at(1800))).toEqual(["united-kingdom"]);
   });
 });
 
