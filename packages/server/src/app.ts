@@ -5,6 +5,7 @@ import { InputError, NotFoundError } from "./errors.js";
 import { entryRoutes } from "./routes/entries.js";
 import { peopleRoutes } from "./routes/people.js";
 import { territoryRoutes } from "./routes/territory.js";
+import { polityRoutes } from "./routes/polity.js";
 import { worldRoutes } from "./routes/worlds.js";
 
 export const VERSION = "0.2.0";
@@ -38,6 +39,7 @@ export function buildApp(options: AppOptions): FastifyInstance & { registry: Wor
   app.register(entryRoutes(registry));
   app.register(peopleRoutes(registry));
   app.register(territoryRoutes(registry));
+  app.register(polityRoutes(registry));
   app.addHook("onClose", async () => registry.close());
 
   return Object.assign(app, { registry });

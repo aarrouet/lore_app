@@ -95,10 +95,7 @@ describe("entries", () => {
   it("shows the Roman Empire page with the ruler of the chosen year", async () => {
     const view = async (year: number) =>
       (await call("GET", url(`/entries/roman-empire/view?t=${t(year)}`))).body;
-    const rulers = (v: any) =>
-      v.relations
-        .filter((r: { label: string }) => r.label === "ruled by")
-        .map((r: { other: { id: string } }) => r.other.id);
+    const rulers = (v: any) => v.polity.polity.reign?.rulers.map((r: { id: string }) => r.id) ?? [];
     expect(rulers(await view(1))).toEqual(["augustus"]);
     expect(rulers(await view(200))).toEqual([]);
     expect(rulers(await view(320))).toEqual(["constantine-the-great"]);
@@ -119,10 +116,14 @@ describe("entries", () => {
   it("keeps permanent relations, ends lasting ones with their entries, and shows the end date", async () => {
     const view = async (id: string, year: number) =>
       (await call("GET", url(`/entries/${id}/view?t=${t(year)}`))).body;
-    // "Controls, from 1526" is lasting: it ends with the Habsburg Monarchy entry in 1804.
+    // The personal union "from 1526" is lasting: it ends with the Habsburg Monarchy entry in 1804.
     const habsburg1600 = await view("habsburg-monarchy", 1600);
-    const bohemia = habsburg1600.relations.find((r: any) => r.other.id === "kingdom-of-bohemia");
-    expect(bohemia.time).toMatch(/1526 – .*1804/);
+    const bohemia = habsburg1600.polity.polity.subjects.find(
+      (s: any) => s.subject.id === "kingdom-of-bohemia",
+    );
+    expect(bohemia.kind).toBe("personal union");
+    expect(bohemia.current).toBe(true);
+    expect((await view("habsburg-monarchy", 1810)).existsAtT).toBe(false);
 
     // Charles V died in 1558. In 1600 he is still Philip II's father (parentage never ends), but
     // no longer a Habsburg member or a ruler (lasting).
@@ -130,7 +131,10 @@ describe("entries", () => {
     expect(charles1600.existsAtT).toBe(false);
     const current = charles1600.relations.map((r: any) => r.kind);
     expect(current).not.toContain("member_of");
-    expect(current).not.toContain("ruler_of");
+    expect(charles1600.polity.ruled.map((r: any) => [r.polity.id, r.current])).toEqual([
+      ["spain", false],
+      ["holy-roman-empire", false],
+    ]);
     const sons = charles1600.person.children.flatMap((g: any) => g.children);
     const son = sons.find((c: any) => c.child.id === "philip-ii-of-spain");
     expect(son.current).toBe(true);

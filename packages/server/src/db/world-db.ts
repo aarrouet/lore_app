@@ -46,9 +46,14 @@ import {
   defaultEndKind,
   DEFAULT_LAYERS,
   DEFAULT_TYPES,
+  DEFAULT_FIELDS,
+  type Membership,
+  coverageRange,
+  memberKind,
 } from "@lore/core";
 import { PeopleStore } from "./people-db.js";
 import { TerritoryStore } from "./territory-db.js";
+import { PolityStore } from "./polity-db.js";
 import { InputError, NotFoundError } from "../errors.js";
 import {
   type EntryCreate,
@@ -154,6 +159,8 @@ export class WorldDb {
   readonly people: PeopleStore;
   /** Layers, zones and coverages: what covers each place. */
   readonly territory: TerritoryStore;
+  /** Members, reigns, offices and subject links of polities. */
+  readonly polity: PolityStore;
 
   private constructor(db: Database.Database) {
     this.db = db;
@@ -167,15 +174,7 @@ export class WorldDb {
     this.territory = new TerritoryStore(db, {
       parseTime: (text, what) => this.parseTime(text, what),
       requireEntry: (id, what) => this.requireEntry(id, what),
-      info: (id) => {
-        const row = this.db
-          .prepare("SELECT type, title, time_start, time_end FROM entries WHERE id = ?")
-          .get(id) as
-          { type: string; title: string; time_start: number | null; time_end: number | null } | undefined;
-        return (
-          row && { type: row.type, title: row.title, time: { start: row.time_start, end: row.time_end } }
-        );
-      },
+      info: (id) => this.entryInfo(id),
       typeIsA: (type, ancestor) => this.typeIsA(type, ancestor),
       createPlace: ({ type, title, parent, time }) => {
         const inherited = time ?? this.entryState(parent).time;
@@ -187,6 +186,56 @@ export class WorldDb {
         });
       },
     });
+    this.polity = new PolityStore(db, {
+      parseTime: (text, what) => this.parseTime(text, what),
+      requireEntry: (id, what) => this.requireEntry(id, what),
+      info: (id) => this.entryInfo(id),
+      typeIsA: (type, ancestor) => this.typeIsA(type, ancestor),
+      livesThere: (m, range) => this.livesThere(m, range),
+    });
+  }
+
+  /** Type, title and lifetime of an entry, for the territory and polity checks. */
+  entryInfo(id: string): { type: string; title: string; time: TimeRange } | undefined {
+    const row = this.db
+      .prepare("SELECT type, title, time_start, time_end FROM entries WHERE id = ?")
+      .get(id) as
+      { type: string; title: string; time_start: number | null; time_end: number | null } | undefined;
+    return row && { type: row.type, title: row.title, time: { start: row.time_start, end: row.time_end } };
+  }
+
+  /**
+   * Does a culture or faith with a standing in a polity cover any place the polity controls,
+   * at some moment of `range`? The same place, or one inside the other, counts.
+   */
+  livesThere(m: Membership, range: TimeRange): boolean | undefined {
+    const member = this.entryInfo(m.member);
+    if (!member) return undefined;
+    const kind = memberKind(member.type, (t, a) => this.typeIsA(t, a));
+    if (kind !== "culture" && kind !== "faith") return undefined;
+    const life = (id: string) => this.entryInfo(id)?.time;
+    const ranged = (where: string, id: string) =>
+      this.territory
+        .coverages(where, [id])
+        .map((c) => ({ c, r: coverageRange(c, life(c.place), life(c.holder)).range }));
+    const held = ranged("WHERE holder_id = ? AND layer = 'control'", m.polity);
+    const lives = ranged("WHERE holder_id = ?", m.member);
+    const lo = range.start ?? -Infinity;
+    const hi = range.end ?? Infinity;
+    for (const p of held)
+      for (const x of lives) {
+        const from = Math.max(lo, p.r.start ?? -Infinity, x.r.start ?? -Infinity);
+        const to = Math.min(hi, p.r.end ?? Infinity, x.r.end ?? Infinity);
+        if (from >= to) continue;
+        const at = Number.isFinite(from) ? from : Number.isFinite(to) ? to - 1 : 0;
+        if (
+          p.c.place === x.c.place ||
+          this.breadcrumbAt(x.c.place, at).includes(p.c.place) ||
+          this.breadcrumbAt(p.c.place, at).includes(x.c.place)
+        )
+          return true;
+      }
+    return false;
   }
 
   static open(file: string): WorldDb {
@@ -197,6 +246,7 @@ export class WorldDb {
     const w = new WorldDb(db);
     w.convertPersonRelations();
     w.upgradeTerritory();
+    w.upgradePolities();
     return w;
   }
 
@@ -320,6 +370,68 @@ export class WorldDb {
       }
     })();
     this.typeCache = null;
+  }
+
+  /**
+   * Older worlds said who ruled a polity with "ruler of" relations, and put one polity under
+   * another with "controls". Those become reigns and subject links (vassal). Also gives the
+   * world, once, the new polity and faction fields (seat, ruling class, goal...).
+   */
+  private upgradePolities(): void {
+    if (!this.types().length) return;
+    this.db.transaction(() => {
+      if (this.getMeta("polity-fields-added") === undefined) {
+        const types = new Set(this.types().map((t) => t.id));
+        const ins = this.db.prepare(
+          `INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort) VALUES (?, ?, ?, ?, ?, ?, ?)`,
+        );
+        for (const f of DEFAULT_FIELDS)
+          if ((f.type === "polity" || f.type === "faction") && types.has(f.type))
+            ins.run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, json(f.options), f.sort);
+        this.setMeta("polity-fields-added", "1");
+      }
+      const polities = this.typeAndDescendants("polity");
+      const inList = polities.map((x) => `'${x.replace(/'/g, "''")}'`).join(", ") || "''";
+      const isPolity = (col: string) => `(SELECT type FROM entries WHERE id = ${col}) IN (${inList})`;
+      type Row = SpannedRow & {
+        id: string;
+        from_id: string;
+        to_id: string;
+        role: string | null;
+        note: string | null;
+      };
+      const rulers = this.db
+        .prepare(
+          `SELECT * FROM relations r WHERE r.kind = 'ruler_of' AND ${isPolity("r.to_id")} ORDER BY rowid`,
+        )
+        .all() as Row[];
+      for (const r of rulers) {
+        this.polity.addReign({
+          polity: r.to_id,
+          rulers: [r.from_id],
+          ...(r.role ? { title: r.role } : {}),
+          ...(r.note ? { note: r.note } : {}),
+          ...rowRange(r),
+        });
+        this.db.prepare("DELETE FROM relations WHERE id = ?").run(r.id);
+      }
+      const controls = this.db
+        .prepare(
+          `SELECT * FROM relations r WHERE r.kind = 'controls' AND ${isPolity("r.from_id")} AND ${isPolity("r.to_id")} ORDER BY rowid`,
+        )
+        .all() as Row[];
+      for (const r of controls) {
+        this.polity.addSubject({
+          subject: r.to_id,
+          overlord: r.from_id,
+          kind: "vassal",
+          obligation: "normal",
+          ...(r.note ? { note: r.note } : {}),
+          ...rowRange(r),
+        });
+        this.db.prepare("DELETE FROM relations WHERE id = ?").run(r.id);
+      }
+    })();
   }
 
   /** Is this entry a person (any type of the person family: character, deity...)? */
@@ -506,6 +618,8 @@ export class WorldDb {
       this.people.insertAll(converted.people);
       this.territory.insertAll(data.territory);
       if (data.territory.layers.length) this.setMeta("layers-seeded", "1");
+      this.polity.insertAll(data.polity);
+      this.setMeta("polity-fields-added", "1");
       for (const e of data.entries) {
         this.writeMentions(e.id, e.body);
         this.refreshSearch(e.id);
@@ -516,6 +630,7 @@ export class WorldDb {
     this.typeCache = null;
     // Exports from before polities and coverages are brought up to date.
     this.upgradeTerritory();
+    this.upgradePolities();
     // Every imported entry starts with one version, so later edits can be undone back to it.
     const insRev = this.db.prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)");
     this.db.transaction(() => {
@@ -580,6 +695,7 @@ export class WorldDb {
       transitions: this.transitions(),
       people: this.people.data(),
       territory: this.territory.data(),
+      polity: this.polity.data(),
     });
   }
 

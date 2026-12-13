@@ -8,6 +8,7 @@ import { EntryPicker } from "../components/EntryPicker.js";
 import { TransitionSentence, TransitionsSection } from "../components/Transitions.js";
 import { PersonSections } from "../components/people/PersonSections.js";
 import { TerritorySections } from "../components/Territory.js";
+import { PolitySections } from "../components/Polity.js";
 import { PERSON_RELATION_KINDS } from "@lore/core";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 
@@ -83,6 +84,7 @@ export function EntryPage() {
               setDepth={setDepth}
             />
           )}
+          <PolitySections view={view} link={link} />
           <TerritorySections view={view} link={link} />
           <Sections view={view} link={link} />
         </div>

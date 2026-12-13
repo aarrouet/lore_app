@@ -1,0 +1,481 @@
+{
+  "reigns": [
+    {
+      "polity": "spain",
+      "rulers": ["charles-v"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1516-01-23..julian:1556-01-16"
+    },
+    {
+      "polity": "holy-roman-empire",
+      "rulers": ["charles-v"],
+      "title": "Emperor",
+      "how": "election",
+      "time": "julian:1519-06-28..julian:1556-08-27"
+    },
+    {
+      "polity": "holy-roman-empire",
+      "rulers": ["ferdinand-i"],
+      "title": "Emperor",
+      "how": "election",
+      "time": "julian:1556-08-27..julian:1564-07-25"
+    },
+    {
+      "polity": "kingdom-of-bohemia",
+      "rulers": ["ferdinand-i"],
+      "title": "King",
+      "how": "election",
+      "time": "julian:1526-10-24..julian:1564-07-25"
+    },
+    {
+      "polity": "habsburg-monarchy",
+      "rulers": ["ferdinand-i"],
+      "title": "Archduke",
+      "how": "inheritance",
+      "time": "julian:1526-10-24..julian:1564-07-25"
+    },
+    {
+      "polity": "spain",
+      "rulers": ["philip-ii-of-spain"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1556-01-16..1598-09-13"
+    },
+    {
+      "polity": "kingdom-of-portugal",
+      "rulers": ["philip-ii-of-spain"],
+      "title": "King",
+      "how": "conquest",
+      "time": "1581-03-25..1598-09-13",
+      "note": "After the war of the Portuguese succession; the Iberian Union."
+    },
+    {
+      "polity": "kingdom-of-france",
+      "rulers": ["francis-i"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1515-01-01..julian:1547-03-31"
+    },
+    {
+      "polity": "kingdom-of-france",
+      "rulers": ["henry-ii-of-france"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1547-03-31..julian:1559-07-10"
+    },
+    {
+      "polity": "kingdom-of-france",
+      "rulers": ["henry-iv-of-france"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "1589-08-02..1610-05-14",
+      "note": "Heir by male line after the Valois died out; recognised in Paris only in 1594."
+    },
+    {
+      "polity": "kingdom-of-france",
+      "rulers": ["louis-xiii"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "1610-05-14..1643-05-14"
+    },
+    {
+      "polity": "kingdom-of-england",
+      "rulers": ["henry-viii"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1509-04-22..julian:1547-01-28"
+    },
+    {
+      "polity": "kingdom-of-england",
+      "rulers": ["mary-i-of-england"],
+      "title": "Queen",
+      "how": "inheritance",
+      "time": "julian:1553-07-19..julian:1558-11-17"
+    },
+    {
+      "polity": "kingdom-of-scotland",
+      "rulers": ["mary-queen-of-scots"],
+      "title": "Queen",
+      "how": "inheritance",
+      "time": "julian:1542-12-14..julian:1567-07-24"
+    },
+    {
+      "polity": "kingdom-of-scotland",
+      "rulers": ["james-i"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1567-07-24..julian:1625-03-27"
+    },
+    {
+      "polity": "kingdom-of-england",
+      "rulers": ["james-i"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1603-03-24..julian:1625-03-27"
+    },
+    {
+      "polity": "kingdom-of-england",
+      "rulers": ["charles-i-of-england"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1625-03-27..julian:1649-01-30"
+    },
+    {
+      "polity": "commonwealth-of-england",
+      "rulers": ["oliver-cromwell"],
+      "title": "Lord Protector",
+      "how": "appointment",
+      "time": "julian:1653-12-16..julian:1658-09-03",
+      "note": "Installed by the Instrument of Government."
+    },
+    {
+      "polity": "kingdom-of-england",
+      "rulers": ["charles-ii-of-england"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1660-05-29..julian:1685-02-06"
+    },
+    {
+      "polity": "kingdom-of-sweden",
+      "rulers": ["gustavus-adolphus"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "1611-10-30..1632-11-16"
+    },
+    {
+      "polity": "kingdom-of-sweden",
+      "rulers": ["christina-of-sweden"],
+      "title": "Queen",
+      "how": "inheritance",
+      "time": "1632-11-16..1654-06-16"
+    },
+    {
+      "polity": "kingdom-of-bohemia",
+      "rulers": ["ferdinand-ii"],
+      "title": "King",
+      "how": "election",
+      "time": "1617-06-29..1619-08-26",
+      "note": "Deposed by the Bohemian estates."
+    },
+    {
+      "polity": "kingdom-of-bohemia",
+      "rulers": ["ferdinand-ii"],
+      "title": "King",
+      "how": "election",
+      "time": "1620-11-08..1637-02-15",
+      "note": "Restored after White Mountain."
+    },
+    {
+      "polity": "holy-roman-empire",
+      "rulers": ["ferdinand-ii"],
+      "title": "Emperor",
+      "how": "election",
+      "time": "1619-08-28..1637-02-15"
+    },
+    {
+      "polity": "holy-roman-empire",
+      "rulers": ["leopold-i"],
+      "title": "Emperor",
+      "how": "election",
+      "time": "1658-07-18..1705-05-05"
+    },
+    {
+      "polity": "polish-lithuanian-commonwealth",
+      "rulers": ["sigismund-ii-augustus"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "julian:1569-07-01..julian:1572-07-07"
+    },
+    {
+      "polity": "polish-lithuanian-commonwealth",
+      "rulers": ["john-iii-sobieski"],
+      "title": "King",
+      "how": "election",
+      "time": "1674-05-21..1696-06-17"
+    },
+    {
+      "polity": "tsardom-of-russia",
+      "rulers": ["ivan-the-terrible"],
+      "title": "Tsar",
+      "how": "inheritance",
+      "time": "julian:1547-01-16..julian:1584-03-28"
+    },
+    {
+      "polity": "brandenburg-prussia",
+      "rulers": ["frederick-william"],
+      "title": "Elector",
+      "how": "inheritance",
+      "time": "1640-12-01..1688-05-09"
+    },
+    {
+      "polity": "papal-states",
+      "rulers": ["pius-v"],
+      "title": "Pope",
+      "how": "election",
+      "time": "julian:1566-01-07..julian:1572-05-01"
+    }
+  ],
+  "members": [
+    {
+      "polity": "kingdom-of-france",
+      "member": "catholicism",
+      "standing": "state faith"
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "protestantism",
+      "standing": "restricted",
+      "time": "1560..1598-04-12",
+      "note": "The Huguenots, through the Wars of Religion."
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "protestantism",
+      "standing": "tolerated",
+      "time": "1598-04-13..1685-10-21",
+      "note": "Edict of Nantes."
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "protestantism",
+      "standing": "banned",
+      "time": "1685-10-22..",
+      "note": "Edict of Fontainebleau."
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "first-estate",
+      "standing": "privileged"
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "second-estate",
+      "standing": "privileged"
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "third-estate",
+      "standing": "free"
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "society-of-jesus",
+      "standing": "licensed",
+      "time": "1561..1594-12-29"
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "society-of-jesus",
+      "standing": "outlawed",
+      "time": "1594-12-29..1603-09-01",
+      "note": "Expelled after an attempt on Henry IV."
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "society-of-jesus",
+      "standing": "licensed",
+      "time": "1603-09-01.."
+    },
+    {
+      "polity": "kingdom-of-england",
+      "member": "catholicism",
+      "standing": "state faith",
+      "time": "927..julian:1534-11-03"
+    },
+    {
+      "polity": "kingdom-of-england",
+      "member": "protestantism",
+      "standing": "state faith",
+      "time": "julian:1534-11-03..julian:1553-07-19",
+      "note": "The Church of England, by the Act of Supremacy."
+    },
+    {
+      "polity": "kingdom-of-england",
+      "member": "catholicism",
+      "standing": "state faith",
+      "time": "julian:1553-07-19..julian:1558-11-17",
+      "note": "Restored under Mary I."
+    },
+    {
+      "polity": "kingdom-of-england",
+      "member": "protestantism",
+      "standing": "state faith",
+      "time": "julian:1558-11-17..",
+      "note": "The Elizabethan Settlement."
+    },
+    {
+      "polity": "kingdom-of-england",
+      "member": "catholicism",
+      "standing": "restricted",
+      "time": "julian:1558-11-17.."
+    },
+    {
+      "polity": "holy-roman-empire",
+      "member": "catholicism",
+      "standing": "state faith"
+    },
+    {
+      "polity": "holy-roman-empire",
+      "member": "protestantism",
+      "standing": "tolerated",
+      "time": "julian:1555-09-25..",
+      "note": "Lutherans, by the Peace of Augsburg: each prince picks his faith."
+    },
+    {
+      "polity": "holy-roman-empire",
+      "member": "calvinism",
+      "standing": "tolerated",
+      "time": "1648-10-24..",
+      "note": "Peace of Westphalia."
+    },
+    {
+      "polity": "dutch-republic",
+      "member": "calvinism",
+      "standing": "state faith"
+    },
+    {
+      "polity": "dutch-republic",
+      "member": "catholicism",
+      "standing": "tolerated",
+      "note": "Worship allowed only in hidden churches."
+    }
+  ],
+  "subjects": [
+    {
+      "subject": "duchy-of-brittany",
+      "overlord": "kingdom-of-france",
+      "kind": "vassal",
+      "obligation": "low",
+      "time": "987..julian:1532-08-12",
+      "terms": "Homage to the king; the duke ruled, taxed and judged on his own."
+    },
+    {
+      "subject": "kingdom-of-bohemia",
+      "overlord": "holy-roman-empire",
+      "kind": "member of an empire",
+      "obligation": "low",
+      "time": "1198..",
+      "note": "Its king was one of the seven electors."
+    },
+    {
+      "subject": "kingdom-of-bohemia",
+      "overlord": "habsburg-monarchy",
+      "kind": "personal union",
+      "time": "julian:1526-10-24.."
+    },
+    {
+      "subject": "kingdom-of-hungary",
+      "overlord": "habsburg-monarchy",
+      "kind": "personal union",
+      "time": "julian:1526-10-24..",
+      "note": "Royal Hungary only until 1699, the rest being Ottoman."
+    },
+    {
+      "subject": "kingdom-of-portugal",
+      "overlord": "spain",
+      "kind": "personal union",
+      "obligation": "low",
+      "time": "1581-03-25..1640-12-01",
+      "note": "Iberian Union.",
+      "terms": "Portugal kept its own laws, coinage and empire."
+    },
+    {
+      "subject": "kingdom-of-naples",
+      "overlord": "spain",
+      "kind": "personal union",
+      "obligation": "high",
+      "time": "1504..1714",
+      "terms": "Ruled by Spanish viceroys."
+    },
+    {
+      "subject": "duchy-of-milan",
+      "overlord": "spain",
+      "kind": "personal union",
+      "obligation": "high",
+      "time": "1535-11-01..1714",
+      "terms": "Ruled by Spanish governors, as an imperial fief."
+    },
+    {
+      "subject": "duchy-of-milan",
+      "overlord": "holy-roman-empire",
+      "kind": "member of an empire",
+      "obligation": "low",
+      "time": "1395.."
+    },
+    {
+      "subject": "swiss-confederacy",
+      "overlord": "holy-roman-empire",
+      "kind": "member of an empire",
+      "obligation": "low",
+      "time": "1291..1648-10-24",
+      "note": "Independent in practice from 1499."
+    },
+    {
+      "subject": "brandenburg-prussia",
+      "overlord": "holy-roman-empire",
+      "kind": "member of an empire",
+      "obligation": "normal",
+      "time": "1618..",
+      "note": "For Brandenburg; ducal Prussia lay outside the Empire."
+    },
+    {
+      "subject": "brandenburg-prussia",
+      "overlord": "polish-lithuanian-commonwealth",
+      "kind": "vassal",
+      "obligation": "low",
+      "time": "1618..1657-09-19",
+      "note": "For the Duchy of Prussia, until the Treaty of Wehlau."
+    },
+    {
+      "subject": "habsburg-monarchy",
+      "overlord": "holy-roman-empire",
+      "kind": "member of an empire",
+      "obligation": "low",
+      "time": "1526..",
+      "note": "For its lands inside the Empire; it usually held the imperial crown too."
+    },
+    {
+      "subject": "kingdom-of-scotland",
+      "overlord": "kingdom-of-england",
+      "kind": "personal union",
+      "obligation": "low",
+      "time": "julian:1603-03-24..julian:1649-01-30",
+      "note": "Union of the Crowns: one king, two kingdoms."
+    },
+    {
+      "subject": "kingdom-of-scotland",
+      "overlord": "kingdom-of-england",
+      "kind": "personal union",
+      "obligation": "low",
+      "time": "julian:1660-05-29..1707-04-30"
+    }
+  ],
+  "offices": [
+    {
+      "polity": "kingdom-of-france",
+      "office": "Chief minister",
+      "holder": "richelieu",
+      "time": "1624-08-12..1642-12-04"
+    },
+    {
+      "polity": "ottoman-empire",
+      "office": "Grand Vizier",
+      "holder": "kara-mustafa",
+      "time": "1676..1683-12-25"
+    },
+    {
+      "polity": "dutch-republic",
+      "office": "Stadtholder",
+      "holder": "william-the-silent",
+      "time": "1581-07-26..1584-07-10"
+    },
+    {
+      "polity": "kingdom-of-france",
+      "office": "Regent",
+      "holder": "catherine-de-medici",
+      "time": "julian:1560-12-05..1563-08-17",
+      "note": "For her son Charles IX."
+    }
+  ]
+}

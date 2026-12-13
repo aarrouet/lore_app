@@ -53,19 +53,24 @@ describe("capitals that move", () => {
 
 describe("rulers and allegiances over time", () => {
   it("leaves a gap in Ferdinand II's rule over Bohemia during the revolt", () => {
-    const rules = (y: number, m = 1) => world.outgoingAt("ferdinand-ii", "ruler_of", at(y, m));
+    const rules = (y: number, m = 1) => world.ruledAt("ferdinand-ii", at(y, m));
     expect(rules(1618)).toEqual(["kingdom-of-bohemia"]);
     expect(rules(1620, 1)).toEqual(["holy-roman-empire"]);
     expect(rules(1625).sort()).toEqual(["holy-roman-empire", "kingdom-of-bohemia"]);
   });
 
   it("follows the English crown from Henry VIII to Charles II, with a gap", () => {
-    const king = (y: number) => world.incomingAt("kingdom-of-england", "ruler_of", at(y));
+    const king = (y: number) => world.reignAt("kingdom-of-england", at(y))?.rulers ?? [];
     expect(king(1540)).toEqual(["henry-viii"]);
     expect(king(1555)).toEqual(["mary-i-of-england"]);
     expect(king(1610)).toEqual(["james-i"]);
     expect(king(1655)).toEqual([]);
-    expect(world.incomingAt("commonwealth-of-england", "ruler_of", at(1655))).toEqual(["oliver-cromwell"]);
+    expect(world.reignAt("commonwealth-of-england", at(1655))).toMatchObject({
+      rulers: ["oliver-cromwell"],
+      title: "Lord Protector",
+      how: "appointment",
+    });
+    expect(world.reignAt("kingdom-of-england", at(1555))?.title).toBe("Queen");
     expect(king(1670)).toEqual(["charles-ii-of-england"]);
   });
 
@@ -76,9 +81,63 @@ describe("rulers and allegiances over time", () => {
     expect(church(1660)).toEqual(["catholicism"]);
   });
 
-  it("hands Hungary from the Ottomans to the Habsburgs in 1699", () => {
-    expect(world.incomingAt("kingdom-of-hungary", "controls", at(1600))).toEqual(["ottoman-empire"]);
-    expect(world.incomingAt("kingdom-of-hungary", "controls", at(1700))).toEqual(["habsburg-monarchy"]);
+  it("puts kingdoms under the Habsburgs and Spain through personal unions", () => {
+    const over = (id: string, y: number) =>
+      world
+        .overlordsAt(id, at(y))
+        .map((s) => `${s.overlord}:${s.kind}`)
+        .sort();
+    expect(over("kingdom-of-hungary", 1500)).toEqual([]);
+    expect(over("kingdom-of-hungary", 1600)).toEqual(["habsburg-monarchy:personal union"]);
+    expect(over("kingdom-of-portugal", 1600)).toEqual(["spain:personal union"]);
+    expect(over("kingdom-of-portugal", 1650)).toEqual([]);
+    expect(over("kingdom-of-bohemia", 1600)).toEqual([
+      "habsburg-monarchy:personal union",
+      "holy-roman-empire:member of an empire",
+    ]);
+    // Spain holds Naples and Milan through them: their direct control counts as Spain's.
+    const through = world
+      .heldThroughSubjectsAt("spain", at(1600))
+      .map((c) => c.place)
+      .sort();
+    expect(through).toEqual(expect.arrayContaining(["milan", "naples", "portugal"]));
+    // Subjects at any depth: Bohemia is under the Empire directly and through the Habsburgs.
+    const underEmpire = world
+      .all()
+      .filter((e) => world.matches(e, { subjectOf: { overlord: "holy-roman-empire" } }, at(1600)))
+      .map((e) => e.id)
+      .sort();
+    expect(underEmpire).toEqual(
+      expect.arrayContaining([
+        "duchy-of-milan",
+        "habsburg-monarchy",
+        "kingdom-of-bohemia",
+        "kingdom-of-hungary",
+      ]),
+    );
+  });
+
+  it("gives faiths a standing in France that changes with the edicts", () => {
+    const standing = (y: number) =>
+      world
+        .membersAt("kingdom-of-france", at(y))
+        .filter((m) => m.member === "protestantism")
+        .map((m) => m.standing);
+    expect(standing(1570)).toEqual(["restricted"]);
+    expect(standing(1600)).toEqual(["tolerated"]);
+    expect(standing(1690)).toEqual(["banned"]);
+    expect(
+      world
+        .all()
+        .filter((e) =>
+          world.matches(e, { memberOf: { polity: "kingdom-of-france", standing: ["privileged"] } }, at(1600)),
+        )
+        .map((e) => e.id)
+        .sort(),
+    ).toEqual(["first-estate", "second-estate"]);
+    expect(world.officesAt("kingdom-of-france", at(1630)).map((o) => [o.office, o.holder])).toEqual([
+      ["Chief minister", "richelieu"],
+    ]);
   });
 
   it("splits Hungary into parts between 1541 and 1699", () => {

@@ -110,5 +110,63 @@
       }
     },
     "summary": "Catholic religious order founded by Ignatius of Loyola."
+  },
+  {
+    "key": "first-estate",
+    "type": "estate",
+    "title": "First Estate",
+    "time": "987..1789-08-04",
+    "importance": 2,
+    "summary": "The clergy of the Kingdom of France."
+  },
+  {
+    "key": "second-estate",
+    "type": "estate",
+    "title": "Second Estate",
+    "time": "987..1789-08-04",
+    "importance": 2,
+    "summary": "The nobility of the Kingdom of France."
+  },
+  {
+    "key": "third-estate",
+    "type": "estate",
+    "title": "Third Estate",
+    "time": "987..1789-08-04",
+    "importance": 2,
+    "summary": "Everyone else in France: burghers, peasants, labourers."
+  },
+  {
+    "key": "catholic-league",
+    "type": "faction",
+    "title": "Catholic League",
+    "time": "1576..1595",
+    "importance": 3,
+    "summary": "Catholic nobles and cities that fought to keep a Protestant off the French throne.",
+    "fields": {
+      "within": {
+        "entry": "kingdom-of-france"
+      },
+      "goal": "A claimant on the throne",
+      "target": {
+        "entry": "henry-iv-of-france"
+      }
+    }
+  },
+  {
+    "key": "the-fronde",
+    "type": "faction",
+    "title": "The Fronde",
+    "time": "1648..1653",
+    "importance": 3,
+    "summary": "Parlements and great nobles who rose against the crown during the minority of Louis XIV.",
+    "fields": {
+      "within": {
+        "entry": "kingdom-of-france"
+      },
+      "goal": "More rights",
+      "target": {
+        "entry": "louis-xiv"
+      }
+    }
   }
 ]

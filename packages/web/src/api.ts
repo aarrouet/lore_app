@@ -1,5 +1,9 @@
 /** Typed calls to the local server. Every path starts with /api, which Vite proxies in development. */
 import type {
+  Accession,
+  MemberKind,
+  Obligation,
+  SubjectKind,
   Attitude,
   EndKind,
   Knowledge,
@@ -180,7 +184,94 @@ export interface EntryView {
   person: PersonView | null;
   /** What covers this place on each layer, its zones, and the places this entry covers. */
   territory: TerritoryView;
+  /** Rulers, members, offices and subjects of a polity; reigns and standings of anyone. */
+  polity: PolityView;
 }
+
+/* ------------------------------- polities ----------------------------- */
+
+interface Dated {
+  id: string;
+  note: string | null;
+  time: string | null;
+  timeText: string;
+  current: boolean;
+}
+export interface ReignView extends Dated {
+  polity: Ref;
+  rulers: Ref[];
+  title: string | null;
+  how: Accession | null;
+}
+export interface OfficeView extends Dated {
+  polity: Ref;
+  office: string;
+  holder: Ref;
+}
+export interface MembershipView extends Dated {
+  polity: Ref;
+  member: Ref;
+  kind: MemberKind;
+  standing: string;
+}
+export interface SubjectLinkView extends Dated {
+  subject: Ref;
+  overlord: Ref;
+  kind: SubjectKind;
+  obligation: Obligation;
+  terms: string | null;
+}
+export interface PolityView {
+  isPolity: boolean;
+  ruled: ReignView[];
+  officesHeld: OfficeView[];
+  standings: MembershipView[];
+  issues: { code: string; message: string; row: string }[];
+  polity: {
+    reign: ReignView | null;
+    reigns: ReignView[];
+    offices: OfficeView[];
+    members: {
+      kind: MemberKind;
+      label: string;
+      suggestions: string[];
+      members: (MembershipView & { presence: { place: Ref; strength: string; share: number | null }[] })[];
+    }[];
+    overlords: SubjectLinkView[];
+    subjects: SubjectLinkView[];
+    throughSubjects: { place: Ref; via: Ref }[];
+    lost: { place: Ref; until: string | null }[];
+    factions: (Ref & { current: boolean; time: string | null })[];
+  } | null;
+}
+interface DatedInput {
+  note?: string;
+  time?: string;
+}
+export interface ReignInput extends DatedInput {
+  polity: string;
+  rulers: string[];
+  title?: string;
+  how?: Accession | null;
+}
+export interface OfficeInput extends DatedInput {
+  polity: string;
+  office: string;
+  holder: string;
+}
+export interface MembershipInput extends DatedInput {
+  polity: string;
+  member: string;
+  standing: string;
+}
+export interface SubjectLinkInput extends DatedInput {
+  subject: string;
+  overlord: string;
+  kind: SubjectKind;
+  obligation?: Obligation;
+  terms?: string;
+}
+export type PolityRow = "reigns" | "offices" | "memberships" | "subject-links";
 
 /* ------------------------------ territory ----------------------------- */
 
@@ -559,6 +650,17 @@ export const api = {
     request<Copyable[]>("POST", `${w(world)}/people/${encodeURIComponent(id)}/relatives/preview`, { birth }),
   createRelative: (world: string, id: string, input: RelativeInput) =>
     request<{ id: string }>("POST", `${w(world)}/people/${encodeURIComponent(id)}/relatives`, input),
+  savePolityRow: (
+    world: string,
+    kind: PolityRow,
+    id: string | null,
+    input: ReignInput | OfficeInput | MembershipInput | SubjectLinkInput,
+  ) =>
+    id
+      ? request<{ id: string }>("PUT", `${w(world)}/${kind}/${encodeURIComponent(id)}`, input)
+      : request<{ id: string }>("POST", `${w(world)}/${kind}`, input),
+  deletePolityRow: (world: string, kind: PolityRow, id: string) =>
+    request<void>("DELETE", `${w(world)}/${kind}/${encodeURIComponent(id)}`),
   addCoverage: (world: string, input: CoverageInput) =>
     request<{ id: string }>("POST", `${w(world)}/coverages`, input),
   updateCoverage: (world: string, id: string, input: CoverageInput) =>

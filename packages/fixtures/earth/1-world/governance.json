@@ -1,0 +1,229 @@
+{
+  "reigns": [
+    {
+      "polity": "macedonia",
+      "rulers": ["philip-ii-of-macedon"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "359 BC..336 BC"
+    },
+    {
+      "polity": "macedonia",
+      "rulers": ["alexander-the-great"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "336 BC..323 BC"
+    },
+    {
+      "polity": "maurya-empire",
+      "rulers": ["ashoka"],
+      "title": "Emperor",
+      "how": "inheritance",
+      "time": "c.268 BC..232 BC"
+    },
+    {
+      "polity": "qin-dynasty",
+      "rulers": ["qin-shi-huang"],
+      "title": "Emperor",
+      "how": "inheritance",
+      "time": "221 BC..210 BC"
+    },
+    {
+      "polity": "ptolemaic-kingdom",
+      "rulers": ["cleopatra"],
+      "title": "Queen",
+      "how": "inheritance",
+      "time": "51 BC..30 BC"
+    },
+    {
+      "polity": "roman-empire",
+      "rulers": ["augustus"],
+      "title": "Emperor",
+      "how": "other",
+      "time": "julian:27-01-16 BC..julian:14-08-19"
+    },
+    {
+      "polity": "roman-empire",
+      "rulers": ["constantine-the-great"],
+      "title": "Emperor",
+      "how": "inheritance",
+      "time": "306..julian:337-05-22"
+    },
+    {
+      "polity": "byzantine-empire",
+      "rulers": ["justinian"],
+      "title": "Emperor",
+      "how": "inheritance",
+      "time": "527..julian:565-11-14"
+    },
+    {
+      "polity": "carolingian-empire",
+      "rulers": ["charlemagne"],
+      "title": "Emperor",
+      "how": "other",
+      "time": "julian:800-12-25..julian:814-01-28"
+    },
+    {
+      "polity": "abbasid-caliphate",
+      "rulers": ["harun-al-rashid"],
+      "title": "Caliph",
+      "how": "inheritance",
+      "time": "786..809"
+    },
+    {
+      "polity": "kingdom-of-england",
+      "rulers": ["william-the-conqueror"],
+      "title": "King",
+      "how": "conquest",
+      "time": "julian:1066-12-25..julian:1087-09-09"
+    },
+    {
+      "polity": "mongol-empire",
+      "rulers": ["genghis-khan"],
+      "title": "Great Khan",
+      "how": "election",
+      "time": "1206..1227"
+    },
+    {
+      "polity": "mongol-empire",
+      "rulers": ["kublai-khan"],
+      "title": "Great Khan",
+      "how": "election",
+      "time": "1260..1294"
+    },
+    {
+      "polity": "ottoman-empire",
+      "rulers": ["mehmed-ii"],
+      "title": "Sultan",
+      "how": "inheritance",
+      "time": "1444..1446",
+      "note": "First reign."
+    },
+    {
+      "polity": "ottoman-empire",
+      "rulers": ["mehmed-ii"],
+      "title": "Sultan",
+      "how": "inheritance",
+      "time": "1451..julian:1481-05-03",
+      "note": "Second reign."
+    },
+    {
+      "polity": "aztec-empire",
+      "rulers": ["moctezuma-ii"],
+      "title": "Huey tlatoani",
+      "how": "inheritance",
+      "time": "1502..1520"
+    },
+    {
+      "polity": "ottoman-empire",
+      "rulers": ["suleiman"],
+      "title": "Sultan",
+      "how": "inheritance",
+      "time": "1520..1566"
+    },
+    {
+      "polity": "mughal-empire",
+      "rulers": ["akbar"],
+      "title": "Emperor",
+      "how": "inheritance",
+      "time": "1556..1605"
+    },
+    {
+      "polity": "kingdom-of-england",
+      "rulers": ["elizabeth-i"],
+      "title": "Queen",
+      "how": "inheritance",
+      "time": "julian:1558-11-17..julian:1603-03-24"
+    },
+    {
+      "polity": "kingdom-of-france",
+      "rulers": ["louis-xiv"],
+      "title": "King",
+      "how": "inheritance",
+      "time": "1643-05-14..1715-09-01"
+    },
+    {
+      "polity": "tsardom-of-russia",
+      "rulers": ["peter-the-great"],
+      "title": "Tsar",
+      "how": "inheritance",
+      "time": "1682..1721-11-01"
+    },
+    {
+      "polity": "russian-empire",
+      "rulers": ["peter-the-great"],
+      "title": "Emperor",
+      "how": "inheritance",
+      "time": "1721-11-02..1725-02-08"
+    },
+    {
+      "polity": "united-states",
+      "rulers": ["george-washington"],
+      "title": "President",
+      "how": "election",
+      "time": "1789-04-30..1797-03-04"
+    },
+    {
+      "polity": "french-empire",
+      "rulers": ["napoleon"],
+      "title": "Emperor",
+      "how": "other",
+      "time": "1804-05-18..1814-04-06",
+      "note": "Proclaimed by the Senate and confirmed by plebiscite."
+    },
+    {
+      "polity": "french-empire",
+      "rulers": ["napoleon"],
+      "title": "Emperor",
+      "how": "other",
+      "time": "1815-03-20..1815-06-22",
+      "note": "The Hundred Days."
+    },
+    {
+      "polity": "united-kingdom",
+      "rulers": ["queen-victoria"],
+      "title": "Queen",
+      "how": "inheritance",
+      "time": "1837-06-20..1901-01-22"
+    }
+  ],
+  "members": [
+    {
+      "polity": "kingdom-of-france",
+      "member": "french-culture",
+      "standing": "primary"
+    },
+    {
+      "polity": "kingdom-of-england",
+      "member": "english-culture",
+      "standing": "primary"
+    },
+    {
+      "polity": "holy-roman-empire",
+      "member": "german-culture",
+      "standing": "primary"
+    },
+    {
+      "polity": "roman-empire",
+      "member": "christianity",
+      "standing": "banned",
+      "time": "julian:64-07-19..julian:313-02-13",
+      "note": "Persecuted on and off until the Edict of Milan."
+    },
+    {
+      "polity": "roman-empire",
+      "member": "christianity",
+      "standing": "tolerated",
+      "time": "julian:313-02-13..julian:380-02-27"
+    },
+    {
+      "polity": "roman-empire",
+      "member": "christianity",
+      "standing": "state faith",
+      "time": "julian:380-02-27..",
+      "note": "Edict of Thessalonica."
+    }
+  ],
+  "subjects": [],
+  "offices": []
+}
