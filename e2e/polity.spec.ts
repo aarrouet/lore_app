@@ -34,12 +34,12 @@ test("polities: France shows its king, faiths by edict, vassals and offices", as
   await expect(page.getByTestId("current-reign")).toContainText("King, by inheritance");
   const members = page.getByRole("region", { name: "Members" });
   await expect(members).toContainText("Catholic Church (state faith)");
-  await expect(members).toContainText("Protestantism (tolerated)");
+  await expect(members).toContainText("Calvinism (tolerated)");
   await expect(members).toContainText("First Estate (privileged)");
 
   // After the Edict of Fontainebleau the Huguenots are banned, and Louis XIV reigns.
   await setDate(page, "1690");
-  await expect(members).toContainText("Protestantism (banned)");
+  await expect(members).toContainText("Calvinism (banned)");
   await expect(page.getByTestId("current-reign")).toContainText("Louis XIV");
 
   // Spain holds Naples and Milan through its subjects.
@@ -83,15 +83,15 @@ test("polities: add a reign with co-rulers, a member and a vassal", async ({ pag
 
   const members = page.getByRole("region", { name: "Members" });
   await members.getByRole("button", { name: "Add a member" }).click();
-  await page.getByRole("combobox", { name: "Member" }).fill("Catholic");
+  await page.getByRole("combobox", { name: "Member" }).fill("Calvinism");
   await page
-    .getByRole("option", { name: /^Catholic Church/ })
+    .getByRole("option", { name: /^Calvinism/ })
     .first()
     .click();
-  await page.getByLabel("Standing").fill("state faith");
+  await page.getByLabel("Standing").fill("tolerated");
   await page.getByRole("button", { name: "Add", exact: true }).click();
-  await expect(members).toContainText("Catholic Church (state faith)");
-  // The Catholic Church covers none of Milan's places in this world: a warning, not a refusal.
+  await expect(members).toContainText("Calvinism (tolerated)");
+  // Calvinism covers none of Milan's places in this world: a warning, not a refusal.
   await expect(page.getByTestId("polity-issue-not-on-territory")).toBeVisible();
 
   const realm = page.getByRole("region", { name: "Realm" });

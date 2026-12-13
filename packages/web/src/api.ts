@@ -167,7 +167,10 @@ export interface EntryView {
   allRelations: RelationView[];
   /** Events this entry took part in, or the participants of this event, oldest first. */
   participation: RelationView[];
+  /** Places inside a place, or the branches and faiths of a religion. */
   children: Ref[];
+  /** A religion family, religion or faith. */
+  isFaith: boolean;
   events: (Ref & { date: string | null })[];
   location: Ref | null;
   parentEvent: Ref | null;
@@ -215,6 +218,8 @@ export interface PickView {
 export interface SlotView {
   slot: { id: string; name: string; mode: "one" | "many"; softLimit: number | null; from: string[] };
   picks: PickView[];
+  /** What the entry takes from its religion or family here, when it picks nothing itself. */
+  inherited: { from: Ref; blocks: BlockSummary[] } | null;
 }
 export interface BlocksView {
   groups: { group: string; slots: SlotView[] }[];

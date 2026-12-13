@@ -64,33 +64,6 @@
     "summary": "Stadtholders of the Dutch Republic."
   },
   {
-    "key": "catholicism",
-    "type": "religion",
-    "title": "Catholic Church",
-    "time": "c.30..",
-    "aliases": [
-      {
-        "name": "Catholicism"
-      }
-    ],
-    "importance": 4,
-    "parents": [],
-    "fields": {
-      "seat": {
-        "entry": "rome"
-      }
-    },
-    "summary": "The Roman Catholic Church led by the pope."
-  },
-  {
-    "key": "calvinism",
-    "type": "religion",
-    "title": "Calvinism",
-    "importance": 3,
-    "time": "1536..",
-    "summary": "Reformed Protestantism following John Calvin."
-  },
-  {
     "key": "society-of-jesus",
     "type": "organization",
     "title": "Society of Jesus",

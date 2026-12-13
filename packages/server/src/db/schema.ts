@@ -431,6 +431,34 @@ export const WORLD_MIGRATIONS: readonly string[] = [
     blocks TEXT NOT NULL
   );
   `,
+  /* 8: a new transition kind, syncretism (a faith blending others that carry on) */ `
+  CREATE TABLE transitions_new (
+    id TEXT PRIMARY KEY,
+    kind TEXT NOT NULL CHECK (kind IN
+      ('split', 'breakaway', 'absorption', 'merger', 'succession', 'partition', 'dissolution', 'syncretism')),
+    valid_start INTEGER NOT NULL,
+    valid_end INTEGER,
+    span TEXT,
+    event_id TEXT REFERENCES entries(id) ON DELETE SET NULL,
+    note TEXT
+  );
+  INSERT INTO transitions_new SELECT id, kind, valid_start, valid_end, span, event_id, note FROM transitions;
+  CREATE TABLE transition_sides_new (
+    transition_id TEXT NOT NULL REFERENCES transitions_new(id) ON DELETE CASCADE,
+    side TEXT NOT NULL CHECK (side IN ('before', 'after')),
+    entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    note TEXT,
+    sort INTEGER NOT NULL,
+    PRIMARY KEY (transition_id, side, entry_id)
+  );
+  INSERT INTO transition_sides_new SELECT transition_id, side, entry_id, note, sort FROM transition_sides;
+  DROP TABLE transition_sides;
+  DROP TABLE transitions;
+  ALTER TABLE transitions_new RENAME TO transitions;
+  ALTER TABLE transition_sides_new RENAME TO transition_sides;
+  CREATE INDEX transitions_time ON transitions(valid_start);
+  CREATE INDEX transition_sides_entry ON transition_sides(entry_id);
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [

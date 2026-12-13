@@ -51,6 +51,8 @@ export function entryView(w: WorldDb, id: string, t: number, opts: PersonViewOpt
   const ref = (eid: string): Ref => ({ id: eid, name: w.nameAt(eid, t), type: typeOf(eid) });
   const isPlace = w.typeIsA(e.type, "place");
   const isEvent = w.typeIsA(e.type, "event");
+  /** Religion families, religions and faiths: their branches show like a place's children. */
+  const isFaith = w.typeIsA(e.type, "religion");
 
   /** Linked entries are named as they were at `when` (the cursor, or the start of a past value). */
   const display = (v: FieldValue, when = t): { text: string; ref?: Ref } => {
@@ -196,7 +198,8 @@ export function entryView(w: WorldDb, id: string, t: number, opts: PersonViewOpt
     relations,
     allRelations,
     participation,
-    children: isPlace ? w.childrenAt(id, t).map((c) => ref(c.id)) : [],
+    children: isPlace || isFaith ? w.childrenAt(id, t).map((c) => ref(c.id)) : [],
+    isFaith,
     events: isPlace ? dated(w.eventsInside(id)) : [],
     location: detail?.location ? ref(detail.location) : null,
     parentEvent: detail?.parentEvent ? ref(detail.parentEvent) : null,

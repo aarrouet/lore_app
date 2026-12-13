@@ -168,6 +168,74 @@ describe("Earth and older worlds", () => {
     expect(back.data.blocks.blocks).toHaveLength(exported.data.blocks.blocks.length);
   });
 
+  it("lets Earth's faiths inherit from their religion, list their branches and compare with what they inherit", async () => {
+    const earth = (await call("POST", "/api/worlds", { name: "Earth faiths", template: "earth" })).body.id;
+    const get = async (path: string) => (await call("GET", `/api/worlds/${earth}${path}`)).body;
+    const calvinism = await get(`/entries/calvinism/view?t=${t(1600)}`);
+    expect(calvinism.isFaith).toBe(true);
+    const virtue = slot(calvinism.blocks, "virtue");
+    expect(virtue.picks).toEqual([]);
+    expect(virtue.inherited.from.id).toBe("christianity");
+    expect(virtue.inherited.blocks.map((b: any) => b.id).sort()).toEqual(["chaste", "generous", "humble"]);
+    // Its own picks win over what it would inherit.
+    expect(slot(calvinism.blocks, "faith-organisation").inherited).toBeNull();
+    const christianity = await get(`/entries/christianity/view?t=${t(1600)}`);
+    expect(christianity.children.map((c: any) => c.id)).toEqual(
+      expect.arrayContaining(["catholicism", "eastern-orthodoxy", "protestantism"]),
+    );
+    const cmp = await get(`/compare?a=calvinism&b=catholicism&t=${t(1600)}`);
+    expect(cmp.rows.find((r: any) => r.slot.id === "virtue").same).toBe(true);
+    expect(cmp.rows.find((r: any) => r.slot.id === "clergy").same).toBe(false);
+  });
+
+  it("records a faith blending two others that carry on", async () => {
+    await entry("moon", "faith", "0..", { parents: [{ parent: "sun" }] });
+    await entry("star", "faith", "0..");
+    await entry("dusk", "faith", "300..");
+    await post("/transitions", {
+      kind: "syncretism",
+      date: "300",
+      before: [{ entry: "moon" }, { entry: "star" }],
+      after: [{ entry: "dusk" }],
+    });
+    const view = async (id: string) => (await call("GET", u(`/entries/${id}/view?t=${t(400)}`))).body;
+    expect((await view("dusk")).origin.kind).toBe("syncretism");
+    expect((await view("dusk")).lineage.predecessors.map((p: any) => p.id).sort()).toEqual(["moon", "star"]);
+    const moon = await view("moon");
+    expect(moon.existsAtT).toBe(true);
+    expect(moon.changes.map((c: any) => [c.kind, c.role])).toEqual([["syncretism", "lost"]]);
+    // A faith inside a religion inherits from it; the religion lists it as a branch.
+    expect((await view("sun")).children.map((c: any) => c.id)).toEqual(["moon"]);
+  });
+
+  it("brings an older world the faith types, fields, holy sites and governance slots, and keeps its transitions", () => {
+    const file = join(mkdtempSync(join(tmpdir(), "lore-old-")), "old.sqlite");
+    const old = new Database(file);
+    migrate(old, WORLD_MIGRATIONS.slice(0, 7));
+    old.exec(`
+      INSERT INTO entry_types (id, name, family) VALUES ('group', 'Group', 'group'), ('religion', 'Religion', 'group');
+      UPDATE entry_types SET parent = 'group' WHERE id = 'religion';
+      INSERT INTO meta (key, value) VALUES ('layers-seeded', '1'), ('polity-fields-added', '1');
+      INSERT INTO entries (id, type, title, time_start, created_at, updated_at) VALUES
+        ('a', 'religion', 'A', 0, '', ''), ('b', 'religion', 'B', 100, '', '');
+      INSERT INTO transitions (id, kind, valid_start) VALUES ('t1', 'breakaway', 100);
+      INSERT INTO transition_sides (transition_id, side, entry_id, sort) VALUES ('t1', 'before', 'a', 0), ('t1', 'after', 'b', 0);
+    `);
+    old.close();
+    const w = WorldDb.open(file);
+    expect(w.types().map((x) => x.id)).toEqual(expect.arrayContaining(["faith", "religion-family"]));
+    expect(w.fieldsFor("religion").map((f) => f.key)).toEqual(
+      expect.arrayContaining(["adherents", "head_title", "scriptures"]),
+    );
+    expect(w.relationKinds().map((k) => k.id)).toContain("holy_site_of");
+    expect(w.blocks.slots().find((x) => x.id === "head-of-faith")?.group).toBe("Governance");
+    expect(w.blocks.blocks().map((b) => b.id)).toEqual(
+      expect.arrayContaining(["org-episcopal", "tenet-sacraments"]),
+    );
+    expect(w.transitions("b").map((x) => x.kind)).toEqual(["breakaway"]);
+    w.close();
+  });
+
   it("gives an older world the library and the government type field", () => {
     const file = join(mkdtempSync(join(tmpdir(), "lore-old-")), "old.sqlite");
     const old = new Database(file);

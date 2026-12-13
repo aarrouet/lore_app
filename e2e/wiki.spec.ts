@@ -191,7 +191,7 @@ test("lists, counts and search follow the date; All dates shows everything", asy
   // "All dates" brings everything back, in lists and in search.
   await allDates(page, true);
   await expect(list).toContainText("Charles V");
-  await expect(list).toContainText("Julius Caesar");
+  await expect(list).toContainText("Augustus");
   await expect(page.getByRole("slider", { name: "Year" })).toBeDisabled();
   await search.fill("Napoleon");
   await page

@@ -125,9 +125,26 @@
         "entry": "constantinople"
       },
       "government": "Empire",
-      "religion": {
-        "entry": "christianity"
-      }
+      "religion": [
+        {
+          "value": {
+            "entry": "early-christianity"
+          },
+          "time": "395..451"
+        },
+        {
+          "value": {
+            "entry": "chalcedonian-christianity"
+          },
+          "time": "451..julian:1054-07-16"
+        },
+        {
+          "value": {
+            "entry": "eastern-orthodoxy"
+          },
+          "time": "julian:1054-07-16.."
+        }
+      ]
     },
     "body": "The eastern half of the [[roman-empire]], ruled from [[constantinople]] until [[mehmed-ii]] took the city in 1453."
   },
@@ -149,7 +166,7 @@
       ],
       "government": "Theocracy",
       "religion": {
-        "entry": "islam"
+        "entry": "sunni-islam"
       }
     }
   },
@@ -210,9 +227,20 @@
         "entry": "paris"
       },
       "government": "Monarchy",
-      "religion": {
-        "entry": "christianity"
-      },
+      "religion": [
+        {
+          "value": {
+            "entry": "chalcedonian-christianity"
+          },
+          "time": "987..julian:1054-07-16"
+        },
+        {
+          "value": {
+            "entry": "catholicism"
+          },
+          "time": "julian:1054-07-16.."
+        }
+      ],
       "government_type": [
         {
           "value": {
@@ -317,7 +345,7 @@
       ],
       "government": "Empire",
       "religion": {
-        "entry": "islam"
+        "entry": "sunni-islam"
       }
     }
   },

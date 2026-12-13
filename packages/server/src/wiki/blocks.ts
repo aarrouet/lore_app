@@ -25,6 +25,44 @@ export function blockSummary(b: Block, names: Map<string, string>) {
   };
 }
 
+/**
+ * What an entry inherits at t, slot by slot, in the slots where it picks nothing itself: a faith
+ * takes its religion's doctrines, a religion its family's. The nearest ancestor (in the hierarchy
+ * at t) that has the slot and picks something in it wins.
+ */
+export function inheritedAt(
+  w: WorldDb,
+  id: string,
+  t: number,
+): Map<string, { from: string; blocks: string[] }> {
+  const out = new Map<string, { from: string; blocks: string[] }>();
+  const entry = w.getEntry(id);
+  if (!isValidAt(entry.time, t)) return out;
+  const slots = w.blocks.slots();
+  const has = (type: string, slot: string) =>
+    slots.some((s) => s.id === slot && s.appliesTo.some((ty) => w.typeIsA(type, ty)));
+  const own = new Set(
+    w.blocks
+      .picks("WHERE entry_id = ?", [id])
+      .filter((p) => isValidAt(p.valid, t))
+      .map((p) => p.slot),
+  );
+  const ancestors = w.breadcrumbAt(id, t).slice(0, -1).reverse();
+  for (const up of ancestors) {
+    const e = w.getEntry(up);
+    if (!isValidAt(e.time, t)) continue;
+    for (const p of w.blocks.picks("WHERE entry_id = ?", [up])) {
+      if (own.has(p.slot) || !isValidAt(p.valid, t) || !has(entry.type, p.slot) || !has(e.type, p.slot))
+        continue;
+      const got = out.get(p.slot);
+      if (got && got.from !== up) continue;
+      if (got) got.blocks.push(p.block);
+      else out.set(p.slot, { from: up, blocks: [p.block] });
+    }
+  }
+  return out;
+}
+
 export function blocksView(w: WorldDb, id: string, t: number, ref: (id: string) => Ref, fmt: Formatter) {
   const entry = w.getEntry(id);
   const slots = w.blocks.slots().filter((s) => s.appliesTo.some((ty) => w.typeIsA(entry.type, ty)));
@@ -35,6 +73,7 @@ export function blocksView(w: WorldDb, id: string, t: number, ref: (id: string) 
   const issues = w.blocks.issues(id);
   const unmet = new Set(issues.filter((i) => i.code === "requirement-unmet").map((i) => i.pick));
   const alive = isValidAt(entry.time, t);
+  const inherited = inheritedAt(w, id, t);
   const groups: { group: string; slots: unknown[] }[] = [];
   for (const s of slots) {
     const view = {
@@ -65,6 +104,18 @@ export function blocksView(w: WorldDb, id: string, t: number, ref: (id: string) 
             unmet: unmet.has(p.id),
           };
         }),
+      /** What the entry takes from its religion or family here, when it picks nothing itself. */
+      inherited: (() => {
+        const got = inherited.get(s.id);
+        if (!got) return null;
+        return {
+          from: ref(got.from),
+          blocks: got.blocks.flatMap((b) => {
+            const block = blocks.get(b);
+            return block ? [blockSummary(block, names)] : [];
+          }),
+        };
+      })(),
     };
     const g = groups.find((x) => x.group === s.group);
     if (g) g.slots.push(view);
@@ -100,12 +151,22 @@ export function compareView(w: WorldDb, a: string, b: string, t: number | null, 
         s.appliesTo.some((ty) => w.typeIsA(ea.type, ty)) || s.appliesTo.some((ty) => w.typeIsA(eb.type, ty)),
     );
   const names = new Map(w.blocks.blocks().map((x) => [x.id, x.name]));
-  const rows = compareSlots(
-    slots,
-    w.blocks.picks("WHERE entry_id = ?", [a]),
-    w.blocks.picks("WHERE entry_id = ?", [b]),
-    t,
-  );
+  /** Own picks, plus at a date what the entry inherits where it picks nothing itself. */
+  const picksOf = (id: string) => {
+    const own = w.blocks.picks("WHERE entry_id = ?", [id]);
+    if (t === null) return own;
+    const extra = [...inheritedAt(w, id, t)].flatMap(([slot, x]) =>
+      x.blocks.map((block, i) => ({
+        id: `inherited:${id}:${slot}:${i}`,
+        entry: id,
+        slot,
+        block,
+        valid: { start: null, end: null },
+      })),
+    );
+    return [...own, ...extra];
+  };
+  const rows = compareSlots(slots, picksOf(a), picksOf(b), t);
   const name = (ids: string[]) => ids.map((id) => ({ id, name: names.get(id) ?? id }));
   return {
     a: ref(a),

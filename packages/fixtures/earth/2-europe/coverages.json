@@ -209,14 +209,21 @@
   {
     "layer": "religion",
     "place": "france",
-    "holder": "catholicism",
+    "holder": "chalcedonian-christianity",
     "strength": "state",
-    "time": "987..1792-09-21"
+    "time": "987..julian:1054-07-16"
   },
   {
     "layer": "religion",
     "place": "france",
-    "holder": "protestantism",
+    "holder": "catholicism",
+    "strength": "state",
+    "time": "julian:1054-07-16..1792-09-21"
+  },
+  {
+    "layer": "religion",
+    "place": "france",
+    "holder": "calvinism",
     "strength": "minor",
     "share": 10,
     "time": "1560..1685-10-22",
@@ -248,15 +255,23 @@
     "layer": "religion",
     "place": "british-isles",
     "zone": "England",
-    "holder": "catholicism",
+    "holder": "chalcedonian-christianity",
     "strength": "state",
-    "time": "927..julian:1534-11-03"
+    "time": "927..julian:1054-07-16"
   },
   {
     "layer": "religion",
     "place": "british-isles",
     "zone": "England",
-    "holder": "protestantism",
+    "holder": "catholicism",
+    "strength": "state",
+    "time": "julian:1054-07-16..julian:1534-11-03"
+  },
+  {
+    "layer": "religion",
+    "place": "british-isles",
+    "zone": "England",
+    "holder": "anglicanism",
     "strength": "state",
     "time": "julian:1534-11-03..julian:1553-07-19",
     "note": "The Church of England."
@@ -273,7 +288,7 @@
     "layer": "religion",
     "place": "british-isles",
     "zone": "England",
-    "holder": "protestantism",
+    "holder": "anglicanism",
     "strength": "state",
     "time": "julian:1558-11-17..",
     "note": "The Church of England."

@@ -219,26 +219,33 @@
   "members": [
     {
       "polity": "kingdom-of-france",
-      "member": "catholicism",
-      "standing": "state faith"
+      "member": "chalcedonian-christianity",
+      "standing": "state faith",
+      "time": "987..julian:1054-07-16"
     },
     {
       "polity": "kingdom-of-france",
-      "member": "protestantism",
+      "member": "catholicism",
+      "standing": "state faith",
+      "time": "julian:1054-07-16.."
+    },
+    {
+      "polity": "kingdom-of-france",
+      "member": "calvinism",
       "standing": "restricted",
       "time": "1560..1598-04-12",
       "note": "The Huguenots, through the Wars of Religion."
     },
     {
       "polity": "kingdom-of-france",
-      "member": "protestantism",
+      "member": "calvinism",
       "standing": "tolerated",
       "time": "1598-04-13..1685-10-21",
       "note": "Edict of Nantes."
     },
     {
       "polity": "kingdom-of-france",
-      "member": "protestantism",
+      "member": "calvinism",
       "standing": "banned",
       "time": "1685-10-22..",
       "note": "Edict of Fontainebleau."
@@ -279,13 +286,19 @@
     },
     {
       "polity": "kingdom-of-england",
-      "member": "catholicism",
+      "member": "chalcedonian-christianity",
       "standing": "state faith",
-      "time": "927..julian:1534-11-03"
+      "time": "927..julian:1054-07-16"
     },
     {
       "polity": "kingdom-of-england",
-      "member": "protestantism",
+      "member": "catholicism",
+      "standing": "state faith",
+      "time": "julian:1054-07-16..julian:1534-11-03"
+    },
+    {
+      "polity": "kingdom-of-england",
+      "member": "anglicanism",
       "standing": "state faith",
       "time": "julian:1534-11-03..julian:1553-07-19",
       "note": "The Church of England, by the Act of Supremacy."
@@ -299,7 +312,7 @@
     },
     {
       "polity": "kingdom-of-england",
-      "member": "protestantism",
+      "member": "anglicanism",
       "standing": "state faith",
       "time": "julian:1558-11-17..",
       "note": "The Elizabethan Settlement."
@@ -312,8 +325,15 @@
     },
     {
       "polity": "holy-roman-empire",
+      "member": "chalcedonian-christianity",
+      "standing": "state faith",
+      "time": "962..julian:1054-07-16"
+    },
+    {
+      "polity": "holy-roman-empire",
       "member": "catholicism",
-      "standing": "state faith"
+      "standing": "state faith",
+      "time": "julian:1054-07-16.."
     },
     {
       "polity": "holy-roman-empire",

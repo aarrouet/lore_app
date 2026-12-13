@@ -81,6 +81,17 @@ Traditions, tenets, doctrines, laws, personality traits and government options a
 - On an entry's page, "+ Pick" opens cards that say what each block means, what it needs and what it conflicts with. "Fill from a preset" fills several slots at once, "Copy from…" starts a new faith or culture from another one, and "Compare with…" shows two entries side by side, slot by slot.
 - Warnings, never refusals: two picks at once in a one-choice slot, more than the usual number (five traditions, three tenets), two blocks that conflict (Brave and Craven), and a need that is not met, such as Seafarers on a culture that covers no island or sea.
 
+## Religions: families, religions and faiths
+
+Religions have three levels, as in Crusader Kings: a **religion family** (Abrahamic religions), a **religion** (Christianity) and a **faith** (Calvinism). Heresies and sects are faiths too. A faith sits inside its religion through "Part of" on its edit form, and that place can change with the date (the Waldensians join Protestantism in 1532).
+
+- A faith **inherits** every slot it leaves empty from its religion, and a religion from its family: Calvinists get the Christian virtues without picking them again. Inherited picks show with a dashed border and "from Christianity". Picking something in the slot replaces them, even for a while (Methodists ordain women from 1956 and inherit "Male dominated" before).
+- Faiths also have a **Governance** group: head of faith, clergy, organisation (bishops, synods, scholars, monastic communities, temple priesthoods...) and who makes the clergy.
+- Schisms and reforms are **transitions**: a heresy or sect is a breakaway, a reformation a succession, a schism with no continuing side a split, a merger or absorption as for countries, and a new kind, **syncretism**, for a faith that blends others that carry on (Manichaeism, Cao Dai).
+- Fields for the name of the faithful, the title of the head of faith, scriptures, deities and the afterlife, and a "holy site of" relation from a place to a faith.
+
+The Earth test world has 28 religions in 7 families and 83 faiths, at least four religions at every date from 1000 BC to today, every slot filled, and 92 dated transitions from the Israelite religion to Pentecostalism.
+
 ## Dates
 
 Every moment is stored as seconds since 1 January of year 0 of the world's standard calendar. Years are astronomical: year 0 exists and `-400` is 401 BC. Fixture and input text accepts:

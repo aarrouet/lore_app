@@ -47,6 +47,7 @@ import {
   DEFAULT_LAYERS,
   DEFAULT_TYPES,
   DEFAULT_FIELDS,
+  DEFAULT_RELATION_KINDS,
   DEFAULT_BLOCKS,
   DEFAULT_PRESETS,
   DEFAULT_SLOTS,
@@ -55,6 +56,21 @@ import {
   memberKind,
 } from "@lore/core";
 import { PeopleStore } from "./people-db.js";
+
+/** Blocks added to the starting library after it first shipped (besides the new slots' own). */
+const NEW_TENETS = [
+  "tenet-sacraments",
+  "tenet-sacred-law",
+  "tenet-meditation",
+  "tenet-sabbath",
+  "tenet-messianism",
+  "tenet-esotericism",
+  "tenet-sacred-fire",
+  "tenet-harmony",
+  "tenet-divination",
+  "tenet-equality",
+  "clergy-none",
+];
 import { TerritoryStore } from "./territory-db.js";
 import { PolityStore } from "./polity-db.js";
 import { BlockStore } from "./blocks-db.js";
@@ -485,6 +501,22 @@ export class WorldDb {
         });
         this.setMeta("blocks-seeded", "1");
       }
+      if (this.getMeta("faith-governance-blocks") === undefined) {
+        // Organisation and clergy slots, ten more tenets; head of faith and clergy move to Governance.
+        const slotIds = ["faith-organisation", "clergy-appointment"];
+        const tenets = new Set(NEW_TENETS);
+        this.blocks.addLibrary({
+          slots: DEFAULT_SLOTS.filter((x) => slotIds.includes(x.id)),
+          blocks: DEFAULT_BLOCKS.filter((b) => slotIds.includes(b.slot) || tenets.has(b.id)),
+          presets: [],
+        });
+        this.db
+          .prepare(
+            "UPDATE slots SET grp = 'Governance' WHERE id IN ('head-of-faith', 'clergy') AND grp = 'Doctrines'",
+          )
+          .run();
+        this.setMeta("faith-governance-blocks", "1");
+      }
       if (this.getMeta("government-field-added") === undefined) {
         const f = DEFAULT_FIELDS.find((x) => x.key === "government_type");
         if (f && this.types().some((t) => t.id === f.type))
@@ -494,6 +526,24 @@ export class WorldDb {
             )
             .run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, null, f.sort);
         this.setMeta("government-field-added", "1");
+      }
+      // Religion families and faiths come with upgradeTerritory (every missing default type);
+      // here the faith fields and the "holy site of" relation kind.
+      if (this.getMeta("faith-fields-added") === undefined) {
+        const insField = this.db.prepare(
+          "INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort) VALUES (?, ?, ?, ?, ?, ?, ?)",
+        );
+        if (this.types().some((t) => t.id === "religion"))
+          for (const f of DEFAULT_FIELDS.filter((x) => x.type === "religion"))
+            insField.run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, null, f.sort);
+        const k = DEFAULT_RELATION_KINDS.find((x) => x.id === "holy_site_of");
+        if (k)
+          this.db
+            .prepare(
+              "INSERT OR IGNORE INTO relation_kinds (id, forward, reverse, category, symmetric, persistence) VALUES (?, ?, ?, ?, ?, ?)",
+            )
+            .run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0, k.persistence);
+        this.setMeta("faith-fields-added", "1");
       }
     })();
   }
@@ -685,8 +735,12 @@ export class WorldDb {
       this.polity.insertAll(data.polity);
       this.setMeta("polity-fields-added", "1");
       this.blocks.insertAll(data.blocks);
-      if (data.blocks.slots.length) this.setMeta("blocks-seeded", "1");
+      if (data.blocks.slots.length) {
+        this.setMeta("blocks-seeded", "1");
+        this.setMeta("faith-governance-blocks", "1");
+      }
       this.setMeta("government-field-added", "1");
+      this.setMeta("faith-fields-added", "1");
       for (const e of data.entries) {
         this.writeMentions(e.id, e.body);
         this.refreshSearch(e.id);

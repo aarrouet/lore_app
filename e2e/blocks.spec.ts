@@ -58,7 +58,7 @@ test("blocks: write a block, pick it, and see an unmet requirement", async ({ pa
   await page.getByRole("button", { name: "Write your own block" }).click();
   await page.getByLabel("Block name").fill("Star readers");
   await page.getByLabel("Block slot").selectOption("tradition");
-  await page.getByLabel("Meaning").fill("They read omens in the stars.");
+  await page.getByLabel("Meaning", { exact: true }).fill("They read omens in the stars.");
   await page.getByRole("button", { name: "Add", exact: true }).click();
   await expect(page.getByRole("status")).toContainText("Star readers added to the library.");
 

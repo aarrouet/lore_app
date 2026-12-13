@@ -60,11 +60,13 @@ export function checkConsistency(world: WorldIndex): Issue[] {
   for (const p of world.data.placements) {
     const child = world.require(p.entry);
     const parent = world.require(p.parent);
-    if (!world.typeIsA(child.type, "place") || !world.typeIsA(parent.type, "place")) {
+    // Places nest in places; faiths in religions and religions in families.
+    const both = (family: string) => world.typeIsA(child.type, family) && world.typeIsA(parent.type, family);
+    if (!both("place") && !both("religion")) {
       add(
         "placement-not-place",
         p.entry,
-        `${child.title} is placed in ${parent.title}, but both must be places`,
+        `${child.title} is placed in ${parent.title}, but both must be places, or both religions`,
       );
     }
   }
