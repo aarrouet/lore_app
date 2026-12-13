@@ -81,6 +81,33 @@ describe("rulers and allegiances over time", () => {
     expect(world.incomingAt("kingdom-of-hungary", "controls", at(1700))).toEqual(["habsburg-monarchy"]);
   });
 
+  it("splits Hungary into parts between 1541 and 1699", () => {
+    const control = (t: number) =>
+      world
+        .coveragesAt("hungary", t, "control")
+        .map((x) => `${x.coverage.holder}:${x.coverage.strength}:${x.coverage.zone ?? "whole"}`);
+    expect(control(at(1500))).toEqual(["kingdom-of-hungary:direct:whole"]);
+    expect(control(at(1600))).toEqual([
+      "kingdom-of-hungary:direct:hungary#royal-hungary",
+      "ottoman-empire:direct:hungary#central-hungary",
+      "habsburg-monarchy:through a subject:hungary#royal-hungary",
+    ]);
+    expect(control(at(1700))).toEqual([
+      "kingdom-of-hungary:direct:whole",
+      "habsburg-monarchy:through a subject:whole",
+    ]);
+  });
+
+  it("gives France a Protestant minority until 1685", () => {
+    const religion = (t: number) =>
+      world.coveragesAt("paris", t, "religion").map((x) => [x.coverage.holder, x.coverage.share ?? null]);
+    expect(religion(at(1600))).toEqual([
+      ["catholicism", null],
+      ["protestantism", 10],
+    ]);
+    expect(religion(at(1700))).toEqual([["catholicism", null]]);
+  });
+
   it("shows the Habsburg family in the graph", () => {
     const g = world.graphNeighborhood("charles-v", at(1550), { kinds: ["parent_of", "member_of"] });
     const nodes = g.nodes.map((n) => n.entry.id);

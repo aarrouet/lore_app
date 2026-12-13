@@ -23,7 +23,11 @@ export type Filter =
   | { importance: { gte?: number; lte?: number } }
   | { related: { to: string; kind?: string; at?: TimeRef } }
   | { status: string[] }
-  | { text: string };
+  | { text: string }
+  /** Places covered by a holder on a layer (inherited coverages count). */
+  | { coveredBy: { holder: string; layer?: string; strength?: string[]; at?: TimeRef } }
+  /** Holders covering a place on a layer (inherited coverages count). */
+  | { covers: { place: string; layer?: string; at?: TimeRef } };
 
 export const FilterSchema: z.ZodType<Filter> = z.lazy(() =>
   z.union([
@@ -61,6 +65,25 @@ export const FilterSchema: z.ZodType<Filter> = z.lazy(() =>
       .strict(),
     z.object({ status: z.array(z.string()).min(1) }).strict(),
     z.object({ text: z.string().min(1) }).strict(),
+    z
+      .object({
+        coveredBy: z
+          .object({
+            holder: z.string().min(1),
+            layer: z.string().optional(),
+            strength: z.array(z.string()).optional(),
+            at: TimeRefSchema.optional(),
+          })
+          .strict(),
+      })
+      .strict(),
+    z
+      .object({
+        covers: z
+          .object({ place: z.string().min(1), layer: z.string().optional(), at: TimeRefSchema.optional() })
+          .strict(),
+      })
+      .strict(),
   ]),
 );
 

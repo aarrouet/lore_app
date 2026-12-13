@@ -11,8 +11,12 @@ import { z } from "zod";
 import {
   type CompiledCalendar,
   type DateTextContext,
+  CERTAINTIES,
+  type Coverage,
   DEFAULT_FIELDS,
+  DEFAULT_LAYERS,
   DEFAULT_RELATION_KINDS,
+  type Zone,
   DEFAULT_TYPES,
   TRANSITION_KINDS,
   type Transition,
@@ -87,6 +91,22 @@ const RelationFixtureSchema = z
   .strict();
 export type RelationFixture = z.infer<typeof RelationFixtureSchema>;
 
+const CoverageFixtureSchema = z
+  .object({
+    layer: z.string().min(1),
+    place: KeySchema,
+    holder: KeySchema,
+    strength: z.string().min(1),
+    /** A part of the place, by name ("Northern Netherlands"); the zone is created on first use. */
+    zone: z.string().min(1).optional(),
+    share: z.number().min(0).max(100).optional(),
+    certainty: z.enum(CERTAINTIES).optional(),
+    time: z.string().optional(),
+    note: z.string().optional(),
+  })
+  .strict();
+export type CoverageFixture = z.infer<typeof CoverageFixtureSchema>;
+
 const TransitionSideFixture = z.union([KeySchema, z.object({ key: KeySchema, note: z.string() }).strict()]);
 const TransitionFixtureSchema = z
   .object({
@@ -147,6 +167,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
   const entryFixtures: { fixture: EntryFixture; level: string; file: string }[] = [];
   const relationFixtures: { fixture: RelationFixture; file: string }[] = [];
   const transitionFixtures: { fixture: TransitionFixture; file: string }[] = [];
+  const coverageFixtures: { fixture: CoverageFixture; file: string }[] = [];
   for (const level of levels) {
     const dir = join(worldDir, level);
     for (const file of readdirSync(dir)
@@ -156,7 +177,11 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       if (!Array.isArray(raw)) throw new Error(`${level}/${file} must contain a list`);
       raw.forEach((item, i) => {
         const where = `${level}/${file} item ${i}`;
-        if (file === "transitions.json") {
+        if (file === "coverages.json") {
+          const parsed = CoverageFixtureSchema.safeParse(item);
+          if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
+          coverageFixtures.push({ fixture: parsed.data, file: where });
+        } else if (file === "transitions.json") {
           const parsed = TransitionFixtureSchema.safeParse(item);
           if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
           transitionFixtures.push({ fixture: parsed.data, file: where });
@@ -311,6 +336,35 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       ...(f.note ? { note: f.note } : {}),
     };
   });
+  const layerIds = new Set(DEFAULT_LAYERS.map((l) => l.id));
+  const zones = new Map<string, Zone>();
+  const slug = (text: string) =>
+    text
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "");
+  const coverages: Coverage[] = coverageFixtures.map(({ fixture: f, file }, i) => {
+    if (!layerIds.has(f.layer)) throw new Error(`${file}: unknown layer "${f.layer}"`);
+    missing(f.place, file);
+    missing(f.holder, file);
+    let zone: string | undefined;
+    if (f.zone) {
+      zone = `${f.place}#${slug(f.zone)}`;
+      if (!zones.has(zone)) zones.set(zone, { id: zone, place: f.place, name: f.zone });
+    }
+    return {
+      id: `${f.layer}:${f.place}:${f.holder}:${i}`,
+      layer: f.layer,
+      place: f.place,
+      ...(zone ? { zone } : {}),
+      holder: f.holder,
+      strength: f.strength,
+      ...(f.share !== undefined ? { share: f.share } : {}),
+      certainty: f.certainty ?? "certain",
+      ...(f.note ? { note: f.note } : {}),
+      ...range(f.time, file),
+    };
+  });
   for (const p of placements) missing(p.parent, `Placement of ${p.entry}`);
   for (const e of events) {
     if (e.location) missing(e.location, `Location of ${e.entry}`);
@@ -359,6 +413,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     placements,
     events,
     transitions,
+    territory: { layers: DEFAULT_LAYERS, zones: [...zones.values()], coverages },
   });
   return { data, calendars, dateContext, levelOf };
 }

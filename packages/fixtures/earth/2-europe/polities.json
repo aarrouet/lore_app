@@ -1,0 +1,317 @@
+[
+  {
+    "key": "kingdom-of-portugal",
+    "type": "state",
+    "title": "Kingdom of Portugal",
+    "importance": 3,
+    "time": "c.1139..",
+    "fields": {
+      "capital": {
+        "entry": "lisbon"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Atlantic kingdom, in personal union with Spain from 1580 to 1640."
+  },
+  {
+    "key": "republic-of-venice",
+    "type": "state",
+    "title": "Republic of Venice",
+    "importance": 3,
+    "time": "c.697..1797",
+    "fields": {
+      "capital": {
+        "entry": "venice"
+      },
+      "government": "Republic"
+    },
+    "summary": "Maritime republic of the doges."
+  },
+  {
+    "key": "papal-states",
+    "type": "state",
+    "title": "Papal States",
+    "importance": 3,
+    "time": "c.756..1870",
+    "fields": {
+      "capital": {
+        "entry": "rome"
+      },
+      "government": "Theocracy"
+    },
+    "summary": "Central Italian lands ruled by the pope."
+  },
+  {
+    "key": "dutch-republic",
+    "type": "state",
+    "title": "Dutch Republic",
+    "aliases": [
+      {
+        "name": "United Provinces"
+      }
+    ],
+    "importance": 4,
+    "time": "1581-07-26..1795",
+    "fields": {
+      "capital": {
+        "entry": "the-hague"
+      },
+      "government": "Republic"
+    },
+    "summary": "Republic of the seven northern provinces that broke away from Spain."
+  },
+  {
+    "key": "kingdom-of-sweden",
+    "type": "state",
+    "title": "Sweden",
+    "importance": 4,
+    "time": "1523..",
+    "fields": {
+      "capital": {
+        "entry": "stockholm"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Baltic kingdom of the Vasa, a great power in the 17th century."
+  },
+  {
+    "key": "denmark-norway",
+    "type": "state",
+    "title": "Denmark-Norway",
+    "importance": 3,
+    "time": "1524..1814",
+    "fields": {
+      "capital": {
+        "entry": "copenhagen"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Union of the Danish and Norwegian crowns."
+  },
+  {
+    "key": "kingdom-of-poland",
+    "type": "state",
+    "title": "Kingdom of Poland",
+    "time": "1025..julian:1569-06-30",
+    "importance": 3,
+    "fields": {
+      "capital": {
+        "entry": "krakow"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Crown of the Kingdom of Poland before the Union of Lublin."
+  },
+  {
+    "key": "grand-duchy-of-lithuania",
+    "type": "state",
+    "title": "Grand Duchy of Lithuania",
+    "time": "c.1236..julian:1569-06-30",
+    "importance": 3,
+    "fields": {
+      "government": "Monarchy"
+    },
+    "summary": "Vast eastern state ruled by the Jagiellons, joined to Poland in 1569."
+  },
+  {
+    "key": "duchy-of-brittany",
+    "type": "state",
+    "title": "Duchy of Brittany",
+    "time": "939..julian:1532-08-12",
+    "importance": 2,
+    "fields": {
+      "government": "Monarchy"
+    },
+    "summary": "Independent duchy in the west of France until its union with the French crown."
+  },
+  {
+    "key": "polish-lithuanian-commonwealth",
+    "type": "state",
+    "title": "Polish-Lithuanian Commonwealth",
+    "importance": 4,
+    "time": "julian:1569-07-01..1795",
+    "fields": {
+      "capital": [
+        {
+          "value": {
+            "entry": "krakow"
+          },
+          "time": "julian:1569-07-01..1595"
+        },
+        {
+          "value": {
+            "entry": "warsaw"
+          },
+          "time": "1596..1795"
+        }
+      ],
+      "government": "Monarchy"
+    },
+    "summary": "Elective monarchy joining Poland and Lithuania."
+  },
+  {
+    "key": "kingdom-of-hungary",
+    "type": "state",
+    "title": "Kingdom of Hungary",
+    "importance": 3,
+    "time": "1000..1918",
+    "fields": {
+      "government": "Monarchy"
+    },
+    "summary": "Kingdom of the Carpathian basin, split after Mohács."
+  },
+  {
+    "key": "habsburg-monarchy",
+    "type": "state",
+    "title": "Habsburg Monarchy",
+    "importance": 4,
+    "time": "1526..1804",
+    "fields": {
+      "capital": [
+        {
+          "value": {
+            "entry": "vienna"
+          },
+          "time": "1526..1582"
+        },
+        {
+          "value": {
+            "entry": "prague"
+          },
+          "time": "1583..1611"
+        },
+        {
+          "value": {
+            "entry": "vienna"
+          },
+          "time": "1612..1804"
+        }
+      ],
+      "government": "Monarchy"
+    },
+    "summary": "Lands of the Austrian Habsburgs: Austria, Bohemia and Hungary."
+  },
+  {
+    "key": "kingdom-of-scotland",
+    "type": "state",
+    "title": "Kingdom of Scotland",
+    "importance": 3,
+    "time": "843..1707-04-30",
+    "fields": {
+      "capital": {
+        "entry": "edinburgh"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Northern British kingdom, joined to England in 1707."
+  },
+  {
+    "key": "kingdom-of-naples",
+    "type": "state",
+    "title": "Kingdom of Naples",
+    "importance": 3,
+    "time": "1282..1816",
+    "fields": {
+      "capital": {
+        "entry": "naples"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Southern Italian kingdom, Spanish from 1504."
+  },
+  {
+    "key": "duchy-of-milan",
+    "type": "state",
+    "title": "Duchy of Milan",
+    "importance": 2,
+    "time": "1395..1797",
+    "fields": {
+      "capital": {
+        "entry": "milan"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Lombard duchy, Spanish from 1535."
+  },
+  {
+    "key": "grand-duchy-of-tuscany",
+    "type": "state",
+    "title": "Grand Duchy of Tuscany",
+    "importance": 3,
+    "time": "1569..1859",
+    "fields": {
+      "capital": {
+        "entry": "florence"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Medici state centred on Florence."
+  },
+  {
+    "key": "kingdom-of-bohemia",
+    "type": "state",
+    "title": "Kingdom of Bohemia",
+    "importance": 3,
+    "time": "1198..1918",
+    "fields": {
+      "capital": {
+        "entry": "prague"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Crown of Bohemia, held by the Habsburgs from 1526."
+  },
+  {
+    "key": "brandenburg-prussia",
+    "type": "state",
+    "title": "Brandenburg-Prussia",
+    "importance": 3,
+    "time": "1618..1701-01-17",
+    "fields": {
+      "capital": {
+        "entry": "berlin"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Hohenzollern lands before the Kingdom of Prussia."
+  },
+  {
+    "key": "kingdom-of-prussia",
+    "type": "state",
+    "title": "Kingdom of Prussia",
+    "importance": 4,
+    "time": "1701-01-18..1918",
+    "fields": {
+      "capital": {
+        "entry": "berlin"
+      },
+      "government": "Monarchy"
+    },
+    "summary": "Kingdom proclaimed in Königsberg in 1701."
+  },
+  {
+    "key": "swiss-confederacy",
+    "type": "state",
+    "title": "Swiss Confederacy",
+    "importance": 2,
+    "time": "1291..1798",
+    "fields": {
+      "government": "Confederation"
+    },
+    "summary": "League of Alpine cantons."
+  },
+  {
+    "key": "commonwealth-of-england",
+    "type": "state",
+    "title": "Commonwealth of England",
+    "importance": 3,
+    "time": "julian:1649-05-19..julian:1660-05-28",
+    "fields": {
+      "capital": {
+        "entry": "london"
+      },
+      "government": "Republic"
+    },
+    "summary": "English republic between the execution of Charles I and the Restoration."
+  }
+]

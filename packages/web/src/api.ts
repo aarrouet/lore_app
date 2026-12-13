@@ -8,6 +8,8 @@ import type {
   PartnerForm,
   StartKind,
   Calendar,
+  Certainty,
+  Layer,
   EntryType,
   FieldDef,
   FieldValue,
@@ -59,6 +61,8 @@ export interface WorldDetail extends WorldInfo {
   tags: { tag: string; count: number }[];
   /** Sentiment labels this world added to the default ones. */
   sentimentLabels: string[];
+  /** Territory layers: political control, culture, religion... */
+  layers: Layer[];
 }
 export interface EntrySummary {
   id: string;
@@ -174,6 +178,50 @@ export interface EntryView {
   links: Record<string, { name: string; exists: boolean }>;
   /** Family, partners, bonds and roles; people only. */
   person: PersonView | null;
+  /** What covers this place on each layer, its zones, and the places this entry covers. */
+  territory: TerritoryView;
+}
+
+/* ------------------------------ territory ----------------------------- */
+
+export interface CoverageView {
+  id: string;
+  layer: string;
+  layerName: string;
+  place: Ref;
+  zone: { id: string; name: string } | null;
+  holder: Ref;
+  holderExists: boolean;
+  strength: string;
+  share: number | null;
+  certainty: Certainty;
+  note: string | null;
+  /** The typed dates, formatted; null means "while both exist". */
+  time: string | null;
+  /** The typed dates as text, for the edit form. */
+  timeText: string;
+  current: boolean;
+  inheritedFrom: Ref | null;
+}
+export interface TerritoryView {
+  isPlace: boolean;
+  here: CoverageView[];
+  allHere: CoverageView[];
+  zones: { id: string; name: string; note: string | null }[];
+  held: CoverageView[];
+  issues: { code: string; message: string; coverages: string[] }[];
+}
+export interface CoverageInput {
+  layer: string;
+  place: string;
+  zone?: string | null;
+  newZone?: string;
+  holder: string;
+  strength: string;
+  share?: number | null;
+  certainty?: Certainty;
+  note?: string;
+  time?: string;
 }
 
 /* ------------------------------- people ------------------------------- */
@@ -511,6 +559,18 @@ export const api = {
     request<Copyable[]>("POST", `${w(world)}/people/${encodeURIComponent(id)}/relatives/preview`, { birth }),
   createRelative: (world: string, id: string, input: RelativeInput) =>
     request<{ id: string }>("POST", `${w(world)}/people/${encodeURIComponent(id)}/relatives`, input),
+  addCoverage: (world: string, input: CoverageInput) =>
+    request<{ id: string }>("POST", `${w(world)}/coverages`, input),
+  updateCoverage: (world: string, id: string, input: CoverageInput) =>
+    request<{ id: string }>("PUT", `${w(world)}/coverages/${encodeURIComponent(id)}`, input),
+  deleteCoverage: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/coverages/${encodeURIComponent(id)}`),
+  renameZone: (world: string, id: string, place: string, name: string) =>
+    request<{ id: string }>("PUT", `${w(world)}/zones/${encodeURIComponent(id)}`, { place, name }),
+  deleteZone: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/zones/${encodeURIComponent(id)}`),
+  promoteZone: (world: string, id: string, input: { type: string; title?: string; time?: string }) =>
+    request<{ id: string }>("POST", `${w(world)}/zones/${encodeURIComponent(id)}/promote`, input),
   setSentiments: (world: string, labels: string[]) =>
     request<{ custom: string[] }>("PUT", `${w(world)}/sentiments`, { labels }),
 };

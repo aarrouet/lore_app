@@ -64,6 +64,8 @@ export function worldRoutes(registry: WorldRegistry): FastifyPluginAsync {
         tags: w.tags(),
         /** Sentiment labels this world added to the default ones. */
         sentimentLabels: w.people.customSentiments(),
+        /** Territory layers: political control, culture, religion... */
+        layers: w.territory.layers(),
       };
     });
 

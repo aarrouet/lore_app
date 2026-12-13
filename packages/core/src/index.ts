@@ -12,3 +12,4 @@ export * from "./bounds.js";
 export * from "./people.js";
 export * from "./kinship.js";
 export * from "./bonds.js";
+export * from "./territory.js";

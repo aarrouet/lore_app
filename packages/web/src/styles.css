@@ -451,3 +451,41 @@ ul.inline {
   list-style: none;
   padding: 0;
 }
+
+/* Territory: what covers a place, layer by layer, and what an entry covers. */
+.layers {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.2em 1em;
+  margin: 0.5em 0;
+}
+.layers dt {
+  font-weight: 600;
+}
+.layers dd {
+  margin: 0;
+}
+.layers ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.layers li.past {
+  opacity: 0.6;
+}
+.layers .inherited {
+  font-style: italic;
+}
+.zones h3 {
+  font-size: 1em;
+  margin: 0.8em 0 0.2em;
+}
+.coverage-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1em;
+  align-items: center;
+}
+.coverage-form .row {
+  flex-basis: 100%;
+}

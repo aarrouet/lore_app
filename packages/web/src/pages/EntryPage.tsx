@@ -7,6 +7,7 @@ import { Body } from "../body.js";
 import { EntryPicker } from "../components/EntryPicker.js";
 import { TransitionSentence, TransitionsSection } from "../components/Transitions.js";
 import { PersonSections } from "../components/people/PersonSections.js";
+import { TerritorySections } from "../components/Territory.js";
 import { PERSON_RELATION_KINDS } from "@lore/core";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 
@@ -82,6 +83,7 @@ export function EntryPage() {
               setDepth={setDepth}
             />
           )}
+          <TerritorySections view={view} link={link} />
           <Sections view={view} link={link} />
         </div>
         <Infobox view={view} link={link} />
@@ -292,7 +294,11 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
           </button>
         )}
       </section>
-      <TransitionsSection view={view} link={link} canAdd={family === "place" || family === "group"} />
+      <TransitionsSection
+        view={view}
+        link={link}
+        canAdd={family === "place" || family === "polity" || family === "group"}
+      />
       {view.participation.length > 0 && (
         <section aria-label={isEvent ? "Participants" : "Took part in"}>
           <h2>{isEvent ? "Participants" : "Took part in"}</h2>

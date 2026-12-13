@@ -12,6 +12,7 @@ import { EntryTypeSchema, FieldDefSchema, FieldValueSchema, RelationKindSchema }
 import { type Filter, resolveTimeRef } from "./filter.js";
 import { EndKindSchema, StartKindSchema } from "./bounds.js";
 import { PeopleDataSchema } from "./people.js";
+import { type Coverage, type Layer, TerritoryDataSchema, byStrength, coverageRange } from "./territory.js";
 import { type TimeRange, TimeRangeSchema, isValidAt, overlaps } from "./time.js";
 import { type Persistence, type RelationHolding, relationRange } from "./relations.js";
 import {
@@ -103,6 +104,8 @@ export const WorldDataSchema = z.object({
   transitions: z.array(TransitionSchema).default([]),
   /** Family, partners, bonds and roles between people. */
   people: PeopleDataSchema.default(PeopleDataSchema.parse({})),
+  /** Layers, zones and coverages: what covers each place. */
+  territory: TerritoryDataSchema.default(TerritoryDataSchema.parse({})),
 });
 export type WorldData = z.infer<typeof WorldDataSchema>;
 
@@ -152,6 +155,13 @@ export interface GraphResult {
   edges: GraphEdge[];
 }
 
+/** A coverage that holds at a date, and the place it really sits on (an ancestor, when inherited). */
+export interface CoverageAt {
+  coverage: Coverage;
+  /** Set when the coverage sits on a place above this one and is shown here by inheritance. */
+  inheritedFrom?: string;
+}
+
 export class WorldIndex {
   readonly data: WorldData;
   private readonly entries = new Map<string, Entry>();
@@ -163,6 +173,9 @@ export class WorldIndex {
   private readonly subEvents = new Map<string, string[]>();
   private readonly persistence = new Map<string, Persistence>();
   private readonly transitionsByEntry = new Map<string, Transition[]>();
+  private readonly layers = new Map<string, Layer>();
+  private readonly coveragesByPlace = new Map<string, Coverage[]>();
+  private readonly coveragesByHolder = new Map<string, Coverage[]>();
 
   constructor(data: WorldData) {
     this.data = data;
@@ -182,6 +195,11 @@ export class WorldIndex {
     }
     for (const tr of data.transitions)
       for (const s of [...tr.before, ...tr.after]) push(this.transitionsByEntry, s.entry, tr);
+    for (const l of data.territory.layers) this.layers.set(l.id, l);
+    for (const c of data.territory.coverages) {
+      push(this.coveragesByPlace, c.place, c);
+      push(this.coveragesByHolder, c.holder, c);
+    }
     for (const d of data.events) {
       this.eventDetails.set(d.entry, d);
       if (d.parent) push(this.subEvents, d.parent, d.entry);
@@ -341,6 +359,66 @@ export class WorldIndex {
     return lineageOf(id, (x) => this.transitionsOf(x).map((r) => r.transition), maxSteps);
   }
 
+  /* ---------------------------- territory -------------------------- */
+
+  layer(id: string): Layer | undefined {
+    return this.layers.get(id);
+  }
+
+  /** Layers in display order. */
+  layerList(): Layer[] {
+    return [...this.layers.values()].sort((a, b) => a.sort - b.sort || a.name.localeCompare(b.name));
+  }
+
+  /** When a coverage holds: like a lasting relation, it ends with its place or its holder. */
+  coverageRange(c: Coverage): TimeRange {
+    return coverageRange(c, this.get(c.place)?.time, this.get(c.holder)?.time).range;
+  }
+
+  /** Every coverage sitting on this place, whatever the date. */
+  coveragesOn(place: string): Coverage[] {
+    return this.coveragesByPlace.get(place) ?? [];
+  }
+
+  /** Every coverage this entry holds, whatever the date. */
+  coveragesHeldBy(holder: string): Coverage[] {
+    return this.coveragesByHolder.get(holder) ?? [];
+  }
+
+  /**
+   * What covers a place at t, layer by layer, strongest first. On a layer where the place has
+   * nothing of its own, a layer that inherits shows what covers the nearest place above it.
+   */
+  coveragesAt(place: string, t: number, layerId?: string): CoverageAt[] {
+    const out: CoverageAt[] = [];
+    const layers = layerId === undefined ? this.layerList() : [this.layers.get(layerId)].filter((l) => !!l);
+    const chain = [place, ...this.ancestorsAt(place, t)];
+    for (const l of layers as Layer[]) {
+      for (const [i, p] of chain.entries()) {
+        const here = this.coveragesOn(p).filter(
+          (c) => c.layer === l.id && isValidAt(this.coverageRange(c), t),
+        );
+        if (here.length) {
+          out.push(
+            ...here
+              .sort(byStrength(l))
+              .map((coverage) => (i === 0 ? { coverage } : { coverage, inheritedFrom: p })),
+          );
+          break;
+        }
+        if (!l.inherits) break;
+      }
+    }
+    return out;
+  }
+
+  /** The coverages an entry holds at t (its territory, for a polity on the control layer). */
+  heldAt(holder: string, t: number, layerId?: string): Coverage[] {
+    return this.coveragesHeldBy(holder).filter(
+      (c) => (layerId === undefined || c.layer === layerId) && isValidAt(this.coverageRange(c), t),
+    );
+  }
+
   /* ----------------------------- filters --------------------------- */
 
   matches(entry: Entry, filter: Filter, t: number): boolean {
@@ -357,7 +435,22 @@ export class WorldIndex {
     if ("inside" in filter) {
       const at = resolveTimeRef(filter.at, t);
       const located = this.locationOf(entry.id);
-      return located !== undefined && this.isInsideAt(located, filter.inside, at);
+      if (located !== undefined) return this.isInsideAt(located, filter.inside, at);
+      // A polity, a culture or a faith is where it covers places.
+      return this.heldAt(entry.id, at).some((c) => this.isInsideAt(c.place, filter.inside, at));
+    }
+    if ("coveredBy" in filter) {
+      const { holder, layer, strength } = filter.coveredBy;
+      const at = resolveTimeRef(filter.coveredBy.at, t);
+      return this.coveragesAt(entry.id, at, layer).some(
+        (x) => x.coverage.holder === holder && (!strength || strength.includes(x.coverage.strength)),
+      );
+    }
+    if ("covers" in filter) {
+      const at = resolveTimeRef(filter.covers.at, t);
+      return this.coveragesAt(filter.covers.place, at, filter.covers.layer).some(
+        (x) => x.coverage.holder === entry.id,
+      );
     }
     if ("existsAt" in filter) return isValidAt(entry.time, resolveTimeRef(filter.existsAt, t));
     if ("existsBetween" in filter) {

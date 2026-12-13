@@ -44,8 +44,11 @@ import {
   boundsProblem,
   convertPersonRelations,
   defaultEndKind,
+  DEFAULT_LAYERS,
+  DEFAULT_TYPES,
 } from "@lore/core";
 import { PeopleStore } from "./people-db.js";
+import { TerritoryStore } from "./territory-db.js";
 import { InputError, NotFoundError } from "../errors.js";
 import {
   type EntryCreate,
@@ -122,6 +125,15 @@ function spanColumns(valid?: TimeRange, spans?: RangeSpans) {
   };
 }
 
+function rowColumns(row: SpannedRow) {
+  return {
+    valid_start: row.valid_start,
+    valid_end: row.valid_end,
+    start_span: row.start_span,
+    end_span: row.end_span,
+  };
+}
+
 function rowRange(row: SpannedRow): { valid?: TimeRange; spans?: RangeSpans } {
   if (row.valid_start === null && row.valid_end === null && !row.start_span && !row.end_span) return {};
   return {
@@ -140,6 +152,8 @@ export class WorldDb {
   private typeCache: EntryType[] | null = null;
   /** Family, partners, bonds and roles between people. */
   readonly people: PeopleStore;
+  /** Layers, zones and coverages: what covers each place. */
+  readonly territory: TerritoryStore;
 
   private constructor(db: Database.Database) {
     this.db = db;
@@ -150,6 +164,29 @@ export class WorldDb {
       isPerson: (id) => this.isPerson(id),
       title: (id) => this.titles([id]).get(id) ?? id,
     });
+    this.territory = new TerritoryStore(db, {
+      parseTime: (text, what) => this.parseTime(text, what),
+      requireEntry: (id, what) => this.requireEntry(id, what),
+      info: (id) => {
+        const row = this.db
+          .prepare("SELECT type, title, time_start, time_end FROM entries WHERE id = ?")
+          .get(id) as
+          { type: string; title: string; time_start: number | null; time_end: number | null } | undefined;
+        return (
+          row && { type: row.type, title: row.title, time: { start: row.time_start, end: row.time_end } }
+        );
+      },
+      typeIsA: (type, ancestor) => this.typeIsA(type, ancestor),
+      createPlace: ({ type, title, parent, time }) => {
+        const inherited = time ?? this.entryState(parent).time;
+        return this.createEntry({
+          type,
+          title,
+          parents: [{ parent }],
+          ...(inherited.trim() ? { time: inherited } : { startKind: "beginning" }),
+        });
+      },
+    });
   }
 
   static open(file: string): WorldDb {
@@ -159,7 +196,130 @@ export class WorldDb {
     migrate(db, WORLD_MIGRATIONS);
     const w = new WorldDb(db);
     w.convertPersonRelations();
+    w.upgradeTerritory();
     return w;
+  }
+
+  /**
+   * Older worlds kept countries in the place tree ("State" was a kind of place) and said who
+   * held a place with "controls" relations. Places are geography only now: countries become
+   * polities, leave the place tree, and what they held becomes coverages on the control layer.
+   * Also gives a world the new entry types and, once, the default layers. Does nothing when
+   * there is nothing left to convert.
+   */
+  private upgradeTerritory(): void {
+    // A brand-new file waits for importData, which brings its own types and layers.
+    if (!this.types().length) return;
+    this.db.transaction(() => {
+      // New types (polities, natural places, cultures...), with parents before children.
+      const have = new Set(this.types().map((t) => t.id));
+      const insType = this.db.prepare(
+        "INSERT INTO entry_types (id, name, family, parent) VALUES (?, ?, ?, ?)",
+      );
+      for (let added = true; added;) {
+        added = false;
+        for (const t of DEFAULT_TYPES) {
+          if (have.has(t.id) || (t.parent && !have.has(t.parent))) continue;
+          insType.run(t.id, t.name, t.family, t.parent ?? null);
+          have.add(t.id);
+          added = true;
+        }
+      }
+      const state = this.db.prepare("SELECT family FROM entry_types WHERE id = 'state'").get() as
+        { family: string } | undefined;
+      if (state && state.family !== "polity")
+        this.db
+          .prepare(
+            "UPDATE entry_types SET family = 'polity', parent = 'polity', name = CASE name WHEN 'State' THEN 'Country' ELSE name END WHERE id = 'state'",
+          )
+          .run();
+      this.db
+        .prepare(
+          `UPDATE entry_types SET family = 'polity' WHERE family <> 'polity' AND id IN (
+             WITH RECURSIVE d(id) AS (SELECT 'polity' UNION SELECT t.id FROM entry_types t JOIN d ON t.parent = d.id)
+             SELECT id FROM d)`,
+        )
+        .run();
+      // A country's fields (capital, government, state religion) now belong to every polity.
+      this.db
+        .prepare(
+          `UPDATE field_defs SET type = 'polity' WHERE type = 'state' AND key IN ('capital', 'government', 'religion')
+           AND NOT EXISTS (SELECT 1 FROM field_defs f WHERE f.type = 'polity' AND f.key = field_defs.key)`,
+        )
+        .run();
+      this.typeCache = null;
+
+      if (this.getMeta("layers-seeded") === undefined) {
+        this.territory.addLayers(DEFAULT_LAYERS);
+        this.setMeta("layers-seeded", "1");
+      }
+
+      const polityTypes = this.typeAndDescendants("polity");
+      const placeTypes = this.typeAndDescendants("place");
+      const inList = (xs: string[]) => xs.map((x) => `'${x.replace(/'/g, "''")}'`).join(", ") || "''";
+      const isPolity = `(SELECT type FROM entries WHERE id = %s) IN (${inList(polityTypes)})`;
+      const isPlace = `(SELECT type FROM entries WHERE id = %s) IN (${inList(placeTypes)})`;
+      const hasControl = this.territory.layers().some((l) => l.id === "control");
+      type Row = SpannedRow & { id: number; entry_id: string; parent_id: string };
+      const polityPlacements = this.db
+        .prepare(`SELECT * FROM placements p WHERE ${isPolity.replace("%s", "p.entry_id")} ORDER BY id`)
+        .all() as Row[];
+      const insideA = this.db
+        .prepare(`SELECT * FROM placements p WHERE ${isPolity.replace("%s", "p.parent_id")} ORDER BY id`)
+        .all() as Row[];
+      for (const c of insideA) {
+        const childIsPolity = polityPlacements.some((p) => p.id === c.id);
+        if (childIsPolity) {
+          // A polity inside a polity: keep it as "controls" between the two.
+          this.db
+            .prepare(
+              `INSERT INTO relations (id, kind, from_id, to_id, valid_start, valid_end, start_span, end_span)
+               SELECT @id, 'controls', @from, @to, @valid_start, @valid_end, @start_span, @end_span
+               WHERE EXISTS (SELECT 1 FROM relation_kinds WHERE id = 'controls')`,
+            )
+            .run({ id: ulid().toLowerCase(), from: c.parent_id, to: c.entry_id, ...rowColumns(c) });
+          continue;
+        }
+        // A place inside a polity: move it to where the polity sat, and say the polity held it.
+        const at = c.valid_start ?? Number.MIN_SAFE_INTEGER;
+        const own = polityPlacements.filter((p) => p.entry_id === c.parent_id);
+        const geo =
+          own.find((p) => isValidAt({ start: p.valid_start, end: p.valid_end }, at)) ?? own[0] ?? undefined;
+        if (geo) this.db.prepare("UPDATE placements SET parent_id = ? WHERE id = ?").run(geo.parent_id, c.id);
+        else this.db.prepare("DELETE FROM placements WHERE id = ?").run(c.id);
+        if (hasControl && this.typeIsA(this.entryRow(c.entry_id).type, "place"))
+          this.territory.addCoverage({
+            layer: "control",
+            place: c.entry_id,
+            holder: c.parent_id,
+            strength: "direct",
+            certainty: "certain",
+            ...rowRange(c),
+          });
+      }
+      for (const p of polityPlacements) this.db.prepare("DELETE FROM placements WHERE id = ?").run(p.id);
+
+      if (!hasControl) return;
+      const controls = this.db
+        .prepare(
+          `SELECT * FROM relations r WHERE r.kind = 'controls' AND ${isPolity.replace("%s", "r.from_id")}
+           AND ${isPlace.replace("%s", "r.to_id")} ORDER BY rowid`,
+        )
+        .all() as (SpannedRow & { id: string; from_id: string; to_id: string; note: string | null })[];
+      for (const r of controls) {
+        this.territory.addCoverage({
+          layer: "control",
+          place: r.to_id,
+          holder: r.from_id,
+          strength: "direct",
+          certainty: "certain",
+          ...(r.note ? { note: r.note } : {}),
+          ...rowRange(r),
+        });
+        this.db.prepare("DELETE FROM relations WHERE id = ?").run(r.id);
+      }
+    })();
+    this.typeCache = null;
   }
 
   /** Is this entry a person (any type of the person family: character, deity...)? */
@@ -344,6 +504,8 @@ export class WorldDb {
       for (const d of data.events) insEvent.run(d.entry, d.location ?? null, d.parent ?? null);
       for (const t of data.transitions) this.insertTransition(t);
       this.people.insertAll(converted.people);
+      this.territory.insertAll(data.territory);
+      if (data.territory.layers.length) this.setMeta("layers-seeded", "1");
       for (const e of data.entries) {
         this.writeMentions(e.id, e.body);
         this.refreshSearch(e.id);
@@ -352,6 +514,8 @@ export class WorldDb {
     tx();
     this.calendarCache = null;
     this.typeCache = null;
+    // Exports from before polities and coverages are brought up to date.
+    this.upgradeTerritory();
     // Every imported entry starts with one version, so later edits can be undone back to it.
     const insRev = this.db.prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)");
     this.db.transaction(() => {
@@ -415,6 +579,7 @@ export class WorldDb {
       })),
       transitions: this.transitions(),
       people: this.people.data(),
+      territory: this.territory.data(),
     });
   }
 
