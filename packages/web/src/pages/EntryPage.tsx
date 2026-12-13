@@ -318,8 +318,8 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
         </section>
       )}
       {view.children.length > 0 && (
-        <section>
-          <h2>Places inside</h2>
+        <section aria-label={view.isFaith ? "Branches and faiths" : "Places inside"}>
+          <h2>{view.isFaith ? "Branches and faiths" : "Places inside"}</h2>
           <ul className="inline">
             {view.children.map((c) => (
               <li key={c.id}>{link(c)}</li>

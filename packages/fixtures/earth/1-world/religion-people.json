@@ -1,0 +1,422 @@
+[
+  {
+    "key": "jesus",
+    "type": "character",
+    "title": "Jesus of Nazareth",
+    "importance": 5,
+    "time": "c.4 BC..c.30",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Jewish preacher crucified in Jerusalem, held by Christians to be the Son of God."
+  },
+  {
+    "key": "paul-the-apostle",
+    "type": "character",
+    "title": "Paul the Apostle",
+    "importance": 4,
+    "time": "c.5..c.64",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Missionary to the Gentiles and author of letters in the New Testament."
+  },
+  {
+    "key": "marcion",
+    "type": "character",
+    "title": "Marcion of Sinope",
+    "importance": 3,
+    "time": "c.85..c.160",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Shipowner and teacher who made the first Christian canon."
+  },
+  {
+    "key": "arius",
+    "type": "character",
+    "title": "Arius",
+    "importance": 3,
+    "time": "c.256..336",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Priest of Alexandria who taught that the Son was created."
+  },
+  {
+    "key": "mani",
+    "type": "character",
+    "title": "Mani",
+    "importance": 4,
+    "time": "216..274",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Prophet of Manichaeism, put to death by the Persian king Bahram I."
+  },
+  {
+    "key": "gautama-buddha",
+    "type": "character",
+    "title": "Siddhartha Gautama",
+    "importance": 5,
+    "time": "c.563 BC..c.483 BC",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "The Buddha, the awakened one."
+  },
+  {
+    "key": "mahavira",
+    "type": "character",
+    "title": "Mahavira",
+    "importance": 4,
+    "time": "c.599 BC..c.527 BC",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "The twenty-fourth Tirthankara of Jainism."
+  },
+  {
+    "key": "confucius",
+    "type": "character",
+    "title": "Confucius",
+    "importance": 5,
+    "time": "551 BC..479 BC",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Teacher and official of Lu whose sayings became the core of Chinese learning."
+  },
+  {
+    "key": "zhang-daoling",
+    "type": "character",
+    "title": "Zhang Daoling",
+    "importance": 3,
+    "time": "34..156",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "First Celestial Master of Taoism."
+  },
+  {
+    "key": "akhenaten",
+    "type": "character",
+    "title": "Akhenaten",
+    "importance": 4,
+    "time": "c.1380 BC..1336 BC",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Pharaoh who worshipped the Aten alone."
+  },
+  {
+    "key": "anan-ben-david",
+    "type": "character",
+    "title": "Anan ben David",
+    "importance": 3,
+    "time": "c.715..c.795",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Founder of the Karaite movement."
+  },
+  {
+    "key": "baal-shem-tov",
+    "type": "character",
+    "title": "Baal Shem Tov",
+    "importance": 3,
+    "time": "1698..1760",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Israel ben Eliezer, founder of Hasidism."
+  },
+  {
+    "key": "zayd-ibn-ali",
+    "type": "character",
+    "title": "Zayd ibn Ali",
+    "importance": 3,
+    "time": "695..740",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Great-grandson of Ali whose revolt gave the Zaydis their name."
+  },
+  {
+    "key": "jafar-al-sadiq",
+    "type": "character",
+    "title": "Jafar al-Sadiq",
+    "importance": 3,
+    "time": "702..765",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Sixth Shia Imam, scholar of law; his death split the Shia."
+  },
+  {
+    "key": "al-hakim",
+    "type": "character",
+    "title": "al-Hakim bi-Amr Allah",
+    "importance": 3,
+    "time": "985..1021",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Fatimid caliph and Ismaili Imam, held divine by the Druze."
+  },
+  {
+    "key": "mirza-ghulam-ahmad",
+    "type": "character",
+    "title": "Mirza Ghulam Ahmad",
+    "importance": 3,
+    "time": "1835..1908-05-26",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Founder of the Ahmadiyya, who claimed to be the Promised Messiah."
+  },
+  {
+    "key": "the-bab",
+    "type": "character",
+    "title": "The Báb",
+    "importance": 3,
+    "time": "1819-10-20..1850-07-09",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Sayyid Ali Muhammad of Shiraz, executed at Tabriz."
+  },
+  {
+    "key": "bahaullah",
+    "type": "character",
+    "title": "Bahá'u'lláh",
+    "importance": 3,
+    "time": "1817-11-12..1892-05-29",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Founder of the Bahá'í Faith, exiled to Baghdad, Constantinople and Akka."
+  },
+  {
+    "key": "mazdak",
+    "type": "character",
+    "title": "Mazdak",
+    "importance": 3,
+    "time": "c.470..528",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Zoroastrian priest and reformer."
+  },
+  {
+    "key": "basava",
+    "type": "character",
+    "title": "Basava",
+    "importance": 3,
+    "time": "1105..1167",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Poet and minister of Kalyani, founder of the Lingayats."
+  },
+  {
+    "key": "chaitanya",
+    "type": "character",
+    "title": "Chaitanya",
+    "importance": 3,
+    "time": "1486..1534",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Bengali saint of Krishna devotion."
+  },
+  {
+    "key": "guru-nanak",
+    "type": "character",
+    "title": "Guru Nanak",
+    "importance": 4,
+    "time": "1469..1539",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "First Sikh Guru."
+  },
+  {
+    "key": "guru-gobind-singh",
+    "type": "character",
+    "title": "Guru Gobind Singh",
+    "importance": 3,
+    "time": "1666..1708",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Tenth and last human Guru of the Sikhs; founder of the Khalsa."
+  },
+  {
+    "key": "nakayama-miki",
+    "type": "character",
+    "title": "Nakayama Miki",
+    "importance": 3,
+    "time": "1798..1887",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Female"
+    },
+    "summary": "Farm woman of Yamato and founder of Tenrikyo."
+  },
+  {
+    "key": "wang-chongyang",
+    "type": "character",
+    "title": "Wang Chongyang",
+    "importance": 3,
+    "time": "1113..1170",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Founder of the Quanzhen school."
+  },
+  {
+    "key": "jan-hus",
+    "type": "character",
+    "title": "Jan Hus",
+    "importance": 3,
+    "time": "c.1372..julian:1415-07-06",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Czech reformer burned at the Council of Constance."
+  },
+  {
+    "key": "peter-waldo",
+    "type": "character",
+    "title": "Peter Waldo",
+    "importance": 3,
+    "time": "c.1140..c.1205",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Merchant of Lyon who gave away his goods to preach."
+  },
+  {
+    "key": "ulrich-zwingli",
+    "type": "character",
+    "title": "Huldrych Zwingli",
+    "importance": 3,
+    "time": "julian:1484-01-01..julian:1531-10-11",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Reformer of Zurich, killed at Kappel."
+  },
+  {
+    "key": "conrad-grebel",
+    "type": "character",
+    "title": "Conrad Grebel",
+    "importance": 3,
+    "time": "c.1498..1526",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Zurich radical who led the first Anabaptists."
+  },
+  {
+    "key": "john-smyth",
+    "type": "character",
+    "title": "John Smyth",
+    "importance": 3,
+    "time": "c.1570..1612",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "English Separatist, founder of the first Baptist church."
+  },
+  {
+    "key": "john-wesley",
+    "type": "character",
+    "title": "John Wesley",
+    "importance": 3,
+    "time": "1703-06-28..1791-03-02",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Anglican priest and founder of Methodism."
+  },
+  {
+    "key": "william-j-seymour",
+    "type": "character",
+    "title": "William J. Seymour",
+    "importance": 3,
+    "time": "1870-05-02..1922-09-28",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Preacher of the Azusa Street Revival."
+  },
+  {
+    "key": "joseph-smith",
+    "type": "character",
+    "title": "Joseph Smith",
+    "importance": 3,
+    "time": "1805-12-23..1844-06-27",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Founder of the Latter Day Saint movement, killed at Carthage, Illinois."
+  },
+  {
+    "key": "brigham-young",
+    "type": "character",
+    "title": "Brigham Young",
+    "importance": 3,
+    "time": "1801-06-01..1877-08-29",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Second president of the Latter-day Saints, who led them to Utah."
+  },
+  {
+    "key": "avvakum",
+    "type": "character",
+    "title": "Avvakum",
+    "importance": 3,
+    "time": "1620..1682",
+    "tags": ["religious-figure"],
+    "fields": {
+      "gender": "Male"
+    },
+    "summary": "Archpriest and leader of the Old Believers, burned at the stake."
+  }
+]

@@ -1,0 +1,2274 @@
+[
+  {
+    "key": "abrahamic",
+    "type": "religion-family",
+    "title": "Abrahamic religions",
+    "time": "1000 BC..",
+    "importance": 5,
+    "summary": "Monotheist religions that trace themselves to Abraham: Judaism, Christianity, Islam and their offshoots.",
+    "fields": {
+      "deities": "One God, the God of Abraham"
+    }
+  },
+  {
+    "key": "indian-religions",
+    "type": "religion-family",
+    "title": "Indian religions",
+    "time": "1500 BC..",
+    "importance": 5,
+    "summary": "Religions born in the Indian subcontinent: Hinduism, Buddhism, Jainism and Sikhism. Most teach rebirth and release from it."
+  },
+  {
+    "key": "iranian-religions",
+    "type": "religion-family",
+    "title": "Iranian religions",
+    "time": "1000 BC..",
+    "importance": 4,
+    "summary": "Religions of the Iranian plateau: Zoroastrianism, its offshoots, and Manichaeism."
+  },
+  {
+    "key": "east-asian-religions",
+    "type": "religion-family",
+    "title": "East Asian religions",
+    "time": "1600 BC..",
+    "importance": 5,
+    "summary": "Religions of China, Japan and Vietnam, which mix freely: ancestor rites, Confucianism, Taoism, Shinto."
+  },
+  {
+    "key": "european-paganism",
+    "type": "religion-family",
+    "title": "European paganism",
+    "time": "1200 BC..1413",
+    "importance": 4,
+    "summary": "The pre-Christian religions of Europe, from the Greek and Roman gods to the Germanic, Celtic, Slavic and Baltic ones."
+  },
+  {
+    "key": "ancient-near-eastern",
+    "type": "religion-family",
+    "title": "Ancient Near Eastern religions",
+    "time": "3500 BC..537",
+    "importance": 4,
+    "summary": "The polytheist religions of Egypt, Mesopotamia and Canaan."
+  },
+  {
+    "key": "religions-of-the-americas",
+    "type": "religion-family",
+    "title": "Religions of the Americas",
+    "time": "1200 BC..",
+    "importance": 4,
+    "summary": "The religions of Mesoamerica and the Andes, from the Olmecs and the Maya to the Aztecs and the Inca."
+  },
+  {
+    "key": "judaism",
+    "type": "religion",
+    "title": "Judaism",
+    "time": "1000 BC..",
+    "importance": 5,
+    "summary": "The religion of the Jewish people: one God, the covenant with Israel and the law given at Sinai.",
+    "parents": [
+      {
+        "key": "abrahamic"
+      }
+    ],
+    "fields": {
+      "adherents": "Jews",
+      "head_title": "None: rabbis teach and lead congregations",
+      "scriptures": "The Tanakh (Torah, Prophets and Writings); the Mishnah and the Talmud",
+      "deities": "YHWH, the one God",
+      "afterlife": "The world to come (Olam Ha-Ba) and the resurrection of the dead"
+    }
+  },
+  {
+    "key": "israelite-religion",
+    "type": "faith",
+    "title": "Israelite religion",
+    "time": "1000 BC..516 BC",
+    "importance": 3,
+    "summary": "The religion of the kingdoms of Israel and Judah, centred on the Temple in Jerusalem from Solomon on.",
+    "parents": [
+      {
+        "key": "judaism"
+      }
+    ],
+    "fields": {
+      "head_title": "High Priest",
+      "seat": {
+        "entry": "jerusalem"
+      }
+    }
+  },
+  {
+    "key": "second-temple-judaism",
+    "type": "faith",
+    "title": "Second Temple Judaism",
+    "time": "516 BC..70",
+    "importance": 4,
+    "summary": "Judaism from the rebuilt Temple to its destruction by Rome: priests, scribes, Pharisees, Sadducees and Essenes.",
+    "parents": [
+      {
+        "key": "judaism"
+      }
+    ],
+    "fields": {
+      "head_title": "High Priest",
+      "seat": {
+        "entry": "jerusalem"
+      }
+    }
+  },
+  {
+    "key": "samaritanism",
+    "type": "faith",
+    "title": "Samaritanism",
+    "time": "432 BC..",
+    "importance": 2,
+    "summary": "Israelites of the north who worship on Mount Gerizim and keep only the five books of Moses.",
+    "parents": [
+      {
+        "key": "judaism"
+      }
+    ],
+    "fields": {
+      "adherents": "Samaritans",
+      "head_title": "High Priest",
+      "scriptures": "The Samaritan Pentateuch",
+      "seat": {
+        "entry": "mount-gerizim"
+      }
+    }
+  },
+  {
+    "key": "rabbinic-judaism",
+    "type": "faith",
+    "title": "Rabbinic Judaism",
+    "time": "70..",
+    "importance": 5,
+    "summary": "Judaism after the Temple: prayer, study and the law of the rabbis replace sacrifice. Orthodox Judaism today.",
+    "aliases": [
+      {
+        "name": "Orthodox Judaism",
+        "time": "1810.."
+      }
+    ],
+    "parents": [
+      {
+        "key": "judaism"
+      }
+    ]
+  },
+  {
+    "key": "destruction-of-the-second-temple",
+    "type": "event",
+    "title": "Destruction of the Second Temple",
+    "importance": 4,
+    "time": "julian:70-08-30",
+    "location": "jerusalem",
+    "summary": "Roman troops under Titus burn the Temple in Jerusalem."
+  },
+  {
+    "key": "karaite-judaism",
+    "type": "faith",
+    "title": "Karaite Judaism",
+    "time": "760..",
+    "importance": 2,
+    "summary": "Jews who follow scripture alone and reject the Talmud as law.",
+    "parents": [
+      {
+        "key": "judaism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "anan-ben-david"
+      }
+    }
+  },
+  {
+    "key": "hasidic-judaism",
+    "type": "faith",
+    "title": "Hasidic Judaism",
+    "time": "1740..",
+    "importance": 3,
+    "summary": "A revival movement of joyful prayer, led by rebbes, born in Podolia.",
+    "parents": [
+      {
+        "key": "judaism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "baal-shem-tov"
+      },
+      "head_title": "The rebbe of each court"
+    }
+  },
+  {
+    "key": "reform-judaism",
+    "type": "faith",
+    "title": "Reform Judaism",
+    "time": "1810..",
+    "importance": 3,
+    "summary": "Judaism adapted to the modern world: prayer in the local language, the law as guidance rather than command.",
+    "parents": [
+      {
+        "key": "judaism"
+      }
+    ]
+  },
+  {
+    "key": "christianity",
+    "type": "religion",
+    "title": "Christianity",
+    "time": "30..",
+    "importance": 5,
+    "summary": "Religion based on the life and teachings of Jesus, held to be the Son of God and the saviour of the world.",
+    "parents": [
+      {
+        "key": "abrahamic"
+      }
+    ],
+    "fields": {
+      "adherents": "Christians",
+      "founder": {
+        "entry": "jesus"
+      },
+      "scriptures": "The Bible: the Old Testament and the New Testament",
+      "deities": "One God in three persons: Father, Son and Holy Spirit; angels, saints and the devil",
+      "afterlife": "Heaven, hell and, for some, purgatory; the resurrection of the dead at the last judgement"
+    }
+  },
+  {
+    "key": "early-christianity",
+    "type": "faith",
+    "title": "Early Christianity",
+    "time": "30..451",
+    "importance": 4,
+    "summary": "The church of the apostles and the martyrs, persecuted, then made the faith of the Roman Empire.",
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ]
+  },
+  {
+    "key": "marcionism",
+    "type": "faith",
+    "title": "Marcionism",
+    "time": "144..500",
+    "importance": 2,
+    "summary": "Followers of Marcion, who taught that the God of the Old Testament is not the Father of Jesus.",
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "marcion"
+      }
+    }
+  },
+  {
+    "key": "arianism",
+    "type": "faith",
+    "title": "Arianism",
+    "time": "325..700",
+    "importance": 3,
+    "summary": "Christians who held that the Son was created by the Father. The faith of the Goths, Vandals and Lombards.",
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "arius"
+      }
+    }
+  },
+  {
+    "key": "council-of-nicaea",
+    "type": "event",
+    "title": "First Council of Nicaea",
+    "importance": 4,
+    "time": "325",
+    "location": "anatolia",
+    "summary": "Constantine gathers the bishops; the creed of Nicaea condemns Arius.",
+    "participants": [
+      {
+        "key": "constantine-the-great",
+        "role": "convener"
+      }
+    ]
+  },
+  {
+    "key": "council-of-ephesus",
+    "type": "event",
+    "title": "Council of Ephesus",
+    "importance": 3,
+    "time": "431",
+    "location": "anatolia",
+    "summary": "The council condemns Nestorius; the churches of Persia go their own way."
+  },
+  {
+    "key": "church-of-the-east",
+    "type": "faith",
+    "title": "Church of the East",
+    "time": "431..",
+    "importance": 3,
+    "summary": "The church of Persia and Asia, which reached China and India from its patriarchs in Seleucia-Ctesiphon and Baghdad.",
+    "aliases": [
+      {
+        "name": "Nestorian Church"
+      },
+      {
+        "name": "Assyrian Church of the East",
+        "time": "1976.."
+      }
+    ],
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "head_title": "Catholicos-Patriarch of the East",
+      "seat": [
+        {
+          "value": {
+            "entry": "baghdad"
+          },
+          "time": "775..1258"
+        }
+      ]
+    }
+  },
+  {
+    "key": "council-of-chalcedon",
+    "type": "event",
+    "title": "Council of Chalcedon",
+    "importance": 4,
+    "time": "451",
+    "location": "anatolia",
+    "summary": "The council defines Christ as one person in two natures; Egypt, Syria and Armenia refuse it."
+  },
+  {
+    "key": "chalcedonian-christianity",
+    "type": "faith",
+    "title": "Chalcedonian Church",
+    "time": "451..julian:1054-07-16",
+    "importance": 4,
+    "summary": "The imperial church of Rome and Constantinople, before the schism between East and West.",
+    "aliases": [
+      {
+        "name": "Imperial Church"
+      },
+      {
+        "name": "State church of the Roman Empire"
+      }
+    ],
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ]
+  },
+  {
+    "key": "oriental-orthodoxy",
+    "type": "faith",
+    "title": "Oriental Orthodoxy",
+    "time": "451..",
+    "importance": 3,
+    "summary": "The Coptic, Syriac, Armenian and Ethiopian churches, which reject the council of Chalcedon.",
+    "aliases": [
+      {
+        "name": "Miaphysite churches"
+      }
+    ],
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "head_title": "Patriarchs of Alexandria, Antioch and Armenia",
+      "seat": {
+        "entry": "alexandria"
+      }
+    }
+  },
+  {
+    "key": "bogomilism",
+    "type": "faith",
+    "title": "Bogomilism",
+    "time": "950..1463",
+    "importance": 2,
+    "summary": "Dualist Christians of Bulgaria and Bosnia who rejected the church, its sacraments and its images.",
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ]
+  },
+  {
+    "key": "east-west-schism",
+    "type": "event",
+    "title": "East–West Schism",
+    "importance": 5,
+    "time": "julian:1054-07-16",
+    "location": "constantinople",
+    "summary": "Papal legates excommunicate the Patriarch of Constantinople, who excommunicates them in return."
+  },
+  {
+    "key": "catholicism",
+    "type": "faith",
+    "title": "Catholic Church",
+    "time": "julian:1054-07-16..",
+    "importance": 5,
+    "summary": "The Roman Catholic Church led by the pope.",
+    "aliases": [
+      {
+        "name": "Catholicism"
+      }
+    ],
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "seat": {
+        "entry": "rome"
+      },
+      "head_title": "Pope",
+      "adherents": "Catholics",
+      "scriptures": "The Bible with the deuterocanonical books; the councils and the teaching of the popes"
+    }
+  },
+  {
+    "key": "eastern-orthodoxy",
+    "type": "faith",
+    "title": "Eastern Orthodoxy",
+    "time": "julian:1054-07-16..",
+    "importance": 5,
+    "summary": "The Orthodox churches of Constantinople, the Balkans and Russia, in communion with the Ecumenical Patriarch.",
+    "aliases": [
+      {
+        "name": "Orthodox Church"
+      }
+    ],
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "seat": {
+        "entry": "constantinople"
+      },
+      "head_title": "Ecumenical Patriarch (first among equals)",
+      "adherents": "Orthodox Christians"
+    }
+  },
+  {
+    "key": "catharism",
+    "type": "faith",
+    "title": "Catharism",
+    "time": "1143..1321",
+    "importance": 3,
+    "summary": "Dualist Christians of Languedoc and Lombardy, crushed by the Albigensian Crusade and the Inquisition.",
+    "aliases": [
+      {
+        "name": "Albigensians"
+      }
+    ],
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ]
+  },
+  {
+    "key": "waldensians",
+    "type": "faith",
+    "title": "Waldensians",
+    "time": "1173..",
+    "importance": 2,
+    "summary": "Followers of Peter Waldo, who preached poverty and the Bible in the common tongue. They joined the Reformation in 1532.",
+    "parents": [
+      {
+        "key": "christianity",
+        "time": "1173..1532"
+      },
+      {
+        "key": "protestantism",
+        "time": "1532.."
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "peter-waldo"
+      }
+    }
+  },
+  {
+    "key": "hussitism",
+    "type": "faith",
+    "title": "Hussitism",
+    "time": "julian:1415-07-06..1627",
+    "importance": 3,
+    "summary": "The Bohemian reform of Jan Hus: communion in both kinds, preaching in Czech, a church without worldly wealth.",
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "jan-hus"
+      }
+    }
+  },
+  {
+    "key": "moravian-church",
+    "type": "faith",
+    "title": "Moravian Church",
+    "time": "1457..",
+    "importance": 2,
+    "summary": "The Unity of the Brethren: Hussites who chose peace and community; renewed at Herrnhut in 1722.",
+    "aliases": [
+      {
+        "name": "Unity of the Brethren"
+      }
+    ],
+    "parents": [
+      {
+        "key": "christianity",
+        "time": "1457..1517"
+      },
+      {
+        "key": "protestantism",
+        "time": "1517.."
+      }
+    ]
+  },
+  {
+    "key": "protestantism",
+    "type": "faith",
+    "title": "Protestantism",
+    "time": "1517..",
+    "importance": 5,
+    "summary": "The churches of the Reformation; on its own, the Lutheran churches of Germany and Scandinavia.",
+    "aliases": [
+      {
+        "name": "Lutheranism"
+      }
+    ],
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "martin-luther"
+      },
+      "adherents": "Protestants; Lutherans",
+      "head_title": "None: territorial churches under their princes"
+    }
+  },
+  {
+    "key": "calvinism",
+    "type": "faith",
+    "title": "Calvinism",
+    "time": "1519..",
+    "importance": 3,
+    "summary": "Reformed Protestantism of Zwingli's Zurich and Calvin's Geneva, carried to France, Scotland and the Netherlands.",
+    "aliases": [
+      {
+        "name": "Reformed Christianity"
+      },
+      {
+        "name": "Huguenots"
+      }
+    ],
+    "parents": [
+      {
+        "key": "protestantism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "ulrich-zwingli"
+      },
+      "seat": {
+        "entry": "geneva"
+      }
+    }
+  },
+  {
+    "key": "anabaptism",
+    "type": "faith",
+    "title": "Anabaptism",
+    "time": "julian:1525-01-21..",
+    "importance": 2,
+    "summary": "Radical reformers who baptise only adult believers and refuse the sword; Mennonites, Amish and Hutterites.",
+    "parents": [
+      {
+        "key": "protestantism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "conrad-grebel"
+      }
+    }
+  },
+  {
+    "key": "act-of-supremacy",
+    "type": "event",
+    "title": "Act of Supremacy",
+    "importance": 4,
+    "time": "julian:1534-11-03",
+    "location": "london",
+    "summary": "Parliament makes Henry VIII Supreme Head of the Church of England."
+  },
+  {
+    "key": "anglicanism",
+    "type": "faith",
+    "title": "Anglicanism",
+    "time": "julian:1534-11-03..",
+    "importance": 4,
+    "summary": "The Church of England and its daughter churches: Catholic order, Reformed doctrine, the monarch at its head.",
+    "aliases": [
+      {
+        "name": "Church of England"
+      }
+    ],
+    "parents": [
+      {
+        "key": "protestantism"
+      }
+    ],
+    "fields": {
+      "seat": {
+        "entry": "canterbury"
+      },
+      "head_title": [
+        {
+          "value": "Supreme Head of the Church of England",
+          "time": "julian:1534-11-03..julian:1559-05-08"
+        },
+        {
+          "value": "Supreme Governor of the Church of England",
+          "time": "julian:1559-05-08.."
+        }
+      ]
+    }
+  },
+  {
+    "key": "baptists",
+    "type": "faith",
+    "title": "Baptists",
+    "time": "1609..",
+    "importance": 3,
+    "summary": "English Separatists who baptise believers only and govern each congregation themselves.",
+    "parents": [
+      {
+        "key": "protestantism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "john-smyth"
+      }
+    }
+  },
+  {
+    "key": "methodism",
+    "type": "faith",
+    "title": "Methodism",
+    "time": "1784..",
+    "importance": 3,
+    "summary": "The movement of John and Charles Wesley: holiness, hymn singing and preaching on the roads.",
+    "parents": [
+      {
+        "key": "protestantism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "john-wesley"
+      }
+    }
+  },
+  {
+    "key": "pentecostalism",
+    "type": "faith",
+    "title": "Pentecostalism",
+    "time": "1906-04-09..",
+    "importance": 3,
+    "summary": "Christians who seek the gifts of the Holy Spirit: speaking in tongues, healing, prophecy.",
+    "parents": [
+      {
+        "key": "protestantism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "william-j-seymour"
+      }
+    }
+  },
+  {
+    "key": "old-believers",
+    "type": "faith",
+    "title": "Old Believers",
+    "time": "1666..",
+    "importance": 2,
+    "summary": "Russians who kept the old rites when Patriarch Nikon reformed the church.",
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "seat": {
+        "entry": "moscow"
+      }
+    }
+  },
+  {
+    "key": "great-moscow-synod",
+    "type": "event",
+    "title": "Great Moscow Synod",
+    "importance": 2,
+    "time": "1666..1667",
+    "location": "moscow",
+    "summary": "The synod confirms Nikon's reforms and anathematises the old rites."
+  },
+  {
+    "key": "greek-catholicism",
+    "type": "faith",
+    "title": "Ruthenian Greek Catholic Church",
+    "time": "1596..",
+    "importance": 2,
+    "summary": "Orthodox bishops of Poland-Lithuania who accepted the pope while keeping the Byzantine rite.",
+    "aliases": [
+      {
+        "name": "Uniate Church"
+      }
+    ],
+    "parents": [
+      {
+        "key": "catholicism"
+      }
+    ]
+  },
+  {
+    "key": "union-of-brest",
+    "type": "event",
+    "title": "Union of Brest",
+    "importance": 2,
+    "time": "1596",
+    "location": "central-europe",
+    "summary": "Ruthenian bishops enter into union with Rome."
+  },
+  {
+    "key": "old-catholicism",
+    "type": "faith",
+    "title": "Old Catholic Church",
+    "time": "1871..",
+    "importance": 2,
+    "summary": "Catholics who rejected papal infallibility after the First Vatican Council.",
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ]
+  },
+  {
+    "key": "latter-day-saints",
+    "type": "faith",
+    "title": "Latter Day Saints",
+    "time": "1830-04-06..",
+    "importance": 3,
+    "summary": "The church restored, as its members hold, by Joseph Smith; led by a living prophet from Salt Lake City.",
+    "aliases": [
+      {
+        "name": "Mormons"
+      }
+    ],
+    "parents": [
+      {
+        "key": "christianity"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "joseph-smith"
+      },
+      "head_title": "President and Prophet",
+      "scriptures": "The Bible, the Book of Mormon, Doctrine and Covenants, the Pearl of Great Price",
+      "seat": [
+        {
+          "value": {
+            "entry": "salt-lake-city"
+          },
+          "time": "1847.."
+        }
+      ]
+    }
+  },
+  {
+    "key": "islam",
+    "type": "religion",
+    "title": "Islam",
+    "time": "610..",
+    "importance": 5,
+    "summary": "Religion revealed to Muhammad: submission to the one God, the Quran and the example of the Prophet.",
+    "parents": [
+      {
+        "key": "abrahamic"
+      }
+    ],
+    "fields": {
+      "adherents": "Muslims",
+      "founder": {
+        "entry": "muhammad"
+      },
+      "scriptures": "The Quran; the hadith",
+      "head_title": [
+        {
+          "value": "Caliph",
+          "time": "632..1924-03-03"
+        }
+      ],
+      "deities": "Allah, the one God; angels; jinn; Iblis",
+      "afterlife": "Paradise and hell after the day of judgement"
+    }
+  },
+  {
+    "key": "early-islam",
+    "type": "faith",
+    "title": "Early Islam",
+    "time": "610..661",
+    "importance": 4,
+    "summary": "The community of the Prophet and of the four rightly guided caliphs.",
+    "parents": [
+      {
+        "key": "islam"
+      }
+    ]
+  },
+  {
+    "key": "kharijism",
+    "type": "faith",
+    "title": "Kharijism",
+    "time": "657..900",
+    "importance": 2,
+    "summary": "Those who left Ali's camp over the arbitration at Siffin: any pious Muslim may be caliph, and grave sinners are not Muslims.",
+    "parents": [
+      {
+        "key": "islam"
+      }
+    ]
+  },
+  {
+    "key": "battle-of-siffin",
+    "type": "event",
+    "title": "Battle of Siffin",
+    "importance": 3,
+    "time": "657",
+    "location": "mesopotamia",
+    "summary": "Ali and Muawiya fight, then agree to arbitration."
+  },
+  {
+    "key": "ibadism",
+    "type": "faith",
+    "title": "Ibadism",
+    "time": "686..",
+    "importance": 2,
+    "summary": "The moderate heirs of the Kharijites, in Oman, Zanzibar and the Mzab.",
+    "parents": [
+      {
+        "key": "islam"
+      }
+    ]
+  },
+  {
+    "key": "sunni-islam",
+    "type": "faith",
+    "title": "Sunni Islam",
+    "time": "661..",
+    "importance": 5,
+    "summary": "The majority of Muslims, who follow the Prophet's practice as handed down by the community and its scholars.",
+    "aliases": [
+      {
+        "name": "Ahl al-Sunnah"
+      }
+    ],
+    "parents": [
+      {
+        "key": "islam"
+      }
+    ]
+  },
+  {
+    "key": "shia-islam",
+    "type": "faith",
+    "title": "Shia Islam",
+    "time": "661..",
+    "importance": 5,
+    "summary": "The party of Ali, who follow imams of the Prophet's family; on its own, the Twelvers.",
+    "aliases": [
+      {
+        "name": "Twelver Shia",
+        "time": "874.."
+      }
+    ],
+    "parents": [
+      {
+        "key": "islam"
+      }
+    ],
+    "fields": {
+      "head_title": [
+        {
+          "value": "Imam",
+          "time": "661..874"
+        },
+        {
+          "value": "Marja' (the most learned jurists)",
+          "time": "874.."
+        }
+      ]
+    }
+  },
+  {
+    "key": "zaydism",
+    "type": "faith",
+    "title": "Zaydism",
+    "time": "740..",
+    "importance": 2,
+    "summary": "Shia who hold that any descendant of Ali who rises against tyranny may be imam. Rulers of Yemen for a thousand years.",
+    "parents": [
+      {
+        "key": "shia-islam"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "zayd-ibn-ali"
+      }
+    }
+  },
+  {
+    "key": "ismailism",
+    "type": "faith",
+    "title": "Ismailism",
+    "time": "765..1094",
+    "importance": 3,
+    "summary": "Shia who followed Ismail, son of Jafar al-Sadiq; the faith of the Fatimid caliphs.",
+    "parents": [
+      {
+        "key": "shia-islam"
+      }
+    ],
+    "fields": {
+      "seat": {
+        "entry": "alexandria"
+      },
+      "head_title": "Imam"
+    }
+  },
+  {
+    "key": "nizari-ismailism",
+    "type": "faith",
+    "title": "Nizari Ismailism",
+    "time": "1094..",
+    "importance": 2,
+    "summary": "Ismailis who followed Nizar: the castles of Alamut, and today the Aga Khan.",
+    "parents": [
+      {
+        "key": "ismailism"
+      }
+    ]
+  },
+  {
+    "key": "mustali-ismailism",
+    "type": "faith",
+    "title": "Mustali Ismailism",
+    "time": "1094..",
+    "importance": 2,
+    "summary": "Ismailis who followed al-Mustali; led by a dai since their Imam went into hiding. The Bohras.",
+    "parents": [
+      {
+        "key": "ismailism"
+      }
+    ]
+  },
+  {
+    "key": "druze",
+    "type": "faith",
+    "title": "Druze",
+    "time": "1017..",
+    "importance": 2,
+    "summary": "A closed community of the mountains of Lebanon and Syria, who hold that God showed himself in the caliph al-Hakim.",
+    "parents": [
+      {
+        "key": "ismailism"
+      }
+    ]
+  },
+  {
+    "key": "alawism",
+    "type": "faith",
+    "title": "Alawism",
+    "time": "859..",
+    "importance": 2,
+    "summary": "The followers of Ibn Nusayr in the Syrian coastal mountains: a secret, initiatory faith.",
+    "aliases": [
+      {
+        "name": "Nusayris"
+      }
+    ],
+    "parents": [
+      {
+        "key": "shia-islam"
+      }
+    ]
+  },
+  {
+    "key": "ahmadiyya",
+    "type": "faith",
+    "title": "Ahmadiyya",
+    "time": "1889-03-23..",
+    "importance": 2,
+    "summary": "Followers of Mirza Ghulam Ahmad, the Promised Messiah, led by a caliph since 1908.",
+    "parents": [
+      {
+        "key": "islam"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "mirza-ghulam-ahmad"
+      },
+      "head_title": "Caliph of the Messiah"
+    }
+  },
+  {
+    "key": "babi-bahai",
+    "type": "religion",
+    "title": "Bábí and Bahá'í faiths",
+    "time": "1844-05-23..",
+    "importance": 3,
+    "summary": "The religions of the Báb and of Bahá'u'lláh, born in Shia Iran.",
+    "parents": [
+      {
+        "key": "abrahamic"
+      }
+    ],
+    "fields": {
+      "adherents": "Bábís; Bahá'ís",
+      "scriptures": "The Bayán; the Kitáb-i-Aqdas and the writings of Bahá'u'lláh",
+      "deities": "One God, revealed by a succession of messengers",
+      "afterlife": "The soul goes on to progress through the worlds of God"
+    }
+  },
+  {
+    "key": "babism",
+    "type": "faith",
+    "title": "Bábism",
+    "time": "1844-05-23..1863-04-22",
+    "importance": 2,
+    "summary": "The movement of the Báb, who proclaimed himself the gate to the hidden Imam and the bearer of a new law.",
+    "parents": [
+      {
+        "key": "babi-bahai"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "the-bab"
+      },
+      "seat": {
+        "entry": "shiraz"
+      }
+    }
+  },
+  {
+    "key": "declaration-of-the-bab",
+    "type": "event",
+    "title": "Declaration of the Báb",
+    "importance": 2,
+    "time": "1844-05-23",
+    "location": "shiraz",
+    "summary": "In Shiraz, Sayyid Ali Muhammad declares his mission."
+  },
+  {
+    "key": "bahai-faith",
+    "type": "faith",
+    "title": "Bahá'í Faith",
+    "time": "1863-04-22..",
+    "importance": 3,
+    "summary": "The religion of Bahá'u'lláh: the oneness of God, of religion and of humanity.",
+    "parents": [
+      {
+        "key": "babi-bahai"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "bahaullah"
+      },
+      "seat": [
+        {
+          "value": {
+            "entry": "haifa"
+          },
+          "time": "1909.."
+        }
+      ],
+      "head_title": [
+        {
+          "value": "Bahá'u'lláh",
+          "time": "1863-04-22..1892-05-29"
+        },
+        {
+          "value": "Universal House of Justice",
+          "time": "1963.."
+        }
+      ]
+    }
+  },
+  {
+    "key": "declaration-of-bahaullah",
+    "type": "event",
+    "title": "Declaration of Bahá'u'lláh",
+    "importance": 2,
+    "time": "1863-04-22",
+    "location": "baghdad",
+    "summary": "In the Ridván garden at Baghdad, Bahá'u'lláh declares himself the one the Báb foretold."
+  },
+  {
+    "key": "zoroastrianism",
+    "type": "religion",
+    "title": "Zoroastrianism",
+    "time": "1000 BC..",
+    "importance": 4,
+    "summary": "The religion of Zarathustra: Ahura Mazda against the Lie, good thoughts, good words, good deeds.",
+    "parents": [
+      {
+        "key": "iranian-religions"
+      }
+    ],
+    "fields": {
+      "adherents": "Zoroastrians; Parsis in India",
+      "scriptures": "The Avesta, with the Gathas of Zarathustra",
+      "deities": "Ahura Mazda, the wise lord, and the Amesha Spentas; against them Angra Mainyu",
+      "afterlife": "The bridge of judgement, paradise and the house of lies; the final renovation of the world",
+      "head_title": [
+        {
+          "value": "Mobedan mobed",
+          "time": "224..651"
+        }
+      ]
+    }
+  },
+  {
+    "key": "mazdaism",
+    "type": "faith",
+    "title": "Mazdayasna",
+    "time": "1000 BC..",
+    "importance": 3,
+    "summary": "Mainstream Zoroastrianism: the state church of the Sasanians, then the faith of the Parsis and of Yazd.",
+    "aliases": [
+      {
+        "name": "Orthodox Zoroastrianism"
+      }
+    ],
+    "parents": [
+      {
+        "key": "zoroastrianism"
+      }
+    ],
+    "fields": {
+      "seat": [
+        {
+          "value": {
+            "entry": "yazd"
+          },
+          "time": "1000.."
+        }
+      ]
+    }
+  },
+  {
+    "key": "zurvanism",
+    "type": "faith",
+    "title": "Zurvanism",
+    "time": "400 BC..1000",
+    "importance": 2,
+    "summary": "Zoroastrians who placed Time, Zurvan, above the two spirits as their father.",
+    "parents": [
+      {
+        "key": "zoroastrianism"
+      }
+    ]
+  },
+  {
+    "key": "mazdakism",
+    "type": "faith",
+    "title": "Mazdakism",
+    "time": "494..529",
+    "importance": 2,
+    "summary": "The movement of Mazdak: goods held in common, no killing, no meat.",
+    "parents": [
+      {
+        "key": "zoroastrianism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "mazdak"
+      }
+    }
+  },
+  {
+    "key": "manichaeism",
+    "type": "religion",
+    "title": "Manichaeism",
+    "time": "240..1400",
+    "importance": 3,
+    "summary": "The religion of Mani, seal of the prophets: light against darkness, from Africa to China.",
+    "parents": [
+      {
+        "key": "iranian-religions"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "mani"
+      },
+      "adherents": "Hearers and the Elect",
+      "head_title": "Archegos",
+      "scriptures": "The seven books of Mani; the Shabuhragan",
+      "seat": {
+        "entry": "babylon"
+      },
+      "deities": "The Father of Greatness and the powers of light, against the King of Darkness",
+      "afterlife": "The light trapped in matter returns to the realm of light"
+    }
+  },
+  {
+    "key": "hinduism",
+    "type": "religion",
+    "title": "Hinduism",
+    "time": "1500 BC..",
+    "importance": 5,
+    "summary": "The religions of the Vedas and their heirs: dharma, karma, rebirth, and many paths to release.",
+    "parents": [
+      {
+        "key": "indian-religions"
+      }
+    ],
+    "fields": {
+      "adherents": "Hindus",
+      "scriptures": "The Vedas and Upanishads; the epics; the Puranas; the Bhagavad Gita",
+      "deities": "Brahman; Vishnu, Shiva, the Goddess and countless gods",
+      "afterlife": "Rebirth according to karma, until release (moksha)"
+    }
+  },
+  {
+    "key": "vedic-religion",
+    "type": "faith",
+    "title": "Vedic religion",
+    "time": "1500 BC..500 BC",
+    "importance": 3,
+    "summary": "The religion of the Vedic hymns: fire sacrifices to Indra, Agni and Soma, performed by priests for patrons.",
+    "parents": [
+      {
+        "key": "hinduism"
+      }
+    ]
+  },
+  {
+    "key": "brahmanism",
+    "type": "faith",
+    "title": "Brahmanical Hinduism",
+    "time": "500 BC..",
+    "importance": 4,
+    "summary": "Hinduism of the Upanishads, the law books and the epics; later the Smarta tradition of Adi Shankara.",
+    "aliases": [
+      {
+        "name": "Smarta tradition",
+        "time": "800.."
+      }
+    ],
+    "parents": [
+      {
+        "key": "hinduism"
+      }
+    ]
+  },
+  {
+    "key": "shaivism",
+    "type": "faith",
+    "title": "Shaivism",
+    "time": "200 BC..",
+    "importance": 4,
+    "summary": "Devotion to Shiva, the destroyer and the great ascetic.",
+    "parents": [
+      {
+        "key": "hinduism"
+      }
+    ]
+  },
+  {
+    "key": "vaishnavism",
+    "type": "faith",
+    "title": "Vaishnavism",
+    "time": "200 BC..",
+    "importance": 4,
+    "summary": "Devotion to Vishnu and his avatars, Rama and Krishna.",
+    "parents": [
+      {
+        "key": "hinduism"
+      }
+    ]
+  },
+  {
+    "key": "shaktism",
+    "type": "faith",
+    "title": "Shaktism",
+    "time": "400..",
+    "importance": 3,
+    "summary": "Worship of the Goddess as the supreme power.",
+    "parents": [
+      {
+        "key": "hinduism"
+      }
+    ]
+  },
+  {
+    "key": "lingayatism",
+    "type": "faith",
+    "title": "Lingayatism",
+    "time": "1160..",
+    "importance": 2,
+    "summary": "Followers of Basava in Karnataka who worship Shiva alone and reject caste and temple ritual.",
+    "parents": [
+      {
+        "key": "hinduism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "basava"
+      }
+    }
+  },
+  {
+    "key": "gaudiya-vaishnavism",
+    "type": "faith",
+    "title": "Gaudiya Vaishnavism",
+    "time": "1510..",
+    "importance": 2,
+    "summary": "The Krishna devotion of Chaitanya of Bengal: chanting the holy names in the streets.",
+    "parents": [
+      {
+        "key": "hinduism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "chaitanya"
+      }
+    }
+  },
+  {
+    "key": "buddhism",
+    "type": "religion",
+    "title": "Buddhism",
+    "time": "528 BC..",
+    "importance": 5,
+    "summary": "The teaching of the Buddha: suffering, its cause, its end, and the path that leads there.",
+    "parents": [
+      {
+        "key": "indian-religions"
+      }
+    ],
+    "fields": {
+      "adherents": "Buddhists",
+      "founder": {
+        "entry": "gautama-buddha"
+      },
+      "scriptures": "The Tripitaka; for the Mahayana, the sutras",
+      "deities": "No creator god; buddhas, bodhisattvas and many gods within the cycle of rebirth",
+      "afterlife": "Rebirth according to karma, until nirvana"
+    }
+  },
+  {
+    "key": "early-buddhism",
+    "type": "faith",
+    "title": "Early Buddhism",
+    "time": "528 BC..320 BC",
+    "importance": 3,
+    "summary": "The community of the Buddha and his first disciples, before the first schism.",
+    "parents": [
+      {
+        "key": "buddhism"
+      }
+    ]
+  },
+  {
+    "key": "sthavira",
+    "type": "faith",
+    "title": "Sthavira nikaya",
+    "time": "320 BC..250 BC",
+    "importance": 2,
+    "summary": "The 'elders', who kept the discipline strict.",
+    "parents": [
+      {
+        "key": "buddhism"
+      }
+    ]
+  },
+  {
+    "key": "mahasanghika",
+    "type": "faith",
+    "title": "Mahasanghika",
+    "time": "320 BC..700",
+    "importance": 2,
+    "summary": "The 'great community', the majority at the first schism.",
+    "parents": [
+      {
+        "key": "buddhism"
+      }
+    ]
+  },
+  {
+    "key": "theravada",
+    "type": "faith",
+    "title": "Theravada",
+    "time": "250 BC..",
+    "importance": 4,
+    "summary": "The school of the elders: the Pali canon, in Sri Lanka, Burma, Siam and Cambodia.",
+    "parents": [
+      {
+        "key": "buddhism"
+      }
+    ]
+  },
+  {
+    "key": "mahayana",
+    "type": "faith",
+    "title": "Mahayana",
+    "time": "100 BC..",
+    "importance": 5,
+    "summary": "The great vehicle: the bodhisattva who delays nirvana to save all beings. China, Korea, Japan and Vietnam.",
+    "parents": [
+      {
+        "key": "buddhism"
+      }
+    ]
+  },
+  {
+    "key": "vajrayana",
+    "type": "faith",
+    "title": "Vajrayana",
+    "time": "600..",
+    "importance": 4,
+    "summary": "Tantric Buddhism of India and Tibet: initiation, mantra and the guru.",
+    "aliases": [
+      {
+        "name": "Tibetan Buddhism"
+      }
+    ],
+    "parents": [
+      {
+        "key": "buddhism"
+      }
+    ],
+    "fields": {
+      "seat": [
+        {
+          "value": {
+            "entry": "lhasa"
+          },
+          "time": "1642.."
+        }
+      ],
+      "head_title": [
+        {
+          "value": "Dalai Lama",
+          "time": "1642.."
+        }
+      ]
+    }
+  },
+  {
+    "key": "pure-land",
+    "type": "faith",
+    "title": "Pure Land Buddhism",
+    "time": "402..",
+    "importance": 3,
+    "summary": "Faith in Amitabha, who brings all who call his name to his pure land.",
+    "parents": [
+      {
+        "key": "buddhism"
+      }
+    ]
+  },
+  {
+    "key": "chan-buddhism",
+    "type": "faith",
+    "title": "Chan Buddhism",
+    "time": "520..",
+    "importance": 4,
+    "summary": "The school of meditation: sudden awakening, passed from master to student. Zen in Japan, Seon in Korea.",
+    "aliases": [
+      {
+        "name": "Zen"
+      },
+      {
+        "name": "Seon"
+      }
+    ],
+    "parents": [
+      {
+        "key": "buddhism"
+      }
+    ]
+  },
+  {
+    "key": "jainism",
+    "type": "religion",
+    "title": "Jainism",
+    "time": "800 BC..",
+    "importance": 4,
+    "summary": "The path of the Jinas: harm no living thing, and free the soul by austerity.",
+    "parents": [
+      {
+        "key": "indian-religions"
+      }
+    ],
+    "fields": {
+      "adherents": "Jains",
+      "scriptures": "The Agamas",
+      "deities": "No creator; the twenty-four Tirthankaras",
+      "afterlife": "Rebirth until the freed soul rises to the top of the universe"
+    }
+  },
+  {
+    "key": "early-jainism",
+    "type": "faith",
+    "title": "Early Jainism",
+    "time": "800 BC..82",
+    "importance": 2,
+    "summary": "The community of Parshvanatha and Mahavira, before the great schism.",
+    "parents": [
+      {
+        "key": "jainism"
+      }
+    ]
+  },
+  {
+    "key": "digambara",
+    "type": "faith",
+    "title": "Digambara",
+    "time": "82..",
+    "importance": 3,
+    "summary": "The sky-clad: monks go naked, and women must be reborn as men to be freed.",
+    "parents": [
+      {
+        "key": "jainism"
+      }
+    ]
+  },
+  {
+    "key": "svetambara",
+    "type": "faith",
+    "title": "Svetambara",
+    "time": "82..",
+    "importance": 3,
+    "summary": "The white-clad: monks and nuns wear white, and women too can be freed.",
+    "parents": [
+      {
+        "key": "jainism"
+      }
+    ]
+  },
+  {
+    "key": "sikhism",
+    "type": "religion",
+    "title": "Sikhism",
+    "time": "1499..",
+    "importance": 4,
+    "summary": "The faith of Guru Nanak and the nine Gurus after him: one God, honest work, sharing, and service.",
+    "parents": [
+      {
+        "key": "indian-religions"
+      }
+    ],
+    "fields": {
+      "adherents": "Sikhs",
+      "founder": {
+        "entry": "guru-nanak"
+      },
+      "scriptures": "The Guru Granth Sahib",
+      "head_title": [
+        {
+          "value": "Guru",
+          "time": "1499..1708"
+        },
+        {
+          "value": "The Guru Granth Sahib and the Khalsa",
+          "time": "1708.."
+        }
+      ],
+      "seat": [
+        {
+          "value": {
+            "entry": "amritsar"
+          },
+          "time": "1604.."
+        }
+      ],
+      "deities": "One God, Waheguru",
+      "afterlife": "Release from rebirth through union with God"
+    }
+  },
+  {
+    "key": "din-i-ilahi",
+    "type": "religion",
+    "title": "Din-i Ilahi",
+    "time": "1582..1605",
+    "importance": 2,
+    "summary": "Akbar's 'divine faith': a court circle that blended Islam, Hindu, Zoroastrian and Jain teaching, with the emperor as guide.",
+    "fields": {
+      "founder": {
+        "entry": "akbar"
+      },
+      "seat": {
+        "entry": "fatehpur-sikri"
+      },
+      "adherents": "Disciples of the emperor"
+    }
+  },
+  {
+    "key": "chinese-folk-religion",
+    "type": "religion",
+    "title": "Chinese folk religion",
+    "time": "1600 BC..",
+    "importance": 4,
+    "summary": "The religion of Chinese households and villages: ancestors, local gods, Heaven, and the rites of the state.",
+    "parents": [
+      {
+        "key": "east-asian-religions"
+      }
+    ],
+    "fields": {
+      "deities": "Heaven (Tian); Shangdi; the Jade Emperor; local and household gods; the ancestors",
+      "afterlife": "The dead live on as ancestors, fed by their descendants' offerings"
+    }
+  },
+  {
+    "key": "shang-religion",
+    "type": "faith",
+    "title": "Shang religion",
+    "time": "1600 BC..1046 BC",
+    "importance": 2,
+    "summary": "Rites of the Shang kings: oracle bones, offerings to the royal ancestors and to Di.",
+    "parents": [
+      {
+        "key": "chinese-folk-religion"
+      }
+    ]
+  },
+  {
+    "key": "zhou-religion",
+    "type": "faith",
+    "title": "Zhou religion",
+    "time": "1046 BC..221 BC",
+    "importance": 3,
+    "summary": "The cult of Heaven, which gives and takes away the mandate to rule.",
+    "parents": [
+      {
+        "key": "chinese-folk-religion"
+      }
+    ]
+  },
+  {
+    "key": "imperial-state-cult",
+    "type": "faith",
+    "title": "Imperial state cult",
+    "time": "221 BC..1912-02-12",
+    "importance": 3,
+    "summary": "The rites of the emperors at the altars of Heaven and Earth, run by the Ministry of Rites.",
+    "parents": [
+      {
+        "key": "chinese-folk-religion"
+      }
+    ],
+    "fields": {
+      "seat": [
+        {
+          "value": {
+            "entry": "beijing"
+          },
+          "time": "1420..1912-02-12"
+        }
+      ]
+    }
+  },
+  {
+    "key": "confucianism",
+    "type": "religion",
+    "title": "Confucianism",
+    "time": "500 BC..",
+    "importance": 4,
+    "summary": "The way of the scholars: virtue, ritual, filial piety and good government, after Confucius.",
+    "parents": [
+      {
+        "key": "east-asian-religions"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "confucius"
+      },
+      "adherents": "Scholars (Ru)",
+      "scriptures": "The Four Books and Five Classics",
+      "deities": "Heaven; Confucius and the sages are honoured, not worshipped as gods",
+      "afterlife": "Little said; the dead are honoured as ancestors"
+    }
+  },
+  {
+    "key": "classical-confucianism",
+    "type": "faith",
+    "title": "Classical Confucianism",
+    "time": "500 BC..1200",
+    "importance": 3,
+    "summary": "The teaching of Confucius, Mencius and Xunzi, made state orthodoxy under the Han.",
+    "parents": [
+      {
+        "key": "confucianism"
+      }
+    ]
+  },
+  {
+    "key": "neo-confucianism",
+    "type": "faith",
+    "title": "Neo-Confucianism",
+    "time": "1200..",
+    "importance": 3,
+    "summary": "The learning of principle of Zhu Xi: the classics read through a metaphysics answering Buddhism.",
+    "parents": [
+      {
+        "key": "confucianism"
+      }
+    ]
+  },
+  {
+    "key": "taoism",
+    "type": "religion",
+    "title": "Taoism",
+    "time": "142..",
+    "importance": 4,
+    "summary": "The religion of the Way: immortals, talismans, inner alchemy and harmony with nature.",
+    "parents": [
+      {
+        "key": "east-asian-religions"
+      }
+    ],
+    "fields": {
+      "adherents": "Taoists",
+      "scriptures": "The Daozang, with the Daodejing",
+      "deities": "The Three Pure Ones; immortals; Laozi deified",
+      "afterlife": "Long life, immortality for the adept; the dead among the ancestors"
+    }
+  },
+  {
+    "key": "tianshi-dao",
+    "type": "faith",
+    "title": "Way of the Celestial Masters",
+    "time": "142..",
+    "importance": 3,
+    "summary": "The first Taoist church, founded by Zhang Daoling; led by his descendants. Zhengyi Taoism.",
+    "aliases": [
+      {
+        "name": "Zhengyi Dao",
+        "time": "1304.."
+      }
+    ],
+    "parents": [
+      {
+        "key": "taoism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "zhang-daoling"
+      },
+      "head_title": "Celestial Master",
+      "seat": [
+        {
+          "value": {
+            "entry": "mount-longhu"
+          },
+          "time": "300.."
+        }
+      ]
+    }
+  },
+  {
+    "key": "shangqing",
+    "type": "faith",
+    "title": "Shangqing",
+    "time": "364..",
+    "importance": 2,
+    "summary": "The school of Highest Clarity: visualisation and revealed scriptures, from Mount Mao.",
+    "parents": [
+      {
+        "key": "taoism"
+      }
+    ]
+  },
+  {
+    "key": "quanzhen",
+    "type": "faith",
+    "title": "Quanzhen",
+    "time": "1167..",
+    "importance": 3,
+    "summary": "The school of Complete Perfection: Taoist monks who live like Buddhist ones.",
+    "parents": [
+      {
+        "key": "taoism"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "wang-chongyang"
+      }
+    }
+  },
+  {
+    "key": "shinto",
+    "type": "religion",
+    "title": "Shinto",
+    "time": "300..",
+    "importance": 4,
+    "summary": "The way of the kami of Japan: shrines, purity, and the imperial line descended from the sun goddess.",
+    "parents": [
+      {
+        "key": "east-asian-religions"
+      }
+    ],
+    "fields": {
+      "scriptures": "The Kojiki and the Nihon shoki",
+      "deities": "The kami, with Amaterasu at their head",
+      "afterlife": "The dead become kami of the household"
+    }
+  },
+  {
+    "key": "shrine-shinto",
+    "type": "faith",
+    "title": "Shrine Shinto",
+    "time": "300..",
+    "importance": 3,
+    "summary": "The worship of the kami at local and great shrines, as it has always been kept.",
+    "parents": [
+      {
+        "key": "shinto"
+      }
+    ]
+  },
+  {
+    "key": "shugendo",
+    "type": "faith",
+    "title": "Shugendo",
+    "time": "700..",
+    "importance": 2,
+    "summary": "Mountain ascetics who blend the kami with esoteric Buddhism. Banned from 1872 to 1945.",
+    "parents": [
+      {
+        "key": "shinto"
+      }
+    ]
+  },
+  {
+    "key": "tenrikyo",
+    "type": "faith",
+    "title": "Tenrikyo",
+    "time": "1838..",
+    "importance": 2,
+    "summary": "The teaching of Nakayama Miki: God the Parent wants a joyous life for all.",
+    "parents": [
+      {
+        "key": "shinto"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "nakayama-miki"
+      },
+      "head_title": "Shinbashira"
+    }
+  },
+  {
+    "key": "state-shinto",
+    "type": "faith",
+    "title": "State Shinto",
+    "time": "1868..1945-12-15",
+    "importance": 3,
+    "summary": "Shinto as the civic cult of imperial Japan: the emperor divine, shrine rites a duty for every subject.",
+    "parents": [
+      {
+        "key": "shinto"
+      }
+    ]
+  },
+  {
+    "key": "cao-dai",
+    "type": "religion",
+    "title": "Cao Dai",
+    "time": "1926..",
+    "importance": 2,
+    "summary": "A Vietnamese religion of the Supreme Being that honours Buddha, Laozi, Confucius, Jesus and Victor Hugo.",
+    "parents": [
+      {
+        "key": "east-asian-religions"
+      }
+    ],
+    "fields": {
+      "head_title": "Giáo Tông (Pope)",
+      "seat": {
+        "entry": "tay-ninh"
+      },
+      "adherents": "Caodaists",
+      "deities": "Cao Đài, the Supreme Being, shown as the left eye; the Mother Goddess; saints of every religion",
+      "afterlife": "Rebirth until the soul returns to God"
+    }
+  },
+  {
+    "key": "greek-religion",
+    "type": "religion",
+    "title": "Greek religion",
+    "time": "1200 BC..146 BC",
+    "importance": 4,
+    "summary": "The gods of Olympus, the oracles, the games and the mysteries of the Greek cities.",
+    "parents": [
+      {
+        "key": "european-paganism"
+      }
+    ],
+    "fields": {
+      "scriptures": "No scripture; Homer and Hesiod",
+      "deities": "Zeus and the Olympians; heroes; nymphs",
+      "afterlife": "The shades in Hades; Elysium for a few"
+    }
+  },
+  {
+    "key": "roman-religion",
+    "type": "religion",
+    "title": "Roman religion",
+    "time": "753 BC..146 BC",
+    "importance": 4,
+    "summary": "The cults of the Roman state and household: Jupiter, Vesta, the Lares, augury and sacrifice.",
+    "parents": [
+      {
+        "key": "european-paganism"
+      }
+    ],
+    "fields": {
+      "head_title": "Pontifex Maximus",
+      "seat": {
+        "entry": "rome"
+      },
+      "deities": "Jupiter, Juno, Minerva, Mars, Vesta; the Lares and Penates",
+      "afterlife": "The shades of the dead, the Manes, honoured by their families"
+    }
+  },
+  {
+    "key": "greco-roman-religion",
+    "type": "religion",
+    "title": "Greco-Roman religion",
+    "time": "146 BC..529",
+    "importance": 4,
+    "summary": "The religion of the Roman world once the Greek and Roman gods were worshipped as one, with the emperors among them.",
+    "parents": [
+      {
+        "key": "european-paganism"
+      }
+    ],
+    "fields": {
+      "head_title": [
+        {
+          "value": "Pontifex Maximus (the emperor from 12 BC)"
+        }
+      ],
+      "seat": {
+        "entry": "rome"
+      },
+      "deities": "The Olympians under their Greek and Latin names; deified emperors; Isis, Cybele, Mithras",
+      "afterlife": "The shades; blessed lives for initiates of the mysteries"
+    }
+  },
+  {
+    "key": "mithraism",
+    "type": "faith",
+    "title": "Mithraism",
+    "time": "100..392",
+    "importance": 2,
+    "summary": "A mystery cult of soldiers and officials, meeting in cave-like temples around the god who slays the bull.",
+    "parents": [
+      {
+        "key": "greco-roman-religion"
+      }
+    ]
+  },
+  {
+    "key": "celtic-religion",
+    "type": "religion",
+    "title": "Celtic religion",
+    "time": "800 BC..600",
+    "importance": 3,
+    "summary": "The gods and druids of Gaul, Britain and Ireland.",
+    "parents": [
+      {
+        "key": "european-paganism"
+      }
+    ],
+    "fields": {
+      "head_title": "Chief druid",
+      "deities": "Lugus, Taranis, the Dagda, Brigid; gods of places",
+      "afterlife": "The soul passes into another body, the druids taught"
+    }
+  },
+  {
+    "key": "germanic-religion",
+    "type": "religion",
+    "title": "Germanic religion",
+    "time": "500 BC..1100",
+    "importance": 3,
+    "summary": "The gods of the Germans and the Norse: Odin, Thor, Freyr; feasts of sacrifice held by chieftains.",
+    "aliases": [
+      {
+        "name": "Norse religion",
+        "time": "700..1100"
+      }
+    ],
+    "parents": [
+      {
+        "key": "european-paganism"
+      }
+    ],
+    "fields": {
+      "deities": "Odin (Woden), Thor, Tyr, Freyr, Freyja; giants, elves and the dead",
+      "afterlife": "Valhalla for the slain chosen by Odin; Hel for the rest"
+    }
+  },
+  {
+    "key": "slavic-religion",
+    "type": "religion",
+    "title": "Slavic religion",
+    "time": "500..1168",
+    "importance": 3,
+    "summary": "The gods of the Slavs: Perun, Veles, Svantevit; temples and oracles on the Baltic coast.",
+    "parents": [
+      {
+        "key": "european-paganism"
+      }
+    ],
+    "fields": {
+      "deities": "Perun, Veles, Mokosh, Svarog, Svantevit",
+      "afterlife": "The dead go to a green world beyond the sea"
+    }
+  },
+  {
+    "key": "baltic-religion",
+    "type": "religion",
+    "title": "Baltic religion",
+    "time": "500 BC..1413",
+    "importance": 3,
+    "summary": "The religion of the Prussians, Lithuanians and Latvians: sacred groves, the eternal fire, the thunder god Perkunas.",
+    "parents": [
+      {
+        "key": "european-paganism"
+      }
+    ],
+    "fields": {
+      "head_title": "Krivis",
+      "deities": "Perkunas, Dievas, Laima; spirits of groves and homes",
+      "afterlife": "The souls of the dead (velės) visit in autumn"
+    }
+  },
+  {
+    "key": "egyptian-religion",
+    "type": "religion",
+    "title": "Egyptian religion",
+    "time": "3100 BC..537",
+    "importance": 4,
+    "summary": "The gods of Egypt and the pharaoh who keeps the order of the world (maat).",
+    "parents": [
+      {
+        "key": "ancient-near-eastern"
+      }
+    ],
+    "fields": {
+      "head_title": "Pharaoh",
+      "deities": "Ra, Osiris, Isis, Horus, Amun, Ptah, Anubis",
+      "afterlife": "The heart weighed against the feather of truth; the fields of reeds"
+    }
+  },
+  {
+    "key": "atenism",
+    "type": "faith",
+    "title": "Atenism",
+    "time": "1346 BC..1332 BC",
+    "importance": 2,
+    "summary": "Akhenaten's worship of the sun disc alone, with the king as its only prophet.",
+    "parents": [
+      {
+        "key": "egyptian-religion"
+      }
+    ],
+    "fields": {
+      "founder": {
+        "entry": "akhenaten"
+      }
+    }
+  },
+  {
+    "key": "mesopotamian-religion",
+    "type": "religion",
+    "title": "Mesopotamian religion",
+    "time": "3500 BC..400",
+    "importance": 4,
+    "summary": "The gods of Sumer, Babylon and Assyria, served in their city temples.",
+    "parents": [
+      {
+        "key": "ancient-near-eastern"
+      }
+    ],
+    "fields": {
+      "deities": "Anu, Enlil, Enki, Inanna (Ishtar), Marduk, Ashur",
+      "afterlife": "A grey underworld for all",
+      "seat": {
+        "entry": "babylon"
+      }
+    }
+  },
+  {
+    "key": "canaanite-religion",
+    "type": "religion",
+    "title": "Canaanite religion",
+    "time": "2000 BC..400",
+    "importance": 3,
+    "summary": "The gods of Canaan and Phoenicia, carried by Phoenician traders to Carthage.",
+    "aliases": [
+      {
+        "name": "Phoenician religion"
+      },
+      {
+        "name": "Punic religion"
+      }
+    ],
+    "parents": [
+      {
+        "key": "ancient-near-eastern"
+      }
+    ],
+    "fields": {
+      "deities": "El, Baal, Asherah, Astarte, Melqart, Tanit"
+    }
+  },
+  {
+    "key": "mesoamerican-religion",
+    "type": "religion",
+    "title": "Mesoamerican religion",
+    "time": "1200 BC..",
+    "importance": 4,
+    "summary": "The religion of the Olmecs, Maya, Zapotecs and Aztecs: the sacred calendar, the feathered serpent, offerings of blood.",
+    "parents": [
+      {
+        "key": "religions-of-the-americas"
+      }
+    ],
+    "fields": {
+      "deities": "Quetzalcoatl (Kukulkan), Tlaloc (Chaac), the sun, the maize god",
+      "afterlife": "Many afterworlds, chosen by how one died"
+    }
+  },
+  {
+    "key": "maya-religion",
+    "type": "faith",
+    "title": "Maya religion",
+    "time": "1000 BC..",
+    "importance": 3,
+    "summary": "The religion of the Maya kings and their descendants, kept alive in the villages.",
+    "parents": [
+      {
+        "key": "mesoamerican-religion"
+      }
+    ]
+  },
+  {
+    "key": "aztec-religion",
+    "type": "faith",
+    "title": "Aztec religion",
+    "time": "1325..julian:1521-08-13",
+    "importance": 3,
+    "summary": "The religion of the Mexica of Tenochtitlan: the sun must be fed with human hearts.",
+    "parents": [
+      {
+        "key": "mesoamerican-religion"
+      }
+    ],
+    "fields": {
+      "seat": {
+        "entry": "mexico-city"
+      },
+      "head_title": "The two high priests of the Templo Mayor"
+    }
+  },
+  {
+    "key": "andean-religion",
+    "type": "religion",
+    "title": "Andean religion",
+    "time": "1200 BC..",
+    "importance": 3,
+    "summary": "The religion of the Andes: mountain spirits, Pachamama, sacred places (huacas) and the mummies of the ancestors.",
+    "parents": [
+      {
+        "key": "religions-of-the-americas"
+      }
+    ],
+    "fields": {
+      "deities": "Viracocha, Inti, Pachamama, the apus of the mountains",
+      "afterlife": "The ancestors live on and are consulted"
+    }
+  },
+  {
+    "key": "inca-religion",
+    "type": "faith",
+    "title": "Inca religion",
+    "time": "1438..1572",
+    "importance": 3,
+    "summary": "The state cult of the Inca: the Sapa Inca, son of the Sun, and the temple of the Sun at Cusco.",
+    "parents": [
+      {
+        "key": "andean-religion"
+      }
+    ],
+    "fields": {
+      "seat": {
+        "entry": "cusco"
+      },
+      "head_title": "Villac Umu"
+    }
+  }
+]

@@ -1,0 +1,635 @@
+[
+  {
+    "kind": "succession",
+    "date": "516 BC",
+    "before": ["israelite-religion"],
+    "after": ["second-temple-judaism"],
+    "note": "The Temple is rebuilt after the return from Babylon; the law is read in public and the scribes rise."
+  },
+  {
+    "kind": "breakaway",
+    "date": "432 BC",
+    "before": ["second-temple-judaism"],
+    "after": ["samaritanism"],
+    "note": "The break is gradual; the Samaritan temple on Mount Gerizim is built in the fifth century BC."
+  },
+  {
+    "kind": "succession",
+    "date": "70",
+    "before": ["second-temple-judaism"],
+    "after": ["rabbinic-judaism"],
+    "event": "destruction-of-the-second-temple",
+    "note": "The sages at Yavneh rebuild Judaism around study and prayer."
+  },
+  {
+    "kind": "breakaway",
+    "date": "760",
+    "before": ["rabbinic-judaism"],
+    "after": ["karaite-judaism"],
+    "note": "Anan ben David refuses the authority of the Babylonian academies."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1740",
+    "before": ["rabbinic-judaism"],
+    "after": ["hasidic-judaism"],
+    "note": "Its opponents, the Mitnagdim, excommunicate the Hasidim in 1772."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1810",
+    "before": ["rabbinic-judaism"],
+    "after": ["reform-judaism"],
+    "note": "Israel Jacobson opens the first Reform temple at Seesen."
+  },
+  {
+    "kind": "breakaway",
+    "date": "30",
+    "before": ["second-temple-judaism"],
+    "after": ["early-christianity"],
+    "note": "The followers of Jesus in Jerusalem; the mission to the Gentiles soon makes it a religion of its own."
+  },
+  {
+    "kind": "breakaway",
+    "date": "144",
+    "before": ["early-christianity"],
+    "after": ["marcionism"],
+    "note": "Marcion is expelled by the church of Rome."
+  },
+  {
+    "kind": "dissolution",
+    "date": "500",
+    "before": ["marcionism"],
+    "after": [],
+    "note": "The last Marcionite communities fade out in the east."
+  },
+  {
+    "kind": "breakaway",
+    "date": "325",
+    "before": ["early-christianity"],
+    "after": ["arianism"],
+    "event": "council-of-nicaea"
+  },
+  {
+    "kind": "absorption",
+    "date": "700",
+    "before": ["arianism"],
+    "after": ["chalcedonian-christianity"],
+    "note": "The Visigoths convert in 589 and the Lombards by the end of the seventh century."
+  },
+  {
+    "kind": "breakaway",
+    "date": "431",
+    "before": ["early-christianity"],
+    "after": ["church-of-the-east"],
+    "event": "council-of-ephesus"
+  },
+  {
+    "kind": "split",
+    "date": "451",
+    "before": ["early-christianity"],
+    "after": ["chalcedonian-christianity", "oriental-orthodoxy"],
+    "event": "council-of-chalcedon",
+    "note": "Neither side gives way; the empire backs Chalcedon."
+  },
+  {
+    "kind": "breakaway",
+    "date": "950",
+    "before": ["chalcedonian-christianity"],
+    "after": ["bogomilism"],
+    "note": "The priest Bogomil preaches in Bulgaria."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1463",
+    "before": ["bogomilism"],
+    "after": [],
+    "note": "The Bosnian Church disappears with the Ottoman conquest of Bosnia."
+  },
+  {
+    "kind": "split",
+    "date": "julian:1054-07-16",
+    "before": ["chalcedonian-christianity"],
+    "after": ["catholicism", "eastern-orthodoxy"],
+    "event": "east-west-schism",
+    "note": "Each side holds that it is the one church; neither is the other's continuation."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1143",
+    "before": ["catholicism"],
+    "after": ["catharism"],
+    "note": "First recorded at Cologne; influenced by the Bogomils."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1321",
+    "before": ["catharism"],
+    "after": [],
+    "note": "Guillaume Bélibaste, the last known perfect, is burned."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1173",
+    "before": ["catholicism"],
+    "after": ["waldensians"],
+    "note": "Excommunicated in 1184."
+  },
+  {
+    "kind": "breakaway",
+    "date": "julian:1415-07-06",
+    "before": ["catholicism"],
+    "after": ["hussitism"],
+    "note": "Jan Hus is burned at Constance; Bohemia rises."
+  },
+  {
+    "kind": "absorption",
+    "date": "1627",
+    "before": ["hussitism"],
+    "after": ["catholicism"],
+    "note": "After the White Mountain, the Renewed Land Ordinance makes Bohemia Catholic; many Hussites go into exile."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1457",
+    "before": ["hussitism"],
+    "after": ["moravian-church"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "julian:1517-10-31",
+    "before": ["catholicism"],
+    "after": ["protestantism"],
+    "event": "ninety-five-theses"
+  },
+  {
+    "kind": "breakaway",
+    "date": "1519",
+    "before": ["catholicism"],
+    "after": ["calvinism"],
+    "note": "Zwingli begins to preach the Reformation at Zurich."
+  },
+  {
+    "kind": "breakaway",
+    "date": "julian:1525-01-21",
+    "before": ["calvinism"],
+    "after": ["anabaptism"],
+    "note": "First adult baptisms at Zurich."
+  },
+  {
+    "kind": "breakaway",
+    "date": "julian:1534-11-03",
+    "before": ["catholicism"],
+    "after": ["anglicanism"],
+    "event": "act-of-supremacy"
+  },
+  {
+    "kind": "breakaway",
+    "date": "1609",
+    "before": ["anglicanism"],
+    "after": ["baptists"],
+    "note": "John Smyth's congregation in exile at Amsterdam."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1784",
+    "before": ["anglicanism"],
+    "after": ["methodism"],
+    "note": "The Methodist Episcopal Church is founded at Baltimore."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1906-04-09",
+    "before": ["methodism"],
+    "after": ["pentecostalism"],
+    "note": "The Azusa Street Revival in Los Angeles."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1666",
+    "before": ["eastern-orthodoxy"],
+    "after": ["old-believers"],
+    "event": "great-moscow-synod"
+  },
+  {
+    "kind": "breakaway",
+    "date": "1596",
+    "before": ["eastern-orthodoxy"],
+    "after": ["greek-catholicism"],
+    "event": "union-of-brest"
+  },
+  {
+    "kind": "breakaway",
+    "date": "1871",
+    "before": ["catholicism"],
+    "after": ["old-catholicism"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "657",
+    "before": ["early-islam"],
+    "after": ["kharijism"],
+    "event": "battle-of-siffin"
+  },
+  {
+    "kind": "dissolution",
+    "date": "900",
+    "before": ["kharijism"],
+    "after": [],
+    "note": "The militant Kharijites die out; only the Ibadis remain."
+  },
+  {
+    "kind": "breakaway",
+    "date": "686",
+    "before": ["kharijism"],
+    "after": ["ibadism"],
+    "note": "Abd Allah ibn Ibad breaks with the extremists."
+  },
+  {
+    "kind": "split",
+    "date": "661",
+    "before": ["early-islam"],
+    "after": ["sunni-islam", "shia-islam"],
+    "note": "Ali is murdered and Hasan gives way to Muawiya; the partisans of Ali keep their own imams."
+  },
+  {
+    "kind": "breakaway",
+    "date": "740",
+    "before": ["shia-islam"],
+    "after": ["zaydism"],
+    "note": "Zayd ibn Ali rises at Kufa and is killed."
+  },
+  {
+    "kind": "breakaway",
+    "date": "765",
+    "before": ["shia-islam"],
+    "after": ["ismailism"],
+    "note": "Jafar al-Sadiq dies; his followers divide over the succession."
+  },
+  {
+    "kind": "split",
+    "date": "1094",
+    "before": ["ismailism"],
+    "after": ["nizari-ismailism", "mustali-ismailism"],
+    "note": "The Fatimid caliph al-Mustansir dies; Nizar and al-Mustali both claim the imamate."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1017",
+    "before": ["ismailism"],
+    "after": ["druze"],
+    "note": "The divine call is proclaimed in Cairo under al-Hakim."
+  },
+  {
+    "kind": "breakaway",
+    "date": "859",
+    "before": ["shia-islam"],
+    "after": ["alawism"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "1889-03-23",
+    "before": ["sunni-islam"],
+    "after": ["ahmadiyya"],
+    "note": "The oath of allegiance at Ludhiana."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1844-05-23",
+    "before": ["shia-islam"],
+    "after": ["babism"],
+    "event": "declaration-of-the-bab"
+  },
+  {
+    "kind": "succession",
+    "date": "1863-04-22",
+    "before": ["babism"],
+    "after": ["bahai-faith"],
+    "event": "declaration-of-bahaullah",
+    "note": "Most Bábís follow Bahá'u'lláh; a minority, the Azalis, stay with his brother."
+  },
+  {
+    "kind": "breakaway",
+    "date": "400 BC",
+    "before": ["mazdaism"],
+    "after": ["zurvanism"]
+  },
+  {
+    "kind": "absorption",
+    "date": "1000",
+    "before": ["zurvanism"],
+    "after": ["mazdaism"],
+    "note": "The Zurvanite current fades in the ninth-century revival of the faith."
+  },
+  {
+    "kind": "breakaway",
+    "date": "494",
+    "before": ["mazdaism"],
+    "after": ["mazdakism"],
+    "note": "King Kavad I favours Mazdak."
+  },
+  {
+    "kind": "dissolution",
+    "date": "529",
+    "before": ["mazdakism"],
+    "after": [],
+    "note": "Khosrow, son of Kavad, has the Mazdakites massacred."
+  },
+  {
+    "kind": "syncretism",
+    "date": "240",
+    "before": ["mazdaism", "early-christianity", "mahayana"],
+    "after": ["manichaeism"],
+    "note": "Mani blends Zoroastrian dualism, the Christianity of his Elkesaite youth and Buddhist teaching."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1400",
+    "before": ["manichaeism"],
+    "after": [],
+    "note": "The last communities in southern China fade into Buddhism and folk religion."
+  },
+  {
+    "kind": "succession",
+    "date": "500 BC",
+    "before": ["vedic-religion"],
+    "after": ["brahmanism"],
+    "note": "The Upanishads turn the sacrifice inward; rebirth and release take centre stage."
+  },
+  {
+    "kind": "breakaway",
+    "date": "200 BC",
+    "before": ["brahmanism"],
+    "after": ["shaivism"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "200 BC",
+    "before": ["brahmanism"],
+    "after": ["vaishnavism"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "400",
+    "before": ["brahmanism"],
+    "after": ["shaktism"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "1160",
+    "before": ["shaivism"],
+    "after": ["lingayatism"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "1510",
+    "before": ["vaishnavism"],
+    "after": ["gaudiya-vaishnavism"]
+  },
+  {
+    "kind": "split",
+    "date": "320 BC",
+    "before": ["early-buddhism"],
+    "after": ["sthavira", "mahasanghika"],
+    "note": "After the council of Vaishali, the elders and the majority part ways over the discipline."
+  },
+  {
+    "kind": "succession",
+    "date": "250 BC",
+    "before": ["sthavira"],
+    "after": ["theravada"],
+    "note": "The council of Pataliputra under Ashoka."
+  },
+  {
+    "kind": "breakaway",
+    "date": "100 BC",
+    "before": ["mahasanghika"],
+    "after": ["mahayana"],
+    "note": "The first Mahayana sutras appear."
+  },
+  {
+    "kind": "absorption",
+    "date": "700",
+    "before": ["mahasanghika"],
+    "after": ["mahayana"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "600",
+    "before": ["mahayana"],
+    "after": ["vajrayana"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "402",
+    "before": ["mahayana"],
+    "after": ["pure-land"],
+    "note": "Huiyuan founds the White Lotus Society."
+  },
+  {
+    "kind": "breakaway",
+    "date": "520",
+    "before": ["mahayana"],
+    "after": ["chan-buddhism"],
+    "note": "Bodhidharma comes to China, as the tradition tells."
+  },
+  {
+    "kind": "split",
+    "date": "82",
+    "before": ["early-jainism"],
+    "after": ["digambara", "svetambara"],
+    "note": "The traditional date of the great schism."
+  },
+  {
+    "kind": "syncretism",
+    "date": "1582",
+    "before": ["sunni-islam", "brahmanism", "mazdaism", "svetambara"],
+    "after": ["din-i-ilahi"],
+    "note": "Debates in the House of Worship at Fatehpur Sikri."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1605",
+    "before": ["din-i-ilahi"],
+    "after": [],
+    "note": "It dies with Akbar."
+  },
+  {
+    "kind": "succession",
+    "date": "1046 BC",
+    "before": ["shang-religion"],
+    "after": ["zhou-religion"],
+    "note": "The Zhou conquer the Shang, claiming Heaven's mandate."
+  },
+  {
+    "kind": "succession",
+    "date": "221 BC",
+    "before": ["zhou-religion"],
+    "after": ["imperial-state-cult"],
+    "note": "Qin unifies China; the First Emperor takes the title of huangdi."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1912-02-12",
+    "before": ["imperial-state-cult"],
+    "after": [],
+    "note": "The last emperor abdicates."
+  },
+  {
+    "kind": "succession",
+    "date": "1200",
+    "before": ["classical-confucianism"],
+    "after": ["neo-confucianism"],
+    "note": "Zhu Xi's commentaries become the standard; examinations follow them from 1313."
+  },
+  {
+    "kind": "breakaway",
+    "date": "364",
+    "before": ["tianshi-dao"],
+    "after": ["shangqing"],
+    "note": "Yang Xi's revelations."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1167",
+    "before": ["tianshi-dao"],
+    "after": ["quanzhen"]
+  },
+  {
+    "kind": "syncretism",
+    "date": "700",
+    "before": ["shrine-shinto", "vajrayana"],
+    "after": ["shugendo"],
+    "note": "En no Gyoja, as the tradition tells."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1838",
+    "before": ["shrine-shinto"],
+    "after": ["tenrikyo"]
+  },
+  {
+    "kind": "breakaway",
+    "date": "1868",
+    "before": ["shrine-shinto"],
+    "after": ["state-shinto"],
+    "note": "The Meiji government separates kami and buddhas."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1945-12-15",
+    "before": ["state-shinto"],
+    "after": [],
+    "note": "The Shinto Directive of the occupation."
+  },
+  {
+    "kind": "syncretism",
+    "date": "1926",
+    "before": ["mahayana", "neo-confucianism", "tianshi-dao", "catholicism"],
+    "after": ["cao-dai"],
+    "note": "Proclaimed at Tay Ninh, in French Cochinchina."
+  },
+  {
+    "kind": "merger",
+    "date": "146 BC",
+    "before": ["greek-religion", "roman-religion"],
+    "after": ["greco-roman-religion"],
+    "note": "A simplification: by the conquest of Greece, the Roman gods have taken on the Greek ones and are worshipped as one."
+  },
+  {
+    "kind": "dissolution",
+    "date": "529",
+    "before": ["greco-roman-religion"],
+    "after": [],
+    "note": "Justinian closes the Academy of Athens; the last public cults fade in the sixth century."
+  },
+  {
+    "kind": "breakaway",
+    "date": "100",
+    "before": ["greco-roman-religion"],
+    "after": ["mithraism"]
+  },
+  {
+    "kind": "dissolution",
+    "date": "392",
+    "before": ["mithraism"],
+    "after": [],
+    "note": "Theodosius bans pagan sacrifice."
+  },
+  {
+    "kind": "dissolution",
+    "date": "600",
+    "before": ["celtic-religion"],
+    "after": [],
+    "note": "Ireland, the last Celtic land, is Christian by the seventh century."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1100",
+    "before": ["germanic-religion"],
+    "after": [],
+    "note": "The temple at Uppsala is gone; Sweden is Christian."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1168",
+    "before": ["slavic-religion"],
+    "after": [],
+    "note": "The Danes destroy the temple of Svantevit at Arkona."
+  },
+  {
+    "kind": "dissolution",
+    "date": "1413",
+    "before": ["baltic-religion"],
+    "after": [],
+    "note": "Samogitia, the last pagan land of Europe, is baptised."
+  },
+  {
+    "kind": "breakaway",
+    "date": "1346 BC",
+    "before": ["egyptian-religion"],
+    "after": ["atenism"]
+  },
+  {
+    "kind": "dissolution",
+    "date": "1332 BC",
+    "before": ["atenism"],
+    "after": [],
+    "note": "Tutankhamun restores Amun."
+  },
+  {
+    "kind": "dissolution",
+    "date": "537",
+    "before": ["egyptian-religion"],
+    "after": [],
+    "note": "Justinian closes the temple of Isis at Philae."
+  },
+  {
+    "kind": "dissolution",
+    "date": "400",
+    "before": ["mesopotamian-religion"],
+    "after": [],
+    "note": "The last temples fall silent; a few cults survive at Harran."
+  },
+  {
+    "kind": "dissolution",
+    "date": "400",
+    "before": ["canaanite-religion"],
+    "after": [],
+    "note": "The last Punic cults of North Africa give way to Christianity."
+  },
+  {
+    "kind": "dissolution",
+    "date": "julian:1521-08-13",
+    "before": ["aztec-religion"],
+    "after": [],
+    "event": "fall-of-tenochtitlan"
+  },
+  {
+    "kind": "dissolution",
+    "date": "1572",
+    "before": ["inca-religion"],
+    "after": [],
+    "note": "The fall of Vilcabamba, the last Inca state."
+  }
+]

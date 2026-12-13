@@ -205,7 +205,7 @@ describe("Earth", () => {
       .members.filter((m: any) => m.current);
     expect(faiths.map((m: any) => [m.member.id, m.standing])).toEqual([
       ["catholicism", "state faith"],
-      ["protestantism", "tolerated"],
+      ["calvinism", "tolerated"],
     ]);
     expect(france.polity.offices.filter((o: any) => o.current).map((o: any) => o.holder.id)).toEqual([
       "richelieu",

@@ -508,6 +508,10 @@ ul.inline {
 .chip.past {
   opacity: 0.6;
 }
+.chip.inherited {
+  border-style: dashed;
+  opacity: 0.85;
+}
 .chip.unmet {
   border-color: #d89b3a;
 }

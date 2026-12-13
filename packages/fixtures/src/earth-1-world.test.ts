@@ -105,8 +105,9 @@ describe("place tree", () => {
   });
 
   it("lists the children of a place", () => {
-    expect(world.childrenAt("china", at(1500)).sort()).toEqual(["beijing"]);
-    expect(world.childrenAt("china", at(-210)).sort()).toEqual(["beijing", "xianyang"]);
+    const shrines = ["mount-longhu", "mount-tai", "qufu", "wudang-mountains"];
+    expect(world.childrenAt("china", at(1500)).sort()).toEqual(["beijing", "lhasa", ...shrines]);
+    expect(world.childrenAt("china", at(-210)).sort()).toEqual(["beijing", ...shrines, "xianyang"]);
   });
 
   it("knows who controls a region at a given year", () => {
@@ -154,12 +155,16 @@ describe("filters", () => {
 
   it("finds the characters alive in 1500", () => {
     expect(run({ and: [{ type: ["character"] }, { existsAt: "$t" }] }, at(1500))).toEqual([
+      "chaitanya",
       "christopher-columbus",
+      "conrad-grebel",
+      "guru-nanak",
       "hernan-cortes",
       "leonardo-da-vinci",
       "martin-luther",
       "moctezuma-ii",
       "suleiman",
+      "ulrich-zwingli",
     ]);
   });
 
@@ -213,7 +218,7 @@ describe("filters", () => {
         },
         at(100),
       ),
-    ).toEqual(["alexandria", "athens", "london", "orleans", "paris", "rome"]);
+    ).toEqual(["alexandria", "athens", "canterbury", "london", "orleans", "paris", "rome", "thebes"]);
     expect(run({ covers: { place: "london", layer: "control" } }, at(1800))).toEqual(["united-kingdom"]);
   });
 });
@@ -229,7 +234,8 @@ describe("chronology: scope and automatic detail", () => {
     expect(shown).toContain("fall-of-constantinople");
     expect(shown).not.toContain("travels-of-marco-polo");
     expect(shown).not.toContain("revolutions-of-1848");
-    expect(r.hiddenCount).toBe(4);
+    // Minor events: Marco Polo, 1848, and the smaller councils and declarations of the faiths.
+    expect(r.hiddenCount).toBe(10);
   });
 
   it("returns events in chronological order", () => {

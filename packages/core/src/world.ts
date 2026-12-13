@@ -481,6 +481,39 @@ export class WorldIndex {
       .map((p) => p.block);
   }
 
+  /**
+   * The blocks an entry has at t, slot by slot, with what it inherits: a faith that sets nothing
+   * in a slot takes what its religion has there, and that religion what its family has. Only
+   * parents (in the hierarchy at t) whose type has the slot pass it on. `from` is the entry the
+   * pick belongs to: the entry itself, or the ancestor it comes from.
+   */
+  effectiveBlocksAt(entry: string, t: number): { slot: string; block: string; from: string; pick: Pick }[] {
+    const e = this.get(entry);
+    if (!e || !isValidAt(e.time, t)) return [];
+    const own = (id: string) => {
+      const life = this.get(id)?.time;
+      return this.picksOf(id).filter((p) => isValidAt(p.valid, t) && isValidAt(life, t));
+    };
+    const out = own(entry).map((pick) => ({ slot: pick.slot, block: pick.block, from: entry, pick }));
+    const filled = new Set(out.map((x) => x.slot));
+    const slots = new Map(this.data.blocks.slots.map((s) => [s.id, s]));
+    const hasSlot = (id: string, slot: string) => {
+      const type = this.get(id)?.type;
+      const s = slots.get(slot);
+      return !!type && !!s && s.appliesTo.some((a) => this.typeIsA(type, a));
+    };
+    for (const up of this.ancestorsAt(entry, t)) {
+      const got = new Set<string>();
+      for (const pick of own(up)) {
+        if (filled.has(pick.slot) || !hasSlot(entry, pick.slot) || !hasSlot(up, pick.slot)) continue;
+        out.push({ slot: pick.slot, block: pick.block, from: up, pick });
+        got.add(pick.slot);
+      }
+      for (const s of got) filled.add(s);
+    }
+    return out;
+  }
+
   /* ----------------------------- polities -------------------------- */
 
   /** The reign of a polity at t, if any (the first, when reigns overlap). */
@@ -616,7 +649,7 @@ export class WorldIndex {
     }
     if ("hasBlock" in filter) {
       const at = resolveTimeRef(filter.hasBlock.at, t);
-      const have = this.blocksAt(entry.id, at);
+      const have = this.effectiveBlocksAt(entry.id, at).map((x) => x.block);
       return filter.hasBlock.blocks.some((b) => have.includes(b));
     }
     if ("rules" in filter) {

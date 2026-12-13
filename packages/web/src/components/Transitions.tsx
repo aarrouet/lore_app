@@ -19,6 +19,7 @@ export const KIND_LABELS: Record<TransitionKind, string> = {
   succession: "Succession",
   partition: "Partition",
   dissolution: "Dissolution",
+  syncretism: "Syncretism",
 };
 
 /** "A", "A and B", "A, B and C", with links. */
@@ -32,7 +33,18 @@ function names(refs: Ref[], link: LinkFn): React.ReactNode {
 }
 
 /** One sentence saying what a transition meant for the entry `self`. */
-export function TransitionSentence({ tr, self, link }: { tr: TransitionView; self: string; link: LinkFn }) {
+export function TransitionSentence({
+  tr,
+  self,
+  link,
+  faith = false,
+}: {
+  tr: TransitionView;
+  self: string;
+  link: LinkFn;
+  /** A religion or faith: a breakaway reads as a heresy or sect, not lost land. */
+  faith?: boolean;
+}) {
   const others = (xs: Ref[]) => xs.filter((x) => x.id !== self);
   const before = names(tr.before, link);
   const after = names(tr.after, link);
@@ -45,6 +57,8 @@ export function TransitionSentence({ tr, self, link }: { tr: TransitionView; sel
         <>Broke away from {before}</>
       ) : tr.kind === "merger" ? (
         <>Formed by the merger of {before}</>
+      ) : tr.kind === "syncretism" ? (
+        <>Formed by blending {before}</>
       ) : (
         <>Succeeded {before}</>
       );
@@ -67,7 +81,17 @@ export function TransitionSentence({ tr, self, link }: { tr: TransitionView; sel
         <>Dissolved</>
       );
   } else if (tr.role === "lost") {
-    text = <>Lost {after}, which broke away</>;
+    const partners = others(tr.before);
+    text =
+      tr.kind === "syncretism" ? (
+        <>
+          Blended {partners.length > 0 && <>with {names(partners, link)} </>}into {after}
+        </>
+      ) : faith ? (
+        <>Gave rise to {after}, which broke away</>
+      ) : (
+        <>Lost {after}, which broke away</>
+      );
   } else {
     text =
       tr.kind === "partition" ? (
@@ -126,7 +150,8 @@ export function TransitionsSection({
       <ul className="transitions">
         {all.map((tr) => (
           <li key={tr.id} data-testid={`transition-${tr.role}`}>
-            <strong>{KIND_LABELS[tr.kind]}.</strong> <TransitionSentence tr={tr} self={self} link={link} />{" "}
+            <strong>{KIND_LABELS[tr.kind]}.</strong>{" "}
+            <TransitionSentence tr={tr} self={self} link={link} faith={view.isFaith} />{" "}
             <button className="link" onClick={() => setEditing(tr)}>
               Edit
             </button>

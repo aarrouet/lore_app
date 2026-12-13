@@ -71,6 +71,8 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
   if (!info) return null;
   const set = <K extends keyof EntryState>(k: K, v: EntryState[K]) => setState({ ...state, [k]: v });
   const isPlace = isA(info.types, state.type, "place");
+  /** Religion families, religions and faiths nest like places: a faith in its religion. */
+  const isFaith = isA(info.types, state.type, "religion");
   const isEvent = isA(info.types, state.type, "event");
   const dated = needsStartDate(state.type, info.types);
   const isPerson = info.types.find((t) => t.id === state.type)?.family === "person";
@@ -103,7 +105,7 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
       location: isEvent ? state.location : null,
       parentEvent: isEvent ? state.parentEvent : null,
     };
-    if (!isPlace) body.parents = [];
+    if (!isPlace && !isFaith) body.parents = [];
     try {
       const savedId = id
         ? (await api.updateEntry(world, id, body)).id
@@ -269,16 +271,16 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
         )}
       />
 
-      {isPlace && (
+      {(isPlace || isFaith) && (
         <Rows
-          legend="Inside"
+          legend={isFaith ? "Part of" : "Inside"}
           rows={state.parents}
           empty={{ parent: "" }}
           onChange={(rows) => set("parents", rows)}
           render={(row, update) => (
             <EntryPicker
               world={world}
-              label="Parent place"
+              label={isFaith ? "Parent religion" : "Parent place"}
               value={row.parent}
               onPick={(h) => update({ ...row, parent: h?.id ?? "" })}
             />

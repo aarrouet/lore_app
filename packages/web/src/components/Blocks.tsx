@@ -217,6 +217,18 @@ function SlotRow({
               </button>
             </li>
           ))}
+          {slot.inherited &&
+            !shown.some((p) => p.current) &&
+            slot.inherited.blocks.map((b) => (
+              <li
+                key={`inherited-${b.id}`}
+                className="chip inherited"
+                data-testid="inherited"
+                title={`${b.meaning}\nFrom ${slot.inherited!.from.name}; pick something here to change it.`}
+              >
+                {b.name} <small className="muted">from {slot.inherited!.from.name}</small>
+              </li>
+            ))}
           <li>
             <button className="link" aria-label={`Pick ${s.name}`} onClick={() => setOpen(!open)}>
               {open ? "Close" : "+ Pick"}

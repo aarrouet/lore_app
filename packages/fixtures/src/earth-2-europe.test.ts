@@ -121,7 +121,7 @@ describe("rulers and allegiances over time", () => {
     const standing = (y: number) =>
       world
         .membersAt("kingdom-of-france", at(y))
-        .filter((m) => m.member === "protestantism")
+        .filter((m) => m.member === "calvinism")
         .map((m) => m.standing);
     expect(standing(1570)).toEqual(["restricted"]);
     expect(standing(1600)).toEqual(["tolerated"]);
@@ -157,12 +157,12 @@ describe("rulers and allegiances over time", () => {
     ]);
   });
 
-  it("gives France a Protestant minority until 1685", () => {
+  it("gives France a Huguenot (Calvinist) minority until 1685", () => {
     const religion = (t: number) =>
       world.coveragesAt("paris", t, "religion").map((x) => [x.coverage.holder, x.coverage.share ?? null]);
     expect(religion(at(1600))).toEqual([
       ["catholicism", null],
-      ["protestantism", 10],
+      ["calvinism", 10],
     ]);
     expect(religion(at(1700))).toEqual([["catholicism", null]]);
   });
@@ -190,7 +190,18 @@ describe("blocks: traditions, doctrines, laws and traits", () => {
       .filter((e) => world.matches(e, { hasBlock: { blocks: ["clergy-married"] } }, at(1600)))
       .map((e) => e.id)
       .sort();
-    expect(married).toEqual(["calvinism", "protestantism"]);
+    // Own picks and inherited ones: Anglicans and Lutherans marry, so do the Orthodox; Catholics do not.
+    expect(married).toEqual(
+      expect.arrayContaining([
+        "anglicanism",
+        "calvinism",
+        "eastern-orthodoxy",
+        "protestantism",
+        "sunni-islam",
+      ]),
+    );
+    expect(married).not.toContain("catholicism");
+    expect(married).not.toContain("theravada");
     expect(world.blocksAt("feudal-monarchy", at(1600)).sort()).toEqual([
       "gov-monarchy",
       "ps-feudal",

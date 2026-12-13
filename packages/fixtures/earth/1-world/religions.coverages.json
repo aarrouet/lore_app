@@ -1,0 +1,614 @@
+[
+  {
+    "layer": "religion",
+    "place": "levant",
+    "holder": "israelite-religion",
+    "strength": "dominant",
+    "time": "1000 BC..516 BC"
+  },
+  {
+    "layer": "religion",
+    "place": "levant",
+    "holder": "second-temple-judaism",
+    "strength": "dominant",
+    "time": "516 BC..70"
+  },
+  {
+    "layer": "religion",
+    "place": "levant",
+    "holder": "rabbinic-judaism",
+    "strength": "minor",
+    "time": "70.."
+  },
+  {
+    "layer": "religion",
+    "place": "levant",
+    "holder": "early-christianity",
+    "strength": "dominant",
+    "time": "380..451"
+  },
+  {
+    "layer": "religion",
+    "place": "levant",
+    "holder": "chalcedonian-christianity",
+    "strength": "dominant",
+    "time": "451..638"
+  },
+  {
+    "layer": "religion",
+    "place": "levant",
+    "holder": "sunni-islam",
+    "strength": "dominant",
+    "time": "800..",
+    "note": "Islam becomes the majority faith slowly after the conquest of 638."
+  },
+  {
+    "layer": "religion",
+    "place": "egypt",
+    "holder": "egyptian-religion",
+    "strength": "dominant",
+    "time": "1000 BC..391"
+  },
+  {
+    "layer": "religion",
+    "place": "egypt",
+    "holder": "oriental-orthodoxy",
+    "strength": "dominant",
+    "time": "451..1000",
+    "note": "The Coptic Church."
+  },
+  {
+    "layer": "religion",
+    "place": "egypt",
+    "holder": "oriental-orthodoxy",
+    "strength": "minor",
+    "time": "1000..",
+    "note": "The Copts."
+  },
+  {
+    "layer": "religion",
+    "place": "egypt",
+    "holder": "sunni-islam",
+    "strength": "dominant",
+    "time": "1171.."
+  },
+  {
+    "layer": "religion",
+    "place": "egypt",
+    "holder": "ismailism",
+    "strength": "state",
+    "time": "969..1094",
+    "note": "The Fatimid caliphate."
+  },
+  {
+    "layer": "religion",
+    "place": "mesopotamia",
+    "holder": "mesopotamian-religion",
+    "strength": "dominant",
+    "time": "1000 BC..100"
+  },
+  {
+    "layer": "religion",
+    "place": "mesopotamia",
+    "holder": "church-of-the-east",
+    "strength": "major",
+    "time": "431..1258"
+  },
+  {
+    "layer": "religion",
+    "place": "mesopotamia",
+    "holder": "shia-islam",
+    "strength": "dominant",
+    "time": "1500.."
+  },
+  {
+    "layer": "religion",
+    "place": "persia",
+    "holder": "mazdaism",
+    "strength": "dominant",
+    "time": "550 BC..900"
+  },
+  {
+    "layer": "religion",
+    "place": "persia",
+    "holder": "mazdaism",
+    "strength": "minor",
+    "time": "900.."
+  },
+  {
+    "layer": "religion",
+    "place": "persia",
+    "holder": "manichaeism",
+    "strength": "minor",
+    "time": "240..600"
+  },
+  {
+    "layer": "religion",
+    "place": "persia",
+    "holder": "sunni-islam",
+    "strength": "dominant",
+    "time": "900..1501"
+  },
+  {
+    "layer": "religion",
+    "place": "persia",
+    "holder": "shia-islam",
+    "strength": "state",
+    "time": "1501..",
+    "note": "The Safavids make Twelver Shia the state faith."
+  },
+  {
+    "layer": "religion",
+    "place": "arabia",
+    "holder": "early-islam",
+    "strength": "dominant",
+    "time": "632..661"
+  },
+  {
+    "layer": "religion",
+    "place": "arabia",
+    "holder": "sunni-islam",
+    "strength": "dominant",
+    "time": "661.."
+  },
+  {
+    "layer": "religion",
+    "place": "arabia",
+    "holder": "ibadism",
+    "strength": "minor",
+    "time": "751..",
+    "note": "Oman."
+  },
+  {
+    "layer": "religion",
+    "place": "arabia",
+    "holder": "zaydism",
+    "strength": "minor",
+    "time": "897..",
+    "note": "Yemen."
+  },
+  {
+    "layer": "religion",
+    "place": "anatolia",
+    "holder": "chalcedonian-christianity",
+    "strength": "dominant",
+    "time": "451..julian:1054-07-16"
+  },
+  {
+    "layer": "religion",
+    "place": "anatolia",
+    "holder": "eastern-orthodoxy",
+    "strength": "dominant",
+    "time": "julian:1054-07-16..1400"
+  },
+  {
+    "layer": "religion",
+    "place": "anatolia",
+    "holder": "sunni-islam",
+    "strength": "dominant",
+    "time": "1400.."
+  },
+  {
+    "layer": "religion",
+    "place": "greece",
+    "holder": "greek-religion",
+    "strength": "dominant",
+    "time": "1200 BC..146 BC"
+  },
+  {
+    "layer": "religion",
+    "place": "greece",
+    "holder": "greco-roman-religion",
+    "strength": "dominant",
+    "time": "146 BC..400"
+  },
+  {
+    "layer": "religion",
+    "place": "greece",
+    "holder": "chalcedonian-christianity",
+    "strength": "dominant",
+    "time": "451..julian:1054-07-16"
+  },
+  {
+    "layer": "religion",
+    "place": "greece",
+    "holder": "eastern-orthodoxy",
+    "strength": "dominant",
+    "time": "julian:1054-07-16.."
+  },
+  {
+    "layer": "religion",
+    "place": "italy",
+    "holder": "roman-religion",
+    "strength": "dominant",
+    "time": "753 BC..146 BC"
+  },
+  {
+    "layer": "religion",
+    "place": "italy",
+    "holder": "greco-roman-religion",
+    "strength": "dominant",
+    "time": "146 BC..380"
+  },
+  {
+    "layer": "religion",
+    "place": "italy",
+    "holder": "catholicism",
+    "strength": "dominant",
+    "time": "julian:1054-07-16.."
+  },
+  {
+    "layer": "religion",
+    "place": "balkans",
+    "holder": "slavic-religion",
+    "strength": "dominant",
+    "time": "600..870"
+  },
+  {
+    "layer": "religion",
+    "place": "balkans",
+    "holder": "eastern-orthodoxy",
+    "strength": "dominant",
+    "time": "julian:1054-07-16.."
+  },
+  {
+    "layer": "religion",
+    "place": "balkans",
+    "holder": "bogomilism",
+    "strength": "minor",
+    "time": "950..1463"
+  },
+  {
+    "layer": "religion",
+    "place": "balkans",
+    "holder": "sunni-islam",
+    "strength": "minor",
+    "time": "1400.."
+  },
+  {
+    "layer": "religion",
+    "place": "france",
+    "holder": "celtic-religion",
+    "strength": "dominant",
+    "time": "800 BC..50 BC"
+  },
+  {
+    "layer": "religion",
+    "place": "france",
+    "holder": "greco-roman-religion",
+    "strength": "dominant",
+    "time": "50 BC..400"
+  },
+  {
+    "layer": "religion",
+    "place": "france",
+    "holder": "catharism",
+    "strength": "minor",
+    "time": "1143..1321",
+    "note": "Languedoc."
+  },
+  {
+    "layer": "religion",
+    "place": "british-isles",
+    "holder": "celtic-religion",
+    "strength": "dominant",
+    "time": "800 BC..600"
+  },
+  {
+    "layer": "religion",
+    "place": "british-isles",
+    "holder": "germanic-religion",
+    "strength": "major",
+    "time": "450..700",
+    "note": "The Anglo-Saxons."
+  },
+  {
+    "layer": "religion",
+    "place": "germany",
+    "holder": "germanic-religion",
+    "strength": "dominant",
+    "time": "500 BC..800"
+  },
+  {
+    "layer": "religion",
+    "place": "germany",
+    "holder": "chalcedonian-christianity",
+    "strength": "dominant",
+    "time": "800..julian:1054-07-16"
+  },
+  {
+    "layer": "religion",
+    "place": "russia",
+    "holder": "slavic-religion",
+    "strength": "dominant",
+    "time": "500..988"
+  },
+  {
+    "layer": "religion",
+    "place": "russia",
+    "holder": "eastern-orthodoxy",
+    "strength": "dominant",
+    "time": "julian:1054-07-16.."
+  },
+  {
+    "layer": "religion",
+    "place": "russia",
+    "holder": "old-believers",
+    "strength": "minor",
+    "time": "1666.."
+  },
+  {
+    "layer": "religion",
+    "place": "central-europe",
+    "holder": "baltic-religion",
+    "strength": "dominant",
+    "time": "500 BC..1413",
+    "note": "Prussia and Lithuania."
+  },
+  {
+    "layer": "religion",
+    "place": "iberia",
+    "holder": "catholicism",
+    "strength": "dominant",
+    "time": "julian:1054-07-16.."
+  },
+  {
+    "layer": "religion",
+    "place": "iberia",
+    "holder": "sunni-islam",
+    "strength": "major",
+    "time": "711..1492"
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "vedic-religion",
+    "strength": "dominant",
+    "time": "1500 BC..500 BC"
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "brahmanism",
+    "strength": "major",
+    "time": "500 BC.."
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "shaivism",
+    "strength": "major",
+    "time": "200 BC.."
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "vaishnavism",
+    "strength": "major",
+    "time": "200 BC.."
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "early-buddhism",
+    "strength": "minor",
+    "time": "528 BC..320 BC"
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "theravada",
+    "strength": "major",
+    "time": "250 BC..1200"
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "mahayana",
+    "strength": "minor",
+    "time": "100 BC..1200"
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "svetambara",
+    "strength": "minor",
+    "time": "82.."
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "digambara",
+    "strength": "minor",
+    "time": "82.."
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "sunni-islam",
+    "strength": "major",
+    "time": "1206.."
+  },
+  {
+    "layer": "religion",
+    "place": "india",
+    "holder": "sikhism",
+    "strength": "minor",
+    "time": "1499.."
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "shang-religion",
+    "strength": "dominant",
+    "time": "1600 BC..1046 BC"
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "zhou-religion",
+    "strength": "dominant",
+    "time": "1046 BC..221 BC"
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "imperial-state-cult",
+    "strength": "state",
+    "time": "221 BC..1912-02-12"
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "chinese-folk-religion",
+    "strength": "dominant"
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "classical-confucianism",
+    "strength": "major",
+    "time": "136 BC..1200"
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "neo-confucianism",
+    "strength": "major",
+    "time": "1200..1905"
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "mahayana",
+    "strength": "major",
+    "time": "300.."
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "chan-buddhism",
+    "strength": "minor",
+    "time": "520.."
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "tianshi-dao",
+    "strength": "major",
+    "time": "142.."
+  },
+  {
+    "layer": "religion",
+    "place": "china",
+    "holder": "quanzhen",
+    "strength": "minor",
+    "time": "1167.."
+  },
+  {
+    "layer": "religion",
+    "place": "mongolia",
+    "holder": "vajrayana",
+    "strength": "dominant",
+    "time": "1578.."
+  },
+  {
+    "layer": "religion",
+    "place": "japan",
+    "holder": "shrine-shinto",
+    "strength": "dominant",
+    "time": "300.."
+  },
+  {
+    "layer": "religion",
+    "place": "japan",
+    "holder": "mahayana",
+    "strength": "major",
+    "time": "552.."
+  },
+  {
+    "layer": "religion",
+    "place": "japan",
+    "holder": "state-shinto",
+    "strength": "state",
+    "time": "1868..1945-12-15"
+  },
+  {
+    "layer": "religion",
+    "place": "north-africa",
+    "holder": "canaanite-religion",
+    "strength": "dominant",
+    "time": "814 BC..146 BC",
+    "note": "Carthage."
+  },
+  {
+    "layer": "religion",
+    "place": "north-africa",
+    "holder": "sunni-islam",
+    "strength": "dominant",
+    "time": "800.."
+  },
+  {
+    "layer": "religion",
+    "place": "mesoamerica",
+    "holder": "maya-religion",
+    "strength": "dominant",
+    "time": "1000 BC..1521"
+  },
+  {
+    "layer": "religion",
+    "place": "mesoamerica",
+    "holder": "aztec-religion",
+    "strength": "dominant",
+    "time": "1428..julian:1521-08-13"
+  },
+  {
+    "layer": "religion",
+    "place": "mesoamerica",
+    "holder": "catholicism",
+    "strength": "dominant",
+    "time": "julian:1521-08-13.."
+  },
+  {
+    "layer": "religion",
+    "place": "andes",
+    "holder": "andean-religion",
+    "strength": "dominant",
+    "time": "1200 BC..1533"
+  },
+  {
+    "layer": "religion",
+    "place": "andes",
+    "holder": "inca-religion",
+    "strength": "state",
+    "time": "1438..1533"
+  },
+  {
+    "layer": "religion",
+    "place": "andes",
+    "holder": "catholicism",
+    "strength": "dominant",
+    "time": "1533.."
+  },
+  {
+    "layer": "religion",
+    "place": "north-america",
+    "holder": "protestantism",
+    "strength": "dominant",
+    "time": "1607.."
+  },
+  {
+    "layer": "religion",
+    "place": "north-america",
+    "holder": "catholicism",
+    "strength": "major",
+    "time": "1607.."
+  },
+  {
+    "layer": "religion",
+    "place": "north-america",
+    "holder": "latter-day-saints",
+    "strength": "minor",
+    "time": "1847.."
+  }
+]

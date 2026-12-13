@@ -13,6 +13,11 @@
  * | succession  | 1             | 1 new              | ends, replaced            |
  * | partition   | 1             | 2+ existing        | ends; its land is shared  |
  * | dissolution | 1             | none               | ends with no successor    |
+ * | syncretism  | 2+            | 1 new              | all carry on              |
+ *
+ * Faiths use the same kinds: a heresy or a sect is a breakaway (the parent faith carries on), a
+ * reformation is a succession, a schism that leaves no continuing side is a split, and a faith
+ * that blends two or more others without ending them is a syncretism.
  */
 import { z } from "zod";
 import { type DateSpan, DateSpanSchema } from "./dates.js";
@@ -26,6 +31,7 @@ export const TRANSITION_KINDS = [
   "succession",
   "partition",
   "dissolution",
+  "syncretism",
 ] as const;
 export type TransitionKind = (typeof TRANSITION_KINDS)[number];
 
@@ -111,6 +117,13 @@ export const TRANSITION_RULES: Record<TransitionKind, Rule> = {
     after: [0, 0],
     beforeEnds: true,
     afterBegins: false,
+  },
+  syncretism: {
+    explain: "A new entry blends two or more others, which all carry on.",
+    before: [2, MANY],
+    after: [1, 1],
+    beforeEnds: false,
+    afterBegins: true,
   },
 };
 

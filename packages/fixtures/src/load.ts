@@ -242,7 +242,12 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       .filter((f) => f.endsWith(".json"))
       .sort()) {
       const raw = readJson(join(dir, file));
-      if (file === "governance.json") {
+      // "blocks.json" or "religions.blocks.json": the part before the last dot names the kind.
+      const kind = file
+        .replace(/\.json$/, "")
+        .split(".")
+        .pop();
+      if (kind === "governance") {
         const parsed = GovernanceFixtureSchema.safeParse(raw);
         if (!parsed.success) throw new Error(`${level}/${file}: ${parsed.error.message}`);
         governanceFixtures.push({ fixture: parsed.data, file: `${level}/${file}` });
@@ -251,19 +256,19 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       if (!Array.isArray(raw)) throw new Error(`${level}/${file} must contain a list`);
       raw.forEach((item, i) => {
         const where = `${level}/${file} item ${i}`;
-        if (file === "blocks.json") {
+        if (kind === "blocks") {
           const parsed = PickFixtureSchema.safeParse(item);
           if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
           pickFixtures.push({ fixture: parsed.data, file: where });
-        } else if (file === "coverages.json") {
+        } else if (kind === "coverages") {
           const parsed = CoverageFixtureSchema.safeParse(item);
           if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
           coverageFixtures.push({ fixture: parsed.data, file: where });
-        } else if (file === "transitions.json") {
+        } else if (kind === "transitions") {
           const parsed = TransitionFixtureSchema.safeParse(item);
           if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
           transitionFixtures.push({ fixture: parsed.data, file: where });
-        } else if (file === "relations.json") {
+        } else if (kind === "relations") {
           const parsed = RelationFixtureSchema.safeParse(item);
           if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
           relationFixtures.push({ fixture: parsed.data, file: where });

@@ -1,0 +1,405 @@
+[
+  {
+    "key": "mount-gerizim",
+    "type": "landmark",
+    "title": "Mount Gerizim",
+    "time": "10000 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "levant"
+      }
+    ],
+    "summary": "Mountain above Nablus, holy to the Samaritans."
+  },
+  {
+    "key": "varanasi",
+    "type": "city",
+    "title": "Varanasi",
+    "time": "c.1200 BC..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "india"
+      }
+    ],
+    "summary": "Holy city on the Ganges, the city of Shiva."
+  },
+  {
+    "key": "bodh-gaya",
+    "type": "village",
+    "title": "Bodh Gaya",
+    "time": "c.500 BC..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "india"
+      }
+    ],
+    "summary": "Where the Buddha reached awakening under the Bodhi tree."
+  },
+  {
+    "key": "amritsar",
+    "type": "city",
+    "title": "Amritsar",
+    "time": "1577..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "india"
+      }
+    ],
+    "summary": "City of the Golden Temple, centre of the Sikh faith."
+  },
+  {
+    "key": "shravanabelagola",
+    "type": "village",
+    "title": "Shravanabelagola",
+    "time": "c.300 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "india"
+      }
+    ],
+    "summary": "Jain pilgrimage town with the great statue of Bahubali."
+  },
+  {
+    "key": "palitana",
+    "type": "city",
+    "title": "Palitana",
+    "time": "c.500..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "india"
+      }
+    ],
+    "summary": "Svetambara temple city on Shatrunjaya hill."
+  },
+  {
+    "key": "fatehpur-sikri",
+    "type": "city",
+    "title": "Fatehpur Sikri",
+    "time": "1571..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "india"
+      }
+    ],
+    "summary": "Akbar's capital, with the House of Worship."
+  },
+  {
+    "key": "lhasa",
+    "type": "city",
+    "title": "Lhasa",
+    "time": "c.637..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "china"
+      }
+    ],
+    "summary": "Capital of Tibet, with the Jokhang and the Potala."
+  },
+  {
+    "key": "mount-tai",
+    "type": "landmark",
+    "title": "Mount Tai",
+    "time": "10000 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "china"
+      }
+    ],
+    "summary": "The most sacred of the Five Great Mountains, where emperors worshipped Heaven."
+  },
+  {
+    "key": "qufu",
+    "type": "city",
+    "title": "Qufu",
+    "time": "c.1100 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "china"
+      }
+    ],
+    "summary": "Home town of Confucius, with his temple and family mansion."
+  },
+  {
+    "key": "mount-longhu",
+    "type": "landmark",
+    "title": "Mount Longhu",
+    "time": "10000 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "china"
+      }
+    ],
+    "summary": "Dragon Tiger Mountain, seat of the Celestial Masters."
+  },
+  {
+    "key": "wudang-mountains",
+    "type": "landmark",
+    "title": "Wudang Mountains",
+    "time": "10000 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "china"
+      }
+    ],
+    "summary": "Taoist mountain of temples and martial arts."
+  },
+  {
+    "key": "ise-grand-shrine",
+    "type": "landmark",
+    "title": "Ise Grand Shrine",
+    "time": "c.4 BC..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "japan"
+      }
+    ],
+    "summary": "The shrine of Amaterasu, rebuilt every twenty years."
+  },
+  {
+    "key": "tay-ninh",
+    "type": "city",
+    "title": "Tây Ninh",
+    "time": "c.1700..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "asia"
+      }
+    ],
+    "summary": "Seat of the Cao Dai Holy See."
+  },
+  {
+    "key": "karbala",
+    "type": "city",
+    "title": "Karbala",
+    "time": "c.600..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "mesopotamia"
+      }
+    ],
+    "summary": "Where Husayn was killed in 680; his shrine is a Shia pilgrimage."
+  },
+  {
+    "key": "najaf",
+    "type": "city",
+    "title": "Najaf",
+    "time": "c.700..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "mesopotamia"
+      }
+    ],
+    "summary": "City of the shrine of Ali and of the Shia seminaries."
+  },
+  {
+    "key": "yazd",
+    "type": "city",
+    "title": "Yazd",
+    "time": "c.300..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "persia"
+      }
+    ],
+    "summary": "Desert city of the Zoroastrian fire temples."
+  },
+  {
+    "key": "shiraz",
+    "type": "city",
+    "title": "Shiraz",
+    "time": "c.700..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "persia"
+      }
+    ],
+    "summary": "City of poets, where the Báb declared his mission."
+  },
+  {
+    "key": "haifa",
+    "type": "city",
+    "title": "Haifa",
+    "time": "c.1300 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "levant"
+      }
+    ],
+    "summary": "Port on Mount Carmel, world centre of the Bahá'í Faith."
+  },
+  {
+    "key": "nippur",
+    "type": "city",
+    "title": "Nippur",
+    "time": "c.5000 BC..c.800",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "mesopotamia"
+      }
+    ],
+    "summary": "Sacred city of Enlil."
+  },
+  {
+    "key": "thebes",
+    "type": "city",
+    "title": "Thebes",
+    "time": "c.3200 BC..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "egypt"
+      }
+    ],
+    "summary": "City of Amun, with the temples of Karnak and Luxor."
+  },
+  {
+    "key": "philae",
+    "type": "landmark",
+    "title": "Philae",
+    "time": "c.380 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "egypt"
+      }
+    ],
+    "summary": "Island temple of Isis, the last pagan temple of Egypt."
+  },
+  {
+    "key": "delphi",
+    "type": "landmark",
+    "title": "Delphi",
+    "time": "c.1400 BC..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "greece"
+      }
+    ],
+    "summary": "Sanctuary of Apollo and his oracle, the navel of the world."
+  },
+  {
+    "key": "teotihuacan",
+    "type": "ruin",
+    "title": "Teotihuacan",
+    "time": "c.100 BC..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "mesoamerica"
+      }
+    ],
+    "summary": "Great city of the pyramids of the Sun and Moon, a place of pilgrimage for the Aztecs."
+  },
+  {
+    "key": "salt-lake-city",
+    "type": "city",
+    "title": "Salt Lake City",
+    "time": "1847..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "north-america"
+      }
+    ],
+    "summary": "City founded by the Latter Day Saints."
+  },
+  {
+    "key": "hill-of-tara",
+    "type": "landmark",
+    "title": "Hill of Tara",
+    "time": "10000 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "british-isles"
+      }
+    ],
+    "summary": "Seat of the high kings of Ireland."
+  },
+  {
+    "key": "canterbury",
+    "type": "city",
+    "title": "Canterbury",
+    "time": "c.50..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "british-isles"
+      }
+    ],
+    "summary": "See of the archbishop, primate of the Church of England."
+  },
+  {
+    "key": "mount-athos",
+    "type": "landmark",
+    "title": "Mount Athos",
+    "time": "10000 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "greece"
+      }
+    ],
+    "summary": "The holy mountain of Orthodox monks."
+  },
+  {
+    "key": "arkona",
+    "type": "landmark",
+    "title": "Cape Arkona",
+    "time": "10000 BC..",
+    "importance": 2,
+    "parents": [
+      {
+        "key": "germany"
+      }
+    ],
+    "summary": "Cape on Rügen with the temple of Svantevit."
+  },
+  {
+    "key": "santiago-de-compostela",
+    "type": "city",
+    "title": "Santiago de Compostela",
+    "time": "c.830..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "iberia"
+      }
+    ],
+    "summary": "Shrine of Saint James at the end of the Way."
+  },
+  {
+    "key": "geneva",
+    "type": "city",
+    "title": "Geneva",
+    "time": "c.120 BC..",
+    "importance": 3,
+    "parents": [
+      {
+        "key": "central-europe"
+      }
+    ],
+    "summary": "Calvin's city, the Protestant Rome."
+  }
+]

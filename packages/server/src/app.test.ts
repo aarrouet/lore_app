@@ -214,6 +214,7 @@ describe("entries", () => {
     ]);
     expect(v.events.map((e: { id: string }) => e.id)).toEqual([
       "founding-of-constantinople",
+      "east-west-schism",
       "fall-of-constantinople",
     ]);
     expect(v.backlinks.map((b: { id: string }) => b.id).sort()).toEqual(["byzantine-empire", "roman-empire"]);
