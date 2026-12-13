@@ -38,7 +38,14 @@ import {
   spanFromParts,
   toCalendarDate,
   lineageOf,
+  type EndKind,
+  type StartKind,
+  PERSON_RELATION_KINDS,
+  boundsProblem,
+  convertPersonRelations,
+  defaultEndKind,
 } from "@lore/core";
+import { PeopleStore } from "./people-db.js";
 import { InputError, NotFoundError } from "../errors.js";
 import {
   type EntryCreate,
@@ -71,6 +78,8 @@ interface EntryRow {
   time_end: number | null;
   time_start_span: string | null;
   time_end_span: string | null;
+  start_kind: StartKind;
+  end_kind: EndKind;
   created_at: string;
   updated_at: string;
 }
@@ -129,9 +138,18 @@ export class WorldDb {
     ctx: DateTextContext;
   } | null = null;
   private typeCache: EntryType[] | null = null;
+  /** Family, partners, bonds and roles between people. */
+  readonly people: PeopleStore;
 
   private constructor(db: Database.Database) {
     this.db = db;
+    this.people = new PeopleStore(db, {
+      parseTime: (text, what) => this.parseTime(text, what),
+      dateContext: () => this.dateContext(),
+      requireEntry: (id, what) => this.requireEntry(id, what),
+      isPerson: (id) => this.isPerson(id),
+      title: (id) => this.titles([id]).get(id) ?? id,
+    });
   }
 
   static open(file: string): WorldDb {
@@ -139,7 +157,59 @@ export class WorldDb {
     db.pragma("journal_mode = WAL");
     db.pragma("foreign_keys = ON");
     migrate(db, WORLD_MIGRATIONS);
-    return new WorldDb(db);
+    const w = new WorldDb(db);
+    w.convertPersonRelations();
+    return w;
+  }
+
+  /** Is this entry a person (any type of the person family: character, deity...)? */
+  isPerson(id: string): boolean {
+    const row = this.db.prepare("SELECT type FROM entries WHERE id = ?").get(id) as
+      { type: string } | undefined;
+    return !!row && this.types().find((t) => t.id === row.type)?.family === "person";
+  }
+
+  /**
+   * Older worlds stored family and friendships as generic relations (parent of, spouse of,
+   * friend of...). Between two people, those become parentages, partnerships, bond phases and
+   * role links. Runs on open; does nothing once converted.
+   */
+  private convertPersonRelations(): void {
+    const kinds = PERSON_RELATION_KINDS as readonly string[];
+    const rows = this.db
+      .prepare(`SELECT * FROM relations WHERE kind IN (${kinds.map(() => "?").join(", ")}) ORDER BY rowid`)
+      .all(...kinds) as (SpannedRow & {
+      id: string;
+      kind: string;
+      from_id: string;
+      to_id: string;
+      role: string | null;
+      note: string | null;
+    })[];
+    const relations = rows
+      .filter((r) => this.isPerson(r.from_id) && this.isPerson(r.to_id))
+      .map((r) => ({
+        id: r.id,
+        kind: r.kind,
+        from: r.from_id,
+        to: r.to_id,
+        ...(r.role ? { role: r.role } : {}),
+        ...(r.note ? { note: r.note } : {}),
+        ...rowRange(r),
+      }));
+    if (!relations.length) return;
+    const { people } = convertPersonRelations(
+      relations,
+      () => true,
+      () => ulid().toLowerCase(),
+      this.people.data(),
+    );
+    this.db.transaction(() => {
+      const del = this.db.prepare("DELETE FROM relations WHERE id = ?");
+      for (const r of relations) del.run(r.id);
+      this.people.clearAll();
+      this.people.insertAll(people);
+    })();
   }
 
   close(): void {
@@ -206,8 +276,8 @@ export class WorldDb {
         insKind.run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0, k.persistence);
 
       const insEntry = this.db.prepare(`INSERT INTO entries
-        (id, type, title, summary, body, body_text, importance, status, time_start, time_end, time_start_span, time_end_span, created_at, updated_at)
-        VALUES (@id, @type, @title, @summary, @body, @body_text, @importance, @status, @time_start, @time_end, @time_start_span, @time_end_span, @at, @at)`);
+        (id, type, title, summary, body, body_text, importance, status, time_start, time_end, time_start_span, time_end_span, start_kind, end_kind, created_at, updated_at)
+        VALUES (@id, @type, @title, @summary, @body, @body_text, @importance, @status, @time_start, @time_end, @time_start_span, @time_end_span, @start_kind, @end_kind, @at, @at)`);
       const at = now();
       for (const e of data.entries) {
         insEntry.run({
@@ -223,6 +293,8 @@ export class WorldDb {
           time_end: e.time?.end ?? null,
           time_start_span: json(e.timeStart),
           time_end_span: json(e.timeEnd),
+          start_kind: e.startKind ?? "date",
+          end_kind: e.endKind ?? defaultEndKind(e.time?.end != null),
           at,
         });
         this.insertAliases(e.id, e.aliases);
@@ -242,7 +314,15 @@ export class WorldDb {
       const insRel = this.db
         .prepare(`INSERT INTO relations (id, kind, from_id, to_id, role, note, valid_start, valid_end, start_span, end_span)
         VALUES (@id, @kind, @from, @to, @role, @note, @valid_start, @valid_end, @start_span, @end_span)`);
-      for (const r of data.relations) {
+      const family = new Map(data.types.map((t) => [t.id, t.family]));
+      const personIds = new Set(data.entries.filter((e) => family.get(e.type) === "person").map((e) => e.id));
+      const converted = convertPersonRelations(
+        data.relations,
+        (id) => personIds.has(id),
+        () => ulid().toLowerCase(),
+        data.people,
+      );
+      for (const r of converted.kept) {
         insRel.run({
           id: r.id,
           kind: r.kind,
@@ -263,6 +343,7 @@ export class WorldDb {
       );
       for (const d of data.events) insEvent.run(d.entry, d.location ?? null, d.parent ?? null);
       for (const t of data.transitions) this.insertTransition(t);
+      this.people.insertAll(converted.people);
       for (const e of data.entries) {
         this.writeMentions(e.id, e.body);
         this.refreshSearch(e.id);
@@ -333,6 +414,7 @@ export class WorldDb {
         ...(d.parent_event_id ? { parent: d.parent_event_id } : {}),
       })),
       transitions: this.transitions(),
+      people: this.people.data(),
     });
   }
 
@@ -438,6 +520,7 @@ export class WorldDb {
           u.run(s?.start ?? null, e?.end ?? null, json(s), json(e), r.rid);
         }
       }
+      this.people.reencodePhases(fix);
     });
     tx();
     this.calendarCache = null;
@@ -568,6 +651,8 @@ export class WorldDb {
     if (ts) entry.timeStart = ts;
     if (te) entry.timeEnd = te;
     if (row.body) entry.body = JSON.parse(row.body);
+    if (row.start_kind !== "date") entry.startKind = row.start_kind;
+    if (row.end_kind !== defaultEndKind(row.time_end !== null)) entry.endKind = row.end_kind;
     return entry;
   }
 
@@ -607,6 +692,8 @@ export class WorldDb {
       status: e.status,
       tags: e.tags,
       time: rangeToText(e.timeStart, e.timeEnd, ctx),
+      startKind: e.startKind ?? "date",
+      endKind: e.endKind ?? defaultEndKind(e.time?.end != null),
       aliases: e.aliases.map((a) => withTime({ name: a.name }, a.spans)),
       fields: values.map((v) =>
         withTime({ field: v.field, value: JSON.parse(v.value) as FieldValue }, rowRange(v).spans),
@@ -652,18 +739,20 @@ export class WorldDb {
     this.db.transaction(() => {
       this.applyPatch(id, patch);
       // Older entries may lack a start; only insist when the dates or the type are being edited.
-      if (patch.time !== undefined || patch.type !== undefined) this.requireStartDate(id);
+      if (patch.time !== undefined || patch.type !== undefined || patch.startKind !== undefined)
+        this.requireStartDate(id);
     })();
   }
 
   private requireStartDate(id: string): void {
-    const row = this.db.prepare("SELECT type, time_start FROM entries WHERE id = ?").get(id) as {
+    const row = this.db.prepare("SELECT type, time_start, start_kind FROM entries WHERE id = ?").get(id) as {
       type: string;
       time_start: number | null;
+      start_kind: StartKind;
     };
-    if (row.time_start === null && needsStartDate(row.type, this.types()))
+    if (row.time_start === null && row.start_kind !== "beginning" && needsStartDate(row.type, this.types()))
       throw new InputError(
-        "An in-world entry needs a start date, for example 1574, 44 BC or c.1440. Leave the end empty if it still exists.",
+        "An in-world entry needs a start date, for example 1574, 44 BC or c.1440, or “since the beginning”. Leave the end empty if it still exists.",
       );
   }
 
@@ -694,7 +783,7 @@ export class WorldDb {
     return this.db
       .prepare(
         `SELECT id, type, title, summary, importance, status FROM entries
-         WHERE time_start IS NULL AND type NOT IN (${meta.map(() => "?").join(", ") || "''"})
+         WHERE time_start IS NULL AND start_kind <> 'beginning' AND type NOT IN (${meta.map(() => "?").join(", ") || "''"})
          ORDER BY title COLLATE NOCASE`,
       )
       .all(...meta) as EntrySummary[];
@@ -727,6 +816,27 @@ export class WorldDb {
       set("time_end", r?.valid.end ?? null);
       set("time_start_span", json(r?.spans.start));
       set("time_end_span", json(r?.spans.end));
+    }
+    if (patch.time !== undefined || patch.startKind !== undefined || patch.endKind !== undefined) {
+      const cur = this.db
+        .prepare("SELECT time_start, time_end, start_kind, end_kind FROM entries WHERE id = ?")
+        .get(id) as {
+        time_start: number | null;
+        time_end: number | null;
+        start_kind: StartKind;
+        end_kind: EndKind;
+      };
+      const hasStart = patch.time !== undefined ? params.time_start != null : cur.time_start !== null;
+      const hasEnd = patch.time !== undefined ? params.time_end != null : cur.time_end !== null;
+      const startKind = patch.startKind ?? (hasStart ? "date" : cur.start_kind);
+      let endKind: EndKind;
+      if (patch.endKind) endKind = patch.endKind;
+      else if (hasEnd) endKind = cur.end_kind === "before" ? "before" : "date";
+      else endKind = cur.end_kind === "unknown" ? "unknown" : "still";
+      const problem = boundsProblem(startKind, endKind, hasStart, hasEnd);
+      if (problem) throw new InputError(problem);
+      set("start_kind", startKind);
+      set("end_kind", endKind);
     }
     sets.push("updated_at = @at");
     this.db.prepare(`UPDATE entries SET ${sets.join(", ")} WHERE id = @id`).run(params);
@@ -846,6 +956,36 @@ export class WorldDb {
     this.requireEntry(input.from, "Relation source");
     this.requireEntry(input.to, "Relation target");
     if (input.from === input.to) throw new InputError("A relation needs two different entries");
+    if (
+      (PERSON_RELATION_KINDS as readonly string[]).includes(kind.id) &&
+      this.isPerson(input.from) &&
+      this.isPerson(input.to)
+    ) {
+      // Between two people, family and friendship live in the people model.
+      const time = this.parseTime(input.time, "Relation time");
+      const before = this.people.data();
+      const { people } = convertPersonRelations(
+        [
+          {
+            id: "new",
+            kind: kind.id,
+            from: input.from,
+            to: input.to,
+            ...(input.role?.trim() ? { role: input.role.trim() } : {}),
+            ...(input.note?.trim() ? { note: input.note.trim() } : {}),
+            ...(time ? { valid: time.valid, spans: time.spans } : {}),
+          },
+        ],
+        () => true,
+        () => ulid().toLowerCase(),
+        before,
+      );
+      this.db.transaction(() => {
+        this.people.clearAll();
+        this.people.insertAll(people);
+      })();
+      return "people";
+    }
     const id = ulid().toLowerCase();
     const time = this.parseTime(input.time, "Relation time");
     this.db

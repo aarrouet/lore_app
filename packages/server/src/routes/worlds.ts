@@ -62,6 +62,8 @@ export function worldRoutes(registry: WorldRegistry): FastifyPluginAsync {
         span: w.timeSpan(),
         missingStart: w.missingStartDates().length,
         tags: w.tags(),
+        /** Sentiment labels this world added to the default ones. */
+        sentimentLabels: w.people.customSentiments(),
       };
     });
 

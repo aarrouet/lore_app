@@ -1,6 +1,6 @@
 /** Shapes accepted by the API when creating or editing entries. Dates are text (see @lore/core dates). */
 import { z } from "zod";
-import { FieldValueSchema, STATUSES, TRANSITION_KINDS } from "@lore/core";
+import { EndKindSchema, FieldValueSchema, STATUSES, StartKindSchema, TRANSITION_KINDS } from "@lore/core";
 
 const timeText = z.string().max(200);
 
@@ -15,6 +15,10 @@ export const EntryPatchSchema = z
     tags: z.array(z.string().trim().min(1).max(60)).max(100).optional(),
     /** Lifespan or date, e.g. "356 BC..323 BC". Empty text clears it. */
     time: timeText.optional(),
+    /** "beginning": exists since the beginning, with no start date. */
+    startKind: StartKindSchema.optional(),
+    /** "still" existing, "unknown", ended "before" its end date, or a plain end "date". */
+    endKind: EndKindSchema.optional(),
     aliases: z
       .array(z.object({ name: z.string().trim().min(1).max(300), time: timeText.optional() }).strict())
       .optional(),

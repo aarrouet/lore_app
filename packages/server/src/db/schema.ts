@@ -169,6 +169,133 @@ export const WORLD_MIGRATIONS: readonly string[] = [
   );
   CREATE INDEX transition_sides_entry ON transition_sides(entry_id);
   `,
+  /* 4: people: start and end kinds, parentages, partnerships, bonds, role links */ `
+  ALTER TABLE entries ADD COLUMN start_kind TEXT NOT NULL DEFAULT 'date'
+    CHECK (start_kind IN ('date', 'beginning'));
+  ALTER TABLE entries ADD COLUMN end_kind TEXT NOT NULL DEFAULT 'date'
+    CHECK (end_kind IN ('date', 'still', 'unknown', 'before'));
+  UPDATE entries SET end_kind = 'still' WHERE time_end IS NULL;
+
+  INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort)
+    SELECT 'person', 'gender', 'Gender', 'choice', 1, '["Male","Female","Neutral","Other","Unknown"]', 4
+    WHERE EXISTS (SELECT 1 FROM entry_types WHERE id = 'person');
+  INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort)
+    SELECT 'person', 'fate', 'Fate', 'choice', 1,
+      '["Alive","Missing","Presumed dead","Dead","Undead","Ascended","Imprisoned"]', 5
+    WHERE EXISTS (SELECT 1 FROM entry_types WHERE id = 'person');
+  INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort)
+    SELECT 'person', 'death_cause', 'Cause of death', 'choice', 0,
+      '["Natural","Illness","Killed","Executed","Accident","Suicide","Sacrificed","Unknown","Other"]', 6
+    WHERE EXISTS (SELECT 1 FROM entry_types WHERE id = 'person');
+  INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort)
+    SELECT 'person', 'death_place', 'Place of death', 'entry', 0, NULL, 7
+    WHERE EXISTS (SELECT 1 FROM entry_types WHERE id = 'person');
+
+  CREATE TABLE unnamed_parents (
+    id TEXT PRIMARY KEY,
+    label TEXT NOT NULL,
+    gender TEXT
+  );
+
+  CREATE TABLE parentages (
+    id TEXT PRIMARY KEY,
+    child_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    parent_id TEXT REFERENCES entries(id) ON DELETE CASCADE,
+    unnamed_id TEXT REFERENCES unnamed_parents(id) ON DELETE CASCADE,
+    kind TEXT NOT NULL,
+    legitimacy TEXT NOT NULL DEFAULT '[]',
+    separation TEXT,
+    knowledge TEXT NOT NULL DEFAULT 'known',
+    note TEXT,
+    override TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT,
+    CHECK ((parent_id IS NULL) <> (unnamed_id IS NULL))
+  );
+  CREATE INDEX parentages_child ON parentages(child_id);
+  CREATE INDEX parentages_parent ON parentages(parent_id);
+  CREATE INDEX parentages_unnamed ON parentages(unnamed_id);
+
+  CREATE TABLE partnerships (
+    id TEXT PRIMARY KEY,
+    a_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    b_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    forms TEXT NOT NULL,
+    arrangement TEXT,
+    end_reason TEXT,
+    recognised_by TEXT NOT NULL DEFAULT 'both',
+    event_id TEXT REFERENCES entries(id) ON DELETE SET NULL,
+    knowledge TEXT NOT NULL DEFAULT 'known',
+    note TEXT,
+    override TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX partnerships_a ON partnerships(a_id);
+  CREATE INDEX partnerships_b ON partnerships(b_id);
+
+  CREATE TABLE bonds (
+    id TEXT PRIMARY KEY,
+    a_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    b_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    note TEXT,
+    twin TEXT,
+    UNIQUE (a_id, b_id)
+  );
+  CREATE INDEX bonds_b ON bonds(b_id);
+
+  CREATE TABLE bond_phases (
+    id INTEGER PRIMARY KEY,
+    bond_id TEXT NOT NULL REFERENCES bonds(id) ON DELETE CASCADE,
+    layer TEXT NOT NULL CHECK (layer IN ('attitude', 'sentiment', 'informal')),
+    dir TEXT NOT NULL CHECK (dir IN ('ab', 'ba', 'both')),
+    at INTEGER,
+    span TEXT,
+    value TEXT NOT NULL,
+    event_id TEXT REFERENCES entries(id) ON DELETE SET NULL,
+    note TEXT
+  );
+  CREATE INDEX bond_phases_bond ON bond_phases(bond_id);
+
+  CREATE TABLE cohabitations (
+    id INTEGER PRIMARY KEY,
+    bond_id TEXT NOT NULL REFERENCES bonds(id) ON DELETE CASCADE,
+    place_id TEXT REFERENCES entries(id) ON DELETE SET NULL,
+    note TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX cohabitations_bond ON cohabitations(bond_id);
+
+  CREATE TABLE role_links (
+    id TEXT PRIMARY KEY,
+    kind TEXT NOT NULL,
+    holder_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    other_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    note TEXT,
+    override TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX role_links_holder ON role_links(holder_id);
+  CREATE INDEX role_links_other ON role_links(other_id);
+
+  CREATE TABLE kin_hidden (
+    person_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    other_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    PRIMARY KEY (person_id, other_id)
+  );
+
+  CREATE TABLE dismissed_warnings (
+    entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    key TEXT NOT NULL,
+    PRIMARY KEY (entry_id, key)
+  );
+
+  CREATE TABLE suggestion_choices (
+    a_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    b_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    kind TEXT NOT NULL CHECK (kind IN ('cohabitation', 'neighbour')),
+    choice TEXT NOT NULL CHECK (choice IN ('accepted', 'rejected')),
+    PRIMARY KEY (a_id, b_id, kind)
+  );
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [
@@ -195,4 +322,13 @@ export function migrate(db: Database.Database, migrations: readonly string[]): v
 }
 
 /** Tables whose rows carry a dated range with typed spans. */
-export const SPANNED_TABLES = ["entry_aliases", "field_values", "relations", "placements"] as const;
+export const SPANNED_TABLES = [
+  "entry_aliases",
+  "field_values",
+  "relations",
+  "placements",
+  "parentages",
+  "partnerships",
+  "cohabitations",
+  "role_links",
+] as const;

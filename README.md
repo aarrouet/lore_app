@@ -38,6 +38,17 @@ pnpm typecheck        # TypeScript in every package
 
 Inside a world, the date box in the top bar sets the moment every page is shown at: names, capitals, rulers, borders and who is alive all follow it. In the editor, type `@` to link another entry, or to create a draft entry for a name that does not exist yet.
 
+## People
+
+A person's page has its own sections:
+
+- **Family**: parents (biological, adoptive, raised by, guardian, step or created; legitimacy over time; an optional separation such as "given up in 1191"; known, secret, believed or rumoured), children grouped by the other parent, and siblings, grandparents, aunts, cousins, in-laws and step-relatives worked out from those links. "Show what the world believes" swaps secret parents for believed ones. Relatives can be hidden from a page or pinned to add feelings and notes.
+- **Partners**: betrothed, married, consort... as phases over time; a partner's death ends it and the survivor shows as widowed; a link only one side recognises is "claimed".
+- **Relationships**: one per pair of people, with an informal line (friend, then lover, then enemy), each side's attitude and feelings over time, and periods of living together. Living together and neighbours are suggested from "lives in" links to buildings.
+- **Roles**: doctor and patient, teacher and student, colleague... each side sees its own word.
+
+Starts can be "since the beginning", and ends "still existing", "unknown" or "no later than" a date.
+
 ## Dates
 
 Every moment is stored as seconds since 1 January of year 0 of the world's standard calendar. Years are astronomical: year 0 exists and `-400` is 401 BC. Fixture and input text accepts:

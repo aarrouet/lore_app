@@ -60,8 +60,13 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
 
     app.get("/api/worlds/:world/entries/:id/view", async (request) => {
       const { id } = EntryParams.parse(request.params);
-      const { t } = TimeQuery.parse(request.query);
-      return entryView(world(request.params).w, id, t);
+      const { t, family, depth } = TimeQuery.extend({
+        /** For people: derive relatives from the truth, or from what the world believes. */
+        family: z.enum(["truth", "public"]).default("truth"),
+        /** For people: generations up and down for other relatives. */
+        depth: z.coerce.number().int().min(1).max(8).default(3),
+      }).parse(request.query);
+      return entryView(world(request.params).w, id, t, { family, depth });
     });
 
     app.patch("/api/worlds/:world/entries/:id", async (request) => {

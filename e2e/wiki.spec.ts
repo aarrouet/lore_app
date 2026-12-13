@@ -139,8 +139,8 @@ test("a dated relation added on a page only shows in its years", async ({ page }
   await openEarth(page, "Earth relations");
   await setDate(page, "42 BC");
   await open(page, "Mark Antony", "Mark Antony");
-  await page.getByRole("button", { name: "Add a relation" }).click();
-  await page.getByLabel("Relation", { exact: true }).selectOption({ label: "friend of" });
+  await page.getByRole("button", { name: "Add a relation", exact: true }).click();
+  await page.getByLabel("Relation", { exact: true }).selectOption({ label: "serves" });
   await page.getByRole("combobox", { name: "Other entry" }).fill("Augustus");
   await page
     .getByRole("option", { name: /^Augustus/ })
@@ -149,15 +149,15 @@ test("a dated relation added on a page only shows in its years", async ({ page }
   await page.getByLabel("Relation time").fill("43 BC..40 BC");
   await page.getByRole("button", { name: "Add", exact: true }).click();
   const relations = page.getByTestId("current-relations");
-  await expect(relations).toContainText("friend of");
+  await expect(relations).toContainText("serves");
   await setDate(page, "35 BC");
-  await expect(relations).not.toContainText("friend of");
+  await expect(relations).not.toContainText("serves");
   await page.getByText(/All relations, at any date/).click();
   await expect(page.locator(".all-relations")).toContainText("43 BC – 40 BC");
 
   // A relation added outside the current date says why it is not shown.
-  await page.getByRole("button", { name: "Add a relation" }).click();
-  await page.getByLabel("Relation", { exact: true }).selectOption({ label: "enemy of" });
+  await page.getByRole("button", { name: "Add a relation", exact: true }).click();
+  await page.getByLabel("Relation", { exact: true }).selectOption({ label: "serves" });
   await page.getByRole("combobox", { name: "Other entry" }).fill("Pompey");
   await page
     .getByRole("option", { name: /^Pompey/ })
@@ -222,9 +222,10 @@ test("permanent relations outlive the people, lasting ones end with them", async
   await openAnyDate(page, "Charles V", "Charles V");
   await expect(page.getByRole("note")).toContainText("Does not exist in 1600");
   const relations = page.getByTestId("current-relations");
-  // Still Philip II's father (permanent), but no longer a Habsburg member (lasting).
-  await expect(relations).toContainText("Philip II of Spain");
-  await expect(relations.locator(".gone", { hasText: "Philip II of Spain" })).toHaveCount(1);
+  // Still Philip II's father (parentage never ends), but no longer a Habsburg member (lasting).
+  const children = page.getByTestId("children");
+  await expect(children).toContainText("Philip II of Spain");
+  await expect(children.locator(".gone", { hasText: "Philip II of Spain" })).toHaveCount(1);
   await expect(relations).not.toContainText("House of Habsburg");
   await expect(page.getByRole("region", { name: "Took part in" })).toContainText("Battle of Pavia");
   await allDates(page, true);

@@ -2,7 +2,13 @@ import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
-import { WorldIndex, bodyFromMarkup, fromCalendarDate } from "@lore/core";
+import {
+  EMPTY_PEOPLE,
+  WorldIndex,
+  bodyFromMarkup,
+  convertPersonRelations,
+  fromCalendarDate,
+} from "@lore/core";
 import { loadEarth } from "@lore/fixtures";
 import { blankWorld } from "./registry.js";
 import { WorldDb } from "./world-db.js";
@@ -15,6 +21,18 @@ const fresh = () => WorldDb.open(join(dir, `w${n++}.db`));
 
 const earth = loadEarth({ upTo: "1-world" });
 const ref = new WorldIndex(earth.data);
+// Family and friendships between people move from generic relations to the people model.
+const people = new Set(
+  earth.data.entries.filter((e) => ["character", "deity", "person"].includes(e.type)).map((e) => e.id),
+);
+let k = 0;
+const converted = convertPersonRelations(
+  earth.data.relations,
+  (id) => people.has(id),
+  () => `x${k++}`,
+  EMPTY_PEOPLE,
+);
+const keptIds = new Set(converted.kept.map((r) => r.id));
 const db = fresh();
 db.importData(earth.data);
 const standard = db.standardCalendar();
@@ -27,7 +45,12 @@ describe("importing and exporting", () => {
     const count = (table: string) =>
       (db.db.prepare(`SELECT count(*) AS n FROM ${table}`).get() as { n: number }).n;
     expect(count("entries")).toBe(earth.data.entries.length);
-    expect(count("relations")).toBe(earth.data.relations.length);
+    expect(count("relations")).toBe(converted.kept.length);
+    expect(count("parentages")).toBe(converted.people.parentages.length);
+    expect(count("partnerships")).toBe(converted.people.partnerships.length);
+    expect(count("bonds")).toBe(converted.people.bonds.length);
+    expect(count("role_links")).toBe(converted.people.roles.length);
+    expect(converted.people.parentages.length).toBeGreaterThan(0);
     expect(count("placements")).toBe(earth.data.placements.length);
     expect(count("field_values")).toBe(earth.data.fieldValues.length);
     expect(count("event_details")).toBe(earth.data.events.length);
@@ -39,7 +62,14 @@ describe("importing and exporting", () => {
     const byId = <T extends { id: string }>(xs: T[]) => [...xs].sort((a, b) => a.id.localeCompare(b.id));
     const sortedTags = (xs: typeof out.entries) => byId(xs).map((e) => ({ ...e, tags: [...e.tags].sort() }));
     expect(sortedTags(out.entries)).toEqual(sortedTags(earth.data.entries));
-    expect(byId(out.relations)).toEqual(byId(earth.data.relations));
+    expect(byId(out.relations)).toEqual(byId(converted.kept));
+    const strip = (d: typeof out.people) => ({
+      parentages: d.parentages.map(({ id: _id, ...p }) => p),
+      partnerships: d.partnerships.map(({ id: _id, ...p }) => p),
+      bonds: d.bonds.map(({ id: _id, ...b }) => b),
+      roles: d.roles.map(({ id: _id, ...r }) => r),
+    });
+    expect(strip(out.people)).toEqual(strip(converted.people));
     expect(out.placements).toEqual(earth.data.placements);
     expect(out.calendars).toEqual(earth.data.calendars);
     expect(out.fieldValues).toEqual(earth.data.fieldValues);
@@ -74,6 +104,7 @@ describe("SQL time queries agree with the reference implementation", () => {
         const mem = ref
           .relationsAt(id, t)
           .map((r) => r.id)
+          .filter((x) => keptIds.has(x))
           .sort();
         expect(sql, `${id} in ${year}`).toEqual(mem);
       }

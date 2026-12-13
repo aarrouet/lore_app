@@ -1,5 +1,12 @@
 /** Typed calls to the local server. Every path starts with /api, which Vite proxies in development. */
 import type {
+  Attitude,
+  EndKind,
+  Knowledge,
+  Legitimacy,
+  ParentKind,
+  PartnerForm,
+  StartKind,
   Calendar,
   EntryType,
   FieldDef,
@@ -50,6 +57,8 @@ export interface WorldDetail extends WorldInfo {
   /** How many in-world entries still lack a start date. */
   missingStart: number;
   tags: { tag: string; count: number }[];
+  /** Sentiment labels this world added to the default ones. */
+  sentimentLabels: string[];
 }
 export interface EntrySummary {
   id: string;
@@ -130,6 +139,8 @@ export interface EntryView {
     tags: string[];
     aliases: { name: string; time: string | null }[];
     time: string | null;
+    startKind: StartKind;
+    endKind: EndKind;
     updatedAt: string;
   };
   existsAtT: boolean;
@@ -161,6 +172,197 @@ export interface EntryView {
   lineage: { predecessors: (Ref & { date: string | null })[]; successors: (Ref & { date: string | null })[] };
   backlinks: Ref[];
   links: Record<string, { name: string; exists: boolean }>;
+  /** Family, partners, bonds and roles; people only. */
+  person: PersonView | null;
+}
+
+/* ------------------------------- people ------------------------------- */
+
+export interface PersonRef extends Ref {
+  /** Alive at the date shown. Unnamed parents are "unnamed:<id>" with type "unnamed". */
+  alive: boolean;
+}
+export interface AttitudePair {
+  mine: string | null;
+  theirs: string | null;
+}
+export interface ParentageInput {
+  child: string;
+  parent?: string;
+  unnamed?: string;
+  kind?: ParentKind;
+  legitimacy?: { from?: string; value: Legitimacy }[];
+  separation?: { kind: string; date?: string; event?: string } | null;
+  knowledge?: Knowledge;
+  note?: string;
+  time?: string;
+  override?: { fromA?: Attitude; fromB?: Attitude };
+}
+export interface PartnershipInput {
+  a: string;
+  b: string;
+  forms: { from?: string; value: PartnerForm }[];
+  arrangement?: string | null;
+  endReason?: string | null;
+  recognisedBy?: "both" | "a" | "b";
+  event?: string | null;
+  knowledge?: Knowledge;
+  note?: string;
+  time?: string;
+  override?: { fromA?: Attitude; fromB?: Attitude };
+}
+export interface BondPhaseInput {
+  layer: "attitude" | "sentiment" | "informal";
+  dir: "ab" | "ba" | "both";
+  from?: string;
+  attitude?: Attitude | null;
+  labels?: string[];
+  holder?: "both" | "a" | "b";
+  event?: string | null;
+  note?: string;
+}
+export interface BondInput {
+  a: string;
+  b: string;
+  note?: string;
+  twin?: "identical" | "fraternal" | null;
+  phases: BondPhaseInput[];
+  cohabitations: { time?: string; place?: string | null; note?: string }[];
+}
+export interface RoleInput {
+  kind: string;
+  holder: string;
+  other: string;
+  note?: string;
+  time?: string;
+  override?: { fromA?: Attitude; fromB?: Attitude };
+}
+interface ParentageCommon {
+  id: string;
+  kind: ParentKind;
+  kindLabel: string;
+  knowledge: Knowledge;
+  legitimacy: Legitimacy | null;
+  legitimacyHistory: { date: string | null; value: Legitimacy }[];
+  separation: { kind: string; date: string | null; event: Ref | null } | null;
+  time: string | null;
+  current: boolean;
+  note: string | null;
+  override: AttitudePair | null;
+  /** Counts in the family view shown (truth, or what the world believes). */
+  counted: boolean;
+  edit: ParentageInput;
+}
+export interface RelativeView {
+  other: PersonRef;
+  word: string;
+  group: "sibling" | "kin" | "in-law" | "step";
+  siblingKind: string | null;
+  twin: boolean;
+  via: PersonRef[];
+  state: "current" | "former" | "future";
+  /** Has a bond with this person (attitude, feelings, notes). */
+  pinned: boolean;
+}
+export interface PartnerView {
+  id: string;
+  n: number;
+  other: PersonRef;
+  word: string;
+  form: PartnerForm;
+  formLabel: string;
+  forms: { date: string | null; value: string }[];
+  arrangement: string | null;
+  claimedBy: PersonRef | null;
+  time: string | null;
+  state: "current" | "former" | "future";
+  endReason: string | null;
+  annulled: boolean;
+  event: Ref | null;
+  knowledge: Knowledge;
+  counted: boolean;
+  note: string | null;
+  override: AttitudePair | null;
+  edit: PartnershipInput;
+}
+export interface BondView {
+  id: string;
+  other: PersonRef;
+  kinship: string | null;
+  informal: { labels: string[]; oneSided: string | null } | null;
+  former: string[];
+  attitude: AttitudePair;
+  attitudeValue: { mine: Attitude | null; theirs: Attitude | null };
+  sentiments: { mine: string[]; theirs: string[] };
+  cohabiting: boolean;
+  twin: "identical" | "fraternal" | null;
+  note: string | null;
+  timeline: { date: string | null; layer: string; text: string; note: string | null; event: Ref | null }[];
+  edit: BondInput;
+}
+export interface RoleView {
+  id: string;
+  kind: string;
+  group: string;
+  label: string;
+  other: PersonRef;
+  time: string | null;
+  current: boolean;
+  note: string | null;
+  override: AttitudePair | null;
+  edit: RoleInput;
+}
+export interface PersonView {
+  gender: string | null;
+  startKind: StartKind;
+  endKind: EndKind;
+  age: number | null;
+  ageAtDeath: number | null;
+  alive: boolean;
+  status: string[];
+  birthOrder: string | null;
+  birthYear: number | null;
+  familyView: "truth" | "public";
+  depth: number;
+  parents: (ParentageCommon & { parent: PersonRef; word: string })[];
+  children: {
+    otherParent: PersonRef | null;
+    children: (ParentageCommon & { child: PersonRef; word: string; illegitimate: boolean })[];
+  }[];
+  siblings: RelativeView[];
+  kin: RelativeView[];
+  inLaws: RelativeView[];
+  steps: RelativeView[];
+  hidden: PersonRef[];
+  partners: PartnerView[];
+  bonds: BondView[];
+  roles: RoleView[];
+  suggestions: {
+    kind: "cohabitation" | "neighbour";
+    other: PersonRef;
+    place: Ref;
+    otherPlace: Ref | null;
+    from: number | null;
+    to: number | null;
+  }[];
+  neighbours: PersonRef[];
+  warnings: { key: string; message: string }[];
+  dismissedCount: number;
+}
+export interface RelativeInput {
+  relation: "parent" | "child" | "sibling";
+  title: string;
+  gender?: string;
+  birth: string;
+  parentKind?: ParentKind;
+  siblingParents?: string[];
+  copy?: { key: string; mode: "keep" | "clip" }[];
+}
+export interface Copyable {
+  key: string;
+  label: string;
+  issue: null | "partial" | "none";
+  targetTime: string | null;
 }
 /** The editable state of an entry. Dates are text such as "1519..1556" or "44 BC". */
 export interface EntryState {
@@ -172,6 +374,8 @@ export interface EntryState {
   status: string;
   tags: string[];
   time: string;
+  startKind: StartKind;
+  endKind: EndKind;
   aliases: { name: string; time?: string }[];
   fields: { field: string; value: FieldValue; time?: string }[];
   parents: { parent: string; time?: string }[];
@@ -218,7 +422,11 @@ export const api = {
       `${w(world)}/search?q=${encodeURIComponent(q)}&limit=${limit}${at === undefined ? "" : `&at=${at}`}`,
     ),
   missingStart: (world: string) => request<EntrySummary[]>("GET", `${w(world)}/missing-start`),
-  view: (world: string, id: string, t: number) => request<EntryView>("GET", `${e(world, id)}/view?t=${t}`),
+  view: (world: string, id: string, t: number, opts: { family?: "truth" | "public"; depth?: number } = {}) =>
+    request<EntryView>(
+      "GET",
+      `${e(world, id)}/view?t=${t}${opts.family ? `&family=${opts.family}` : ""}${opts.depth ? `&depth=${opts.depth}` : ""}`,
+    ),
   entry: (world: string, id: string) => request<EntryState & { id: string }>("GET", e(world, id)),
   createEntry: (world: string, input: EntryPatch & { id?: string; type: string; title: string }) =>
     request<{ id: string }>("POST", `${w(world)}/entries`, input),
@@ -248,4 +456,61 @@ export const api = {
     request<TransitionResult>("PUT", `${w(world)}/transitions/${encodeURIComponent(id)}`, input),
   deleteTransition: (world: string, id: string) =>
     request<void>("DELETE", `${w(world)}/transitions/${encodeURIComponent(id)}`),
+
+  addParentage: (world: string, input: ParentageInput) =>
+    request<{ id: string }>("POST", `${w(world)}/parentages`, input),
+  updateParentage: (world: string, id: string, input: ParentageInput) =>
+    request<{ id: string }>("PUT", `${w(world)}/parentages/${encodeURIComponent(id)}`, input),
+  deleteParentage: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/parentages/${encodeURIComponent(id)}`),
+  addUnnamedParent: (world: string, label: string, gender?: string) =>
+    request<{ id: string }>("POST", `${w(world)}/unnamed-parents`, { label, ...(gender ? { gender } : {}) }),
+  updateUnnamedParent: (world: string, id: string, label: string, gender?: string | null) =>
+    request<{ id: string }>("PUT", `${w(world)}/unnamed-parents/${encodeURIComponent(id)}`, {
+      label,
+      gender,
+    }),
+  resolveUnnamedParent: (world: string, id: string, person: string) =>
+    request<{ id: string }>("POST", `${w(world)}/unnamed-parents/${encodeURIComponent(id)}/resolve`, {
+      person,
+    }),
+  addPartnership: (world: string, input: PartnershipInput) =>
+    request<{ id: string }>("POST", `${w(world)}/partnerships`, input),
+  updatePartnership: (world: string, id: string, input: PartnershipInput) =>
+    request<{ id: string }>("PUT", `${w(world)}/partnerships/${encodeURIComponent(id)}`, input),
+  deletePartnership: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/partnerships/${encodeURIComponent(id)}`),
+  saveBond: (world: string, input: BondInput) => request<{ id: string }>("PUT", `${w(world)}/bonds`, input),
+  deleteBond: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/bonds/${encodeURIComponent(id)}`),
+  addRole: (world: string, input: RoleInput) => request<{ id: string }>("POST", `${w(world)}/roles`, input),
+  updateRole: (world: string, id: string, input: RoleInput) =>
+    request<{ id: string }>("PUT", `${w(world)}/roles/${encodeURIComponent(id)}`, input),
+  deleteRole: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/roles/${encodeURIComponent(id)}`),
+  linkSiblings: (world: string, id: string, other: string) =>
+    request<{ id: string }>("POST", `${w(world)}/people/${encodeURIComponent(id)}/siblings`, { other }),
+  setHidden: (world: string, id: string, other: string, hidden: boolean) =>
+    request<void>("PUT", `${w(world)}/people/${encodeURIComponent(id)}/hidden/${encodeURIComponent(other)}`, {
+      hidden,
+    }),
+  dismissWarning: (world: string, id: string, key: string, dismissed = true) =>
+    request<void>("PUT", `${e(world, id)}/dismissed`, { key, dismissed }),
+  chooseSuggestion: (
+    world: string,
+    id: string,
+    input: {
+      other: string;
+      kind: "cohabitation" | "neighbour";
+      choice: "accepted" | "rejected" | null;
+      place?: string;
+      time?: string;
+    },
+  ) => request<void>("PUT", `${w(world)}/people/${encodeURIComponent(id)}/suggestions`, input),
+  previewRelative: (world: string, id: string, birth: string) =>
+    request<Copyable[]>("POST", `${w(world)}/people/${encodeURIComponent(id)}/relatives/preview`, { birth }),
+  createRelative: (world: string, id: string, input: RelativeInput) =>
+    request<{ id: string }>("POST", `${w(world)}/people/${encodeURIComponent(id)}/relatives`, input),
+  setSentiments: (world: string, labels: string[]) =>
+    request<{ custom: string[] }>("PUT", `${w(world)}/sentiments`, { labels }),
 };
