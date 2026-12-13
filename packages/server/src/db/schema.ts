@@ -386,6 +386,51 @@ export const WORLD_MIGRATIONS: readonly string[] = [
   CREATE INDEX subject_links_subject ON subject_links(subject_id);
   CREATE INDEX subject_links_overlord ON subject_links(overlord_id);
   `,
+  /* 7: the block library: slots, blocks, dated picks, presets */ `
+  CREATE TABLE slots (
+    id TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    applies_to TEXT NOT NULL,
+    grp TEXT NOT NULL,
+    mode TEXT NOT NULL CHECK (mode IN ('one', 'many')),
+    soft_limit INTEGER,
+    from_slots TEXT NOT NULL DEFAULT '[]',
+    sort INTEGER NOT NULL DEFAULT 0
+  );
+  CREATE TABLE blocks (
+    id TEXT PRIMARY KEY,
+    slot TEXT NOT NULL REFERENCES slots(id) ON DELETE CASCADE,
+    name TEXT NOT NULL,
+    meaning TEXT NOT NULL DEFAULT '',
+    kind TEXT,
+    icon TEXT,
+    requires TEXT,
+    incompatible TEXT NOT NULL DEFAULT '[]',
+    opposite TEXT,
+    rule TEXT,
+    page_id TEXT REFERENCES entries(id) ON DELETE SET NULL,
+    hidden INTEGER NOT NULL DEFAULT 0,
+    sort INTEGER NOT NULL DEFAULT 0
+  );
+  CREATE INDEX blocks_slot ON blocks(slot);
+  CREATE TABLE picks (
+    id TEXT PRIMARY KEY,
+    entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    slot TEXT NOT NULL REFERENCES slots(id) ON DELETE CASCADE,
+    block TEXT NOT NULL REFERENCES blocks(id) ON DELETE CASCADE,
+    note TEXT,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX picks_entry ON picks(entry_id);
+  CREATE INDEX picks_block ON picks(block);
+  CREATE TABLE presets (
+    id TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    meaning TEXT NOT NULL DEFAULT '',
+    applies_to TEXT NOT NULL,
+    blocks TEXT NOT NULL
+  );
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [
@@ -426,4 +471,5 @@ export const SPANNED_TABLES = [
   "reigns",
   "offices",
   "subject_links",
+  "picks",
 ] as const;

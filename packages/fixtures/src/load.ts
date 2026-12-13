@@ -12,6 +12,10 @@ import {
   type CompiledCalendar,
   type DateTextContext,
   ACCESSIONS,
+  DEFAULT_BLOCKS,
+  DEFAULT_PRESETS,
+  DEFAULT_SLOTS,
+  type Pick,
   CERTAINTIES,
   OBLIGATIONS,
   type PolityData,
@@ -154,6 +158,21 @@ const GovernanceFixtureSchema = z
   .strict();
 type GovernanceFixture = z.infer<typeof GovernanceFixtureSchema>;
 
+/** blocks.json: picks (a block in a slot, dated) or a whole preset on an entry. */
+const PickFixtureSchema = z.union([
+  z
+    .object({
+      entry: KeySchema,
+      block: z.string().min(1),
+      slot: z.string().min(1).optional(),
+      time: z.string().optional(),
+      note: z.string().optional(),
+    })
+    .strict(),
+  z.object({ entry: KeySchema, preset: z.string().min(1), time: z.string().optional() }).strict(),
+]);
+type PickFixture = z.infer<typeof PickFixtureSchema>;
+
 const TransitionSideFixture = z.union([KeySchema, z.object({ key: KeySchema, note: z.string() }).strict()]);
 const TransitionFixtureSchema = z
   .object({
@@ -216,6 +235,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
   const transitionFixtures: { fixture: TransitionFixture; file: string }[] = [];
   const coverageFixtures: { fixture: CoverageFixture; file: string }[] = [];
   const governanceFixtures: { fixture: GovernanceFixture; file: string }[] = [];
+  const pickFixtures: { fixture: PickFixture; file: string }[] = [];
   for (const level of levels) {
     const dir = join(worldDir, level);
     for (const file of readdirSync(dir)
@@ -231,7 +251,11 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       if (!Array.isArray(raw)) throw new Error(`${level}/${file} must contain a list`);
       raw.forEach((item, i) => {
         const where = `${level}/${file} item ${i}`;
-        if (file === "coverages.json") {
+        if (file === "blocks.json") {
+          const parsed = PickFixtureSchema.safeParse(item);
+          if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
+          pickFixtures.push({ fixture: parsed.data, file: where });
+        } else if (file === "coverages.json") {
           const parsed = CoverageFixtureSchema.safeParse(item);
           if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
           coverageFixtures.push({ fixture: parsed.data, file: where });
@@ -477,6 +501,34 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       });
     });
   }
+  const blockById = new Map(DEFAULT_BLOCKS.map((b) => [b.id, b]));
+  const slotIds = new Set(DEFAULT_SLOTS.map((x) => x.id));
+  const picks: Pick[] = [];
+  pickFixtures.forEach(({ fixture: f, file }, i) => {
+    missing(f.entry, file);
+    const time = range(f.time, file);
+    const blocks =
+      "preset" in f
+        ? (DEFAULT_PRESETS.find((p) => p.id === f.preset)?.blocks ??
+          (() => {
+            throw new Error(`${file}: unknown preset "${f.preset}"`);
+          })())
+        : [f.block];
+    blocks.forEach((id, j) => {
+      const block = blockById.get(id);
+      if (!block) throw new Error(`${file}: unknown block "${id}"`);
+      const slotId = "slot" in f && f.slot ? f.slot : block.slot;
+      if (!slotIds.has(slotId)) throw new Error(`${file}: unknown slot "${slotId}"`);
+      picks.push({
+        id: `pick:${f.entry}:${id}:${i}-${j}`,
+        entry: f.entry,
+        slot: slotId,
+        block: id,
+        ...("note" in f && f.note ? { note: f.note } : {}),
+        ...time,
+      });
+    });
+  });
   for (const p of placements) missing(p.parent, `Placement of ${p.entry}`);
   for (const e of events) {
     if (e.location) missing(e.location, `Location of ${e.entry}`);
@@ -527,6 +579,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     transitions,
     territory: { layers: DEFAULT_LAYERS, zones: [...zones.values()], coverages },
     polity,
+    blocks: { slots: DEFAULT_SLOTS, blocks: DEFAULT_BLOCKS, picks, presets: DEFAULT_PRESETS },
   });
   return { data, calendars, dateContext, levelOf };
 }

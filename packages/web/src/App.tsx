@@ -8,6 +8,8 @@ import { EntryPage } from "./pages/EntryPage.js";
 import { EntryEdit } from "./pages/EntryEdit.js";
 import { History } from "./pages/History.js";
 import { Calendars } from "./pages/Calendars.js";
+import { Library } from "./pages/Library.js";
+import { Compare } from "./pages/Compare.js";
 
 const queryClient = new QueryClient({
   defaultOptions: { queries: { staleTime: 10_000, retry: false, refetchOnWindowFocus: false } },
@@ -26,6 +28,8 @@ const router = createBrowserRouter([
       { path: "e/:id/edit", element: <EntryEdit /> },
       { path: "e/:id/history", element: <History /> },
       { path: "calendars", element: <Calendars /> },
+      { path: "library", element: <Library /> },
+      { path: "compare", element: <Compare /> },
     ],
   },
 ]);

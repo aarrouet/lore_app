@@ -16,6 +16,7 @@ import type { WorldDb } from "../db/world-db.js";
 import { type PersonViewOptions, lifeText, personView } from "./person.js";
 import { territoryView } from "./territory.js";
 import { polityView } from "./polity.js";
+import { blocksView } from "./blocks.js";
 
 export interface Ref {
   id: string;
@@ -210,6 +211,8 @@ export function entryView(w: WorldDb, id: string, t: number, opts: PersonViewOpt
     territory: territoryView(w, id, t, ref, fmt),
     /** Rulers, members, offices and subjects of a polity; reigns and standings of anyone. */
     polity: polityView(w, id, t, ref, fmt),
+    /** Slots and dated picks: ethos, traditions, tenets, doctrines, laws, traits. */
+    blocks: blocksView(w, id, t, ref, fmt),
     /** Family, partners, bonds and roles, for people only. */
     person: w.isPerson(id) ? personView(w, id, t, opts) : null,
     links: Object.fromEntries(

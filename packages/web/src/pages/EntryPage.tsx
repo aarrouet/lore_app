@@ -9,6 +9,7 @@ import { TransitionSentence, TransitionsSection } from "../components/Transition
 import { PersonSections } from "../components/people/PersonSections.js";
 import { TerritorySections } from "../components/Territory.js";
 import { PolitySections } from "../components/Polity.js";
+import { BlocksSection } from "../components/Blocks.js";
 import { PERSON_RELATION_KINDS } from "@lore/core";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 
@@ -84,6 +85,7 @@ export function EntryPage() {
               setDepth={setDepth}
             />
           )}
+          <BlocksSection view={view} />
           <PolitySections view={view} link={link} />
           <TerritorySections view={view} link={link} />
           <Sections view={view} link={link} />

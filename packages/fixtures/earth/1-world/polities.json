@@ -191,7 +191,12 @@
     "title": "Holy Roman Empire",
     "importance": 4,
     "time": "962..1806",
-    "summary": "Central European empire of German princes."
+    "summary": "Central European empire of German princes.",
+    "fields": {
+      "government_type": {
+        "entry": "elective-monarchy"
+      }
+    }
   },
   {
     "key": "kingdom-of-france",
@@ -207,7 +212,21 @@
       "government": "Monarchy",
       "religion": {
         "entry": "christianity"
-      }
+      },
+      "government_type": [
+        {
+          "value": {
+            "entry": "feudal-monarchy"
+          },
+          "time": "987..1661-03-09"
+        },
+        {
+          "value": {
+            "entry": "absolute-monarchy"
+          },
+          "time": "1661-03-09..1792-09-21"
+        }
+      ]
     }
   },
   {
@@ -221,7 +240,10 @@
       "capital": {
         "entry": "london"
       },
-      "government": "Monarchy"
+      "government": "Monarchy",
+      "government_type": {
+        "entry": "feudal-monarchy"
+      }
     }
   },
   {

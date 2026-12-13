@@ -13,6 +13,7 @@ import { type Filter, resolveTimeRef } from "./filter.js";
 import { EndKindSchema, StartKindSchema } from "./bounds.js";
 import { PeopleDataSchema } from "./people.js";
 import { type Coverage, type Layer, TerritoryDataSchema, byStrength, coverageRange } from "./territory.js";
+import { BlockDataSchema, type Pick } from "./blocks.js";
 import {
   type Membership,
   type Office,
@@ -118,6 +119,8 @@ export const WorldDataSchema = z.object({
   territory: TerritoryDataSchema.default(TerritoryDataSchema.parse({})),
   /** Members, reigns, offices and subject links of polities. */
   polity: PolityDataSchema.default(PolityDataSchema.parse({})),
+  /** Slots, blocks, dated picks and presets: traditions, tenets, laws, traits. */
+  blocks: BlockDataSchema.default(BlockDataSchema.parse({})),
 });
 export type WorldData = z.infer<typeof WorldDataSchema>;
 
@@ -192,6 +195,7 @@ export class WorldIndex {
   private readonly reignsByPolity = new Map<string, Reign[]>();
   private readonly officesByPolity = new Map<string, Office[]>();
   private readonly subjectLinks: SubjectLink[] = [];
+  private readonly picksByEntry = new Map<string, Pick[]>();
 
   constructor(data: WorldData) {
     this.data = data;
@@ -220,6 +224,7 @@ export class WorldIndex {
     for (const r of data.polity.reigns) push(this.reignsByPolity, r.polity, r);
     for (const o of data.polity.offices) push(this.officesByPolity, o.polity, o);
     this.subjectLinks.push(...data.polity.subjects);
+    for (const p of data.blocks.picks) push(this.picksByEntry, p.entry, p);
     for (const d of data.events) {
       this.eventDetails.set(d.entry, d);
       if (d.parent) push(this.subEvents, d.parent, d.entry);
@@ -439,6 +444,43 @@ export class WorldIndex {
     );
   }
 
+  /* ------------------------------ blocks --------------------------- */
+
+  /** Every pick of an entry (traditions, tenets, traits, laws...), whatever the date. */
+  picksOf(entry: string): Pick[] {
+    return this.picksByEntry.get(entry) ?? [];
+  }
+
+  /**
+   * Does an entry cover (on any layer) a place of one of these types during `range`, or a
+   * place with one of them inside it? Used for block requirements ("covers a mountain range").
+   */
+  coversPlaceType(entry: string, placeTypes: readonly string[], range: TimeRange): boolean {
+    const lo = range.start ?? -Infinity;
+    const hi = range.end ?? Infinity;
+    const fits = (id: string) => {
+      const e = this.get(id);
+      return !!e && placeTypes.some((pt) => this.typeIsA(e.type, pt));
+    };
+    return this.coveragesHeldBy(entry).some((c) => {
+      const r = this.coverageRange(c);
+      if (!((r.start ?? -Infinity) < hi && lo < (r.end ?? Infinity))) return false;
+      if (fits(c.place)) return true;
+      const below = (id: string, depth: number): boolean =>
+        depth < 6 &&
+        (this.placementsByParent.get(id) ?? []).some((p) => fits(p.entry) || below(p.entry, depth + 1));
+      return below(c.place, 0);
+    });
+  }
+
+  /** The blocks an entry has at t, optionally in one slot only. */
+  blocksAt(entry: string, t: number, slot?: string): string[] {
+    const life = this.get(entry)?.time;
+    return this.picksOf(entry)
+      .filter((p) => (slot === undefined || p.slot === slot) && isValidAt(p.valid, t) && isValidAt(life, t))
+      .map((p) => p.block);
+  }
+
   /* ----------------------------- polities -------------------------- */
 
   /** The reign of a polity at t, if any (the first, when reigns overlap). */
@@ -571,6 +613,11 @@ export class WorldIndex {
       return this.coveragesAt(filter.covers.place, at, filter.covers.layer).some(
         (x) => x.coverage.holder === entry.id,
       );
+    }
+    if ("hasBlock" in filter) {
+      const at = resolveTimeRef(filter.hasBlock.at, t);
+      const have = this.blocksAt(entry.id, at);
+      return filter.hasBlock.blocks.some((b) => have.includes(b));
     }
     if ("rules" in filter) {
       const at = resolveTimeRef(filter.rules.at, t);

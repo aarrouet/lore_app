@@ -1,0 +1,341 @@
+[
+  {
+    "entry": "feudal-monarchy",
+    "preset": "feudal-monarchy"
+  },
+  {
+    "entry": "absolute-monarchy",
+    "preset": "absolute-monarchy"
+  },
+  {
+    "entry": "elective-monarchy",
+    "preset": "elective-monarchy"
+  },
+  {
+    "entry": "merchant-republic",
+    "preset": "merchant-republic"
+  },
+  {
+    "entry": "papal-theocracy",
+    "preset": "theocracy"
+  },
+  {
+    "entry": "french-culture",
+    "preset": "feudal-culture"
+  },
+  {
+    "entry": "french-culture",
+    "block": "trad-patrons",
+    "time": "1500.."
+  },
+  {
+    "entry": "french-culture",
+    "block": "trad-city-builders"
+  },
+  {
+    "entry": "french-culture",
+    "block": "cul-no-close-kin"
+  },
+  {
+    "entry": "english-culture",
+    "block": "ethos-warlike",
+    "time": "..1500"
+  },
+  {
+    "entry": "english-culture",
+    "block": "ethos-mercantile",
+    "time": "1500.."
+  },
+  {
+    "entry": "english-culture",
+    "block": "martial-men-only"
+  },
+  {
+    "entry": "english-culture",
+    "block": "trad-legalism"
+  },
+  {
+    "entry": "english-culture",
+    "block": "trad-archers"
+  },
+  {
+    "entry": "english-culture",
+    "block": "trad-written-records"
+  },
+  {
+    "entry": "english-culture",
+    "block": "norm-monogamy"
+  },
+  {
+    "entry": "english-culture",
+    "block": "kin-patrilineal"
+  },
+  {
+    "entry": "german-culture",
+    "block": "ethos-warlike"
+  },
+  {
+    "entry": "german-culture",
+    "block": "martial-men-only"
+  },
+  {
+    "entry": "german-culture",
+    "block": "trad-craftsmen"
+  },
+  {
+    "entry": "german-culture",
+    "block": "trad-merchant-guilds"
+  },
+  {
+    "entry": "german-culture",
+    "block": "trad-city-pride"
+  },
+  {
+    "entry": "german-culture",
+    "block": "norm-monogamy"
+  },
+  {
+    "entry": "german-culture",
+    "block": "kin-bilateral"
+  },
+  {
+    "entry": "christianity",
+    "preset": "church-hierarchy"
+  },
+  {
+    "entry": "christianity",
+    "block": "divorce-forbidden"
+  },
+  {
+    "entry": "christianity",
+    "block": "bastardy-legitimisable"
+  },
+  {
+    "entry": "christianity",
+    "block": "plural-righteous"
+  },
+  {
+    "entry": "christianity",
+    "block": "tenet-saints"
+  },
+  {
+    "entry": "christianity",
+    "block": "faith-no-close-kin"
+  },
+  {
+    "entry": "christianity",
+    "block": "humble",
+    "slot": "virtue"
+  },
+  {
+    "entry": "christianity",
+    "block": "chaste",
+    "slot": "virtue"
+  },
+  {
+    "entry": "christianity",
+    "block": "generous",
+    "slot": "virtue"
+  },
+  {
+    "entry": "christianity",
+    "block": "arrogant",
+    "slot": "sin"
+  },
+  {
+    "entry": "christianity",
+    "block": "lustful",
+    "slot": "sin"
+  },
+  {
+    "entry": "christianity",
+    "block": "greedy",
+    "slot": "sin"
+  },
+  {
+    "entry": "islam",
+    "block": "hof-temporal",
+    "time": "632..1924"
+  },
+  {
+    "entry": "islam",
+    "block": "theism-mono"
+  },
+  {
+    "entry": "islam",
+    "block": "tenet-ritual-purity"
+  },
+  {
+    "entry": "islam",
+    "block": "tenet-charity"
+  },
+  {
+    "entry": "islam",
+    "block": "tenet-communal-worship"
+  },
+  {
+    "entry": "islam",
+    "block": "pilgrimage-required"
+  },
+  {
+    "entry": "islam",
+    "block": "mt-polygamous"
+  },
+  {
+    "entry": "islam",
+    "block": "divorce-allowed"
+  },
+  {
+    "entry": "islam",
+    "block": "plural-righteous"
+  },
+  {
+    "entry": "islam",
+    "block": "faith-cousins"
+  },
+  {
+    "entry": "protestantism",
+    "block": "hof-none"
+  },
+  {
+    "entry": "protestantism",
+    "block": "theism-mono"
+  },
+  {
+    "entry": "protestantism",
+    "block": "tenet-grace"
+  },
+  {
+    "entry": "protestantism",
+    "block": "tenet-scripture"
+  },
+  {
+    "entry": "protestantism",
+    "block": "clergy-married"
+  },
+  {
+    "entry": "protestantism",
+    "block": "mt-monogamous"
+  },
+  {
+    "entry": "protestantism",
+    "block": "divorce-approval"
+  },
+  {
+    "entry": "protestantism",
+    "block": "plural-righteous"
+  },
+  {
+    "entry": "alexander-the-great",
+    "block": "brave"
+  },
+  {
+    "entry": "alexander-the-great",
+    "block": "ambitious"
+  },
+  {
+    "entry": "alexander-the-great",
+    "block": "edu-learning",
+    "note": "Taught by Aristotle."
+  },
+  {
+    "entry": "napoleon",
+    "block": "ambitious"
+  },
+  {
+    "entry": "napoleon",
+    "block": "diligent"
+  },
+  {
+    "entry": "napoleon",
+    "block": "edu-martial"
+  },
+  {
+    "entry": "napoleon",
+    "block": "life-strategist"
+  },
+  {
+    "entry": "louis-xiv",
+    "block": "arrogant"
+  },
+  {
+    "entry": "louis-xiv",
+    "block": "ambitious"
+  },
+  {
+    "entry": "louis-xiv",
+    "block": "life-architect",
+    "note": "Versailles."
+  },
+  {
+    "entry": "louis-xiv",
+    "block": "life-patron"
+  },
+  {
+    "entry": "elizabeth-i",
+    "block": "edu-learning"
+  },
+  {
+    "entry": "elizabeth-i",
+    "block": "patient"
+  },
+  {
+    "entry": "elizabeth-i",
+    "block": "life-scholar"
+  },
+  {
+    "entry": "isaac-newton",
+    "block": "genius"
+  },
+  {
+    "entry": "isaac-newton",
+    "block": "life-scholar"
+  },
+  {
+    "entry": "isaac-newton",
+    "block": "shy"
+  },
+  {
+    "entry": "kingdom-of-france",
+    "block": "succ-primogeniture"
+  },
+  {
+    "entry": "kingdom-of-france",
+    "block": "sg-male-only",
+    "note": "The Salic law."
+  },
+  {
+    "entry": "kingdom-of-france",
+    "block": "auth-limited",
+    "time": "987..1661-03-09"
+  },
+  {
+    "entry": "kingdom-of-france",
+    "block": "auth-absolute",
+    "time": "1661-03-09.."
+  },
+  {
+    "entry": "kingdom-of-england",
+    "block": "succ-primogeniture"
+  },
+  {
+    "entry": "kingdom-of-england",
+    "block": "sg-male-preference"
+  },
+  {
+    "entry": "kingdom-of-england",
+    "block": "auth-limited"
+  },
+  {
+    "entry": "holy-roman-empire",
+    "block": "succ-elective"
+  },
+  {
+    "entry": "holy-roman-empire",
+    "block": "sg-male-only"
+  },
+  {
+    "entry": "holy-roman-empire",
+    "block": "auth-low"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "key": "feudal-monarchy",
+    "type": "government",
+    "title": "Feudal monarchy",
+    "time": "c.800..",
+    "importance": 3,
+    "summary": "A hereditary king rules through vassals who owe service for their land."
+  },
+  {
+    "key": "absolute-monarchy",
+    "type": "government",
+    "title": "Absolute monarchy",
+    "time": "c.1500..",
+    "importance": 3,
+    "summary": "A hereditary king rules through appointed officials, above the old estates."
+  },
+  {
+    "key": "elective-monarchy",
+    "type": "government",
+    "title": "Elective monarchy",
+    "time": "c.900..",
+    "importance": 3,
+    "summary": "Great lords or princes choose the monarch."
+  },
+  {
+    "key": "merchant-republic",
+    "type": "government",
+    "title": "Merchant republic",
+    "time": "c.700..",
+    "importance": 3,
+    "summary": "Rich families elect a head of state, such as a doge."
+  },
+  {
+    "key": "papal-theocracy",
+    "type": "government",
+    "title": "Papal theocracy",
+    "time": "c.750..",
+    "importance": 2,
+    "summary": "The pope rules as both head of the Church and prince."
+  }
+]
