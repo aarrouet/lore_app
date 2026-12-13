@@ -363,3 +363,91 @@ ul.inline {
   align-items: center;
   margin-bottom: 0.3em;
 }
+
+/* People: family, partners, relationships, roles */
+.badge {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0 0.4em;
+  border-radius: 0.6em;
+  font-size: 0.8em;
+  background: #eef0f4;
+  color: #444;
+}
+.badge.legit,
+.badge.claimed {
+  background: #fff1d6;
+}
+.badge.secret {
+  background: #f3e3ff;
+}
+.badge.believed,
+.badge.rumoured {
+  background: #ffe3e3;
+}
+.people-list {
+  padding-left: 1.2em;
+}
+.people-list li {
+  margin: 0.2em 0;
+}
+.people-list li.not-current,
+.bonds li.not-current {
+  opacity: 0.6;
+}
+.people-list .word::first-letter {
+  text-transform: uppercase;
+}
+.people-list .word {
+  font-weight: 600;
+}
+.gone a {
+  color: #777;
+}
+.bonds {
+  list-style: none;
+  padding: 0;
+}
+.bond {
+  margin-bottom: 0.6em;
+}
+.bond-sides {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.1em 0.8em;
+  margin: 0.4em 0;
+}
+.bond-sides dt {
+  color: #666;
+}
+.bond-sides dd {
+  margin: 0;
+}
+.timeline {
+  padding-left: 1.2em;
+}
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8em;
+}
+.person-form {
+  margin: 0.5em 0;
+}
+.person-form select[multiple] {
+  min-width: 11em;
+}
+.family-view {
+  float: right;
+  font-size: 0.9em;
+}
+.warnings .notice {
+  margin: 0.3em 0;
+}
+.warning {
+  color: #9a5b00;
+}
+.copy-list {
+  list-style: none;
+  padding: 0;
+}

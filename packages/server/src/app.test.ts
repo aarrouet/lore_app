@@ -124,26 +124,25 @@ describe("entries", () => {
     const bohemia = habsburg1600.relations.find((r: any) => r.other.id === "kingdom-of-bohemia");
     expect(bohemia.time).toMatch(/1526 – .*1804/);
 
-    // Charles V died in 1558. In 1600 he is still Philip II's father (permanent), but no longer a
-    // Habsburg member or a ruler (lasting).
+    // Charles V died in 1558. In 1600 he is still Philip II's father (parentage never ends), but
+    // no longer a Habsburg member or a ruler (lasting).
     const charles1600 = await view("charles-v", 1600);
     expect(charles1600.existsAtT).toBe(false);
     const current = charles1600.relations.map((r: any) => r.kind);
-    expect(current).toContain("parent_of");
     expect(current).not.toContain("member_of");
     expect(current).not.toContain("ruler_of");
-    const son = charles1600.relations.find((r: any) => r.other.id === "philip-ii-of-spain");
-    expect(son.otherExists).toBe(false);
-    expect(son.time).toMatch(/^from .*1527$/);
+    const sons = charles1600.person.children.flatMap((g: any) => g.children);
+    const son = sons.find((c: any) => c.child.id === "philip-ii-of-spain");
+    expect(son.current).toBe(true);
+    expect(son.child.alive).toBe(false);
     expect(charles1600.allRelations.find((r: any) => r.kind === "member_of").time).toMatch(/1500 – .*1558/);
 
     // A typed end still wins: Elizabeth and Mary, Queen of Scots, stop being enemies in 1587.
-    expect((await view("elizabeth-i", 1580)).relations.map((r: any) => r.other.id)).toContain(
-      "mary-queen-of-scots",
-    );
-    expect((await view("elizabeth-i", 1590)).relations.map((r: any) => r.other.id)).not.toContain(
-      "mary-queen-of-scots",
-    );
+    const enemies = async (year: number) =>
+      (await view("elizabeth-i", year)).person.bonds.find((b: any) => b.other.id === "mary-queen-of-scots")
+        ?.informal?.labels;
+    expect(await enemies(1580)).toEqual(["enemy"]);
+    expect(await enemies(1590)).toBeUndefined();
   });
 
   it("lists the events someone took part in with full date ranges", async () => {

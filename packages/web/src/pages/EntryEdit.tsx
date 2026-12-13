@@ -18,6 +18,8 @@ const blank = (type: string): EntryState => ({
   status: "canon",
   tags: [],
   time: "",
+  startKind: "date",
+  endKind: "still",
   aliases: [],
   fields: [],
   parents: [],
@@ -55,6 +57,10 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
   // Start and end are edited as two boxes and joined into range text on save.
   const [startText, setStartText] = useState(splitRange(initial.time).start);
   const [endText, setEndText] = useState(splitRange(initial.time).end);
+  const [startKind, setStartKind] = useState(initial.startKind ?? "date");
+  const [endKind, setEndKind] = useState(
+    initial.endKind ?? (splitRange(initial.time).end ? "date" : "still"),
+  );
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
 
@@ -67,6 +73,7 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
   const isPlace = isA(info.types, state.type, "place");
   const isEvent = isA(info.types, state.type, "event");
   const dated = needsStartDate(state.type, info.types);
+  const isPerson = info.types.find((t) => t.id === state.type)?.family === "person";
 
   const save = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -80,7 +87,13 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
       rows.map((r) => (r.time?.trim() ? r : { ...r, time: undefined }));
     const body: EntryState = {
       ...state,
-      time: joinRange(startText, endText, isEvent),
+      time: joinRange(
+        startKind === "beginning" ? "" : startText,
+        endKind === "still" || endKind === "unknown" ? "" : endText,
+        isEvent,
+      ),
+      startKind,
+      endKind: isEvent ? "date" : endKind,
       tags,
       aliases: clean(state.aliases.filter((a) => a.name.trim())),
       fields: clean(
@@ -155,25 +168,58 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
       </div>
       <fieldset className="dates">
         <legend>{isEvent ? "When it happened" : "When it exists"}</legend>
+        {!isEvent && (
+          <label>
+            <input
+              type="checkbox"
+              checked={startKind === "beginning"}
+              onChange={(e) => setStartKind(e.target.checked ? "beginning" : "date")}
+            />{" "}
+            Since the beginning
+          </label>
+        )}
         <label>
-          {isEvent ? "Date or start" : "Start"}{" "}
+          {isEvent ? "Date or start" : isPerson ? "Birth" : "Start"}{" "}
           <input
             aria-label="Start"
-            value={startText}
-            required={dated}
+            value={startKind === "beginning" ? "" : startText}
+            disabled={startKind === "beginning"}
+            required={dated && startKind !== "beginning"}
             onChange={(e) => setStartText(e.target.value)}
-            placeholder="e.g. 1574, 44 BC, c.1440, julian:1453-05-29"
+            placeholder={
+              startKind === "beginning" ? "before any date" : "e.g. 1574, 44 BC, c.1440, julian:1453-05-29"
+            }
           />
         </label>
-        <label>
-          End{" "}
-          <input
-            aria-label="End"
-            value={endText}
-            onChange={(e) => setEndText(e.target.value)}
-            placeholder={isEvent ? "empty for a single date" : "empty if it still exists"}
-          />
-        </label>
+        {!isEvent && (
+          <label>
+            {isPerson ? "Death" : "End"}{" "}
+            <select
+              aria-label="End kind"
+              value={endKind}
+              onChange={(e) => setEndKind(e.target.value as typeof endKind)}
+            >
+              <option value="still">{isPerson ? "still alive" : "still existing"}</option>
+              <option value="date">on a date</option>
+              <option value="before">no later than</option>
+              <option value="unknown">unknown</option>
+            </select>
+          </label>
+        )}
+        {(isEvent || endKind === "date" || endKind === "before") && (
+          <label>
+            {isEvent ? "End" : "Date"}{" "}
+            <input
+              aria-label="End"
+              value={endText}
+              onChange={(e) => setEndText(e.target.value)}
+              placeholder={isEvent ? "empty for a single date" : "e.g. 1610"}
+            />
+          </label>
+        )}
+        {startKind === "beginning" && isPerson && (
+          <p className="notice">Unusual for a person: fine for a deity or an immortal.</p>
+        )}
         {!dated && (
           <p className="muted">Notes and story arcs sit outside the world's history and need no dates.</p>
         )}

@@ -46,6 +46,13 @@ export const DateSpanSchema = z
   .refine((s) => s.end > s.start, { message: "A date span must end after it starts" });
 export type DateSpan = z.infer<typeof DateSpanSchema>;
 
+/** The typed dates behind a TimeRange, kept for display and re-encoding. */
+export const RangeSpansSchema = z.object({
+  start: DateSpanSchema.nullable(),
+  end: DateSpanSchema.nullable(),
+});
+export type RangeSpans = z.infer<typeof RangeSpansSchema>;
+
 /** The precision implied by which parts are present. */
 export function precisionOf(parts: DateParts): Precision {
   if (parts.second !== undefined) return "second";

@@ -8,3 +8,7 @@ export * from "./world.js";
 export * from "./body.js";
 export * from "./relations.js";
 export * from "./transitions.js";
+export * from "./bounds.js";
+export * from "./people.js";
+export * from "./kinship.js";
+export * from "./bonds.js";

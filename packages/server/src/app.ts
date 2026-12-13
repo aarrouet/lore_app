@@ -3,6 +3,7 @@ import { ZodError } from "zod";
 import { WorldRegistry } from "./db/registry.js";
 import { InputError, NotFoundError } from "./errors.js";
 import { entryRoutes } from "./routes/entries.js";
+import { peopleRoutes } from "./routes/people.js";
 import { worldRoutes } from "./routes/worlds.js";
 
 export const VERSION = "0.2.0";
@@ -34,6 +35,7 @@ export function buildApp(options: AppOptions): FastifyInstance & { registry: Wor
   app.get("/api/health", async () => ({ status: "ok", version: VERSION }));
   app.register(worldRoutes(registry));
   app.register(entryRoutes(registry));
+  app.register(peopleRoutes(registry));
   app.addHook("onClose", async () => registry.close());
 
   return Object.assign(app, { registry });

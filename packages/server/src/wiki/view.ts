@@ -13,6 +13,7 @@ import {
   transitionRole,
 } from "@lore/core";
 import type { WorldDb } from "../db/world-db.js";
+import { type PersonViewOptions, lifeText, personView } from "./person.js";
 
 export interface Ref {
   id: string;
@@ -37,7 +38,7 @@ export function makeFormatter(w: WorldDb) {
   };
 }
 
-export function entryView(w: WorldDb, id: string, t: number) {
+export function entryView(w: WorldDb, id: string, t: number, opts: PersonViewOptions = {}) {
   const e = w.getEntry(id);
   const fmt = makeFormatter(w);
   const types = new Map(w.types().map((ty) => [ty.id, ty]));
@@ -129,8 +130,8 @@ export function entryView(w: WorldDb, id: string, t: number) {
   const detail = isEvent ? w.eventDetail(id) : undefined;
   const linkIds = extractMentions(e.body);
   const titles = w.titles(linkIds);
-  const timeSpans: RangeSpans | null =
-    e.timeStart || e.timeEnd ? { start: e.timeStart ?? null, end: e.timeEnd ?? null } : null;
+  const startKind = e.startKind ?? "date";
+  const endKind = e.endKind ?? (e.time?.end != null ? "date" : "still");
   const dated = (rows: { id: string; time_start_span: string | null; time_end_span: string | null }[]) =>
     rows.map((r) => ({
       ...ref(r.id),
@@ -181,7 +182,9 @@ export function entryView(w: WorldDb, id: string, t: number) {
       status: e.status,
       tags: e.tags,
       aliases: e.aliases.map((a) => ({ name: a.name, time: fmt.range(a.spans) })),
-      time: fmt.range(timeSpans),
+      time: lifeText(fmt, e.timeStart, e.timeEnd, startKind, endKind),
+      startKind,
+      endKind,
       updatedAt: e.updatedAt,
     },
     existsAtT: isValidAt(e.time as TimeRange | undefined, t),
@@ -201,6 +204,8 @@ export function entryView(w: WorldDb, id: string, t: number) {
     changes: transitions.filter((x) => x.role === "lost" || x.role === "gained"),
     lineage: { predecessors: datedRefs(lineage.predecessors), successors: datedRefs(lineage.successors) },
     backlinks: w.backlinks(id).map((b) => ref(b.id)),
+    /** Family, partners, bonds and roles, for people only. */
+    person: w.isPerson(id) ? personView(w, id, t, opts) : null,
     links: Object.fromEntries(
       linkIds.map((lid) => [
         lid,

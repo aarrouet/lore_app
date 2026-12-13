@@ -7,9 +7,11 @@
  */
 import { z } from "zod";
 import { CalendarSchema } from "./calendar.js";
-import { DateSpanSchema } from "./dates.js";
+import { DateSpanSchema, RangeSpansSchema } from "./dates.js";
 import { EntryTypeSchema, FieldDefSchema, FieldValueSchema, RelationKindSchema } from "./defaults.js";
 import { type Filter, resolveTimeRef } from "./filter.js";
+import { EndKindSchema, StartKindSchema } from "./bounds.js";
+import { PeopleDataSchema } from "./people.js";
 import { type TimeRange, TimeRangeSchema, isValidAt, overlaps } from "./time.js";
 import { type Persistence, type RelationHolding, relationRange } from "./relations.js";
 import {
@@ -21,13 +23,6 @@ import {
 } from "./transitions.js";
 
 export const STATUSES = ["idea", "draft", "canon", "retconned"] as const;
-
-/** The typed dates behind a TimeRange, kept for display and re-encoding. */
-export const RangeSpansSchema = z.object({
-  start: DateSpanSchema.nullable(),
-  end: DateSpanSchema.nullable(),
-});
-export type RangeSpans = z.infer<typeof RangeSpansSchema>;
 
 export const AliasSchema = z.object({
   name: z.string().min(1),
@@ -49,6 +44,10 @@ export const EntrySchema = z.object({
   /** The dates as typed, for display. */
   timeStart: DateSpanSchema.optional(),
   timeEnd: DateSpanSchema.optional(),
+  /** "Since the beginning" instead of a start date; absent = "date". */
+  startKind: StartKindSchema.optional(),
+  /** "Still existing", "unknown" or "no later than"; absent = "date" with an end, "still" without. */
+  endKind: EndKindSchema.optional(),
   /** Rich text body (TipTap / ProseMirror JSON). */
   body: z.unknown().optional(),
 });
@@ -102,6 +101,8 @@ export const WorldDataSchema = z.object({
   placements: z.array(PlacementSchema),
   events: z.array(EventDetailSchema),
   transitions: z.array(TransitionSchema).default([]),
+  /** Family, partners, bonds and roles between people. */
+  people: PeopleDataSchema.default(PeopleDataSchema.parse({})),
 });
 export type WorldData = z.infer<typeof WorldDataSchema>;
 

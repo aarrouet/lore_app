@@ -6,6 +6,8 @@ import { type EntryView, type Ref, type RelationView, api } from "../api.js";
 import { Body } from "../body.js";
 import { EntryPicker } from "../components/EntryPicker.js";
 import { TransitionSentence, TransitionsSection } from "../components/Transitions.js";
+import { PersonSections } from "../components/people/PersonSections.js";
+import { PERSON_RELATION_KINDS } from "@lore/core";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 
 export function EntryPage() {
@@ -13,9 +15,12 @@ export function EntryPage() {
   const id = useParams().id!;
   const { cursor, to, allDates } = useCursor();
   const t = cursor.ok ? cursor.t : null;
+  // For people: derive relatives from the truth or from what the world believes, and how far.
+  const [family, setFamily] = useState<"truth" | "public">("truth");
+  const [depth, setDepth] = useState(3);
   const { data: view, error } = useQuery({
-    queryKey: ["view", world, id, t],
-    queryFn: () => api.view(world, id, t!),
+    queryKey: ["view", world, id, t, family, depth],
+    queryFn: () => api.view(world, id, t!, { family, depth }),
     enabled: t !== null,
     placeholderData: (prev) => (prev?.entry.id === id ? prev : undefined),
   });
@@ -66,6 +71,17 @@ export function EntryPage() {
         <div>
           {entry.summary && <p className="summary">{entry.summary}</p>}
           <Body body={entry.body} links={view.links} href={(lid) => to(`/e/${lid}`)} />
+          {view.person && (
+            <PersonSections
+              personId={entry.id}
+              person={view.person}
+              link={link}
+              family={family}
+              setFamily={setFamily}
+              depth={depth}
+              setDepth={setDepth}
+            />
+          )}
           <Sections view={view} link={link} />
         </div>
         <Infobox view={view} link={link} />
@@ -81,8 +97,28 @@ function Infobox({ view, link }: { view: EntryView; link: (r: Ref) => React.Reac
       <dl>
         {entry.time && (
           <>
-            <dt>Time</dt>
+            <dt>{view.person ? "Life" : "Time"}</dt>
             <dd>{entry.time}</dd>
+          </>
+        )}
+        {view.person && (view.person.age !== null || view.person.ageAtDeath !== null) && (
+          <>
+            <dt>Age</dt>
+            <dd data-testid="age">
+              {view.person.age !== null ? view.person.age : `died aged ${view.person.ageAtDeath}`}
+            </dd>
+          </>
+        )}
+        {view.person && view.person.status.length > 0 && (
+          <>
+            <dt>Status</dt>
+            <dd>{view.person.status.join(", ")}</dd>
+          </>
+        )}
+        {view.person?.birthOrder && (
+          <>
+            <dt>Birth order</dt>
+            <dd>{view.person.birthOrder}</dd>
           </>
         )}
         {view.origin && (
@@ -194,7 +230,7 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
   return (
     <>
       <section aria-label="Relations">
-        <h2>Relations</h2>
+        <h2>{view.person ? "Other relations" : "Relations"}</h2>
         {allDates ? (
           <>
             <p className="muted">Every relation, at any date.</p>
@@ -234,7 +270,12 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
         {adding && info ? (
           <AddRelation
             entryId={view.entry.id}
-            kinds={info.relationKinds.filter((k) => k.id !== "participated_in")}
+            kinds={info.relationKinds.filter(
+              (k) =>
+                k.id !== "participated_in" &&
+                // People's family and friendships have their own sections.
+                !(view.person && (PERSON_RELATION_KINDS as readonly string[]).includes(k.id)),
+            )}
             onDone={(message) => {
               setAdding(false);
               setNotice(message);
