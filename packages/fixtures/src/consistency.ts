@@ -5,6 +5,7 @@
 import {
   type WorldIndex,
   checkCoverages,
+  checkPicks,
   checkPolities,
   checkTransition,
   containsRange,
@@ -75,6 +76,14 @@ export function checkConsistency(world: WorldIndex): Issue[] {
     (m, range) => world.livesThere(m, range),
   ))
     add(`polity-${issue.code}`, issue.polity, issue.message);
+
+  for (const issue of checkPicks(
+    world.data.blocks,
+    (id) => world.get(id),
+    (t, a) => world.typeIsA(t, a),
+    (entry, types, range) => world.coversPlaceType(entry, types, range),
+  ))
+    add(`block-${issue.code}`, issue.entry, issue.message);
 
   for (const t of world.data.transitions) {
     for (const issue of checkTransition(

@@ -103,6 +103,7 @@ export function WorldLayout() {
           <NavLink to={to("/list")} end>
             All entries
           </NavLink>
+          <NavLink to={to("/library")}>Block library</NavLink>
           {world.missingStart > 0 && (
             <Link to={to("/list?missing=1")} className="warning">
               Needs a start date <small>{world.missingStart}</small>

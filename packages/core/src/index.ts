@@ -14,3 +14,4 @@ export * from "./kinship.js";
 export * from "./bonds.js";
 export * from "./territory.js";
 export * from "./polity.js";
+export * from "./blocks.js";

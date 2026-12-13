@@ -23,7 +23,10 @@
       "capital": {
         "entry": "venice"
       },
-      "government": "Republic"
+      "government": "Republic",
+      "government_type": {
+        "entry": "merchant-republic"
+      }
     },
     "summary": "Maritime republic of the doges."
   },
@@ -37,7 +40,10 @@
       "capital": {
         "entry": "rome"
       },
-      "government": "Theocracy"
+      "government": "Theocracy",
+      "government_type": {
+        "entry": "papal-theocracy"
+      }
     },
     "summary": "Central Italian lands ruled by the pope."
   },
@@ -145,7 +151,10 @@
           "time": "1596..1795"
         }
       ],
-      "government": "Monarchy"
+      "government": "Monarchy",
+      "government_type": {
+        "entry": "elective-monarchy"
+      }
     },
     "summary": "Elective monarchy joining Poland and Lithuania."
   },

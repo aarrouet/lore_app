@@ -186,7 +186,80 @@ export interface EntryView {
   territory: TerritoryView;
   /** Rulers, members, offices and subjects of a polity; reigns and standings of anyone. */
   polity: PolityView;
+  /** Slots and dated picks: ethos, traditions, tenets, doctrines, laws, traits. */
+  blocks: BlocksView | null;
 }
+
+/* -------------------------------- blocks ------------------------------ */
+
+export interface BlockSummary {
+  id: string;
+  name: string;
+  meaning: string;
+  slot: string;
+  kind: string | null;
+  requires: string | null;
+  conflicts: string[];
+  rule: string | null;
+  hidden: boolean;
+}
+export interface PickView {
+  id: string;
+  block: BlockSummary;
+  note: string | null;
+  time: string | null;
+  timeText: string;
+  current: boolean;
+  unmet: boolean;
+}
+export interface SlotView {
+  slot: { id: string; name: string; mode: "one" | "many"; softLimit: number | null; from: string[] };
+  picks: PickView[];
+}
+export interface BlocksView {
+  groups: { group: string; slots: SlotView[] }[];
+  presets: { id: string; name: string; meaning: string; blocks: string[] }[];
+  issues: { code: string; message: string; pick: string }[];
+  kinds: string[];
+  ref: Ref;
+}
+export interface LibraryBlock extends BlockSummary {
+  incompatible: string[];
+  opposite: string | null;
+  page: string | null;
+  used: number;
+}
+export interface Library {
+  slots: {
+    id: string;
+    name: string;
+    appliesTo: string[];
+    group: string;
+    mode: "one" | "many";
+    softLimit?: number;
+    from: string[];
+    sort: number;
+  }[];
+  blocks: LibraryBlock[];
+  presets: { id: string; name: string; meaning: string; appliesTo: string; blocks: string[] }[];
+}
+export interface BlockInput {
+  name: string;
+  meaning: string;
+  slot: string;
+  kind?: string;
+  requires?: string;
+  incompatible?: string[];
+  opposite?: string | null;
+  rule?: string | null;
+  hidden?: boolean;
+}
+export interface CompareResult {
+  a: Ref;
+  b: Ref;
+  rows: { slot: { id: string; name: string; group: string }; a: Ref2[]; b: Ref2[]; same: boolean }[];
+}
+type Ref2 = { id: string; name: string };
 
 /* ------------------------------- polities ----------------------------- */
 
@@ -650,6 +723,39 @@ export const api = {
     request<Copyable[]>("POST", `${w(world)}/people/${encodeURIComponent(id)}/relatives/preview`, { birth }),
   createRelative: (world: string, id: string, input: RelativeInput) =>
     request<{ id: string }>("POST", `${w(world)}/people/${encodeURIComponent(id)}/relatives`, input),
+  library: (world: string) => request<Library>("GET", `${w(world)}/library`),
+  createBlock: (world: string, input: BlockInput) =>
+    request<{ id: string }>("POST", `${w(world)}/blocks`, input),
+  updateBlock: (world: string, id: string, input: BlockInput) =>
+    request<{ id: string }>("PUT", `${w(world)}/blocks/${encodeURIComponent(id)}`, input),
+  deleteBlock: (world: string, id: string) =>
+    request<{ removedPicks: number }>("DELETE", `${w(world)}/blocks/${encodeURIComponent(id)}`),
+  addPick: (
+    world: string,
+    input: { entry: string; block: string; slot?: string; time?: string; note?: string },
+  ) => request<{ id: string }>("POST", `${w(world)}/picks`, input),
+  updatePick: (
+    world: string,
+    id: string,
+    input: { entry: string; block: string; slot?: string; time?: string; note?: string },
+  ) => request<{ id: string }>("PUT", `${w(world)}/picks/${encodeURIComponent(id)}`, input),
+  deletePick: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/picks/${encodeURIComponent(id)}`),
+  applyPreset: (world: string, entry: string, preset: string, time?: string) =>
+    request<{ ids: string[] }>("POST", `${e(world, entry)}/apply-preset`, {
+      preset,
+      ...(time ? { time } : {}),
+    }),
+  copyPicks: (world: string, entry: string, from: string, at?: number) =>
+    request<{ ids: string[] }>("POST", `${e(world, entry)}/copy-picks`, {
+      from,
+      ...(at === undefined ? {} : { at }),
+    }),
+  compare: (world: string, a: string, b: string, t?: number) =>
+    request<CompareResult>(
+      "GET",
+      `${w(world)}/compare?a=${encodeURIComponent(a)}&b=${encodeURIComponent(b)}${t === undefined ? "" : `&t=${t}`}`,
+    ),
   savePolityRow: (
     world: string,
     kind: PolityRow,

@@ -176,6 +176,39 @@ describe("rulers and allegiances over time", () => {
   });
 });
 
+describe("blocks: traditions, doctrines, laws and traits", () => {
+  it("changes French authority and religion law with the date", () => {
+    expect(world.blocksAt("kingdom-of-france", at(1650), "authority")).toEqual(["auth-limited"]);
+    expect(world.blocksAt("kingdom-of-france", at(1700), "authority")).toEqual(["auth-absolute"]);
+    expect(world.blocksAt("kingdom-of-france", at(1600), "religion-law")).toEqual(["rl-tolerance"]);
+    expect(world.blocksAt("kingdom-of-france", at(1700), "religion-law")).toEqual(["rl-enforced"]);
+  });
+
+  it("finds faiths by doctrine, and fills government types from presets", () => {
+    const married = world
+      .all()
+      .filter((e) => world.matches(e, { hasBlock: { blocks: ["clergy-married"] } }, at(1600)))
+      .map((e) => e.id)
+      .sort();
+    expect(married).toEqual(["calvinism", "protestantism"]);
+    expect(world.blocksAt("feudal-monarchy", at(1600)).sort()).toEqual([
+      "gov-monarchy",
+      "ps-feudal",
+      "sel-hereditary",
+    ]);
+    expect(world.blocksAt("christianity", at(1600), "virtue").sort()).toEqual([
+      "chaste",
+      "generous",
+      "humble",
+    ]);
+  });
+
+  it("gives people dated traits", () => {
+    expect(world.blocksAt("galileo", at(1630), "health")).toEqual([]);
+    expect(world.blocksAt("galileo", at(1640), "health")).toEqual(["blind"]);
+  });
+});
+
 describe("Julian and Gregorian dates", () => {
   it("knows Shakespeare and Cervantes did not die on the same day", () => {
     const shakespeare = world.require("shakespeare").time!.end!;

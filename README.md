@@ -73,6 +73,14 @@ Factions are groups with fields for the polity they work within, their goal, lea
 
 Warnings, never refusals: two reigns of one polity at once, a reign or standing outside someone's lifetime, a polity that ends up as its own overlord, or a culture or faith with a standing in a polity where it covers no place. Older worlds are upgraded when they open: "ruler of" relations become reigns, and a polity that "controls" another becomes its overlord.
 
+## Blocks: traditions, tenets, laws and traits
+
+Traditions, tenets, doctrines, laws, personality traits and government options all work the same way: a **block** picked into a **slot**. A culture has an ethos, a martial custom, traditions and norms; a faith has tenets, doctrines, virtues and sins; a polity has laws; a person has traits; a government type has its family, how the ruler is chosen and its power structure. Each pick is dated, so "monogamous until 1310, then polygamous" is two picks.
+
+- Every new world starts with a library of about 250 blocks in original words, and 10 presets such as "Feudal monarchy" or "Mystery cult". The **Block library** page lists them with how often each is used; rename, reword, hide or delete any of them, or write your own.
+- On an entry's page, "+ Pick" opens cards that say what each block means, what it needs and what it conflicts with. "Fill from a preset" fills several slots at once, "Copy from…" starts a new faith or culture from another one, and "Compare with…" shows two entries side by side, slot by slot.
+- Warnings, never refusals: two picks at once in a one-choice slot, more than the usual number (five traditions, three tenets), two blocks that conflict (Brave and Craven), and a need that is not met, such as Seafarers on a culture that covers no island or sea.
+
 ## Dates
 
 Every moment is stored as seconds since 1 January of year 0 of the world's standard calendar. Years are astronomical: year 0 exists and `-400` is 401 BC. Fixture and input text accepts:

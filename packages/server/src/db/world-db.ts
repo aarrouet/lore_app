@@ -47,6 +47,9 @@ import {
   DEFAULT_LAYERS,
   DEFAULT_TYPES,
   DEFAULT_FIELDS,
+  DEFAULT_BLOCKS,
+  DEFAULT_PRESETS,
+  DEFAULT_SLOTS,
   type Membership,
   coverageRange,
   memberKind,
@@ -54,6 +57,7 @@ import {
 import { PeopleStore } from "./people-db.js";
 import { TerritoryStore } from "./territory-db.js";
 import { PolityStore } from "./polity-db.js";
+import { BlockStore } from "./blocks-db.js";
 import { InputError, NotFoundError } from "../errors.js";
 import {
   type EntryCreate,
@@ -161,6 +165,8 @@ export class WorldDb {
   readonly territory: TerritoryStore;
   /** Members, reigns, offices and subject links of polities. */
   readonly polity: PolityStore;
+  /** The block library and the dated picks entries make from it. */
+  readonly blocks: BlockStore;
 
   private constructor(db: Database.Database) {
     this.db = db;
@@ -192,6 +198,13 @@ export class WorldDb {
       info: (id) => this.entryInfo(id),
       typeIsA: (type, ancestor) => this.typeIsA(type, ancestor),
       livesThere: (m, range) => this.livesThere(m, range),
+    });
+    this.blocks = new BlockStore(db, {
+      parseTime: (text, what) => this.parseTime(text, what),
+      requireEntry: (id, what) => this.requireEntry(id, what),
+      info: (id) => this.entryInfo(id),
+      typeIsA: (type, ancestor) => this.typeIsA(type, ancestor),
+      coversPlaceType: (entry, types, range) => this.coversPlaceType(entry, types, range),
     });
   }
 
@@ -238,6 +251,28 @@ export class WorldDb {
     return false;
   }
 
+  /** Does an entry cover a place of one of these types (or holding one) during the range? */
+  coversPlaceType(entry: string, placeTypes: string[], range: TimeRange): boolean {
+    const lo = range.start ?? -Infinity;
+    const hi = range.end ?? Infinity;
+    const life = (id: string) => this.entryInfo(id)?.time;
+    const fits = (id: string) => {
+      const info = this.entryInfo(id);
+      return !!info && placeTypes.some((t) => this.typeIsA(info.type, t));
+    };
+    const inside = this.db.prepare("SELECT DISTINCT entry_id FROM placements WHERE parent_id = ?");
+    const below = (id: string, depth: number): boolean =>
+      depth < 6 &&
+      (inside.all(id) as { entry_id: string }[]).some(
+        (r) => fits(r.entry_id) || below(r.entry_id, depth + 1),
+      );
+    return this.territory.coverages("WHERE holder_id = ?", [entry]).some((c) => {
+      const r = coverageRange(c, life(c.place), life(c.holder)).range;
+      if (!((r.start ?? -Infinity) < hi && lo < (r.end ?? Infinity))) return false;
+      return fits(c.place) || below(c.place, 0);
+    });
+  }
+
   static open(file: string): WorldDb {
     const db = new Database(file);
     db.pragma("journal_mode = WAL");
@@ -247,6 +282,7 @@ export class WorldDb {
     w.convertPersonRelations();
     w.upgradeTerritory();
     w.upgradePolities();
+    w.upgradeBlocks();
     return w;
   }
 
@@ -430,6 +466,34 @@ export class WorldDb {
           ...rowRange(r),
         });
         this.db.prepare("DELETE FROM relations WHERE id = ?").run(r.id);
+      }
+    })();
+  }
+
+  /**
+   * Gives a world, once, the starting block library (traditions, tenets, doctrines, laws,
+   * traits, government options) and the polity field that links a government type.
+   */
+  private upgradeBlocks(): void {
+    if (!this.types().length) return;
+    this.db.transaction(() => {
+      if (this.getMeta("blocks-seeded") === undefined) {
+        this.blocks.addLibrary({
+          slots: [...DEFAULT_SLOTS],
+          blocks: [...DEFAULT_BLOCKS],
+          presets: [...DEFAULT_PRESETS],
+        });
+        this.setMeta("blocks-seeded", "1");
+      }
+      if (this.getMeta("government-field-added") === undefined) {
+        const f = DEFAULT_FIELDS.find((x) => x.key === "government_type");
+        if (f && this.types().some((t) => t.id === f.type))
+          this.db
+            .prepare(
+              "INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort) VALUES (?, ?, ?, ?, ?, ?, ?)",
+            )
+            .run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, null, f.sort);
+        this.setMeta("government-field-added", "1");
       }
     })();
   }
@@ -620,6 +684,9 @@ export class WorldDb {
       if (data.territory.layers.length) this.setMeta("layers-seeded", "1");
       this.polity.insertAll(data.polity);
       this.setMeta("polity-fields-added", "1");
+      this.blocks.insertAll(data.blocks);
+      if (data.blocks.slots.length) this.setMeta("blocks-seeded", "1");
+      this.setMeta("government-field-added", "1");
       for (const e of data.entries) {
         this.writeMentions(e.id, e.body);
         this.refreshSearch(e.id);
@@ -631,6 +698,7 @@ export class WorldDb {
     // Exports from before polities and coverages are brought up to date.
     this.upgradeTerritory();
     this.upgradePolities();
+    this.upgradeBlocks();
     // Every imported entry starts with one version, so later edits can be undone back to it.
     const insRev = this.db.prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)");
     this.db.transaction(() => {
@@ -696,6 +764,7 @@ export class WorldDb {
       people: this.people.data(),
       territory: this.territory.data(),
       polity: this.polity.data(),
+      blocks: this.blocks.data(),
     });
   }
 

@@ -28,6 +28,8 @@ export type Filter =
   | { coveredBy: { holder: string; layer?: string; strength?: string[]; at?: TimeRef } }
   /** Holders covering a place on a layer (inherited coverages count). */
   | { covers: { place: string; layer?: string; at?: TimeRef } }
+  /** Entries with any of these blocks picked at the date (a tradition, a tenet, a trait). */
+  | { hasBlock: { blocks: string[]; at?: TimeRef } }
   /** Rulers of a polity (in a reign at the date). */
   | { rules: { polity: string; at?: TimeRef } }
   /** Polities under an overlord at the date, directly or through other subjects. */
@@ -87,6 +89,13 @@ export const FilterSchema: z.ZodType<Filter> = z.lazy(() =>
       .object({
         covers: z
           .object({ place: z.string().min(1), layer: z.string().optional(), at: TimeRefSchema.optional() })
+          .strict(),
+      })
+      .strict(),
+    z
+      .object({
+        hasBlock: z
+          .object({ blocks: z.array(z.string().min(1)).min(1), at: TimeRefSchema.optional() })
           .strict(),
       })
       .strict(),

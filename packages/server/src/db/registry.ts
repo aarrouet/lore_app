@@ -12,6 +12,9 @@ import { ulid } from "ulid";
 import {
   DEFAULT_FIELDS,
   DEFAULT_LAYERS,
+  DEFAULT_SLOTS,
+  DEFAULT_BLOCKS,
+  DEFAULT_PRESETS,
   EMPTY_PEOPLE,
   DEFAULT_RELATION_KINDS,
   DEFAULT_TYPES,
@@ -64,6 +67,12 @@ export function blankWorld(name: string): WorldData {
     events: [],
     territory: { layers: [...DEFAULT_LAYERS], zones: [], coverages: [] },
     polity: { memberships: [], reigns: [], offices: [], subjects: [] },
+    blocks: {
+      slots: [...DEFAULT_SLOTS],
+      blocks: [...DEFAULT_BLOCKS],
+      picks: [],
+      presets: [...DEFAULT_PRESETS],
+    },
   };
 }
 

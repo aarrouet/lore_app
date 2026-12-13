@@ -85,6 +85,7 @@ export const DEFAULT_TYPES: readonly EntryType[] = [
   t("technology", "Technology", "idea", "idea"),
   t("law", "Law", "idea", "idea"),
   t("magic-tradition", "Magic tradition", "idea", "idea"),
+  t("government", "Government type", "idea", "idea"),
   // Time
   t("event", "Event", "time"),
   t("war", "War", "time", "event"),
@@ -215,6 +216,7 @@ export const DEFAULT_FIELDS: readonly FieldDef[] = [
     "Other",
   ]),
   f("polity", "religion", "State religion", "entry", true, 3),
+  f("polity", "government_type", "Government type", "entry", true, 3),
   f("polity", "seat", "Seat of government", "entry", true, 4),
   f("polity", "ruling_class", "Ruling class", "entry", true, 5),
   f("polity", "motto", "Motto", "text", true, 6),
