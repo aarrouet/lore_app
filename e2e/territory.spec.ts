@@ -17,21 +17,6 @@ async function setDate(page: Page, text: string) {
   await expect(page).toHaveURL((url) => url.searchParams.get("at") === text);
 }
 
-/** Tick or untick "All dates" and wait for the address to follow. */
-async function allDates(page: Page, on: boolean) {
-  const box = page.getByLabel("All dates");
-  await box.click();
-  await expect(box).toBeChecked({ checked: on });
-  await expect(page).toHaveURL((url) => (url.searchParams.get("all") === "1") === on);
-}
-
-/** Open an entry that may not exist at the current date: search with "All dates" on. */
-async function openAnyDate(page: Page, query: string, title: string) {
-  await allDates(page, true);
-  await open(page, query, title);
-  await allDates(page, false);
-}
-
 async function open(page: Page, query: string, title: string) {
   const search = page.getByRole("combobox", { name: "Search" });
   await search.fill(query);
