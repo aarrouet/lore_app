@@ -639,3 +639,24 @@ details.linked > summary {
   padding-left: 1.2em;
   margin: 0.2em 0;
 }
+.kind-section > summary {
+  cursor: pointer;
+  font-style: italic;
+  color: var(--muted);
+}
+.research-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  align-items: center;
+}
+.chip.auto small {
+  color: var(--muted);
+}
+.research-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  align-items: center;
+  margin: 0.4em 0;
+}

@@ -6,6 +6,7 @@ import { entryRoutes } from "./routes/entries.js";
 import { peopleRoutes } from "./routes/people.js";
 import { territoryRoutes } from "./routes/territory.js";
 import { polityRoutes } from "./routes/polity.js";
+import { researchRoutes } from "./routes/research.js";
 import { blockRoutes } from "./routes/blocks.js";
 import { worldRoutes } from "./routes/worlds.js";
 
@@ -42,6 +43,7 @@ export function buildApp(options: AppOptions): FastifyInstance & { registry: Wor
   app.register(territoryRoutes(registry));
   app.register(polityRoutes(registry));
   app.register(blockRoutes(registry));
+  app.register(researchRoutes(registry));
   app.addHook("onClose", async () => registry.close());
 
   return Object.assign(app, { registry });

@@ -67,6 +67,7 @@ export function blankWorld(name: string): WorldData {
     events: [],
     territory: { layers: [...DEFAULT_LAYERS], zones: [], coverages: [] },
     polity: { memberships: [], reigns: [], offices: [], subjects: [] },
+    researchTags: [],
     blocks: {
       slots: [...DEFAULT_SLOTS],
       blocks: [...DEFAULT_BLOCKS],

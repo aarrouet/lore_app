@@ -33,6 +33,11 @@ const ListQuery = z.object({
         ? undefined
         : (Array.isArray(v) ? v : [v]).map((x) => x.split(",").filter(Boolean)).filter((x) => x.length),
     ),
+  /** Research filter: entries inside, or tagged with something inside, any one of these. */
+  within: z
+    .union([z.string(), z.array(z.string())])
+    .optional()
+    .transform((v) => (v === undefined ? undefined : (Array.isArray(v) ? v : [v]).filter(Boolean))),
   limit: z.coerce.number().int().min(1).max(500).default(50),
   offset: z.coerce.number().int().min(0).default(0),
 });
@@ -67,7 +72,14 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
         items.map((e) => e.id),
         q.at,
       );
-      return { items: items.map((e) => ({ ...e, parents: parents[e.id] ?? [] })), total };
+      const kinds = w.kindPaths(
+        items.map((e) => e.id),
+        q.at,
+      );
+      return {
+        items: items.map((e) => ({ ...e, parents: parents[e.id] ?? [], kinds: kinds[e.id] ?? [] })),
+        total,
+      };
     });
 
     app.get("/api/worlds/:world/entries/:id/linked", async (request) => {

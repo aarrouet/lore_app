@@ -10,6 +10,7 @@ import { PersonSections } from "../components/people/PersonSections.js";
 import { TerritorySections } from "../components/Territory.js";
 import { PolitySections } from "../components/Polity.js";
 import { BlocksSection } from "../components/Blocks.js";
+import { ResearchTags } from "../components/ResearchTags.js";
 import { PERSON_RELATION_KINDS } from "@lore/core";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 
@@ -90,6 +91,7 @@ export function EntryPage() {
           <PolitySections view={view} link={link} />
           <TerritorySections view={view} link={link} />
           <Sections view={view} link={link} />
+          <ResearchTags entryId={entry.id} />
         </div>
         <Infobox view={view} link={link} />
       </div>

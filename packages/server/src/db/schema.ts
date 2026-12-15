@@ -480,6 +480,16 @@ export const WORLD_MIGRATIONS: readonly string[] = [
   /* 11: a landholding's rights and duties */ `
   ALTER TABLE coverages ADD COLUMN terms TEXT NOT NULL DEFAULT '[]';
   `,
+  /* 12: research tags: an entry tagged with another (Catherine de' Medici with Paris), dated */ `
+  CREATE TABLE research_tags (
+    id TEXT PRIMARY KEY,
+    entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    target_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    valid_start INTEGER, valid_end INTEGER, start_span TEXT, end_span TEXT
+  );
+  CREATE INDEX research_tags_entry ON research_tags(entry_id);
+  CREATE INDEX research_tags_target ON research_tags(target_id);
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [
@@ -521,4 +531,5 @@ export const SPANNED_TABLES = [
   "offices",
   "subject_links",
   "picks",
+  "research_tags",
 ] as const;

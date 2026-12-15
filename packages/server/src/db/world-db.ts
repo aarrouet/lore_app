@@ -5,6 +5,8 @@
 import Database from "better-sqlite3";
 import { ulid } from "ulid";
 import {
+  BY_TYPE,
+  KIND_PATHS,
   type Calendar,
   CalendarSchema,
   type CompiledCalendar,
@@ -103,6 +105,7 @@ import {
   type TransitionInput,
   TransitionInputSchema,
 } from "./input.js";
+import { ResearchDb } from "./research-db.js";
 import { SPANNED_TABLES, WORLD_MIGRATIONS, migrate } from "./schema.js";
 
 /** SQL condition "row is valid at @t" for a table alias. */
@@ -203,6 +206,8 @@ export class WorldDb {
   readonly polity: PolityStore;
   /** The block library and the dated picks entries make from it. */
   readonly blocks: BlockStore;
+  /** Research tags: entries tagged with places, groups or any other entry. */
+  readonly research: ResearchDb;
 
   private constructor(db: Database.Database) {
     this.db = db;
@@ -245,6 +250,12 @@ export class WorldDb {
       typeIsA: (type, ancestor) => this.typeIsA(type, ancestor),
       coversPlaceType: (entry, types, range) => this.coversPlaceType(entry, types, range),
       ruleBroken: (entry, rule, range) => this.ruleBroken(entry, rule, range),
+    });
+    this.research = new ResearchDb(db, {
+      parseTime: (text, what) => this.parseTime(text, what),
+      requireEntry: (id, what) => this.requireEntry(id, what),
+      fieldLabel: (key) => this.fieldDefs().find((f) => f.key === key)?.label ?? key,
+      layerName: (id) => this.layerName(id),
     });
   }
 
@@ -1006,6 +1017,7 @@ export class WorldDb {
         "INSERT INTO event_details (entry_id, location_id, parent_event_id) VALUES (?, ?, ?)",
       );
       for (const d of data.events) insEvent.run(d.entry, d.location ?? null, d.parent ?? null);
+      for (const r of data.researchTags) this.research.insert(r);
       for (const t of data.transitions) this.insertTransition(t);
       this.people.insertAll(converted.people);
       this.territory.insertAll(data.territory);
@@ -1089,6 +1101,9 @@ export class WorldDb {
       placements: spanned<SpannedRow & { entry_id: string; parent_id: string }>(
         "SELECT * FROM placements ORDER BY id",
       ).map((r) => ({ entry: r.entry_id, parent: r.parent_id, ...rowRange(r) })),
+      researchTags: spanned<SpannedRow & { id: string; entry_id: string; target_id: string }>(
+        "SELECT * FROM research_tags ORDER BY rowid",
+      ).map((r) => ({ id: r.id, entry: r.entry_id, target: r.target_id, ...rowRange(r) })),
       events: (
         this.db.prepare("SELECT * FROM event_details ORDER BY entry_id").all() as {
           entry_id: string;
@@ -2266,6 +2281,8 @@ export class WorldDb {
      * Clergy and Paranoid). Held at `at` when it is given, else at any date.
      */
     blocks?: string[][];
+    /** Research filter: only entries inside one of these, or tagged with something inside one. */
+    within?: string[];
     limit?: number;
     offset?: number;
   }): {
@@ -2303,6 +2320,10 @@ export class WorldDb {
     if (q.at !== undefined) {
       where.push(existsAt("e"));
       params.t = q.at;
+    }
+    if (q.within?.length) {
+      where.push("e.id IN (SELECT value FROM json_each(@within))");
+      params.within = JSON.stringify(this.research.matching(q.within, q.at));
     }
     if (q.blocks?.length) {
       const slots = this.blocks.slots();
@@ -2371,6 +2392,70 @@ export class WorldDb {
       )
       .all({ ids: JSON.stringify(ids), t: at }) as { id: string; parent: string }[];
     for (const r of rows) (out[r.id] ??= []).push(r.parent);
+    return out;
+  }
+
+  /**
+   * The sections each entry falls in, inside its parent on the nested list: a place's form and
+   * then its kind of form, a group's kind and then subtype, a person's nature and then calling,
+   * other entries their type (see KIND_PATHS). Picks held at `at` when given.
+   */
+  kindPaths(ids: readonly string[], at?: number): Record<string, string[]> {
+    const out: Record<string, string[]> = {};
+    if (!ids.length) return out;
+    const types = this.types();
+    const typeName = (t: string) => types.find((x) => x.id === t)?.name ?? t;
+    const top = (t: string) => {
+      let id = t;
+      for (let p = types.find((x) => x.id === id)?.parent; p; p = types.find((x) => x.id === id)?.parent)
+        id = p;
+      return id;
+    };
+    const blockName = new Map(this.blocks.blocks().map((b) => [b.id, b.name]));
+    const defaults = new Map(this.blocks.slots().map((x) => [x.id, x.default]));
+    const when =
+      at === undefined
+        ? ""
+        : " AND (valid_start IS NULL OR valid_start <= @t) AND (valid_end IS NULL OR valid_end > @t)";
+    const picks = this.db
+      .prepare(
+        `SELECT entry_id AS id, slot, block FROM picks WHERE entry_id IN (SELECT value FROM json_each(@ids))${when} ORDER BY rowid`,
+      )
+      .all({ ids: JSON.stringify(ids), t: at }) as { id: string; slot: string; block: string }[];
+    const held = new Map<string, Map<string, string>>();
+    for (const p of picks) {
+      const m = held.get(p.id) ?? held.set(p.id, new Map()).get(p.id)!;
+      if (!m.has(p.slot)) m.set(p.slot, p.block);
+    }
+    const rows = this.db
+      .prepare("SELECT id, type FROM entries WHERE id IN (SELECT value FROM json_each(?))")
+      .all(JSON.stringify(ids)) as { id: string; type: string }[];
+    for (const r of rows) {
+      const spec = KIND_PATHS[top(r.type)];
+      if (!spec) {
+        out[r.id] = [typeName(r.type)];
+        continue;
+      }
+      const mine = held.get(r.id) ?? new Map<string, string>();
+      const first = mine.get(spec.slot) ?? defaults.get(spec.slot) ?? undefined;
+      if (!first) {
+        out[r.id] = [];
+        continue;
+      }
+      const path = [blockName.get(first) ?? first];
+      for (const slot of spec.then[first] ?? spec.otherwise ?? []) {
+        if (slot === BY_TYPE) {
+          path.push(typeName(r.type));
+          break;
+        }
+        const b = mine.get(slot);
+        if (b) {
+          path.push(blockName.get(b) ?? b);
+          break;
+        }
+      }
+      out[r.id] = path;
+    }
     return out;
   }
 
@@ -2478,7 +2563,7 @@ export class WorldDb {
     return rows.map((r) => ({ ...r, via: [...via.get(r.id)!] }));
   }
 
-  private layerName(layer: string): string {
+  layerName(layer: string): string {
     return (
       (this.db.prepare("SELECT name FROM layers WHERE id = ?").get(layer) as { name: string } | undefined)
         ?.name ?? layer
