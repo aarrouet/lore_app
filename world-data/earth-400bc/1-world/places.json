@@ -1,0 +1,4053 @@
+[
+ {
+  "key": "earth",
+  "type": "place",
+  "title": "Earth",
+  "time": "-20000..",
+  "summary": "The whole world between 401 and 301 BC, from the Atlantic to the Yellow Sea.",
+  "importance": 10,
+  "body": "This world covers [[earth|Earth]] in the fourth century BC, astronomical years -400 to -300 (401 to 301 BC). It is the century in which Greek city-states fought each other to exhaustion, [[macedon|Macedon]] rose under [[philip-ii]] and [[alexander-the-great]] destroyed the [[achaemenid-empire]], the [[roman-republic]] conquered central Italy, the [[maurya-empire]] replaced the [[nanda-empire]] on the Ganges, and the [[qin]] reforms of [[shang-yang]] prepared the unification of China.\n\nThe places are arranged as a zoom: Earth, then the three continents the Greeks knew ([[europe]], [[asia]] and [[libya-africa|Libya]]), then regions such as [[greece]] or [[mesopotamia]], then cities, then single buildings like the [[parthenon]].\n\nDates follow the astronomical convention: year -400 is 401 BC, year -322 is 323 BC. Ancient day dates are given only where sources fix them; otherwise only the year or month is written, and uncertain dates carry c."
+ },
+ {
+  "key": "europe",
+  "type": "place",
+  "title": "Europe",
+  "time": "-20000..",
+  "summary": "The continent north of the Mediterranean, from Iberia to the Scythian steppe.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ],
+  "body": "For the Greeks, Europe was everything north of the [[mediterranean-sea]] and west of the [[black-sea]] and the river Tanais. It holds [[greece]], [[macedonia]], [[italy]], [[sicily]], [[gaul]], [[iberia]], [[thrace]] and the [[scythia|Scythian]] steppe."
+ },
+ {
+  "key": "asia",
+  "type": "place",
+  "title": "Asia",
+  "time": "-20000..",
+  "summary": "The continent east of the Aegean, from Anatolia to the Yellow Sea.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ],
+  "body": "Asia reaches from [[anatolia]] across [[mesopotamia]] and the [[iranian-plateau]] to [[india-north|northern India]] and [[china-region|China]]. Most of its western half belonged to the [[achaemenid-empire]] until [[alexander-the-great]] conquered it."
+ },
+ {
+  "key": "libya-africa",
+  "type": "place",
+  "title": "Africa (Libya)",
+  "time": "-20000..",
+  "summary": "The continent the Greeks called Libya: Egypt, the Cyrenaica and the lands of Carthage.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Libya"
+   }
+  ],
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ],
+  "body": "The Greeks called the continent south of the [[mediterranean-sea]] Libya. Its known parts were [[egypt]] along the [[nile]], the Greek [[cyrenaica]], and [[carthaginian-africa]], the hinterland of [[carthage]]."
+ },
+ {
+  "key": "mediterranean-sea",
+  "type": "place",
+  "title": "Mediterranean Sea",
+  "time": "-20000..",
+  "summary": "The inner sea joining Europe, Asia and Africa: the highway of Greek, Phoenician and Punic trade.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "The Inner Sea"
+   },
+   {
+    "name": "Our Sea"
+   }
+  ],
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ],
+  "body": "The Mediterranean carried the trade and fleets of [[athens]], [[carthage]], [[syracuse]], [[tyre]] and [[sidon]]. Its eastern basins include the [[aegean-sea]] and the [[ionian-sea]]."
+ },
+ {
+  "key": "aegean-sea",
+  "type": "place",
+  "title": "Aegean Sea",
+  "time": "-20000..",
+  "summary": "The island sea between Greece and Anatolia.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "mediterranean-sea"
+   }
+  ]
+ },
+ {
+  "key": "ionian-sea",
+  "type": "place",
+  "title": "Ionian Sea",
+  "time": "-20000..",
+  "summary": "The sea between western Greece, southern Italy and Sicily.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "mediterranean-sea"
+   }
+  ]
+ },
+ {
+  "key": "adriatic-sea",
+  "type": "place",
+  "title": "Adriatic Sea",
+  "time": "-20000..",
+  "summary": "The long gulf between Italy and Illyria.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mediterranean-sea"
+   }
+  ]
+ },
+ {
+  "key": "tyrrhenian-sea",
+  "type": "place",
+  "title": "Tyrrhenian Sea",
+  "time": "-20000..",
+  "summary": "The sea west of Italy, between Etruria, Sardinia and Sicily.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mediterranean-sea"
+   }
+  ]
+ },
+ {
+  "key": "black-sea",
+  "type": "place",
+  "title": "Black Sea",
+  "time": "-20000..",
+  "summary": "The Euxine, ringed by Greek colonies that shipped Scythian grain to Athens.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Euxine Sea"
+   },
+   {
+    "name": "Pontus Euxinus"
+   }
+  ],
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "hellespont",
+  "type": "place",
+  "title": "Hellespont",
+  "time": "-20000..",
+  "summary": "The strait between Europe and Asia that Alexander crossed in 334 BC.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Dardanelles"
+   }
+  ],
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "bosporus",
+  "type": "place",
+  "title": "Bosporus",
+  "time": "-20000..",
+  "summary": "The strait at Byzantium joining the Propontis and the Black Sea.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "caspian-sea",
+  "type": "place",
+  "title": "Caspian Sea",
+  "time": "-20000..",
+  "summary": "The great inland sea north of Media and Hyrcania.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Hyrcanian Sea"
+   }
+  ],
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "red-sea",
+  "type": "place",
+  "title": "Red Sea",
+  "time": "-20000..",
+  "summary": "The sea between Egypt and Arabia.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Arabian Gulf"
+   }
+  ],
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "persian-gulf",
+  "type": "place",
+  "title": "Persian Gulf",
+  "time": "-20000..",
+  "summary": "The gulf at the mouth of the Tigris and Euphrates.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "erythraean-sea",
+  "type": "place",
+  "title": "Erythraean Sea",
+  "time": "-20000..",
+  "summary": "The Arabian Sea and Indian Ocean, sailed by Nearchus in 325 BC.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Arabian Sea"
+   }
+  ],
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "atlantic-ocean",
+  "type": "place",
+  "title": "Atlantic Ocean",
+  "time": "-20000..",
+  "summary": "The outer Ocean beyond the Pillars of Heracles, explored by Pytheas of Massalia.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Ocean"
+   }
+  ],
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "yellow-sea",
+  "type": "place",
+  "title": "Yellow Sea",
+  "time": "-20000..",
+  "summary": "The sea east of the state of Qi.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Bohai and Yellow Sea"
+   }
+  ],
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "alps",
+  "type": "place",
+  "title": "Alps",
+  "time": "-20000..",
+  "summary": "The mountain wall north of Italy, home of Celtic peoples.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ],
+  "fields": {
+   "passability": "Closed in winter",
+   "climate": "Subarctic"
+  }
+ },
+ {
+  "key": "apennines",
+  "type": "place",
+  "title": "Apennines",
+  "time": "-20000..",
+  "summary": "The mountain spine of Italy, home of the Samnites.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "pindus",
+  "type": "place",
+  "title": "Pindus Mountains",
+  "time": "-20000..",
+  "summary": "The mountains dividing Epirus from Thessaly.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "haemus",
+  "type": "place",
+  "title": "Haemus Mountains",
+  "time": "-20000..",
+  "summary": "The Balkan range of Thrace, crossed by Alexander in 335 BC.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Balkan Mountains"
+   }
+  ],
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "taurus-mountains",
+  "type": "place",
+  "title": "Taurus Mountains",
+  "time": "-20000..",
+  "summary": "The range of southern Anatolia, crossed through the Cilician Gates.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "zagros",
+  "type": "place",
+  "title": "Zagros Mountains",
+  "time": "-20000..",
+  "summary": "The mountain wall between Mesopotamia and the Iranian plateau.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "caucasus",
+  "type": "place",
+  "title": "Caucasus",
+  "time": "-20000..",
+  "summary": "The mountains between the Black and Caspian seas.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "hindu-kush",
+  "type": "place",
+  "title": "Hindu Kush",
+  "time": "-20000..",
+  "summary": "The mountains the Greeks called the Paropamisus, between Bactria and India.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Paropamisus"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "himalayas",
+  "type": "place",
+  "title": "Himalayas",
+  "time": "-20000..",
+  "summary": "The highest mountains of the world, north of the Ganges plain.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Imaus"
+   },
+   {
+    "name": "Himavat"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "qinling",
+  "type": "place",
+  "title": "Qinling Mountains",
+  "time": "-20000..",
+  "summary": "The range south of the Wei valley that shields Qin.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "taihang",
+  "type": "place",
+  "title": "Taihang Mountains",
+  "time": "-20000..",
+  "summary": "The range between the Central Plain and the uplands of Zhao.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "atlas-mountains",
+  "type": "place",
+  "title": "Atlas Mountains",
+  "time": "-20000..",
+  "summary": "The mountains of north-west Africa.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "lebanon-mountains",
+  "type": "place",
+  "title": "Mount Lebanon",
+  "time": "-20000..",
+  "summary": "The cedar-covered range above the Phoenician cities.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "nile",
+  "type": "place",
+  "title": "Nile",
+  "time": "-20000..",
+  "summary": "The river of Egypt, whose yearly flood made the land fertile.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ],
+  "body": "The Nile flows north through [[egypt]] to the [[mediterranean-sea]]. Its yearly flood fed the most populous land of the ancient world and the cities of [[memphis]], [[sais]] and later [[alexandria]]."
+ },
+ {
+  "key": "euphrates",
+  "type": "place",
+  "title": "Euphrates",
+  "time": "-20000..",
+  "summary": "The western river of Mesopotamia, on which Babylon stands.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ],
+  "fields": {
+   "mouth": {
+    "entry": "persian-gulf"
+   }
+  }
+ },
+ {
+  "key": "tigris",
+  "type": "place",
+  "title": "Tigris",
+  "time": "-20000..",
+  "summary": "The eastern river of Mesopotamia, near which Gaugamela was fought.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ],
+  "fields": {
+   "mouth": {
+    "entry": "persian-gulf"
+   }
+  }
+ },
+ {
+  "key": "indus",
+  "type": "place",
+  "title": "Indus",
+  "time": "-20000..",
+  "summary": "The great river of the north-west of India, sailed down by Alexander's fleet.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ],
+  "fields": {
+   "mouth": {
+    "entry": "erythraean-sea"
+   }
+  }
+ },
+ {
+  "key": "ganges",
+  "type": "place",
+  "title": "Ganges",
+  "time": "-20000..",
+  "summary": "The sacred river of India, along which the Nanda and Maurya empires grew.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Ganga"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "hydaspes",
+  "type": "place",
+  "title": "Hydaspes",
+  "time": "-20000..",
+  "summary": "A tributary of the Indus, where Alexander defeated Porus in 326 BC.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Jhelum"
+   },
+   {
+    "name": "Vitasta"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "hyphasis",
+  "type": "place",
+  "title": "Hyphasis",
+  "time": "-20000..",
+  "summary": "The river in the Punjab where Alexander's army refused to go on.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Beas"
+   },
+   {
+    "name": "Vipasha"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "oxus",
+  "type": "place",
+  "title": "Oxus",
+  "time": "-20000..",
+  "summary": "The river between Bactria and Sogdiana.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Amu Darya"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "jaxartes",
+  "type": "place",
+  "title": "Jaxartes",
+  "time": "-20000..",
+  "summary": "The northern frontier river of Sogdiana and of Alexander's empire.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Syr Darya"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "danube",
+  "type": "place",
+  "title": "Danube",
+  "time": "-20000..",
+  "summary": "The Ister, the great river of the north, frontier of Thrace and the Getae.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Ister"
+   }
+  ],
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "tiber",
+  "type": "place",
+  "title": "Tiber",
+  "time": "-20000..",
+  "summary": "The river of Latium on which Rome stands.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Tiberis"
+   }
+  ],
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "po",
+  "type": "place",
+  "title": "Po",
+  "time": "-20000..",
+  "summary": "The river of the northern Italian plain, settled by Celts.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Padus"
+   }
+  ],
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "rhone",
+  "type": "place",
+  "title": "Rhône",
+  "time": "-20000..",
+  "summary": "The river of southern Gaul whose mouth Massalia controls.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Rhodanus"
+   }
+  ],
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "halys",
+  "type": "place",
+  "title": "Halys",
+  "time": "-20000..",
+  "summary": "The longest river of Anatolia.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Kızılırmak"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "orontes",
+  "type": "place",
+  "title": "Orontes",
+  "time": "-20000..",
+  "summary": "The river of northern Syria.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "jordan",
+  "type": "place",
+  "title": "Jordan",
+  "time": "-20000..",
+  "summary": "The river of the southern Levant.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "yellow-river",
+  "type": "place",
+  "title": "Yellow River",
+  "time": "-20000..",
+  "summary": "The He, cradle of the Huaxia, flowing past the Central Plain to the sea.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "He"
+   },
+   {
+    "name": "Huang He"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "yangtze",
+  "type": "place",
+  "title": "Yangtze",
+  "time": "-20000..",
+  "summary": "The Jiang, the great river of the south and the heart of Chu.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Jiang"
+   },
+   {
+    "name": "Chang Jiang"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "wei-river",
+  "type": "place",
+  "title": "Wei River",
+  "time": "-20000..",
+  "summary": "The river of the Guanzhong basin, where Qin's capitals stood.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "royal-road",
+  "type": "place",
+  "title": "Royal Road",
+  "time": "c.-500..",
+  "summary": "The Achaemenid highway from Sardis to Susa, with royal stations a day's ride apart.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ],
+  "fields": {
+   "endpoints": "Sardis to Susa, about 2,700 km",
+   "travel_times": "About 90 days on foot; about a week for royal couriers"
+  }
+ },
+ {
+  "key": "cilician-gates",
+  "type": "place",
+  "title": "Cilician Gates",
+  "time": "-20000..",
+  "summary": "The pass through the Taurus from Cappadocia to Cilicia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "taurus-mountains"
+   }
+  ]
+ },
+ {
+  "key": "persian-gates",
+  "type": "place",
+  "title": "Persian Gates",
+  "time": "-20000..",
+  "summary": "The Zagros pass where Ariobarzanes held Alexander in 330 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "zagros"
+   }
+  ]
+ },
+ {
+  "key": "khyber-pass",
+  "type": "place",
+  "title": "Khyber Pass",
+  "time": "-20000..",
+  "summary": "The pass from the Kabul valley into Gandhara.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hindu-kush"
+   }
+  ]
+ },
+ {
+  "key": "thermopylae",
+  "type": "place",
+  "title": "Thermopylae",
+  "time": "-20000..",
+  "summary": "The coastal pass into central Greece, key to every invasion from the north.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "greece",
+  "type": "place",
+  "title": "Greece",
+  "time": "-20000..",
+  "summary": "Hellas: the mountainous land of the Greek city-states.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Hellas"
+   }
+  ],
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ],
+  "fields": {
+   "climate": "Mediterranean"
+  },
+  "body": "Greece is a land of small plains cut off by mountains and opening on the sea, which explains its hundreds of independent city-states. In the fourth century its leading powers were [[athens]], [[sparta]] and [[thebes]], each of which held a short hegemony before [[philip-ii]] of [[macedon]] imposed the [[league-of-corinth]] in 337 BC.\n\nIts regions include [[attica]], [[boeotia]], [[laconia]], [[messenia]], [[arcadia]], [[argolis]], [[corinthia]], [[phocis]] with [[delphi]], [[elis]] with [[olympia]], and [[thessaly]] in the north."
+ },
+ {
+  "key": "attica",
+  "type": "place",
+  "title": "Attica",
+  "time": "-20000..",
+  "summary": "The peninsula of Athens, with the silver mines of Laurion.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "boeotia",
+  "type": "place",
+  "title": "Boeotia",
+  "time": "-20000..",
+  "summary": "The fertile plain north of Attica, led by Thebes.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "laconia",
+  "type": "place",
+  "title": "Laconia",
+  "time": "-20000..",
+  "summary": "The Eurotas valley, home of the Spartiates.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "messenia",
+  "type": "place",
+  "title": "Messenia",
+  "time": "-20000..",
+  "summary": "The rich south-west of the Peloponnese, worked by helots until freed in 369 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "arcadia",
+  "type": "place",
+  "title": "Arcadia",
+  "time": "-20000..",
+  "summary": "The mountainous heart of the Peloponnese.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "argolis",
+  "type": "place",
+  "title": "Argolis",
+  "time": "-20000..",
+  "summary": "The plain of Argos in the north-east Peloponnese.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "corinthia",
+  "type": "place",
+  "title": "Corinthia",
+  "time": "-20000..",
+  "summary": "The isthmus land of Corinth, between two seas.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "phocis",
+  "type": "place",
+  "title": "Phocis",
+  "time": "-20000..",
+  "summary": "The land around Mount Parnassus and Delphi.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "elis",
+  "type": "place",
+  "title": "Elis",
+  "time": "-20000..",
+  "summary": "The north-west Peloponnese, guardian of Olympia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "thessaly",
+  "type": "place",
+  "title": "Thessaly",
+  "time": "-20000..",
+  "summary": "The great plain of northern Greece, famous for its horsemen.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "euboea",
+  "type": "place",
+  "title": "Euboea",
+  "time": "-20000..",
+  "summary": "The long island off Boeotia and Attica.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "chalcidice",
+  "type": "place",
+  "title": "Chalcidice",
+  "time": "-20000..",
+  "summary": "The three-pronged peninsula east of Macedonia, led by Olynthus until 348 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "crete",
+  "type": "place",
+  "title": "Crete",
+  "time": "-20000..",
+  "summary": "The large island south of the Aegean.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mediterranean-sea"
+   }
+  ]
+ },
+ {
+  "key": "rhodes",
+  "type": "place",
+  "title": "Rhodes",
+  "time": "-20000..",
+  "summary": "The island and maritime city off Caria, besieged by Demetrius in 305–304 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "aegean-sea"
+   }
+  ]
+ },
+ {
+  "key": "macedonia",
+  "type": "place",
+  "title": "Macedonia",
+  "time": "-20000..",
+  "summary": "The plains and highlands north of Thessaly, homeland of the Argead kings.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ],
+  "fields": {
+   "climate": "Temperate"
+  },
+  "body": "Lower Macedonia is the plain around the gulf of Thermai with [[pella]] and [[aegae]]; Upper Macedonia is a ring of highland cantons that the [[argeads|Argead kings]] brought under control only under [[philip-ii]]. Timber, horses and the gold of [[mount-pangaion]] paid for the army that conquered [[asia]]."
+ },
+ {
+  "key": "mount-pangaion",
+  "type": "place",
+  "title": "Mount Pangaion",
+  "time": "-20000..",
+  "summary": "The gold- and silver-bearing mountain seized by Philip II in 356 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "mount-olympus",
+  "type": "place",
+  "title": "Mount Olympus",
+  "time": "-20000..",
+  "summary": "The highest mountain of Greece, home of the Olympian gods.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "thrace",
+  "type": "place",
+  "title": "Thrace",
+  "time": "-20000..",
+  "summary": "The land between Macedonia, the Danube and the Black Sea, home of the Odrysian kings.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ],
+  "fields": {
+   "climate": "Temperate"
+  }
+ },
+ {
+  "key": "illyria",
+  "type": "place",
+  "title": "Illyria",
+  "time": "-20000..",
+  "summary": "The western Balkans along the Adriatic, home of Illyrian kingdoms.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "epirus",
+  "type": "place",
+  "title": "Epirus",
+  "time": "-20000..",
+  "summary": "The mountainous north-west of Greece, kingdom of the Molossians.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "scythia",
+  "type": "place",
+  "title": "Scythia",
+  "time": "-20000..",
+  "summary": "The Pontic steppe north of the Black Sea, ruled by mounted Scythian kings.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ],
+  "fields": {
+   "climate": "Temperate"
+  }
+ },
+ {
+  "key": "italy",
+  "type": "place",
+  "title": "Italy",
+  "time": "-20000..",
+  "summary": "The peninsula of Latins, Etruscans, Samnites, Celts and Greek colonies.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ],
+  "fields": {
+   "climate": "Mediterranean"
+  },
+  "body": "In 400 BC Italy was divided between [[etruscans|Etruscan]] cities in [[etruria]], [[latins]] and [[rome]] in [[latium]], [[samnites]] in the [[apennines]], [[celts]] in the [[cisalpine-gaul|Po plain]], and Greek cities in [[magna-graecia]]. By 300 BC [[rome]] had conquered Latium and Campania and was winning its wars against the Samnites."
+ },
+ {
+  "key": "etruria",
+  "type": "place",
+  "title": "Etruria",
+  "time": "-20000..",
+  "summary": "The land of the Etruscan cities north of the Tiber.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "latium",
+  "type": "place",
+  "title": "Latium",
+  "time": "-20000..",
+  "summary": "The plain south of the Tiber, land of the Latins and Rome.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "campania",
+  "type": "place",
+  "title": "Campania",
+  "time": "-20000..",
+  "summary": "The rich plain around Capua and the bay of Neapolis.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "samnium",
+  "type": "place",
+  "title": "Samnium",
+  "time": "-20000..",
+  "summary": "The central Apennine land of the Samnites.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "magna-graecia",
+  "type": "place",
+  "title": "Magna Graecia",
+  "time": "-20000..",
+  "summary": "The Greek cities of southern Italy, led by Tarentum.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Great Greece"
+   }
+  ],
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "cisalpine-gaul",
+  "type": "place",
+  "title": "Cisalpine Gaul",
+  "time": "-20000..",
+  "summary": "The Po plain, settled by Celtic tribes from the fifth century BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "sicily",
+  "type": "place",
+  "title": "Sicily",
+  "time": "-20000..",
+  "summary": "The great island shared between Syracuse and Carthage.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ],
+  "fields": {
+   "climate": "Mediterranean"
+  }
+ },
+ {
+  "key": "eastern-sicily",
+  "type": "place",
+  "title": "Eastern Sicily",
+  "time": "-20000..",
+  "summary": "The Greek east of the island, dominated by Syracuse.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "sicily"
+   }
+  ]
+ },
+ {
+  "key": "western-sicily",
+  "type": "place",
+  "title": "Western Sicily",
+  "time": "-20000..",
+  "summary": "The Carthaginian province (epikrateia) in the west of the island.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Punic Sicily"
+   }
+  ],
+  "parents": [
+   {
+    "key": "sicily"
+   }
+  ]
+ },
+ {
+  "key": "sardinia",
+  "type": "place",
+  "title": "Sardinia",
+  "time": "-20000..",
+  "summary": "Large island under Carthaginian control.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "tyrrhenian-sea"
+   }
+  ]
+ },
+ {
+  "key": "gaul",
+  "type": "place",
+  "title": "Gaul",
+  "time": "-20000..",
+  "summary": "The land of the Celts between the Pyrenees, the Alps and the Rhine.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Celtica"
+   }
+  ],
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ],
+  "fields": {
+   "climate": "Temperate"
+  }
+ },
+ {
+  "key": "iberia",
+  "type": "place",
+  "title": "Iberia",
+  "time": "-20000..",
+  "summary": "The peninsula of Iberians and Celtiberians, with Punic and Greek trading posts.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "egypt",
+  "type": "place",
+  "title": "Egypt",
+  "time": "-20000..",
+  "summary": "The Nile valley and delta, the richest land of the ancient world.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ],
+  "fields": {
+   "climate": "Arid"
+  },
+  "body": "Egypt broke free of Persia in 404 BC and was ruled by native pharaohs of the [[twenty-ninth-dynasty|29th]] and [[thirtieth-dynasty|30th]] dynasties until [[artaxerxes-iii]] reconquered it in 343 BC. [[alexander-the-great]] took it without a fight in 332 BC and founded [[alexandria]]; after 323 BC it became the realm of [[ptolemy-i]]."
+ },
+ {
+  "key": "cyrenaica",
+  "type": "place",
+  "title": "Cyrenaica",
+  "time": "-20000..",
+  "summary": "The Greek land around Cyrene, famous for silphium.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "carthaginian-africa",
+  "type": "place",
+  "title": "Carthaginian Africa",
+  "time": "-20000..",
+  "summary": "The fertile hinterland of Carthage, worked by Libyan farmers.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "numidia",
+  "type": "place",
+  "title": "Numidia",
+  "time": "-20000..",
+  "summary": "The lands of the Numidian and Libyan peoples west of Carthage.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "libyan-desert",
+  "type": "place",
+  "title": "Libyan Desert",
+  "time": "-20000..",
+  "summary": "The desert west of the Nile, with the oasis of Siwa.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ],
+  "fields": {
+   "climate": "Arid"
+  }
+ },
+ {
+  "key": "anatolia",
+  "type": "place",
+  "title": "Anatolia",
+  "time": "-20000..",
+  "summary": "Asia Minor: Greek coasts and Persian satrapies.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Asia Minor"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ],
+  "body": "The western coast of Anatolia ([[ionia]], [[caria]]) was Greek; the interior ([[lydia]], [[phrygia]], [[cappadocia]]) was ruled by Persian satraps. The [[kings-peace]] of 387/386 BC gave all of it to the Great King; [[alexander-the-great]] took it in 334–333 BC."
+ },
+ {
+  "key": "ionia",
+  "type": "place",
+  "title": "Ionia",
+  "time": "-20000..",
+  "summary": "The Greek cities of the central Aegean coast of Anatolia.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "caria",
+  "type": "place",
+  "title": "Caria",
+  "time": "-20000..",
+  "summary": "The south-west of Anatolia, ruled by the Hecatomnid dynasts.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "lydia",
+  "type": "place",
+  "title": "Lydia",
+  "time": "-20000..",
+  "summary": "The land of Sardis, seat of the satrap of Lydia.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "hellespontine-phrygia",
+  "type": "place",
+  "title": "Hellespontine Phrygia",
+  "time": "-20000..",
+  "summary": "The satrapy on the Hellespont and Propontis.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "phrygia",
+  "type": "place",
+  "title": "Phrygia",
+  "time": "-20000..",
+  "summary": "The central Anatolian plateau around Gordium and Celaenae.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "cappadocia",
+  "type": "place",
+  "title": "Cappadocia",
+  "time": "-20000..",
+  "summary": "The eastern Anatolian plateau.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "cilicia",
+  "type": "place",
+  "title": "Cilicia",
+  "time": "-20000..",
+  "summary": "The coastal plain south of the Taurus, between Anatolia and Syria.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "cyprus",
+  "type": "place",
+  "title": "Cyprus",
+  "time": "-20000..",
+  "summary": "Island of Greek and Phoenician city-kingdoms.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mediterranean-sea"
+   }
+  ]
+ },
+ {
+  "key": "levant",
+  "type": "place",
+  "title": "Levant",
+  "time": "-20000..",
+  "summary": "The coast and hills between the Taurus and Egypt: Phoenicia, Syria and Judea.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Beyond the River"
+   },
+   {
+    "name": "Abar-Nahara"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "phoenicia",
+  "type": "place",
+  "title": "Phoenicia",
+  "time": "-20000..",
+  "summary": "The coastal strip of the Phoenician city-kingdoms.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "syria",
+  "type": "place",
+  "title": "Syria",
+  "time": "-20000..",
+  "summary": "Inland Syria around Damascus and the Orontes.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "judea",
+  "type": "place",
+  "title": "Judea",
+  "time": "-20000..",
+  "summary": "The Persian province of Yehud around Jerusalem.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Yehud"
+   }
+  ],
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "mesopotamia",
+  "type": "place",
+  "title": "Mesopotamia",
+  "time": "-20000..",
+  "summary": "The land between the Tigris and the Euphrates.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ],
+  "fields": {
+   "climate": "Arid"
+  }
+ },
+ {
+  "key": "babylonia",
+  "type": "place",
+  "title": "Babylonia",
+  "time": "-20000..",
+  "summary": "Southern Mesopotamia, the richest satrapy of the Persian Empire.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "assyria",
+  "type": "place",
+  "title": "Assyria",
+  "time": "-20000..",
+  "summary": "Northern Mesopotamia along the Tigris.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "arabia",
+  "type": "place",
+  "title": "Arabia",
+  "time": "-20000..",
+  "summary": "The Arabian peninsula of nomads and incense routes.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ],
+  "fields": {
+   "climate": "Arid"
+  }
+ },
+ {
+  "key": "iranian-plateau",
+  "type": "place",
+  "title": "Iranian Plateau",
+  "time": "-20000..",
+  "summary": "The high plateau of the Medes and Persians between the Zagros and the Indus.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "media",
+  "type": "place",
+  "title": "Media",
+  "time": "-20000..",
+  "summary": "The north-west of Iran around Ecbatana, famous for its horses.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "persis",
+  "type": "place",
+  "title": "Persis",
+  "time": "-20000..",
+  "summary": "The homeland of the Persians around Persepolis and Pasargadae.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Parsa"
+   },
+   {
+    "name": "Fars"
+   }
+  ],
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "susiana",
+  "type": "place",
+  "title": "Susiana",
+  "time": "-20000..",
+  "summary": "The lowland of Elam around Susa.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Elam"
+   }
+  ],
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "parthia",
+  "type": "place",
+  "title": "Parthia",
+  "time": "-20000..",
+  "summary": "The north-east of Iran.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "aria",
+  "type": "place",
+  "title": "Aria",
+  "time": "-20000..",
+  "summary": "The land around Herat.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "arachosia",
+  "type": "place",
+  "title": "Arachosia",
+  "time": "-20000..",
+  "summary": "The land around Kandahar.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "gedrosia",
+  "type": "place",
+  "title": "Gedrosia",
+  "time": "-20000..",
+  "summary": "The desert coast crossed by Alexander in 325 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "central-asia",
+  "type": "place",
+  "title": "Central Asia",
+  "time": "-20000..",
+  "summary": "Bactria and Sogdiana beyond the Hindu Kush.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "bactria",
+  "type": "place",
+  "title": "Bactria",
+  "time": "-20000..",
+  "summary": "The fertile land on the upper Oxus around Bactra.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "central-asia"
+   }
+  ]
+ },
+ {
+  "key": "sogdiana",
+  "type": "place",
+  "title": "Sogdiana",
+  "time": "-20000..",
+  "summary": "The land between the Oxus and the Jaxartes around Maracanda.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "central-asia"
+   }
+  ]
+ },
+ {
+  "key": "india-north",
+  "type": "place",
+  "title": "Northern India",
+  "time": "-20000..",
+  "summary": "The Indus and Ganges plains.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ],
+  "fields": {
+   "climate": "Monsoon"
+  }
+ },
+ {
+  "key": "gandhara",
+  "type": "place",
+  "title": "Gandhara",
+  "time": "-20000..",
+  "summary": "The Kabul and upper Indus valleys around Taxila.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "punjab",
+  "type": "place",
+  "title": "Punjab",
+  "time": "-20000..",
+  "summary": "The land of five rivers, kingdom of Porus.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "sindh",
+  "type": "place",
+  "title": "Sindh",
+  "time": "-20000..",
+  "summary": "The lower Indus valley.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "magadha",
+  "type": "place",
+  "title": "Magadha",
+  "time": "-20000..",
+  "summary": "The kingdom on the lower Ganges, heart of the Nanda and Maurya empires.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "madhyadesha",
+  "type": "place",
+  "title": "Middle Ganges Plain",
+  "time": "-20000..",
+  "summary": "The old lands of Kosala, Kashi and the Vajji around Varanasi and Vaishali.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Madhyadesha"
+   }
+  ],
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "china-region",
+  "type": "place",
+  "title": "China",
+  "time": "-20000..",
+  "summary": "The Huaxia lands of the Yellow and Yangtze rivers, divided among the Warring States.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Zhongguo"
+   },
+   {
+    "name": "All under Heaven"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "central-plain",
+  "type": "place",
+  "title": "Central Plain",
+  "time": "-20000..",
+  "summary": "The middle Yellow River plain around Luoyang.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Zhongyuan"
+   }
+  ],
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "guanzhong",
+  "type": "place",
+  "title": "Guanzhong",
+  "time": "-20000..",
+  "summary": "The Wei valley, the 'land within the passes', heart of Qin.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "hedong",
+  "type": "place",
+  "title": "Hedong",
+  "time": "-20000..",
+  "summary": "The Fen valley of old Jin, shared by Wei and Zhao.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "shandong",
+  "type": "place",
+  "title": "Shandong",
+  "time": "-20000..",
+  "summary": "The eastern peninsula of Qi and Lu.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "jingchu",
+  "type": "place",
+  "title": "Jingchu",
+  "time": "-20000..",
+  "summary": "The middle Yangtze, heartland of Chu.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "yan-land",
+  "type": "place",
+  "title": "Yan lands",
+  "time": "-20000..",
+  "summary": "The north-east plain around Ji.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "zhao-north",
+  "type": "place",
+  "title": "Northern Zhao",
+  "time": "-20000..",
+  "summary": "The uplands and Handan plain of Zhao, bordering the steppe.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "ba-shu",
+  "type": "place",
+  "title": "Ba and Shu",
+  "time": "-20000..",
+  "summary": "The Sichuan basin, conquered by Qin in 316 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "athens",
+  "type": "place",
+  "title": "Athens",
+  "time": "c.-3000..",
+  "summary": "The largest Greek city, a democracy and the school of Greece.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Athenai"
+   }
+  ],
+  "parents": [
+   {
+    "key": "attica"
+   }
+  ],
+  "fields": {
+   "population": [
+    {
+     "value": 100000,
+     "time": "-400..-300"
+    }
+   ]
+  },
+  "body": "Athens was the most populous Greek city-state and its only great democracy. Defeated by [[sparta]] in 404 BC, it rebuilt its Long Walls with Persian money after the battle of [[battle-of-cnidus|Cnidus]], founded the [[second-athenian-league]] in 378/377 BC, and led the resistance to [[philip-ii]] under [[demosthenes]] until [[battle-of-chaeronea|Chaeronea]] in 338 BC.\n\nIt was also the intellectual capital of Greece: [[socrates]] was tried and executed there in 399 BC, [[plato]] founded the [[academy]] and [[aristotle]] the [[lyceum]]. Its port is [[piraeus]]; its citadel the Acropolis, crowned by the [[parthenon]]. The population of the city and its port is estimated at around 100,000, out of perhaps 250,000 in all [[attica]]."
+ },
+ {
+  "key": "sparta",
+  "type": "place",
+  "title": "Sparta",
+  "time": "c.-950..",
+  "summary": "The unwalled city of the Spartiates, master of Greece until Leuctra.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Lacedaemon"
+   }
+  ],
+  "parents": [
+   {
+    "key": "laconia"
+   }
+  ],
+  "body": "Sparta was a cluster of villages on the [[eurotas]] whose citizens, the [[spartiates]], lived as full-time soldiers supported by [[helots]]. Under [[agesilaus-ii]] it dominated Greece until its defeat at [[battle-of-leuctra|Leuctra]] in 371 BC and the loss of [[messenia]] in 369 BC."
+ },
+ {
+  "key": "thebes",
+  "type": "place",
+  "title": "Thebes",
+  "time": "c.-1600..",
+  "summary": "Chief city of Boeotia, briefly the leading power of Greece, razed by Alexander in 335 BC.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Thebai"
+   }
+  ],
+  "parents": [
+   {
+    "key": "boeotia"
+   }
+  ],
+  "body": "Thebes led the [[boeotian-league]]. Its generals [[epaminondas]] and [[pelopidas]] broke Spartan power at [[battle-of-leuctra|Leuctra]] in 371 BC. After joining [[athens]] against Macedon it was defeated at [[battle-of-chaeronea|Chaeronea]], and in 335 BC [[alexander-the-great]] razed it to the ground except the house of the poet Pindar. [[cassander]] refounded it in 316 BC."
+ },
+ {
+  "key": "corinth",
+  "type": "place",
+  "title": "Corinth",
+  "time": "c.-900..",
+  "summary": "Wealthy city on the isthmus, seat of the League of Corinth.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Korinthos"
+   }
+  ],
+  "parents": [
+   {
+    "key": "corinthia"
+   }
+  ],
+  "body": "Corinth controls the isthmus between the Peloponnese and central Greece and has harbours on both seas. The Acrocorinth is one of the strongest citadels of Greece. [[philip-ii]] made it the meeting place of the [[league-of-corinth]], and a Macedonian garrison held it after 338 BC."
+ },
+ {
+  "key": "argos",
+  "type": "place",
+  "title": "Argos",
+  "time": "c.-2000..",
+  "summary": "Ancient democratic city of the Argolid, rival of Sparta.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "argolis"
+   }
+  ]
+ },
+ {
+  "key": "pella",
+  "type": "place",
+  "title": "Pella",
+  "time": "c.-450..",
+  "summary": "Royal capital of Macedon, birthplace of Alexander.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ],
+  "body": "Pella replaced [[aegae]] as the royal residence around 400 BC. [[philip-ii]] and [[alexander-the-great]] were raised here, and its palace drew Greek artists and thinkers; [[aristotle]] taught Alexander at nearby Mieza."
+ },
+ {
+  "key": "aegae",
+  "type": "place",
+  "title": "Aegae",
+  "time": "c.-1000..",
+  "summary": "Old royal city of Macedon, where Philip II was murdered and buried.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Vergina"
+   }
+  ],
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "syracuse",
+  "type": "place",
+  "title": "Syracuse",
+  "time": "-733..",
+  "summary": "Greatest Greek city of the west, ruled by the tyrants Dionysius I and II.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Syrakousai"
+   }
+  ],
+  "parents": [
+   {
+    "key": "eastern-sicily"
+   }
+  ],
+  "fields": {
+   "population": [
+    {
+     "value": 100000,
+     "time": "-400..-300"
+    }
+   ]
+  },
+  "body": "Founded by Corinth in 733 BC, Syracuse became under [[dionysius-i]] the largest fortified city of the Greek world, with walls around the Epipolae plateau and the new arsenals where the catapult and the [[quinquereme]] were invented. It fought [[carthage]] for [[sicily]] for the whole century, under [[dionysius-i]], [[dionysius-ii]], [[dion]], [[timoleon]] and [[agathocles]]."
+ },
+ {
+  "key": "carthage",
+  "type": "place",
+  "title": "Carthage",
+  "time": "c.-813..",
+  "summary": "The Phoenician metropolis of the west, mistress of a maritime empire.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Qart-hadasht"
+   }
+  ],
+  "parents": [
+   {
+    "key": "carthaginian-africa"
+   }
+  ],
+  "fields": {
+   "population": [
+    {
+     "value": 200000,
+     "time": "-400..-300"
+    }
+   ]
+  },
+  "body": "Founded from [[tyre]] (traditionally in 814/813 BC), Carthage ruled the western [[mediterranean-sea]] through its fleet, its trading posts in [[western-sicily]], [[sardinia]] and [[iberia]], and the farms of [[carthaginian-africa]]. It was governed by two annual [[suffete|suffetes]], a council of elders and the Court of One Hundred and Four. Its population is a modern estimate; ancient figures vary widely."
+ },
+ {
+  "key": "rome",
+  "type": "place",
+  "title": "Rome",
+  "time": "c.-753..",
+  "summary": "City on the Tiber, sacked by the Gauls and then master of central Italy.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Roma"
+   }
+  ],
+  "parents": [
+   {
+    "key": "latium"
+   }
+  ],
+  "fields": {
+   "population": [
+    {
+     "value": 30000,
+     "time": "-400..-350"
+    },
+    {
+     "value": 60000,
+     "time": "-349..-300"
+    }
+   ]
+  },
+  "body": "Rome took [[veii]] in 396 BC, was sacked by the [[senones|Gauls]] of [[brennus]] after the [[battle-of-the-allia|Allia]] (390 BC in Roman reckoning, probably 387/386 BC), and then built the [[servian-wall]]. The [[licinian-sextian-laws]] of 367 BC opened the consulship to plebeians. By 300 BC Rome led a network of allies and colonies across [[latium]] and [[campania]] and was fighting the [[samnites]]. Population figures are modern estimates."
+ },
+ {
+  "key": "babylon",
+  "type": "place",
+  "title": "Babylon",
+  "time": "c.-2300..",
+  "summary": "The ancient metropolis on the Euphrates, where Alexander died.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Babili"
+   }
+  ],
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ],
+  "body": "Babylon was still one of the largest cities in the world, the seat of a Persian satrap and of the temple of Marduk, the [[esagila]]. It surrendered to [[alexander-the-great]] after [[battle-of-gaugamela|Gaugamela]] and became the capital of his empire. He died in the palace of Nebuchadnezzar in June 323 BC, and the [[partition-of-babylon]] was agreed there."
+ },
+ {
+  "key": "susa",
+  "type": "place",
+  "title": "Susa",
+  "time": "c.-4200..",
+  "summary": "Administrative capital of the Achaemenid kings, where Alexander held the mass weddings of 324 BC.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Shushan"
+   }
+  ],
+  "parents": [
+   {
+    "key": "susiana"
+   }
+  ]
+ },
+ {
+  "key": "persepolis",
+  "type": "place",
+  "title": "Persepolis",
+  "time": "c.-518..",
+  "summary": "Ceremonial capital of the Achaemenids, burned by Alexander in 330 BC.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Parsa"
+   }
+  ],
+  "parents": [
+   {
+    "key": "persis"
+   }
+  ]
+ },
+ {
+  "key": "pasargadae",
+  "type": "place",
+  "title": "Pasargadae",
+  "time": "c.-546..",
+  "summary": "Cyrus the Great's capital, where Achaemenid kings were crowned.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "persis"
+   }
+  ]
+ },
+ {
+  "key": "ecbatana",
+  "type": "place",
+  "title": "Ecbatana",
+  "time": "c.-700..",
+  "summary": "Old Median capital and summer residence of the Persian kings.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Hagmatana"
+   }
+  ],
+  "parents": [
+   {
+    "key": "media"
+   }
+  ]
+ },
+ {
+  "key": "sardis",
+  "type": "place",
+  "title": "Sardis",
+  "time": "c.-1200..",
+  "summary": "Old Lydian capital, seat of the satrap of Lydia and western end of the Royal Road.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "lydia"
+   }
+  ]
+ },
+ {
+  "key": "memphis",
+  "type": "place",
+  "title": "Memphis",
+  "time": "c.-3100..",
+  "summary": "Ancient capital of Egypt, seat of the Persian satrap and of the Ptolemies before Alexandria.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "sais",
+  "type": "place",
+  "title": "Sais",
+  "time": "c.-3000..",
+  "summary": "Delta city of the goddess Neith, seat of Amyrtaeus of the 28th dynasty.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "mendes",
+  "type": "place",
+  "title": "Mendes",
+  "time": "c.-3500..",
+  "summary": "Delta city, seat of the 29th dynasty.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "sebennytos",
+  "type": "place",
+  "title": "Sebennytos",
+  "time": "c.-1000..",
+  "summary": "Delta city, home of the 30th dynasty of Nectanebo I and II.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "alexandria",
+  "type": "place",
+  "title": "Alexandria",
+  "time": "-330-04..",
+  "summary": "City founded by Alexander on the coast of Egypt in 331 BC, capital of the Ptolemies.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "alexander-the-great"
+   }
+  },
+  "body": "[[alexander-the-great]] founded Alexandria on the coast west of the Canopic mouth of the [[nile]] in 331 BC (traditionally on 7 April, a date of uncertain value), with a grid plan by Deinocrates of Rhodes. [[ptolemy-i]] moved his capital here from [[memphis]] about 311 BC and buried Alexander's body in the city."
+ },
+ {
+  "key": "tyre",
+  "type": "place",
+  "title": "Tyre",
+  "time": "c.-2750..",
+  "summary": "Island city of Phoenicia, mother of Carthage, taken by Alexander after a seven-month siege.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Sur"
+   }
+  ],
+  "parents": [
+   {
+    "key": "phoenicia"
+   }
+  ],
+  "body": "Tyre stood on an island half a mile off the coast and had never been taken by storm. In 332 BC it refused [[alexander-the-great]] entry to the temple of Melqart; he built a mole across the strait and took the city after seven months. Tyre was famous for its purple dye made from the [[murex]]."
+ },
+ {
+  "key": "sidon",
+  "type": "place",
+  "title": "Sidon",
+  "time": "c.-3000..",
+  "summary": "Leading Phoenician city, destroyed by Artaxerxes III after its revolt in 345 BC.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Saida"
+   }
+  ],
+  "parents": [
+   {
+    "key": "phoenicia"
+   }
+  ]
+ },
+ {
+  "key": "jerusalem",
+  "type": "place",
+  "title": "Jerusalem",
+  "time": "c.-3000..",
+  "summary": "Temple city of the province of Yehud.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ],
+  "body": "Jerusalem was a small temple city ruled by its high priests under Persian governors. Its rebuilt [[second-temple]] was the one sanctuary of [[second-temple-judaism]]. After 332 BC it passed to [[alexander-the-great]] and, after his death, to [[ptolemy-i]]."
+ },
+ {
+  "key": "halicarnassus",
+  "type": "place",
+  "title": "Halicarnassus",
+  "time": "c.-900..",
+  "summary": "Capital of the Hecatomnid dynasts of Caria, site of the Mausoleum.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "caria"
+   }
+  ]
+ },
+ {
+  "key": "pataliputra",
+  "type": "place",
+  "title": "Pataliputra",
+  "time": "c.-490..",
+  "summary": "Capital of Magadha on the Ganges, seat of the Nanda and Maurya kings.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Palibothra"
+   },
+   {
+    "name": "Pataligrama"
+   }
+  ],
+  "parents": [
+   {
+    "key": "magadha"
+   }
+  ],
+  "body": "Founded as a fort at the meeting of the Son and the [[ganges]] in the fifth century BC, Pataliputra became the capital of [[magadha]]. [[megasthenes]], who visited it as [[seleucus-i]]'s envoy, described a city about 15 km long surrounded by a timber palisade with 570 towers and 64 gates; it was one of the largest cities in the world."
+ },
+ {
+  "key": "taxila",
+  "type": "place",
+  "title": "Taxila",
+  "time": "c.-900..",
+  "summary": "City of Gandhara, famed for its teachers, which welcomed Alexander in 326 BC.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Takshashila"
+   }
+  ],
+  "parents": [
+   {
+    "key": "gandhara"
+   }
+  ]
+ },
+ {
+  "key": "luoyang",
+  "type": "place",
+  "title": "Luoyang",
+  "time": "c.-1036..",
+  "summary": "The royal city of the Zhou kings, the nominal Sons of Heaven.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Chengzhou"
+   },
+   {
+    "name": "Wangcheng"
+   }
+  ],
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "linzi",
+  "type": "place",
+  "title": "Linzi",
+  "time": "c.-859..",
+  "summary": "Capital of Qi, the largest city of China and home of the Jixia Academy.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "shandong"
+   }
+  ],
+  "body": "Linzi was the capital of [[qi]] and probably the largest city of China. The Zhanguo ce has [[su-qin]] describe its 70,000 households and streets so crowded that chariot hubs knocked together. It housed the [[jixia-academy]], where [[mencius]] and many other thinkers were paid by the kings of Qi to debate."
+ },
+ {
+  "key": "xianyang",
+  "type": "place",
+  "title": "Xianyang",
+  "time": "-349..",
+  "summary": "New capital of Qin from 350 BC, built during Shang Yang's reforms.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "duke-xiao-of-qin"
+   }
+  }
+ },
+ {
+  "key": "yueyang",
+  "type": "place",
+  "title": "Yueyang",
+  "time": "-383..",
+  "summary": "Capital of Qin from 383 to 350 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "yong",
+  "type": "place",
+  "title": "Yong",
+  "time": "c.-677..",
+  "summary": "Old capital and ritual centre of Qin.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "anyi",
+  "type": "place",
+  "title": "Anyi",
+  "time": "c.-500..",
+  "summary": "First capital of the state of Wei.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hedong"
+   }
+  ]
+ },
+ {
+  "key": "daliang",
+  "type": "place",
+  "title": "Daliang",
+  "time": "c.-400..",
+  "summary": "Capital of Wei from about 361 BC, hence its kings are called kings of Liang.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Liang"
+   },
+   {
+    "name": "Kaifeng"
+   }
+  ],
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "handan",
+  "type": "place",
+  "title": "Handan",
+  "time": "c.-500..",
+  "summary": "Capital of Zhao from 386 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "zhao-north"
+   }
+  ]
+ },
+ {
+  "key": "zhongmou",
+  "type": "place",
+  "title": "Zhongmou",
+  "time": "c.-500..",
+  "summary": "Capital of Zhao before 386 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "zhao-north"
+   }
+  ]
+ },
+ {
+  "key": "ying",
+  "type": "place",
+  "title": "Ying",
+  "time": "c.-689..",
+  "summary": "Capital of Chu near the Yangtze.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Jiangling"
+   },
+   {
+    "name": "Jinan"
+   }
+  ],
+  "parents": [
+   {
+    "key": "jingchu"
+   }
+  ]
+ },
+ {
+  "key": "xinzheng",
+  "type": "place",
+  "title": "Xinzheng",
+  "time": "c.-770..",
+  "summary": "Capital of the state of Zheng, taken by Han in 375 BC and made Han's capital.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "yangzhai",
+  "type": "place",
+  "title": "Yangzhai",
+  "time": "c.-600..",
+  "summary": "Capital of Han before 375 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "ji-city",
+  "type": "place",
+  "title": "Ji",
+  "time": "c.-1045..",
+  "summary": "Capital of Yan, near modern Beijing.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "yan-land"
+   }
+  ]
+ },
+ {
+  "key": "megalopolis",
+  "type": "place",
+  "title": "Megalopolis",
+  "time": "c.-370..",
+  "summary": "The 'great city' founded by the Arcadians with Theban support, c. 371–368 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "arcadia"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "epaminondas"
+   }
+  }
+ },
+ {
+  "key": "messene",
+  "type": "place",
+  "title": "Messene",
+  "time": "-368..",
+  "summary": "City founded in 369 BC by Epaminondas for the freed Messenians.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "messenia"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "epaminondas"
+   }
+  }
+ },
+ {
+  "key": "celaenae",
+  "type": "place",
+  "title": "Celaenae",
+  "time": "c.-600..",
+  "summary": "Fortress city of Phrygia, base of Antigonus as satrap.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "phrygia"
+   }
+  ]
+ },
+ {
+  "key": "antigonia",
+  "type": "place",
+  "title": "Antigonia",
+  "time": "-306..",
+  "summary": "Capital founded by Antigonus on the Orontes in 307 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "antigonus-i"
+   }
+  }
+ },
+ {
+  "key": "lysimachia",
+  "type": "place",
+  "title": "Lysimachia",
+  "time": "-308..",
+  "summary": "Capital founded by Lysimachus on the Thracian Chersonese in 309 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "lysimachus"
+   }
+  }
+ },
+ {
+  "key": "seleucia-tigris",
+  "type": "place",
+  "title": "Seleucia on the Tigris",
+  "time": "c.-304..",
+  "summary": "New capital of Seleucus I, founded about 305 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "seleucus-i"
+   }
+  }
+ },
+ {
+  "key": "cassandreia",
+  "type": "place",
+  "title": "Cassandreia",
+  "time": "-315..",
+  "summary": "City founded by Cassander in 316 BC on the site of Potidaea.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "chalcidice"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "cassander"
+   }
+  }
+ },
+ {
+  "key": "thessalonica",
+  "type": "place",
+  "title": "Thessalonica",
+  "time": "-314..",
+  "summary": "City founded by Cassander in 315 BC and named for his wife Thessalonike.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "cassander"
+   }
+  }
+ },
+ {
+  "key": "pherae",
+  "type": "place",
+  "title": "Pherae",
+  "time": "c.-1000..",
+  "summary": "Thessalian city of the tyrant Jason, who almost united Thessaly.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "thessaly"
+   }
+  ]
+ },
+ {
+  "key": "bactra",
+  "type": "place",
+  "title": "Bactra",
+  "time": "c.-1000..",
+  "summary": "Capital of Bactria, 'the mother of cities'.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Balkh"
+   },
+   {
+    "name": "Zariaspa"
+   }
+  ],
+  "parents": [
+   {
+    "key": "bactria"
+   }
+  ]
+ },
+ {
+  "key": "maracanda",
+  "type": "place",
+  "title": "Maracanda",
+  "time": "c.-700..",
+  "summary": "Chief city of Sogdiana, where Alexander killed Cleitus.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Samarkand"
+   }
+  ],
+  "parents": [
+   {
+    "key": "sogdiana"
+   }
+  ]
+ },
+ {
+  "key": "salamis-cyprus",
+  "type": "place",
+  "title": "Salamis",
+  "time": "c.-1100..",
+  "summary": "Greek city-kingdom of Cyprus ruled by Evagoras I.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "cyprus"
+   }
+  ]
+ },
+ {
+  "key": "veii",
+  "type": "place",
+  "title": "Veii",
+  "time": "c.-900..-395",
+  "summary": "Etruscan city taken and destroyed by Camillus in 396 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "etruria"
+   }
+  ]
+ },
+ {
+  "key": "tarquinii",
+  "type": "place",
+  "title": "Tarquinii",
+  "time": "c.-900..",
+  "summary": "Leading Etruscan city, famous for its painted tombs.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "etruria"
+   }
+  ]
+ },
+ {
+  "key": "caere",
+  "type": "place",
+  "title": "Caere",
+  "time": "c.-900..",
+  "summary": "Etruscan city allied to Rome after the Gallic sack.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "etruria"
+   }
+  ]
+ },
+ {
+  "key": "capua",
+  "type": "place",
+  "title": "Capua",
+  "time": "c.-600..",
+  "summary": "Rich Oscan city of Campania whose appeal to Rome started the First Samnite War.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "campania"
+   }
+  ]
+ },
+ {
+  "key": "tarentum",
+  "type": "place",
+  "title": "Tarentum",
+  "time": "-706..",
+  "summary": "Spartan colony, the leading Greek city of southern Italy, home of Archytas.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Taras"
+   }
+  ],
+  "parents": [
+   {
+    "key": "magna-graecia"
+   }
+  ]
+ },
+ {
+  "key": "massalia",
+  "type": "place",
+  "title": "Massalia",
+  "time": "c.-600..",
+  "summary": "Phocaean Greek port near the Rhône mouth, home of the explorer Pytheas.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Marseille"
+   }
+  ],
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "cyrene",
+  "type": "place",
+  "title": "Cyrene",
+  "time": "-630..",
+  "summary": "Greek city of Libya, rich from the silphium trade.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "cyrenaica"
+   }
+  ]
+ },
+ {
+  "key": "byzantium",
+  "type": "place",
+  "title": "Byzantium",
+  "time": "c.-667..",
+  "summary": "Greek city on the Bosporus, besieged in vain by Philip II in 340–339 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "eurotas",
+  "type": "place",
+  "title": "Eurotas",
+  "time": "-20000..",
+  "summary": "The river of Laconia, on which Sparta stands.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "laconia"
+   }
+  ]
+ },
+ {
+  "key": "amphipolis",
+  "type": "place",
+  "title": "Amphipolis",
+  "time": "-436..",
+  "summary": "Athenian colony on the Strymon, taken by Philip II in 357 BC, where Alexander IV was held and killed.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "pydna",
+  "type": "place",
+  "title": "Pydna",
+  "time": "c.-700..",
+  "summary": "Coastal town of Macedonia where Olympias surrendered to Cassander in 316 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "olynthus",
+  "type": "place",
+  "title": "Olynthus",
+  "time": "c.-700..-347",
+  "summary": "Chief city of the Chalcidian League, destroyed by Philip II in 348 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "chalcidice"
+   }
+  ]
+ },
+ {
+  "key": "cunaxa",
+  "type": "place",
+  "title": "Cunaxa",
+  "time": "-20000..",
+  "summary": "Battlefield on the Euphrates north of Babylon where Cyrus the Younger died in 401 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ]
+ },
+ {
+  "key": "ipsus",
+  "type": "place",
+  "title": "Ipsus",
+  "time": "-20000..",
+  "summary": "Battlefield in Phrygia where Antigonus I fell in 301 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "phrygia"
+   }
+  ]
+ },
+ {
+  "key": "mausoleum-of-halicarnassus",
+  "type": "place",
+  "title": "Mausoleum at Halicarnassus",
+  "time": "c.-352..",
+  "summary": "The monumental tomb of Mausolus, one of the Seven Wonders.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "halicarnassus"
+   }
+  ],
+  "fields": {
+   "commissioned_by": {
+    "entry": "artemisia-ii"
+   },
+   "buried_here": "Mausolus, Artemisia II"
+  },
+  "body": "Begun for [[mausolus]] and completed after his death by [[artemisia-ii]] around 350 BC, the tomb rose some 45 metres on a podium, topped by a stepped pyramid and a four-horse chariot. The sculptors Scopas, Bryaxis, Timotheus and Leochares each carved one side. Its name became the word for any great tomb."
+ },
+ {
+  "key": "parthenon",
+  "type": "place",
+  "title": "Parthenon",
+  "time": "-446..",
+  "summary": "The temple of Athena on the Acropolis, completed in 438 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "athens"
+   }
+  ],
+  "body": "The Parthenon, built in 447–432 BC under Pericles by Ictinus and Callicrates with sculpture directed by Phidias, housed the gold-and-ivory statue of [[athena]]. In the fourth century it also held the treasury of Athens and the dedications of victories; [[alexander-the-great]] sent 300 Persian panoplies from the [[battle-of-the-granicus|Granicus]] to hang on it."
+ },
+ {
+  "key": "piraeus",
+  "type": "place",
+  "title": "Piraeus",
+  "time": "c.-493..",
+  "summary": "The fortified port of Athens, joined to the city by the Long Walls.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "attica"
+   }
+  ]
+ },
+ {
+  "key": "stagira",
+  "type": "place",
+  "title": "Stagira",
+  "time": "c.-655..",
+  "summary": "Small Greek city of Chalcidice, birthplace of Aristotle.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "chalcidice"
+   }
+  ]
+ },
+ {
+  "key": "chalcis",
+  "type": "place",
+  "title": "Chalcis",
+  "time": "c.-1000..",
+  "summary": "Chief city of Euboea, where Aristotle died.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "euboea"
+   }
+  ]
+ },
+ {
+  "key": "scillus",
+  "type": "place",
+  "title": "Scillus",
+  "time": "c.-600..",
+  "summary": "Estate near Olympia where Xenophon lived in exile.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "elis"
+   }
+  ]
+ },
+ {
+  "key": "sinope",
+  "type": "place",
+  "title": "Sinope",
+  "time": "c.-630..",
+  "summary": "Greek port on the Black Sea coast of Anatolia, birthplace of Diogenes.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "kition",
+  "type": "place",
+  "title": "Kition",
+  "time": "c.-1200..",
+  "summary": "Phoenician city of Cyprus, birthplace of Zeno.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "cyprus"
+   }
+  ]
+ },
+ {
+  "key": "samos",
+  "type": "place",
+  "title": "Samos",
+  "time": "c.-1000..",
+  "summary": "Island city off Ionia, held by Athenian settlers 365–322 BC, birthplace of Epicurus.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "ionia"
+   }
+  ]
+ },
+ {
+  "key": "calauria",
+  "type": "place",
+  "title": "Calauria",
+  "time": "c.-1000..",
+  "summary": "Island with a sanctuary of Poseidon where Demosthenes took poison.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "argolis"
+   }
+  ]
+ },
+ {
+  "key": "aegina",
+  "type": "place",
+  "title": "Aegina",
+  "time": "c.-1000..",
+  "summary": "Island in the Saronic Gulf.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "argolis"
+   }
+  ]
+ },
+ {
+  "key": "mantinea",
+  "type": "place",
+  "title": "Mantinea",
+  "time": "c.-700..",
+  "summary": "Arcadian city, site of the battle of 362 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "arcadia"
+   }
+  ]
+ },
+ {
+  "key": "sicyon",
+  "type": "place",
+  "title": "Sicyon",
+  "time": "c.-1000..",
+  "summary": "City west of Corinth, home of the sculptor Lysippus and of a school of painting.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "corinthia"
+   }
+  ]
+ },
+ {
+  "key": "ephesus",
+  "type": "place",
+  "title": "Ephesus",
+  "time": "c.-1000..",
+  "summary": "Great Ionian city, home of the temple of Artemis.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "ionia"
+   }
+  ]
+ },
+ {
+  "key": "cnidus",
+  "type": "place",
+  "title": "Cnidus",
+  "time": "c.-900..",
+  "summary": "Greek city of Caria, home of Eudoxus and of Praxiteles' Aphrodite.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "caria"
+   }
+  ]
+ },
+ {
+  "key": "kos",
+  "type": "place",
+  "title": "Kos",
+  "time": "c.-1000..",
+  "summary": "Island city of the Dodecanese, home of Hippocrates' medical school.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "aegean-sea"
+   }
+  ]
+ },
+ {
+  "key": "thermae",
+  "type": "place",
+  "title": "Thermae Himeraeae",
+  "time": "-406..",
+  "summary": "Carthaginian town of Sicily, birthplace of Agathocles.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "western-sicily"
+   }
+  ]
+ },
+ {
+  "key": "motya",
+  "type": "place",
+  "title": "Motya",
+  "time": "c.-750..-396",
+  "summary": "Phoenician island city of western Sicily, destroyed by Dionysius I in 397 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "western-sicily"
+   }
+  ]
+ },
+ {
+  "key": "lilybaeum",
+  "type": "place",
+  "title": "Lilybaeum",
+  "time": "c.-396..",
+  "summary": "Carthaginian fortress founded about 397 BC to replace Motya.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "western-sicily"
+   }
+  ]
+ },
+ {
+  "key": "leuctra",
+  "type": "place",
+  "title": "Leuctra",
+  "time": "c.-700..",
+  "summary": "Village of Boeotia where Thebes broke Sparta in 371 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "boeotia"
+   }
+  ]
+ },
+ {
+  "key": "colossae",
+  "type": "place",
+  "title": "Colossae",
+  "time": "c.-600..",
+  "summary": "Phrygian town where Tissaphernes was executed.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "phrygia"
+   }
+  ]
+ },
+ {
+  "key": "dascylium",
+  "type": "place",
+  "title": "Dascylium",
+  "time": "c.-700..",
+  "summary": "Seat of the satraps of Hellespontine Phrygia.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hellespontine-phrygia"
+   }
+  ]
+ },
+ {
+  "key": "chalcedon",
+  "type": "place",
+  "title": "Chalcedon",
+  "time": "-685..",
+  "summary": "Greek city on the Bosporus opposite Byzantium.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hellespontine-phrygia"
+   }
+  ]
+ },
+ {
+  "key": "gordium",
+  "type": "place",
+  "title": "Gordium",
+  "time": "c.-1200..",
+  "summary": "Old Phrygian capital where Alexander cut the Gordian knot.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "phrygia"
+   }
+  ]
+ },
+ {
+  "key": "tarsus",
+  "type": "place",
+  "title": "Tarsus",
+  "time": "c.-1000..",
+  "summary": "Chief city of Cilicia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "cilicia"
+   }
+  ]
+ },
+ {
+  "key": "damascus",
+  "type": "place",
+  "title": "Damascus",
+  "time": "c.-2000..",
+  "summary": "Ancient city of inland Syria, where Darius III's baggage was taken in 333 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ]
+ },
+ {
+  "key": "gaza",
+  "type": "place",
+  "title": "Gaza",
+  "time": "c.-1500..",
+  "summary": "Fortress city on the road to Egypt, besieged by Alexander in 332 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "pelusium",
+  "type": "place",
+  "title": "Pelusium",
+  "time": "c.-1000..",
+  "summary": "Fortress at the north-east gate of Egypt.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "hecatompylos",
+  "type": "place",
+  "title": "Hecatompylos",
+  "time": "c.-500..",
+  "summary": "City of Parthia near which Darius III was killed.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "parthia"
+   }
+  ]
+ },
+ {
+  "key": "alexandria-eschate",
+  "type": "place",
+  "title": "Alexandria Eschate",
+  "time": "-328..",
+  "summary": "'Alexandria the Farthest', founded on the Jaxartes in 329 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sogdiana"
+   }
+  ]
+ },
+ {
+  "key": "opis",
+  "type": "place",
+  "title": "Opis",
+  "time": "c.-1000..",
+  "summary": "City on the Tigris where Alexander's army mutinied in 324 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ]
+ },
+ {
+  "key": "patala",
+  "type": "place",
+  "title": "Patala",
+  "time": "c.-600..",
+  "summary": "City at the head of the Indus delta, reached by Alexander in 325 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sindh"
+   }
+  ]
+ },
+ {
+  "key": "sogdian-rock",
+  "type": "place",
+  "title": "Sogdian Rock",
+  "time": "-20000..",
+  "summary": "Mountain fortress taken by Alexander's 'winged soldiers' in 327 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sogdiana"
+   }
+  ]
+ },
+ {
+  "key": "delphi",
+  "type": "place",
+  "title": "Delphi",
+  "time": "c.-800..",
+  "summary": "The sanctuary town of Apollo below Mount Parnassus, seat of the most famous oracle of Greece.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "phocis"
+   }
+  ],
+  "body": "Delphi was the 'navel of the world', where the Pythia, the priestess of [[apollo]], gave oracles. The sanctuary was governed by the [[delphic-amphictyony]]. Its temple of Apollo was destroyed by an earthquake in 373 BC and rebuilt from 366 BC, and its treasures were seized by the Phocians, causing the [[third-sacred-war]]."
+ },
+ {
+  "key": "temple-of-apollo-delphi",
+  "type": "place",
+  "title": "Temple of Apollo at Delphi",
+  "time": "c.-510..",
+  "summary": "The temple of the oracle, destroyed in 373 BC and rebuilt in the following decades.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "delphi"
+   }
+  ]
+ },
+ {
+  "key": "olympia",
+  "type": "place",
+  "title": "Olympia",
+  "time": "c.-1000..",
+  "summary": "The sanctuary of Zeus in Elis, home of the Olympic Games.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "elis"
+   }
+  ],
+  "body": "Olympia held the games every four years in honour of [[zeus]], with the gold-and-ivory statue of Zeus by Phidias in his temple. [[philip-ii]] built the Philippeion there after [[battle-of-chaeronea|Chaeronea]]."
+ },
+ {
+  "key": "eleusis",
+  "type": "place",
+  "title": "Eleusis",
+  "time": "c.-1500..",
+  "summary": "Town of Demeter in Attica, where the Eleusinian Mysteries were celebrated.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "attica"
+   }
+  ]
+ },
+ {
+  "key": "temple-of-artemis-ephesus",
+  "type": "place",
+  "title": "Temple of Artemis at Ephesus",
+  "time": "c.-550..",
+  "summary": "One of the Seven Wonders, burned by Herostratus in 356 BC and rebuilt larger.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "ionia"
+   }
+  ],
+  "body": "The great Ionic temple of [[artemis]] at Ephesus was burned in July 356 BC by Herostratus, who wanted to be remembered; tradition dated the fire to the night [[alexander-the-great]] was born. The Ephesians rebuilt it on the same plan and refused Alexander's offer to pay for it."
+ },
+ {
+  "key": "esagila",
+  "type": "place",
+  "title": "Esagila",
+  "time": "c.-1800..",
+  "summary": "The temple of Marduk in Babylon, beside the ziggurat Etemenanki.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "babylon"
+   }
+  ]
+ },
+ {
+  "key": "second-temple",
+  "type": "place",
+  "title": "Second Temple",
+  "time": "-515..",
+  "summary": "The temple of the God of Israel in Jerusalem, rebuilt after the exile.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "jerusalem"
+   }
+  ]
+ },
+ {
+  "key": "siwa-oracle",
+  "type": "place",
+  "title": "Oracle of Ammon at Siwa",
+  "time": "c.-550..",
+  "summary": "Desert oracle of Ammon, where Alexander was greeted as son of the god in 331 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "libyan-desert"
+   }
+  ]
+ },
+ {
+  "key": "vaishali",
+  "type": "place",
+  "title": "Vaishali",
+  "time": "c.-600..",
+  "summary": "Old capital of the Vajji league, where the Second Buddhist Council met.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "madhyadesha"
+   }
+  ]
+ },
+ {
+  "key": "samaria",
+  "type": "place",
+  "title": "Samaria",
+  "time": "-20000..",
+  "summary": "The Persian province north of Yehud, centre of the Samaritans.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "mount-gerizim",
+  "type": "place",
+  "title": "Mount Gerizim temple",
+  "time": "c.-450..",
+  "summary": "The Samaritan temple on Mount Gerizim above Shechem.",
+  "importance": 5,
+  "status": "draft",
+  "parents": [
+   {
+    "key": "samaria"
+   }
+  ]
+ },
+ {
+  "key": "mount-tai",
+  "type": "place",
+  "title": "Mount Tai",
+  "time": "-20000..",
+  "summary": "The sacred eastern peak of China, honoured by the rulers of Qi and Lu.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "shandong"
+   }
+  ]
+ },
+ {
+  "key": "telesterion",
+  "type": "place",
+  "title": "Telesterion of Eleusis",
+  "time": "c.-435..",
+  "summary": "The great initiation hall of the Eleusinian Mysteries.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "eleusis"
+   }
+  ]
+ },
+ {
+  "key": "chaeronea",
+  "type": "place",
+  "title": "Chaeronea",
+  "time": "-20000..",
+  "summary": "Plain in western Boeotia where Philip II defeated Athens and Thebes in 338 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "boeotia"
+   }
+  ]
+ },
+ {
+  "key": "granicus-field",
+  "type": "place",
+  "title": "Granicus battlefield",
+  "time": "-20000..",
+  "summary": "River crossing where Alexander first beat the Persians in 334 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "hellespontine-phrygia"
+   }
+  ]
+ },
+ {
+  "key": "issus",
+  "type": "place",
+  "title": "Issus",
+  "time": "-20000..",
+  "summary": "Narrow coastal plain at the Pinarus river where Alexander beat Darius in 333 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "cilicia"
+   }
+  ]
+ },
+ {
+  "key": "gaugamela",
+  "type": "place",
+  "title": "Gaugamela",
+  "time": "-20000..",
+  "summary": "Plain east of the Tigris near Arbela where the Persian Empire fell in 331 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "assyria"
+   }
+  ]
+ },
+ {
+  "key": "crocus-field",
+  "type": "place",
+  "title": "Crocus Field",
+  "time": "-20000..",
+  "summary": "Plain near Pagasae where Philip II crushed the Phocians in 352 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "thessaly"
+   }
+  ]
+ },
+ {
+  "key": "coronea",
+  "type": "place",
+  "title": "Coronea",
+  "time": "-20000..",
+  "summary": "Boeotian town where Agesilaus fought the allies in 394 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "boeotia"
+   }
+  ]
+ },
+ {
+  "key": "nemea",
+  "type": "place",
+  "title": "Nemea",
+  "time": "-20000..",
+  "summary": "Valley of the Nemean games, scene of a Spartan victory in 394 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "argolis"
+   }
+  ]
+ },
+ {
+  "key": "cnidus-sea",
+  "type": "place",
+  "title": "Sea off Cnidus",
+  "time": "-20000..",
+  "summary": "Waters where Conon's Persian fleet destroyed the Spartan navy in 394 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "aegean-sea"
+   }
+  ]
+ },
+ {
+  "key": "crimisus",
+  "type": "place",
+  "title": "Crimisus river",
+  "time": "-20000..",
+  "summary": "River where Timoleon routed a Carthaginian army about 341 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "western-sicily"
+   }
+  ]
+ },
+ {
+  "key": "allia",
+  "type": "place",
+  "title": "Allia",
+  "time": "-20000..",
+  "summary": "Stream north of Rome where the Gauls routed the Roman army.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "latium"
+   }
+  ]
+ },
+ {
+  "key": "caudine-forks",
+  "type": "place",
+  "title": "Caudine Forks",
+  "time": "-20000..",
+  "summary": "Mountain pass where the Samnites trapped a Roman army in 321 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "samnium"
+   }
+  ]
+ },
+ {
+  "key": "vesuvius-field",
+  "type": "place",
+  "title": "Vesuvius battlefield",
+  "time": "-20000..",
+  "summary": "Plain near Mount Vesuvius where Rome beat the Latins in 340 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "campania"
+   }
+  ]
+ },
+ {
+  "key": "maling",
+  "type": "place",
+  "title": "Maling",
+  "time": "-20000..",
+  "summary": "Defile where Sun Bin's crossbowmen destroyed the army of Wei in 342 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "guiling",
+  "type": "place",
+  "title": "Guiling",
+  "time": "-20000..",
+  "summary": "Place where Qi ambushed the Wei army returning from Handan in 354/353 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "gabiene",
+  "type": "place",
+  "title": "Gabiene",
+  "time": "-20000..",
+  "summary": "Plain where Eumenes fought Antigonus in winter 316/315 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "media"
+   }
+  ]
+ },
+ {
+  "key": "crannon",
+  "type": "place",
+  "title": "Crannon",
+  "time": "-20000..",
+  "summary": "Thessalian town near which Antipater ended the Lamian War in 322 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "thessaly"
+   }
+  ]
+ },
+ {
+  "key": "sardis-field",
+  "type": "place",
+  "title": "Plain of Sardis",
+  "time": "-20000..",
+  "summary": "Plain where Agesilaus beat the Persian cavalry in 395 BC.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "lydia"
+   }
+  ]
+ },
+ {
+  "key": "via-appia",
+  "type": "place",
+  "title": "Via Appia",
+  "time": "-311..",
+  "summary": "The road from Rome to Capua begun by Appius Claudius in 312 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ],
+  "fields": {
+   "endpoints": "Rome to Capua (later Brundisium)"
+  }
+ },
+ {
+  "key": "servian-wall",
+  "type": "place",
+  "title": "Servian Wall",
+  "time": "-377..",
+  "summary": "The stone wall of Rome built from 378 BC after the Gallic sack.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "hydaspes-field",
+  "type": "place",
+  "title": "Hydaspes crossing",
+  "time": "-20000..",
+  "summary": "River crossing near modern Jhelum where Alexander beat Porus.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "punjab"
+   }
+  ]
+ },
+ {
+  "key": "persian-gates-field",
+  "type": "place",
+  "title": "Persian Gates battlefield",
+  "time": "-20000..",
+  "summary": "Pass in the Zagros where Ariobarzanes held Alexander for a month.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "persis"
+   }
+  ]
+ },
+ {
+  "key": "danyang",
+  "type": "place",
+  "title": "Danyang",
+  "time": "-20000..",
+  "summary": "Place where Qin crushed Chu in 312 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "jingchu"
+   }
+  ]
+ }
+]

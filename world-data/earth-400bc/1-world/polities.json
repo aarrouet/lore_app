@@ -1,0 +1,988 @@
+[
+ {
+  "key": "achaemenid-empire",
+  "type": "state",
+  "title": "Achaemenid Empire",
+  "time": "-549..-329-07",
+  "summary": "The Persian Empire of the Achaemenids, the largest state of its time, from the Aegean to the Indus.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Persian Empire"
+   },
+   {
+    "name": "Xshassa"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "susa"
+     }
+    }
+   ],
+   "seat": [
+    {
+     "value": {
+      "entry": "persepolis"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "achaemenid-kingship"
+   },
+   "religion": {
+    "entry": "achaemenid-mazdaism"
+   }
+  },
+  "body": "The Achaemenid Empire, founded by Cyrus the Great around 550 BC, ruled some twenty satrapies from [[anatolia]] and [[egypt]] to [[central-asia]] and [[gandhara]]. Its kings governed through satraps, a network of royal roads such as the [[royal-road]], an Aramaic-writing chancery and a respect for local laws and gods.\n\nIn the fourth century it lost [[egypt]] (404–343 BC), survived the [[revolt-of-the-satraps]], and used gold to manage the Greeks through the [[kings-peace]]. [[artaxerxes-iii]] restored its strength, but palace murders by [[bagoas]] weakened it just as [[philip-ii]] prepared to invade.\n\n[[alexander-the-great]] destroyed it between 334 and 330 BC. It ended with the murder of [[darius-iii]] in July 330 BC; its administration survived under Alexander and his successors."
+ },
+ {
+  "key": "macedon",
+  "type": "state",
+  "title": "Kingdom of Macedon",
+  "time": "c.-699..",
+  "summary": "The kingdom of the Argeads and then of Cassander, which became master of Greece under Philip II.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Macedonia"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "aegae"
+     },
+     "time": "c.-699..-399"
+    },
+    {
+     "value": {
+      "entry": "pella"
+     },
+     "time": "-398.."
+    }
+   ],
+   "government_type": {
+    "entry": "macedonian-kingship"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  },
+  "body": "Macedon was a kingdom of the [[macedonians]] ruled by the [[argeads]]. Weak and divided in the early fourth century, invaded by Illyrians and Thracians and manipulated by Athens and Thebes, it was transformed by [[philip-ii]] (359–336 BC) into the strongest power in the Greek world.\n\nPhilip annexed [[thessaly]], [[chalcidice]] and much of [[thrace]], won the [[third-sacred-war]] and the [[battle-of-chaeronea|battle of Chaeronea]], and became leader of the [[league-of-corinth]]. His son [[alexander-the-great]] used the kingdom as the base for conquering the Persian Empire, while [[antipater]] governed it.\n\nAfter 323 BC Macedon was the prize of the [[wars-of-the-diadochi]]: [[olympias]] and [[cassander]] fought over it, the last Argeads were murdered, and Cassander ruled as king until 297 BC."
+ },
+ {
+  "key": "alexander-empire",
+  "type": "state",
+  "title": "Empire of Alexander",
+  "time": "-333-05..-309",
+  "summary": "The empire conquered by Alexander from the Danube to the Indus, held together in name until the murder of Alexander IV.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Macedonian Empire"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pella"
+     },
+     "time": "-333-05..-330-10"
+    },
+    {
+     "value": {
+      "entry": "babylon"
+     },
+     "time": "-330-10..-320"
+    },
+    {
+     "value": {
+      "entry": "pella"
+     },
+     "time": "-319..-309"
+    }
+   ],
+   "government_type": {
+    "entry": "macedonian-kingship"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  },
+  "body": "The empire of [[alexander-the-great]] was the Kingdom of [[macedon]] and the [[league-of-corinth]] joined to the conquered lands of the [[achaemenid-empire]]. Alexander kept the Persian satrapies and many Persian satraps, made [[babylon]] his capital and founded new cities named Alexandria.\n\nAt his death in 323 BC his generals agreed at the [[partition-of-babylon]] to keep the empire for his half-brother [[philip-iii-arrhidaeus]] and his unborn son [[alexander-iv]], under a regent, while sharing out the satrapies among themselves. In practice the satraps became independent rulers; the [[wars-of-the-diadochi]] tore the empire apart, and the murder of Alexander IV around 310 BC ended even the pretence of unity."
+ },
+ {
+  "key": "ptolemaic-kingdom",
+  "type": "state",
+  "title": "Ptolemaic Egypt",
+  "time": "-322-06..",
+  "summary": "Egypt ruled by Ptolemy son of Lagus, first as satrap and from 305 BC as king.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Ptolemaic Kingdom"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "memphis"
+     },
+     "time": "-322-06..-311"
+    },
+    {
+     "value": {
+      "entry": "alexandria"
+     },
+     "time": "-310.."
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  },
+  "body": "Ptolemaic Egypt began as the satrapy that [[ptolemy-i]] received at the [[partition-of-babylon]]. He held it against [[perdiccas-regent|Perdiccas]] in 321/320 BC, added [[cyrenaica]] and Cyprus, fought [[antigonus-i]] for [[syria]], and in 305/304 BC took the title of king. Greek and Macedonian settlers formed a ruling class beside the native [[egyptians]]."
+ },
+ {
+  "key": "seleucid-empire",
+  "type": "state",
+  "title": "Seleucid Empire",
+  "time": "-311..",
+  "summary": "The realm of Seleucus I, from his return to Babylon in 312/311 BC to its expansion over Iran, Syria and beyond.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Kingdom of Asia"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "babylon"
+     },
+     "time": "-311..-305"
+    },
+    {
+     "value": {
+      "entry": "seleucia-tigris"
+     },
+     "time": "-304.."
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  }
+ },
+ {
+  "key": "antigonid-realm",
+  "type": "state",
+  "title": "Realm of Antigonus",
+  "time": "-319..-300",
+  "summary": "The Asian realm of Antigonus the One-Eyed and his son Demetrius, destroyed at Ipsus.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "celaenae"
+     },
+     "time": "-319..-306"
+    },
+    {
+     "value": {
+      "entry": "antigonia"
+     },
+     "time": "-305..-300"
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-lysimachus",
+  "type": "state",
+  "title": "Kingdom of Lysimachus",
+  "time": "-322-06..",
+  "summary": "Thrace under Lysimachus, satrap from 323 and king from 305 BC; after Ipsus also western Asia Minor.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lysimachia"
+     },
+     "time": "-308.."
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  }
+ },
+ {
+  "key": "athens-state",
+  "type": "city-state",
+  "title": "Athens (city-state)",
+  "time": "c.-999..",
+  "summary": "The Athenian polis, a democracy for most of the century and leader of the Second Athenian League.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "The Athenians"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "athens"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "athenian-democracy"
+     },
+     "time": "..-322"
+    },
+    {
+     "value": {
+      "entry": "property-oligarchy"
+     },
+     "time": "-321..-306"
+    },
+    {
+     "value": {
+      "entry": "athenian-democracy"
+     },
+     "time": "-306.."
+    }
+   ],
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  },
+  "body": "The Athenian state restored its democracy in 403 BC after the rule of the Thirty and soon tried to recover its power: it joined the [[corinthian-war]], rebuilt its walls and fleet, and in 378/377 BC founded the [[second-athenian-league]] against Sparta. The league broke up in the [[social-war-357]] of 357–355 BC.\n\nLed by [[demosthenes]], Athens opposed [[philip-ii]] and lost at [[battle-of-chaeronea|Chaeronea]], but was treated mildly. After the failed [[lamian-war]] [[antipater]] imposed a property oligarchy in 322 BC; [[cassander]] ruled the city through [[demetrius-of-phalerum]] (317–307 BC) until [[demetrius-i]] restored the democracy."
+ },
+ {
+  "key": "sparta-state",
+  "type": "city-state",
+  "title": "Sparta (Lacedaemon)",
+  "time": "c.-899..",
+  "summary": "The Spartan state, leader of the Peloponnesian League and of Greece until Leuctra.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Lacedaemon"
+   },
+   {
+    "name": "Lakedaimon"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sparta"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "spartan-constitution"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  },
+  "body": "Victorious in the Peloponnesian War, Sparta ruled Greece by harmosts and garrisons, fought Persia in Asia and the allied Greeks in the [[corinthian-war]], and imposed the [[kings-peace]]. Its seizure of the Cadmea of [[thebes]] in 382 BC provoked the Theban rising, and its defeat at [[battle-of-leuctra|Leuctra]] in 371 BC and the loss of [[messenia]] reduced it to a second-rank power. It refused to join the [[league-of-corinth]] and rose in vain under [[agis-iii]] in 331 BC."
+ },
+ {
+  "key": "thebes-state",
+  "type": "city-state",
+  "title": "Thebes (city-state)",
+  "time": "c.-1399..",
+  "summary": "The Theban polis, leader of the Boeotians and briefly of Greece (371–362 BC).",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thebes"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "boeotian-federal-democracy"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  }
+ },
+ {
+  "key": "boeotian-league",
+  "type": "state",
+  "title": "Boeotian League",
+  "time": "-446..",
+  "summary": "The federation of the Boeotian cities under Theban leadership.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thebes"
+     },
+     "time": "-446..-385"
+    },
+    {
+     "value": {
+      "entry": "thebes"
+     },
+     "time": "-378..-334"
+    }
+   ],
+   "government_type": {
+    "entry": "boeotian-federal-democracy"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  },
+  "body": "The Boeotian League was dissolved by the [[kings-peace]] in 386 BC and refounded after the liberation of [[thebes]] in 379/378 BC as a democratic federation whose boeotarchs, among them [[epaminondas]] and [[pelopidas]], led Greece after [[battle-of-leuctra|Leuctra]]. After the destruction of Thebes in 335 BC the league survived without it."
+ },
+ {
+  "key": "second-athenian-league",
+  "type": "state",
+  "title": "Second Athenian League",
+  "time": "-377..-337",
+  "summary": "Naval alliance of Athens and some seventy cities against Spartan domination, founded in 378/377 BC.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "athens"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "hegemonic-league"
+   }
+  },
+  "body": "Founded on the charter of the [[decree-of-aristoteles]], the league promised its members freedom, autonomy and no Athenian garrisons or settlers. Athens' later breaches of these promises led to the [[social-war-357]], and the league was dissolved after [[battle-of-chaeronea|Chaeronea]]."
+ },
+ {
+  "key": "peloponnesian-league",
+  "type": "state",
+  "title": "Peloponnesian League",
+  "time": "c.-549..-364",
+  "summary": "Sparta's alliance of Peloponnesian cities, which broke up after Leuctra.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sparta"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "hegemonic-league"
+   }
+  }
+ },
+ {
+  "key": "league-of-corinth",
+  "type": "state",
+  "title": "League of Corinth",
+  "time": "-336..-321",
+  "summary": "The Hellenic League founded by Philip II after Chaeronea, uniting Greece except Sparta under Macedonian leadership.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Hellenic League"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "corinth"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "hegemonic-league"
+   }
+  },
+  "body": "In 337 BC delegates of the Greek states met at [[corinth]] and swore a common peace, a council (synedrion) and an alliance with [[philip-ii]] as hegemon, who was voted leader of a war of revenge against Persia. [[alexander-the-great]] inherited the position. The league collapsed in the [[lamian-war]]."
+ },
+ {
+  "key": "syracuse-state",
+  "type": "city-state",
+  "title": "Syracuse (city-state)",
+  "time": "-732..",
+  "summary": "Syracuse and its Sicilian dominion, ruled by tyrants for most of the century.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "syracuse"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "greek-tyranny"
+     },
+     "time": "-404..-343"
+    },
+    {
+     "value": {
+      "entry": "greek-democracy"
+     },
+     "time": "-343..-316"
+    },
+    {
+     "value": {
+      "entry": "greek-tyranny"
+     },
+     "time": "-316.."
+    }
+   ],
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  }
+ },
+ {
+  "key": "carthage-state",
+  "type": "state",
+  "title": "Carthage",
+  "time": "c.-813..",
+  "summary": "The Carthaginian republic and its maritime empire in Africa, Sicily and Sardinia.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Carthaginian Republic"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "carthage"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "carthaginian-republic"
+   },
+   "religion": {
+    "entry": "punic-religion"
+   }
+  },
+  "body": "Carthage was the leading power of the western Mediterranean. It controlled [[carthaginian-africa]], [[western-sicily]], [[sardinia]] and trading posts as far as the Atlantic, and signed treaties with [[rome]] (509 BC and 348 BC) defining spheres of trade.\n\nIts century was dominated by war with the Greeks of [[sicily]]: against [[dionysius-i]], who destroyed [[motya]] in 397 BC; in the 370s and 360s; against [[timoleon]], who beat it at the [[battle-of-the-crimisus|Crimisus]]; and against [[agathocles]], who invaded Africa in 310 BC. The city itself survived an attempted coup by [[bomilcar]] in 308 BC."
+ },
+ {
+  "key": "roman-republic",
+  "type": "state",
+  "title": "Roman Republic",
+  "time": "-508..",
+  "summary": "The Roman state, which recovered from the Gallic sack to dominate central Italy.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "rome"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "roman-constitution"
+   },
+   "religion": {
+    "entry": "roman-state-cult"
+   }
+  },
+  "body": "In 400 BC the Roman Republic was a regional power fighting [[veii]]. It took Veii in 396 BC, survived the [[gallic-sack-of-rome]] and rebuilt with the [[servian-wall]].\n\nAt home the [[conflict-of-the-orders]] between patricians and plebeians led to the [[licinian-sextian-laws]] of 367 BC and the opening of all offices to plebeians. Abroad Rome won the [[latin-war]] (340–338 BC), dissolved the [[latin-league]] and created a system of citizens, half-citizens and allies, then fought the [[samnite-wars]]. Roads like the [[via-appia]] and colonies held the conquests together."
+ },
+ {
+  "key": "latin-league",
+  "type": "state",
+  "title": "Latin League",
+  "time": "c.-499..-337",
+  "summary": "The alliance of the Latin towns with Rome, dissolved after the Latin War.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "hegemonic-league"
+   },
+   "religion": {
+    "entry": "roman-state-cult"
+   }
+  }
+ },
+ {
+  "key": "samnite-league",
+  "type": "tribe",
+  "title": "Samnite League",
+  "time": "c.-499..",
+  "summary": "The league of the four Samnite tribes, Rome's great rival for Italy.",
+  "importance": 7,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   },
+   "religion": {
+    "entry": "oscan-cults"
+   }
+  }
+ },
+ {
+  "key": "senones",
+  "type": "tribe",
+  "title": "Senones",
+  "time": "c.-399..",
+  "summary": "Celtic tribe settled on the Adriatic coast of Italy, which sacked Rome.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   },
+   "religion": {
+    "entry": "gaulish-cults"
+   }
+  }
+ },
+ {
+  "key": "egypt-late",
+  "type": "state",
+  "title": "Egypt (28th–30th dynasties)",
+  "time": "-403..-342",
+  "summary": "Independent Egypt under its last native pharaohs, from the revolt against Persia to the Persian reconquest.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sais"
+     },
+     "time": "-403..-398"
+    },
+    {
+     "value": {
+      "entry": "mendes"
+     },
+     "time": "-398..-379"
+    },
+    {
+     "value": {
+      "entry": "sebennytos"
+     },
+     "time": "-379..-342"
+    }
+   ],
+   "government_type": {
+    "entry": "pharaonic-kingship"
+   },
+   "religion": {
+    "entry": "egyptian-temple-cults"
+   }
+  },
+  "body": "Egypt rebelled against Persia under [[amyrtaeus]] and kept its independence for sixty years under the [[twenty-ninth-dynasty|29th]] and [[thirtieth-dynasty|30th]] dynasties, thanks to Greek mercenaries and the defences of the Nile delta. [[nectanebo-i]] beat back a Persian invasion in 373 BC; [[teos]] invaded Syria; [[nectanebo-ii]] lost the country to [[artaxerxes-iii]] in 343 BC."
+ },
+ {
+  "key": "scythian-kingdom",
+  "type": "tribe",
+  "title": "Kingdom of the Royal Scythians",
+  "time": "c.-699..",
+  "summary": "The nomad kingdom of the Pontic steppe, at its height under Ateas.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "steppe-kingship"
+   },
+   "religion": {
+    "entry": "scythian-cults"
+   }
+  }
+ },
+ {
+  "key": "odrysian-kingdom",
+  "type": "state",
+  "title": "Odrysian Kingdom",
+  "time": "c.-479..",
+  "summary": "The kingdom of the Odrysian Thracians, conquered by Philip II and revived under Seuthes III.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   },
+   "religion": {
+    "entry": "thracian-cults"
+   }
+  }
+ },
+ {
+  "key": "epirus-kingdom",
+  "type": "state",
+  "title": "Kingdom of the Molossians",
+  "time": "c.-499..",
+  "summary": "The Aeacid kingdom of Epirus, homeland of Olympias.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "macedonian-kingship"
+   },
+   "religion": {
+    "entry": "olympian-civic-cult"
+   }
+  }
+ },
+ {
+  "key": "magadha-kingdom",
+  "type": "state",
+  "title": "Kingdom of Magadha (Shaishunaga)",
+  "time": "c.-412..c.-344",
+  "summary": "Magadha under the Shaishunaga kings.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pataliputra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "nanda-empire",
+  "type": "state",
+  "title": "Nanda Empire",
+  "time": "c.-344..c.-321",
+  "summary": "The first empire of the Ganges plain, ruled from Pataliputra by Mahapadma and his sons.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pataliputra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  },
+  "body": "The Nanda kings, founded by [[mahapadma-nanda]], conquered the remaining kingdoms of northern India and built up enormous treasure and a huge army: Greek writers report 20,000 cavalry, 200,000 infantry, 2,000 chariots and 3,000–6,000 elephants, a force that helped persuade Alexander's army to turn back at the [[hyphasis]]. Their low birth and heavy taxes made them unpopular, and [[chandragupta-maurya]] overthrew [[dhana-nanda]] around 322 BC. The dates of the dynasty are uncertain."
+ },
+ {
+  "key": "maurya-empire",
+  "type": "state",
+  "title": "Maurya Empire",
+  "time": "c.-321..",
+  "summary": "The empire founded by Chandragupta Maurya, the largest state India had known.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pataliputra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  },
+  "body": "[[chandragupta-maurya]] seized [[pataliputra]] from the [[nanda-empire]] around 322 BC (dates between 324 and 321 are proposed), probably after first taking the Punjab from Alexander's governors.\n\nHe fought [[seleucus-i]] and in about 303 BC gained [[arachosia]], [[gandhara]] and other lands west of the Indus in exchange for 500 war elephants and a marriage alliance. [[megasthenes]] visited his court and described a vast, efficiently governed state with a large army, royal officials and spies.\n\nBy 300 BC the empire stretched from the Hindu Kush to Bengal; under Chandragupta's son [[bindusara]] and grandson Ashoka it would reach the far south."
+ },
+ {
+  "key": "paurava-kingdom",
+  "type": "state",
+  "title": "Paurava Kingdom",
+  "time": "c.-499..-316",
+  "summary": "The kingdom of Porus between the Hydaspes and the Acesines.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "taxila-kingdom",
+  "type": "state",
+  "title": "Kingdom of Taxila",
+  "time": "c.-499..c.-315",
+  "summary": "The kingdom of Gandhara ruled from Taxila.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "taxila"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "zhou",
+  "type": "state",
+  "title": "Eastern Zhou",
+  "time": "-769..-255",
+  "summary": "The Zhou royal court at Luoyang, sacred but powerless among the Warring States.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "luoyang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "zhou-feudal-kingship"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "qin",
+  "type": "state",
+  "title": "Qin",
+  "time": "c.-899..",
+  "summary": "The western state of the Wei valley, made the strongest of the Warring States by Shang Yang's reforms.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "yong"
+     },
+     "time": "..-383"
+    },
+    {
+     "value": {
+      "entry": "yueyang"
+     },
+     "time": "-382..-349"
+    },
+    {
+     "value": {
+      "entry": "xianyang"
+     },
+     "time": "-349.."
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  },
+  "body": "Qin, on the western edge of the Chinese world in the [[guanzhong]] basin, was regarded by the central states as half-barbarian. [[duke-xian-of-qin]] began reforms, and his son [[duke-xiao-of-qin]] gave full power to [[shang-yang]], whose [[shang-yang-reforms]] created a centralised state of counties, registered households and soldiers rewarded by rank for heads taken in battle.\n\nUnder [[king-huiwen-of-qin]], who took the royal title in 325 BC, Qin took the Hexi lands from [[wei-state|Wei]], conquered [[ba-shu|Ba and Shu]] in 316 BC and, through [[zhang-yi]]'s diplomacy, broke the alliances formed against it. By 300 BC it was the strongest state in China; it would unify the country in 221 BC."
+ },
+ {
+  "key": "qi",
+  "type": "state",
+  "title": "Qi",
+  "time": "c.-1045..",
+  "summary": "The rich eastern state of Shandong, ruled by the Tian clan from 386 BC.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "linzi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "chu",
+  "type": "state",
+  "title": "Chu",
+  "time": "c.-1029..",
+  "summary": "The great southern state of the Yangtze, the largest of the Warring States.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ying"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "wei-state",
+  "type": "state",
+  "title": "Wei",
+  "time": "-402..",
+  "summary": "One of the three successor states of Jin, the leading power of the early fourth century.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Liang"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "anyi"
+     },
+     "time": "-402..-360"
+    },
+    {
+     "value": {
+      "entry": "daliang"
+     },
+     "time": "-360.."
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "zhao",
+  "type": "state",
+  "title": "Zhao",
+  "time": "-402..",
+  "summary": "Northern successor state of Jin, which adopted nomad cavalry under King Wuling.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "zhongmou"
+     },
+     "time": "-402..-386"
+    },
+    {
+     "value": {
+      "entry": "handan"
+     },
+     "time": "-385.."
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "han-state",
+  "type": "state",
+  "title": "Han",
+  "time": "-402..",
+  "summary": "The smallest successor state of Jin, squeezed between Qin, Wei and Chu.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "yangzhai"
+     },
+     "time": "-402..-375"
+    },
+    {
+     "value": {
+      "entry": "xinzheng"
+     },
+     "time": "-374.."
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "yan",
+  "type": "state",
+  "title": "Yan",
+  "time": "c.-1045..",
+  "summary": "The north-eastern state around Ji, occupied by Qi in 314 BC.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ji-city"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ }
+]

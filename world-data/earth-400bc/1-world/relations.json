@@ -1,0 +1,1582 @@
+[
+ {
+  "kind": "holy_site_of",
+  "from": "delphi",
+  "to": "greek-religion"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "olympia",
+  "to": "greek-religion"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "eleusis",
+  "to": "eleusinian-mysteries"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "temple-of-artemis-ephesus",
+  "to": "greek-religion"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "esagila",
+  "to": "mesopotamian-religion"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "second-temple",
+  "to": "judaism"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "jerusalem",
+  "to": "judaism"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "siwa-oracle",
+  "to": "egyptian-religion"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "vaishali",
+  "to": "buddhism"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "mount-gerizim",
+  "to": "samaritanism"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "mount-tai",
+  "to": "chinese-state-religion"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "mount-olympus",
+  "to": "greek-religion"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "persepolis",
+  "to": "zoroastrianism"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "memphis",
+  "to": "egyptian-religion"
+ },
+ {
+  "kind": "holy_site_of",
+  "from": "tyre",
+  "to": "canaanite-religion"
+ },
+ {
+  "kind": "member_of",
+  "from": "zeus",
+  "to": "olympian-civic-cult",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "apollo",
+  "to": "olympian-civic-cult",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "athena",
+  "to": "olympian-civic-cult",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "artemis",
+  "to": "olympian-civic-cult",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "demeter",
+  "to": "eleusinian-mysteries",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "dionysus",
+  "to": "olympian-civic-cult",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "vesta",
+  "to": "roman-state-cult",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "ahuramazda",
+  "to": "achaemenid-mazdaism",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "mithra",
+  "to": "achaemenid-mazdaism",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "anahita",
+  "to": "achaemenid-mazdaism",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "osiris",
+  "to": "egyptian-temple-cults",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "isis",
+  "to": "egyptian-temple-cults",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "neith",
+  "to": "egyptian-temple-cults",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "marduk",
+  "to": "babylonian-cult",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "melqart",
+  "to": "phoenician-cults",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "astarte",
+  "to": "phoenician-cults",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "baal-hammon",
+  "to": "punic-religion",
+  "role": "deity"
+ },
+ {
+  "kind": "member_of",
+  "from": "tanit",
+  "to": "punic-religion",
+  "role": "deity"
+ },
+ {
+  "kind": "lives_in",
+  "from": "parysatis",
+  "to": "susa"
+ },
+ {
+  "kind": "lives_in",
+  "from": "parysatis",
+  "to": "babylon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "artaxerxes-ii",
+  "to": "susa"
+ },
+ {
+  "kind": "lives_in",
+  "from": "artaxerxes-ii",
+  "to": "babylon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "artaxerxes-ii",
+  "to": "ecbatana"
+ },
+ {
+  "kind": "lives_in",
+  "from": "cyrus-the-younger",
+  "to": "sardis"
+ },
+ {
+  "kind": "lives_in",
+  "from": "artaxerxes-iii",
+  "to": "susa"
+ },
+ {
+  "kind": "lives_in",
+  "from": "bagoas",
+  "to": "susa"
+ },
+ {
+  "kind": "lives_in",
+  "from": "darius-iii",
+  "to": "susa"
+ },
+ {
+  "kind": "lives_in",
+  "from": "darius-iii",
+  "to": "babylon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "sisygambis",
+  "to": "susa"
+ },
+ {
+  "kind": "lives_in",
+  "from": "bessus",
+  "to": "bactra"
+ },
+ {
+  "kind": "lives_in",
+  "from": "spitamenes",
+  "to": "maracanda"
+ },
+ {
+  "kind": "lives_in",
+  "from": "archelaus-i",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "archelaus-i",
+  "to": "aegae"
+ },
+ {
+  "kind": "lives_in",
+  "from": "amyntas-iii",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "amyntas-iii",
+  "to": "aegae"
+ },
+ {
+  "kind": "lives_in",
+  "from": "eurydice-i",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "eurydice-i",
+  "to": "aegae"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ptolemy-of-aloros",
+  "to": "pella"
+ },
+ {
+  "kind": "born_in",
+  "from": "philip-ii",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "philip-ii",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "philip-ii",
+  "to": "thebes",
+  "time": "-367..-364"
+ },
+ {
+  "kind": "lives_in",
+  "from": "olympias",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "olympias",
+  "to": "epirus",
+  "time": "-335..-316"
+ },
+ {
+  "kind": "born_in",
+  "from": "alexander-the-great",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "alexander-the-great",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "alexander-the-great",
+  "to": "babylon",
+  "time": "-330..-322"
+ },
+ {
+  "kind": "lives_in",
+  "from": "roxana",
+  "to": "bactria"
+ },
+ {
+  "kind": "lives_in",
+  "from": "roxana",
+  "to": "babylon",
+  "time": "-323..-321"
+ },
+ {
+  "kind": "lives_in",
+  "from": "roxana",
+  "to": "amphipolis",
+  "time": "-315..-309"
+ },
+ {
+  "kind": "lives_in",
+  "from": "cleopatra-of-macedon",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "cleopatra-of-macedon",
+  "to": "epirus",
+  "time": "-335..-321"
+ },
+ {
+  "kind": "lives_in",
+  "from": "cleopatra-of-macedon",
+  "to": "sardis",
+  "time": "-320..-307"
+ },
+ {
+  "kind": "lives_in",
+  "from": "cleopatra-eurydice",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "thessalonike",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "thessalonike",
+  "to": "thessalonica"
+ },
+ {
+  "kind": "lives_in",
+  "from": "antipater",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "cassander",
+  "to": "pella"
+ },
+ {
+  "kind": "lives_in",
+  "from": "antigonus-i",
+  "to": "celaenae"
+ },
+ {
+  "kind": "lives_in",
+  "from": "antigonus-i",
+  "to": "antigonia",
+  "time": "-305..-300"
+ },
+ {
+  "kind": "lives_in",
+  "from": "demetrius-i",
+  "to": "antigonia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "demetrius-i",
+  "to": "athens",
+  "time": "-306..-305"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ptolemy-i",
+  "to": "memphis",
+  "time": "-321..-310"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ptolemy-i",
+  "to": "alexandria",
+  "time": "-310.."
+ },
+ {
+  "kind": "lives_in",
+  "from": "seleucus-i",
+  "to": "babylon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "seleucus-i",
+  "to": "seleucia-tigris",
+  "time": "-304.."
+ },
+ {
+  "kind": "lives_in",
+  "from": "lysimachus",
+  "to": "lysimachia",
+  "time": "-308.."
+ },
+ {
+  "kind": "lives_in",
+  "from": "nearchus",
+  "to": "crete"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ada-of-caria",
+  "to": "halicarnassus"
+ },
+ {
+  "kind": "lives_in",
+  "from": "mausolus",
+  "to": "halicarnassus"
+ },
+ {
+  "kind": "lives_in",
+  "from": "artemisia-ii",
+  "to": "halicarnassus"
+ },
+ {
+  "kind": "lives_in",
+  "from": "mazaeus",
+  "to": "babylon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "tennes",
+  "to": "sidon"
+ },
+ {
+  "kind": "born_in",
+  "from": "socrates",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "socrates",
+  "to": "athens"
+ },
+ {
+  "kind": "born_in",
+  "from": "plato",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "plato",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "plato",
+  "to": "syracuse",
+  "time": "-366..-365"
+ },
+ {
+  "kind": "lives_in",
+  "from": "plato",
+  "to": "syracuse",
+  "time": "-360..-359"
+ },
+ {
+  "kind": "born_in",
+  "from": "aristotle",
+  "to": "stagira"
+ },
+ {
+  "kind": "lives_in",
+  "from": "aristotle",
+  "to": "athens",
+  "time": "-366..-346"
+ },
+ {
+  "kind": "lives_in",
+  "from": "aristotle",
+  "to": "pella",
+  "time": "-342..-339"
+ },
+ {
+  "kind": "lives_in",
+  "from": "aristotle",
+  "to": "athens",
+  "time": "-334..-322"
+ },
+ {
+  "kind": "lives_in",
+  "from": "aristotle",
+  "to": "chalcis",
+  "time": "-322..-321"
+ },
+ {
+  "kind": "born_in",
+  "from": "xenophon",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "xenophon",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "xenophon",
+  "to": "scillus",
+  "time": "-393..-370"
+ },
+ {
+  "kind": "lives_in",
+  "from": "xenophon",
+  "to": "corinth",
+  "time": "-370.."
+ },
+ {
+  "kind": "born_in",
+  "from": "diogenes",
+  "to": "sinope"
+ },
+ {
+  "kind": "lives_in",
+  "from": "diogenes",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "diogenes",
+  "to": "corinth",
+  "time": "-339..-322"
+ },
+ {
+  "kind": "born_in",
+  "from": "antisthenes",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "antisthenes",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "speusippus",
+  "to": "athens"
+ },
+ {
+  "kind": "born_in",
+  "from": "xenocrates",
+  "to": "chalcedon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "xenocrates",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "theophrastus",
+  "to": "athens"
+ },
+ {
+  "kind": "born_in",
+  "from": "crates-of-thebes",
+  "to": "thebes"
+ },
+ {
+  "kind": "lives_in",
+  "from": "crates-of-thebes",
+  "to": "athens"
+ },
+ {
+  "kind": "born_in",
+  "from": "zeno-of-citium",
+  "to": "kition"
+ },
+ {
+  "kind": "lives_in",
+  "from": "zeno-of-citium",
+  "to": "athens",
+  "time": "-311.."
+ },
+ {
+  "kind": "born_in",
+  "from": "epicurus",
+  "to": "samos"
+ },
+ {
+  "kind": "lives_in",
+  "from": "epicurus",
+  "to": "athens",
+  "time": "-305.."
+ },
+ {
+  "kind": "born_in",
+  "from": "isocrates",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "isocrates",
+  "to": "athens"
+ },
+ {
+  "kind": "born_in",
+  "from": "demosthenes",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "demosthenes",
+  "to": "athens"
+ },
+ {
+  "kind": "born_in",
+  "from": "aeschines",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "aeschines",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "aeschines",
+  "to": "rhodes",
+  "time": "-329..-313"
+ },
+ {
+  "kind": "born_in",
+  "from": "phocion",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "phocion",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "lycurgus-of-athens",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "hypereides",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "conon",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "conon",
+  "to": "cyprus",
+  "time": "-403..-393"
+ },
+ {
+  "kind": "lives_in",
+  "from": "iphicrates",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "iphicrates",
+  "to": "thrace",
+  "time": "-385..-372"
+ },
+ {
+  "kind": "lives_in",
+  "from": "chabrias",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "timotheus",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "thrasybulus",
+  "to": "athens"
+ },
+ {
+  "kind": "born_in",
+  "from": "epaminondas",
+  "to": "thebes"
+ },
+ {
+  "kind": "lives_in",
+  "from": "epaminondas",
+  "to": "thebes"
+ },
+ {
+  "kind": "born_in",
+  "from": "pelopidas",
+  "to": "thebes"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pelopidas",
+  "to": "thebes"
+ },
+ {
+  "kind": "born_in",
+  "from": "agesilaus-ii",
+  "to": "sparta"
+ },
+ {
+  "kind": "lives_in",
+  "from": "agesilaus-ii",
+  "to": "sparta"
+ },
+ {
+  "kind": "born_in",
+  "from": "lysander",
+  "to": "sparta"
+ },
+ {
+  "kind": "lives_in",
+  "from": "jason-of-pherae",
+  "to": "pherae"
+ },
+ {
+  "kind": "born_in",
+  "from": "praxiteles",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "praxiteles",
+  "to": "athens"
+ },
+ {
+  "kind": "born_in",
+  "from": "lysippus",
+  "to": "sicyon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "lysippus",
+  "to": "sicyon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "apelles",
+  "to": "ephesus"
+ },
+ {
+  "kind": "lives_in",
+  "from": "apelles",
+  "to": "pella"
+ },
+ {
+  "kind": "born_in",
+  "from": "eudoxus",
+  "to": "cnidus"
+ },
+ {
+  "kind": "lives_in",
+  "from": "eudoxus",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "eudoxus",
+  "to": "egypt",
+  "time": "-380..-379"
+ },
+ {
+  "kind": "born_in",
+  "from": "archytas",
+  "to": "tarentum"
+ },
+ {
+  "kind": "lives_in",
+  "from": "archytas",
+  "to": "tarentum"
+ },
+ {
+  "kind": "born_in",
+  "from": "pytheas",
+  "to": "massalia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pytheas",
+  "to": "massalia"
+ },
+ {
+  "kind": "born_in",
+  "from": "hippocrates",
+  "to": "kos"
+ },
+ {
+  "kind": "lives_in",
+  "from": "hippocrates",
+  "to": "kos"
+ },
+ {
+  "kind": "lives_in",
+  "from": "hippocrates",
+  "to": "thessaly"
+ },
+ {
+  "kind": "lives_in",
+  "from": "aristophanes",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "menander",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "demetrius-of-phalerum",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "demetrius-of-phalerum",
+  "to": "alexandria",
+  "time": "-296.."
+ },
+ {
+  "kind": "lives_in",
+  "from": "pyrrho",
+  "to": "elis"
+ },
+ {
+  "kind": "lives_in",
+  "from": "herostratus",
+  "to": "ephesus"
+ },
+ {
+  "kind": "lives_in",
+  "from": "dionysius-i",
+  "to": "syracuse"
+ },
+ {
+  "kind": "lives_in",
+  "from": "dionysius-ii",
+  "to": "syracuse"
+ },
+ {
+  "kind": "lives_in",
+  "from": "dionysius-ii",
+  "to": "corinth",
+  "time": "-343.."
+ },
+ {
+  "kind": "lives_in",
+  "from": "dion",
+  "to": "syracuse"
+ },
+ {
+  "kind": "lives_in",
+  "from": "dion",
+  "to": "athens",
+  "time": "-365..-356"
+ },
+ {
+  "kind": "born_in",
+  "from": "timoleon",
+  "to": "corinth"
+ },
+ {
+  "kind": "lives_in",
+  "from": "timoleon",
+  "to": "syracuse",
+  "time": "-343.."
+ },
+ {
+  "kind": "born_in",
+  "from": "agathocles",
+  "to": "thermae"
+ },
+ {
+  "kind": "lives_in",
+  "from": "agathocles",
+  "to": "syracuse"
+ },
+ {
+  "kind": "lives_in",
+  "from": "philistus",
+  "to": "syracuse"
+ },
+ {
+  "kind": "lives_in",
+  "from": "himilco",
+  "to": "carthage"
+ },
+ {
+  "kind": "lives_in",
+  "from": "hanno-the-great",
+  "to": "carthage"
+ },
+ {
+  "kind": "lives_in",
+  "from": "hamilcar-son-of-gisco",
+  "to": "carthage"
+ },
+ {
+  "kind": "lives_in",
+  "from": "bomilcar",
+  "to": "carthage"
+ },
+ {
+  "kind": "lives_in",
+  "from": "camillus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "manlius-capitolinus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "sextius-lateranus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "licinius-stolo",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "decius-mus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "manlius-torquatus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "appius-claudius-caecus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "fabius-rullianus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "papirius-cursor",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "valerius-corvus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "gaius-pontius",
+  "to": "samnium"
+ },
+ {
+  "kind": "lives_in",
+  "from": "bardylis",
+  "to": "illyria"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "alexander-i-of-epirus",
+  "to": "cleopatra-of-macedon",
+  "time": "-335..-330"
+ },
+ {
+  "kind": "lives_in",
+  "from": "evagoras-i",
+  "to": "salamis-cyprus"
+ },
+ {
+  "kind": "lives_in",
+  "from": "tissaphernes",
+  "to": "sardis"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pharnabazus",
+  "to": "dascylium"
+ },
+ {
+  "kind": "lives_in",
+  "from": "datames",
+  "to": "cappadocia"
+ },
+ {
+  "kind": "parent_of",
+  "from": "nectanebo-i",
+  "to": "teos"
+ },
+ {
+  "kind": "serves",
+  "from": "agesilaus-ii",
+  "to": "egypt-late",
+  "time": "-360..-359",
+  "role": "Mercenary commander for Teos, then Nectanebo II"
+ },
+ {
+  "kind": "serves",
+  "from": "chabrias",
+  "to": "egypt-late",
+  "time": "-360..-359",
+  "role": "Admiral for Teos"
+ },
+ {
+  "kind": "lives_in",
+  "from": "chanakya",
+  "to": "taxila"
+ },
+ {
+  "kind": "lives_in",
+  "from": "chanakya",
+  "to": "pataliputra"
+ },
+ {
+  "kind": "lives_in",
+  "from": "megasthenes",
+  "to": "arachosia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "megasthenes",
+  "to": "pataliputra",
+  "time": "c.-301..c.-297"
+ },
+ {
+  "kind": "born_in",
+  "from": "shang-yang",
+  "to": "central-plain"
+ },
+ {
+  "kind": "lives_in",
+  "from": "shang-yang",
+  "to": "xianyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "shen-buhai",
+  "to": "xinzheng"
+ },
+ {
+  "kind": "born_in",
+  "from": "mencius",
+  "to": "shandong"
+ },
+ {
+  "kind": "lives_in",
+  "from": "mencius",
+  "to": "shandong"
+ },
+ {
+  "kind": "lives_in",
+  "from": "mencius",
+  "to": "linzi",
+  "time": "c.-318..-311"
+ },
+ {
+  "kind": "lives_in",
+  "from": "mencius",
+  "to": "daliang",
+  "time": "c.-319..-318"
+ },
+ {
+  "kind": "lives_in",
+  "from": "zhuangzi",
+  "to": "central-plain"
+ },
+ {
+  "kind": "lives_in",
+  "from": "hui-shi",
+  "to": "daliang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "wu-qi",
+  "to": "anyi"
+ },
+ {
+  "kind": "lives_in",
+  "from": "wu-qi",
+  "to": "ying",
+  "time": "-385..-380"
+ },
+ {
+  "kind": "lives_in",
+  "from": "sun-bin",
+  "to": "linzi"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pang-juan",
+  "to": "daliang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "zhang-yi",
+  "to": "xianyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "mozi",
+  "to": "central-plain"
+ },
+ {
+  "kind": "lives_in",
+  "from": "qu-yuan",
+  "to": "ying"
+ },
+ {
+  "kind": "led_to",
+  "from": "battle-of-cunaxa",
+  "to": "march-of-the-ten-thousand"
+ },
+ {
+  "kind": "led_to",
+  "from": "spartan-war-with-persia",
+  "to": "corinthian-war"
+ },
+ {
+  "kind": "led_to",
+  "from": "battle-of-cnidus",
+  "to": "rebuilding-of-the-long-walls"
+ },
+ {
+  "kind": "ended",
+  "from": "kings-peace",
+  "to": "corinthian-war"
+ },
+ {
+  "kind": "led_to",
+  "from": "seizure-of-the-cadmea",
+  "to": "liberation-of-thebes"
+ },
+ {
+  "kind": "led_to",
+  "from": "liberation-of-thebes",
+  "to": "boeotian-war"
+ },
+ {
+  "kind": "led_to",
+  "from": "battle-of-leuctra",
+  "to": "theban-invasion-of-laconia"
+ },
+ {
+  "kind": "led_to",
+  "from": "theban-invasion-of-laconia",
+  "to": "founding-of-messene"
+ },
+ {
+  "kind": "led_to",
+  "from": "sidonian-revolt",
+  "to": "persian-reconquest-of-egypt"
+ },
+ {
+  "kind": "led_to",
+  "from": "murder-of-arses",
+  "to": "accession-of-darius-iii"
+ },
+ {
+  "kind": "ended",
+  "from": "peace-of-philocrates",
+  "to": "third-sacred-war"
+ },
+ {
+  "kind": "led_to",
+  "from": "siege-of-perinthus-and-byzantium",
+  "to": "battle-of-chaeronea"
+ },
+ {
+  "kind": "led_to",
+  "from": "battle-of-chaeronea",
+  "to": "founding-of-the-league-of-corinth"
+ },
+ {
+  "kind": "led_to",
+  "from": "assassination-of-philip-ii",
+  "to": "accession-of-alexander"
+ },
+ {
+  "kind": "led_to",
+  "from": "battle-of-gaugamela",
+  "to": "fall-of-babylon-331"
+ },
+ {
+  "kind": "led_to",
+  "from": "exiles-decree-proclaimed",
+  "to": "lamian-war"
+ },
+ {
+  "kind": "led_to",
+  "from": "death-of-alexander",
+  "to": "partition-of-babylon"
+ },
+ {
+  "kind": "led_to",
+  "from": "death-of-alexander",
+  "to": "lamian-war"
+ },
+ {
+  "kind": "led_to",
+  "from": "partition-of-babylon",
+  "to": "wars-of-the-diadochi"
+ },
+ {
+  "kind": "led_to",
+  "from": "battle-of-crannon",
+  "to": "end-of-athenian-democracy-322"
+ },
+ {
+  "kind": "led_to",
+  "from": "death-of-antipater",
+  "to": "second-war-of-the-diadochi"
+ },
+ {
+  "kind": "led_to",
+  "from": "third-war-of-the-diadochi",
+  "to": "peace-of-311"
+ },
+ {
+  "kind": "led_to",
+  "from": "battle-of-gaza",
+  "to": "seleucus-returns-to-babylon"
+ },
+ {
+  "kind": "led_to",
+  "from": "seleucus-returns-to-babylon",
+  "to": "babylonian-war"
+ },
+ {
+  "kind": "led_to",
+  "from": "peace-of-311",
+  "to": "murder-of-alexander-iv"
+ },
+ {
+  "kind": "ended",
+  "from": "peace-of-311",
+  "to": "third-war-of-the-diadochi"
+ },
+ {
+  "kind": "led_to",
+  "from": "battle-of-salamis-306",
+  "to": "year-of-the-kings"
+ },
+ {
+  "kind": "led_to",
+  "from": "seleucid-mauryan-war",
+  "to": "treaty-of-seleucus-and-chandragupta"
+ },
+ {
+  "kind": "led_to",
+  "from": "treaty-of-seleucus-and-chandragupta",
+  "to": "embassy-of-megasthenes"
+ },
+ {
+  "kind": "ended",
+  "from": "treaty-of-seleucus-and-chandragupta",
+  "to": "seleucid-mauryan-war"
+ },
+ {
+  "kind": "led_to",
+  "from": "battle-of-the-allia",
+  "to": "gallic-sack-of-rome"
+ },
+ {
+  "kind": "led_to",
+  "from": "gallic-sack-of-rome",
+  "to": "building-of-the-servian-wall"
+ },
+ {
+  "kind": "led_to",
+  "from": "latin-war",
+  "to": "settlement-of-338"
+ },
+ {
+  "kind": "led_to",
+  "from": "second-buddhist-council",
+  "to": "first-buddhist-schism"
+ },
+ {
+  "kind": "led_to",
+  "from": "siege-of-handan",
+  "to": "battle-of-guiling"
+ },
+ {
+  "kind": "led_to",
+  "from": "abdication-of-king-kuai-of-yan",
+  "to": "qi-invasion-of-yan"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "socrates",
+  "to": "plato",
+  "time": "c.-407..-398"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "socrates",
+  "to": "xenophon",
+  "time": "c.-409..-400"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "socrates",
+  "to": "antisthenes",
+  "time": "c.-419..-398"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "plato",
+  "to": "aristotle",
+  "time": "-366..-347"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "aristotle",
+  "to": "alexander-the-great",
+  "time": "-342..-339",
+  "role": "Tutor at Mieza"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "aristotle",
+  "to": "theophrastus",
+  "time": "c.-344..-321"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "antisthenes",
+  "to": "diogenes",
+  "time": "c.-379..c.-365"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "diogenes",
+  "to": "crates-of-thebes",
+  "time": "c.-339..-322"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "crates-of-thebes",
+  "to": "zeno-of-citium",
+  "time": "-311..c.-299"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "plato",
+  "to": "dion",
+  "time": "-387..-353"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "plato",
+  "to": "speusippus",
+  "time": "c.-389..-347"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "plato",
+  "to": "xenocrates",
+  "time": "c.-374..-347"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "isocrates",
+  "to": "timotheus",
+  "time": "c.-394..c.-384"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "chanakya",
+  "to": "chandragupta-maurya",
+  "time": "c.-329..c.-321",
+  "note": "According to later tradition"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "bhadrabahu",
+  "to": "chandragupta-maurya",
+  "time": "c.-299..c.-296",
+  "note": "According to Jain tradition"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "epaminondas",
+  "to": "philip-ii",
+  "time": "-367..-364",
+  "note": "Philip lived in Thebes as a hostage; Plutarch and others say he learned from Epaminondas"
+ },
+ {
+  "kind": "friend_of",
+  "from": "zhuangzi",
+  "to": "hui-shi"
+ },
+ {
+  "kind": "friend_of",
+  "from": "plato",
+  "to": "archytas"
+ },
+ {
+  "kind": "friend_of",
+  "from": "plato",
+  "to": "dion"
+ },
+ {
+  "kind": "friend_of",
+  "from": "epaminondas",
+  "to": "pelopidas"
+ },
+ {
+  "kind": "friend_of",
+  "from": "xenophon",
+  "to": "agesilaus-ii"
+ },
+ {
+  "kind": "friend_of",
+  "from": "alexander-the-great",
+  "to": "hephaestion"
+ },
+ {
+  "kind": "rival_of",
+  "from": "demosthenes",
+  "to": "aeschines"
+ },
+ {
+  "kind": "rival_of",
+  "from": "aristotle",
+  "to": "xenocrates",
+  "note": "Rivals for Plato's succession"
+ },
+ {
+  "kind": "rival_of",
+  "from": "sun-bin",
+  "to": "pang-juan"
+ },
+ {
+  "kind": "rival_of",
+  "from": "su-qin",
+  "to": "zhang-yi"
+ },
+ {
+  "kind": "created",
+  "from": "plato",
+  "to": "republic-plato"
+ },
+ {
+  "kind": "created",
+  "from": "plato",
+  "to": "apology"
+ },
+ {
+  "kind": "created",
+  "from": "xenophon",
+  "to": "anabasis"
+ },
+ {
+  "kind": "created",
+  "from": "xenophon",
+  "to": "cyropaedia"
+ },
+ {
+  "kind": "created",
+  "from": "aristotle",
+  "to": "politics-aristotle"
+ },
+ {
+  "kind": "created",
+  "from": "aristotle",
+  "to": "nicomachean-ethics"
+ },
+ {
+  "kind": "created",
+  "from": "aristotle",
+  "to": "poetics"
+ },
+ {
+  "kind": "created",
+  "from": "isocrates",
+  "to": "panegyricus"
+ },
+ {
+  "kind": "created",
+  "from": "demosthenes",
+  "to": "philippics"
+ },
+ {
+  "kind": "created",
+  "from": "demosthenes",
+  "to": "on-the-crown"
+ },
+ {
+  "kind": "created",
+  "from": "menander",
+  "to": "dyskolos"
+ },
+ {
+  "kind": "created",
+  "from": "theophrastus",
+  "to": "characters-theophrastus"
+ },
+ {
+  "kind": "created",
+  "from": "mencius",
+  "to": "mencius-book"
+ },
+ {
+  "kind": "created",
+  "from": "zhuangzi",
+  "to": "zhuangzi-book"
+ },
+ {
+  "kind": "created",
+  "from": "shang-yang",
+  "to": "book-of-lord-shang"
+ },
+ {
+  "kind": "created",
+  "from": "sun-bin",
+  "to": "sun-bin-art-of-war"
+ },
+ {
+  "kind": "created",
+  "from": "chanakya",
+  "to": "arthashastra"
+ },
+ {
+  "kind": "created",
+  "from": "praxiteles",
+  "to": "aphrodite-of-knidos"
+ },
+ {
+  "kind": "created",
+  "from": "shang-yang",
+  "to": "shang-yang-measure"
+ }
+]

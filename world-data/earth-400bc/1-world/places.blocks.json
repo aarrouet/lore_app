@@ -1,0 +1,5887 @@
+[
+ {
+  "entry": "earth",
+  "block": "form-landform"
+ },
+ {
+  "entry": "earth",
+  "block": "map-tier-world"
+ },
+ {
+  "entry": "earth",
+  "block": "shape-area"
+ },
+ {
+  "entry": "europe",
+  "block": "form-landform"
+ },
+ {
+  "entry": "europe",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "europe",
+  "block": "shape-area"
+ },
+ {
+  "entry": "asia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "asia",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "asia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "libya-africa",
+  "block": "form-landform"
+ },
+ {
+  "entry": "libya-africa",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "libya-africa",
+  "block": "shape-area"
+ },
+ {
+  "entry": "mediterranean-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "mediterranean-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "mediterranean-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "mediterranean-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "mediterranean-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "mediterranean-sea",
+  "block": "hazard-storms"
+ },
+ {
+  "entry": "aegean-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "aegean-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "aegean-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "aegean-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "aegean-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "ionian-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "ionian-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "ionian-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "ionian-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "ionian-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "adriatic-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "adriatic-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "adriatic-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "adriatic-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "adriatic-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "tyrrhenian-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "tyrrhenian-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "tyrrhenian-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "tyrrhenian-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "tyrrhenian-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "black-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "black-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "black-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "black-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "black-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "hellespont",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "hellespont",
+  "block": "water-salt"
+ },
+ {
+  "entry": "hellespont",
+  "block": "navigable-coastal-only"
+ },
+ {
+  "entry": "hellespont",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "hellespont",
+  "block": "shape-line"
+ },
+ {
+  "entry": "bosporus",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "bosporus",
+  "block": "water-salt"
+ },
+ {
+  "entry": "bosporus",
+  "block": "navigable-coastal-only"
+ },
+ {
+  "entry": "bosporus",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "bosporus",
+  "block": "shape-line"
+ },
+ {
+  "entry": "caspian-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "caspian-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "caspian-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "caspian-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "red-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "red-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "red-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "red-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "red-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "persian-gulf",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "persian-gulf",
+  "block": "water-salt"
+ },
+ {
+  "entry": "persian-gulf",
+  "block": "navigable-coastal-only"
+ },
+ {
+  "entry": "persian-gulf",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "persian-gulf",
+  "block": "shape-area"
+ },
+ {
+  "entry": "erythraean-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "erythraean-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "erythraean-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "erythraean-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "erythraean-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "atlantic-ocean",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "atlantic-ocean",
+  "block": "water-salt"
+ },
+ {
+  "entry": "atlantic-ocean",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "atlantic-ocean",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "atlantic-ocean",
+  "block": "shape-area"
+ },
+ {
+  "entry": "yellow-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "yellow-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "yellow-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "yellow-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "yellow-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "alps",
+  "block": "form-landform"
+ },
+ {
+  "entry": "alps",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "alps",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "alps",
+  "block": "shape-area"
+ },
+ {
+  "entry": "apennines",
+  "block": "form-landform"
+ },
+ {
+  "entry": "apennines",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "apennines",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "apennines",
+  "block": "shape-area"
+ },
+ {
+  "entry": "pindus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "pindus",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "pindus",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "pindus",
+  "block": "shape-area"
+ },
+ {
+  "entry": "haemus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "haemus",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "haemus",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "haemus",
+  "block": "shape-area"
+ },
+ {
+  "entry": "taurus-mountains",
+  "block": "form-landform"
+ },
+ {
+  "entry": "taurus-mountains",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "taurus-mountains",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "taurus-mountains",
+  "block": "shape-area"
+ },
+ {
+  "entry": "zagros",
+  "block": "form-landform"
+ },
+ {
+  "entry": "zagros",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "zagros",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "zagros",
+  "block": "shape-area"
+ },
+ {
+  "entry": "caucasus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "caucasus",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "caucasus",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "caucasus",
+  "block": "shape-area"
+ },
+ {
+  "entry": "hindu-kush",
+  "block": "form-landform"
+ },
+ {
+  "entry": "hindu-kush",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "hindu-kush",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "hindu-kush",
+  "block": "shape-area"
+ },
+ {
+  "entry": "himalayas",
+  "block": "form-landform"
+ },
+ {
+  "entry": "himalayas",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "himalayas",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "himalayas",
+  "block": "shape-area"
+ },
+ {
+  "entry": "qinling",
+  "block": "form-landform"
+ },
+ {
+  "entry": "qinling",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "qinling",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "qinling",
+  "block": "shape-area"
+ },
+ {
+  "entry": "taihang",
+  "block": "form-landform"
+ },
+ {
+  "entry": "taihang",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "taihang",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "taihang",
+  "block": "shape-area"
+ },
+ {
+  "entry": "atlas-mountains",
+  "block": "form-landform"
+ },
+ {
+  "entry": "atlas-mountains",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "atlas-mountains",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "atlas-mountains",
+  "block": "shape-area"
+ },
+ {
+  "entry": "lebanon-mountains",
+  "block": "form-landform"
+ },
+ {
+  "entry": "lebanon-mountains",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "lebanon-mountains",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "lebanon-mountains",
+  "block": "shape-area"
+ },
+ {
+  "entry": "nile",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "nile",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "nile",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "nile",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "nile",
+  "block": "shape-line"
+ },
+ {
+  "entry": "nile",
+  "block": "hazard-floods"
+ },
+ {
+  "entry": "euphrates",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "euphrates",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "euphrates",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "euphrates",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "euphrates",
+  "block": "shape-line"
+ },
+ {
+  "entry": "tigris",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "tigris",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "tigris",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "tigris",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "tigris",
+  "block": "shape-line"
+ },
+ {
+  "entry": "indus",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "indus",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "indus",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "indus",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "indus",
+  "block": "shape-line"
+ },
+ {
+  "entry": "ganges",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "ganges",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "ganges",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "ganges",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "ganges",
+  "block": "shape-line"
+ },
+ {
+  "entry": "hydaspes",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "hydaspes",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "hydaspes",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "hydaspes",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "hydaspes",
+  "block": "shape-line"
+ },
+ {
+  "entry": "hyphasis",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "hyphasis",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "hyphasis",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "hyphasis",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "hyphasis",
+  "block": "shape-line"
+ },
+ {
+  "entry": "oxus",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "oxus",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "oxus",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "oxus",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "oxus",
+  "block": "shape-line"
+ },
+ {
+  "entry": "jaxartes",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "jaxartes",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "jaxartes",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "jaxartes",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "jaxartes",
+  "block": "shape-line"
+ },
+ {
+  "entry": "danube",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "danube",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "danube",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "danube",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "danube",
+  "block": "shape-line"
+ },
+ {
+  "entry": "tiber",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "tiber",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "tiber",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "tiber",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "tiber",
+  "block": "shape-line"
+ },
+ {
+  "entry": "po",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "po",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "po",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "po",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "po",
+  "block": "shape-line"
+ },
+ {
+  "entry": "rhone",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "rhone",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "rhone",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "rhone",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "rhone",
+  "block": "shape-line"
+ },
+ {
+  "entry": "halys",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "halys",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "halys",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "halys",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "halys",
+  "block": "shape-line"
+ },
+ {
+  "entry": "orontes",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "orontes",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "orontes",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "orontes",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "orontes",
+  "block": "shape-line"
+ },
+ {
+  "entry": "jordan",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "jordan",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "jordan",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "jordan",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "jordan",
+  "block": "shape-line"
+ },
+ {
+  "entry": "yellow-river",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "yellow-river",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "yellow-river",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "yellow-river",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "yellow-river",
+  "block": "shape-line"
+ },
+ {
+  "entry": "yellow-river",
+  "block": "hazard-floods"
+ },
+ {
+  "entry": "yangtze",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "yangtze",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "yangtze",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "yangtze",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "yangtze",
+  "block": "shape-line"
+ },
+ {
+  "entry": "wei-river",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "wei-river",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "wei-river",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "wei-river",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "wei-river",
+  "block": "shape-line"
+ },
+ {
+  "entry": "royal-road",
+  "block": "form-route"
+ },
+ {
+  "entry": "royal-road",
+  "block": "route-road"
+ },
+ {
+  "entry": "royal-road",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "royal-road",
+  "block": "shape-line"
+ },
+ {
+  "entry": "cilician-gates",
+  "block": "form-route"
+ },
+ {
+  "entry": "cilician-gates",
+  "block": "route-pass"
+ },
+ {
+  "entry": "cilician-gates",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "cilician-gates",
+  "block": "shape-point"
+ },
+ {
+  "entry": "persian-gates",
+  "block": "form-route"
+ },
+ {
+  "entry": "persian-gates",
+  "block": "route-pass"
+ },
+ {
+  "entry": "persian-gates",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "persian-gates",
+  "block": "shape-point"
+ },
+ {
+  "entry": "khyber-pass",
+  "block": "form-route"
+ },
+ {
+  "entry": "khyber-pass",
+  "block": "route-pass"
+ },
+ {
+  "entry": "khyber-pass",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "khyber-pass",
+  "block": "shape-point"
+ },
+ {
+  "entry": "thermopylae",
+  "block": "form-route"
+ },
+ {
+  "entry": "thermopylae",
+  "block": "route-pass"
+ },
+ {
+  "entry": "thermopylae",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "thermopylae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "greece",
+  "block": "form-landform"
+ },
+ {
+  "entry": "greece",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "greece",
+  "block": "shape-area"
+ },
+ {
+  "entry": "greece",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "greece",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "greece",
+  "block": "fertility-fair"
+ },
+ {
+  "entry": "attica",
+  "block": "form-landform"
+ },
+ {
+  "entry": "attica",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "attica",
+  "block": "shape-area"
+ },
+ {
+  "entry": "attica",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "attica",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "attica",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "attica",
+  "block": "economy-mining"
+ },
+ {
+  "entry": "boeotia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "boeotia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "boeotia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "boeotia",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "boeotia",
+  "block": "fertility-fertile"
+ },
+ {
+  "entry": "boeotia",
+  "block": "economy-farming"
+ },
+ {
+  "entry": "laconia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "laconia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "laconia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "laconia",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "laconia",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "messenia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "messenia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "messenia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "messenia",
+  "block": "fertility-fertile"
+ },
+ {
+  "entry": "messenia",
+  "block": "economy-farming"
+ },
+ {
+  "entry": "arcadia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "arcadia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "arcadia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "arcadia",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "arcadia",
+  "block": "economy-herding"
+ },
+ {
+  "entry": "argolis",
+  "block": "form-landform"
+ },
+ {
+  "entry": "argolis",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "argolis",
+  "block": "shape-area"
+ },
+ {
+  "entry": "corinthia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "corinthia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "corinthia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "corinthia",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "corinthia",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "phocis",
+  "block": "form-landform"
+ },
+ {
+  "entry": "phocis",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "phocis",
+  "block": "shape-area"
+ },
+ {
+  "entry": "phocis",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "elis",
+  "block": "form-landform"
+ },
+ {
+  "entry": "elis",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "elis",
+  "block": "shape-area"
+ },
+ {
+  "entry": "thessaly",
+  "block": "form-landform"
+ },
+ {
+  "entry": "thessaly",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "thessaly",
+  "block": "shape-area"
+ },
+ {
+  "entry": "thessaly",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "thessaly",
+  "block": "fertility-fertile"
+ },
+ {
+  "entry": "thessaly",
+  "block": "economy-herding"
+ },
+ {
+  "entry": "euboea",
+  "block": "form-landform"
+ },
+ {
+  "entry": "euboea",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "euboea",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "euboea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "chalcidice",
+  "block": "form-landform"
+ },
+ {
+  "entry": "chalcidice",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "chalcidice",
+  "block": "shape-area"
+ },
+ {
+  "entry": "crete",
+  "block": "form-landform"
+ },
+ {
+  "entry": "crete",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "crete",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "crete",
+  "block": "shape-area"
+ },
+ {
+  "entry": "rhodes",
+  "block": "form-landform"
+ },
+ {
+  "entry": "rhodes",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "rhodes",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "rhodes",
+  "block": "shape-area"
+ },
+ {
+  "entry": "macedonia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "macedonia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "macedonia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "macedonia",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "macedonia",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "macedonia",
+  "block": "economy-farming"
+ },
+ {
+  "entry": "macedonia",
+  "block": "economy-herding"
+ },
+ {
+  "entry": "mount-pangaion",
+  "block": "form-landform"
+ },
+ {
+  "entry": "mount-pangaion",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "mount-pangaion",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "mount-pangaion",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mount-pangaion",
+  "block": "economy-mining"
+ },
+ {
+  "entry": "mount-olympus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "mount-olympus",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "mount-olympus",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "mount-olympus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mount-olympus",
+  "block": "sanctity-holy"
+ },
+ {
+  "entry": "thrace",
+  "block": "form-landform"
+ },
+ {
+  "entry": "thrace",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "thrace",
+  "block": "shape-area"
+ },
+ {
+  "entry": "illyria",
+  "block": "form-landform"
+ },
+ {
+  "entry": "illyria",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "illyria",
+  "block": "shape-area"
+ },
+ {
+  "entry": "epirus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "epirus",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "epirus",
+  "block": "shape-area"
+ },
+ {
+  "entry": "epirus",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "scythia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "scythia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "scythia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "scythia",
+  "block": "terrain-steppe"
+ },
+ {
+  "entry": "scythia",
+  "block": "economy-herding"
+ },
+ {
+  "entry": "italy",
+  "block": "form-landform"
+ },
+ {
+  "entry": "italy",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "italy",
+  "block": "shape-area"
+ },
+ {
+  "entry": "etruria",
+  "block": "form-landform"
+ },
+ {
+  "entry": "etruria",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "etruria",
+  "block": "shape-area"
+ },
+ {
+  "entry": "latium",
+  "block": "form-landform"
+ },
+ {
+  "entry": "latium",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "latium",
+  "block": "shape-area"
+ },
+ {
+  "entry": "campania",
+  "block": "form-landform"
+ },
+ {
+  "entry": "campania",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "campania",
+  "block": "shape-area"
+ },
+ {
+  "entry": "campania",
+  "block": "fertility-abundant"
+ },
+ {
+  "entry": "samnium",
+  "block": "form-landform"
+ },
+ {
+  "entry": "samnium",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "samnium",
+  "block": "shape-area"
+ },
+ {
+  "entry": "samnium",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "samnium",
+  "block": "economy-herding"
+ },
+ {
+  "entry": "magna-graecia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "magna-graecia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "magna-graecia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "cisalpine-gaul",
+  "block": "form-landform"
+ },
+ {
+  "entry": "cisalpine-gaul",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "cisalpine-gaul",
+  "block": "shape-area"
+ },
+ {
+  "entry": "sicily",
+  "block": "form-landform"
+ },
+ {
+  "entry": "sicily",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "sicily",
+  "block": "shape-area"
+ },
+ {
+  "entry": "sicily",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "sicily",
+  "block": "fertility-fertile"
+ },
+ {
+  "entry": "eastern-sicily",
+  "block": "form-landform"
+ },
+ {
+  "entry": "eastern-sicily",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "eastern-sicily",
+  "block": "shape-area"
+ },
+ {
+  "entry": "western-sicily",
+  "block": "form-landform"
+ },
+ {
+  "entry": "western-sicily",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "western-sicily",
+  "block": "shape-area"
+ },
+ {
+  "entry": "sardinia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "sardinia",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "sardinia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "sardinia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "gaul",
+  "block": "form-landform"
+ },
+ {
+  "entry": "gaul",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "gaul",
+  "block": "shape-area"
+ },
+ {
+  "entry": "gaul",
+  "block": "terrain-forest"
+ },
+ {
+  "entry": "gaul",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "iberia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "iberia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "iberia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "egypt",
+  "block": "form-landform"
+ },
+ {
+  "entry": "egypt",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "egypt",
+  "block": "shape-area"
+ },
+ {
+  "entry": "egypt",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "egypt",
+  "block": "fertility-abundant"
+ },
+ {
+  "entry": "egypt",
+  "block": "economy-farming"
+ },
+ {
+  "entry": "cyrenaica",
+  "block": "form-landform"
+ },
+ {
+  "entry": "cyrenaica",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "cyrenaica",
+  "block": "shape-area"
+ },
+ {
+  "entry": "carthaginian-africa",
+  "block": "form-landform"
+ },
+ {
+  "entry": "carthaginian-africa",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "carthaginian-africa",
+  "block": "shape-area"
+ },
+ {
+  "entry": "carthaginian-africa",
+  "block": "fertility-fertile"
+ },
+ {
+  "entry": "carthaginian-africa",
+  "block": "economy-farming"
+ },
+ {
+  "entry": "numidia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "numidia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "numidia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "libyan-desert",
+  "block": "form-landform"
+ },
+ {
+  "entry": "libyan-desert",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "libyan-desert",
+  "block": "shape-area"
+ },
+ {
+  "entry": "libyan-desert",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "anatolia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "anatolia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "anatolia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "ionia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "ionia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "ionia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "caria",
+  "block": "form-landform"
+ },
+ {
+  "entry": "caria",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "caria",
+  "block": "shape-area"
+ },
+ {
+  "entry": "lydia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "lydia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "lydia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "hellespontine-phrygia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "hellespontine-phrygia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "hellespontine-phrygia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "phrygia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "phrygia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "phrygia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "cappadocia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "cappadocia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "cappadocia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "cilicia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "cilicia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "cilicia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "cyprus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "cyprus",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "cyprus",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "cyprus",
+  "block": "shape-area"
+ },
+ {
+  "entry": "levant",
+  "block": "form-landform"
+ },
+ {
+  "entry": "levant",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "levant",
+  "block": "shape-area"
+ },
+ {
+  "entry": "phoenicia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "phoenicia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "phoenicia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "phoenicia",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "phoenicia",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "phoenicia",
+  "block": "economy-crafts"
+ },
+ {
+  "entry": "syria",
+  "block": "form-landform"
+ },
+ {
+  "entry": "syria",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "syria",
+  "block": "shape-area"
+ },
+ {
+  "entry": "judea",
+  "block": "form-landform"
+ },
+ {
+  "entry": "judea",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "judea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "mesopotamia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "mesopotamia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "mesopotamia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "mesopotamia",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "mesopotamia",
+  "block": "fertility-abundant"
+ },
+ {
+  "entry": "mesopotamia",
+  "block": "economy-farming"
+ },
+ {
+  "entry": "babylonia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "babylonia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "babylonia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "assyria",
+  "block": "form-landform"
+ },
+ {
+  "entry": "assyria",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "assyria",
+  "block": "shape-area"
+ },
+ {
+  "entry": "arabia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "arabia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "arabia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "arabia",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "iranian-plateau",
+  "block": "form-landform"
+ },
+ {
+  "entry": "iranian-plateau",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "iranian-plateau",
+  "block": "shape-area"
+ },
+ {
+  "entry": "media",
+  "block": "form-landform"
+ },
+ {
+  "entry": "media",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "media",
+  "block": "shape-area"
+ },
+ {
+  "entry": "persis",
+  "block": "form-landform"
+ },
+ {
+  "entry": "persis",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "persis",
+  "block": "shape-area"
+ },
+ {
+  "entry": "susiana",
+  "block": "form-landform"
+ },
+ {
+  "entry": "susiana",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "susiana",
+  "block": "shape-area"
+ },
+ {
+  "entry": "parthia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "parthia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "parthia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "aria",
+  "block": "form-landform"
+ },
+ {
+  "entry": "aria",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "aria",
+  "block": "shape-area"
+ },
+ {
+  "entry": "arachosia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "arachosia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "arachosia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "gedrosia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "gedrosia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "gedrosia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "gedrosia",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "central-asia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "central-asia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "central-asia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "bactria",
+  "block": "form-landform"
+ },
+ {
+  "entry": "bactria",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "bactria",
+  "block": "shape-area"
+ },
+ {
+  "entry": "sogdiana",
+  "block": "form-landform"
+ },
+ {
+  "entry": "sogdiana",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "sogdiana",
+  "block": "shape-area"
+ },
+ {
+  "entry": "india-north",
+  "block": "form-landform"
+ },
+ {
+  "entry": "india-north",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "india-north",
+  "block": "shape-area"
+ },
+ {
+  "entry": "gandhara",
+  "block": "form-landform"
+ },
+ {
+  "entry": "gandhara",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "gandhara",
+  "block": "shape-area"
+ },
+ {
+  "entry": "punjab",
+  "block": "form-landform"
+ },
+ {
+  "entry": "punjab",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "punjab",
+  "block": "shape-area"
+ },
+ {
+  "entry": "sindh",
+  "block": "form-landform"
+ },
+ {
+  "entry": "sindh",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "sindh",
+  "block": "shape-area"
+ },
+ {
+  "entry": "magadha",
+  "block": "form-landform"
+ },
+ {
+  "entry": "magadha",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "magadha",
+  "block": "shape-area"
+ },
+ {
+  "entry": "madhyadesha",
+  "block": "form-landform"
+ },
+ {
+  "entry": "madhyadesha",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "madhyadesha",
+  "block": "shape-area"
+ },
+ {
+  "entry": "china-region",
+  "block": "form-landform"
+ },
+ {
+  "entry": "china-region",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "china-region",
+  "block": "shape-area"
+ },
+ {
+  "entry": "central-plain",
+  "block": "form-landform"
+ },
+ {
+  "entry": "central-plain",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "central-plain",
+  "block": "shape-area"
+ },
+ {
+  "entry": "guanzhong",
+  "block": "form-landform"
+ },
+ {
+  "entry": "guanzhong",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "guanzhong",
+  "block": "shape-area"
+ },
+ {
+  "entry": "hedong",
+  "block": "form-landform"
+ },
+ {
+  "entry": "hedong",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "hedong",
+  "block": "shape-area"
+ },
+ {
+  "entry": "shandong",
+  "block": "form-landform"
+ },
+ {
+  "entry": "shandong",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "shandong",
+  "block": "shape-area"
+ },
+ {
+  "entry": "jingchu",
+  "block": "form-landform"
+ },
+ {
+  "entry": "jingchu",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "jingchu",
+  "block": "shape-area"
+ },
+ {
+  "entry": "yan-land",
+  "block": "form-landform"
+ },
+ {
+  "entry": "yan-land",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "yan-land",
+  "block": "shape-area"
+ },
+ {
+  "entry": "zhao-north",
+  "block": "form-landform"
+ },
+ {
+  "entry": "zhao-north",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "zhao-north",
+  "block": "shape-area"
+ },
+ {
+  "entry": "ba-shu",
+  "block": "form-landform"
+ },
+ {
+  "entry": "ba-shu",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "ba-shu",
+  "block": "shape-area"
+ },
+ {
+  "entry": "athens",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "athens",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "athens",
+  "block": "shape-point"
+ },
+ {
+  "entry": "athens",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "athens",
+  "block": "marker-city"
+ },
+ {
+  "entry": "athens",
+  "block": "function-seat"
+ },
+ {
+  "entry": "athens",
+  "block": "function-market"
+ },
+ {
+  "entry": "athens",
+  "block": "function-learning"
+ },
+ {
+  "entry": "athens",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "athens",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "athens",
+  "block": "economy-crafts"
+ },
+ {
+  "entry": "athens",
+  "block": "economy-learning"
+ },
+ {
+  "entry": "athens",
+  "block": "arch-classical"
+ },
+ {
+  "entry": "athens",
+  "block": "built-marble"
+ },
+ {
+  "entry": "athens",
+  "block": "defence-stone-walls",
+  "level": "Strong"
+ },
+ {
+  "entry": "athens",
+  "block": "mood-cosmopolitan"
+ },
+ {
+  "entry": "athens",
+  "block": "place-rep-scholarly"
+ },
+ {
+  "entry": "sparta",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sparta",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sparta",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sparta",
+  "block": "size-town"
+ },
+ {
+  "entry": "sparta",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sparta",
+  "block": "function-seat"
+ },
+ {
+  "entry": "sparta",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "sparta",
+  "block": "layout-organic"
+ },
+ {
+  "entry": "sparta",
+  "block": "economy-war"
+ },
+ {
+  "entry": "sparta",
+  "block": "mood-grim"
+ },
+ {
+  "entry": "thebes",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "thebes",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "thebes",
+  "block": "shape-point"
+ },
+ {
+  "entry": "thebes",
+  "block": "size-city"
+ },
+ {
+  "entry": "thebes",
+  "block": "marker-city"
+ },
+ {
+  "entry": "thebes",
+  "block": "function-seat"
+ },
+ {
+  "entry": "thebes",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "thebes",
+  "block": "defence-citadel",
+  "level": "Strong"
+ },
+ {
+  "entry": "thebes",
+  "block": "economy-farming"
+ },
+ {
+  "entry": "thebes",
+  "block": "condition-destroyed",
+  "time": "-334..-316"
+ },
+ {
+  "entry": "thebes",
+  "block": "condition-rebuilt",
+  "time": "-315.."
+ },
+ {
+  "entry": "corinth",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "corinth",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "corinth",
+  "block": "shape-point"
+ },
+ {
+  "entry": "corinth",
+  "block": "size-city"
+ },
+ {
+  "entry": "corinth",
+  "block": "marker-city"
+ },
+ {
+  "entry": "corinth",
+  "block": "function-seat"
+ },
+ {
+  "entry": "corinth",
+  "block": "function-port"
+ },
+ {
+  "entry": "corinth",
+  "block": "function-market"
+ },
+ {
+  "entry": "corinth",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "corinth",
+  "block": "economy-crafts"
+ },
+ {
+  "entry": "corinth",
+  "block": "defence-citadel",
+  "level": "Legendary"
+ },
+ {
+  "entry": "argos",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "argos",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "argos",
+  "block": "shape-point"
+ },
+ {
+  "entry": "argos",
+  "block": "size-city"
+ },
+ {
+  "entry": "argos",
+  "block": "marker-city"
+ },
+ {
+  "entry": "argos",
+  "block": "function-seat"
+ },
+ {
+  "entry": "argos",
+  "block": "economy-farming"
+ },
+ {
+  "entry": "pella",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pella",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pella",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pella",
+  "block": "size-city"
+ },
+ {
+  "entry": "pella",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pella",
+  "block": "function-seat"
+ },
+ {
+  "entry": "pella",
+  "block": "seat-capital"
+ },
+ {
+  "entry": "pella",
+  "block": "arch-classical"
+ },
+ {
+  "entry": "aegae",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "aegae",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "aegae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "aegae",
+  "block": "size-town"
+ },
+ {
+  "entry": "aegae",
+  "block": "marker-city"
+ },
+ {
+  "entry": "aegae",
+  "block": "function-burial"
+ },
+ {
+  "entry": "aegae",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "syracuse",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "syracuse",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "syracuse",
+  "block": "shape-point"
+ },
+ {
+  "entry": "syracuse",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "syracuse",
+  "block": "marker-city"
+ },
+ {
+  "entry": "syracuse",
+  "block": "function-seat"
+ },
+ {
+  "entry": "syracuse",
+  "block": "function-port"
+ },
+ {
+  "entry": "syracuse",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "syracuse",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "syracuse",
+  "block": "defence-stone-walls",
+  "level": "Legendary"
+ },
+ {
+  "entry": "syracuse",
+  "block": "infra-harbour"
+ },
+ {
+  "entry": "carthage",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "carthage",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "carthage",
+  "block": "shape-point"
+ },
+ {
+  "entry": "carthage",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "carthage",
+  "block": "marker-city"
+ },
+ {
+  "entry": "carthage",
+  "block": "function-seat"
+ },
+ {
+  "entry": "carthage",
+  "block": "function-port"
+ },
+ {
+  "entry": "carthage",
+  "block": "function-market"
+ },
+ {
+  "entry": "carthage",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "carthage",
+  "block": "infra-harbour"
+ },
+ {
+  "entry": "carthage",
+  "block": "defence-stone-walls",
+  "level": "Strong"
+ },
+ {
+  "entry": "carthage",
+  "block": "mood-cosmopolitan"
+ },
+ {
+  "entry": "rome",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "rome",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "rome",
+  "block": "shape-point"
+ },
+ {
+  "entry": "rome",
+  "block": "size-city",
+  "time": "-753..-350"
+ },
+ {
+  "entry": "rome",
+  "block": "size-great-city",
+  "time": "-349.."
+ },
+ {
+  "entry": "rome",
+  "block": "marker-city"
+ },
+ {
+  "entry": "rome",
+  "block": "function-seat"
+ },
+ {
+  "entry": "rome",
+  "block": "function-market"
+ },
+ {
+  "entry": "rome",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "rome",
+  "block": "defence-stone-walls",
+  "level": "Strong"
+ },
+ {
+  "entry": "babylon",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "babylon",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "babylon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "babylon",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "babylon",
+  "block": "marker-city"
+ },
+ {
+  "entry": "babylon",
+  "block": "function-seat"
+ },
+ {
+  "entry": "babylon",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "babylon",
+  "block": "function-market"
+ },
+ {
+  "entry": "babylon",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "babylon",
+  "block": "defence-stone-walls",
+  "level": "Legendary"
+ },
+ {
+  "entry": "babylon",
+  "block": "mood-cosmopolitan"
+ },
+ {
+  "entry": "babylon",
+  "block": "place-rep-wonder-of-the-world"
+ },
+ {
+  "entry": "susa",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "susa",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "susa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "susa",
+  "block": "size-city"
+ },
+ {
+  "entry": "susa",
+  "block": "marker-city"
+ },
+ {
+  "entry": "susa",
+  "block": "function-seat"
+ },
+ {
+  "entry": "susa",
+  "block": "seat-capital"
+ },
+ {
+  "entry": "persepolis",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "persepolis",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "persepolis",
+  "block": "shape-point"
+ },
+ {
+  "entry": "persepolis",
+  "block": "size-city"
+ },
+ {
+  "entry": "persepolis",
+  "block": "marker-city"
+ },
+ {
+  "entry": "persepolis",
+  "block": "function-seat"
+ },
+ {
+  "entry": "persepolis",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "persepolis",
+  "block": "arch-monumental"
+ },
+ {
+  "entry": "persepolis",
+  "block": "condition-damaged",
+  "time": "-329-05.."
+ },
+ {
+  "entry": "pasargadae",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pasargadae",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pasargadae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pasargadae",
+  "block": "size-town"
+ },
+ {
+  "entry": "pasargadae",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pasargadae",
+  "block": "function-burial"
+ },
+ {
+  "entry": "pasargadae",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "ecbatana",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ecbatana",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ecbatana",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ecbatana",
+  "block": "size-city"
+ },
+ {
+  "entry": "ecbatana",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ecbatana",
+  "block": "function-seat"
+ },
+ {
+  "entry": "ecbatana",
+  "block": "seat-winter-capital"
+ },
+ {
+  "entry": "sardis",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sardis",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sardis",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sardis",
+  "block": "size-city"
+ },
+ {
+  "entry": "sardis",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sardis",
+  "block": "function-seat"
+ },
+ {
+  "entry": "sardis",
+  "block": "seat-governor-s-residence"
+ },
+ {
+  "entry": "sardis",
+  "block": "defence-citadel",
+  "level": "Strong"
+ },
+ {
+  "entry": "memphis",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "memphis",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "memphis",
+  "block": "shape-point"
+ },
+ {
+  "entry": "memphis",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "memphis",
+  "block": "marker-city"
+ },
+ {
+  "entry": "memphis",
+  "block": "function-seat"
+ },
+ {
+  "entry": "memphis",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "sais",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sais",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sais",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sais",
+  "block": "size-city"
+ },
+ {
+  "entry": "sais",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sais",
+  "block": "function-seat"
+ },
+ {
+  "entry": "sais",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "mendes",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "mendes",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "mendes",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mendes",
+  "block": "size-city"
+ },
+ {
+  "entry": "mendes",
+  "block": "marker-city"
+ },
+ {
+  "entry": "mendes",
+  "block": "function-seat"
+ },
+ {
+  "entry": "sebennytos",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sebennytos",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sebennytos",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sebennytos",
+  "block": "size-city"
+ },
+ {
+  "entry": "sebennytos",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sebennytos",
+  "block": "function-seat"
+ },
+ {
+  "entry": "alexandria",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "alexandria",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "alexandria",
+  "block": "shape-point"
+ },
+ {
+  "entry": "alexandria",
+  "block": "size-town",
+  "time": "-330..-311"
+ },
+ {
+  "entry": "alexandria",
+  "block": "size-great-city",
+  "time": "-310.."
+ },
+ {
+  "entry": "alexandria",
+  "block": "marker-city"
+ },
+ {
+  "entry": "alexandria",
+  "block": "function-seat"
+ },
+ {
+  "entry": "alexandria",
+  "block": "function-port"
+ },
+ {
+  "entry": "alexandria",
+  "block": "function-market"
+ },
+ {
+  "entry": "alexandria",
+  "block": "layout-grid"
+ },
+ {
+  "entry": "alexandria",
+  "block": "infra-harbour"
+ },
+ {
+  "entry": "alexandria",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "alexandria",
+  "block": "mood-cosmopolitan"
+ },
+ {
+  "entry": "tyre",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tyre",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tyre",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tyre",
+  "block": "size-city"
+ },
+ {
+  "entry": "tyre",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tyre",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tyre",
+  "block": "function-port"
+ },
+ {
+  "entry": "tyre",
+  "block": "function-market"
+ },
+ {
+  "entry": "tyre",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "tyre",
+  "block": "economy-crafts"
+ },
+ {
+  "entry": "tyre",
+  "block": "defence-stone-walls",
+  "level": "Legendary"
+ },
+ {
+  "entry": "tyre",
+  "block": "defence-natural-defences",
+  "level": "Legendary"
+ },
+ {
+  "entry": "tyre",
+  "block": "condition-damaged",
+  "time": "-331-08.."
+ },
+ {
+  "entry": "sidon",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sidon",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sidon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sidon",
+  "block": "size-city"
+ },
+ {
+  "entry": "sidon",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sidon",
+  "block": "function-seat"
+ },
+ {
+  "entry": "sidon",
+  "block": "function-port"
+ },
+ {
+  "entry": "sidon",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "sidon",
+  "block": "economy-crafts"
+ },
+ {
+  "entry": "sidon",
+  "block": "condition-damaged",
+  "time": "-344.."
+ },
+ {
+  "entry": "jerusalem",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "jerusalem",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "jerusalem",
+  "block": "shape-point"
+ },
+ {
+  "entry": "jerusalem",
+  "block": "size-town"
+ },
+ {
+  "entry": "jerusalem",
+  "block": "marker-city"
+ },
+ {
+  "entry": "jerusalem",
+  "block": "function-seat"
+ },
+ {
+  "entry": "jerusalem",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "jerusalem",
+  "block": "holy-holiest-site"
+ },
+ {
+  "entry": "jerusalem",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "halicarnassus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "halicarnassus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "halicarnassus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "halicarnassus",
+  "block": "size-city"
+ },
+ {
+  "entry": "halicarnassus",
+  "block": "marker-city"
+ },
+ {
+  "entry": "halicarnassus",
+  "block": "function-seat"
+ },
+ {
+  "entry": "halicarnassus",
+  "block": "function-port"
+ },
+ {
+  "entry": "halicarnassus",
+  "block": "defence-stone-walls",
+  "level": "Strong"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "size-metropolis"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "function-seat"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "function-market"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "defence-palisade",
+  "level": "Strong"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "pataliputra",
+  "block": "layout-grid"
+ },
+ {
+  "entry": "taxila",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "taxila",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "taxila",
+  "block": "shape-point"
+ },
+ {
+  "entry": "taxila",
+  "block": "size-city"
+ },
+ {
+  "entry": "taxila",
+  "block": "marker-city"
+ },
+ {
+  "entry": "taxila",
+  "block": "function-seat"
+ },
+ {
+  "entry": "taxila",
+  "block": "function-learning"
+ },
+ {
+  "entry": "taxila",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "taxila",
+  "block": "economy-learning"
+ },
+ {
+  "entry": "luoyang",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "luoyang",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "luoyang",
+  "block": "shape-point"
+ },
+ {
+  "entry": "luoyang",
+  "block": "size-city"
+ },
+ {
+  "entry": "luoyang",
+  "block": "marker-city"
+ },
+ {
+  "entry": "luoyang",
+  "block": "function-seat"
+ },
+ {
+  "entry": "luoyang",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "linzi",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "linzi",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "linzi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "linzi",
+  "block": "size-metropolis"
+ },
+ {
+  "entry": "linzi",
+  "block": "marker-city"
+ },
+ {
+  "entry": "linzi",
+  "block": "function-seat"
+ },
+ {
+  "entry": "linzi",
+  "block": "function-market"
+ },
+ {
+  "entry": "linzi",
+  "block": "function-learning"
+ },
+ {
+  "entry": "linzi",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "linzi",
+  "block": "economy-crafts"
+ },
+ {
+  "entry": "linzi",
+  "block": "mood-bustling"
+ },
+ {
+  "entry": "xianyang",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "xianyang",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "xianyang",
+  "block": "shape-point"
+ },
+ {
+  "entry": "xianyang",
+  "block": "size-city"
+ },
+ {
+  "entry": "xianyang",
+  "block": "marker-city"
+ },
+ {
+  "entry": "xianyang",
+  "block": "function-seat"
+ },
+ {
+  "entry": "yueyang",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "yueyang",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "yueyang",
+  "block": "shape-point"
+ },
+ {
+  "entry": "yueyang",
+  "block": "size-town"
+ },
+ {
+  "entry": "yueyang",
+  "block": "marker-city"
+ },
+ {
+  "entry": "yueyang",
+  "block": "function-seat"
+ },
+ {
+  "entry": "yong",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "yong",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "yong",
+  "block": "shape-point"
+ },
+ {
+  "entry": "yong",
+  "block": "size-town"
+ },
+ {
+  "entry": "yong",
+  "block": "marker-city"
+ },
+ {
+  "entry": "yong",
+  "block": "function-seat"
+ },
+ {
+  "entry": "yong",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "anyi",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "anyi",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "anyi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "anyi",
+  "block": "size-city"
+ },
+ {
+  "entry": "anyi",
+  "block": "marker-city"
+ },
+ {
+  "entry": "anyi",
+  "block": "function-seat"
+ },
+ {
+  "entry": "daliang",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "daliang",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "daliang",
+  "block": "shape-point"
+ },
+ {
+  "entry": "daliang",
+  "block": "size-city"
+ },
+ {
+  "entry": "daliang",
+  "block": "marker-city"
+ },
+ {
+  "entry": "daliang",
+  "block": "function-seat"
+ },
+ {
+  "entry": "handan",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "handan",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "handan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "handan",
+  "block": "size-city"
+ },
+ {
+  "entry": "handan",
+  "block": "marker-city"
+ },
+ {
+  "entry": "handan",
+  "block": "function-seat"
+ },
+ {
+  "entry": "zhongmou",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "zhongmou",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "zhongmou",
+  "block": "shape-point"
+ },
+ {
+  "entry": "zhongmou",
+  "block": "size-town"
+ },
+ {
+  "entry": "zhongmou",
+  "block": "marker-city"
+ },
+ {
+  "entry": "zhongmou",
+  "block": "function-seat"
+ },
+ {
+  "entry": "ying",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ying",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ying",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ying",
+  "block": "size-city"
+ },
+ {
+  "entry": "ying",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ying",
+  "block": "function-seat"
+ },
+ {
+  "entry": "xinzheng",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "xinzheng",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "xinzheng",
+  "block": "shape-point"
+ },
+ {
+  "entry": "xinzheng",
+  "block": "size-city"
+ },
+ {
+  "entry": "xinzheng",
+  "block": "marker-city"
+ },
+ {
+  "entry": "xinzheng",
+  "block": "function-seat"
+ },
+ {
+  "entry": "yangzhai",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "yangzhai",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "yangzhai",
+  "block": "shape-point"
+ },
+ {
+  "entry": "yangzhai",
+  "block": "size-town"
+ },
+ {
+  "entry": "yangzhai",
+  "block": "marker-city"
+ },
+ {
+  "entry": "yangzhai",
+  "block": "function-seat"
+ },
+ {
+  "entry": "ji-city",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ji-city",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ji-city",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ji-city",
+  "block": "size-city"
+ },
+ {
+  "entry": "ji-city",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ji-city",
+  "block": "function-seat"
+ },
+ {
+  "entry": "megalopolis",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "megalopolis",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "megalopolis",
+  "block": "shape-point"
+ },
+ {
+  "entry": "megalopolis",
+  "block": "size-city"
+ },
+ {
+  "entry": "megalopolis",
+  "block": "marker-city"
+ },
+ {
+  "entry": "megalopolis",
+  "block": "function-seat"
+ },
+ {
+  "entry": "megalopolis",
+  "block": "layout-grid"
+ },
+ {
+  "entry": "messene",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "messene",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "messene",
+  "block": "shape-point"
+ },
+ {
+  "entry": "messene",
+  "block": "size-city"
+ },
+ {
+  "entry": "messene",
+  "block": "marker-city"
+ },
+ {
+  "entry": "messene",
+  "block": "function-seat"
+ },
+ {
+  "entry": "messene",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "messene",
+  "block": "defence-stone-walls",
+  "level": "Legendary"
+ },
+ {
+  "entry": "celaenae",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "celaenae",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "celaenae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "celaenae",
+  "block": "size-town"
+ },
+ {
+  "entry": "celaenae",
+  "block": "marker-city"
+ },
+ {
+  "entry": "celaenae",
+  "block": "function-seat"
+ },
+ {
+  "entry": "celaenae",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "antigonia",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "antigonia",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "antigonia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "antigonia",
+  "block": "size-city"
+ },
+ {
+  "entry": "antigonia",
+  "block": "marker-city"
+ },
+ {
+  "entry": "antigonia",
+  "block": "function-seat"
+ },
+ {
+  "entry": "lysimachia",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "lysimachia",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "lysimachia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "lysimachia",
+  "block": "size-city"
+ },
+ {
+  "entry": "lysimachia",
+  "block": "marker-city"
+ },
+ {
+  "entry": "lysimachia",
+  "block": "function-seat"
+ },
+ {
+  "entry": "seleucia-tigris",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "seleucia-tigris",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "seleucia-tigris",
+  "block": "shape-point"
+ },
+ {
+  "entry": "seleucia-tigris",
+  "block": "size-city"
+ },
+ {
+  "entry": "seleucia-tigris",
+  "block": "marker-city"
+ },
+ {
+  "entry": "seleucia-tigris",
+  "block": "function-seat"
+ },
+ {
+  "entry": "seleucia-tigris",
+  "block": "function-market"
+ },
+ {
+  "entry": "cassandreia",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "cassandreia",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "cassandreia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cassandreia",
+  "block": "size-city"
+ },
+ {
+  "entry": "cassandreia",
+  "block": "marker-city"
+ },
+ {
+  "entry": "cassandreia",
+  "block": "function-seat"
+ },
+ {
+  "entry": "cassandreia",
+  "block": "function-port"
+ },
+ {
+  "entry": "thessalonica",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "thessalonica",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "thessalonica",
+  "block": "shape-point"
+ },
+ {
+  "entry": "thessalonica",
+  "block": "size-city"
+ },
+ {
+  "entry": "thessalonica",
+  "block": "marker-city"
+ },
+ {
+  "entry": "thessalonica",
+  "block": "function-port"
+ },
+ {
+  "entry": "pherae",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pherae",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pherae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pherae",
+  "block": "size-city"
+ },
+ {
+  "entry": "pherae",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pherae",
+  "block": "function-seat"
+ },
+ {
+  "entry": "bactra",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "bactra",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "bactra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bactra",
+  "block": "size-city"
+ },
+ {
+  "entry": "bactra",
+  "block": "marker-city"
+ },
+ {
+  "entry": "bactra",
+  "block": "function-seat"
+ },
+ {
+  "entry": "maracanda",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "maracanda",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "maracanda",
+  "block": "shape-point"
+ },
+ {
+  "entry": "maracanda",
+  "block": "size-city"
+ },
+ {
+  "entry": "maracanda",
+  "block": "marker-city"
+ },
+ {
+  "entry": "maracanda",
+  "block": "function-seat"
+ },
+ {
+  "entry": "maracanda",
+  "block": "function-market"
+ },
+ {
+  "entry": "salamis-cyprus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "salamis-cyprus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "salamis-cyprus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "salamis-cyprus",
+  "block": "size-city"
+ },
+ {
+  "entry": "salamis-cyprus",
+  "block": "marker-city"
+ },
+ {
+  "entry": "salamis-cyprus",
+  "block": "function-seat"
+ },
+ {
+  "entry": "salamis-cyprus",
+  "block": "function-port"
+ },
+ {
+  "entry": "veii",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "veii",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "veii",
+  "block": "shape-point"
+ },
+ {
+  "entry": "veii",
+  "block": "size-city"
+ },
+ {
+  "entry": "veii",
+  "block": "marker-city"
+ },
+ {
+  "entry": "veii",
+  "block": "function-seat"
+ },
+ {
+  "entry": "veii",
+  "block": "defence-natural-defences",
+  "level": "Strong"
+ },
+ {
+  "entry": "tarquinii",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tarquinii",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tarquinii",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tarquinii",
+  "block": "size-city"
+ },
+ {
+  "entry": "tarquinii",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tarquinii",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tarquinii",
+  "block": "function-burial"
+ },
+ {
+  "entry": "caere",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "caere",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "caere",
+  "block": "shape-point"
+ },
+ {
+  "entry": "caere",
+  "block": "size-city"
+ },
+ {
+  "entry": "caere",
+  "block": "marker-city"
+ },
+ {
+  "entry": "caere",
+  "block": "function-seat"
+ },
+ {
+  "entry": "caere",
+  "block": "function-port"
+ },
+ {
+  "entry": "capua",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "capua",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "capua",
+  "block": "shape-point"
+ },
+ {
+  "entry": "capua",
+  "block": "size-city"
+ },
+ {
+  "entry": "capua",
+  "block": "marker-city"
+ },
+ {
+  "entry": "capua",
+  "block": "function-seat"
+ },
+ {
+  "entry": "capua",
+  "block": "function-market"
+ },
+ {
+  "entry": "tarentum",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tarentum",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tarentum",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tarentum",
+  "block": "size-city"
+ },
+ {
+  "entry": "tarentum",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tarentum",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tarentum",
+  "block": "function-port"
+ },
+ {
+  "entry": "massalia",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "massalia",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "massalia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "massalia",
+  "block": "size-city"
+ },
+ {
+  "entry": "massalia",
+  "block": "marker-city"
+ },
+ {
+  "entry": "massalia",
+  "block": "function-seat"
+ },
+ {
+  "entry": "massalia",
+  "block": "function-port"
+ },
+ {
+  "entry": "massalia",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "cyrene",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "cyrene",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "cyrene",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cyrene",
+  "block": "size-city"
+ },
+ {
+  "entry": "cyrene",
+  "block": "marker-city"
+ },
+ {
+  "entry": "cyrene",
+  "block": "function-seat"
+ },
+ {
+  "entry": "cyrene",
+  "block": "economy-trade"
+ },
+ {
+  "entry": "byzantium",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "byzantium",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "byzantium",
+  "block": "shape-point"
+ },
+ {
+  "entry": "byzantium",
+  "block": "size-city"
+ },
+ {
+  "entry": "byzantium",
+  "block": "marker-city"
+ },
+ {
+  "entry": "byzantium",
+  "block": "function-port"
+ },
+ {
+  "entry": "byzantium",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "eurotas",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "eurotas",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "eurotas",
+  "block": "navigable-small-boats"
+ },
+ {
+  "entry": "eurotas",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "eurotas",
+  "block": "shape-line"
+ },
+ {
+  "entry": "amphipolis",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "amphipolis",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "amphipolis",
+  "block": "shape-point"
+ },
+ {
+  "entry": "amphipolis",
+  "block": "size-city"
+ },
+ {
+  "entry": "amphipolis",
+  "block": "marker-city"
+ },
+ {
+  "entry": "amphipolis",
+  "block": "function-port"
+ },
+ {
+  "entry": "amphipolis",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "pydna",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pydna",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pydna",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pydna",
+  "block": "size-town"
+ },
+ {
+  "entry": "pydna",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pydna",
+  "block": "function-port"
+ },
+ {
+  "entry": "olynthus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "olynthus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "olynthus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "olynthus",
+  "block": "size-city"
+ },
+ {
+  "entry": "olynthus",
+  "block": "marker-city"
+ },
+ {
+  "entry": "olynthus",
+  "block": "function-seat"
+ },
+ {
+  "entry": "olynthus",
+  "block": "condition-destroyed",
+  "time": "-347..-347"
+ },
+ {
+  "entry": "cunaxa",
+  "block": "form-landform"
+ },
+ {
+  "entry": "cunaxa",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "cunaxa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cunaxa",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "ipsus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "ipsus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "ipsus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ipsus",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "form-structure"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "structure-tomb"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "arch-monumental"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "built-marble"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "function-burial"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "burial-mausoleum"
+ },
+ {
+  "entry": "mausoleum-of-halicarnassus",
+  "block": "place-rep-wonder-of-the-world"
+ },
+ {
+  "entry": "parthenon",
+  "block": "form-structure"
+ },
+ {
+  "entry": "parthenon",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "parthenon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "parthenon",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "parthenon",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "parthenon",
+  "block": "arch-classical"
+ },
+ {
+  "entry": "parthenon",
+  "block": "built-marble"
+ },
+ {
+  "entry": "parthenon",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "parthenon",
+  "block": "holy-major-holy-site"
+ },
+ {
+  "entry": "parthenon",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "parthenon",
+  "block": "place-rep-wonder-of-the-world"
+ },
+ {
+  "entry": "piraeus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "piraeus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "piraeus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "piraeus",
+  "block": "size-town"
+ },
+ {
+  "entry": "piraeus",
+  "block": "marker-port"
+ },
+ {
+  "entry": "piraeus",
+  "block": "function-port"
+ },
+ {
+  "entry": "piraeus",
+  "block": "port-naval-base"
+ },
+ {
+  "entry": "piraeus",
+  "block": "infra-harbour"
+ },
+ {
+  "entry": "piraeus",
+  "block": "function-market"
+ },
+ {
+  "entry": "stagira",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "stagira",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "stagira",
+  "block": "shape-point"
+ },
+ {
+  "entry": "stagira",
+  "block": "size-town"
+ },
+ {
+  "entry": "stagira",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chalcis",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "chalcis",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "chalcis",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chalcis",
+  "block": "size-town"
+ },
+ {
+  "entry": "chalcis",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chalcis",
+  "block": "function-port"
+ },
+ {
+  "entry": "scillus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "scillus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "scillus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "scillus",
+  "block": "size-town"
+ },
+ {
+  "entry": "scillus",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sinope",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sinope",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sinope",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sinope",
+  "block": "size-town"
+ },
+ {
+  "entry": "sinope",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sinope",
+  "block": "function-port"
+ },
+ {
+  "entry": "kition",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kition",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kition",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kition",
+  "block": "size-town"
+ },
+ {
+  "entry": "kition",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kition",
+  "block": "function-port"
+ },
+ {
+  "entry": "samos",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "samos",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "samos",
+  "block": "shape-point"
+ },
+ {
+  "entry": "samos",
+  "block": "size-town"
+ },
+ {
+  "entry": "samos",
+  "block": "marker-city"
+ },
+ {
+  "entry": "samos",
+  "block": "function-port"
+ },
+ {
+  "entry": "calauria",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "calauria",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "calauria",
+  "block": "shape-point"
+ },
+ {
+  "entry": "calauria",
+  "block": "size-town"
+ },
+ {
+  "entry": "calauria",
+  "block": "marker-city"
+ },
+ {
+  "entry": "calauria",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "aegina",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "aegina",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "aegina",
+  "block": "shape-point"
+ },
+ {
+  "entry": "aegina",
+  "block": "size-town"
+ },
+ {
+  "entry": "aegina",
+  "block": "marker-city"
+ },
+ {
+  "entry": "aegina",
+  "block": "function-port"
+ },
+ {
+  "entry": "mantinea",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "mantinea",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "mantinea",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mantinea",
+  "block": "size-town"
+ },
+ {
+  "entry": "mantinea",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sicyon",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sicyon",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sicyon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sicyon",
+  "block": "size-town"
+ },
+ {
+  "entry": "sicyon",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ephesus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ephesus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ephesus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ephesus",
+  "block": "size-town"
+ },
+ {
+  "entry": "ephesus",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ephesus",
+  "block": "function-port"
+ },
+ {
+  "entry": "ephesus",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "cnidus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "cnidus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "cnidus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cnidus",
+  "block": "size-town"
+ },
+ {
+  "entry": "cnidus",
+  "block": "marker-city"
+ },
+ {
+  "entry": "cnidus",
+  "block": "function-port"
+ },
+ {
+  "entry": "kos",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kos",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kos",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kos",
+  "block": "size-town"
+ },
+ {
+  "entry": "kos",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kos",
+  "block": "function-learning"
+ },
+ {
+  "entry": "thermae",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "thermae",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "thermae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "thermae",
+  "block": "size-town"
+ },
+ {
+  "entry": "thermae",
+  "block": "marker-city"
+ },
+ {
+  "entry": "motya",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "motya",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "motya",
+  "block": "shape-point"
+ },
+ {
+  "entry": "motya",
+  "block": "size-town"
+ },
+ {
+  "entry": "motya",
+  "block": "marker-city"
+ },
+ {
+  "entry": "motya",
+  "block": "function-port"
+ },
+ {
+  "entry": "lilybaeum",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "lilybaeum",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "lilybaeum",
+  "block": "shape-point"
+ },
+ {
+  "entry": "lilybaeum",
+  "block": "size-town"
+ },
+ {
+  "entry": "lilybaeum",
+  "block": "marker-city"
+ },
+ {
+  "entry": "lilybaeum",
+  "block": "function-port"
+ },
+ {
+  "entry": "lilybaeum",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "leuctra",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "leuctra",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "leuctra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "leuctra",
+  "block": "size-town"
+ },
+ {
+  "entry": "leuctra",
+  "block": "marker-city"
+ },
+ {
+  "entry": "colossae",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "colossae",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "colossae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "colossae",
+  "block": "size-town"
+ },
+ {
+  "entry": "colossae",
+  "block": "marker-city"
+ },
+ {
+  "entry": "dascylium",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "dascylium",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "dascylium",
+  "block": "shape-point"
+ },
+ {
+  "entry": "dascylium",
+  "block": "size-town"
+ },
+ {
+  "entry": "dascylium",
+  "block": "marker-city"
+ },
+ {
+  "entry": "dascylium",
+  "block": "function-seat"
+ },
+ {
+  "entry": "chalcedon",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "chalcedon",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "chalcedon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chalcedon",
+  "block": "size-town"
+ },
+ {
+  "entry": "chalcedon",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chalcedon",
+  "block": "function-port"
+ },
+ {
+  "entry": "gordium",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "gordium",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "gordium",
+  "block": "shape-point"
+ },
+ {
+  "entry": "gordium",
+  "block": "size-town"
+ },
+ {
+  "entry": "gordium",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tarsus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tarsus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tarsus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tarsus",
+  "block": "size-town"
+ },
+ {
+  "entry": "tarsus",
+  "block": "marker-city"
+ },
+ {
+  "entry": "damascus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "damascus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "damascus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "damascus",
+  "block": "size-town"
+ },
+ {
+  "entry": "damascus",
+  "block": "marker-city"
+ },
+ {
+  "entry": "damascus",
+  "block": "function-market"
+ },
+ {
+  "entry": "gaza",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "gaza",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "gaza",
+  "block": "shape-point"
+ },
+ {
+  "entry": "gaza",
+  "block": "size-town"
+ },
+ {
+  "entry": "gaza",
+  "block": "marker-city"
+ },
+ {
+  "entry": "gaza",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "pelusium",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pelusium",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pelusium",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pelusium",
+  "block": "size-town"
+ },
+ {
+  "entry": "pelusium",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pelusium",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "hecatompylos",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "hecatompylos",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "hecatompylos",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hecatompylos",
+  "block": "size-town"
+ },
+ {
+  "entry": "hecatompylos",
+  "block": "marker-city"
+ },
+ {
+  "entry": "alexandria-eschate",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "alexandria-eschate",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "alexandria-eschate",
+  "block": "shape-point"
+ },
+ {
+  "entry": "alexandria-eschate",
+  "block": "size-town"
+ },
+ {
+  "entry": "alexandria-eschate",
+  "block": "marker-city"
+ },
+ {
+  "entry": "alexandria-eschate",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "opis",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "opis",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "opis",
+  "block": "shape-point"
+ },
+ {
+  "entry": "opis",
+  "block": "size-town"
+ },
+ {
+  "entry": "opis",
+  "block": "marker-city"
+ },
+ {
+  "entry": "patala",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "patala",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "patala",
+  "block": "shape-point"
+ },
+ {
+  "entry": "patala",
+  "block": "size-town"
+ },
+ {
+  "entry": "patala",
+  "block": "marker-city"
+ },
+ {
+  "entry": "patala",
+  "block": "function-port"
+ },
+ {
+  "entry": "sogdian-rock",
+  "block": "form-landform"
+ },
+ {
+  "entry": "sogdian-rock",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "sogdian-rock",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sogdian-rock",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "delphi",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "delphi",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "delphi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "delphi",
+  "block": "size-town"
+ },
+ {
+  "entry": "delphi",
+  "block": "marker-city"
+ },
+ {
+  "entry": "delphi",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "delphi",
+  "block": "holy-holiest-site"
+ },
+ {
+  "entry": "delphi",
+  "block": "temple-oracle"
+ },
+ {
+  "entry": "delphi",
+  "block": "mood-sacred"
+ },
+ {
+  "entry": "delphi",
+  "block": "economy-pilgrimage"
+ },
+ {
+  "entry": "delphi",
+  "block": "place-rep-holy"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "form-structure"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "arch-classical"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "built-stone"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "temple-oracle"
+ },
+ {
+  "entry": "temple-of-apollo-delphi",
+  "block": "condition-damaged",
+  "time": "-372..-330",
+  "note": "Rebuilt from 366 BC; completed about 330 BC"
+ },
+ {
+  "entry": "olympia",
+  "block": "form-structure"
+ },
+ {
+  "entry": "olympia",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "olympia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "olympia",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "olympia",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "olympia",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "olympia",
+  "block": "holy-major-holy-site"
+ },
+ {
+  "entry": "olympia",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "olympia",
+  "block": "function-leisure"
+ },
+ {
+  "entry": "olympia",
+  "block": "leisure-arena"
+ },
+ {
+  "entry": "eleusis",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "eleusis",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "eleusis",
+  "block": "shape-point"
+ },
+ {
+  "entry": "eleusis",
+  "block": "size-town"
+ },
+ {
+  "entry": "eleusis",
+  "block": "marker-city"
+ },
+ {
+  "entry": "eleusis",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "eleusis",
+  "block": "holy-major-holy-site"
+ },
+ {
+  "entry": "eleusis",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "form-structure"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "arch-classical"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "built-marble"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "holy-major-holy-site"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "place-rep-wonder-of-the-world"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "condition-destroyed",
+  "time": "-355-07..-330",
+  "event": "burning-of-the-temple-of-artemis"
+ },
+ {
+  "entry": "temple-of-artemis-ephesus",
+  "block": "condition-rebuilt",
+  "time": "-329.."
+ },
+ {
+  "entry": "esagila",
+  "block": "form-structure"
+ },
+ {
+  "entry": "esagila",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "esagila",
+  "block": "shape-point"
+ },
+ {
+  "entry": "esagila",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "esagila",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "esagila",
+  "block": "arch-monumental"
+ },
+ {
+  "entry": "esagila",
+  "block": "built-brick"
+ },
+ {
+  "entry": "esagila",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "esagila",
+  "block": "holy-holiest-site"
+ },
+ {
+  "entry": "esagila",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "second-temple",
+  "block": "form-structure"
+ },
+ {
+  "entry": "second-temple",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "second-temple",
+  "block": "shape-point"
+ },
+ {
+  "entry": "second-temple",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "second-temple",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "second-temple",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "second-temple",
+  "block": "holy-holiest-site"
+ },
+ {
+  "entry": "second-temple",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "second-temple",
+  "block": "sanctity-holy"
+ },
+ {
+  "entry": "siwa-oracle",
+  "block": "form-structure"
+ },
+ {
+  "entry": "siwa-oracle",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "siwa-oracle",
+  "block": "shape-point"
+ },
+ {
+  "entry": "siwa-oracle",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "siwa-oracle",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "siwa-oracle",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "siwa-oracle",
+  "block": "temple-oracle"
+ },
+ {
+  "entry": "vaishali",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "vaishali",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "vaishali",
+  "block": "shape-point"
+ },
+ {
+  "entry": "vaishali",
+  "block": "size-city"
+ },
+ {
+  "entry": "vaishali",
+  "block": "marker-city"
+ },
+ {
+  "entry": "vaishali",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "samaria",
+  "block": "form-landform"
+ },
+ {
+  "entry": "samaria",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "samaria",
+  "block": "shape-area"
+ },
+ {
+  "entry": "mount-gerizim",
+  "block": "form-structure"
+ },
+ {
+  "entry": "mount-gerizim",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "mount-gerizim",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mount-gerizim",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "mount-gerizim",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "mount-gerizim",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "mount-gerizim",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "mount-tai",
+  "block": "form-landform"
+ },
+ {
+  "entry": "mount-tai",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "mount-tai",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "mount-tai",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mount-tai",
+  "block": "sanctity-holy"
+ },
+ {
+  "entry": "mount-tai",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "telesterion",
+  "block": "form-structure"
+ },
+ {
+  "entry": "telesterion",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "telesterion",
+  "block": "shape-point"
+ },
+ {
+  "entry": "telesterion",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "telesterion",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "telesterion",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "telesterion",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "chaeronea",
+  "block": "form-landform"
+ },
+ {
+  "entry": "chaeronea",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "chaeronea",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chaeronea",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "granicus-field",
+  "block": "form-landform"
+ },
+ {
+  "entry": "granicus-field",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "granicus-field",
+  "block": "shape-point"
+ },
+ {
+  "entry": "granicus-field",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "issus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "issus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "issus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "issus",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "gaugamela",
+  "block": "form-landform"
+ },
+ {
+  "entry": "gaugamela",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "gaugamela",
+  "block": "shape-point"
+ },
+ {
+  "entry": "gaugamela",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "crocus-field",
+  "block": "form-landform"
+ },
+ {
+  "entry": "crocus-field",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "crocus-field",
+  "block": "shape-point"
+ },
+ {
+  "entry": "crocus-field",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "coronea",
+  "block": "form-landform"
+ },
+ {
+  "entry": "coronea",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "coronea",
+  "block": "shape-point"
+ },
+ {
+  "entry": "coronea",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "nemea",
+  "block": "form-landform"
+ },
+ {
+  "entry": "nemea",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "nemea",
+  "block": "shape-point"
+ },
+ {
+  "entry": "nemea",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "cnidus-sea",
+  "block": "form-landform"
+ },
+ {
+  "entry": "cnidus-sea",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "cnidus-sea",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cnidus-sea",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "crimisus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "crimisus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "crimisus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "crimisus",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "allia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "allia",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "allia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "allia",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "caudine-forks",
+  "block": "form-landform"
+ },
+ {
+  "entry": "caudine-forks",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "caudine-forks",
+  "block": "shape-point"
+ },
+ {
+  "entry": "caudine-forks",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "vesuvius-field",
+  "block": "form-landform"
+ },
+ {
+  "entry": "vesuvius-field",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "vesuvius-field",
+  "block": "shape-point"
+ },
+ {
+  "entry": "vesuvius-field",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "maling",
+  "block": "form-landform"
+ },
+ {
+  "entry": "maling",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "maling",
+  "block": "shape-point"
+ },
+ {
+  "entry": "maling",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "guiling",
+  "block": "form-landform"
+ },
+ {
+  "entry": "guiling",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "guiling",
+  "block": "shape-point"
+ },
+ {
+  "entry": "guiling",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "gabiene",
+  "block": "form-landform"
+ },
+ {
+  "entry": "gabiene",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "gabiene",
+  "block": "shape-point"
+ },
+ {
+  "entry": "gabiene",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "crannon",
+  "block": "form-landform"
+ },
+ {
+  "entry": "crannon",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "crannon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "crannon",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "sardis-field",
+  "block": "form-landform"
+ },
+ {
+  "entry": "sardis-field",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "sardis-field",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sardis-field",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "via-appia",
+  "block": "form-route"
+ },
+ {
+  "entry": "via-appia",
+  "block": "route-road"
+ },
+ {
+  "entry": "via-appia",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "via-appia",
+  "block": "shape-line"
+ },
+ {
+  "entry": "via-appia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "servian-wall",
+  "block": "form-structure"
+ },
+ {
+  "entry": "servian-wall",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "servian-wall",
+  "block": "shape-point"
+ },
+ {
+  "entry": "servian-wall",
+  "block": "marker-castle"
+ },
+ {
+  "entry": "servian-wall",
+  "block": "structure-wall"
+ },
+ {
+  "entry": "servian-wall",
+  "block": "built-stone"
+ },
+ {
+  "entry": "servian-wall",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "hydaspes-field",
+  "block": "form-landform"
+ },
+ {
+  "entry": "hydaspes-field",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "hydaspes-field",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hydaspes-field",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "persian-gates-field",
+  "block": "form-landform"
+ },
+ {
+  "entry": "persian-gates-field",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "persian-gates-field",
+  "block": "shape-point"
+ },
+ {
+  "entry": "persian-gates-field",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "danyang",
+  "block": "form-landform"
+ },
+ {
+  "entry": "danyang",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "danyang",
+  "block": "shape-point"
+ },
+ {
+  "entry": "danyang",
+  "block": "marker-battlefield"
+ }
+]

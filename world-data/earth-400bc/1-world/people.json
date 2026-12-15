@@ -1,0 +1,5742 @@
+[
+ {
+  "key": "zeus",
+  "type": "person",
+  "title": "Zeus",
+  "time": "-20000..",
+  "summary": "King of the Greek gods, lord of the sky and of Olympia.",
+  "importance": 8,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male",
+   "symbols": "Thunderbolt, eagle, oak",
+   "worshipped_as": "Ammon (at Siwa), Jupiter, Tinia"
+  }
+ },
+ {
+  "key": "apollo",
+  "type": "person",
+  "title": "Apollo",
+  "time": "-20000..",
+  "summary": "Greek god of prophecy, music and healing, lord of Delphi.",
+  "importance": 7,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male",
+   "symbols": "Lyre, laurel, bow"
+  }
+ },
+ {
+  "key": "athena",
+  "type": "person",
+  "title": "Athena",
+  "time": "-20000..",
+  "summary": "Greek goddess of wisdom, crafts and war, patron of Athens.",
+  "importance": 7,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Female",
+   "symbols": "Owl, olive, aegis",
+   "worshipped_as": "Minerva, Menrva"
+  }
+ },
+ {
+  "key": "artemis",
+  "type": "person",
+  "title": "Artemis",
+  "time": "-20000..",
+  "summary": "Greek goddess of the hunt and wild things, great goddess of Ephesus.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Female",
+   "symbols": "Bow, deer"
+  }
+ },
+ {
+  "key": "demeter",
+  "type": "person",
+  "title": "Demeter",
+  "time": "-20000..",
+  "summary": "Greek goddess of grain, mother of Persephone, honoured at Eleusis.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Female",
+   "symbols": "Ear of wheat, torch"
+  }
+ },
+ {
+  "key": "dionysus",
+  "type": "person",
+  "title": "Dionysus",
+  "time": "-20000..",
+  "summary": "Greek god of wine, ecstasy and theatre.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male",
+   "symbols": "Thyrsus, vine, panther",
+   "worshipped_as": "Fufluns, Liber"
+  }
+ },
+ {
+  "key": "vesta",
+  "type": "person",
+  "title": "Vesta",
+  "time": "-20000..",
+  "summary": "Roman goddess of the hearth, whose fire the Vestals kept.",
+  "importance": 5,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male",
+   "symbols": "Eternal fire"
+  }
+ },
+ {
+  "key": "ahuramazda",
+  "type": "person",
+  "title": "Ahuramazda",
+  "time": "-20000..",
+  "summary": "The Wise Lord, creator god of Zoroastrianism and patron of the Persian kings.",
+  "importance": 9,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male",
+   "symbols": "Winged disc, fire"
+  }
+ },
+ {
+  "key": "mithra",
+  "type": "person",
+  "title": "Mithra",
+  "time": "-20000..",
+  "summary": "Iranian god of contracts, light and the sun, invoked by Artaxerxes II.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male"
+  }
+ },
+ {
+  "key": "anahita",
+  "type": "person",
+  "title": "Anahita",
+  "time": "-20000..",
+  "summary": "Iranian goddess of the waters and fertility, promoted by Artaxerxes II.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Female",
+   "symbols": "Waters"
+  }
+ },
+ {
+  "key": "osiris",
+  "type": "person",
+  "title": "Osiris",
+  "time": "-20000..",
+  "summary": "Egyptian god of the dead and of rebirth.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male",
+   "symbols": "Crook and flail"
+  }
+ },
+ {
+  "key": "isis",
+  "type": "person",
+  "title": "Isis",
+  "time": "-20000..",
+  "summary": "Egyptian goddess, wife of Osiris and mother of Horus, great magician.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Female",
+   "symbols": "Throne, knot"
+  }
+ },
+ {
+  "key": "neith",
+  "type": "person",
+  "title": "Neith",
+  "time": "-20000..",
+  "summary": "Egyptian goddess of Sais, creator and warrior.",
+  "importance": 4,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Female",
+   "symbols": "Crossed arrows"
+  }
+ },
+ {
+  "key": "marduk",
+  "type": "person",
+  "title": "Marduk",
+  "time": "-20000..",
+  "summary": "King of the Babylonian gods, lord of the Esagila.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male",
+   "symbols": "Spade, dragon mushhushshu"
+  }
+ },
+ {
+  "key": "melqart",
+  "type": "person",
+  "title": "Melqart",
+  "time": "-20000..",
+  "summary": "'King of the city', god of Tyre, identified with Heracles.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male",
+   "symbols": "Pillars",
+   "worshipped_as": "Heracles"
+  }
+ },
+ {
+  "key": "astarte",
+  "type": "person",
+  "title": "Astarte",
+  "time": "-20000..",
+  "summary": "Phoenician goddess of love, war and the morning star.",
+  "importance": 5,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Female"
+  }
+ },
+ {
+  "key": "baal-hammon",
+  "type": "person",
+  "title": "Baal Hammon",
+  "time": "-20000..",
+  "summary": "Chief god of Carthage.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Male",
+   "symbols": "Ram, crown"
+  }
+ },
+ {
+  "key": "tanit",
+  "type": "person",
+  "title": "Tanit",
+  "time": "-20000..",
+  "summary": "Chief goddess of Carthage, 'face of Baal'.",
+  "importance": 6,
+  "tags": [
+   "deity"
+  ],
+  "fields": {
+   "gender": "Female",
+   "symbols": "The sign of Tanit"
+  }
+ },
+ {
+  "key": "darius-ii",
+  "type": "person",
+  "title": "Darius II",
+  "time": "c.-474..-403",
+  "summary": "Great King 423–404 BC, father of Artaxerxes II and Cyrus the Younger.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "great-king"
+     },
+     "time": "-422..-403"
+    }
+   ],
+   "death_place": {
+    "entry": "babylon"
+   },
+   "regnal_name": "Darius (born Ochus)"
+  }
+ },
+ {
+  "key": "parysatis",
+  "type": "person",
+  "title": "Parysatis",
+  "time": "c.-459..c.-394",
+  "summary": "Queen mother of Persia, who favoured her son Cyrus and poisoned Queen Stateira.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   }
+  }
+ },
+ {
+  "key": "artaxerxes-ii",
+  "type": "person",
+  "title": "Artaxerxes II",
+  "time": "c.-451..-357",
+  "summary": "Great King of Persia 404–358 BC, who beat his brother Cyrus and dictated the King's Peace to the Greeks.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Mnemon"
+   },
+   {
+    "name": "Arshak"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "great-king"
+     },
+     "time": "-403..-357"
+    }
+   ],
+   "death_place": {
+    "entry": "susa"
+   },
+   "languages": [
+    {
+     "value": {
+      "entry": "old-persian"
+     }
+    },
+    {
+     "value": {
+      "entry": "aramaic"
+     }
+    }
+   ],
+   "regnal_name": "Artaxerxes (the 'Mindful')"
+  },
+  "body": "Artaxerxes II (Arshak before his accession), called Mnemon, 'the Mindful', had the longest reign of any Achaemenid king. In 401 BC he defeated and killed his younger brother [[cyrus-the-younger]] at [[battle-of-cunaxa|Cunaxa]], leaving the [[ten-thousand]] Greek mercenaries stranded in Mesopotamia.\n\nHe lost [[egypt]], which revolted in 404 BC and repelled his armies, but won the war of gold against the Greeks: Persian subsidies kept Athens, Thebes and Corinth fighting Sparta in the [[corinthian-war]], and in 387/386 BC the [[kings-peace]] gave him all of Asia, Cyprus included. In the 360s he survived the [[revolt-of-the-satraps]].\n\nHe was the first king to invoke [[mithra]] and [[anahita]] beside [[ahuramazda]] in his inscriptions. His last years were darkened by plots among his many sons; he died in 359/358 BC, succeeded by [[artaxerxes-iii]]."
+ },
+ {
+  "key": "cyrus-the-younger",
+  "type": "person",
+  "title": "Cyrus the Younger",
+  "time": "c.-423..-400",
+  "summary": "Persian prince who hired 10,000 Greeks to seize the throne and died at Cunaxa.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-406..-400"
+    }
+   ],
+   "death_place": {
+    "entry": "cunaxa"
+   }
+  },
+  "body": "Cyrus, younger son of [[darius-ii]] and [[parysatis]], was made lord of western Anatolia in 407 BC and funded [[lysander]]'s fleet in the last years of the Peloponnesian War. In 401 BC he marched against his brother [[artaxerxes-ii]] with an army including the [[ten-thousand]] Greek mercenaries, but was killed charging his brother at [[battle-of-cunaxa|Cunaxa]]. [[xenophon]] admired him as the most kingly of Persians in the [[anabasis]]."
+ },
+ {
+  "key": "artaxerxes-iii",
+  "type": "person",
+  "title": "Artaxerxes III",
+  "time": "c.-423..-337",
+  "summary": "Ruthless Great King 358–338 BC who crushed the Sidonian revolt and reconquered Egypt.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Ochus"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "great-king"
+     },
+     "time": "-357..-337"
+    }
+   ],
+   "death_place": {
+    "entry": "susa"
+   },
+   "regnal_name": "Artaxerxes (born Ochus)"
+  },
+  "body": "Ochus took the throne as Artaxerxes III after killing many of his relatives. He ordered the satraps to dismiss their mercenary armies, crushed the revolt of [[sidon]] in 345 BC, and in 343 BC reconquered [[egypt]] after sixty years of independence, defeating [[nectanebo-ii]] at [[battle-of-pelusium|Pelusium]]. In 338 BC he was poisoned by his minister [[bagoas]], who put his son [[arses]] on the throne."
+ },
+ {
+  "key": "arses",
+  "type": "person",
+  "title": "Artaxerxes IV Arses",
+  "time": "c.-356..-335",
+  "summary": "Youngest son of Artaxerxes III, made king by Bagoas and murdered by him two years later.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Arses"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "great-king"
+     },
+     "time": "-337..-335"
+    }
+   ],
+   "death_place": {
+    "entry": "susa"
+   }
+  }
+ },
+ {
+  "key": "bagoas",
+  "type": "person",
+  "title": "Bagoas",
+  "time": "c.-379..-335",
+  "summary": "Eunuch chiliarch of Persia who poisoned two kings and was forced to drink his own poison by Darius III.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "susa"
+   }
+  }
+ },
+ {
+  "key": "darius-iii",
+  "type": "person",
+  "title": "Darius III",
+  "time": "c.-379..-329",
+  "summary": "Last Achaemenid Great King, defeated by Alexander at Issus and Gaugamela and murdered by his own satraps.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Codomannus"
+   },
+   {
+    "name": "Artashata"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "great-king"
+     },
+     "time": "-335..-329-07"
+    },
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-344..-336"
+    }
+   ],
+   "death_place": {
+    "entry": "parthia"
+   },
+   "burial_place": {
+    "entry": "persepolis"
+   },
+   "regnal_name": "Darius (born Artashata)"
+  },
+  "body": "Darius III, a member of a cadet branch of the [[achaemenids]] who had won fame by killing a Cadusian champion, was made king by [[bagoas]] in 336 BC and promptly forced the eunuch to drink poison.\n\nHe faced [[alexander-the-great]] from 334 BC. He fled the field at [[battle-of-issus|Issus]] in 333 BC, leaving his mother [[sisygambis]], his wife and children in Alexander's hands, offered peace twice, and lost his last army at [[battle-of-gaugamela|Gaugamela]] in 331 BC.\n\nRetreating east, he was arrested by [[bessus]] and other satraps and stabbed in July 330 BC near Hecatompylos in [[parthia]] as Alexander's cavalry closed in. Alexander had him buried with royal honours at [[persepolis]]."
+ },
+ {
+  "key": "sisygambis",
+  "type": "person",
+  "title": "Sisygambis",
+  "time": "c.-404..-322",
+  "summary": "Mother of Darius III, captured at Issus, who adopted Alexander as a son and starved herself at his death.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   },
+   "death_place": {
+    "entry": "susa"
+   }
+  }
+ },
+ {
+  "key": "stateira-ii",
+  "type": "person",
+  "title": "Stateira",
+  "time": "c.-344..-322",
+  "summary": "Daughter of Darius III, married to Alexander at Susa in 324 BC and murdered after his death by Roxana.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Barsine (according to Arrian)"
+   }
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   },
+   "death_place": {
+    "entry": "babylon"
+   }
+  }
+ },
+ {
+  "key": "bessus",
+  "type": "person",
+  "title": "Bessus",
+  "time": "c.-369..-328",
+  "summary": "Satrap of Bactria who murdered Darius III and claimed the throne as Artaxerxes V.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Artaxerxes V"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "achaemenids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "c.-339..-329"
+    }
+   ],
+   "death_place": {
+    "entry": "ecbatana"
+   }
+  }
+ },
+ {
+  "key": "spitamenes",
+  "type": "person",
+  "title": "Spitamenes",
+  "time": "c.-369..-327",
+  "summary": "Sogdian noble who betrayed Bessus and then led the fiercest resistance to Alexander in Central Asia.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "sogdiana"
+   }
+  }
+ },
+ {
+  "key": "archelaus-i",
+  "type": "person",
+  "title": "Archelaus I",
+  "time": "c.-449..-398",
+  "summary": "King of Macedon 413–399 BC, who built roads and forts, moved the court to Pella and hosted Euripides.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-412..-398"
+    }
+   ]
+  }
+ },
+ {
+  "key": "orestes-of-macedon",
+  "type": "person",
+  "title": "Orestes",
+  "time": "c.-409..-395",
+  "summary": "Boy king of Macedon 399–396 BC under the regency of Aeropus, who killed him.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-398..-395"
+    }
+   ]
+  }
+ },
+ {
+  "key": "aeropus-ii",
+  "type": "person",
+  "title": "Aeropus II",
+  "time": "c.-439..-393",
+  "summary": "Regent and then king of Macedon 396–394/393 BC.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-395..-393"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pausanias-of-macedon",
+  "type": "person",
+  "title": "Pausanias of Macedon",
+  "time": "c.-419..-392",
+  "summary": "Son of Aeropus II, briefly king in 394/393 BC before Amyntas III killed him.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-393..-392"
+    }
+   ]
+  }
+ },
+ {
+  "key": "amyntas-iii",
+  "type": "person",
+  "title": "Amyntas III",
+  "time": "c.-429..-369",
+  "summary": "King of Macedon 393–370 BC who survived Illyrian invasions and fathered three kings.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-392..-369"
+    }
+   ],
+   "death_place": {
+    "entry": "pella"
+   }
+  },
+  "body": "Amyntas III seized the throne by killing [[pausanias-of-macedon|Pausanias]]. Twice driven out by Illyrians and by the pretender Argaeus, he kept his kingdom by alliances with Sparta, Athens, the Chalcidians and [[jason-of-pherae]]. With [[eurydice-i]] he fathered [[alexander-ii-of-macedon|Alexander II]], [[perdiccas-iii]] and [[philip-ii]], all three of whom reigned."
+ },
+ {
+  "key": "eurydice-i",
+  "type": "person",
+  "title": "Eurydice I",
+  "time": "c.-409..c.-339",
+  "summary": "Illyrian-born queen of Amyntas III and mother of Philip II, who fought for her sons' throne.",
+  "importance": 6,
+  "status": "canon",
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   }
+  },
+  "body": "Eurydice, daughter of the Lyncestian noble Sirrhas and of Illyrian descent, married [[amyntas-iii]] and bore [[alexander-ii-of-macedon|Alexander II]], [[perdiccas-iii]] and [[philip-ii]]. A dedication at [[aegae]] says she learned to read as an adult. After her husband's death she won Athenian help from the general [[iphicrates]] to keep the throne for her sons. Later sources accuse her of plotting with her lover [[ptolemy-of-aloros]]; her date of death is unknown."
+ },
+ {
+  "key": "alexander-ii-of-macedon",
+  "type": "person",
+  "title": "Alexander II of Macedon",
+  "time": "c.-387..-367",
+  "summary": "King of Macedon 370–368 BC, murdered at a festival by Ptolemy of Aloros.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-369..-367"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ptolemy-of-aloros",
+  "type": "person",
+  "title": "Ptolemy of Aloros",
+  "time": "c.-409..-364",
+  "summary": "Macedonian noble who killed Alexander II and ruled as regent until Perdiccas III killed him.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   }
+  }
+ },
+ {
+  "key": "perdiccas-iii",
+  "type": "person",
+  "title": "Perdiccas III",
+  "time": "c.-382..-358",
+  "summary": "King of Macedon 368–359 BC, killed with 4,000 men fighting the Illyrian Bardylis.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-367..-358"
+    }
+   ],
+   "death_place": {
+    "entry": "illyria"
+   }
+  }
+ },
+ {
+  "key": "philip-ii",
+  "type": "person",
+  "title": "Philip II of Macedon",
+  "time": "-381..-335",
+  "summary": "King of Macedon 359–336 BC, who built the Macedonian army and made himself master of Greece.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-358..-335"
+    },
+    {
+     "value": {
+      "entry": "hegemon"
+     },
+     "time": "-336..-335"
+    }
+   ],
+   "death_place": {
+    "entry": "aegae"
+   },
+   "burial_place": {
+    "entry": "aegae"
+   },
+   "languages": [
+    {
+     "value": {
+      "entry": "ancient-macedonian"
+     }
+    },
+    {
+     "value": {
+      "entry": "ancient-greek"
+     }
+    }
+   ]
+  },
+  "body": "Philip, youngest son of [[amyntas-iii]] and [[eurydice-i]], spent three years as a hostage in [[thebes]] (c. 368–365 BC), where he watched [[epaminondas]] and [[pelopidas]] train the Theban army. When his brother [[perdiccas-iii]] was killed by the Illyrians in 359 BC he took over a kingdom on the verge of collapse.\n\nHe rebuilt the army around the long [[sarissa]] and the [[companion-cavalry]], defeated [[bardylis]], took [[amphipolis]] and the gold of [[mount-pangaion]], and then, by war, bribery and diplomacy, absorbed [[thessaly]], [[chalcidice]] (destroying [[olynthus]] in 348 BC) and [[thrace]]. He lost an eye at the siege of Methone in 354 BC.\n\nHe won the [[third-sacred-war]], defeated Athens and Thebes at [[battle-of-chaeronea|Chaeronea]] in 338 BC and organised Greece into the [[league-of-corinth]], which elected him leader of a war against Persia. In 336 BC, as the invasion began, he was stabbed at [[aegae]] by his bodyguard [[pausanias-of-orestis]] during his daughter's wedding. Tomb II at Vergina is often attributed to him, though this is debated.\n\nPhilip married seven times: among his wives were [[olympias]], mother of [[alexander-the-great]], Philinna, mother of [[philip-iii-arrhidaeus]], and, last, [[cleopatra-eurydice]], whose marriage set him against Alexander."
+ },
+ {
+  "key": "olympias",
+  "type": "person",
+  "title": "Olympias",
+  "time": "c.-374..-315",
+  "summary": "Molossian princess, wife of Philip II and mother of Alexander, a fierce player in the wars after his death.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Polyxena"
+   },
+   {
+    "name": "Myrtale"
+   }
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "death_place": {
+    "entry": "pydna"
+   }
+  },
+  "body": "Olympias was the daughter of Neoptolemus I, king of the Molossians of [[epirus]], and a devotee of the mysteries of [[dionysus]]. She married [[philip-ii]] in 357 BC and bore [[alexander-the-great]] and [[cleopatra-of-macedon|Cleopatra]].\n\nPushed aside by Philip's marriage to [[cleopatra-eurydice]], she withdrew to Epirus; after Philip's murder she had Cleopatra Eurydice and her baby killed. During Alexander's campaigns she quarrelled endlessly with the regent [[antipater]].\n\nIn 317 BC she returned to Macedon with an Epirote army, captured and executed [[philip-iii-arrhidaeus]] and his wife, and killed many of [[cassander]]'s supporters. Besieged by Cassander in Pydna, she surrendered in 316 BC and was put to death by the relatives of her victims."
+ },
+ {
+  "key": "alexander-the-great",
+  "type": "person",
+  "title": "Alexander the Great",
+  "time": "-355-07..-322-06-06",
+  "summary": "King of Macedon 336–323 BC who conquered the Persian Empire and reached India.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Alexander III of Macedon"
+   },
+   {
+    "name": "Iskandar"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-335..-322-06-06"
+    },
+    {
+     "value": {
+      "entry": "hegemon"
+     },
+     "time": "-335..-322-06-06"
+    },
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-331-11..-322-06-06"
+    },
+    {
+     "value": {
+      "entry": "king-of-asia"
+     },
+     "time": "-330-10..-322-06-06"
+    },
+    {
+     "value": {
+      "entry": "great-king"
+     },
+     "time": "-329-07..-322-06-06"
+    }
+   ],
+   "death_place": {
+    "entry": "babylon"
+   },
+   "burial_place": {
+    "entry": "alexandria"
+   },
+   "languages": [
+    {
+     "value": {
+      "entry": "ancient-greek"
+     }
+    },
+    {
+     "value": {
+      "entry": "ancient-macedonian"
+     }
+    }
+   ]
+  },
+  "body": "Alexander, son of [[philip-ii]] and [[olympias]], was born at [[pella]] in July 356 BC and taught by [[aristotle]] at Mieza. At eighteen he commanded the left wing at [[battle-of-chaeronea|Chaeronea]]. He became king at twenty after his father's murder in 336 BC, crushed revolts in Thrace and Illyria and razed [[thebes]].\n\nIn 334 BC he crossed into Asia. He beat the Persian satraps at the [[battle-of-the-granicus|Granicus]], [[darius-iii]] himself at [[battle-of-issus|Issus]] (333 BC) and [[battle-of-gaugamela|Gaugamela]] (331 BC), took [[tyre]] after a seven-month siege, was hailed as pharaoh in [[egypt]], where he founded [[alexandria]], and entered [[babylon]], [[susa]] and [[persepolis]], which he burned.\n\nFrom 330 to 327 BC he fought through [[bactria]] and [[sogdiana]], married [[roxana]], and adopted Persian dress and court ceremony, which angered many Macedonians; he killed [[cleitus-the-black]] in a drunken quarrel and executed [[philotas]] and [[parmenion]]. In 326 BC he defeated [[porus]] at the [[battle-of-the-hydaspes|Hydaspes]], but his army refused to go beyond the [[hyphasis]].\n\nHe returned through the [[gedrosia|Gedrosian]] desert, held the mass marriages at [[susa-weddings|Susa]], and died at [[babylon]] on 10/11 June 323 BC (Julian; written here in the Gregorian standard calendar) after a fever, aged 32, leaving no adult heir. His generals, the [[diadochi]], divided and fought over his empire."
+ },
+ {
+  "key": "philip-iii-arrhidaeus",
+  "type": "person",
+  "title": "Philip III Arrhidaeus",
+  "time": "c.-358..-316",
+  "summary": "Mentally disabled half-brother of Alexander, made king in 323 BC and killed by Olympias in 317 BC.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Arrhidaeus"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-322-06-07..-316"
+    }
+   ],
+   "death_place": {
+    "entry": "macedonia"
+   }
+  }
+ },
+ {
+  "key": "alexander-iv",
+  "type": "person",
+  "title": "Alexander IV",
+  "time": "-322..c.-309",
+  "summary": "Posthumous son of Alexander and Roxana, nominal king until Cassander had him murdered.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-322-06-07..c.-309"
+    }
+   ],
+   "death_place": {
+    "entry": "amphipolis"
+   }
+  }
+ },
+ {
+  "key": "roxana",
+  "type": "person",
+  "title": "Roxana",
+  "time": "c.-339..c.-309",
+  "summary": "Bactrian noblewoman married by Alexander in 327 BC, mother of Alexander IV.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Roshanak"
+   }
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "death_place": {
+    "entry": "amphipolis"
+   }
+  }
+ },
+ {
+  "key": "cleopatra-of-macedon",
+  "type": "person",
+  "title": "Cleopatra of Macedon",
+  "time": "c.-354..-307",
+  "summary": "Sister of Alexander, queen of Epirus, courted by every Successor and murdered at Sardis.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   },
+   "death_place": {
+    "entry": "sardis"
+   }
+  }
+ },
+ {
+  "key": "cleopatra-eurydice",
+  "type": "person",
+  "title": "Cleopatra Eurydice",
+  "time": "c.-352..-335",
+  "summary": "Last wife of Philip II, niece of Attalus, killed by Olympias after Philip's death.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   }
+  }
+ },
+ {
+  "key": "attalus",
+  "type": "person",
+  "title": "Attalus",
+  "time": "c.-389..-335",
+  "summary": "Macedonian general whose insult at his niece's wedding to Philip began the feud with Alexander.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "thessalonike",
+  "type": "person",
+  "title": "Thessalonike",
+  "time": "c.-351..-294",
+  "summary": "Daughter of Philip II, wife of Cassander, after whom Thessalonica is named.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "argeads"
+   }
+  }
+ },
+ {
+  "key": "pausanias-of-orestis",
+  "type": "person",
+  "title": "Pausanias of Orestis",
+  "time": "c.-359..-335",
+  "summary": "Bodyguard of Philip II who stabbed him in the theatre of Aegae.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "aegae"
+   }
+  }
+ },
+ {
+  "key": "parmenion",
+  "type": "person",
+  "title": "Parmenion",
+  "time": "c.-399..-329",
+  "summary": "Philip II's best general and Alexander's second in command, killed on Alexander's order.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "ecbatana"
+   }
+  },
+  "body": "Parmenion won Philip's victory over the Illyrians in 356 BC, led the advance force into Asia in 336 BC and commanded the left wing at [[battle-of-the-granicus|Granicus]], [[battle-of-issus|Issus]] and [[battle-of-gaugamela|Gaugamela]]. Left at [[ecbatana]] in 330 BC, he was murdered on [[alexander-the-great]]'s orders after the execution of his son [[philotas]]."
+ },
+ {
+  "key": "philotas",
+  "type": "person",
+  "title": "Philotas",
+  "time": "c.-359..-329",
+  "summary": "Son of Parmenion and commander of the Companion cavalry, executed for failing to report a plot.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "antipater",
+  "type": "person",
+  "title": "Antipater",
+  "time": "c.-398..-318",
+  "summary": "Regent of Macedon during Alexander's campaigns and then of the whole empire.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "regent-of-the-empire"
+     },
+     "time": "-319..-318"
+    }
+   ],
+   "death_place": {
+    "entry": "pella"
+   }
+  },
+  "body": "Antipater served [[philip-ii]] as general and diplomat and governed Macedon and Greece while [[alexander-the-great]] was in Asia. He crushed [[agis-iii]] at [[battle-of-megalopolis|Megalopolis]] in 331 BC and the Greeks in the [[lamian-war]], forcing Athens to accept an oligarchy and the death of [[demosthenes]]. At [[partition-of-triparadisus|Triparadisus]] in 320 BC he became regent of the empire. On his deathbed in 319 BC he passed over his son [[cassander]] for [[polyperchon]], starting a new war."
+ },
+ {
+  "key": "cassander",
+  "type": "person",
+  "title": "Cassander",
+  "time": "c.-354..-296",
+  "summary": "Son of Antipater who killed Alexander's mother and son and made himself king of Macedon.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "antipatrids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-304..-296"
+    }
+   ],
+   "death_place": {
+    "entry": "pella"
+   }
+  },
+  "body": "Cassander, eldest son of [[antipater]], was passed over for the regency in 319 BC and allied with [[antigonus-i]]. He took Athens, installing [[demetrius-of-phalerum]] as governor, defeated and executed [[olympias]] in 316 BC, married Alexander's half-sister [[thessalonike]], refounded [[thebes]], and founded [[cassandreia]] and [[thessalonica]]. Around 310 BC he had [[alexander-iv]] and [[roxana]] murdered, ending the [[argeads]]; he took the royal title in 305 BC and fought at [[battle-of-ipsus|Ipsus]] through his ally Lysimachus."
+ },
+ {
+  "key": "antigonus-i",
+  "type": "person",
+  "title": "Antigonus I Monophthalmus",
+  "time": "-381..-300",
+  "summary": "One-eyed general who almost reunited Alexander's empire and died at Ipsus aged 80.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "the One-Eyed"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "antigonids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-332..-320"
+    },
+    {
+     "value": {
+      "entry": "king-of-asia"
+     },
+     "time": "-305..-300"
+    },
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-305..-300"
+    }
+   ],
+   "death_place": {
+    "entry": "ipsus"
+   }
+  },
+  "body": "Antigonus, a companion of [[philip-ii]], was satrap of [[phrygia]] from 333 BC and held Asia Minor during [[alexander-the-great]]'s campaigns. Accused by [[perdiccas-regent|Perdiccas]], he fled to [[antipater]] and in 320 BC was made general of Asia at [[partition-of-triparadisus|Triparadisus]].\n\nHe destroyed [[eumenes]] in 316 BC and became master of Asia from the Aegean to Iran, which provoked a coalition of [[ptolemy-i]], [[cassander]], [[lysimachus]] and [[seleucus-i]]. In 306 BC, after his son [[demetrius-i]]'s naval victory at Salamis in Cyprus, he took the title of king.\n\nIn 301 BC, aged about eighty, he was killed at [[battle-of-ipsus|Ipsus]] fighting Lysimachus and Seleucus, whose Indian elephants decided the battle. His realm was divided among the victors."
+ },
+ {
+  "key": "demetrius-i",
+  "type": "person",
+  "title": "Demetrius I Poliorcetes",
+  "time": "-336..-282",
+  "summary": "Son of Antigonus, the 'Besieger', a brilliant and reckless commander of fleets and siege engines.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "the Besieger"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "antigonids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-305.."
+    }
+   ]
+  },
+  "body": "Demetrius lost to [[ptolemy-i]] at [[battle-of-gaza|Gaza]] in 312 BC but freed Athens from [[demetrius-of-phalerum]] in 307 BC and destroyed Ptolemy's fleet at Salamis in Cyprus in 306 BC. His year-long [[siege-of-rhodes]] (305–304 BC) failed despite the giant siege tower Helepolis. After [[battle-of-ipsus|Ipsus]] he kept a fleet and Greek cities and later ruled Macedon."
+ },
+ {
+  "key": "ptolemy-i",
+  "type": "person",
+  "title": "Ptolemy I Soter",
+  "time": "-366..-281",
+  "summary": "Companion of Alexander who seized Egypt and founded the Ptolemaic dynasty.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Soter"
+   },
+   {
+    "name": "the Saviour"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-322-06-07..-305"
+    },
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-304.."
+    },
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-304.."
+    }
+   ]
+  },
+  "body": "Ptolemy, son of Lagus, was a boyhood friend of [[alexander-the-great]] and one of his bodyguards. After Alexander's death he took the satrapy of [[egypt]], seized Alexander's body on its way to Macedon and buried it at [[memphis]] (later moving it to [[alexandria]]), and defeated [[perdiccas-regent|Perdiccas]]' invasion in 320 BC.\n\nHe added [[cyrenaica]], Cyprus and, at times, [[syria]] and [[phoenicia]] to his realm, beat [[demetrius-i]] at [[battle-of-gaza|Gaza]] in 312 BC and helped [[rhodes]] against him in 305–304 BC, earning the name Soter. He took the title of king in 305/304 BC and made Alexandria his capital.\n\nHe also wrote a history of Alexander's campaigns, used by Arrian, and founded the Museum and Library of Alexandria near the end of his reign."
+ },
+ {
+  "key": "seleucus-i",
+  "type": "person",
+  "title": "Seleucus I Nicator",
+  "time": "c.-357..-280",
+  "summary": "Officer of Alexander who built the largest Successor kingdom, from Syria to the Indus.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Nicator"
+   },
+   {
+    "name": "the Victor"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-320..-315"
+    },
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-304.."
+    }
+   ]
+  },
+  "body": "Seleucus commanded the royal hypaspists under [[alexander-the-great]] and married the Bactrian noblewoman Apama at [[susa-weddings|Susa]]. He helped murder [[perdiccas-regent|Perdiccas]] and received [[babylonia]] at [[partition-of-triparadisus|Triparadisus]] in 320 BC.\n\nDriven out by [[antigonus-i]] in 316 BC, he served [[ptolemy-i]], and after [[battle-of-gaza|Gaza]] returned to [[babylon]] in 312/311 BC with a few hundred men, the start of the Seleucid era. In the [[babylonian-war]] he defeated Antigonus' armies and then reconquered the eastern satrapies.\n\nHe fought [[chandragupta-maurya]], then made peace (c. 303 BC), giving up the lands west of the Indus in exchange for 500 war elephants, which won [[battle-of-ipsus|Ipsus]] in 301 BC. He founded [[seleucia-tigris|Seleucia]] and, after Ipsus, Antioch."
+ },
+ {
+  "key": "lysimachus",
+  "type": "person",
+  "title": "Lysimachus",
+  "time": "c.-359..-280",
+  "summary": "Bodyguard of Alexander who ruled Thrace and, after Ipsus, western Asia Minor.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lysimachids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-322-06-07..-305"
+    },
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-304.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "perdiccas-regent",
+  "type": "person",
+  "title": "Perdiccas",
+  "time": "c.-364..-319",
+  "summary": "Alexander's chief officer, regent of the empire after his death, murdered by his own officers in Egypt.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Perdikkas"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "regent-of-the-empire"
+     },
+     "time": "-322-06-07..-319"
+    }
+   ],
+   "death_place": {
+    "entry": "egypt"
+   }
+  }
+ },
+ {
+  "key": "craterus",
+  "type": "person",
+  "title": "Craterus",
+  "time": "c.-369..-320",
+  "summary": "Alexander's most popular general, killed fighting Eumenes in 321/320 BC.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "cappadocia"
+   }
+  }
+ },
+ {
+  "key": "eumenes",
+  "type": "person",
+  "title": "Eumenes of Cardia",
+  "time": "c.-361..-315",
+  "summary": "Greek secretary of Philip and Alexander who became the last loyal general of the Argead kings.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "media"
+   }
+  },
+  "body": "Eumenes, a Greek from Cardia, was chief secretary of [[philip-ii]] and [[alexander-the-great]]. As a general for [[perdiccas-regent|Perdiccas]] and then the kings he defeated and killed [[craterus]] in 321/320 BC, and fought [[antigonus-i]] across Asia until his own Macedonian Silver Shields handed him over after the battle of Gabiene (316 BC)."
+ },
+ {
+  "key": "hephaestion",
+  "type": "person",
+  "title": "Hephaestion",
+  "time": "c.-355..-323",
+  "summary": "Alexander's closest friend and chiliarch, whose death in 324 BC drove the king into wild grief.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "ecbatana"
+   }
+  }
+ },
+ {
+  "key": "cleitus-the-black",
+  "type": "person",
+  "title": "Cleitus the Black",
+  "time": "c.-374..-327",
+  "summary": "Officer who saved Alexander's life at the Granicus and was killed by him at a banquet in Maracanda.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "maracanda"
+   }
+  }
+ },
+ {
+  "key": "polyperchon",
+  "type": "person",
+  "title": "Polyperchon",
+  "time": "c.-379..c.-301",
+  "summary": "Veteran officer chosen by Antipater as regent in 319 BC, who lost Macedon to Cassander.",
+  "importance": 5,
+  "status": "canon",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "regent-of-the-empire"
+     },
+     "time": "-318..-315"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nearchus",
+  "type": "person",
+  "title": "Nearchus",
+  "time": "c.-359..c.-299",
+  "summary": "Cretan admiral who sailed Alexander's fleet from the Indus to the Persian Gulf in 325–324 BC.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "callisthenes",
+  "type": "person",
+  "title": "Callisthenes",
+  "time": "c.-359..-326",
+  "summary": "Aristotle's great-nephew, Alexander's historian, who refused to prostrate himself and died in prison.",
+  "importance": 5,
+  "fields": {
+   "works": "Deeds of Alexander (lost)",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ada-of-caria",
+  "type": "person",
+  "title": "Ada of Caria",
+  "time": "c.-389..c.-325",
+  "summary": "Hecatomnid queen of Caria who adopted Alexander as her son and was restored as satrap.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hecatomnids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-343..-339"
+    },
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-332..c.-325"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mausolus",
+  "type": "person",
+  "title": "Mausolus",
+  "time": "c.-409..-352",
+  "summary": "Satrap and dynast of Caria whose tomb became the Mausoleum.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hecatomnids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-376..-352"
+    }
+   ],
+   "burial_place": {
+    "entry": "mausoleum-of-halicarnassus"
+   }
+  }
+ },
+ {
+  "key": "artemisia-ii",
+  "type": "person",
+  "title": "Artemisia II",
+  "time": "c.-399..-350",
+  "summary": "Sister-wife and successor of Mausolus, who completed his tomb and took Rhodes.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hecatomnids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-352..-350"
+    }
+   ]
+  }
+ },
+ {
+  "key": "memnon-of-rhodes",
+  "type": "person",
+  "title": "Memnon of Rhodes",
+  "time": "c.-379..-332",
+  "summary": "Greek mercenary general of Persia, Alexander's most dangerous opponent in 334–333 BC.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "aegean-sea"
+   }
+  },
+  "body": "Memnon, brother of Mentor of Rhodes, commanded Greek mercenaries for Persia. He advised a scorched-earth strategy before the [[battle-of-the-granicus|Granicus]], defended Halicarnassus against Alexander, and was leading a naval counter-offensive in the Aegean when he died of illness in 333 BC."
+ },
+ {
+  "key": "mazaeus",
+  "type": "person",
+  "title": "Mazaeus",
+  "time": "c.-389..-327",
+  "summary": "Persian satrap who commanded the right at Gaugamela, surrendered Babylon and was kept as its satrap by Alexander.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-360..-327"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tennes",
+  "type": "person",
+  "title": "Tennes",
+  "time": "c.-389..-344",
+  "summary": "King of Sidon who led the Phoenician revolt and then betrayed his city to Artaxerxes III.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "socrates",
+  "type": "person",
+  "title": "Socrates",
+  "time": "-469..-398",
+  "summary": "Athenian philosopher who taught by questioning and was executed for impiety in 399 BC.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "athens"
+   }
+  },
+  "body": "Socrates wrote nothing; we know him through his pupils [[plato]] and [[xenophon]]. He spent his life in the streets of [[athens]] questioning politicians, poets and craftsmen about justice, courage and virtue, showing that they did not know what they claimed to know.\n\nIn 399 BC he was accused of not recognising the city's gods, introducing new divinities and corrupting the young, at a time when Athenians blamed him for pupils such as Alcibiades and Critias. Condemned by a jury of 501, he refused to escape and drank hemlock. His [[trial-of-socrates|trial and death]] became the founding story of Western philosophy."
+ },
+ {
+  "key": "plato",
+  "type": "person",
+  "title": "Plato",
+  "time": "c.-427..-347",
+  "summary": "Athenian philosopher, pupil of Socrates and founder of the Academy.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Aristocles (according to a late tradition)"
+   }
+  ],
+  "fields": {
+   "school": [
+    {
+     "value": {
+      "entry": "academy"
+     }
+    }
+   ],
+   "works": "Apology, Republic, Symposium, Phaedo, Laws and about 30 other dialogues",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "athens"
+   }
+  },
+  "body": "Plato, from a noble Athenian family, followed [[socrates]] as a young man; the trial of his master turned him away from politics. After travels that took him to the Pythagoreans of Italy, among them [[archytas]], he founded the [[academy]] in the grove of Akademos about 387 BC, the first permanent school of philosophy.\n\nHis dialogues, with Socrates as the main speaker, cover ethics, politics, love, knowledge and the soul; the [[republic-plato|Republic]] describes a just city ruled by philosopher-kings. Three times he sailed to [[syracuse]] in the hope of educating its rulers, [[dionysius-i]] and then [[dionysius-ii]] with his friend [[dion]], and failed each time.\n\nHe taught [[aristotle]] for twenty years and died in 348/347 BC, leaving the Academy to his nephew [[speusippus]]."
+ },
+ {
+  "key": "aristotle",
+  "type": "person",
+  "title": "Aristotle",
+  "time": "-383..-321",
+  "summary": "Philosopher and scientist from Stagira, pupil of Plato, tutor of Alexander and founder of the Lyceum.",
+  "importance": 9,
+  "fields": {
+   "school": [
+    {
+     "value": {
+      "entry": "lyceum"
+     }
+    }
+   ],
+   "works": "Politics, Nicomachean Ethics, Poetics, Metaphysics, Physics, History of Animals, Rhetoric and the logical works",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "chalcis"
+   }
+  },
+  "body": "Aristotle was born at [[stagira]] in 384 BC, son of a physician of the Macedonian court. He studied at [[plato]]'s [[academy]] for twenty years, then worked at Assos and Lesbos, where he studied marine animals.\n\nIn 343 BC [[philip-ii]] hired him to teach the young [[alexander-the-great]] at Mieza. In 335 BC he returned to [[athens]] and founded his own school, the [[lyceum]], where he and his pupils, the Peripatetics, collected constitutions, animals and plants and wrote on logic, physics, ethics, politics, rhetoric and poetics.\n\nAfter Alexander's death in 323 BC anti-Macedonian feeling forced him to leave Athens, 'so that the Athenians would not sin twice against philosophy'. He died at Chalcis in Euboea in 322 BC, leaving the Lyceum to [[theophrastus]]."
+ },
+ {
+  "key": "xenophon",
+  "type": "person",
+  "title": "Xenophon",
+  "time": "c.-429..c.-353",
+  "summary": "Athenian soldier and writer who led the Ten Thousand home from Persia and wrote the Anabasis.",
+  "importance": 7,
+  "fields": {
+   "works": "Anabasis, Hellenica, Cyropaedia, Memorabilia, Oeconomicus",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Xenophon, a pupil of [[socrates]], joined [[cyrus-the-younger]]'s expedition in 401 BC and, after the generals were murdered, was elected one of the leaders who brought the [[ten-thousand]] back to the Black Sea. He later served Sparta under [[agesilaus-ii]], was exiled by Athens, and lived on an estate at Scillus near [[olympia]] given by Sparta, writing the [[anabasis]], the Hellenica and many other works."
+ },
+ {
+  "key": "diogenes",
+  "type": "person",
+  "title": "Diogenes of Sinope",
+  "time": "c.-411..-322",
+  "summary": "The Cynic who lived in a jar in Athens, mocked convention and called himself a citizen of the world.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Diogenes the Cynic"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "corinth"
+   }
+  },
+  "body": "Exiled from Sinope for defacing the coinage, Diogenes came to [[athens]], learned from [[antisthenes]] and lived in a large storage jar, owning nothing. He practised shamelessness to show that nature, not convention, should guide life, and called himself a 'citizen of the world' (kosmopolites). Famous stories have him searching for an honest man with a lamp and asking [[alexander-the-great]] to step out of his sunlight. He died at [[corinth]] in 323 BC."
+ },
+ {
+  "key": "antisthenes",
+  "type": "person",
+  "title": "Antisthenes",
+  "time": "c.-445..c.-365",
+  "summary": "Pupil of Socrates whose teaching of virtue through hardship inspired the Cynics.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "speusippus",
+  "type": "person",
+  "title": "Speusippus",
+  "time": "c.-407..-338",
+  "summary": "Plato's nephew and his successor as head of the Academy (347–339 BC).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "athens"
+   }
+  }
+ },
+ {
+  "key": "xenocrates",
+  "type": "person",
+  "title": "Xenocrates",
+  "time": "c.-395..-313",
+  "summary": "Head of the Academy 339–314 BC, famed for his austerity.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "athens"
+   }
+  }
+ },
+ {
+  "key": "theophrastus",
+  "type": "person",
+  "title": "Theophrastus",
+  "time": "c.-370..c.-286",
+  "summary": "Aristotle's successor at the Lyceum, founder of botany and author of the Characters.",
+  "importance": 6,
+  "fields": {
+   "works": "Enquiry into Plants, Characters",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "crates-of-thebes",
+  "type": "person",
+  "title": "Crates of Thebes",
+  "time": "c.-364..c.-284",
+  "summary": "Cynic philosopher who gave away his fortune; teacher of Zeno of Citium.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zeno-of-citium",
+  "type": "person",
+  "title": "Zeno of Citium",
+  "time": "c.-333..c.-261",
+  "summary": "Phoenician-Greek merchant turned philosopher who began teaching in the Painted Stoa about 300 BC.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "epicurus",
+  "type": "person",
+  "title": "Epicurus",
+  "time": "-340..-269",
+  "summary": "Philosopher who founded the Garden in Athens in 306 BC, teaching that pleasure is the absence of pain.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "isocrates",
+  "type": "person",
+  "title": "Isocrates",
+  "time": "-435..-337",
+  "summary": "Athenian teacher of rhetoric who preached Greek unity against Persia under a strong leader.",
+  "importance": 6,
+  "fields": {
+   "works": "Panegyricus (380 BC), Philippus (346 BC), Antidosis",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "athens"
+   }
+  }
+ },
+ {
+  "key": "demosthenes",
+  "type": "person",
+  "title": "Demosthenes",
+  "time": "-383..-321-10",
+  "summary": "The greatest Athenian orator, leader of the resistance to Philip II.",
+  "importance": 8,
+  "fields": {
+   "works": "Philippics, Olynthiacs, On the Crown",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "calauria"
+   }
+  },
+  "body": "Demosthenes trained himself as a speaker, according to legend by speaking with pebbles in his mouth over the sound of the sea. From 351 BC his [[philippics]] warned [[athens]] that [[philip-ii]] meant to destroy Greek freedom.\n\nHe built the alliance of Athens and Thebes that was defeated at [[battle-of-chaeronea|Chaeronea]] in 338 BC, where he fought as a hoplite. In 330 BC he defended his whole career in [[on-the-crown|On the Crown]] against [[aeschines]] and won overwhelmingly.\n\nConvicted in the Harpalus affair (324 BC), he went into exile, returned for the [[lamian-war]], and when [[antipater]] demanded his surrender in 322 BC he took poison in the temple of Poseidon at Calauria."
+ },
+ {
+  "key": "aeschines",
+  "type": "person",
+  "title": "Aeschines",
+  "time": "-388..-313",
+  "summary": "Athenian orator who negotiated the Peace of Philocrates and became Demosthenes' great rival.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "phocion",
+  "type": "person",
+  "title": "Phocion",
+  "time": "c.-401..-317",
+  "summary": "Athenian general elected 45 times, who advised peace with Macedon and was executed by the restored democracy.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "athens"
+   }
+  }
+ },
+ {
+  "key": "lycurgus-of-athens",
+  "type": "person",
+  "title": "Lycurgus of Athens",
+  "time": "c.-389..-323",
+  "summary": "Athenian statesman who ran the city's finances after Chaeronea and rebuilt the theatre of Dionysus.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hypereides",
+  "type": "person",
+  "title": "Hypereides",
+  "time": "-389..-321",
+  "summary": "Anti-Macedonian Athenian orator, executed after the Lamian War.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "aegina"
+   }
+  }
+ },
+ {
+  "key": "conon",
+  "type": "person",
+  "title": "Conon",
+  "time": "c.-443..c.-388",
+  "summary": "Athenian admiral who commanded the Persian fleet at Cnidus and rebuilt the Long Walls.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "iphicrates",
+  "type": "person",
+  "title": "Iphicrates",
+  "time": "c.-417..c.-352",
+  "summary": "Athenian general who proved the power of light peltasts by destroying a Spartan regiment at Lechaeum.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chabrias",
+  "type": "person",
+  "title": "Chabrias",
+  "time": "c.-419..-356",
+  "summary": "Athenian general and admiral, victor at Naxos in 376 BC, killed at Chios.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "aegean-sea"
+   }
+  }
+ },
+ {
+  "key": "timotheus",
+  "type": "person",
+  "title": "Timotheus",
+  "time": "c.-414..-353",
+  "summary": "Son of Conon, general who built the Second Athenian League.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "chalcis"
+   }
+  }
+ },
+ {
+  "key": "thrasybulus",
+  "type": "person",
+  "title": "Thrasybulus",
+  "time": "c.-439..-387",
+  "summary": "Athenian democrat who overthrew the Thirty and was killed on campaign in 388 BC.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "epaminondas",
+  "type": "person",
+  "title": "Epaminondas",
+  "time": "c.-417..-361-07",
+  "summary": "Theban general and statesman who broke Spartan power at Leuctra and freed Messenia.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "boeotarch"
+     },
+     "time": "-370..-361"
+    }
+   ],
+   "death_place": {
+    "entry": "mantinea"
+   }
+  },
+  "body": "Epaminondas came from a noble but poor Theban family and was educated by the Pythagorean Lysis. He was a boeotarch of the [[boeotian-league]] almost every year from 371 BC.\n\nAt [[battle-of-leuctra|Leuctra]] in 371 BC he massed his left wing fifty ranks deep, led by the [[sacred-band-of-thebes]], against the Spartan king and his guard, and destroyed the myth of Spartan invincibility. He then invaded the Peloponnese, freed [[messenia]], founded [[messene]] and helped found [[megalopolis]].\n\nHe fell in his last victory, at [[battle-of-mantinea|Mantinea]] in 362 BC; with him the Theban hegemony ended. [[philip-ii]], a hostage in Thebes in his youth, learned much from his methods."
+ },
+ {
+  "key": "pelopidas",
+  "type": "person",
+  "title": "Pelopidas",
+  "time": "c.-409..-363",
+  "summary": "Theban general who freed the Cadmea, led the Sacred Band and died at Cynoscephalae.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "boeotarch"
+     },
+     "time": "-377..-363"
+    }
+   ],
+   "death_place": {
+    "entry": "thessaly"
+   }
+  }
+ },
+ {
+  "key": "agesilaus-ii",
+  "type": "person",
+  "title": "Agesilaus II",
+  "time": "c.-443..-358",
+  "summary": "Lame Eurypontid king of Sparta (c. 400–360 BC) who fought in Asia, Greece and Egypt for forty years.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "eurypontids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-399..-358"
+    }
+   ],
+   "death_place": {
+    "entry": "cyrenaica"
+   }
+  },
+  "body": "Agesilaus, younger son of Archidamus II, was lame from birth and became king around 400 BC with the backing of [[lysander]], over his nephew Leotychidas. He campaigned in Asia Minor against the Persian satraps in 396–394 BC until recalled to fight the [[corinthian-war]], winning at [[battle-of-coronea|Coronea]].\n\nHe dominated Spartan policy for decades and pursued a bitter hatred of [[thebes]], which led to the disaster of [[battle-of-leuctra|Leuctra]]. In his eighties he served as a mercenary commander in Egypt for [[teos]] and then for [[nectanebo-ii]], and died on the way home in Cyrenaica. [[xenophon]], his friend, wrote his eulogy."
+ },
+ {
+  "key": "lysander",
+  "type": "person",
+  "title": "Lysander",
+  "time": "c.-453..-394",
+  "summary": "Spartan admiral who won the Peloponnesian War and was killed at Haliartus.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "boeotia"
+   }
+  }
+ },
+ {
+  "key": "jason-of-pherae",
+  "type": "person",
+  "title": "Jason of Pherae",
+  "time": "c.-409..-369",
+  "summary": "Tyrant of Pherae and tagos of Thessaly who planned to lead Greece against Persia, murdered in 370 BC.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "onomarchus",
+  "type": "person",
+  "title": "Onomarchus",
+  "time": "c.-399..-351",
+  "summary": "Phocian general who used Delphi's treasure to hire mercenaries and twice beat Philip II.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "thessaly"
+   }
+  }
+ },
+ {
+  "key": "philomelus",
+  "type": "person",
+  "title": "Philomelus",
+  "time": "c.-399..-353",
+  "summary": "Phocian leader who seized Delphi in 356 BC, starting the Third Sacred War.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "phocis"
+   }
+  }
+ },
+ {
+  "key": "praxiteles",
+  "type": "person",
+  "title": "Praxiteles",
+  "time": "c.-399..c.-329",
+  "summary": "Athenian sculptor whose Aphrodite of Knidos was the first great female nude.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lysippus",
+  "type": "person",
+  "title": "Lysippus",
+  "time": "c.-389..c.-299",
+  "summary": "Sculptor of Sicyon, court sculptor of Alexander, who gave statues new slender proportions.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "apelles",
+  "type": "person",
+  "title": "Apelles",
+  "time": "c.-369..c.-299",
+  "summary": "The most famous painter of antiquity, who alone was allowed to paint Alexander.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "eudoxus",
+  "type": "person",
+  "title": "Eudoxus of Cnidus",
+  "time": "c.-407..c.-354",
+  "summary": "Mathematician and astronomer who modelled the heavens with nested spheres.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "archytas",
+  "type": "person",
+  "title": "Archytas of Tarentum",
+  "time": "-427..-346",
+  "summary": "Pythagorean mathematician and seven-times general of Tarentum, friend of Plato.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "strategos"
+     },
+     "time": "-366..-360"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pytheas",
+  "type": "person",
+  "title": "Pytheas of Massalia",
+  "time": "c.-349..c.-284",
+  "summary": "Greek explorer who sailed to Britain and the far north and described the frozen sea and Thule.",
+  "importance": 6,
+  "fields": {
+   "expeditions": "Voyage round Britain and to Thule, c. 325 BC",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hippocrates",
+  "type": "person",
+  "title": "Hippocrates of Kos",
+  "time": "c.-459..c.-369",
+  "summary": "Physician of Kos, father of Greek medicine, after whom the Hippocratic Corpus is named.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aristophanes",
+  "type": "person",
+  "title": "Aristophanes",
+  "time": "c.-445..c.-385",
+  "summary": "Athenian comic poet; his last plays, Assemblywomen and Wealth, date from the 390s and 388 BC.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "menander",
+  "type": "person",
+  "title": "Menander",
+  "time": "c.-341..c.-289",
+  "summary": "Athenian poet of New Comedy, whose Dyskolos won first prize in 316 BC.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "demetrius-of-phalerum",
+  "type": "person",
+  "title": "Demetrius of Phalerum",
+  "time": "c.-349..c.-279",
+  "summary": "Peripatetic philosopher who governed Athens for Cassander 317–307 BC.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pyrrho",
+  "type": "person",
+  "title": "Pyrrho of Elis",
+  "time": "c.-359..c.-269",
+  "summary": "Sceptic philosopher who travelled to India with Alexander.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "herostratus",
+  "type": "person",
+  "title": "Herostratus",
+  "time": "c.-389..-355",
+  "summary": "Ephesian who burned the temple of Artemis in 356 BC to make his name immortal.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "ephesus"
+   }
+  }
+ },
+ {
+  "key": "pausanias-king-of-sparta",
+  "type": "person",
+  "title": "Pausanias of Sparta",
+  "time": "c.-444..c.-379",
+  "summary": "Agiad king of Sparta, exiled in 395 BC after Haliartus.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "agiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-408..-394"
+    }
+   ]
+  }
+ },
+ {
+  "key": "agis-ii",
+  "type": "person",
+  "title": "Agis II",
+  "time": "c.-469..-399",
+  "summary": "Eurypontid king of Sparta who led the war against Athens; died about 400 BC.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "eurypontids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-426..-399"
+    }
+   ]
+  }
+ },
+ {
+  "key": "agesipolis-i",
+  "type": "person",
+  "title": "Agesipolis I",
+  "time": "c.-409..-379",
+  "summary": "Agiad king of Sparta 395–380 BC who destroyed Mantinea's walls in 385 BC.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "agiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-394..-379"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cleombrotus-i",
+  "type": "person",
+  "title": "Cleombrotus I",
+  "time": "c.-409..-370-07",
+  "summary": "Agiad king of Sparta who commanded and died at Leuctra.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "agiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-379..-370"
+    }
+   ],
+   "death_place": {
+    "entry": "leuctra"
+   }
+  }
+ },
+ {
+  "key": "agesipolis-ii",
+  "type": "person",
+  "title": "Agesipolis II",
+  "time": "c.-389..-369",
+  "summary": "Agiad king of Sparta for one year after Leuctra.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "agiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-370..-369"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cleomenes-ii",
+  "type": "person",
+  "title": "Cleomenes II",
+  "time": "c.-389..-308",
+  "summary": "Agiad king of Sparta for sixty years (370–309 BC), of whom almost nothing is known.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "agiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-369..-308"
+    }
+   ]
+  }
+ },
+ {
+  "key": "areus-i",
+  "type": "person",
+  "title": "Areus I",
+  "time": "c.-329..-264",
+  "summary": "Agiad king of Sparta from 309 BC.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "agiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-308.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "archidamus-iii",
+  "type": "person",
+  "title": "Archidamus III",
+  "time": "c.-399..-337",
+  "summary": "Son of Agesilaus, king of Sparta 360–338 BC, who defended Sparta against Epaminondas and died fighting in Italy.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "eurypontids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-358..-337"
+    }
+   ],
+   "death_place": {
+    "entry": "magna-graecia"
+   }
+  }
+ },
+ {
+  "key": "agis-iii",
+  "type": "person",
+  "title": "Agis III",
+  "time": "c.-374..-330",
+  "summary": "King of Sparta who rose against Macedon in 331 BC and died at Megalopolis.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "eurypontids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-337..-330"
+    }
+   ],
+   "death_place": {
+    "entry": "megalopolis"
+   }
+  }
+ },
+ {
+  "key": "eudamidas-i",
+  "type": "person",
+  "title": "Eudamidas I",
+  "time": "c.-359..c.-304",
+  "summary": "Eurypontid king of Sparta after his brother Agis III.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "eurypontids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "-330..c.-304"
+    }
+   ]
+  }
+ },
+ {
+  "key": "archidamus-iv",
+  "type": "person",
+  "title": "Archidamus IV",
+  "time": "c.-329..c.-274",
+  "summary": "Eurypontid king of Sparta, defeated by Demetrius in 294 BC.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "eurypontids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     },
+     "time": "c.-304.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "dionysius-i",
+  "type": "person",
+  "title": "Dionysius I",
+  "time": "c.-431..-366",
+  "summary": "Tyrant of Syracuse 405–367 BC, the most powerful Greek ruler of his age.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "dionysians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tyrant-of-syracuse"
+     },
+     "time": "-404..-366"
+    }
+   ],
+   "death_place": {
+    "entry": "syracuse"
+   }
+  },
+  "body": "Dionysius, a clerk who rose through the army, was elected general with full powers in 405 BC during a Carthaginian invasion and made himself tyrant of [[syracuse]] for 38 years. He fortified the city with walls around the Epipolae plateau and the citadel of Ortygia, where he lived guarded by mercenaries, and was said to fear assassination so much that he had his hair singed instead of cut.\n\nHe waged four wars with [[carthage]]: in 397 BC he took [[motya]] with new siege towers and arrow-firing catapults invented by his engineers, then survived [[himilco]]'s siege of Syracuse when plague struck the Carthaginian camp. He conquered much of southern Italy, sacked Caere's port and Rhegium, and hired Celtic and Iberian mercenaries.\n\nHe wrote tragedies and won a prize at Athens shortly before his death in 367 BC; [[plato]] visited his court around 387 BC and left in anger. His son [[dionysius-ii]] succeeded him."
+ },
+ {
+  "key": "dionysius-ii",
+  "type": "person",
+  "title": "Dionysius II",
+  "time": "c.-396..c.-329",
+  "summary": "Tyrant of Syracuse twice, pupil of Plato, who ended his life in exile at Corinth.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "dionysians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tyrant-of-syracuse"
+     },
+     "time": "-366..-356"
+    },
+    {
+     "value": {
+      "entry": "tyrant-of-syracuse"
+     },
+     "time": "-345..-343"
+    }
+   ],
+   "death_place": {
+    "entry": "corinth"
+   }
+  }
+ },
+ {
+  "key": "dion",
+  "type": "person",
+  "title": "Dion of Syracuse",
+  "time": "-407..-353",
+  "summary": "Brother-in-law of Dionysius I and friend of Plato, who overthrew Dionysius II and was murdered.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "dionysians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "strategos"
+     },
+     "time": "-356..-353"
+    }
+   ],
+   "death_place": {
+    "entry": "syracuse"
+   }
+  }
+ },
+ {
+  "key": "timoleon",
+  "type": "person",
+  "title": "Timoleon",
+  "time": "c.-410..c.-336",
+  "summary": "Corinthian general who freed Syracuse from its tyrants and beat Carthage at the Crimisus.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "strategos"
+     },
+     "time": "-343..-336"
+    }
+   ],
+   "death_place": {
+    "entry": "syracuse"
+   }
+  },
+  "body": "Timoleon of [[corinth]] had killed his own brother for trying to make himself tyrant. In 344 BC Corinth sent him with a small force to answer Syracuse's plea for help. He expelled [[dionysius-ii]] and other Sicilian tyrants, defeated a large Carthaginian army at the [[battle-of-the-crimisus|Crimisus]], resettled Syracuse with Greek colonists, restored democracy and then retired as a private citizen, honoured by a public funeral."
+ },
+ {
+  "key": "agathocles",
+  "type": "person",
+  "title": "Agathocles",
+  "time": "-360..-288",
+  "summary": "Potter's son who seized Syracuse in 317 BC, invaded Carthaginian Africa and made himself king of Sicily.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "dionysians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tyrant-of-syracuse"
+     },
+     "time": "-316.."
+    }
+   ]
+  },
+  "body": "Agathocles, a potter's son, took power in [[syracuse]] in 317/316 BC by massacring the oligarchs. Besieged by [[carthage]] in 310 BC, he slipped out with 14,000 men and landed in Africa, the first European army to invade Carthaginian territory, burning his ships behind him. He won at White Tunis and fought there until 307 BC. In 304 BC he took the title of king."
+ },
+ {
+  "key": "philistus",
+  "type": "person",
+  "title": "Philistus",
+  "time": "c.-431..-355",
+  "summary": "Syracusan statesman and historian, adviser of the Dionysii, killed in a sea battle.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "himilco",
+  "type": "person",
+  "title": "Himilco",
+  "time": "c.-449..-395",
+  "summary": "Carthaginian general who sacked Messana and besieged Syracuse, then killed himself after plague destroyed his army.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "magonids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "suffete"
+     },
+     "time": "-397..-395"
+    }
+   ],
+   "death_place": {
+    "entry": "carthage"
+   }
+  }
+ },
+ {
+  "key": "hanno-the-great",
+  "type": "person",
+  "title": "Hanno the Great",
+  "time": "c.-399..c.-339",
+  "summary": "Carthaginian magnate of the 360s–340s BC, said to have tried to make himself tyrant.",
+  "importance": 5,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hamilcar-son-of-gisco",
+  "type": "person",
+  "title": "Hamilcar son of Gisco",
+  "time": "c.-359..-308",
+  "summary": "Carthaginian general who beat Agathocles at the Himeras river and died besieging Syracuse.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "syracuse"
+   }
+  }
+ },
+ {
+  "key": "bomilcar",
+  "type": "person",
+  "title": "Bomilcar",
+  "time": "c.-359..-307",
+  "summary": "Carthaginian general who tried to seize power during Agathocles' invasion and was crucified.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "carthage"
+   }
+  }
+ },
+ {
+  "key": "camillus",
+  "type": "person",
+  "title": "Marcus Furius Camillus",
+  "time": "c.-445..-364",
+  "summary": "Roman dictator who took Veii, saved Rome after the Gallic sack and was called its second founder.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dictator"
+     },
+     "time": "-395..-395"
+    },
+    {
+     "value": {
+      "entry": "consular-tribune"
+     },
+     "time": "-400..-380"
+    }
+   ],
+   "death_place": {
+    "entry": "rome"
+   }
+  },
+  "body": "Camillus was dictator five times. In 396 BC he took [[veii]] by a tunnel after a ten-year war. Exiled on a charge of misusing the booty, he was recalled during the [[gallic-sack-of-rome|Gallic sack]], and Livy has him drive out the Gauls with the words 'not with gold, but with iron'. Much of his story is later legend built on a real career."
+ },
+ {
+  "key": "brennus",
+  "type": "person",
+  "title": "Brennus",
+  "time": "c.-429..c.-379",
+  "summary": "Chief of the Senones who defeated Rome at the Allia and sacked the city.",
+  "importance": 6,
+  "tags": [
+   "legendary-details"
+  ],
+  "status": "canon",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Brennus led the [[senones]] who crushed the Romans at the [[battle-of-the-allia|Allia]] and sacked [[rome]] in the 380s BC. The famous scene in which he threw his sword on the scales weighing the ransom, crying 'Vae victis' (woe to the vanquished), comes from Livy, writing three centuries later."
+ },
+ {
+  "key": "manlius-capitolinus",
+  "type": "person",
+  "title": "Marcus Manlius Capitolinus",
+  "time": "c.-429..-383",
+  "summary": "Roman consul who saved the Capitol from the Gauls, woken by the sacred geese, and was later executed for aiming at kingship.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "rome"
+   }
+  }
+ },
+ {
+  "key": "sextius-lateranus",
+  "type": "person",
+  "title": "Lucius Sextius Lateranus",
+  "time": "c.-409..c.-339",
+  "summary": "Tribune who with Licinius Stolo carried the Licinian–Sextian laws and became the first plebeian consul in 366 BC.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tribune-of-the-plebs"
+     },
+     "time": "-375..-366"
+    },
+    {
+     "value": {
+      "entry": "consul"
+     },
+     "time": "-365..-365"
+    }
+   ]
+  }
+ },
+ {
+  "key": "licinius-stolo",
+  "type": "person",
+  "title": "Gaius Licinius Stolo",
+  "time": "c.-409..c.-339",
+  "summary": "Plebeian tribune who carried the Licinian–Sextian laws with Sextius.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tribune-of-the-plebs"
+     },
+     "time": "-375..-366"
+    },
+    {
+     "value": {
+      "entry": "consul"
+     },
+     "time": "-360..-360"
+    }
+   ]
+  }
+ },
+ {
+  "key": "decius-mus",
+  "type": "person",
+  "title": "Publius Decius Mus",
+  "time": "c.-379..-339",
+  "summary": "Roman consul who devoted himself to the gods of the underworld and died charging the Latins at Vesuvius.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "consul"
+     },
+     "time": "-339..-339"
+    }
+   ],
+   "death_place": {
+    "entry": "campania"
+   }
+  }
+ },
+ {
+  "key": "manlius-torquatus",
+  "type": "person",
+  "title": "Titus Manlius Torquatus",
+  "time": "c.-389..c.-319",
+  "summary": "Roman consul who killed a Gallic champion and executed his own son for disobeying orders.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "consul"
+     },
+     "time": "-346..-339"
+    },
+    {
+     "value": {
+      "entry": "dictator"
+     },
+     "time": "-352..-348"
+    }
+   ]
+  }
+ },
+ {
+  "key": "appius-claudius-caecus",
+  "type": "person",
+  "title": "Appius Claudius Caecus",
+  "time": "c.-339..c.-272",
+  "summary": "Roman censor of 312 BC who built the Via Appia and the first aqueduct.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "censor"
+     },
+     "time": "-311..-307"
+    },
+    {
+     "value": {
+      "entry": "consul"
+     },
+     "time": "-306..-306"
+    }
+   ]
+  }
+ },
+ {
+  "key": "fabius-rullianus",
+  "type": "person",
+  "title": "Quintus Fabius Maximus Rullianus",
+  "time": "c.-359..c.-289",
+  "summary": "Five times consul, the leading Roman general of the Second Samnite War.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "consul"
+     },
+     "time": "-321..-294"
+    }
+   ]
+  }
+ },
+ {
+  "key": "papirius-cursor",
+  "type": "person",
+  "title": "Lucius Papirius Cursor",
+  "time": "c.-369..c.-304",
+  "summary": "Stern Roman dictator and consul of the Samnite wars, who avenged the Caudine Forks.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dictator"
+     },
+     "time": "-324..-308"
+    }
+   ]
+  }
+ },
+ {
+  "key": "valerius-corvus",
+  "type": "person",
+  "title": "Marcus Valerius Corvus",
+  "time": "c.-369..c.-269",
+  "summary": "Roman general who won the first battle of the Samnite wars and lived to be a hundred.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "consul"
+     },
+     "time": "-347..-298"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gaius-pontius",
+  "type": "person",
+  "title": "Gaius Pontius",
+  "time": "c.-359..c.-299",
+  "summary": "Samnite commander who trapped the Roman army at the Caudine Forks in 321 BC.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "status": "canon",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cotys-i",
+  "type": "person",
+  "title": "Cotys I",
+  "time": "c.-409..-359",
+  "summary": "King of the Odrysians 384–360 BC, who fought Athens for the Chersonese and was murdered.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "odrysian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-the-odrysians"
+     },
+     "time": "-383..-359"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bardylis",
+  "type": "person",
+  "title": "Bardylis",
+  "time": "c.-447..-357",
+  "summary": "Illyrian king of the Dardanians who killed Perdiccas III and was defeated by Philip II aged ninety.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "illyria"
+   }
+  }
+ },
+ {
+  "key": "ateas",
+  "type": "person",
+  "title": "Ateas",
+  "time": "c.-428..-338",
+  "summary": "King of the Scythians who extended his rule to the Danube and died fighting Philip II aged ninety.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-the-scythians"
+     },
+     "time": "c.-359..-338"
+    }
+   ],
+   "death_place": {
+    "entry": "scythia"
+   }
+  }
+ },
+ {
+  "key": "alexander-i-of-epirus",
+  "type": "person",
+  "title": "Alexander I of Epirus",
+  "time": "c.-369..-330",
+  "summary": "Brother of Olympias, king of the Molossians, killed fighting in Italy.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "aeacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-epirus"
+     },
+     "time": "-349..-330"
+    }
+   ],
+   "death_place": {
+    "entry": "magna-graecia"
+   }
+  }
+ },
+ {
+  "key": "evagoras-i",
+  "type": "person",
+  "title": "Evagoras I",
+  "time": "c.-434..-373",
+  "summary": "King of Salamis in Cyprus who fought Persia for ten years.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tissaphernes",
+  "type": "person",
+  "title": "Tissaphernes",
+  "time": "c.-444..-394",
+  "summary": "Satrap of Lydia who fought Cyrus and the Ten Thousand and was executed after defeat by Agesilaus.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-412..-394"
+    }
+   ],
+   "death_place": {
+    "entry": "colossae"
+   }
+  }
+ },
+ {
+  "key": "pharnabazus",
+  "type": "person",
+  "title": "Pharnabazus II",
+  "time": "c.-449..c.-369",
+  "summary": "Satrap of Hellespontine Phrygia who financed Conon's fleet and led invasions of Egypt.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "-412..-386"
+    }
+   ]
+  }
+ },
+ {
+  "key": "datames",
+  "type": "person",
+  "title": "Datames",
+  "time": "c.-404..-361",
+  "summary": "Carian-born satrap of Cappadocia, a leader of the Revolt of the Satraps, murdered in 362 BC.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "satrap"
+     },
+     "time": "c.-379..-361"
+    }
+   ]
+  }
+ },
+ {
+  "key": "amyrtaeus",
+  "type": "person",
+  "title": "Amyrtaeus",
+  "time": "c.-439..-398",
+  "summary": "Prince of Sais, sole pharaoh of the 28th dynasty, who freed Egypt from Persia in 404 BC.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "twenty-eighth-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-403..-398"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nepherites-i",
+  "type": "person",
+  "title": "Nepherites I",
+  "time": "c.-439..-392",
+  "summary": "Founder of the 29th dynasty, from Mendes, who overthrew Amyrtaeus and sent grain and ships to Sparta.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "twenty-ninth-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-398..-392"
+    }
+   ]
+  }
+ },
+ {
+  "key": "psammuthes",
+  "type": "person",
+  "title": "Psammuthes",
+  "time": "c.-429..-391",
+  "summary": "Short-reigned rival pharaoh of the 29th dynasty.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "twenty-ninth-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-392..-391"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hakor",
+  "type": "person",
+  "title": "Hakor",
+  "time": "c.-429..-379",
+  "summary": "Pharaoh of the 29th dynasty who allied with Evagoras of Salamis and beat back a Persian invasion.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "twenty-ninth-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-391..-379"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nepherites-ii",
+  "type": "person",
+  "title": "Nepherites II",
+  "time": "c.-409..-379",
+  "summary": "Last king of the 29th dynasty, deposed after four months.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "twenty-ninth-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-379..-379"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nectanebo-i",
+  "type": "person",
+  "title": "Nectanebo I",
+  "time": "c.-419..-361",
+  "summary": "General of Sebennytos who founded the 30th dynasty and repelled the Persian invasion of 373 BC.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "thirtieth-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-379..-361"
+    }
+   ]
+  }
+ },
+ {
+  "key": "teos",
+  "type": "person",
+  "title": "Teos",
+  "time": "c.-399..c.-357",
+  "summary": "Pharaoh who invaded Persian Syria with Greek mercenaries and was overthrown while abroad.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "thirtieth-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-361..-359"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nectanebo-ii",
+  "type": "person",
+  "title": "Nectanebo II",
+  "time": "c.-399..c.-339",
+  "summary": "Last native pharaoh of Egypt, defeated by Artaxerxes III in 343 BC.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "thirtieth-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-359..-342"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shishunaga",
+  "type": "person",
+  "title": "Shishunaga",
+  "time": "c.-449..c.-394",
+  "summary": "Founder of the Shaishunaga dynasty of Magadha, who conquered Avanti.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "shaishunaga-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-412..c.-394"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kalashoka",
+  "type": "person",
+  "title": "Kalashoka",
+  "time": "c.-429..c.-366",
+  "summary": "Shaishunaga king of Magadha under whom, by Buddhist tradition, the Second Council met at Vaishali.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "shaishunaga-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-394..c.-366"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mahanandin",
+  "type": "person",
+  "title": "Mahanandin",
+  "time": "c.-409..c.-344",
+  "summary": "Last Shaishunaga king named by the Puranas, father of Mahapadma Nanda.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "shaishunaga-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-366..c.-344"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mahapadma-nanda",
+  "type": "person",
+  "title": "Mahapadma Nanda",
+  "time": "c.-399..c.-328",
+  "summary": "Founder of the Nanda dynasty, called the destroyer of all kshatriyas, who built the first great empire of India.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nanda-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-344..c.-328"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dhana-nanda",
+  "type": "person",
+  "title": "Dhana Nanda",
+  "time": "c.-369..c.-321",
+  "summary": "Last Nanda king, famed for his wealth and hated for his taxes, overthrown by Chandragupta.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nanda-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-328..c.-321"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chandragupta-maurya",
+  "type": "person",
+  "title": "Chandragupta Maurya",
+  "time": "c.-349..c.-294",
+  "summary": "Founder of the Maurya Empire, who overthrew the Nandas, took the Indus lands from the Macedonians and made peace with Seleucus.",
+  "importance": 9,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "maurya-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-321..c.-296"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bindusara",
+  "type": "person",
+  "title": "Bindusara",
+  "time": "c.-319..c.-272",
+  "summary": "Son of Chandragupta, second Maurya emperor, called Amitraghata ('slayer of foes') by the Greeks.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "maurya-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-296..c.-272"
+    }
+   ]
+  }
+ },
+ {
+  "key": "porus",
+  "type": "person",
+  "title": "Porus",
+  "time": "c.-359..-316",
+  "summary": "King of the Pauravas between the Hydaspes and the Acesines, defeated by Alexander and kept as his vassal.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-339..-316"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ambhi",
+  "type": "person",
+  "title": "Ambhi",
+  "time": "c.-359..c.-315",
+  "summary": "King of Taxila who welcomed Alexander as an ally against Porus.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "-326..c.-315"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chanakya",
+  "type": "person",
+  "title": "Chanakya",
+  "time": "c.-374..c.-282",
+  "summary": "Brahmin of Taxila who, by tradition, guided Chandragupta to the throne and wrote the Arthashastra.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Kautilya"
+   },
+   {
+    "name": "Vishnugupta"
+   }
+  ],
+  "tags": [
+   "traditional-account"
+  ],
+  "status": "canon",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Chanakya, also called Kautilya, appears in Buddhist, Jain and Brahmanical traditions as the brahmin teacher who, insulted by [[dhana-nanda]], swore to destroy the Nandas, trained [[chandragupta-maurya]] and became his chief minister. All these accounts are much later than the events. The [[arthashastra]], a treatise on statecraft attributed to him, was compiled in its present form between the second century BC and the third century AD, though parts may go back to the Maurya period."
+ },
+ {
+  "key": "megasthenes",
+  "type": "person",
+  "title": "Megasthenes",
+  "time": "c.-349..c.-289",
+  "summary": "Greek envoy of Seleucus to Chandragupta's court, whose Indica described India to the Greeks.",
+  "importance": 6,
+  "fields": {
+   "works": "Indica (written after 300 BC, lost)",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bhadrabahu",
+  "type": "person",
+  "title": "Bhadrabahu",
+  "time": "c.-366..c.-296",
+  "summary": "Jain teacher who, by Digambara tradition, led the monks south during a famine with Chandragupta as his disciple.",
+  "importance": 5,
+  "tags": [
+   "traditional-account"
+  ],
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "king-weilie-of-zhou",
+  "type": "person",
+  "title": "King Weilie of Zhou",
+  "time": "c.-459..-401",
+  "summary": "King of Zhou who in 403 BC recognised the lords of Wei, Zhao and Han as feudal lords.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-zhou"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "son-of-heaven"
+     },
+     "time": "-424..-401"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-an-of-zhou",
+  "type": "person",
+  "title": "King An of Zhou",
+  "time": "c.-429..-375",
+  "summary": "King of Zhou who reigned over a shrinking royal domain.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-zhou"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "son-of-heaven"
+     },
+     "time": "-400..-375"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-lie-of-zhou",
+  "type": "person",
+  "title": "King Lie of Zhou",
+  "time": "c.-399..-368",
+  "summary": "King of Zhou to whom Qi paid a last show of respect.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-zhou"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "son-of-heaven"
+     },
+     "time": "-374..-368"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xian-of-zhou",
+  "type": "person",
+  "title": "King Xian of Zhou",
+  "time": "c.-389..-320",
+  "summary": "King of Zhou during whose long reign the great lords began to call themselves kings.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-zhou"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "son-of-heaven"
+     },
+     "time": "-367..-320"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-shenjing-of-zhou",
+  "type": "person",
+  "title": "King Shenjing of Zhou",
+  "time": "c.-349..-314",
+  "summary": "King of Zhou.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-zhou"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "son-of-heaven"
+     },
+     "time": "-319..-314"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-nan-of-zhou",
+  "type": "person",
+  "title": "King Nan of Zhou",
+  "time": "c.-339..-255",
+  "summary": "Last king of Zhou, deposed by Qin in 256 BC.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-zhou"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "son-of-heaven"
+     },
+     "time": "-313..-255"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duke-jian-of-qin",
+  "type": "person",
+  "title": "Duke Jian of Qin",
+  "time": "c.-449..-399",
+  "summary": "Duke of Qin.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-413..-399"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duke-hui-ii-of-qin",
+  "type": "person",
+  "title": "Duke Hui II of Qin",
+  "time": "c.-429..-386",
+  "summary": "Duke of Qin.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-398..-386"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chuzi-ii",
+  "type": "person",
+  "title": "Chuzi II of Qin",
+  "time": "c.-387..-384",
+  "summary": "Infant duke of Qin drowned with his mother when Duke Xian took power.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-385..-384"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duke-xian-of-qin",
+  "type": "person",
+  "title": "Duke Xian of Qin",
+  "time": "-423..-361",
+  "summary": "Duke of Qin who returned from exile, abolished human sacrifice at burials and began Qin's reforms.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-383..-361"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duke-xiao-of-qin",
+  "type": "person",
+  "title": "Duke Xiao of Qin",
+  "time": "-380..-337",
+  "summary": "Duke of Qin who hired Shang Yang and transformed Qin into the strongest state.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-360..-337"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-huiwen-of-qin",
+  "type": "person",
+  "title": "King Huiwen of Qin",
+  "time": "-355..-310",
+  "summary": "Ruler of Qin who executed Shang Yang but kept his laws, took the title of king in 325 BC and conquered Ba and Shu.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-336..-310"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-wu-of-qin",
+  "type": "person",
+  "title": "King Wu of Qin",
+  "time": "-328..-306",
+  "summary": "Strongman king of Qin who died lifting a bronze cauldron at Luoyang.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-309..-306"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-zhaoxiang-of-qin",
+  "type": "person",
+  "title": "King Zhaoxiang of Qin",
+  "time": "-324..-250",
+  "summary": "Long-reigning king of Qin under whom Qin crushed its rivals.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-305..-250"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duke-kang-of-qi",
+  "type": "person",
+  "title": "Duke Kang of Qi",
+  "time": "c.-429..-378",
+  "summary": "Last Jiang duke of Qi, exiled to the coast by the Tian clan.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "jiang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-403..-385"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tian-he",
+  "type": "person",
+  "title": "Tian He (Duke Tai of Qi)",
+  "time": "c.-439..-383",
+  "summary": "Head of the Tian clan, recognised as duke of Qi in 386 BC.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tian-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-385..-383"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tian-yan",
+  "type": "person",
+  "title": "Tian Yan",
+  "time": "c.-409..-374",
+  "summary": "Tian duke of Qi known from the Bamboo Annals, omitted by the Shiji.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tian-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-383..-374"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duke-huan-of-tian-qi",
+  "type": "person",
+  "title": "Duke Huan of Qi (Tian Wu)",
+  "time": "c.-399..-356",
+  "summary": "Tian duke of Qi credited with founding the Jixia Academy.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tian-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-373..-356"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-wei-of-qi",
+  "type": "person",
+  "title": "King Wei of Qi",
+  "time": "c.-377..-319",
+  "summary": "King of Qi who reformed its government, won at Guiling and Maling and took the royal title.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tian-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-355..-319"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xuan-of-qi",
+  "type": "person",
+  "title": "King Xuan of Qi",
+  "time": "c.-349..-300",
+  "summary": "King of Qi, patron of the Jixia scholars and of Mencius, who occupied Yan in 314 BC.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tian-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-318..-300"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-min-of-qi",
+  "type": "person",
+  "title": "King Min of Qi",
+  "time": "c.-322..-283",
+  "summary": "King of Qi whose aggression united his neighbours against him.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tian-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-299..-283"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-wen-of-wei",
+  "type": "person",
+  "title": "Marquess Wen of Wei",
+  "time": "c.-471..-395",
+  "summary": "Founder of Wei's power, who employed Li Kui, Wu Qi and Ximen Bao.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wei-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-444..-395"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-wu-of-wei",
+  "type": "person",
+  "title": "Marquess Wu of Wei",
+  "time": "c.-423..-369",
+  "summary": "Marquess of Wei who lost Wu Qi to Chu.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wei-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-394..-369"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-hui-of-wei",
+  "type": "person",
+  "title": "King Hui of Wei",
+  "time": "-399..-318",
+  "summary": "King of Wei (Liang) who moved the capital to Daliang, was beaten at Guiling and Maling, and met Mencius.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wei-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-368..-318"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xiang-of-wei",
+  "type": "person",
+  "title": "King Xiang of Wei",
+  "time": "c.-349..-295",
+  "summary": "King of Wei, whom Mencius thought 'did not look like a ruler'.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wei-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-317..-295"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-lie-of-zhao",
+  "type": "person",
+  "title": "Marquess Lie of Zhao",
+  "time": "c.-439..-399",
+  "summary": "Lord of Zhao recognised as marquess in 403 BC.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-407..-399"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-wu-of-zhao",
+  "type": "person",
+  "title": "Marquess Wu of Zhao",
+  "time": "c.-429..-386",
+  "summary": "Marquess of Zhao.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-398..-386"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-jing-of-zhao",
+  "type": "person",
+  "title": "Marquess Jing of Zhao",
+  "time": "c.-414..-374",
+  "summary": "Marquess of Zhao who moved the capital to Handan.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-385..-374"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-cheng-of-zhao",
+  "type": "person",
+  "title": "Marquess Cheng of Zhao",
+  "time": "c.-399..-349",
+  "summary": "Marquess of Zhao whose Handan was taken by Wei in 353 BC.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-373..-349"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-su-of-zhao",
+  "type": "person",
+  "title": "Marquess Su of Zhao",
+  "time": "c.-374..-325",
+  "summary": "Marquess of Zhao.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-348..-325"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-wuling-of-zhao",
+  "type": "person",
+  "title": "King Wuling of Zhao",
+  "time": "c.-339..-294",
+  "summary": "Ruler of Zhao who adopted the dress and mounted archery of the steppe nomads in 307 BC.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-324..-298"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-huiwen-of-zhao",
+  "type": "person",
+  "title": "King Huiwen of Zhao",
+  "time": "-309..-265",
+  "summary": "King of Zhao, enthroned during his father's life.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-297..-265"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-jing-of-han",
+  "type": "person",
+  "title": "Marquess Jing of Han",
+  "time": "c.-439..-399",
+  "summary": "Lord of Han recognised as marquess in 403 BC.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-407..-399"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-lie-of-han",
+  "type": "person",
+  "title": "Marquess Lie of Han",
+  "time": "c.-419..-386",
+  "summary": "Marquess of Han.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-398..-386"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-wen-of-han",
+  "type": "person",
+  "title": "Marquess Wen of Han",
+  "time": "c.-409..-376",
+  "summary": "Marquess of Han.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-385..-376"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-ai-of-han",
+  "type": "person",
+  "title": "Marquess Ai of Han",
+  "time": "c.-399..-373",
+  "summary": "Marquess of Han who conquered Zheng in 375 BC and was assassinated.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-375..-373"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-gong-of-han",
+  "type": "person",
+  "title": "Marquess Gong of Han",
+  "time": "c.-394..-362",
+  "summary": "Marquess of Han (also called Marquess Zhuang).",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-373..-362"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marquess-zhao-of-han",
+  "type": "person",
+  "title": "Marquess Zhao of Han",
+  "time": "c.-384..-332",
+  "summary": "Marquess of Han who made Shen Buhai his chancellor.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hou"
+     },
+     "time": "-361..-332"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xuanhui-of-han",
+  "type": "person",
+  "title": "King Xuanhui of Han",
+  "time": "c.-359..-311",
+  "summary": "First ruler of Han to call himself king.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-331..-311"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xiang-of-han",
+  "type": "person",
+  "title": "King Xiang of Han",
+  "time": "c.-334..-295",
+  "summary": "King of Han.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-310..-295"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-dao-of-chu",
+  "type": "person",
+  "title": "King Dao of Chu",
+  "time": "c.-429..-380",
+  "summary": "King of Chu who made Wu Qi his minister.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-400..-380"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-su-of-chu",
+  "type": "person",
+  "title": "King Su of Chu",
+  "time": "c.-409..-369",
+  "summary": "King of Chu who punished the nobles who had killed Wu Qi.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-379..-369"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xuan-of-chu",
+  "type": "person",
+  "title": "King Xuan of Chu",
+  "time": "c.-399..-339",
+  "summary": "King of Chu.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-368..-339"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-wei-of-chu",
+  "type": "person",
+  "title": "King Wei of Chu",
+  "time": "c.-369..-328",
+  "summary": "King of Chu who destroyed the state of Yue about 334 BC.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-338..-328"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-huai-of-chu",
+  "type": "person",
+  "title": "King Huai of Chu",
+  "time": "c.-354..-295",
+  "summary": "King of Chu tricked by Zhang Yi, lured to Qin and held there until his death.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-327..-298"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-qingxiang-of-chu",
+  "type": "person",
+  "title": "King Qingxiang of Chu",
+  "time": "c.-329..-262",
+  "summary": "King of Chu who exiled Qu Yuan.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-297..-262"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duke-jian-of-yan",
+  "type": "person",
+  "title": "Duke Jian of Yan",
+  "time": "c.-439..-369",
+  "summary": "Duke of Yan.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-413..-369"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duke-huan-of-yan",
+  "type": "person",
+  "title": "Duke Huan of Yan",
+  "time": "c.-399..-361",
+  "summary": "Duke of Yan.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-368..-361"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duke-wen-of-yan",
+  "type": "person",
+  "title": "Duke Wen of Yan",
+  "time": "c.-389..-332",
+  "summary": "Duke of Yan who received Su Qin.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "gong"
+     },
+     "time": "-360..-332"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-yi-of-yan",
+  "type": "person",
+  "title": "King Yi of Yan",
+  "time": "c.-359..-320",
+  "summary": "First ruler of Yan to take the title of king.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-331..-320"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-kuai-of-yan",
+  "type": "person",
+  "title": "King Kuai of Yan",
+  "time": "c.-349..-313",
+  "summary": "King of Yan who abdicated in favour of his minister Zizhi, causing civil war.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-319..-315"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zizhi",
+  "type": "person",
+  "title": "Zizhi",
+  "time": "c.-359..-313",
+  "summary": "Chancellor of Yan who received the throne from King Kuai and was killed when Qi invaded.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-315..-313"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-zhao-of-yan",
+  "type": "person",
+  "title": "King Zhao of Yan",
+  "time": "c.-334..-278",
+  "summary": "King of Yan who rebuilt the state after the Qi occupation and attracted talent with the 'golden terrace'.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-310..-278"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shang-yang",
+  "type": "person",
+  "title": "Shang Yang",
+  "time": "c.-389..-337",
+  "summary": "Legalist chancellor of Qin whose laws made it the strongest of the Warring States; executed by chariot-dismemberment.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Wei Yang"
+   },
+   {
+    "name": "Gongsun Yang"
+   },
+   {
+    "name": "Lord Shang"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "xiang"
+     },
+     "time": "-351..-337"
+    }
+   ],
+   "death_place": {
+    "entry": "xianyang"
+   }
+  },
+  "body": "Wei Yang, a minor noble of the state of Wey, came to [[qin]] in 361 BC answering [[duke-xiao-of-qin]]'s call for able men. His reforms of 356 and 350 BC ([[shang-yang-reforms]]) organised the people into groups of five and ten households responsible for each other's crimes, rewarded farming and weaving, ranked men by military merit in twenty grades instead of birth, split large families to raise taxes, standardised weights and measures, and replaced hereditary fiefs with 31 counties run by appointed officials. The capital was moved to [[xianyang]].\n\nThe laws were harsh and applied even to the crown prince's tutors. Shang Yang won land from [[wei-state|Wei]] in war and was enfeoffed with fifteen towns at Shang. When his patron died in 338 BC, the new ruler [[king-huiwen-of-qin|Huiwen]] had him torn apart by chariots, but kept his laws. The [[book-of-lord-shang]] collects the teachings of his school."
+ },
+ {
+  "key": "shen-buhai",
+  "type": "person",
+  "title": "Shen Buhai",
+  "time": "c.-399..-336",
+  "summary": "Chancellor of Han for fifteen years, Legalist theorist of administrative technique (shu).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "xiang"
+     },
+     "time": "-350..-336"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mencius",
+  "type": "person",
+  "title": "Mencius",
+  "time": "-371..-288",
+  "summary": "Confucian philosopher who taught that human nature is good and that tyrants may be overthrown.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Mengzi"
+   },
+   {
+    "name": "Meng Ke"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Meng Ke, born in the small state of Zou near Lu, studied under disciples of Confucius' grandson and became the second great teacher of the [[confucianism|Ru school]]. He travelled from court to court with his disciples: to [[king-hui-of-wei|King Hui of Liang]], whom he told that a ruler should speak of humaneness, not profit, and to [[king-xuan-of-qi|King Xuan of Qi]], where he served at the [[jixia-academy]] until he left in disgust after Qi's occupation of [[yan]].\n\nHe argued that human nature is good, as shown by the spontaneous pity anyone feels at a child about to fall into a well, that rulers must govern for the people, and that a ruler who loses the people's support loses the Mandate of Heaven and may rightly be removed. His conversations were collected in the book [[mencius-book|Mencius]]."
+ },
+ {
+  "key": "zhuangzi",
+  "type": "person",
+  "title": "Zhuangzi",
+  "time": "c.-368..c.-285",
+  "summary": "Daoist philosopher of Song who taught through stories and paradoxes and refused high office.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Zhuang Zhou"
+   },
+   {
+    "name": "Master Zhuang"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Zhuang Zhou was a minor official of the lacquer garden at Meng in the state of Song. Offered the post of chancellor by [[chu]], he answered that he would rather drag his tail in the mud like a live turtle than be a dead one honoured in a temple. His book, the [[zhuangzi-book|Zhuangzi]], with its butterfly dream and its debates with his friend [[hui-shi]], is the second classic of [[taoism|Daoism]]."
+ },
+ {
+  "key": "hui-shi",
+  "type": "person",
+  "title": "Hui Shi",
+  "time": "c.-369..c.-309",
+  "summary": "Logician of the School of Names, chancellor of Wei and friend and rival of Zhuangzi.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wu-qi",
+  "type": "person",
+  "title": "Wu Qi",
+  "time": "-439..-380",
+  "summary": "General and reformer who served Lu, Wei and Chu and was killed by the Chu nobles he had stripped of privileges.",
+  "importance": 6,
+  "fields": {
+   "works": "Wuzi (military treatise attributed to him)",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "ying"
+   }
+  }
+ },
+ {
+  "key": "sun-bin",
+  "type": "person",
+  "title": "Sun Bin",
+  "time": "c.-379..c.-315",
+  "summary": "Strategist of Qi, crippled by his rival Pang Juan, who defeated Wei at Guiling and Maling.",
+  "importance": 6,
+  "fields": {
+   "works": "Sun Bin's Art of War (rediscovered in 1972)",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pang-juan",
+  "type": "person",
+  "title": "Pang Juan",
+  "time": "c.-379..-341",
+  "summary": "General of Wei who had Sun Bin mutilated and died trapped at Maling.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "central-plain"
+   }
+  }
+ },
+ {
+  "key": "su-qin",
+  "type": "person",
+  "title": "Su Qin",
+  "time": "c.-379..c.-283",
+  "summary": "Diplomat of the Vertical Alliance against Qin; his dates and deeds are confused in the sources.",
+  "importance": 5,
+  "tags": [
+   "dates-disputed"
+  ],
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-yi",
+  "type": "person",
+  "title": "Zhang Yi",
+  "time": "c.-369..-308",
+  "summary": "Chancellor of Qin and master of the Horizontal Alliance, who broke Chu's alliance with Qi by deceit.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "xiang"
+     },
+     "time": "-327..-309"
+    }
+   ],
+   "death_place": {
+    "entry": "daliang"
+   }
+  }
+ },
+ {
+  "key": "mozi",
+  "type": "person",
+  "title": "Mozi",
+  "time": "c.-469..c.-390",
+  "summary": "Founder of Mohism, preacher of impartial care and expert in the defence of cities.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Mo Di"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "qu-yuan",
+  "type": "person",
+  "title": "Qu Yuan",
+  "time": "c.-339..-277",
+  "summary": "Poet and minister of Chu, author of the Li Sao, exiled for warning against Qin.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ }
+]

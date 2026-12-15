@@ -1,0 +1,622 @@
+[
+ {
+  "entry": "achaemenid-empire",
+  "block": "succ-appointment"
+ },
+ {
+  "entry": "achaemenid-empire",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "achaemenid-empire",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "achaemenid-empire",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "achaemenid-empire",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "achaemenid-empire",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "macedon",
+  "block": "succ-elective"
+ },
+ {
+  "entry": "macedon",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "macedon",
+  "block": "auth-limited"
+ },
+ {
+  "entry": "macedon",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "macedon",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "macedon",
+  "block": "rl-freedom"
+ },
+ {
+  "entry": "alexander-empire",
+  "block": "succ-elective"
+ },
+ {
+  "entry": "alexander-empire",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "alexander-empire",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "alexander-empire",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "alexander-empire",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "alexander-empire",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "ptolemaic-kingdom",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "ptolemaic-kingdom",
+  "block": "sg-male-preference"
+ },
+ {
+  "entry": "ptolemaic-kingdom",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "ptolemaic-kingdom",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "ptolemaic-kingdom",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "ptolemaic-kingdom",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "seleucid-empire",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "seleucid-empire",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "seleucid-empire",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "seleucid-empire",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "seleucid-empire",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "seleucid-empire",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "antigonid-realm",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "antigonid-realm",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "antigonid-realm",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "antigonid-realm",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "antigonid-realm",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "kingdom-of-lysimachus",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "kingdom-of-lysimachus",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "kingdom-of-lysimachus",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "kingdom-of-lysimachus",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "athens-state",
+  "block": "auth-low"
+ },
+ {
+  "entry": "athens-state",
+  "block": "ml-monogamy"
+ },
+ {
+  "entry": "athens-state",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "athens-state",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "sparta-state",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "sparta-state",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "sparta-state",
+  "block": "auth-limited"
+ },
+ {
+  "entry": "sparta-state",
+  "block": "ml-monogamy"
+ },
+ {
+  "entry": "sparta-state",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "sparta-state",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "thebes-state",
+  "block": "auth-low"
+ },
+ {
+  "entry": "thebes-state",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "thebes-state",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "boeotian-league",
+  "block": "auth-low"
+ },
+ {
+  "entry": "boeotian-league",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "second-athenian-league",
+  "block": "auth-low"
+ },
+ {
+  "entry": "peloponnesian-league",
+  "block": "auth-low"
+ },
+ {
+  "entry": "league-of-corinth",
+  "block": "auth-limited"
+ },
+ {
+  "entry": "syracuse-state",
+  "block": "succ-appointment"
+ },
+ {
+  "entry": "syracuse-state",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "syracuse-state",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "syracuse-state",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "syracuse-state",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "carthage-state",
+  "block": "auth-low"
+ },
+ {
+  "entry": "carthage-state",
+  "block": "ml-monogamy"
+ },
+ {
+  "entry": "carthage-state",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "carthage-state",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "roman-republic",
+  "block": "auth-low"
+ },
+ {
+  "entry": "roman-republic",
+  "block": "ml-monogamy"
+ },
+ {
+  "entry": "roman-republic",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "roman-republic",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "latin-league",
+  "block": "auth-low"
+ },
+ {
+  "entry": "samnite-league",
+  "block": "auth-low"
+ },
+ {
+  "entry": "samnite-league",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "senones",
+  "block": "auth-low"
+ },
+ {
+  "entry": "senones",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "egypt-late",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "egypt-late",
+  "block": "sg-male-preference"
+ },
+ {
+  "entry": "egypt-late",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "egypt-late",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "egypt-late",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "egypt-late",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "scythian-kingdom",
+  "block": "auth-high"
+ },
+ {
+  "entry": "scythian-kingdom",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "scythian-kingdom",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "odrysian-kingdom",
+  "block": "auth-high"
+ },
+ {
+  "entry": "odrysian-kingdom",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "odrysian-kingdom",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "epirus-kingdom",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "epirus-kingdom",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "epirus-kingdom",
+  "block": "auth-limited"
+ },
+ {
+  "entry": "magadha-kingdom",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "magadha-kingdom",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "magadha-kingdom",
+  "block": "auth-high"
+ },
+ {
+  "entry": "magadha-kingdom",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "magadha-kingdom",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "nanda-empire",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "nanda-empire",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "nanda-empire",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "nanda-empire",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "nanda-empire",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "maurya-empire",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "maurya-empire",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "maurya-empire",
+  "block": "auth-absolute"
+ },
+ {
+  "entry": "maurya-empire",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "maurya-empire",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "paurava-kingdom",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "paurava-kingdom",
+  "block": "auth-high"
+ },
+ {
+  "entry": "taxila-kingdom",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "taxila-kingdom",
+  "block": "auth-high"
+ },
+ {
+  "entry": "zhou",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "zhou",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "zhou",
+  "block": "auth-low"
+ },
+ {
+  "entry": "zhou",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "qin",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "qin",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "qin",
+  "block": "auth-high"
+ },
+ {
+  "entry": "qin",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "qin",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "qin",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "qi",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "qi",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "qi",
+  "block": "auth-high"
+ },
+ {
+  "entry": "qi",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "qi",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "qi",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "chu",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "chu",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "chu",
+  "block": "auth-high"
+ },
+ {
+  "entry": "chu",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "chu",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "chu",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "wei-state",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "wei-state",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "wei-state",
+  "block": "auth-high"
+ },
+ {
+  "entry": "wei-state",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "wei-state",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "wei-state",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "zhao",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "zhao",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "zhao",
+  "block": "auth-high"
+ },
+ {
+  "entry": "zhao",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "zhao",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "zhao",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "han-state",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "han-state",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "han-state",
+  "block": "auth-high"
+ },
+ {
+  "entry": "han-state",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "han-state",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "han-state",
+  "block": "rl-tolerance"
+ },
+ {
+  "entry": "yan",
+  "block": "succ-primogeniture"
+ },
+ {
+  "entry": "yan",
+  "block": "sg-male-only"
+ },
+ {
+  "entry": "yan",
+  "block": "auth-high"
+ },
+ {
+  "entry": "yan",
+  "block": "ml-polygamy"
+ },
+ {
+  "entry": "yan",
+  "block": "serv-allowed"
+ },
+ {
+  "entry": "yan",
+  "block": "rl-tolerance"
+ }
+]

@@ -1,0 +1,6459 @@
+[
+ {
+  "key": "fourth-century-bc",
+  "type": "era",
+  "title": "The Fourth Century BC",
+  "time": "-399..-300",
+  "summary": "The century covered by this world: from the Ten Thousand and the trial of Socrates to the battle of Ipsus.",
+  "importance": 10
+ },
+ {
+  "key": "late-classical-greece",
+  "type": "era",
+  "title": "Late Classical period",
+  "time": "-403..-322",
+  "summary": "From the end of the Peloponnesian War to the death of Alexander: Spartan, Theban and Macedonian hegemonies.",
+  "importance": 8
+ },
+ {
+  "key": "age-of-alexander",
+  "type": "era",
+  "title": "Age of Alexander",
+  "time": "-335..-322",
+  "summary": "The reign of Alexander the Great and his conquest of the Persian Empire.",
+  "importance": 9
+ },
+ {
+  "key": "early-hellenistic",
+  "type": "era",
+  "title": "Early Hellenistic period",
+  "time": "-322..-280",
+  "summary": "The age of the Diadochi, from Alexander's death to the death of the last of his companions.",
+  "importance": 8
+ },
+ {
+  "key": "achaemenid-period",
+  "type": "era",
+  "title": "Achaemenid period",
+  "time": "-549..-329",
+  "summary": "The two centuries of Persian rule over the Near East.",
+  "importance": 8
+ },
+ {
+  "key": "late-period-egypt",
+  "type": "era",
+  "title": "Late Period of Egypt",
+  "time": "-663..-331",
+  "summary": "The last centuries of native and Persian rule before Alexander.",
+  "importance": 7
+ },
+ {
+  "key": "early-roman-republic",
+  "type": "era",
+  "title": "Early Roman Republic",
+  "time": "-508..-263",
+  "summary": "From the expulsion of the kings to the First Punic War.",
+  "importance": 7
+ },
+ {
+  "key": "warring-states-period",
+  "type": "era",
+  "title": "Warring States period",
+  "time": "-474..-220",
+  "summary": "The age when seven great states fought for the rule of China.",
+  "importance": 9
+ },
+ {
+  "key": "magadhan-empires",
+  "type": "era",
+  "title": "Age of the Magadhan empires",
+  "time": "c.-412..-184",
+  "summary": "From the Shaishunagas to the fall of the Mauryas, when Magadha ruled northern India.",
+  "importance": 7
+ },
+ {
+  "key": "battle-of-cunaxa",
+  "type": "event",
+  "title": "Battle of Cunaxa",
+  "time": "-400-09",
+  "summary": "Cyrus the Younger was killed charging his brother Artaxerxes II, though his Greek mercenaries won on their wing.",
+  "importance": 7,
+  "location": "cunaxa",
+  "participants": [
+   {
+    "key": "artaxerxes-ii",
+    "role": "commander",
+    "side": "Artaxerxes",
+    "outcome": "wounded"
+   },
+   {
+    "key": "cyrus-the-younger",
+    "role": "commander",
+    "side": "Cyrus",
+    "outcome": "killed"
+   },
+   {
+    "key": "ten-thousand",
+    "role": "mercenary",
+    "side": "Cyrus"
+   },
+   {
+    "key": "tissaphernes",
+    "role": "commander",
+    "side": "Artaxerxes"
+   },
+   {
+    "key": "xenophon",
+    "role": "combatant",
+    "side": "Cyrus"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Artaxerxes",
+    "result": "won"
+   },
+   {
+    "name": "Cyrus",
+    "result": "lost",
+    "forces": 23000
+   }
+  ],
+  "ends": [
+   "cyrus-the-younger"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "artaxerxes-ii"
+   }
+  }
+ },
+ {
+  "key": "march-of-the-ten-thousand",
+  "type": "event",
+  "title": "March of the Ten Thousand",
+  "time": "-400-09..-399",
+  "summary": "The Greek mercenaries of Cyrus fought their way 2,000 km from Babylonia to the Black Sea.",
+  "importance": 7,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "ten-thousand",
+    "role": "the people"
+   },
+   {
+    "key": "xenophon",
+    "role": "leader"
+   }
+  ],
+  "places": [
+   {
+    "key": "cunaxa",
+    "role": "origin"
+   },
+   {
+    "key": "black-sea",
+    "role": "destination"
+   },
+   {
+    "key": "zagros",
+    "role": "route"
+   }
+  ],
+  "things": [
+   {
+    "key": "anabasis",
+    "role": "created"
+   }
+  ],
+  "body": "After the murder of their generals by [[tissaphernes]], the [[ten-thousand]] elected new leaders, including [[xenophon]], and retreated north through the mountains of the Carduchians and the Armenian snows to Trapezus on the [[black-sea]]. Their success showed the Greeks how weak the Persian Empire was, a lesson [[agesilaus-ii]] and [[alexander-the-great]] remembered."
+ },
+ {
+  "key": "trial-of-socrates",
+  "type": "event",
+  "title": "Trial and death of Socrates",
+  "time": "-398",
+  "summary": "Socrates was condemned to death by an Athenian jury for impiety and corrupting the young and drank hemlock.",
+  "importance": 8,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "socrates",
+    "role": "victim"
+   },
+   {
+    "key": "plato",
+    "role": "witness"
+   },
+   {
+    "key": "athens-state",
+    "role": "host"
+   }
+  ],
+  "things": [
+   {
+    "key": "apology",
+    "role": "created"
+   }
+  ],
+  "ends": [
+   "socrates"
+  ],
+  "body": "In spring 399 BC [[socrates]] was accused by Meletus, Anytus and Lycon of not recognising the city's gods, introducing new ones and corrupting the young. He was found guilty by a narrow majority and, after proposing a token fine, sentenced to death. A month later he drank hemlock among his friends, as described in [[plato]]'s Phaedo."
+ },
+ {
+  "key": "spartan-war-with-persia",
+  "type": "event",
+  "title": "Spartan war with Persia",
+  "time": "-398..-393",
+  "summary": "Sparta fought the Persian satraps in Asia Minor for the freedom of the Ionian cities.",
+  "importance": 6,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "achaemenid-empire",
+    "role": "combatant",
+    "side": "Persia"
+   },
+   {
+    "key": "agesilaus-ii",
+    "role": "commander",
+    "side": "Sparta"
+   },
+   {
+    "key": "tissaphernes",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "pharnabazus",
+    "role": "commander",
+    "side": "Persia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sparta",
+    "result": "lost"
+   },
+   {
+    "name": "Persia",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-sardis",
+  "type": "event",
+  "title": "Battle of Sardis",
+  "time": "-394",
+  "summary": "Agesilaus routed Tissaphernes' cavalry near Sardis; the satrap was executed for his failure.",
+  "importance": 5,
+  "location": "sardis-field",
+  "parent": "spartan-war-with-persia",
+  "participants": [
+   {
+    "key": "agesilaus-ii",
+    "role": "commander",
+    "side": "Sparta"
+   },
+   {
+    "key": "tissaphernes",
+    "role": "commander",
+    "side": "Persia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sparta",
+    "result": "won"
+   },
+   {
+    "name": "Persia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-tissaphernes",
+  "type": "event",
+  "title": "Execution of Tissaphernes",
+  "time": "-394",
+  "summary": "Artaxerxes II had Tissaphernes beheaded at Colossae after his defeat.",
+  "importance": 4,
+  "location": "colossae",
+  "participants": [
+   {
+    "key": "tissaphernes",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "tissaphernes"
+  ]
+ },
+ {
+  "key": "corinthian-war",
+  "type": "event",
+  "title": "Corinthian War",
+  "time": "-394..-386",
+  "summary": "Thebes, Athens, Corinth and Argos, paid by Persia, fought Sparta for eight years.",
+  "importance": 8,
+  "location": "greece",
+  "participants": [
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "athens-state",
+    "role": "combatant",
+    "side": "Allies"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Allies"
+   },
+   {
+    "key": "achaemenid-empire",
+    "role": "ally",
+    "side": "Allies"
+   },
+   {
+    "key": "agesilaus-ii",
+    "role": "commander",
+    "side": "Sparta"
+   },
+   {
+    "key": "lysander",
+    "role": "commander",
+    "side": "Sparta"
+   },
+   {
+    "key": "conon",
+    "role": "commander",
+    "side": "Allies"
+   },
+   {
+    "key": "iphicrates",
+    "role": "commander",
+    "side": "Allies"
+   },
+   {
+    "key": "thrasybulus",
+    "role": "commander",
+    "side": "Allies"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sparta",
+    "result": "won"
+   },
+   {
+    "name": "Allies",
+    "result": "lost"
+   }
+  ],
+  "body": "Angry at Spartan arrogance after the Peloponnesian War and encouraged by Persian gold, [[thebes]], [[athens]], [[corinth]] and [[argos]] went to war with [[sparta]] in 395 BC. Sparta won the land battles of Nemea and [[battle-of-coronea|Coronea]], but Conon's Persian fleet destroyed Spartan sea power at [[battle-of-cnidus|Cnidus]] and Athens rebuilt its Long Walls. The war ended when Persia switched sides and imposed the [[kings-peace]]."
+ },
+ {
+  "key": "battle-of-haliartus",
+  "type": "event",
+  "title": "Battle of Haliartus",
+  "time": "-394",
+  "summary": "Lysander was killed attacking Haliartus before King Pausanias arrived.",
+  "importance": 5,
+  "location": "boeotia",
+  "parent": "corinthian-war",
+  "participants": [
+   {
+    "key": "lysander",
+    "role": "commander",
+    "side": "Sparta",
+    "outcome": "killed"
+   },
+   {
+    "key": "pausanias-king-of-sparta",
+    "role": "commander",
+    "side": "Sparta"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Thebes"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sparta",
+    "result": "lost"
+   },
+   {
+    "name": "Thebes",
+    "result": "won"
+   }
+  ],
+  "ends": [
+   "lysander"
+  ]
+ },
+ {
+  "key": "battle-of-nemea",
+  "type": "event",
+  "title": "Battle of Nemea",
+  "time": "-393-07",
+  "summary": "The largest hoplite battle of the war, a Spartan victory.",
+  "importance": 5,
+  "location": "nemea",
+  "parent": "corinthian-war",
+  "participants": [
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "athens-state",
+    "role": "combatant",
+    "side": "Allies"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Allies"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sparta",
+    "result": "won",
+    "forces": 18000
+   },
+   {
+    "name": "Allies",
+    "result": "lost",
+    "forces": 24000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-cnidus",
+  "type": "event",
+  "title": "Battle of Cnidus",
+  "time": "-393-08",
+  "summary": "Conon's Persian fleet destroyed the Spartan navy, ending Sparta's sea power.",
+  "importance": 7,
+  "location": "cnidus-sea",
+  "parent": "corinthian-war",
+  "participants": [
+   {
+    "key": "conon",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "pharnabazus",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "achaemenid-empire",
+    "role": "combatant",
+    "side": "Persia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "won"
+   },
+   {
+    "name": "Sparta",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-coronea",
+  "type": "event",
+  "title": "Battle of Coronea",
+  "time": "-393-08",
+  "summary": "Agesilaus, recalled from Asia, beat the Thebans and allies in a savage hoplite battle and was wounded.",
+  "importance": 6,
+  "location": "coronea",
+  "parent": "corinthian-war",
+  "participants": [
+   {
+    "key": "agesilaus-ii",
+    "role": "commander",
+    "side": "Sparta",
+    "outcome": "wounded"
+   },
+   {
+    "key": "xenophon",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Allies"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sparta",
+    "result": "won"
+   },
+   {
+    "name": "Allies",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "rebuilding-of-the-long-walls",
+  "type": "event",
+  "title": "Rebuilding of the Long Walls",
+  "time": "-393..-390",
+  "summary": "Conon rebuilt the walls joining Athens to Piraeus with Persian money.",
+  "importance": 5,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "conon",
+    "role": "builder"
+   },
+   {
+    "key": "athens-state",
+    "role": "beneficiary"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lechaeum",
+  "type": "event",
+  "title": "Battle of Lechaeum",
+  "time": "-389",
+  "summary": "Iphicrates' peltasts destroyed a Spartan regiment of 600 hoplites near Corinth.",
+  "importance": 5,
+  "location": "corinthia",
+  "parent": "corinthian-war",
+  "participants": [
+   {
+    "key": "iphicrates",
+    "role": "commander",
+    "side": "Athens"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Athens",
+    "result": "won"
+   },
+   {
+    "name": "Sparta",
+    "result": "lost",
+    "forces": 600
+   }
+  ]
+ },
+ {
+  "key": "kings-peace",
+  "type": "event",
+  "title": "King's Peace",
+  "time": "-385",
+  "summary": "Artaxerxes II imposed a common peace: Asia and Cyprus to Persia, autonomy for all other Greek cities, enforced by Sparta.",
+  "importance": 8,
+  "location": "sardis",
+  "participants": [
+   {
+    "key": "artaxerxes-ii",
+    "role": "signatory",
+    "side": "Persia"
+   },
+   {
+    "key": "sparta-state",
+    "role": "signatory",
+    "side": "Sparta"
+   },
+   {
+    "key": "athens-state",
+    "role": "signatory",
+    "side": "Greeks"
+   },
+   {
+    "key": "thebes-state",
+    "role": "signatory",
+    "side": "Greeks"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "gained land"
+   },
+   {
+    "name": "Sparta",
+    "result": "won"
+   },
+   {
+    "name": "Greeks",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "kings-peace-terms",
+    "role": "enacted"
+   }
+  ],
+  "body": "Negotiated by the Spartan Antalcidas with [[artaxerxes-ii]] and proclaimed at [[sardis]] in 387/386 BC, the King's Peace (or Peace of Antalcidas) gave the Great King the Greek cities of Asia and Cyprus and declared all other Greek cities autonomous. [[sparta-state|Sparta]] used the autonomy clause to dissolve the [[boeotian-league]] and break up rival alliances. It was renewed several times and remained the framework of Greek diplomacy until [[philip-ii]]."
+ },
+ {
+  "key": "founding-of-the-academy",
+  "type": "event",
+  "title": "Founding of the Academy",
+  "time": "c.-386",
+  "summary": "Plato began teaching in the grove of Akademos, founding the first school of philosophy.",
+  "importance": 7,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "plato",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "academy"
+  ],
+  "fields": {
+   "founded": {
+    "entry": "academy"
+   }
+  }
+ },
+ {
+  "key": "seizure-of-the-cadmea",
+  "type": "event",
+  "title": "Seizure of the Cadmea",
+  "time": "-381",
+  "summary": "The Spartan Phoebidas seized the citadel of Thebes by surprise in peacetime.",
+  "importance": 6,
+  "location": "thebes",
+  "participants": [
+   {
+    "key": "sparta-state",
+    "role": "instigator"
+   },
+   {
+    "key": "thebes-state",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "liberation-of-thebes",
+  "type": "event",
+  "title": "Liberation of Thebes",
+  "time": "-378-12",
+  "summary": "Pelopidas and the exiles killed the pro-Spartan rulers of Thebes and drove out the Spartan garrison.",
+  "importance": 7,
+  "location": "thebes",
+  "participants": [
+   {
+    "key": "pelopidas",
+    "role": "leader"
+   },
+   {
+    "key": "thebes-state",
+    "role": "beneficiary"
+   },
+   {
+    "key": "sparta-state",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-second-athenian-league",
+  "type": "event",
+  "title": "Founding of the Second Athenian League",
+  "time": "-377..-376",
+  "summary": "Athens and its allies founded a naval league against Sparta on the Decree of Aristoteles.",
+  "importance": 7,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "athens-state",
+    "role": "instigator"
+   },
+   {
+    "key": "thebes-state",
+    "role": "signatory"
+   },
+   {
+    "key": "timotheus",
+    "role": "signatory"
+   }
+  ],
+  "things": [
+   {
+    "key": "decree-of-aristoteles",
+    "role": "enacted"
+   }
+  ],
+  "starts": [
+   "second-athenian-league"
+  ]
+ },
+ {
+  "key": "boeotian-war",
+  "type": "event",
+  "title": "Boeotian War",
+  "time": "-377..-370",
+  "summary": "Thebes and Athens fought Sparta after the liberation of Thebes.",
+  "importance": 6,
+  "location": "boeotia",
+  "participants": [
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Thebes"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "athens-state",
+    "role": "ally",
+    "side": "Thebes"
+   },
+   {
+    "key": "agesilaus-ii",
+    "role": "commander",
+    "side": "Sparta"
+   },
+   {
+    "key": "pelopidas",
+    "role": "commander",
+    "side": "Thebes"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Thebes",
+    "result": "won"
+   },
+   {
+    "name": "Sparta",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-naxos-376",
+  "type": "event",
+  "title": "Battle of Naxos",
+  "time": "-375-09",
+  "summary": "Chabrias' Athenian fleet beat the Spartans, Athens' first great naval victory since the Peloponnesian War.",
+  "importance": 5,
+  "location": "aegean-sea",
+  "parent": "boeotian-war",
+  "participants": [
+   {
+    "key": "chabrias",
+    "role": "commander",
+    "side": "Athens"
+   },
+   {
+    "key": "athens-state",
+    "role": "combatant",
+    "side": "Athens"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Athens",
+    "result": "won"
+   },
+   {
+    "name": "Sparta",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tegyra",
+  "type": "event",
+  "title": "Battle of Tegyra",
+  "time": "-374",
+  "summary": "Pelopidas and the Sacred Band routed a larger Spartan force, the first defeat of Spartans by fewer men in the open field.",
+  "importance": 5,
+  "location": "boeotia",
+  "parent": "boeotian-war",
+  "participants": [
+   {
+    "key": "pelopidas",
+    "role": "commander",
+    "side": "Thebes"
+   },
+   {
+    "key": "sacred-band-of-thebes",
+    "role": "combatant",
+    "side": "Thebes"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Thebes",
+    "result": "won",
+    "forces": 300
+   },
+   {
+    "name": "Sparta",
+    "result": "lost",
+    "forces": 1000
+   }
+  ]
+ },
+ {
+  "key": "earthquake-of-373",
+  "type": "event",
+  "title": "Earthquake of 373 BC",
+  "time": "-372",
+  "summary": "A night earthquake and tsunami swallowed the city of Helike in Achaea and destroyed the temple of Apollo at Delphi.",
+  "importance": 6,
+  "location": "greece",
+  "places": [
+   {
+    "key": "delphi",
+    "role": "theatre"
+   }
+  ]
+ },
+ {
+  "key": "persian-invasion-of-egypt-373",
+  "type": "event",
+  "title": "Persian invasion of Egypt",
+  "time": "-372",
+  "summary": "Pharnabazus and the Athenian Iphicrates invaded Egypt but were stopped by Nectanebo I and the Nile flood.",
+  "importance": 6,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "pharnabazus",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "iphicrates",
+    "role": "mercenary",
+    "side": "Persia"
+   },
+   {
+    "key": "nectanebo-i",
+    "role": "commander",
+    "side": "Egypt"
+   },
+   {
+    "key": "achaemenid-empire",
+    "role": "combatant",
+    "side": "Persia"
+   },
+   {
+    "key": "egypt-late",
+    "role": "combatant",
+    "side": "Egypt"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "lost"
+   },
+   {
+    "name": "Egypt",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-leuctra",
+  "type": "event",
+  "title": "Battle of Leuctra",
+  "time": "-370-07",
+  "summary": "Epaminondas' deep left wing crushed the Spartan right; King Cleombrotus and some 400 Spartiates died, ending Spartan supremacy.",
+  "importance": 9,
+  "location": "leuctra",
+  "parent": "boeotian-war",
+  "participants": [
+   {
+    "key": "epaminondas",
+    "role": "commander",
+    "side": "Thebes"
+   },
+   {
+    "key": "pelopidas",
+    "role": "commander",
+    "side": "Thebes"
+   },
+   {
+    "key": "sacred-band-of-thebes",
+    "role": "combatant",
+    "side": "Thebes"
+   },
+   {
+    "key": "cleombrotus-i",
+    "role": "commander",
+    "side": "Sparta",
+    "outcome": "killed"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Thebes"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Thebes",
+    "result": "won",
+    "forces": 7000
+   },
+   {
+    "name": "Sparta",
+    "result": "lost",
+    "forces": 11000
+   }
+  ],
+  "things": [
+   {
+    "key": "oblique-order",
+    "role": "created"
+   }
+  ],
+  "ends": [
+   "cleombrotus-i"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "thebes-state"
+   },
+   "casualties": 1300
+  },
+  "body": "At Leuctra in Boeotia, in July 371 BC, [[epaminondas]] drew up his left wing fifty ranks deep with the [[sacred-band-of-thebes]] at its head, held back his weaker centre and right, and struck the Spartan right where King [[cleombrotus-i]] stood with his guard.\n\nThe Spartan line broke; the king and about 400 of the 700 Spartiates present were killed. With so few full citizens left, [[sparta]] never recovered its power, and the myth of Spartan invincibility was gone."
+ },
+ {
+  "key": "death-of-jason-of-pherae",
+  "type": "event",
+  "title": "Assassination of Jason of Pherae",
+  "time": "-369",
+  "summary": "Jason, master of Thessaly, was murdered before he could lead Greece.",
+  "importance": 5,
+  "location": "pherae",
+  "participants": [
+   {
+    "key": "jason-of-pherae",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "jason-of-pherae"
+  ]
+ },
+ {
+  "key": "theban-invasion-of-laconia",
+  "type": "event",
+  "title": "Theban invasion of the Peloponnese",
+  "time": "-369..-368",
+  "summary": "Epaminondas invaded Laconia, the first enemy army there in centuries, and freed Messenia.",
+  "importance": 7,
+  "location": "laconia",
+  "participants": [
+   {
+    "key": "epaminondas",
+    "role": "commander",
+    "side": "Thebes"
+   },
+   {
+    "key": "pelopidas",
+    "role": "commander",
+    "side": "Thebes"
+   },
+   {
+    "key": "agesilaus-ii",
+    "role": "commander",
+    "side": "Sparta"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Thebes"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Thebes",
+    "result": "gained land"
+   },
+   {
+    "name": "Sparta",
+    "result": "lost land"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-messene",
+  "type": "event",
+  "title": "Founding of Messene",
+  "time": "-368",
+  "summary": "Epaminondas founded Messene on Mount Ithome as the capital of the freed Messenians.",
+  "importance": 6,
+  "location": "messene",
+  "participants": [
+   {
+    "key": "epaminondas",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "messene"
+  ],
+  "fields": {
+   "founded": {
+    "entry": "messene"
+   }
+  }
+ },
+ {
+  "key": "founding-of-megalopolis",
+  "type": "event",
+  "title": "Founding of Megalopolis",
+  "time": "c.-368",
+  "summary": "The Arcadians founded a 'great city' as the seat of their new league, with Theban support (dated 371–368 BC).",
+  "importance": 5,
+  "location": "megalopolis",
+  "participants": [
+   {
+    "key": "epaminondas",
+    "role": "patron"
+   }
+  ],
+  "starts": [
+   "megalopolis"
+  ],
+  "fields": {
+   "founded": {
+    "entry": "megalopolis"
+   }
+  }
+ },
+ {
+  "key": "battle-of-cynoscephalae-364",
+  "type": "event",
+  "title": "Battle of Cynoscephalae (364 BC)",
+  "time": "-363",
+  "summary": "Pelopidas beat Alexander of Pherae in Thessaly but was killed in the battle.",
+  "importance": 5,
+  "location": "thessaly",
+  "participants": [
+   {
+    "key": "pelopidas",
+    "role": "commander",
+    "side": "Thebes",
+    "outcome": "killed"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Thebes"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Thebes",
+    "result": "won"
+   },
+   {
+    "name": "Pherae",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "pelopidas"
+  ]
+ },
+ {
+  "key": "battle-of-mantinea",
+  "type": "event",
+  "title": "Battle of Mantinea",
+  "time": "-361-07",
+  "summary": "Epaminondas beat Sparta, Athens and their allies but was mortally wounded; the battle left Greece in confusion.",
+  "importance": 8,
+  "location": "mantinea",
+  "participants": [
+   {
+    "key": "epaminondas",
+    "role": "commander",
+    "side": "Thebes",
+    "outcome": "killed"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Thebes"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "athens-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "xenophon",
+    "role": "chronicler"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Thebes",
+    "result": "won",
+    "forces": 33000
+   },
+   {
+    "name": "Sparta",
+    "result": "lost",
+    "forces": 22000
+   }
+  ],
+  "ends": [
+   "epaminondas"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "thebes-state"
+   }
+  },
+  "body": "The last great battle of the Theban hegemony repeated the tactic of [[battle-of-leuctra|Leuctra]]. [[epaminondas]] broke the enemy line but was killed, and without him the Thebans did not pursue. [[xenophon]] ends his Hellenica here: 'there was even more confusion and disorder in Greece after the battle than before.'"
+ },
+ {
+  "key": "revolt-of-the-satraps",
+  "type": "event",
+  "title": "Revolt of the Satraps",
+  "time": "-371..-361",
+  "summary": "Western satraps such as Datames and Ariobarzanes rebelled against Artaxerxes II, then fell apart by betrayal.",
+  "importance": 6,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "datames",
+    "role": "leader",
+    "side": "Rebels"
+   },
+   {
+    "key": "artaxerxes-ii",
+    "role": "loyalist",
+    "side": "King"
+   },
+   {
+    "key": "achaemenid-empire",
+    "role": "loyalist",
+    "side": "King"
+   },
+   {
+    "key": "egypt-late",
+    "role": "ally",
+    "side": "Rebels"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rebels",
+    "result": "lost"
+   },
+   {
+    "name": "King",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "death-of-datames",
+  "type": "event",
+  "title": "Murder of Datames",
+  "time": "-361",
+  "summary": "Datames was murdered at a parley by an agent of the king.",
+  "importance": 4,
+  "location": "cappadocia",
+  "participants": [
+   {
+    "key": "datames",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "datames"
+  ]
+ },
+ {
+  "key": "egyptian-revolt-404",
+  "type": "event",
+  "title": "Egyptian revolt against Persia",
+  "time": "-403",
+  "summary": "Amyrtaeus of Sais drove out the Persians after the death of Darius II.",
+  "importance": 7,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "amyrtaeus",
+    "role": "leader"
+   },
+   {
+    "key": "achaemenid-empire",
+    "role": "victim"
+   }
+  ],
+  "starts": [
+   "egypt-late"
+  ]
+ },
+ {
+  "key": "teos-syrian-campaign",
+  "type": "event",
+  "title": "Teos' Syrian campaign",
+  "time": "-359",
+  "summary": "Teos invaded Phoenicia with Agesilaus and Chabrias, but was overthrown at home by his nephew Nectanebo II.",
+  "importance": 5,
+  "location": "phoenicia",
+  "participants": [
+   {
+    "key": "teos",
+    "role": "commander",
+    "side": "Egypt",
+    "outcome": "deposed"
+   },
+   {
+    "key": "agesilaus-ii",
+    "role": "mercenary",
+    "side": "Egypt"
+   },
+   {
+    "key": "chabrias",
+    "role": "mercenary",
+    "side": "Egypt"
+   },
+   {
+    "key": "nectanebo-ii",
+    "role": "instigator"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Egypt",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-artaxerxes-iii",
+  "type": "event",
+  "title": "Accession of Artaxerxes III",
+  "time": "-357",
+  "summary": "Ochus took the throne and killed dozens of royal relatives.",
+  "importance": 6,
+  "location": "susa",
+  "participants": [
+   {
+    "key": "artaxerxes-iii",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "artaxerxes-ii",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "death-of-artaxerxes-ii",
+  "type": "event",
+  "title": "Death of Artaxerxes II",
+  "time": "-357",
+  "summary": "The old king died after 45 years of rule.",
+  "importance": 6,
+  "location": "susa",
+  "participants": [
+   {
+    "key": "artaxerxes-ii",
+    "role": "the person"
+   },
+   {
+    "key": "artaxerxes-iii",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "artaxerxes-ii"
+  ]
+ },
+ {
+  "key": "sidonian-revolt",
+  "type": "event",
+  "title": "Sidonian revolt",
+  "time": "-350..-344",
+  "summary": "Sidon led Phoenicia and Cyprus in revolt; betrayed by its king Tennes, it was burned by its own people as Artaxerxes III took it.",
+  "importance": 6,
+  "location": "sidon",
+  "participants": [
+   {
+    "key": "tennes",
+    "role": "leader",
+    "side": "Rebels"
+   },
+   {
+    "key": "artaxerxes-iii",
+    "role": "loyalist",
+    "side": "King"
+   },
+   {
+    "key": "achaemenid-empire",
+    "role": "loyalist",
+    "side": "King"
+   },
+   {
+    "key": "egypt-late",
+    "role": "ally",
+    "side": "Rebels"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rebels",
+    "result": "lost"
+   },
+   {
+    "name": "King",
+    "result": "won"
+   }
+  ],
+  "ends": [
+   "tennes"
+  ]
+ },
+ {
+  "key": "persian-reconquest-of-egypt",
+  "type": "event",
+  "title": "Persian reconquest of Egypt",
+  "time": "-342..-341",
+  "summary": "Artaxerxes III invaded Egypt with Greek mercenaries and drove out Nectanebo II, ending sixty years of independence.",
+  "importance": 8,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "artaxerxes-iii",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "bagoas",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "nectanebo-ii",
+    "role": "commander",
+    "side": "Egypt"
+   },
+   {
+    "key": "achaemenid-empire",
+    "role": "combatant",
+    "side": "Persia"
+   },
+   {
+    "key": "egypt-late",
+    "role": "combatant",
+    "side": "Egypt"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "gained land"
+   },
+   {
+    "name": "Egypt",
+    "result": "lost land"
+   }
+  ],
+  "ends": [
+   "egypt-late"
+  ]
+ },
+ {
+  "key": "battle-of-pelusium",
+  "type": "event",
+  "title": "Battle of Pelusium",
+  "time": "-342",
+  "summary": "Persian forces broke through the Egyptian defences at Pelusium.",
+  "importance": 6,
+  "location": "pelusium",
+  "parent": "persian-reconquest-of-egypt",
+  "participants": [
+   {
+    "key": "artaxerxes-iii",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "nectanebo-ii",
+    "role": "commander",
+    "side": "Egypt"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "won"
+   },
+   {
+    "name": "Egypt",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-artaxerxes-iii",
+  "type": "event",
+  "title": "Poisoning of Artaxerxes III",
+  "time": "-337",
+  "summary": "The vizier Bagoas poisoned Artaxerxes III and put his youngest son Arses on the throne.",
+  "importance": 7,
+  "location": "susa",
+  "participants": [
+   {
+    "key": "bagoas",
+    "role": "plotter"
+   },
+   {
+    "key": "artaxerxes-iii",
+    "role": "victim"
+   },
+   {
+    "key": "arses",
+    "role": "beneficiary"
+   }
+  ],
+  "ends": [
+   "artaxerxes-iii"
+  ]
+ },
+ {
+  "key": "murder-of-arses",
+  "type": "event",
+  "title": "Murder of Arses",
+  "time": "-335",
+  "summary": "Bagoas poisoned Arses and his children and chose Darius III, who soon forced Bagoas to drink poison.",
+  "importance": 6,
+  "location": "susa",
+  "participants": [
+   {
+    "key": "bagoas",
+    "role": "plotter"
+   },
+   {
+    "key": "arses",
+    "role": "victim"
+   },
+   {
+    "key": "darius-iii",
+    "role": "beneficiary"
+   }
+  ],
+  "ends": [
+   "arses",
+   "bagoas"
+  ]
+ },
+ {
+  "key": "accession-of-darius-iii",
+  "type": "event",
+  "title": "Accession of Darius III",
+  "time": "-335",
+  "summary": "Artashata, a royal cousin, became Great King as Darius III.",
+  "importance": 7,
+  "location": "susa",
+  "participants": [
+   {
+    "key": "darius-iii",
+    "role": "ruler crowned"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-philip-ii",
+  "type": "event",
+  "title": "Accession of Philip II",
+  "time": "-358",
+  "summary": "After Perdiccas III fell against the Illyrians, his brother Philip took power in a kingdom on the brink of collapse.",
+  "importance": 8,
+  "location": "pella",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "perdiccas-iii",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "perdiccas-iii"
+  ]
+ },
+ {
+  "key": "philip-defeats-bardylis",
+  "type": "event",
+  "title": "Battle against Bardylis",
+  "time": "-357",
+  "summary": "Philip's new army defeated the Illyrian king Bardylis, killing 7,000 Illyrians.",
+  "importance": 6,
+  "location": "illyria",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "bardylis",
+    "role": "commander",
+    "side": "Illyrians",
+    "outcome": "killed"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 10600
+   },
+   {
+    "name": "Illyrians",
+    "result": "lost",
+    "forces": 10500
+   }
+  ],
+  "things": [
+   {
+    "key": "sarissa",
+    "role": "created"
+   }
+  ],
+  "ends": [
+   "bardylis"
+  ]
+ },
+ {
+  "key": "capture-of-amphipolis",
+  "type": "event",
+  "title": "Capture of Amphipolis",
+  "time": "-356",
+  "summary": "Philip took Amphipolis from Athens' sphere, gaining the Strymon crossing and the road to Pangaion.",
+  "importance": 6,
+  "location": "amphipolis",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "gained land"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-philippi",
+  "type": "event",
+  "title": "Founding of Philippi",
+  "time": "-355",
+  "summary": "Philip refounded Crenides as Philippi to work the gold mines of Pangaion.",
+  "importance": 5,
+  "location": "mount-pangaion",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "birth-of-alexander",
+  "type": "event",
+  "title": "Birth of Alexander",
+  "time": "-355-07",
+  "summary": "Alexander was born at Pella; tradition says the temple of Artemis at Ephesus burned the same night.",
+  "importance": 8,
+  "location": "pella",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "the person"
+   },
+   {
+    "key": "olympias",
+    "role": "witness"
+   },
+   {
+    "key": "philip-ii",
+    "role": "witness"
+   }
+  ],
+  "starts": [
+   "alexander-the-great"
+  ]
+ },
+ {
+  "key": "burning-of-the-temple-of-artemis",
+  "type": "event",
+  "title": "Burning of the temple of Artemis",
+  "time": "-355-07",
+  "summary": "Herostratus set fire to the great temple at Ephesus to win eternal fame.",
+  "importance": 6,
+  "location": "temple-of-artemis-ephesus",
+  "participants": [
+   {
+    "key": "herostratus",
+    "role": "instigator"
+   }
+  ],
+  "places": [
+   {
+    "key": "temple-of-artemis-ephesus",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-herostratus",
+  "type": "event",
+  "title": "Execution of Herostratus",
+  "time": "-355",
+  "summary": "The Ephesians executed Herostratus and forbade anyone to speak his name.",
+  "importance": 3,
+  "location": "ephesus",
+  "participants": [
+   {
+    "key": "herostratus",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "herostratus"
+  ]
+ },
+ {
+  "key": "social-war-357",
+  "type": "event",
+  "title": "Social War",
+  "time": "-356..-354",
+  "summary": "Chios, Rhodes, Cos and Byzantium, backed by Mausolus, broke away from the Second Athenian League.",
+  "importance": 6,
+  "location": "aegean-sea",
+  "participants": [
+   {
+    "key": "athens-state",
+    "role": "combatant",
+    "side": "Athens"
+   },
+   {
+    "key": "mausolus",
+    "role": "ally",
+    "side": "Rebels"
+   },
+   {
+    "key": "chabrias",
+    "role": "commander",
+    "side": "Athens",
+    "outcome": "killed"
+   },
+   {
+    "key": "timotheus",
+    "role": "commander",
+    "side": "Athens"
+   },
+   {
+    "key": "iphicrates",
+    "role": "commander",
+    "side": "Athens"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Athens",
+    "result": "lost"
+   },
+   {
+    "name": "Rebels",
+    "result": "won"
+   }
+  ],
+  "ends": [
+   "chabrias"
+  ]
+ },
+ {
+  "key": "siege-of-methone",
+  "type": "event",
+  "title": "Siege of Methone",
+  "time": "-353",
+  "summary": "Philip took the last Athenian base on the Macedonian coast and lost his right eye to an arrow.",
+  "importance": 5,
+  "location": "macedonia",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Macedon",
+    "outcome": "wounded"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "third-sacred-war",
+  "type": "event",
+  "title": "Third Sacred War",
+  "time": "-355..-345",
+  "summary": "The Phocians seized Delphi and its treasures; the war drew in all Greece and ended with Philip II as master of central Greece.",
+  "importance": 8,
+  "location": "phocis",
+  "participants": [
+   {
+    "key": "philomelus",
+    "role": "commander",
+    "side": "Phocis"
+   },
+   {
+    "key": "onomarchus",
+    "role": "commander",
+    "side": "Phocis"
+   },
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Amphictyony"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Amphictyony"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Amphictyony"
+   },
+   {
+    "key": "athens-state",
+    "role": "ally",
+    "side": "Phocis"
+   },
+   {
+    "key": "sparta-state",
+    "role": "ally",
+    "side": "Phocis"
+   },
+   {
+    "key": "delphic-amphictyony",
+    "role": "instigator",
+    "side": "Amphictyony"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Amphictyony",
+    "result": "won"
+   },
+   {
+    "name": "Phocis",
+    "result": "lost"
+   }
+  ],
+  "body": "Fined by the [[delphic-amphictyony]] at Theban instigation, the Phocians under [[philomelus]] seized [[delphi]] in 356 BC and used the temple treasures to hire mercenaries. [[onomarchus]] twice beat [[philip-ii]] in Thessaly before being killed at the [[battle-of-crocus-field|Crocus Field]]. The war ended in 346 BC when Philip occupied Phocis; Phocis lost its two votes in the Amphictyony to Macedon."
+ },
+ {
+  "key": "battle-of-crocus-field",
+  "type": "event",
+  "title": "Battle of the Crocus Field",
+  "time": "-351",
+  "summary": "Philip crushed Onomarchus' Phocians; 6,000 were killed and 3,000 drowned as sacrilegious temple robbers.",
+  "importance": 7,
+  "location": "crocus-field",
+  "parent": "third-sacred-war",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "onomarchus",
+    "role": "commander",
+    "side": "Phocis",
+    "outcome": "killed"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 23000
+   },
+   {
+    "name": "Phocis",
+    "result": "lost",
+    "forces": 20500
+   }
+  ],
+  "ends": [
+   "onomarchus"
+  ],
+  "fields": {
+   "casualties": 9000
+  }
+ },
+ {
+  "key": "death-of-philomelus",
+  "type": "event",
+  "title": "Death of Philomelus",
+  "time": "-353",
+  "summary": "Philomelus leaped from a cliff after a defeat at Neon.",
+  "importance": 4,
+  "location": "phocis",
+  "parent": "third-sacred-war",
+  "participants": [
+   {
+    "key": "philomelus",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "philomelus"
+  ]
+ },
+ {
+  "key": "olynthian-war",
+  "type": "event",
+  "title": "Olynthian War",
+  "time": "-348..-347",
+  "summary": "Philip besieged and destroyed Olynthus despite Demosthenes' Olynthiac speeches.",
+  "importance": 6,
+  "location": "chalcidice",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "demosthenes",
+    "role": "instigator",
+    "side": "Olynthus"
+   },
+   {
+    "key": "athens-state",
+    "role": "ally",
+    "side": "Olynthus"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Olynthus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "destruction-of-olynthus",
+  "type": "event",
+  "title": "Destruction of Olynthus",
+  "time": "-347",
+  "summary": "Olynthus was betrayed to Philip, razed and its people sold as slaves.",
+  "importance": 6,
+  "location": "olynthus",
+  "parent": "olynthian-war",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "destroyer"
+   }
+  ],
+  "places": [
+   {
+    "key": "olynthus",
+    "role": "destroyed"
+   }
+  ],
+  "ends": [
+   "olynthus"
+  ]
+ },
+ {
+  "key": "death-of-plato",
+  "type": "event",
+  "title": "Death of Plato",
+  "time": "-347",
+  "summary": "Plato died in Athens aged about eighty; Speusippus succeeded him at the Academy.",
+  "importance": 6,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "plato",
+    "role": "the person"
+   },
+   {
+    "key": "speusippus",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "plato"
+  ]
+ },
+ {
+  "key": "peace-of-philocrates",
+  "type": "event",
+  "title": "Peace of Philocrates",
+  "time": "-345",
+  "summary": "Athens made peace with Philip, who then ended the Sacred War.",
+  "importance": 6,
+  "location": "pella",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "signatory",
+    "side": "Macedon"
+   },
+   {
+    "key": "athens-state",
+    "role": "signatory",
+    "side": "Athens"
+   },
+   {
+    "key": "aeschines",
+    "role": "signatory",
+    "side": "Athens"
+   },
+   {
+    "key": "demosthenes",
+    "role": "witness",
+    "side": "Athens"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Athens",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "philips-thracian-campaign",
+  "type": "event",
+  "title": "Philip's conquest of Thrace",
+  "time": "-341..-339",
+  "summary": "Philip conquered the Odrysian kingdom and made Thrace a Macedonian province.",
+  "importance": 6,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "odrysian-kingdom",
+    "role": "combatant",
+    "side": "Thracians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "gained land"
+   },
+   {
+    "name": "Thracians",
+    "result": "lost land"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-perinthus-and-byzantium",
+  "type": "event",
+  "title": "Sieges of Perinthus and Byzantium",
+  "time": "-339..-338",
+  "summary": "Philip's sieges failed against cities helped by Athens and Persia; Athens declared war.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "athens-state",
+    "role": "ally",
+    "side": "Byzantium"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "lost"
+   },
+   {
+    "name": "Byzantium",
+    "result": "won"
+   }
+  ],
+  "things": [
+   {
+    "key": "catapult",
+    "role": "found"
+   }
+  ]
+ },
+ {
+  "key": "philip-against-ateas",
+  "type": "event",
+  "title": "Philip's war with the Scythians",
+  "time": "-338",
+  "summary": "Philip defeated the Scythian king Ateas, who died in battle aged about ninety.",
+  "importance": 6,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "ateas",
+    "role": "commander",
+    "side": "Scythians",
+    "outcome": "killed"
+   },
+   {
+    "key": "scythian-kingdom",
+    "role": "combatant",
+    "side": "Scythians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Scythians",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "ateas"
+  ]
+ },
+ {
+  "key": "battle-of-chaeronea",
+  "type": "event",
+  "title": "Battle of Chaeronea",
+  "time": "-337-08",
+  "summary": "Philip II and the young Alexander destroyed the army of Athens and Thebes, ending the independence of the Greek city-states.",
+  "importance": 9,
+  "location": "chaeronea",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   },
+   {
+    "key": "athens-state",
+    "role": "combatant",
+    "side": "Greeks"
+   },
+   {
+    "key": "thebes-state",
+    "role": "combatant",
+    "side": "Greeks"
+   },
+   {
+    "key": "sacred-band-of-thebes",
+    "role": "combatant",
+    "side": "Greeks",
+    "outcome": "annihilated"
+   },
+   {
+    "key": "demosthenes",
+    "role": "combatant",
+    "side": "Greeks"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 32000
+   },
+   {
+    "name": "Greeks",
+    "result": "lost",
+    "forces": 35000
+   }
+  ],
+  "ends": [
+   "sacred-band-of-thebes"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "macedon"
+   }
+  },
+  "body": "In August 338 BC the armies of [[macedon]] and of [[athens]], [[thebes]] and their allies met in the plain of [[chaeronea]] in Boeotia. [[philip-ii]] on the right drew the Athenians forward by a feigned retreat, while the eighteen-year-old [[alexander-the-great]] led the Companions on the left through a gap in the Theban line.\n\nThe [[sacred-band-of-thebes]] fought to the last man; a stone lion was later raised over their grave. Some 1,000 Athenians died and 2,000 were captured. Philip treated Athens generously but put a garrison in Thebes, and within a year organised Greece into the [[league-of-corinth]]."
+ },
+ {
+  "key": "founding-of-the-league-of-corinth",
+  "type": "event",
+  "title": "Founding of the League of Corinth",
+  "time": "-336",
+  "summary": "The Greek states swore a common peace and elected Philip leader of a war against Persia.",
+  "importance": 8,
+  "location": "corinth",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "instigator"
+   },
+   {
+    "key": "macedon",
+    "role": "signatory"
+   },
+   {
+    "key": "athens-state",
+    "role": "signatory"
+   },
+   {
+    "key": "thebes-state",
+    "role": "signatory"
+   }
+  ],
+  "starts": [
+   "league-of-corinth"
+  ]
+ },
+ {
+  "key": "assassination-of-philip-ii",
+  "type": "event",
+  "title": "Assassination of Philip II",
+  "time": "-335",
+  "summary": "Philip was stabbed by his bodyguard Pausanias in the theatre of Aegae during his daughter's wedding.",
+  "importance": 9,
+  "location": "aegae",
+  "participants": [
+   {
+    "key": "philip-ii",
+    "role": "victim"
+   },
+   {
+    "key": "pausanias-of-orestis",
+    "role": "plotter"
+   },
+   {
+    "key": "alexander-the-great",
+    "role": "beneficiary"
+   },
+   {
+    "key": "olympias",
+    "role": "witness"
+   },
+   {
+    "key": "cleopatra-of-macedon",
+    "role": "witness"
+   }
+  ],
+  "ends": [
+   "philip-ii",
+   "pausanias-of-orestis"
+  ],
+  "body": "In 336 BC, as an advance force under [[parmenion]] crossed to Asia, [[philip-ii]] celebrated the wedding of his daughter [[cleopatra-of-macedon|Cleopatra]] to [[alexander-i-of-epirus]] at [[aegae]]. Entering the theatre without his guards, he was stabbed by [[pausanias-of-orestis]], a young noble who had been outraged by [[attalus]] and denied justice by the king. Pausanias was killed while fleeing. Ancient writers suspected [[olympias]], [[alexander-the-great]] or Persian gold behind him; none of this can be proven."
+ },
+ {
+  "key": "accession-of-alexander",
+  "type": "event",
+  "title": "Accession of Alexander",
+  "time": "-335",
+  "summary": "The army acclaimed Alexander king; he had his rivals Attalus, Amyntas IV and Cleopatra Eurydice's family killed.",
+  "importance": 9,
+  "location": "aegae",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "antipater",
+    "role": "witness"
+   },
+   {
+    "key": "attalus",
+    "role": "victim"
+   },
+   {
+    "key": "cleopatra-eurydice",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "attalus",
+   "cleopatra-eurydice"
+  ]
+ },
+ {
+  "key": "destruction-of-thebes",
+  "type": "event",
+  "title": "Destruction of Thebes",
+  "time": "-334",
+  "summary": "Alexander stormed rebellious Thebes, razed it except Pindar's house and sold 30,000 Thebans into slavery.",
+  "importance": 8,
+  "location": "thebes",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "destroyer"
+   },
+   {
+    "key": "thebes-state",
+    "role": "victim"
+   }
+  ],
+  "places": [
+   {
+    "key": "thebes",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-lyceum",
+  "type": "event",
+  "title": "Founding of the Lyceum",
+  "time": "-334",
+  "summary": "Aristotle returned to Athens and opened his school in the Lyceum.",
+  "importance": 6,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "aristotle",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "lyceum"
+  ]
+ },
+ {
+  "key": "alexander-meets-diogenes",
+  "type": "event",
+  "title": "Alexander meets Diogenes",
+  "time": "-335",
+  "summary": "At Corinth Alexander offered Diogenes anything he wished; the Cynic asked him to stand out of his sunlight.",
+  "importance": 4,
+  "status": "canon",
+  "location": "corinth",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "witness"
+   },
+   {
+    "key": "diogenes",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "alexanders-balkan-campaign",
+  "type": "event",
+  "title": "Alexander's Balkan campaign",
+  "time": "-334",
+  "summary": "Alexander crushed the Triballians, crossed the Danube against the Getae and beat the Illyrians before turning on Thebes.",
+  "importance": 6,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   }
+  ],
+  "places": [
+   {
+    "key": "danube",
+    "role": "theatre"
+   },
+   {
+    "key": "illyria",
+    "role": "theatre"
+   }
+  ]
+ },
+ {
+  "key": "conquests-of-alexander",
+  "type": "event",
+  "title": "Conquests of Alexander",
+  "time": "-333..-323",
+  "summary": "In ten years Alexander conquered the Persian Empire from Anatolia to the Indus.",
+  "importance": 10,
+  "location": "asia",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   },
+   {
+    "key": "league-of-corinth",
+    "role": "ally",
+    "side": "Macedon"
+   },
+   {
+    "key": "darius-iii",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "achaemenid-empire",
+    "role": "combatant",
+    "side": "Persia"
+   },
+   {
+    "key": "parmenion",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "hephaestion",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "craterus",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "combatant",
+    "side": "Macedon"
+   },
+   {
+    "key": "callisthenes",
+    "role": "chronicler",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "gained land",
+    "forces": 47000
+   },
+   {
+    "name": "Persia",
+    "result": "lost land"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "alexander-the-great"
+   }
+  },
+  "body": "In spring 334 BC [[alexander-the-great]] crossed the [[hellespont]] with about 32,000 infantry and 5,000 cavalry, declaring a war of revenge for the Persian invasions of Greece. He beat the satraps at the [[battle-of-the-granicus|Granicus]], took the Aegean coast, and in November 333 BC routed [[darius-iii]] himself at [[battle-of-issus|Issus]].\n\nInstead of pursuing Darius, he took the Phoenician ports to break the Persian fleet, besieging [[siege-of-tyre|Tyre]] for seven months and then [[gaza]]. Egypt opened its gates; he founded [[alexandria]] and visited the oracle of Ammon at [[siwa-oracle|Siwa]]. In October 331 BC he destroyed the royal army at [[battle-of-gaugamela|Gaugamela]] and took [[babylon]], [[susa]] and [[persepolis]], with their treasuries of some 180,000 talents.\n\nAfter Darius was murdered by [[bessus]] in July 330 BC, Alexander posed as his heir and fought a hard guerrilla war in [[bactria]] and [[sogdiana]] (329–327 BC), marrying the Sogdian [[roxana]]. In 326 BC he crossed into India and beat [[porus]] on the [[battle-of-the-hydaspes|Hydaspes]], but at the [[hyphasis]] his army refused to go further. The return down the Indus and through the [[gedrosia]] desert cost many lives. Back in Babylon he planned an invasion of Arabia when he died in June 323 BC."
+ },
+ {
+  "key": "battle-of-the-granicus",
+  "type": "event",
+  "title": "Battle of the Granicus",
+  "time": "-333-05",
+  "summary": "Alexander led the Companions across the river and routed the army of the western satraps; Memnon's Greek mercenaries were massacred.",
+  "importance": 8,
+  "location": "granicus-field",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon",
+    "outcome": "wounded"
+   },
+   {
+    "key": "cleitus-the-black",
+    "role": "combatant",
+    "side": "Macedon"
+   },
+   {
+    "key": "parmenion",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "memnon-of-rhodes",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "companion-cavalry",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 37000
+   },
+   {
+    "name": "Persia",
+    "result": "lost",
+    "forces": 40000
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "alexander-the-great"
+   }
+  },
+  "body": "At the Granicus, in May 334 BC, [[alexander-the-great]] charged across the river at the head of the [[companion-cavalry]]. In the melee he was nearly killed by the Persian noble Spithridates, whose arm [[cleitus-the-black]] cut off. The Persian cavalry broke, and the Greek mercenaries who had stood apart were surrounded and cut down."
+ },
+ {
+  "key": "siege-of-miletus",
+  "type": "event",
+  "title": "Siege of Miletus",
+  "time": "-333",
+  "summary": "Alexander stormed Miletus and disbanded his fleet, choosing to defeat Persia's navy by land.",
+  "importance": 5,
+  "location": "ionia",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Persia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-halicarnassus",
+  "type": "event",
+  "title": "Siege of Halicarnassus",
+  "time": "-333",
+  "summary": "Alexander took Halicarnassus from Memnon and gave Caria to Queen Ada, who adopted him.",
+  "importance": 6,
+  "location": "halicarnassus",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "memnon-of-rhodes",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "ada-of-caria",
+    "role": "beneficiary",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Persia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-memnon",
+  "type": "event",
+  "title": "Death of Memnon",
+  "time": "-332",
+  "summary": "Memnon of Rhodes, the most dangerous Persian commander, died of illness while besieging Mytilene.",
+  "importance": 5,
+  "location": "aegean-sea",
+  "participants": [
+   {
+    "key": "memnon-of-rhodes",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "memnon-of-rhodes"
+  ]
+ },
+ {
+  "key": "gordian-knot-cut",
+  "type": "event",
+  "title": "Cutting of the Gordian knot",
+  "time": "-332",
+  "summary": "At Gordium Alexander cut (or unfastened) the knot that, it was said, only the future master of Asia could undo.",
+  "importance": 6,
+  "location": "gordium",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "witness"
+   }
+  ],
+  "things": [
+   {
+    "key": "gordian-knot",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-issus",
+  "type": "event",
+  "title": "Battle of Issus",
+  "time": "-332-11",
+  "summary": "Alexander routed Darius III on a narrow coastal plain; Darius fled, leaving his mother, wife and children as captives.",
+  "importance": 9,
+  "location": "issus",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon",
+    "outcome": "wounded"
+   },
+   {
+    "key": "darius-iii",
+    "role": "commander",
+    "side": "Persia",
+    "outcome": "fled"
+   },
+   {
+    "key": "parmenion",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "sisygambis",
+    "role": "captive",
+    "side": "Persia"
+   },
+   {
+    "key": "stateira-ii",
+    "role": "captive",
+    "side": "Persia"
+   },
+   {
+    "key": "companion-cavalry",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 40000
+   },
+   {
+    "name": "Persia",
+    "result": "lost",
+    "forces": 100000
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "alexander-the-great"
+   }
+  },
+  "body": "Darius slipped behind Alexander's army and caught it on the narrow plain between the Gulf of Issus and the Amanus mountains in November 333 BC, where his larger numbers could not be used. [[alexander-the-great]] led the Companions across the Pinarus river at Darius' left and drove towards the king. [[darius-iii]] fled in his chariot.\n\nIn the Persian camp Alexander found the king's mother [[sisygambis]], his wife [[stateira-ii|Stateira]] and his children, whom he treated with honour. The scene of the battle survives in the famous Alexander Mosaic of Pompeii, a later copy of a Greek painting."
+ },
+ {
+  "key": "siege-of-tyre",
+  "type": "event",
+  "title": "Siege of Tyre",
+  "time": "-331-01..-331-08",
+  "summary": "Alexander built a mole half a mile into the sea to take the island city of Tyre after seven months.",
+  "importance": 8,
+  "location": "tyre",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Tyre",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "catapult",
+    "role": "found"
+   }
+  ],
+  "fields": {
+   "casualties": 10000
+  },
+  "body": "Tyre refused to let [[alexander-the-great]] sacrifice to [[melqart]] in its island temple. He answered by building a mole from the mainland, rammed the walls with ship-borne engines once the Cypriot and Phoenician fleets came over to him, and stormed the city after seven months. About 8,000 Tyrians were killed, 2,000 crucified and 30,000 sold. The mole made Tyre a peninsula for ever."
+ },
+ {
+  "key": "siege-of-gaza",
+  "type": "event",
+  "title": "Siege of Gaza",
+  "time": "-331-09..-331-11",
+  "summary": "Alexander took Gaza after a two-month siege and was wounded in the shoulder.",
+  "importance": 6,
+  "location": "gaza",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon",
+    "outcome": "wounded"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Gaza",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "alexander-in-egypt",
+  "type": "event",
+  "title": "Alexander in Egypt",
+  "time": "-331-11..-330-04",
+  "summary": "Egypt received Alexander as a liberator; he was hailed as pharaoh and son of Ammon.",
+  "importance": 7,
+  "location": "egypt",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "ruler crowned"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-alexandria",
+  "type": "event",
+  "title": "Founding of Alexandria",
+  "time": "-330-04",
+  "summary": "Alexander laid out a new city between Lake Mareotis and the sea; it became the greatest city of the Hellenistic world.",
+  "importance": 9,
+  "location": "alexandria",
+  "parent": "alexander-in-egypt",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "alexandria"
+  ],
+  "fields": {
+   "founded": {
+    "entry": "alexandria"
+   }
+  },
+  "body": "The traditional date is 25 Tybi (April) 331 BC. Without chalk, the architect Deinocrates marked out the street plan with barley meal, which birds ate; the seers took it as a sign the city would feed many peoples."
+ },
+ {
+  "key": "visit-to-siwa",
+  "type": "event",
+  "title": "Visit to the oracle of Siwa",
+  "time": "-330-02",
+  "summary": "Alexander crossed the desert to the oracle of Ammon, who greeted him as son of the god.",
+  "importance": 7,
+  "location": "siwa-oracle",
+  "parent": "alexander-in-egypt",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "pilgrim"
+   }
+  ],
+  "places": [
+   {
+    "key": "libyan-desert",
+    "role": "route"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-gaugamela",
+  "type": "event",
+  "title": "Battle of Gaugamela",
+  "time": "-330-09-26",
+  "summary": "Alexander broke the great royal army of Darius III east of the Tigris; the Persian Empire fell with it.",
+  "importance": 10,
+  "location": "gaugamela",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "darius-iii",
+    "role": "commander",
+    "side": "Persia",
+    "outcome": "fled"
+   },
+   {
+    "key": "parmenion",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "mazaeus",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "bessus",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "companion-cavalry",
+    "role": "combatant",
+    "side": "Macedon"
+   },
+   {
+    "key": "immortals",
+    "role": "combatant",
+    "side": "Persia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 47000
+   },
+   {
+    "name": "Persia",
+    "result": "lost",
+    "forces": 100000
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "alexander-the-great"
+   }
+  },
+  "body": "Darius chose a wide, levelled plain near Gaugamela, east of the Tigris, where his scythed chariots, elephants and much larger cavalry could act. The date is fixed by a lunar eclipse eleven days earlier (20 September 331 BC, Julian), recorded both by Greek writers and in the Babylonian astronomical diaries; the battle was fought on 1 October (Julian).\n\n[[alexander-the-great]] advanced obliquely to the right, drawing the Persian left after him until a gap opened in the line. He then drove the [[companion-cavalry]] and part of the phalanx into the gap towards [[darius-iii]], who fled again. On the left [[parmenion]] held out with difficulty against [[mazaeus]].\n\nAfter the battle Babylon surrendered, and the treasuries of Susa and Persepolis fell to Alexander. Gaugamela marks the end of the [[achaemenid-empire]] as a great power."
+ },
+ {
+  "key": "fall-of-babylon-331",
+  "type": "event",
+  "title": "Surrender of Babylon",
+  "time": "-330-10",
+  "summary": "Mazaeus surrendered Babylon; Alexander made him satrap and sacrificed to Marduk.",
+  "importance": 7,
+  "location": "babylon",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "beneficiary"
+   },
+   {
+    "key": "mazaeus",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-persian-gates",
+  "type": "event",
+  "title": "Battle of the Persian Gates",
+  "time": "-329-01",
+  "summary": "Ariobarzanes held the pass to Persis until a local shepherd guided Alexander round him.",
+  "importance": 6,
+  "location": "persian-gates-field",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Persia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-persepolis",
+  "type": "event",
+  "title": "Burning of Persepolis",
+  "time": "-329-05",
+  "summary": "Before leaving, Alexander burned the palaces of Persepolis, as revenge for Athens or in a drunken revel.",
+  "importance": 8,
+  "location": "persepolis",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "instigator"
+   }
+  ],
+  "body": "The ancient sources differ: Arrian makes it deliberate policy, revenge for the burning of Athens in 480 BC, while Diodorus, Curtius and Plutarch tell of a drinking party where the Athenian courtesan Thais urged it. Archaeology confirms a great fire on the palace terrace."
+ },
+ {
+  "key": "death-of-darius-iii",
+  "type": "event",
+  "title": "Death of Darius III",
+  "time": "-329-07",
+  "summary": "Fleeing Alexander, Darius was stabbed by Bessus and his fellow satraps and left dying near Hecatompylos.",
+  "importance": 8,
+  "location": "parthia",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "darius-iii",
+    "role": "victim"
+   },
+   {
+    "key": "bessus",
+    "role": "plotter"
+   },
+   {
+    "key": "alexander-the-great",
+    "role": "witness"
+   }
+  ],
+  "ends": [
+   "darius-iii"
+  ]
+ },
+ {
+  "key": "philotas-affair",
+  "type": "event",
+  "title": "Philotas affair",
+  "time": "-329-10",
+  "summary": "Philotas was executed for not reporting a plot, and his father Parmenion was murdered at Ecbatana on Alexander's orders.",
+  "importance": 6,
+  "location": "aria",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "philotas",
+    "role": "victim"
+   },
+   {
+    "key": "parmenion",
+    "role": "victim"
+   },
+   {
+    "key": "alexander-the-great",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "philotas",
+   "parmenion"
+  ]
+ },
+ {
+  "key": "bactrian-and-sogdian-campaign",
+  "type": "event",
+  "title": "Campaign in Bactria and Sogdiana",
+  "time": "-328..-326",
+  "summary": "Alexander fought three years of mobile warfare against Bessus, Spitamenes and the Sogdian barons.",
+  "importance": 7,
+  "location": "sogdiana",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "bessus",
+    "role": "commander",
+    "side": "Sogdians",
+    "outcome": "executed"
+   },
+   {
+    "key": "spitamenes",
+    "role": "commander",
+    "side": "Sogdians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Sogdians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-bessus",
+  "type": "event",
+  "title": "Execution of Bessus",
+  "time": "-328",
+  "summary": "Bessus, who had made himself king as Artaxerxes V, was handed over, mutilated and executed at Ecbatana.",
+  "importance": 5,
+  "location": "ecbatana",
+  "participants": [
+   {
+    "key": "bessus",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "bessus"
+  ]
+ },
+ {
+  "key": "founding-of-alexandria-eschate",
+  "type": "event",
+  "title": "Founding of Alexandria Eschate",
+  "time": "-328",
+  "summary": "Alexander founded 'Alexandria the Furthest' on the Jaxartes.",
+  "importance": 5,
+  "location": "alexandria-eschate",
+  "parent": "bactrian-and-sogdian-campaign",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "alexandria-eschate"
+  ]
+ },
+ {
+  "key": "death-of-spitamenes",
+  "type": "event",
+  "title": "Death of Spitamenes",
+  "time": "-327",
+  "summary": "Spitamenes was killed by the Massagetae, who sent his head to Alexander.",
+  "importance": 4,
+  "location": "sogdiana",
+  "participants": [
+   {
+    "key": "spitamenes",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "spitamenes"
+  ]
+ },
+ {
+  "key": "killing-of-cleitus",
+  "type": "event",
+  "title": "Killing of Cleitus",
+  "time": "-327",
+  "summary": "In a drunken quarrel at Maracanda, Alexander killed Cleitus, who had saved his life at the Granicus.",
+  "importance": 7,
+  "location": "maracanda",
+  "parent": "bactrian-and-sogdian-campaign",
+  "participants": [
+   {
+    "key": "cleitus-the-black",
+    "role": "the person"
+   },
+   {
+    "key": "alexander-the-great",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "cleitus-the-black"
+  ]
+ },
+ {
+  "key": "siege-of-the-sogdian-rock",
+  "type": "event",
+  "title": "Siege of the Sogdian Rock",
+  "time": "-326",
+  "summary": "Alexander's 'men with wings' climbed the cliff of the Sogdian Rock; among the captives was Roxana.",
+  "importance": 5,
+  "location": "sogdian-rock",
+  "parent": "bactrian-and-sogdian-campaign",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "roxana",
+    "role": "captive",
+    "side": "Sogdians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Sogdians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-alexander-and-roxana",
+  "type": "event",
+  "title": "Marriage of Alexander and Roxana",
+  "time": "-326",
+  "summary": "Alexander married Roxana, daughter of the Sogdian baron Oxyartes.",
+  "importance": 6,
+  "location": "bactra",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "groom"
+   },
+   {
+    "key": "roxana",
+    "role": "bride"
+   }
+  ]
+ },
+ {
+  "key": "proskynesis-affair",
+  "type": "event",
+  "title": "Proskynesis affair and Pages' plot",
+  "time": "-326",
+  "summary": "Callisthenes refused to prostrate himself before Alexander and was arrested after the Pages' conspiracy; he died in captivity.",
+  "importance": 5,
+  "location": "bactra",
+  "participants": [
+   {
+    "key": "callisthenes",
+    "role": "victim"
+   },
+   {
+    "key": "alexander-the-great",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "callisthenes"
+  ]
+ },
+ {
+  "key": "indian-campaign",
+  "type": "event",
+  "title": "Alexander's Indian campaign",
+  "time": "-326..-324",
+  "summary": "Alexander crossed the Hindu Kush, won over Ambhi of Taxila and fought his way to the Hyphasis and down the Indus.",
+  "importance": 8,
+  "location": "india-north",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "ambhi",
+    "role": "ally",
+    "side": "Macedon"
+   },
+   {
+    "key": "porus",
+    "role": "commander",
+    "side": "Indians"
+   },
+   {
+    "key": "craterus",
+    "role": "commander",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "gained land"
+   },
+   {
+    "name": "Indians",
+    "result": "lost land"
+   }
+  ],
+  "places": [
+   {
+    "key": "khyber-pass",
+    "role": "route"
+   },
+   {
+    "key": "taxila",
+    "role": "theatre"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-hydaspes",
+  "type": "event",
+  "title": "Battle of the Hydaspes",
+  "time": "-325-05",
+  "summary": "Alexander crossed the flooded Hydaspes by night and defeated Porus and his war elephants, then restored him as king.",
+  "importance": 9,
+  "location": "hydaspes-field",
+  "parent": "indian-campaign",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "porus",
+    "role": "commander",
+    "side": "Paurava",
+    "outcome": "wounded"
+   },
+   {
+    "key": "craterus",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "paurava-kingdom",
+    "role": "combatant",
+    "side": "Paurava"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 40000
+   },
+   {
+    "name": "Paurava",
+    "result": "lost",
+    "forces": 34000
+   }
+  ],
+  "things": [
+   {
+    "key": "war-elephants",
+    "role": "found"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "alexander-the-great"
+   }
+  },
+  "body": "In the monsoon of May 326 BC [[porus]] held the far bank of the [[hydaspes]] with an army that included some 200 war elephants. [[alexander-the-great]] left [[craterus]] in front of him at the camp and crossed with a picked force some 27 km upstream in a night storm.\n\nIn the battle the Macedonian cavalry drove in Porus' horse, and the phalanx fought the elephants with long spears and axes until the maddened animals trampled their own lines. Porus, wounded, kept fighting from his elephant until he was persuaded to surrender. Asked how he wished to be treated, he answered 'like a king', and Alexander gave him back his kingdom with more land. Alexander founded Nicaea and Bucephala, named for his horse, which died about this time."
+ },
+ {
+  "key": "mutiny-at-the-hyphasis",
+  "type": "event",
+  "title": "Mutiny at the Hyphasis",
+  "time": "-325",
+  "summary": "Exhausted by eight years of war, the army refused to cross the Hyphasis; Alexander turned back.",
+  "importance": 8,
+  "location": "hyphasis",
+  "parent": "indian-campaign",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "victim"
+   },
+   {
+    "key": "craterus",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "malli-campaign",
+  "type": "event",
+  "title": "Campaign against the Malli",
+  "time": "-324",
+  "summary": "Storming a Malli town, Alexander leaped inside the walls almost alone and was gravely wounded by an arrow in the chest.",
+  "importance": 6,
+  "location": "punjab",
+  "parent": "indian-campaign",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "commander",
+    "side": "Macedon",
+    "outcome": "wounded"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won"
+   },
+   {
+    "name": "Malli",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "march-through-gedrosia",
+  "type": "event",
+  "title": "March through the Gedrosian desert",
+  "time": "-324-09..-324-11",
+  "summary": "Alexander led part of his army back through the Gedrosian desert; heat and thirst killed thousands.",
+  "importance": 7,
+  "location": "gedrosia",
+  "parent": "conquests-of-alexander",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "voyage-of-nearchus",
+  "type": "event",
+  "title": "Voyage of Nearchus",
+  "time": "-324..-323",
+  "summary": "Nearchus sailed the fleet from the Indus delta along the coast to the Persian Gulf.",
+  "importance": 6,
+  "location": "erythraean-sea",
+  "participants": [
+   {
+    "key": "nearchus",
+    "role": "leader"
+   }
+  ],
+  "places": [
+   {
+    "key": "patala",
+    "role": "origin"
+   },
+   {
+    "key": "persian-gulf",
+    "role": "destination"
+   }
+  ]
+ },
+ {
+  "key": "susa-weddings",
+  "type": "event",
+  "title": "Susa weddings",
+  "time": "-323-04",
+  "summary": "At Susa Alexander and ninety Companions married Persian noblewomen; 10,000 soldiers' Asian wives were recognised.",
+  "importance": 7,
+  "location": "susa",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "groom"
+   },
+   {
+    "key": "hephaestion",
+    "role": "groom"
+   },
+   {
+    "key": "craterus",
+    "role": "groom"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "groom"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "groom"
+   },
+   {
+    "key": "eumenes",
+    "role": "groom"
+   },
+   {
+    "key": "nearchus",
+    "role": "groom"
+   }
+  ],
+  "body": "In spring 324 BC [[alexander-the-great]] held a five-day Persian-style wedding feast at [[susa]]. He himself married Stateira, daughter of [[darius-iii]], and Parysatis, daughter of [[artaxerxes-iii]]; [[hephaestion]] married Stateira's sister Drypetis; [[seleucus-i]] married the Bactrian Apama, the only marriage known to have lasted. The policy of fusing Macedonian and Persian elites was not popular in the army."
+ },
+ {
+  "key": "exiles-decree-proclaimed",
+  "type": "event",
+  "title": "Proclamation of the Exiles Decree",
+  "time": "-323-08",
+  "summary": "At the Olympic games Alexander's decree ordered the Greek cities to take back their exiles.",
+  "importance": 6,
+  "location": "olympia",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "instigator"
+   }
+  ],
+  "things": [
+   {
+    "key": "exiles-decree",
+    "role": "enacted"
+   }
+  ]
+ },
+ {
+  "key": "mutiny-at-opis",
+  "type": "event",
+  "title": "Mutiny at Opis",
+  "time": "-323",
+  "summary": "The Macedonian veterans mutinied when Alexander discharged them; he shamed them into submission and sent 10,000 home under Craterus.",
+  "importance": 6,
+  "location": "opis",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "loyalist"
+   },
+   {
+    "key": "craterus",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "death-of-hephaestion",
+  "type": "event",
+  "title": "Death of Hephaestion",
+  "time": "-323-10",
+  "summary": "Alexander's closest friend died of fever at Ecbatana; Alexander mourned him wildly and asked Ammon to honour him as a hero.",
+  "importance": 7,
+  "location": "ecbatana",
+  "participants": [
+   {
+    "key": "hephaestion",
+    "role": "the person"
+   },
+   {
+    "key": "alexander-the-great",
+    "role": "mourner"
+   }
+  ],
+  "ends": [
+   "hephaestion"
+  ]
+ },
+ {
+  "key": "death-of-alexander",
+  "type": "event",
+  "title": "Death of Alexander the Great",
+  "time": "-322-06-06",
+  "summary": "Alexander died in Nebuchadnezzar's palace at Babylon after a ten-day fever, aged 32, leaving no adult heir.",
+  "importance": 10,
+  "location": "babylon",
+  "participants": [
+   {
+    "key": "alexander-the-great",
+    "role": "the person"
+   },
+   {
+    "key": "perdiccas-regent",
+    "role": "heir"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "witness"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "witness"
+   }
+  ],
+  "ends": [
+   "alexander-the-great"
+  ],
+  "body": "[[alexander-the-great]] fell ill after a banquet in [[babylon]] and died after about ten days of fever, on the evening of 10 or 11 June 323 BC (Julian). A Babylonian astronomical diary records his death on 29 Aiaru, which corresponds to 11 June. In this world the date is converted to the Gregorian calendar (6 June).\n\nThe cause is unknown: malaria or typhoid fever are the commonest modern guesses; the rumour that [[antipater]]'s sons poisoned him with water from the Styx is ancient but unproven. Asked on his deathbed to whom he left his empire, he is said to have answered 'to the strongest'."
+ },
+ {
+  "key": "death-of-diogenes",
+  "type": "event",
+  "title": "Death of Diogenes",
+  "time": "-322",
+  "summary": "Diogenes died at Corinth, by tradition on the same day as Alexander.",
+  "importance": 5,
+  "location": "corinth",
+  "participants": [
+   {
+    "key": "diogenes",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "diogenes"
+  ]
+ },
+ {
+  "key": "agis-war",
+  "type": "event",
+  "title": "War of Agis III",
+  "time": "-330",
+  "summary": "King Agis III of Sparta rose against Macedon while Alexander was in Asia and was killed by Antipater at Megalopolis.",
+  "importance": 6,
+  "location": "arcadia",
+  "participants": [
+   {
+    "key": "agis-iii",
+    "role": "commander",
+    "side": "Sparta",
+    "outcome": "killed"
+   },
+   {
+    "key": "antipater",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sparta",
+    "result": "lost"
+   },
+   {
+    "name": "Macedon",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-megalopolis",
+  "type": "event",
+  "title": "Battle of Megalopolis",
+  "time": "-330",
+  "summary": "Antipater crushed the Spartans besieging Megalopolis; Agis III died fighting.",
+  "importance": 6,
+  "location": "megalopolis",
+  "parent": "agis-war",
+  "participants": [
+   {
+    "key": "agis-iii",
+    "role": "commander",
+    "side": "Sparta",
+    "outcome": "killed"
+   },
+   {
+    "key": "antipater",
+    "role": "commander",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sparta",
+    "result": "lost",
+    "forces": 22000
+   },
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 40000
+   }
+  ],
+  "ends": [
+   "agis-iii"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "antipater"
+   },
+   "casualties": 5300
+  }
+ },
+ {
+  "key": "partition-of-babylon",
+  "type": "event",
+  "title": "Partition of Babylon",
+  "time": "-322-06-07",
+  "summary": "Alexander's generals made Philip III and the unborn Alexander IV joint kings, Perdiccas regent, and shared out the satrapies.",
+  "importance": 9,
+  "location": "babylon",
+  "participants": [
+   {
+    "key": "perdiccas-regent",
+    "role": "instigator"
+   },
+   {
+    "key": "philip-iii-arrhidaeus",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "beneficiary"
+   },
+   {
+    "key": "antigonus-i",
+    "role": "beneficiary"
+   },
+   {
+    "key": "lysimachus",
+    "role": "beneficiary"
+   },
+   {
+    "key": "antipater",
+    "role": "beneficiary"
+   },
+   {
+    "key": "craterus",
+    "role": "beneficiary"
+   },
+   {
+    "key": "eumenes",
+    "role": "beneficiary"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "beneficiary"
+   }
+  ],
+  "body": "After a week of quarrels between the cavalry, who wanted to wait for [[roxana]]'s child, and the infantry, who acclaimed Alexander's half-brother Arrhidaeus as [[philip-iii-arrhidaeus|Philip III]], the generals agreed a compromise in June 323 BC. Philip III and the child, if a boy, would be joint kings; [[perdiccas-regent|Perdiccas]] would be regent of the empire.\n\nThe satrapies were shared among the officers: [[ptolemy-i]] took Egypt, [[antigonus-i]] kept Phrygia, [[lysimachus]] received Thrace, [[eumenes]] Cappadocia, while [[antipater]] kept Europe and [[craterus]] a vaguely defined guardianship. Each soon became a power on his own."
+ },
+ {
+  "key": "wars-of-the-diadochi",
+  "type": "event",
+  "title": "Wars of the Diadochi",
+  "time": "-321..-280",
+  "summary": "For forty years Alexander's generals fought each other for his empire, which broke into the Hellenistic kingdoms.",
+  "importance": 9,
+  "location": "asia",
+  "participants": [
+   {
+    "key": "perdiccas-regent",
+    "role": "combatant"
+   },
+   {
+    "key": "antipater",
+    "role": "combatant"
+   },
+   {
+    "key": "antigonus-i",
+    "role": "combatant"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "combatant"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "combatant"
+   },
+   {
+    "key": "lysimachus",
+    "role": "combatant"
+   },
+   {
+    "key": "cassander",
+    "role": "combatant"
+   },
+   {
+    "key": "eumenes",
+    "role": "combatant"
+   },
+   {
+    "key": "demetrius-i",
+    "role": "combatant"
+   },
+   {
+    "key": "polyperchon",
+    "role": "combatant"
+   },
+   {
+    "key": "diadochi",
+    "role": "combatant"
+   }
+  ],
+  "body": "The wars of the Successors are usually counted as four (or more) wars. In the First (322–320 BC) [[perdiccas-regent|Perdiccas]] was murdered by his own officers after failing to invade [[ptolemy-i]]'s Egypt; the empire was re-divided at [[partition-of-triparadisus|Triparadisus]]. In the Second (319–315 BC) [[cassander]] fought [[polyperchon]] for Macedon, and [[antigonus-i]] destroyed [[eumenes]] in Iran.\n\nIn the Third (314–311 BC) the others allied against Antigonus; [[ptolemy-i]] and [[seleucus-i]] beat [[demetrius-i]] at [[battle-of-gaza|Gaza]] and Seleucus recovered Babylon. The boy-king [[alexander-iv]] was murdered about 310 BC, leaving no Argead heir, and in 306–305 BC the generals took the title of king.\n\nIn the Fourth War (308–301 BC) Demetrius freed Athens, won the sea battle off [[battle-of-salamis-306|Salamis]] in Cyprus and besieged [[siege-of-rhodes|Rhodes]], but at [[battle-of-ipsus|Ipsus]] in 301 BC Antigonus was killed. His lands were shared by [[lysimachus]], [[seleucus-i]], [[cassander]] and [[ptolemy-i]]. The fighting continued until the battle of Corupedium in 281 BC."
+ },
+ {
+  "key": "lamian-war",
+  "type": "event",
+  "title": "Lamian War",
+  "time": "-322..-321",
+  "summary": "Athens and Aetolia led a Greek revolt against Antipater on news of Alexander's death; it ended in defeat and the end of Athenian democracy.",
+  "importance": 7,
+  "location": "thessaly",
+  "participants": [
+   {
+    "key": "athens-state",
+    "role": "combatant",
+    "side": "Greeks"
+   },
+   {
+    "key": "hypereides",
+    "role": "instigator",
+    "side": "Greeks"
+   },
+   {
+    "key": "antipater",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "craterus",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Greeks",
+    "result": "lost"
+   },
+   {
+    "name": "Macedon",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-amorgos",
+  "type": "event",
+  "title": "Battle of Amorgos",
+  "time": "-321",
+  "summary": "The Macedonian fleet destroyed the Athenian navy, ending Athens as a sea power.",
+  "importance": 6,
+  "location": "aegean-sea",
+  "parent": "lamian-war",
+  "participants": [
+   {
+    "key": "athens-state",
+    "role": "combatant",
+    "side": "Greeks"
+   },
+   {
+    "key": "macedon",
+    "role": "combatant",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Greeks",
+    "result": "lost"
+   },
+   {
+    "name": "Macedon",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-crannon",
+  "type": "event",
+  "title": "Battle of Crannon",
+  "time": "-321-08",
+  "summary": "Antipater and Craterus beat the Greek allies, who sued for peace one by one.",
+  "importance": 6,
+  "location": "crannon",
+  "parent": "lamian-war",
+  "participants": [
+   {
+    "key": "antipater",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "craterus",
+    "role": "commander",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 48000
+   },
+   {
+    "name": "Greeks",
+    "result": "lost",
+    "forces": 28000
+   }
+  ]
+ },
+ {
+  "key": "end-of-athenian-democracy-322",
+  "type": "event",
+  "title": "Antipater's settlement of Athens",
+  "time": "-321-09",
+  "summary": "Antipater put a garrison in Munychia and limited Athenian citizenship to men of 2,000 drachmas; the orators were hunted down.",
+  "importance": 7,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "antipater",
+    "role": "instigator"
+   },
+   {
+    "key": "phocion",
+    "role": "beneficiary"
+   },
+   {
+    "key": "athens-state",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "death-of-hypereides",
+  "type": "event",
+  "title": "Execution of Hypereides",
+  "time": "-321",
+  "summary": "Hypereides was caught by Antipater's agents and put to death.",
+  "importance": 4,
+  "location": "greece",
+  "participants": [
+   {
+    "key": "hypereides",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "hypereides"
+  ]
+ },
+ {
+  "key": "death-of-demosthenes",
+  "type": "event",
+  "title": "Death of Demosthenes",
+  "time": "-321-10",
+  "summary": "Cornered in the sanctuary of Poseidon on Calauria, Demosthenes took poison.",
+  "importance": 6,
+  "location": "calauria",
+  "participants": [
+   {
+    "key": "demosthenes",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "demosthenes"
+  ]
+ },
+ {
+  "key": "death-of-aristotle",
+  "type": "event",
+  "title": "Death of Aristotle",
+  "time": "-321",
+  "summary": "Aristotle, who had left Athens fearing a charge of impiety, died at Chalcis.",
+  "importance": 6,
+  "location": "chalcis",
+  "participants": [
+   {
+    "key": "aristotle",
+    "role": "the person"
+   },
+   {
+    "key": "theophrastus",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "aristotle"
+  ]
+ },
+ {
+  "key": "first-war-of-the-diadochi",
+  "type": "event",
+  "title": "First War of the Diadochi",
+  "time": "-321..-319",
+  "summary": "Antipater, Craterus, Antigonus and Ptolemy fought the regent Perdiccas.",
+  "importance": 6,
+  "location": "anatolia",
+  "parent": "wars-of-the-diadochi",
+  "participants": [
+   {
+    "key": "perdiccas-regent",
+    "role": "commander",
+    "side": "Perdiccas",
+    "outcome": "killed"
+   },
+   {
+    "key": "eumenes",
+    "role": "commander",
+    "side": "Perdiccas"
+   },
+   {
+    "key": "antipater",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "craterus",
+    "role": "commander",
+    "side": "Coalition",
+    "outcome": "killed"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "antigonus-i",
+    "role": "commander",
+    "side": "Coalition"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Perdiccas",
+    "result": "lost"
+   },
+   {
+    "name": "Coalition",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "hijacking-of-alexanders-body",
+  "type": "event",
+  "title": "Theft of Alexander's body",
+  "time": "-320",
+  "summary": "Ptolemy seized Alexander's funeral cart on its way to Macedon and took the body to Egypt.",
+  "importance": 6,
+  "location": "syria",
+  "parent": "first-war-of-the-diadochi",
+  "participants": [
+   {
+    "key": "ptolemy-i",
+    "role": "instigator"
+   },
+   {
+    "key": "perdiccas-regent",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "death-of-craterus",
+  "type": "event",
+  "title": "Death of Craterus",
+  "time": "c.-319",
+  "summary": "Craterus was killed fighting Eumenes near the Hellespont (321 or 320 BC).",
+  "importance": 5,
+  "location": "hellespontine-phrygia",
+  "parent": "first-war-of-the-diadochi",
+  "participants": [
+   {
+    "key": "craterus",
+    "role": "the person"
+   },
+   {
+    "key": "eumenes",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "craterus"
+  ]
+ },
+ {
+  "key": "murder-of-perdiccas",
+  "type": "event",
+  "title": "Murder of Perdiccas",
+  "time": "c.-319",
+  "summary": "After failing to cross the Nile against Ptolemy, Perdiccas was killed by his officers, among them Seleucus (321 or 320 BC).",
+  "importance": 7,
+  "location": "egypt",
+  "parent": "first-war-of-the-diadochi",
+  "participants": [
+   {
+    "key": "perdiccas-regent",
+    "role": "victim"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "plotter"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "beneficiary"
+   }
+  ],
+  "ends": [
+   "perdiccas-regent"
+  ]
+ },
+ {
+  "key": "partition-of-triparadisus",
+  "type": "event",
+  "title": "Partition of Triparadisus",
+  "time": "c.-319",
+  "summary": "At Triparadisus in Syria Antipater became regent and the satrapies were shared again; Seleucus got Babylonia (321 or 320 BC).",
+  "importance": 7,
+  "location": "syria",
+  "parent": "first-war-of-the-diadochi",
+  "participants": [
+   {
+    "key": "antipater",
+    "role": "instigator"
+   },
+   {
+    "key": "antigonus-i",
+    "role": "beneficiary"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "beneficiary"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "beneficiary"
+   }
+  ]
+ },
+ {
+  "key": "death-of-antipater",
+  "type": "event",
+  "title": "Death of Antipater",
+  "time": "-318",
+  "summary": "The old regent died, naming Polyperchon rather than his son Cassander as his successor.",
+  "importance": 6,
+  "location": "pella",
+  "participants": [
+   {
+    "key": "antipater",
+    "role": "the person"
+   },
+   {
+    "key": "polyperchon",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "antipater"
+  ]
+ },
+ {
+  "key": "second-war-of-the-diadochi",
+  "type": "event",
+  "title": "Second War of the Diadochi",
+  "time": "-318..-314",
+  "summary": "Cassander and Antigonus fought Polyperchon and Eumenes.",
+  "importance": 6,
+  "location": "greece",
+  "parent": "wars-of-the-diadochi",
+  "participants": [
+   {
+    "key": "cassander",
+    "role": "commander",
+    "side": "Cassander"
+   },
+   {
+    "key": "antigonus-i",
+    "role": "commander",
+    "side": "Cassander"
+   },
+   {
+    "key": "polyperchon",
+    "role": "commander",
+    "side": "Polyperchon"
+   },
+   {
+    "key": "eumenes",
+    "role": "commander",
+    "side": "Polyperchon",
+    "outcome": "executed"
+   },
+   {
+    "key": "olympias",
+    "role": "combatant",
+    "side": "Polyperchon",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Cassander",
+    "result": "won"
+   },
+   {
+    "name": "Polyperchon",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-phocion",
+  "type": "event",
+  "title": "Execution of Phocion",
+  "time": "-317",
+  "summary": "The restored Athenian democracy condemned the old general Phocion to drink hemlock.",
+  "importance": 5,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "phocion",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "phocion"
+  ]
+ },
+ {
+  "key": "murder-of-philip-iii",
+  "type": "event",
+  "title": "Murder of Philip III and Eurydice",
+  "time": "-316",
+  "summary": "Olympias captured Philip III and his wife Eurydice and had them killed.",
+  "importance": 6,
+  "location": "macedonia",
+  "parent": "second-war-of-the-diadochi",
+  "participants": [
+   {
+    "key": "philip-iii-arrhidaeus",
+    "role": "victim"
+   },
+   {
+    "key": "olympias",
+    "role": "plotter"
+   },
+   {
+    "key": "alexander-iv",
+    "role": "beneficiary"
+   }
+  ],
+  "ends": [
+   "philip-iii-arrhidaeus"
+  ]
+ },
+ {
+  "key": "death-of-olympias",
+  "type": "event",
+  "title": "Death of Olympias",
+  "time": "-315",
+  "summary": "After the fall of Pydna, Cassander had Olympias condemned; she was stoned by relatives of her victims.",
+  "importance": 6,
+  "location": "pydna",
+  "parent": "second-war-of-the-diadochi",
+  "participants": [
+   {
+    "key": "olympias",
+    "role": "the person"
+   },
+   {
+    "key": "cassander",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "olympias"
+  ]
+ },
+ {
+  "key": "refoundation-of-thebes",
+  "type": "event",
+  "title": "Refoundation of Thebes",
+  "time": "-315",
+  "summary": "Cassander rebuilt Thebes twenty years after Alexander destroyed it.",
+  "importance": 5,
+  "location": "thebes",
+  "participants": [
+   {
+    "key": "cassander",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-cassandreia",
+  "type": "event",
+  "title": "Founding of Cassandreia",
+  "time": "-315",
+  "summary": "Cassander founded Cassandreia on the site of Potidaea.",
+  "importance": 4,
+  "location": "cassandreia",
+  "participants": [
+   {
+    "key": "cassander",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "cassandreia"
+  ]
+ },
+ {
+  "key": "founding-of-thessalonica",
+  "type": "event",
+  "title": "Founding of Thessalonica",
+  "time": "-314",
+  "summary": "Cassander founded Thessalonica and named it after his wife, Alexander's half-sister.",
+  "importance": 5,
+  "location": "thessalonica",
+  "participants": [
+   {
+    "key": "cassander",
+    "role": "founder"
+   },
+   {
+    "key": "thessalonike",
+    "role": "patron"
+   }
+  ],
+  "starts": [
+   "thessalonica"
+  ]
+ },
+ {
+  "key": "battle-of-gabiene",
+  "type": "event",
+  "title": "Battle of Gabiene",
+  "time": "c.-314",
+  "summary": "Antigonus captured Eumenes' baggage; the Silver Shields handed Eumenes over for their families (winter 316/315 BC).",
+  "importance": 6,
+  "location": "gabiene",
+  "parent": "second-war-of-the-diadochi",
+  "participants": [
+   {
+    "key": "antigonus-i",
+    "role": "commander",
+    "side": "Antigonus"
+   },
+   {
+    "key": "eumenes",
+    "role": "commander",
+    "side": "Eumenes"
+   },
+   {
+    "key": "silver-shields",
+    "role": "combatant",
+    "side": "Eumenes"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Antigonus",
+    "result": "won"
+   },
+   {
+    "name": "Eumenes",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-eumenes",
+  "type": "event",
+  "title": "Execution of Eumenes",
+  "time": "c.-314",
+  "summary": "Antigonus put Eumenes to death after Gabiene.",
+  "importance": 5,
+  "location": "media",
+  "participants": [
+   {
+    "key": "eumenes",
+    "role": "the person"
+   },
+   {
+    "key": "antigonus-i",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "eumenes"
+  ]
+ },
+ {
+  "key": "third-war-of-the-diadochi",
+  "type": "event",
+  "title": "Third War of the Diadochi",
+  "time": "-313..-310",
+  "summary": "Ptolemy, Cassander, Lysimachus and Seleucus allied against Antigonus.",
+  "importance": 6,
+  "location": "levant",
+  "parent": "wars-of-the-diadochi",
+  "participants": [
+   {
+    "key": "antigonus-i",
+    "role": "commander",
+    "side": "Antigonus"
+   },
+   {
+    "key": "demetrius-i",
+    "role": "commander",
+    "side": "Antigonus"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "cassander",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "lysimachus",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "commander",
+    "side": "Coalition"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Antigonus",
+    "result": "draw"
+   },
+   {
+    "name": "Coalition",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-gaza",
+  "type": "event",
+  "title": "Battle of Gaza",
+  "time": "-311",
+  "summary": "Ptolemy and Seleucus beat the young Demetrius, opening the way for Seleucus to return to Babylon.",
+  "importance": 7,
+  "location": "gaza",
+  "parent": "third-war-of-the-diadochi",
+  "participants": [
+   {
+    "key": "ptolemy-i",
+    "role": "commander",
+    "side": "Ptolemy"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "commander",
+    "side": "Ptolemy"
+   },
+   {
+    "key": "demetrius-i",
+    "role": "commander",
+    "side": "Demetrius"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ptolemy",
+    "result": "won",
+    "forces": 22000
+   },
+   {
+    "name": "Demetrius",
+    "result": "lost",
+    "forces": 17000
+   }
+  ],
+  "things": [
+   {
+    "key": "war-elephants",
+    "role": "found"
+   }
+  ]
+ },
+ {
+  "key": "seleucus-returns-to-babylon",
+  "type": "event",
+  "title": "Seleucus returns to Babylon",
+  "time": "-311",
+  "summary": "With a thousand men Seleucus retook Babylon; the Seleucid era is counted from this year.",
+  "importance": 8,
+  "location": "babylon",
+  "parent": "third-war-of-the-diadochi",
+  "participants": [
+   {
+    "key": "seleucus-i",
+    "role": "leader"
+   }
+  ],
+  "starts": [
+   "seleucid-empire"
+  ],
+  "body": "Seleucus' return in 312 BC was the starting point of the Seleucid era, the first continuous year count in history, used in the Near East for over a thousand years. Macedonian reckoning began it in autumn 312 BC, Babylonian reckoning in spring 311 BC."
+ },
+ {
+  "key": "babylonian-war",
+  "type": "event",
+  "title": "Babylonian War",
+  "time": "-310..-308",
+  "summary": "Seleucus fought off Antigonus and Demetrius and kept Babylonia, then took the eastern satrapies.",
+  "importance": 6,
+  "location": "babylonia",
+  "participants": [
+   {
+    "key": "seleucus-i",
+    "role": "commander",
+    "side": "Seleucus"
+   },
+   {
+    "key": "antigonus-i",
+    "role": "commander",
+    "side": "Antigonus"
+   },
+   {
+    "key": "demetrius-i",
+    "role": "commander",
+    "side": "Antigonus"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucus",
+    "result": "won"
+   },
+   {
+    "name": "Antigonus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-311",
+  "type": "event",
+  "title": "Peace of 311 BC",
+  "time": "-310",
+  "summary": "Antigonus, Cassander, Lysimachus and Ptolemy made peace, recognising each other's holdings until Alexander IV came of age.",
+  "importance": 6,
+  "location": "asia",
+  "participants": [
+   {
+    "key": "antigonus-i",
+    "role": "signatory"
+   },
+   {
+    "key": "cassander",
+    "role": "signatory"
+   },
+   {
+    "key": "lysimachus",
+    "role": "signatory"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-alexander-iv",
+  "type": "event",
+  "title": "Murder of Alexander IV",
+  "time": "c.-309",
+  "summary": "Cassander secretly had Alexander IV and his mother Roxana poisoned at Amphipolis, ending the Argead dynasty (310 or 309 BC).",
+  "importance": 8,
+  "location": "amphipolis",
+  "participants": [
+   {
+    "key": "alexander-iv",
+    "role": "victim"
+   },
+   {
+    "key": "roxana",
+    "role": "victim"
+   },
+   {
+    "key": "cassander",
+    "role": "plotter"
+   }
+  ],
+  "ends": [
+   "alexander-iv",
+   "roxana",
+   "alexander-empire"
+  ]
+ },
+ {
+  "key": "agathocles-african-expedition",
+  "type": "event",
+  "title": "Agathocles' invasion of Africa",
+  "time": "-309-08..-306",
+  "summary": "Besieged in Syracuse, Agathocles burned his ships and landed in Africa to attack Carthage at home.",
+  "importance": 7,
+  "location": "carthaginian-africa",
+  "participants": [
+   {
+    "key": "agathocles",
+    "role": "commander",
+    "side": "Syracuse"
+   },
+   {
+    "key": "syracuse-state",
+    "role": "combatant",
+    "side": "Syracuse"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   },
+   {
+    "key": "bomilcar",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "hamilcar-son-of-gisco",
+    "role": "commander",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Syracuse",
+    "result": "lost"
+   },
+   {
+    "name": "Carthage",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-bomilcar",
+  "type": "event",
+  "title": "Coup of Bomilcar",
+  "time": "-307",
+  "summary": "The Carthaginian general Bomilcar tried to make himself tyrant and was crucified in the market.",
+  "importance": 5,
+  "location": "carthage",
+  "parent": "agathocles-african-expedition",
+  "participants": [
+   {
+    "key": "bomilcar",
+    "role": "plotter"
+   }
+  ],
+  "ends": [
+   "bomilcar"
+  ]
+ },
+ {
+  "key": "demetrius-frees-athens",
+  "type": "event",
+  "title": "Demetrius frees Athens",
+  "time": "-306",
+  "summary": "Demetrius Poliorcetes expelled Demetrius of Phalerum and restored democracy; Athens honoured him and his father as saviour gods.",
+  "importance": 6,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "demetrius-i",
+    "role": "instigator"
+   },
+   {
+    "key": "demetrius-of-phalerum",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-salamis-306",
+  "type": "event",
+  "title": "Battle of Salamis in Cyprus",
+  "time": "-305",
+  "summary": "Demetrius destroyed Ptolemy's fleet off Salamis; afterwards Antigonus and Demetrius took the title of king.",
+  "importance": 7,
+  "location": "salamis-cyprus",
+  "parent": "wars-of-the-diadochi",
+  "participants": [
+   {
+    "key": "demetrius-i",
+    "role": "commander",
+    "side": "Antigonus"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "commander",
+    "side": "Ptolemy"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Antigonus",
+    "result": "won"
+   },
+   {
+    "name": "Ptolemy",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "quinquereme",
+    "role": "found"
+   }
+  ]
+ },
+ {
+  "key": "year-of-the-kings",
+  "type": "event",
+  "title": "The Successors take the royal title",
+  "time": "-305..-304",
+  "summary": "Antigonus and Demetrius proclaimed themselves kings, and Ptolemy, Seleucus, Lysimachus and Cassander followed.",
+  "importance": 8,
+  "location": "asia",
+  "participants": [
+   {
+    "key": "antigonus-i",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "demetrius-i",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "lysimachus",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "cassander",
+    "role": "ruler crowned"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-rhodes",
+  "type": "event",
+  "title": "Siege of Rhodes",
+  "time": "-304..-303",
+  "summary": "Demetrius besieged Rhodes for a year with the great siege tower Helepolis, then gave up; Rhodes built the Colossus from his abandoned engines.",
+  "importance": 7,
+  "location": "rhodes",
+  "parent": "wars-of-the-diadochi",
+  "participants": [
+   {
+    "key": "demetrius-i",
+    "role": "commander",
+    "side": "Antigonus"
+   },
+   {
+    "key": "ptolemy-i",
+    "role": "ally",
+    "side": "Rhodes"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Antigonus",
+    "result": "lost"
+   },
+   {
+    "name": "Rhodes",
+    "result": "won"
+   }
+  ],
+  "things": [
+   {
+    "key": "helepolis",
+    "role": "created"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ipsus",
+  "type": "event",
+  "title": "Battle of Ipsus",
+  "time": "-300",
+  "summary": "Seleucus' elephants cut off Demetrius' cavalry and Antigonus, aged 81, was killed; his realm was divided.",
+  "importance": 9,
+  "location": "ipsus",
+  "parent": "wars-of-the-diadochi",
+  "participants": [
+   {
+    "key": "antigonus-i",
+    "role": "commander",
+    "side": "Antigonus",
+    "outcome": "killed"
+   },
+   {
+    "key": "demetrius-i",
+    "role": "commander",
+    "side": "Antigonus",
+    "outcome": "fled"
+   },
+   {
+    "key": "seleucus-i",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "lysimachus",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "cassander",
+    "role": "ally",
+    "side": "Coalition"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Antigonus",
+    "result": "lost",
+    "forces": 80000
+   },
+   {
+    "name": "Coalition",
+    "result": "won",
+    "forces": 74500
+   }
+  ],
+  "things": [
+   {
+    "key": "war-elephants",
+    "role": "found"
+   }
+  ],
+  "ends": [
+   "antigonus-i",
+   "antigonid-realm"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "seleucus-i"
+   }
+  },
+  "body": "At Ipsus in Phrygia in 301 BC the old king [[antigonus-i]] and his son [[demetrius-i]] faced the coalition of [[seleucus-i]] and [[lysimachus]], with troops sent by [[cassander]]. Demetrius' cavalry charge broke the enemy horse but rode too far; Seleucus' 400 Indian war elephants, received from [[chandragupta-maurya]], blocked his return.\n\nAntigonus, waiting for his son, was killed by javelins. His Asian lands were divided: Lysimachus took most of Anatolia, Seleucus Syria and the road to the Mediterranean. Demetrius escaped with his fleet and would later become king of Macedon."
+ },
+ {
+  "key": "seleucid-mauryan-war",
+  "type": "event",
+  "title": "Seleucid–Mauryan war",
+  "time": "c.-304..c.-302",
+  "summary": "Seleucus tried to recover Alexander's Indian satrapies from Chandragupta and failed.",
+  "importance": 7,
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "seleucus-i",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "chandragupta-maurya",
+    "role": "commander",
+    "side": "Mauryas"
+   },
+   {
+    "key": "seleucid-empire",
+    "role": "combatant",
+    "side": "Seleucids"
+   },
+   {
+    "key": "maurya-empire",
+    "role": "combatant",
+    "side": "Mauryas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "lost land"
+   },
+   {
+    "name": "Mauryas",
+    "result": "gained land"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-seleucus-and-chandragupta",
+  "type": "event",
+  "title": "Treaty of Seleucus and Chandragupta",
+  "time": "c.-302",
+  "summary": "Seleucus ceded Arachosia, Gedrosia and the Paropamisadae for 500 war elephants and a marriage alliance.",
+  "importance": 7,
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "seleucus-i",
+    "role": "signatory",
+    "side": "Seleucids"
+   },
+   {
+    "key": "chandragupta-maurya",
+    "role": "signatory",
+    "side": "Mauryas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "lost land"
+   },
+   {
+    "name": "Mauryas",
+    "result": "gained land"
+   }
+  ]
+ },
+ {
+  "key": "embassy-of-megasthenes",
+  "type": "event",
+  "title": "Embassy of Megasthenes",
+  "time": "c.-301..c.-294",
+  "summary": "Seleucus sent Megasthenes to Pataliputra; his Indica was the Greek world's main source on India.",
+  "importance": 6,
+  "location": "pataliputra",
+  "participants": [
+   {
+    "key": "megasthenes",
+    "role": "leader"
+   },
+   {
+    "key": "chandragupta-maurya",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "dionysius-war-with-carthage",
+  "type": "event",
+  "title": "First war of Dionysius with Carthage",
+  "time": "-397..-391",
+  "summary": "Dionysius I destroyed Motya; Himilco besieged Syracuse until plague destroyed his army.",
+  "importance": 7,
+  "location": "sicily",
+  "participants": [
+   {
+    "key": "dionysius-i",
+    "role": "commander",
+    "side": "Syracuse"
+   },
+   {
+    "key": "himilco",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "syracuse-state",
+    "role": "combatant",
+    "side": "Syracuse"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Syracuse",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-motya",
+  "type": "event",
+  "title": "Siege of Motya",
+  "time": "-396",
+  "summary": "Dionysius took the Phoenician island city of Motya with siege towers and the first known catapults.",
+  "importance": 7,
+  "location": "motya",
+  "parent": "dionysius-war-with-carthage",
+  "participants": [
+   {
+    "key": "dionysius-i",
+    "role": "commander",
+    "side": "Syracuse"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Syracuse",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "motya",
+    "role": "destroyed"
+   }
+  ],
+  "things": [
+   {
+    "key": "catapult",
+    "role": "created"
+   }
+  ],
+  "ends": [
+   "motya"
+  ]
+ },
+ {
+  "key": "carthaginian-siege-of-syracuse",
+  "type": "event",
+  "title": "Carthaginian siege of Syracuse",
+  "time": "-395",
+  "summary": "Himilco besieged Syracuse until plague struck his camp; Dionysius destroyed his fleet and Himilco fled, later starving himself.",
+  "importance": 7,
+  "location": "syracuse",
+  "parent": "dionysius-war-with-carthage",
+  "participants": [
+   {
+    "key": "himilco",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "dionysius-i",
+    "role": "commander",
+    "side": "Syracuse"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Carthage",
+    "result": "lost"
+   },
+   {
+    "name": "Syracuse",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "death-of-himilco",
+  "type": "event",
+  "title": "Death of Himilco",
+  "time": "-395",
+  "summary": "Disgraced, Himilco starved himself to death in Carthage.",
+  "importance": 4,
+  "location": "carthage",
+  "participants": [
+   {
+    "key": "himilco",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "himilco"
+  ]
+ },
+ {
+  "key": "death-of-dionysius-i",
+  "type": "event",
+  "title": "Death of Dionysius I",
+  "time": "-366",
+  "summary": "Dionysius I died shortly after his tragedy won a prize at Athens; his son Dionysius II succeeded.",
+  "importance": 6,
+  "location": "syracuse",
+  "participants": [
+   {
+    "key": "dionysius-i",
+    "role": "the person"
+   },
+   {
+    "key": "dionysius-ii",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "dionysius-i"
+  ]
+ },
+ {
+  "key": "platos-sicilian-journeys",
+  "type": "event",
+  "title": "Plato's journeys to Syracuse",
+  "time": "-366..-360",
+  "summary": "At Dion's invitation Plato twice tried to make Dionysius II a philosopher-king and failed.",
+  "importance": 5,
+  "location": "syracuse",
+  "participants": [
+   {
+    "key": "plato",
+    "role": "leader"
+   },
+   {
+    "key": "dion",
+    "role": "host"
+   },
+   {
+    "key": "dionysius-ii",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "dion-expels-dionysius-ii",
+  "type": "event",
+  "title": "Dion's liberation of Syracuse",
+  "time": "-356",
+  "summary": "The exiled Dion returned with a small army and drove Dionysius II from Syracuse.",
+  "importance": 6,
+  "location": "syracuse",
+  "participants": [
+   {
+    "key": "dion",
+    "role": "leader"
+   },
+   {
+    "key": "dionysius-ii",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-dion",
+  "type": "event",
+  "title": "Murder of Dion",
+  "time": "-353",
+  "summary": "Dion was murdered by Callippus, an Athenian of Plato's Academy.",
+  "importance": 5,
+  "location": "syracuse",
+  "participants": [
+   {
+    "key": "dion",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "dion"
+  ]
+ },
+ {
+  "key": "timoleons-expedition",
+  "type": "event",
+  "title": "Timoleon's expedition",
+  "time": "-343..-336",
+  "summary": "The Corinthian Timoleon removed the tyrants of Sicily, beat Carthage and refounded Syracuse.",
+  "importance": 7,
+  "location": "sicily",
+  "participants": [
+   {
+    "key": "timoleon",
+    "role": "commander",
+    "side": "Greeks"
+   },
+   {
+    "key": "dionysius-ii",
+    "role": "victim",
+    "side": "Tyrants"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Greeks",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-crimisus",
+  "type": "event",
+  "title": "Battle of the Crimisus",
+  "time": "c.-340",
+  "summary": "In a storm Timoleon routed a much larger Carthaginian army, destroying its Sacred Band (date 341 or 339 BC).",
+  "importance": 6,
+  "location": "crimisus",
+  "parent": "timoleons-expedition",
+  "participants": [
+   {
+    "key": "timoleon",
+    "role": "commander",
+    "side": "Greeks"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Greeks",
+    "result": "won",
+    "forces": 12000
+   },
+   {
+    "name": "Carthage",
+    "result": "lost",
+    "forces": 70000
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "timoleon"
+   }
+  }
+ },
+ {
+  "key": "coup-of-agathocles",
+  "type": "event",
+  "title": "Coup of Agathocles",
+  "time": "-316",
+  "summary": "Agathocles massacred the oligarchs of Syracuse and was elected general with full powers.",
+  "importance": 6,
+  "location": "syracuse",
+  "participants": [
+   {
+    "key": "agathocles",
+    "role": "plotter"
+   }
+  ]
+ },
+ {
+  "key": "second-roman-carthaginian-treaty",
+  "type": "event",
+  "title": "Second treaty between Rome and Carthage",
+  "time": "-347",
+  "summary": "Rome and Carthage renewed their treaty, dividing spheres of trade (the treaty quoted by Polybius).",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "signatory"
+   },
+   {
+    "key": "carthage-state",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "conflict-of-the-orders",
+  "type": "event",
+  "title": "Conflict of the Orders",
+  "time": "-493..-286",
+  "summary": "Two centuries of struggle by Rome's plebeians for political equality with the patricians.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "plebeians",
+    "role": "leader"
+   },
+   {
+    "key": "patricians",
+    "role": "victim"
+   },
+   {
+    "key": "licinius-stolo",
+    "role": "leader"
+   },
+   {
+    "key": "sextius-lateranus",
+    "role": "leader"
+   },
+   {
+    "key": "camillus",
+    "role": "loyalist"
+   }
+  ],
+  "things": [
+   {
+    "key": "licinian-sextian-laws",
+    "role": "enacted"
+   },
+   {
+    "key": "lex-ogulnia",
+    "role": "enacted"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-veii",
+  "type": "event",
+  "title": "Siege of Veii",
+  "time": "c.-404..-395",
+  "summary": "Rome's ten-year war ended when Camillus took Veii, doubling Roman territory.",
+  "importance": 7,
+  "location": "veii",
+  "participants": [
+   {
+    "key": "camillus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Veii",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "veii",
+    "role": "destroyed"
+   }
+  ],
+  "ends": [
+   "veii"
+  ]
+ },
+ {
+  "key": "battle-of-the-allia",
+  "type": "event",
+  "title": "Battle of the Allia",
+  "time": "c.-389-07",
+  "summary": "The Senones under Brennus routed the Roman army at the Allia; 18 July became a black day in the Roman calendar (Varronian date 390, Polybius 387/386 BC).",
+  "importance": 8,
+  "location": "allia",
+  "participants": [
+   {
+    "key": "brennus",
+    "role": "commander",
+    "side": "Gauls"
+   },
+   {
+    "key": "senones",
+    "role": "combatant",
+    "side": "Gauls"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Gauls",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "brennus"
+   }
+  }
+ },
+ {
+  "key": "gallic-sack-of-rome",
+  "type": "event",
+  "title": "Gallic sack of Rome",
+  "time": "c.-389",
+  "summary": "The Gauls sacked Rome and besieged the Capitol for months before leaving for a ransom of gold (Varronian date; Greek sources give 387/386 BC).",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "brennus",
+    "role": "commander",
+    "side": "Gauls"
+   },
+   {
+    "key": "senones",
+    "role": "combatant",
+    "side": "Gauls"
+   },
+   {
+    "key": "manlius-capitolinus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "camillus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "roman-republic",
+    "role": "victim",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Gauls",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "body": "After the [[battle-of-the-allia|Allia]] the Gauls of [[brennus]] entered undefended [[rome]], plundered and burned it, and besieged the Capitol. Legend says the sacred geese of Juno woke [[manlius-capitolinus]] in time to throw back a night attack.\n\nThe Gauls left after receiving a thousand pounds of gold. When the Romans complained that the weights were false, Brennus threw his sword on the scale with the words 'vae victis', woe to the conquered. The later story that [[camillus]] arrived in time to win back the gold is patriotic invention. The sack left a lasting fear of the Gauls and led Rome to build the [[servian-wall]]."
+ },
+ {
+  "key": "building-of-the-servian-wall",
+  "type": "event",
+  "title": "Building of the Servian Wall",
+  "time": "-377..c.-349",
+  "summary": "Rome surrounded its seven hills with a stone wall of Grotta Oscura tufa.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "builder"
+   }
+  ],
+  "starts": [
+   "servian-wall"
+  ]
+ },
+ {
+  "key": "execution-of-manlius-capitolinus",
+  "type": "event",
+  "title": "Execution of Manlius Capitolinus",
+  "time": "-383",
+  "summary": "The saviour of the Capitol, accused of aiming at kingship by helping debtors, was thrown from the Tarpeian Rock.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "manlius-capitolinus",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "manlius-capitolinus"
+  ]
+ },
+ {
+  "key": "licinian-sextian-rogations",
+  "type": "event",
+  "title": "Licinian–Sextian laws",
+  "time": "-366",
+  "summary": "After ten years of agitation the tribunes Licinius and Sextius carried laws opening the consulship to plebeians.",
+  "importance": 7,
+  "location": "rome",
+  "parent": "conflict-of-the-orders",
+  "participants": [
+   {
+    "key": "licinius-stolo",
+    "role": "instigator"
+   },
+   {
+    "key": "sextius-lateranus",
+    "role": "instigator"
+   },
+   {
+    "key": "camillus",
+    "role": "witness"
+   }
+  ],
+  "things": [
+   {
+    "key": "licinian-sextian-laws",
+    "role": "enacted"
+   }
+  ],
+  "fields": {
+   "law_enacted": {
+    "entry": "licinian-sextian-laws"
+   }
+  }
+ },
+ {
+  "key": "first-samnite-war",
+  "type": "event",
+  "title": "First Samnite War",
+  "time": "-342..-340",
+  "summary": "Rome fought the Samnites over Campania (historicity partly doubted).",
+  "importance": 6,
+  "location": "campania",
+  "parent": "samnite-wars",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "samnite-league",
+    "role": "combatant",
+    "side": "Samnites"
+   },
+   {
+    "key": "valerius-corvus",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Samnites",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "samnite-wars",
+  "type": "event",
+  "title": "Samnite Wars",
+  "time": "-342..-289",
+  "summary": "Three wars between Rome and the Samnite League decided the mastery of central Italy.",
+  "importance": 8,
+  "location": "samnium",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "samnite-league",
+    "role": "combatant",
+    "side": "Samnites"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Samnites",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "latin-war",
+  "type": "event",
+  "title": "Latin War",
+  "time": "-339..-337",
+  "summary": "The Latins and Campanians rebelled against Rome and were crushed; Rome dissolved the Latin League.",
+  "importance": 7,
+  "location": "latium",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "latin-league",
+    "role": "combatant",
+    "side": "Latins"
+   },
+   {
+    "key": "manlius-torquatus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "decius-mus",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Latins",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-vesuvius",
+  "type": "event",
+  "title": "Battle of Vesuvius",
+  "time": "-339",
+  "summary": "The consul Decius Mus devoted himself to the gods of the underworld and charged to his death; Rome won.",
+  "importance": 6,
+  "location": "vesuvius-field",
+  "parent": "latin-war",
+  "participants": [
+   {
+    "key": "decius-mus",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   },
+   {
+    "key": "manlius-torquatus",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Latins",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "decius-mus"
+  ]
+ },
+ {
+  "key": "settlement-of-338",
+  "type": "event",
+  "title": "Roman settlement of Latium",
+  "time": "-337",
+  "summary": "Rome dissolved the Latin League and gave the Latin cities varying citizen rights, the model of its Italian alliances.",
+  "importance": 7,
+  "location": "latium",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "instigator"
+   },
+   {
+    "key": "latin-league",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "latin-league"
+  ]
+ },
+ {
+  "key": "second-samnite-war",
+  "type": "event",
+  "title": "Second Samnite War",
+  "time": "-325..-303",
+  "summary": "The great war between Rome and the Samnites, with the humiliation of the Caudine Forks.",
+  "importance": 7,
+  "location": "samnium",
+  "parent": "samnite-wars",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "samnite-league",
+    "role": "combatant",
+    "side": "Samnites"
+   },
+   {
+    "key": "papirius-cursor",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "fabius-rullianus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "gaius-pontius",
+    "role": "commander",
+    "side": "Samnites"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Samnites",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-caudine-forks",
+  "type": "event",
+  "title": "Battle of the Caudine Forks",
+  "time": "-320",
+  "summary": "Gaius Pontius trapped a Roman army in a pass; the surrendered Romans were sent under the yoke.",
+  "importance": 7,
+  "location": "caudine-forks",
+  "parent": "second-samnite-war",
+  "participants": [
+   {
+    "key": "gaius-pontius",
+    "role": "commander",
+    "side": "Samnites"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Samnites",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "gaius-pontius"
+   }
+  }
+ },
+ {
+  "key": "censorship-of-appius-claudius",
+  "type": "event",
+  "title": "Censorship of Appius Claudius",
+  "time": "-311",
+  "summary": "Appius Claudius built the Via Appia and Rome's first aqueduct and enrolled sons of freedmen in the Senate.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "appius-claudius-caecus",
+    "role": "instigator"
+   }
+  ],
+  "starts": [
+   "via-appia"
+  ]
+ },
+ {
+  "key": "third-samnite-war",
+  "type": "event",
+  "title": "Third Samnite War",
+  "time": "-297..-289",
+  "summary": "Rome beat a coalition of Samnites, Etruscans, Umbrians and Gauls.",
+  "importance": 6,
+  "location": "samnium",
+  "parent": "samnite-wars",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "samnite-league",
+    "role": "combatant",
+    "side": "Samnites"
+   },
+   {
+    "key": "fabius-rullianus",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Samnites",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "second-buddhist-council",
+  "type": "event",
+  "title": "Second Buddhist Council",
+  "time": "c.-382",
+  "summary": "Seven hundred monks met at Vaishali to reject ten relaxed practices of the Vajjian monks; traditionally a century after the Buddha (date uncertain).",
+  "importance": 6,
+  "location": "vaishali",
+  "participants": [
+   {
+    "key": "kalashoka",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "first-buddhist-schism",
+  "type": "event",
+  "title": "First Buddhist schism",
+  "time": "c.-349",
+  "summary": "The Sangha split into the Sthaviravada and the Mahasanghika, after the second council or a later dispute (date uncertain).",
+  "importance": 6,
+  "location": "magadha",
+  "starts": [
+   "sthavira",
+   "mahasanghika"
+  ]
+ },
+ {
+  "key": "rise-of-the-nandas",
+  "type": "event",
+  "title": "Rise of the Nandas",
+  "time": "c.-344",
+  "summary": "Mahapadma Nanda overthrew the last Shaishunaga king and built the largest state India had yet seen (date uncertain).",
+  "importance": 7,
+  "location": "magadha",
+  "participants": [
+   {
+    "key": "mahapadma-nanda",
+    "role": "plotter"
+   }
+  ],
+  "starts": [
+   "nanda-empire"
+  ],
+  "ends": [
+   "magadha-kingdom"
+  ]
+ },
+ {
+  "key": "maurya-conquest-of-magadha",
+  "type": "event",
+  "title": "Maurya conquest of Magadha",
+  "time": "c.-321..c.-320",
+  "summary": "Chandragupta, advised by Chanakya, overthrew Dhana Nanda and founded the Maurya Empire (date uncertain, 324–321 BC).",
+  "importance": 8,
+  "location": "pataliputra",
+  "participants": [
+   {
+    "key": "chandragupta-maurya",
+    "role": "commander",
+    "side": "Mauryas"
+   },
+   {
+    "key": "chanakya",
+    "role": "instigator",
+    "side": "Mauryas"
+   },
+   {
+    "key": "dhana-nanda",
+    "role": "commander",
+    "side": "Nandas",
+    "outcome": "deposed"
+   },
+   {
+    "key": "nanda-empire",
+    "role": "combatant",
+    "side": "Nandas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mauryas",
+    "result": "won"
+   },
+   {
+    "name": "Nandas",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "maurya-empire"
+  ],
+  "ends": [
+   "nanda-empire"
+  ],
+  "body": "The Greek sources (Justin, Plutarch) say the young Sandrocottus met Alexander and later overthrew the Nanda king; the Indian tradition credits the brahmin [[chanakya]], humiliated at the Nanda court, with raising and guiding [[chandragupta-maurya]]. The war took several years and probably ended between 322 and 319 BC; this world uses about 321 BC for the capture of [[pataliputra]]."
+ },
+ {
+  "key": "chandragupta-conquers-punjab",
+  "type": "event",
+  "title": "Chandragupta takes the Punjab",
+  "time": "c.-316",
+  "summary": "After the Macedonian satraps left, Chandragupta took over the Indus lands.",
+  "importance": 6,
+  "location": "punjab",
+  "participants": [
+   {
+    "key": "chandragupta-maurya",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "partition-of-jin",
+  "type": "event",
+  "title": "Partition of Jin",
+  "time": "-402",
+  "summary": "King Weilie of Zhou recognised the houses of Han, Zhao and Wei as rulers; the Warring States period is often dated from here.",
+  "importance": 8,
+  "location": "hedong",
+  "participants": [
+   {
+    "key": "zhou",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "tian-usurpation-of-qi",
+  "type": "event",
+  "title": "Tian usurpation of Qi",
+  "time": "-385",
+  "summary": "Zhou recognised Tian He as lord of Qi, replacing the house of Jiang.",
+  "importance": 6,
+  "location": "linzi",
+  "participants": [
+   {
+    "key": "tian-he",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "zhou",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "wu-qi-reforms-in-chu",
+  "type": "event",
+  "title": "Wu Qi's reforms in Chu",
+  "time": "c.-389..-380",
+  "summary": "Wu Qi cut the privileges of the Chu nobles; when King Dao died the nobles killed him at the king's bier.",
+  "importance": 6,
+  "location": "ying",
+  "participants": [
+   {
+    "key": "wu-qi",
+    "role": "instigator"
+   },
+   {
+    "key": "chu",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "death-of-wu-qi",
+  "type": "event",
+  "title": "Death of Wu Qi",
+  "time": "-380",
+  "summary": "Wu Qi threw himself on the body of King Dao; the arrows that killed him struck the corpse, and those who shot were executed.",
+  "importance": 5,
+  "location": "ying",
+  "participants": [
+   {
+    "key": "wu-qi",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "wu-qi"
+  ]
+ },
+ {
+  "key": "shang-yang-reforms",
+  "type": "event",
+  "title": "Reforms of Shang Yang",
+  "time": "-355..-337",
+  "summary": "Shang Yang remade Qin with group responsibility, ranks earned in war, private land and counties ruled by officials.",
+  "importance": 9,
+  "location": "guanzhong",
+  "participants": [
+   {
+    "key": "shang-yang",
+    "role": "instigator"
+   },
+   {
+    "key": "duke-xiao-of-qin",
+    "role": "patron"
+   },
+   {
+    "key": "qin",
+    "role": "host"
+   }
+  ],
+  "things": [
+   {
+    "key": "qin-statutes",
+    "role": "enacted"
+   }
+  ],
+  "fields": {
+   "law_enacted": {
+    "entry": "qin-statutes"
+   }
+  },
+  "body": "In 356 BC Duke Xiao of [[qin]] gave [[shang-yang]], a minor noble from Wey, the power to remake his state. Households were grouped in fives and tens, each responsible for the crimes of the others; families with two adult sons had to divide; ranks and land were given for heads cut off in battle and for grain produced, not for birth.\n\nA second round in 350 BC moved the capital to [[xianyang]], grouped villages into 31 counties under appointed magistrates, allowed the sale of land and standardised weights and measures. The laws were harsh, and when Duke Xiao died in 338 BC Shang Yang's enemies had him torn apart by chariots, but his system remained. It made Qin the strongest of the Warring States and was the base of its unification of China in 221 BC."
+ },
+ {
+  "key": "qin-moves-capital-to-xianyang",
+  "type": "event",
+  "title": "Qin moves its capital to Xianyang",
+  "time": "-349",
+  "summary": "Duke Xiao moved the capital from Yueyang to the new city of Xianyang.",
+  "importance": 6,
+  "location": "xianyang",
+  "parent": "shang-yang-reforms",
+  "participants": [
+   {
+    "key": "duke-xiao-of-qin",
+    "role": "founder"
+   },
+   {
+    "key": "shang-yang",
+    "role": "builder"
+   }
+  ],
+  "starts": [
+   "xianyang"
+  ]
+ },
+ {
+  "key": "execution-of-shang-yang",
+  "type": "event",
+  "title": "Execution of Shang Yang",
+  "time": "-337",
+  "summary": "After Duke Xiao's death Shang Yang was accused of rebellion and torn apart by chariots.",
+  "importance": 6,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "shang-yang",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "shang-yang"
+  ]
+ },
+ {
+  "key": "siege-of-handan",
+  "type": "event",
+  "title": "Siege of Handan",
+  "time": "-353..-352",
+  "summary": "Wei besieged and took Handan, capital of Zhao, prompting Qi to intervene.",
+  "importance": 6,
+  "location": "handan",
+  "participants": [
+   {
+    "key": "pang-juan",
+    "role": "commander",
+    "side": "Wei"
+   },
+   {
+    "key": "wei-state",
+    "role": "combatant",
+    "side": "Wei"
+   },
+   {
+    "key": "zhao",
+    "role": "combatant",
+    "side": "Zhao"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Wei",
+    "result": "won"
+   },
+   {
+    "name": "Zhao",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-guiling",
+  "type": "event",
+  "title": "Battle of Guiling",
+  "time": "-352",
+  "summary": "Sun Bin besieged Daliang to draw Wei's army back from Handan and ambushed it at Guiling ('besiege Wei to save Zhao').",
+  "importance": 6,
+  "location": "guiling",
+  "participants": [
+   {
+    "key": "sun-bin",
+    "role": "commander",
+    "side": "Qi"
+   },
+   {
+    "key": "pang-juan",
+    "role": "commander",
+    "side": "Wei"
+   },
+   {
+    "key": "qi",
+    "role": "combatant",
+    "side": "Qi"
+   },
+   {
+    "key": "wei-state",
+    "role": "combatant",
+    "side": "Wei"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qi",
+    "result": "won"
+   },
+   {
+    "name": "Wei",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-maling",
+  "type": "event",
+  "title": "Battle of Maling",
+  "time": "-341",
+  "summary": "Sun Bin lured Pang Juan into a defile with a feigned retreat and destroyed the army of Wei; Pang Juan killed himself.",
+  "importance": 7,
+  "location": "maling",
+  "participants": [
+   {
+    "key": "sun-bin",
+    "role": "commander",
+    "side": "Qi"
+   },
+   {
+    "key": "pang-juan",
+    "role": "commander",
+    "side": "Wei",
+    "outcome": "killed"
+   },
+   {
+    "key": "qi",
+    "role": "combatant",
+    "side": "Qi"
+   },
+   {
+    "key": "wei-state",
+    "role": "combatant",
+    "side": "Wei"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qi",
+    "result": "won"
+   },
+   {
+    "name": "Wei",
+    "result": "lost",
+    "forces": 100000
+   }
+  ],
+  "things": [
+   {
+    "key": "crossbow",
+    "role": "found"
+   }
+  ],
+  "ends": [
+   "pang-juan"
+  ],
+  "body": "[[sun-bin]], whose feet had been cut off at the instigation of his old classmate [[pang-juan]], had Qi's camp fires reduced each day to suggest mass desertion. Pang Juan pushed on with light troops into the Maling defile at night; under a tree stripped of bark he read by torchlight the words 'Pang Juan dies under this tree', and 10,000 crossbowmen loosed at the light. The defeat (dated 342 or 341 BC) ended the supremacy of Wei."
+ },
+ {
+  "key": "xuzhou-meeting",
+  "type": "event",
+  "title": "Meeting at Xuzhou",
+  "time": "-333",
+  "summary": "King Hui of Wei and King Wei of Qi recognised each other as kings, openly breaking with Zhou's sole kingship.",
+  "importance": 5,
+  "location": "shandong",
+  "participants": [
+   {
+    "key": "qi",
+    "role": "signatory"
+   },
+   {
+    "key": "wei-state",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "qin-conquest-of-ba-and-shu",
+  "type": "event",
+  "title": "Qin conquest of Ba and Shu",
+  "time": "-315",
+  "summary": "Sima Cuo conquered the Sichuan basin, doubling Qin's land and food.",
+  "importance": 7,
+  "location": "ba-shu",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "king-huiwen-of-qin",
+    "role": "commander",
+    "side": "Qin"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   },
+   {
+    "name": "Shu",
+    "result": "lost land"
+   }
+  ]
+ },
+ {
+  "key": "abdication-of-king-kuai-of-yan",
+  "type": "event",
+  "title": "Abdication of King Kuai of Yan",
+  "time": "-315",
+  "summary": "King Kuai handed the throne of Yan to his minister Zizhi in imitation of the sage-kings, provoking civil war.",
+  "importance": 5,
+  "location": "ji-city",
+  "participants": [
+   {
+    "key": "zizhi",
+    "role": "ruler crowned"
+   }
+  ]
+ },
+ {
+  "key": "qi-invasion-of-yan",
+  "type": "event",
+  "title": "Qi invasion of Yan",
+  "time": "-313",
+  "summary": "King Xuan of Qi invaded Yan during its civil war and occupied it; Zizhi was killed.",
+  "importance": 6,
+  "location": "yan-land",
+  "participants": [
+   {
+    "key": "king-xuan-of-qi",
+    "role": "commander",
+    "side": "Qi"
+   },
+   {
+    "key": "qi",
+    "role": "combatant",
+    "side": "Qi"
+   },
+   {
+    "key": "yan",
+    "role": "combatant",
+    "side": "Yan"
+   },
+   {
+    "key": "zizhi",
+    "role": "victim",
+    "side": "Yan",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qi",
+    "result": "won"
+   },
+   {
+    "name": "Yan",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "zizhi"
+  ]
+ },
+ {
+  "key": "battle-of-danyang",
+  "type": "event",
+  "title": "Battle of Danyang",
+  "time": "-311",
+  "summary": "Qin routed Chu, captured its general Qu Gai and took Hanzhong.",
+  "importance": 6,
+  "location": "danyang",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "chu",
+    "role": "combatant",
+    "side": "Chu"
+   },
+   {
+    "key": "zhang-yi",
+    "role": "instigator",
+    "side": "Qin"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "won"
+   },
+   {
+    "name": "Chu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "hu-clothing-reform",
+  "type": "event",
+  "title": "Reform of 'barbarian dress and mounted archery'",
+  "time": "-306",
+  "summary": "King Wuling of Zhao made his army adopt nomad trousers and horse archery.",
+  "importance": 6,
+  "location": "handan",
+  "participants": [
+   {
+    "key": "zhao",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-mausoleum",
+  "type": "event",
+  "title": "Building of the Mausoleum",
+  "time": "c.-352..c.-349",
+  "summary": "Artemisia completed the tomb of Mausolus with sculptures by Scopas and others; it became one of the Seven Wonders.",
+  "importance": 7,
+  "location": "halicarnassus",
+  "participants": [
+   {
+    "key": "artemisia-ii",
+    "role": "patron"
+   },
+   {
+    "key": "mausolus",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "death-of-mausolus",
+  "type": "event",
+  "title": "Death of Mausolus",
+  "time": "-352",
+  "summary": "Mausolus died; his widow and sister Artemisia ruled after him.",
+  "importance": 5,
+  "location": "halicarnassus",
+  "participants": [
+   {
+    "key": "mausolus",
+    "role": "the person"
+   },
+   {
+    "key": "artemisia-ii",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "mausolus"
+  ]
+ },
+ {
+  "key": "aristotle-at-mieza",
+  "type": "event",
+  "title": "Aristotle teaches Alexander",
+  "time": "-342..-339",
+  "summary": "Philip brought Aristotle to Mieza to teach Alexander and the sons of the Macedonian nobles.",
+  "importance": 7,
+  "location": "macedonia",
+  "participants": [
+   {
+    "key": "aristotle",
+    "role": "leader"
+   },
+   {
+    "key": "alexander-the-great",
+    "role": "witness"
+   },
+   {
+    "key": "philip-ii",
+    "role": "patron"
+   },
+   {
+    "key": "hephaestion",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "voyage-of-pytheas",
+  "type": "event",
+  "title": "Voyage of Pytheas",
+  "time": "c.-324",
+  "summary": "Pytheas of Massalia sailed round Britain and heard of Thule, the land of the midnight sun.",
+  "importance": 6,
+  "location": "atlantic-ocean",
+  "participants": [
+   {
+    "key": "pytheas",
+    "role": "leader"
+   }
+  ],
+  "places": [
+   {
+    "key": "massalia",
+    "role": "origin"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-garden",
+  "type": "event",
+  "title": "Founding of the Garden",
+  "time": "-305",
+  "summary": "Epicurus bought a garden in Athens and founded his school.",
+  "importance": 5,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "epicurus",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "olympic-games",
+  "type": "event",
+  "title": "Olympic games",
+  "time": "-775..",
+  "summary": "The four-yearly festival of Zeus at Olympia, the greatest of the Greek games.",
+  "importance": 7,
+  "location": "olympia",
+  "fields": {
+   "recurs": "Every four years at the second full moon after the summer solstice"
+  }
+ }
+]

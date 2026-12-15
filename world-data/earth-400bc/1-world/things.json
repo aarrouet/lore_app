@@ -1,0 +1,377 @@
+[
+ {
+  "key": "republic-plato",
+  "type": "thing",
+  "title": "Republic",
+  "time": "c.-374..",
+  "summary": "Plato's dialogue on justice and the ideal city ruled by philosopher-kings.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "apology",
+  "type": "thing",
+  "title": "Apology of Socrates",
+  "time": "c.-394..",
+  "summary": "Plato's version of Socrates' defence speech at his trial.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "anabasis",
+  "type": "thing",
+  "title": "Anabasis",
+  "time": "c.-369..",
+  "summary": "Xenophon's account of the march of the Ten Thousand.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "cyropaedia",
+  "type": "thing",
+  "title": "Cyropaedia",
+  "time": "c.-369..",
+  "summary": "Xenophon's idealised education of Cyrus the Great.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "politics-aristotle",
+  "type": "thing",
+  "title": "Politics",
+  "time": "c.-329..",
+  "summary": "Aristotle's study of constitutions and the city.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "nicomachean-ethics",
+  "type": "thing",
+  "title": "Nicomachean Ethics",
+  "time": "c.-329..",
+  "summary": "Aristotle's lectures on virtue and happiness.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "poetics",
+  "type": "thing",
+  "title": "Poetics",
+  "time": "c.-334..",
+  "summary": "Aristotle's treatise on tragedy and epic.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "panegyricus",
+  "type": "thing",
+  "title": "Panegyricus",
+  "time": "-379..",
+  "summary": "Isocrates' speech urging the Greeks to unite against Persia.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "philippics",
+  "type": "thing",
+  "title": "Philippics",
+  "time": "-350..-340",
+  "summary": "Demosthenes' speeches against Philip II.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "on-the-crown",
+  "type": "thing",
+  "title": "On the Crown",
+  "time": "-329..",
+  "summary": "Demosthenes' defence of his career against Aeschines.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "dyskolos",
+  "type": "thing",
+  "title": "Dyskolos",
+  "time": "-315..",
+  "summary": "Menander's comedy 'The Grouch', winner at the Lenaia of 316 BC.",
+  "importance": 4,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "characters-theophrastus",
+  "type": "thing",
+  "title": "Characters",
+  "time": "c.-318..",
+  "summary": "Theophrastus' thirty sketches of human types.",
+  "importance": 4,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "mencius-book",
+  "type": "thing",
+  "title": "Mencius",
+  "time": "c.-299..",
+  "summary": "The recorded conversations of Mencius.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "zhuangzi-book",
+  "type": "thing",
+  "title": "Zhuangzi",
+  "time": "c.-299..",
+  "summary": "The book of Zhuangzi, whose inner chapters go back to him.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "book-of-lord-shang",
+  "type": "thing",
+  "title": "Book of Lord Shang",
+  "time": "c.-329..",
+  "summary": "Legalist writings of Shang Yang's school.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "sun-bin-art-of-war",
+  "type": "thing",
+  "title": "Sun Bin's Art of War",
+  "time": "c.-329..",
+  "summary": "The military treatise of Sun Bin, lost until bamboo slips were found in 1972.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "arthashastra",
+  "type": "thing",
+  "title": "Arthashastra",
+  "time": "c.-299..",
+  "summary": "Treatise on statecraft attributed to Kautilya; its present form is later than the Mauryas.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "laozi-book",
+  "type": "thing",
+  "title": "Laozi (Daodejing)",
+  "time": "c.-399..",
+  "summary": "The classic of the Way and its power; an early version was buried at Guodian about 300 BC.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "aphrodite-of-knidos",
+  "type": "artifact",
+  "title": "Aphrodite of Knidos",
+  "time": "c.-349..",
+  "summary": "Praxiteles' marble Aphrodite, the first monumental female nude, bought by Cnidus.",
+  "importance": 6,
+  "fields": {
+   "material": "Marble"
+  }
+ },
+ {
+  "key": "alexander-sarcophagus",
+  "type": "artifact",
+  "title": "Alexander Sarcophagus",
+  "time": "c.-310..",
+  "summary": "Carved marble sarcophagus from Sidon showing Alexander hunting and fighting, probably made for King Abdalonymus.",
+  "importance": 5,
+  "fields": {
+   "material": "Pentelic marble"
+  }
+ },
+ {
+  "key": "vergina-larnax",
+  "type": "artifact",
+  "title": "Golden larnax of Vergina",
+  "time": "c.-335..",
+  "summary": "Gold casket with the Macedonian star found in Tomb II at Aegae; whose bones it held is debated.",
+  "importance": 5,
+  "fields": {
+   "material": "Gold"
+  }
+ },
+ {
+  "key": "derveni-krater",
+  "type": "artifact",
+  "title": "Derveni krater",
+  "time": "c.-329..",
+  "summary": "Gilded bronze volute krater with Dionysiac scenes, found in a Macedonian tomb.",
+  "importance": 4,
+  "fields": {
+   "material": "Bronze and tin"
+  }
+ },
+ {
+  "key": "derveni-papyrus",
+  "type": "artifact",
+  "title": "Derveni papyrus",
+  "time": "c.-339..",
+  "summary": "The oldest surviving European book, an Orphic commentary half-burned on a funeral pyre.",
+  "importance": 5,
+  "fields": {
+   "material": "Papyrus"
+  }
+ },
+ {
+  "key": "gordian-knot",
+  "type": "artifact",
+  "title": "Gordian knot",
+  "time": "c.-699..-332",
+  "summary": "The knot tying the ox-cart of King Gordias at Gordium, which Alexander cut or untied in 333 BC.",
+  "importance": 5,
+  "fields": {
+   "material": "Cornel bark"
+  }
+ },
+ {
+  "key": "shang-yang-measure",
+  "type": "artifact",
+  "title": "Shang Yang's square sheng",
+  "time": "-343..",
+  "summary": "Bronze measuring vessel inscribed with Shang Yang's standard volume of 344 BC.",
+  "importance": 4,
+  "fields": {
+   "material": "Bronze"
+  }
+ },
+ {
+  "key": "athena-parthenos",
+  "type": "artifact",
+  "title": "Athena Parthenos",
+  "time": "-437..",
+  "summary": "Phidias' gold-and-ivory statue of Athena in the Parthenon.",
+  "importance": 6,
+  "fields": {
+   "material": "Gold and ivory"
+  }
+ },
+ {
+  "key": "statue-of-zeus-olympia",
+  "type": "artifact",
+  "title": "Statue of Zeus at Olympia",
+  "time": "c.-434..",
+  "summary": "Phidias' seated gold-and-ivory Zeus, one of the Seven Wonders.",
+  "importance": 7,
+  "fields": {
+   "material": "Gold and ivory"
+  }
+ },
+ {
+  "key": "chu-silk-manuscript",
+  "type": "artifact",
+  "title": "Chu silk manuscript",
+  "time": "c.-299..",
+  "summary": "Silk text on cosmology and the calendar, buried in a Chu tomb near Changsha.",
+  "importance": 4,
+  "fields": {
+   "material": "Silk"
+  }
+ },
+ {
+  "key": "guodian-slips",
+  "type": "artifact",
+  "title": "Guodian bamboo slips",
+  "time": "c.-299..",
+  "summary": "Bamboo texts buried in a Chu tomb about 300 BC, with the earliest version of the Laozi and lost Confucian works.",
+  "importance": 5,
+  "fields": {
+   "material": "Bamboo"
+  }
+ },
+ {
+  "key": "laurion-silver",
+  "type": "resource",
+  "title": "Laurion silver",
+  "time": "-20000..",
+  "summary": "The silver mines of southern Attica, worked by slaves, that paid for Athens' fleets.",
+  "importance": 5
+ },
+ {
+  "key": "pangaion-gold",
+  "type": "resource",
+  "title": "Gold of Pangaion",
+  "time": "-20000..",
+  "summary": "The gold mines seized by Philip II, worth 1,000 talents a year.",
+  "importance": 5
+ },
+ {
+  "key": "tyrian-purple",
+  "type": "resource",
+  "title": "Tyrian purple",
+  "time": "-20000..",
+  "summary": "The costly dye of the Phoenician cities.",
+  "importance": 5
+ },
+ {
+  "key": "silk",
+  "type": "resource",
+  "title": "Silk",
+  "time": "-20000..",
+  "summary": "Woven silk, a monopoly of China.",
+  "importance": 5
+ },
+ {
+  "key": "iron",
+  "type": "resource",
+  "title": "Iron",
+  "time": "-20000..",
+  "summary": "The common metal of tools and weapons.",
+  "importance": 5
+ },
+ {
+  "key": "lebanon-timber",
+  "type": "resource",
+  "title": "Lebanon timber",
+  "time": "-20000..",
+  "summary": "Cedar and pine of the Lebanon for shipbuilding.",
+  "importance": 5
+ },
+ {
+  "key": "macedonian-timber",
+  "type": "resource",
+  "title": "Macedonian timber",
+  "time": "-20000..",
+  "summary": "Fir and pine for oars and hulls, sought by Athens.",
+  "importance": 5
+ }
+]

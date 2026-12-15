@@ -1,0 +1,993 @@
+[
+ {
+  "key": "ancient-greek",
+  "type": "language",
+  "title": "Ancient Greek",
+  "time": "c.-1600..",
+  "summary": "The language of the Hellenes, written in Attic, Ionic, Doric and Aeolic dialects; Attic-based Koine spread with Alexander.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Hellenic"
+   }
+  ]
+ },
+ {
+  "key": "ancient-macedonian",
+  "type": "language",
+  "title": "Ancient Macedonian",
+  "time": "c.-1000..",
+  "summary": "The speech of the Macedonians, closely related to Greek; the court used Attic Greek.",
+  "importance": 5
+ },
+ {
+  "key": "old-persian",
+  "type": "language",
+  "title": "Old Persian",
+  "time": "c.-600..",
+  "summary": "The language of the Persians, written in cuneiform in royal inscriptions.",
+  "importance": 7
+ },
+ {
+  "key": "aramaic",
+  "type": "language",
+  "title": "Aramaic",
+  "time": "c.-1100..",
+  "summary": "The Semitic language used as the administrative lingua franca of the Persian Empire.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Imperial Aramaic"
+   }
+  ]
+ },
+ {
+  "key": "egyptian-language",
+  "type": "language",
+  "title": "Egyptian",
+  "time": "c.-3200..",
+  "summary": "The language of Egypt, written in hieroglyphs and in the cursive Demotic script.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Demotic Egyptian"
+   }
+  ]
+ },
+ {
+  "key": "phoenician-language",
+  "type": "language",
+  "title": "Phoenician and Punic",
+  "time": "c.-1200..",
+  "summary": "The Canaanite language of Tyre, Sidon and Carthage.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Punic"
+   }
+  ]
+ },
+ {
+  "key": "latin",
+  "type": "language",
+  "title": "Latin",
+  "time": "c.-700..",
+  "summary": "The language of Latium and Rome.",
+  "importance": 7
+ },
+ {
+  "key": "etruscan-language",
+  "type": "language",
+  "title": "Etruscan",
+  "time": "c.-700..",
+  "summary": "The non-Indo-European language of the Etruscans.",
+  "importance": 6
+ },
+ {
+  "key": "oscan",
+  "type": "language",
+  "title": "Oscan",
+  "time": "c.-500..",
+  "summary": "The Italic language of the Samnites and Campanians.",
+  "importance": 5
+ },
+ {
+  "key": "gaulish",
+  "type": "language",
+  "title": "Gaulish",
+  "time": "c.-500..",
+  "summary": "The Celtic speech of Gaul and the Po plain.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Celtic"
+   }
+  ]
+ },
+ {
+  "key": "scythian-language",
+  "type": "language",
+  "title": "Scythian",
+  "time": "c.-800..",
+  "summary": "The East Iranian language of the steppe nomads.",
+  "importance": 5
+ },
+ {
+  "key": "thracian-language",
+  "type": "language",
+  "title": "Thracian",
+  "time": "c.-1000..",
+  "summary": "The language of the Thracians, known from a few inscriptions.",
+  "importance": 5
+ },
+ {
+  "key": "illyrian-language",
+  "type": "language",
+  "title": "Illyrian",
+  "time": "c.-1000..",
+  "summary": "The poorly known language of the Illyrians.",
+  "importance": 4
+ },
+ {
+  "key": "akkadian",
+  "type": "language",
+  "title": "Akkadian (Late Babylonian)",
+  "time": "c.-2500..",
+  "summary": "The old language of Mesopotamia, by now kept mostly by scribes and temple scholars.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Late Babylonian"
+   }
+  ]
+ },
+ {
+  "key": "hebrew",
+  "type": "language",
+  "title": "Hebrew",
+  "time": "c.-1000..",
+  "summary": "The language of the Judean scriptures and temple, alongside spoken Aramaic.",
+  "importance": 6
+ },
+ {
+  "key": "bactrian-language",
+  "type": "language",
+  "title": "Eastern Iranian (Bactrian and Sogdian)",
+  "time": "c.-800..",
+  "summary": "The East Iranian speech of Bactria and Sogdiana.",
+  "importance": 5
+ },
+ {
+  "key": "sanskrit",
+  "type": "language",
+  "title": "Sanskrit",
+  "time": "c.-1500..",
+  "summary": "The sacred and learned language of the Vedas, given its classical grammar by Panini.",
+  "importance": 8
+ },
+ {
+  "key": "prakrit",
+  "type": "language",
+  "title": "Prakrit (Magadhi)",
+  "time": "c.-600..",
+  "summary": "The spoken Middle Indo-Aryan languages, used by the Buddhists and Jains.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Magadhi"
+   }
+  ]
+ },
+ {
+  "key": "old-chinese",
+  "type": "language",
+  "title": "Old Chinese",
+  "time": "c.-1250..",
+  "summary": "The language of the Huaxia states, written in regional variants of the Chinese script.",
+  "importance": 9
+ },
+ {
+  "key": "libyan-language",
+  "type": "language",
+  "title": "Libyan",
+  "time": "c.-1000..",
+  "summary": "The Berber speech of the Libyan and Numidian peoples.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "Numidian"
+   }
+  ]
+ },
+ {
+  "key": "greek-alphabet",
+  "type": "concept",
+  "title": "Greek alphabet",
+  "time": "c.-800..",
+  "summary": "The alphabet of the Greeks; Athens adopted the Ionic (Euclidean) form in 403/402 BC.",
+  "importance": 7,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "phoenician-alphabet",
+  "type": "concept",
+  "title": "Phoenician alphabet",
+  "time": "c.-1050..",
+  "summary": "The 22-letter consonantal alphabet from which the Greek, Aramaic and Hebrew scripts descend.",
+  "importance": 7,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "aramaic-script",
+  "type": "concept",
+  "title": "Aramaic script",
+  "time": "c.-800..",
+  "summary": "The script of the Persian chancery, ancestor of the square Hebrew and the Kharosthi scripts.",
+  "importance": 7,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "cuneiform",
+  "type": "concept",
+  "title": "Cuneiform",
+  "time": "c.-3200..",
+  "summary": "Wedge-shaped writing on clay, still used by Babylonian temple scholars for astronomy and omens.",
+  "importance": 6,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "old-persian-cuneiform",
+  "type": "concept",
+  "title": "Old Persian cuneiform",
+  "time": "c.-520..",
+  "summary": "The semi-syllabic cuneiform created for Achaemenid royal inscriptions; last used under Artaxerxes III.",
+  "importance": 5,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "egyptian-scripts",
+  "type": "concept",
+  "title": "Hieroglyphs and Demotic",
+  "time": "c.-3200..",
+  "summary": "Egypt's monumental hieroglyphs and the cursive Demotic of everyday documents.",
+  "importance": 6,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "latin-alphabet",
+  "type": "concept",
+  "title": "Latin alphabet",
+  "time": "c.-700..",
+  "summary": "The alphabet of Rome, taken from the Etruscans and the Greeks of Cumae.",
+  "importance": 6,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "etruscan-alphabet",
+  "type": "concept",
+  "title": "Etruscan alphabet",
+  "time": "c.-700..",
+  "summary": "A Greek-derived alphabet written right to left.",
+  "importance": 5,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "kharosthi",
+  "type": "concept",
+  "title": "Kharosthi",
+  "time": "c.-400..",
+  "summary": "A right-to-left script of Gandhara derived from Aramaic; its earliest securely dated use is from the third century BC.",
+  "importance": 5,
+  "tags": [
+   "script"
+  ],
+  "status": "draft"
+ },
+ {
+  "key": "chinese-script",
+  "type": "concept",
+  "title": "Chinese script",
+  "time": "c.-1250..",
+  "summary": "The logographic writing of the Huaxia states, written in regional forms on bamboo, silk and bronze until Qin unified it.",
+  "importance": 8,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "king-of-macedon",
+  "type": "title",
+  "title": "King of Macedon",
+  "time": "c.-700..",
+  "summary": "Basileus of the Macedonians, acclaimed by the army.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Basileus of the Macedonians"
+   }
+  ]
+ },
+ {
+  "key": "great-king",
+  "type": "title",
+  "title": "Great King",
+  "time": "-549..-329",
+  "summary": "King of Kings, the Achaemenid ruler of the Persian Empire.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "King of Kings"
+   },
+   {
+    "name": "Shahanshah"
+   },
+   {
+    "name": "Xshayathiya xshayathiyanam"
+   }
+  ]
+ },
+ {
+  "key": "satrap",
+  "type": "title",
+  "title": "Satrap",
+  "time": "-549..",
+  "summary": "Governor of a province of the Persian Empire, kept by Alexander and his successors.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Xshacapavan"
+   }
+  ]
+ },
+ {
+  "key": "pharaoh",
+  "type": "title",
+  "title": "Pharaoh",
+  "time": "c.-3100..",
+  "summary": "King of Upper and Lower Egypt.",
+  "importance": 8
+ },
+ {
+  "key": "king-of-sparta",
+  "type": "title",
+  "title": "King of Sparta",
+  "time": "c.-900..",
+  "summary": "One of the two hereditary kings of Sparta, of the Agiad and Eurypontid houses.",
+  "importance": 6
+ },
+ {
+  "key": "ephor",
+  "type": "title",
+  "title": "Ephor",
+  "time": "c.-750..",
+  "summary": "One of the five annual overseers of Sparta.",
+  "importance": 5
+ },
+ {
+  "key": "archon",
+  "type": "title",
+  "title": "Archon",
+  "time": "c.-683..",
+  "summary": "One of the nine annual magistrates of Athens; the eponymous archon gave his name to the year.",
+  "importance": 5
+ },
+ {
+  "key": "strategos",
+  "type": "title",
+  "title": "Strategos",
+  "time": "c.-501..",
+  "summary": "General, one of ten elected each year in Athens; also a general elsewhere in Greece.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "General"
+   }
+  ]
+ },
+ {
+  "key": "boeotarch",
+  "type": "title",
+  "title": "Boeotarch",
+  "time": "c.-447..",
+  "summary": "One of the elected generals of the Boeotian League.",
+  "importance": 5
+ },
+ {
+  "key": "tyrant-of-syracuse",
+  "type": "title",
+  "title": "Tyrant of Syracuse",
+  "time": "c.-485..",
+  "summary": "Sole ruler of Syracuse, usually with the title of general with full powers (strategos autokrator).",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Archon of Sicily"
+   }
+  ]
+ },
+ {
+  "key": "suffete",
+  "type": "title",
+  "title": "Suffete",
+  "time": "c.-500..",
+  "summary": "One of the two annual chief magistrates of Carthage.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Shophet"
+   }
+  ]
+ },
+ {
+  "key": "consul",
+  "type": "title",
+  "title": "Consul",
+  "time": "-508..",
+  "summary": "One of the two annual chief magistrates of Rome.",
+  "importance": 7
+ },
+ {
+  "key": "consular-tribune",
+  "type": "title",
+  "title": "Military tribune with consular power",
+  "time": "-443..-366",
+  "summary": "Roman chief magistrates who replaced the consuls in many years until 367 BC.",
+  "importance": 5
+ },
+ {
+  "key": "dictator",
+  "type": "title",
+  "title": "Dictator",
+  "time": "-500..",
+  "summary": "Roman magistrate with supreme power for six months in an emergency.",
+  "importance": 6
+ },
+ {
+  "key": "tribune-of-the-plebs",
+  "type": "title",
+  "title": "Tribune of the plebs",
+  "time": "-493..",
+  "summary": "Protector of the Roman plebeians, sacrosanct, with a veto.",
+  "importance": 5
+ },
+ {
+  "key": "censor",
+  "type": "title",
+  "title": "Censor",
+  "time": "-442..",
+  "summary": "Roman magistrate who took the census and let public contracts.",
+  "importance": 5
+ },
+ {
+  "key": "pontifex-maximus",
+  "type": "title",
+  "title": "Pontifex Maximus",
+  "time": "c.-700..",
+  "summary": "Chief priest of the Roman state religion.",
+  "importance": 5
+ },
+ {
+  "key": "hegemon",
+  "type": "title",
+  "title": "Hegemon of the Greeks",
+  "time": "-336..",
+  "summary": "Leader of the League of Corinth, held by Philip II and Alexander.",
+  "importance": 6
+ },
+ {
+  "key": "king-of-asia",
+  "type": "title",
+  "title": "King of Asia",
+  "time": "-330..",
+  "summary": "Title proclaimed by Alexander after Gaugamela and later claimed by Antigonus.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Lord of Asia"
+   }
+  ]
+ },
+ {
+  "key": "hellenistic-basileus",
+  "type": "title",
+  "title": "King (Basileus)",
+  "time": "-305..",
+  "summary": "The royal title taken by Antigonus, Demetrius, Ptolemy, Seleucus, Lysimachus and Cassander in 306–305 BC.",
+  "importance": 7
+ },
+ {
+  "key": "regent-of-the-empire",
+  "type": "title",
+  "title": "Regent of the empire",
+  "time": "-322..-309",
+  "summary": "Guardian of the kings and of the empire after Alexander's death (epimeletes).",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Epimeletes"
+   }
+  ]
+ },
+ {
+  "key": "son-of-heaven",
+  "type": "title",
+  "title": "Son of Heaven",
+  "time": "c.-1046..",
+  "summary": "King of Zhou, nominal ruler of all under Heaven.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Tianzi"
+   },
+   {
+    "name": "King of Zhou"
+   }
+  ]
+ },
+ {
+  "key": "wang",
+  "type": "title",
+  "title": "King (Wang)",
+  "time": "c.-1046..",
+  "summary": "The royal title, kept for the Zhou until the great lords took it from the 330s BC.",
+  "importance": 7
+ },
+ {
+  "key": "gong",
+  "type": "title",
+  "title": "Duke (Gong)",
+  "time": "c.-1046..",
+  "summary": "The highest rank of Zhou nobility, held by rulers of Qin and Qi.",
+  "importance": 5
+ },
+ {
+  "key": "hou",
+  "type": "title",
+  "title": "Marquess (Hou)",
+  "time": "c.-1046..",
+  "summary": "The Zhou noble rank of the rulers of Wei, Zhao and Han before they called themselves kings.",
+  "importance": 5
+ },
+ {
+  "key": "xiang",
+  "type": "title",
+  "title": "Chancellor (Xiang)",
+  "time": "c.-500..",
+  "summary": "Chief minister of a Warring State.",
+  "importance": 5
+ },
+ {
+  "key": "raja-of-magadha",
+  "type": "title",
+  "title": "King of Magadha",
+  "time": "c.-700..",
+  "summary": "Raja of Magadha, overlord of the Ganges plain.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Raja"
+   },
+   {
+    "name": "Samrat"
+   }
+  ]
+ },
+ {
+  "key": "high-priest-of-jerusalem",
+  "type": "title",
+  "title": "High Priest of Jerusalem",
+  "time": "c.-515..",
+  "summary": "Head of the temple and leader of the Judean community.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Kohen Gadol"
+   }
+  ]
+ },
+ {
+  "key": "king-of-the-scythians",
+  "type": "title",
+  "title": "King of the Scythians",
+  "time": "c.-700..",
+  "summary": "Ruler of the Royal Scythians of the Pontic steppe.",
+  "importance": 5
+ },
+ {
+  "key": "king-of-the-odrysians",
+  "type": "title",
+  "title": "King of the Odrysians",
+  "time": "c.-480..",
+  "summary": "Overlord of the Thracian tribes.",
+  "importance": 5
+ },
+ {
+  "key": "king-of-epirus",
+  "type": "title",
+  "title": "King of the Molossians",
+  "time": "c.-500..",
+  "summary": "Aeacid king of the Molossians of Epirus.",
+  "importance": 5
+ },
+ {
+  "key": "athenian-democracy",
+  "type": "government",
+  "title": "Athenian democracy",
+  "time": "-507..",
+  "summary": "The assembly of all male citizens decides; most offices are filled by lot, the generals by election.",
+  "importance": 7
+ },
+ {
+  "key": "spartan-constitution",
+  "type": "government",
+  "title": "Spartan mixed constitution",
+  "time": "c.-750..",
+  "summary": "Two hereditary kings lead the army; five annual ephors and a council of elders govern.",
+  "importance": 6
+ },
+ {
+  "key": "boeotian-federal-democracy",
+  "type": "government",
+  "title": "Boeotian federal democracy",
+  "time": "-378..",
+  "summary": "An assembly of Boeotians and elected boeotarchs, led by Thebes.",
+  "importance": 5
+ },
+ {
+  "key": "hegemonic-league",
+  "type": "government",
+  "title": "Hegemonic league",
+  "time": "c.-550..",
+  "summary": "Allied cities send delegates to a council but follow a leading power, the hegemon.",
+  "importance": 5
+ },
+ {
+  "key": "macedonian-kingship",
+  "type": "government",
+  "title": "Macedonian kingship",
+  "time": "c.-700..",
+  "summary": "A hereditary king of the Argead house, acclaimed by the army and ruling with his Companions.",
+  "importance": 6
+ },
+ {
+  "key": "achaemenid-kingship",
+  "type": "government",
+  "title": "Achaemenid kingship",
+  "time": "-549..",
+  "summary": "The Great King rules by the will of Ahuramazda through satraps, royal roads and a Aramaic-writing chancery.",
+  "importance": 7
+ },
+ {
+  "key": "satrapal-rule",
+  "type": "government",
+  "title": "Satrapal rule",
+  "time": "-549..",
+  "summary": "A governor appointed by the king holds a province, its taxes and its troops.",
+  "importance": 5
+ },
+ {
+  "key": "pharaonic-kingship",
+  "type": "government",
+  "title": "Pharaonic kingship",
+  "time": "c.-3100..",
+  "summary": "A divine king rules Egypt through temples and scribes.",
+  "importance": 6
+ },
+ {
+  "key": "greek-tyranny",
+  "type": "government",
+  "title": "Tyranny",
+  "time": "c.-650..",
+  "summary": "One man holds power by force, usually as general with full powers, supported by mercenaries.",
+  "importance": 5
+ },
+ {
+  "key": "carthaginian-republic",
+  "type": "government",
+  "title": "Carthaginian republic",
+  "time": "c.-480..",
+  "summary": "Two annual suffetes, a council of elders and the Hundred and Four, dominated by rich families.",
+  "importance": 6
+ },
+ {
+  "key": "roman-constitution",
+  "type": "government",
+  "title": "Roman republican constitution",
+  "time": "-508..",
+  "summary": "Annual magistrates elected by the assemblies, a Senate of former magistrates, and plebeian tribunes.",
+  "importance": 7
+ },
+ {
+  "key": "city-kingship",
+  "type": "government",
+  "title": "City kingship",
+  "time": "c.-1500..",
+  "summary": "A hereditary king rules a single city and its land, often as a vassal.",
+  "importance": 5
+ },
+ {
+  "key": "tribal-confederation",
+  "type": "government",
+  "title": "Tribal confederation",
+  "time": "c.-1000..",
+  "summary": "Free warriors of related tribes raise war leaders from their leading families.",
+  "importance": 5
+ },
+ {
+  "key": "steppe-kingship",
+  "type": "government",
+  "title": "Steppe kingship",
+  "time": "c.-800..",
+  "summary": "A royal clan of mounted nomads rules subject tribes.",
+  "importance": 5
+ },
+ {
+  "key": "zhou-feudal-kingship",
+  "type": "government",
+  "title": "Zhou feudal kingship",
+  "time": "c.-1046..",
+  "summary": "The Son of Heaven reigns over hereditary lords who no longer obey him.",
+  "importance": 6
+ },
+ {
+  "key": "warring-states-monarchy",
+  "type": "government",
+  "title": "Warring States monarchy",
+  "time": "c.-450..",
+  "summary": "A ruler governs through appointed ministers and counties instead of hereditary fiefs.",
+  "importance": 6
+ },
+ {
+  "key": "magadhan-monarchy",
+  "type": "government",
+  "title": "Magadhan monarchy",
+  "time": "c.-600..",
+  "summary": "A hereditary king rules through ministers, a standing army and a tax-collecting bureaucracy.",
+  "importance": 6
+ },
+ {
+  "key": "hellenistic-kingship",
+  "type": "government",
+  "title": "Hellenistic kingship",
+  "time": "-322..",
+  "summary": "A Macedonian general rules spear-won land as a personal king through an army and Greek officials.",
+  "importance": 6
+ },
+ {
+  "key": "temple-province",
+  "type": "government",
+  "title": "Temple province",
+  "time": "c.-515..",
+  "summary": "A high priest and a governor rule a small temple community under a foreign empire.",
+  "importance": 5
+ },
+ {
+  "key": "property-oligarchy",
+  "type": "government",
+  "title": "Property oligarchy",
+  "time": "c.-599..",
+  "summary": "Only citizens above a property threshold have full rights.",
+  "importance": 4
+ },
+ {
+  "key": "greek-democracy",
+  "type": "government",
+  "title": "Greek democracy",
+  "time": "c.-499..",
+  "summary": "An assembly of citizens elects magistrates and decides war and peace.",
+  "importance": 4
+ },
+ {
+  "key": "sarissa",
+  "type": "technology",
+  "title": "Sarissa",
+  "time": "c.-357..",
+  "summary": "The 5–6 metre pike of the Macedonian phalanx, introduced by Philip II.",
+  "importance": 7
+ },
+ {
+  "key": "macedonian-phalanx",
+  "type": "concept",
+  "title": "Macedonian phalanx",
+  "time": "c.-357..",
+  "summary": "A deep block of pikemen holding the enemy while the cavalry strikes.",
+  "importance": 7
+ },
+ {
+  "key": "oblique-order",
+  "type": "concept",
+  "title": "Oblique order",
+  "time": "-370..",
+  "summary": "Epaminondas' tactic of massing one wing deep and refusing the other.",
+  "importance": 6
+ },
+ {
+  "key": "catapult",
+  "type": "technology",
+  "title": "Catapult",
+  "time": "-398..",
+  "summary": "Mechanical arrow-shooter invented by Dionysius I's engineers at Syracuse in 399 BC, improved into torsion engines under Philip II.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Gastraphetes"
+   },
+   {
+    "name": "Torsion catapult"
+   }
+  ]
+ },
+ {
+  "key": "quinquereme",
+  "type": "technology",
+  "title": "Quinquereme",
+  "time": "c.-397..",
+  "summary": "The 'five', a larger warship than the trireme, first built at Syracuse under Dionysius I.",
+  "importance": 6
+ },
+ {
+  "key": "trireme",
+  "type": "technology",
+  "title": "Trireme",
+  "time": "c.-649..",
+  "summary": "The oared warship with three banks of rowers that dominated Greek naval war.",
+  "importance": 6
+ },
+ {
+  "key": "helepolis",
+  "type": "technology",
+  "title": "Helepolis",
+  "time": "-304..",
+  "summary": "The giant armoured siege tower of Demetrius at Rhodes, about 40 m high.",
+  "importance": 5
+ },
+ {
+  "key": "crossbow",
+  "type": "technology",
+  "title": "Crossbow",
+  "time": "c.-449..",
+  "summary": "Bronze-triggered crossbow of the Warring States, decisive at Maling.",
+  "importance": 6
+ },
+ {
+  "key": "cast-iron",
+  "type": "technology",
+  "title": "Cast iron",
+  "time": "c.-499..",
+  "summary": "Chinese blast-furnace iron used for tools and weapons.",
+  "importance": 6
+ },
+ {
+  "key": "manipular-legion",
+  "type": "concept",
+  "title": "Manipular legion",
+  "time": "c.-339..",
+  "summary": "The flexible Roman battle order of maniples, adopted during the Samnite wars.",
+  "importance": 6
+ },
+ {
+  "key": "war-elephants",
+  "type": "technology",
+  "title": "War elephants",
+  "time": "c.-499..",
+  "summary": "Trained Indian elephants used in battle by Indian kings and, after 326 BC, by the Successors.",
+  "importance": 7
+ },
+ {
+  "key": "legalism",
+  "type": "concept",
+  "title": "Legalism",
+  "time": "c.-399..",
+  "summary": "The Chinese doctrine that order rests on strict laws, rewards and punishments, not on virtue.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Fajia"
+   }
+  ]
+ },
+ {
+  "key": "syllogistic",
+  "type": "concept",
+  "title": "Aristotelian logic",
+  "time": "c.-349..",
+  "summary": "Aristotle's formal logic of the syllogism.",
+  "importance": 7
+ },
+ {
+  "key": "concentric-spheres",
+  "type": "concept",
+  "title": "Homocentric spheres",
+  "time": "c.-369..",
+  "summary": "Eudoxus' model of planetary motion with nested rotating spheres.",
+  "importance": 5
+ },
+ {
+  "key": "koine",
+  "type": "concept",
+  "title": "Koine Greek",
+  "time": "c.-329..",
+  "summary": "The common Greek, based on Attic, that spread across Alexander's empire.",
+  "importance": 6
+ },
+ {
+  "key": "licinian-sextian-laws",
+  "type": "law",
+  "title": "Licinian–Sextian laws",
+  "time": "-366..",
+  "summary": "Roman laws of 367 BC that opened the consulship to plebeians and limited holdings of public land.",
+  "importance": 7
+ },
+ {
+  "key": "decree-of-aristoteles",
+  "type": "law",
+  "title": "Decree of Aristoteles",
+  "time": "-376..",
+  "summary": "The Athenian charter of the Second Athenian League, inscribed in 378/377 BC.",
+  "importance": 6
+ },
+ {
+  "key": "exiles-decree",
+  "type": "law",
+  "title": "Exiles Decree",
+  "time": "-323..",
+  "summary": "Alexander's order of 324 BC that Greek cities take back their exiles.",
+  "importance": 6
+ },
+ {
+  "key": "lex-genucia",
+  "type": "law",
+  "title": "Lex Genucia",
+  "time": "-341..",
+  "summary": "Roman law of 342 BC said to require that one consul be plebeian and to ban interest.",
+  "importance": 5
+ },
+ {
+  "key": "lex-poetelia",
+  "type": "law",
+  "title": "Lex Poetelia Papiria",
+  "time": "-325..",
+  "summary": "Roman law that abolished debt bondage (nexum), dated 326 BC by Livy.",
+  "importance": 5
+ },
+ {
+  "key": "lex-ogulnia",
+  "type": "law",
+  "title": "Lex Ogulnia",
+  "time": "-299..",
+  "summary": "Roman law of 300 BC that opened the colleges of pontiffs and augurs to plebeians.",
+  "importance": 5
+ },
+ {
+  "key": "qin-statutes",
+  "type": "law",
+  "title": "Statutes of Qin",
+  "time": "-355..",
+  "summary": "The legal code of Qin drawn up by Shang Yang: mutual responsibility, ranks of merit and harsh punishments.",
+  "importance": 7
+ },
+ {
+  "key": "kings-peace-terms",
+  "type": "law",
+  "title": "Terms of the King's Peace",
+  "time": "-385..",
+  "summary": "The rescript of Artaxerxes II giving Asia and Cyprus to Persia and autonomy to all other Greek cities.",
+  "importance": 6
+ }
+]
