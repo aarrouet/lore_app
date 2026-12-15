@@ -1572,15 +1572,24 @@ export class WorldDb {
    */
   assignGroupKinds(ids?: string[]): void {
     if (!this.blocks.slots().some((s) => s.id === "group-kind")) return;
-    const rows = (
-      ids
-        ? ids.map((id) => this.db.prepare("SELECT id, type FROM entries WHERE id = ?").get(id))
-        : this.db.prepare("SELECT id, type FROM entries").all()
-    ) as ({ id: string; type: string } | undefined)[];
-    for (const r of rows) {
-      if (!r) continue;
-      const kind = Object.entries(GROUP_TYPE_KINDS).find(([t]) => this.typeIsA(r.type, t))?.[1];
-      if (kind) this.addPicksWhereEmpty(r.id, [kind]);
+    const types = this.types().map((t) => t.id);
+    const slotOf = new Map(this.blocks.blocks().map((b) => [b.id, b.slot]));
+    for (const [root, kind] of Object.entries(GROUP_TYPE_KINDS)) {
+      const under = types.filter((t) => this.typeIsA(t, root));
+      if (!under.length) continue;
+      const marks = under.map(() => "?").join(", ");
+      const rows = (
+        ids
+          ? ids.length
+            ? this.db
+                .prepare(
+                  `SELECT id FROM entries WHERE type IN (${marks}) AND id IN (${ids.map(() => "?").join(", ")})`,
+                )
+                .all(...under, ...ids)
+            : []
+          : this.db.prepare(`SELECT id FROM entries WHERE type IN (${marks})`).all(...under)
+      ) as { id: string }[];
+      for (const r of rows) this.addPicksWhereEmpty(r.id, [kind], slotOf);
     }
   }
 
@@ -1625,8 +1634,11 @@ export class WorldDb {
   }
 
   /** Pick these blocks for an entry, each in a slot where it picks nothing yet. */
-  private addPicksWhereEmpty(id: string, blocks: readonly string[]): void {
-    const slotOf = new Map(this.blocks.blocks().map((b) => [b.id, b.slot]));
+  private addPicksWhereEmpty(
+    id: string,
+    blocks: readonly string[],
+    slotOf = new Map(this.blocks.blocks().map((b) => [b.id, b.slot])),
+  ): void {
     const used = new Set(
       (this.db.prepare("SELECT slot FROM picks WHERE entry_id = ?").all(id) as { slot: string }[]).map(
         (x) => x.slot,
@@ -1656,6 +1668,7 @@ export class WorldDb {
     const ready = old.filter((id) => LEGACY_TYPES[id]!.blocks.every((b) => known.has(b)));
     old.splice(0, old.length, ...ready);
     if (!old.length || !this.blocks.slots().some((s) => s.id === "form" || s.id === "nature")) return;
+    const slotOf = new Map(this.blocks.blocks().map((b) => [b.id, b.slot]));
     this.db.transaction(() => {
       const parent = new Map(types.map((t) => [t.id, t.parent]));
       const target = (id: string) => LEGACY_TYPES[id]!.type;
@@ -1667,7 +1680,7 @@ export class WorldDb {
         }
       for (const id of old) {
         const rows = this.db.prepare("SELECT id FROM entries WHERE type = ?").all(id) as { id: string }[];
-        for (const r of rows) this.addPicksWhereEmpty(r.id, LEGACY_TYPES[id]!.blocks);
+        for (const r of rows) this.addPicksWhereEmpty(r.id, LEGACY_TYPES[id]!.blocks, slotOf);
         this.db.prepare("UPDATE entries SET type = ? WHERE type = ?").run(target(id), id);
         this.db.prepare("UPDATE OR IGNORE field_defs SET type = ? WHERE type = ?").run(target(id), id);
         this.db.prepare("DELETE FROM field_defs WHERE type = ?").run(id);
