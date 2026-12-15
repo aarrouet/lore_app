@@ -1,0 +1,30 @@
+{
+  "name": "Orrun (example world)",
+  "levels": ["1-world", "2-arn"],
+  "calendars": [
+    {
+      "id": "ember-reckoning",
+      "name": "Ember Reckoning",
+      "isStandard": true,
+      "epochDay": 0,
+      "weekdays": ["Firstday", "Ashday", "Mirrorday", "Stillday", "Lastday"],
+      "weekAnchor": { "day": 0, "weekday": 0 },
+      "months": [
+        { "name": "Kindle", "days": 30 },
+        { "name": "Thaw", "days": 30 },
+        { "name": "Seedfall", "days": 30 },
+        { "name": "Highsun", "days": 30 },
+        { "name": "Harvest", "days": 30 },
+        { "name": "Embertide", "days": 30 },
+        { "name": "Frost", "days": 30 },
+        { "name": "Longdark", "days": 30 },
+        { "name": "Weeping", "days": 30 },
+        { "name": "Returning", "days": 30 },
+        { "name": "Glass", "days": 30 },
+        { "name": "Last Light", "days": 30 },
+        { "name": "Ash Days", "days": 5 }
+      ],
+      "leap": { "month": 12, "days": 1, "rules": [{ "every": 4, "isLeap": true }] }
+    }
+  ]
+}

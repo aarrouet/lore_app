@@ -1,0 +1,63 @@
+[
+  {
+    "key": "orrun",
+    "type": "place",
+    "title": "Orrun",
+    "time": "-20000..",
+    "importance": 9,
+    "summary": "The known world: one great continent ringed by the Glass Sea.",
+    "body": "Orrun is the whole of the known world. Its heart is the [[arn-valley]], its edge the [[glass-sea]]."
+  },
+  {
+    "key": "arn-valley",
+    "type": "place",
+    "title": "Arn Valley",
+    "time": "-20000..",
+    "importance": 7,
+    "parents": [{ "key": "orrun" }],
+    "summary": "A broad river valley, the breadbasket of Orrun.",
+    "fields": {
+      "climate": "Temperate",
+      "population": [
+        { "value": 40000, "time": "400..900" },
+        { "value": 120000, "time": "900.." }
+      ]
+    }
+  },
+  {
+    "key": "silverrun",
+    "type": "place",
+    "title": "Silverrun",
+    "time": "-20000..",
+    "importance": 6,
+    "parents": [{ "key": "arn-valley" }],
+    "summary": "The river that waters the Arn Valley and runs to the Glass Sea.",
+    "fields": { "mouth": { "entry": "glass-sea" } }
+  },
+  {
+    "key": "glass-sea",
+    "type": "place",
+    "title": "Glass Sea",
+    "time": "-20000..",
+    "importance": 8,
+    "parents": [{ "key": "orrun" }],
+    "summary": "A still, mirror-calm sea that sings at dusk."
+  },
+  {
+    "key": "harrowgate",
+    "type": "place",
+    "title": "Harrowgate",
+    "aliases": [{ "name": "Harrow Ford", "time": "412..640" }],
+    "time": "412..",
+    "importance": 7,
+    "parents": [{ "key": "arn-valley" }],
+    "summary": "Walled river city at the last ford of the Silverrun.",
+    "fields": {
+      "population": [
+        { "value": 800, "time": "412..700" },
+        { "value": 15000, "time": "700.." }
+      ],
+      "founders": { "entry": "house-varrow" }
+    }
+  }
+]

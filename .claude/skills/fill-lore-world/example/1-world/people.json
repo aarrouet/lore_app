@@ -1,0 +1,45 @@
+[
+  {
+    "key": "ember",
+    "type": "person",
+    "title": "Ember",
+    "time": "-20000..",
+    "importance": 10,
+    "summary": "The flame that remembers; god of the Church of the Ember.",
+    "fields": { "symbols": "A coal that never cools" }
+  },
+  {
+    "key": "aldric-varrow",
+    "type": "person",
+    "title": "Aldric Varrow",
+    "aliases": [{ "name": "Aldric the Kindler" }],
+    "time": "478..561",
+    "importance": 8,
+    "summary": "First king of Orrun.",
+    "fields": {
+      "gender": "Male",
+      "house": { "entry": "house-varrow" },
+      "titles": [{ "value": { "entry": "king-of-orrun" }, "time": "520..561" }],
+      "species": { "entry": "human" },
+      "death_place": { "entry": "harrowgate" }
+    }
+  },
+  {
+    "key": "mirela-varrow",
+    "type": "person",
+    "title": "Mirela Varrow",
+    "time": "503..590",
+    "importance": 7,
+    "summary": "Aldric's daughter, second queen of Orrun.",
+    "fields": { "gender": "Female", "house": { "entry": "house-varrow" }, "species": { "entry": "human" } }
+  },
+  {
+    "key": "ilsa-venn",
+    "type": "person",
+    "title": "Ilsa Venn",
+    "time": "490..",
+    "importance": 6,
+    "summary": "Echo-singer who became ageless in 540 and still advises the crown.",
+    "fields": { "magic_tradition": { "entry": "echo-singing" }, "species": { "entry": "human" } }
+  }
+]

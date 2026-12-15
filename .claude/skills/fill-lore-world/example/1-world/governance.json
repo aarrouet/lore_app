@@ -1,0 +1,43 @@
+{
+  "reigns": [
+    {
+      "polity": "kingdom-of-orrun",
+      "rulers": ["aldric-varrow"],
+      "title": "King",
+      "how": "conquest",
+      "time": "520-06-01..561-11-02",
+      "event": "crowning-of-aldric"
+    },
+    {
+      "polity": "kingdom-of-orrun",
+      "rulers": ["mirela-varrow"],
+      "title": "Queen",
+      "how": "inheritance",
+      "time": "561-11-02..590",
+      "event": "death-of-aldric"
+    }
+  ],
+  "members": [
+    { "polity": "kingdom-of-orrun", "member": "arnish", "standing": "primary", "time": "520.." },
+    {
+      "polity": "kingdom-of-orrun",
+      "member": "emberite-orthodoxy",
+      "standing": "state faith",
+      "time": "520.."
+    },
+    { "polity": "lamplighters-guild", "member": "aldric-varrow", "standing": "honorary", "time": "540..561" }
+  ],
+  "offices": [
+    { "polity": "kingdom-of-orrun", "office": "Court echo-singer", "holder": "ilsa-venn", "time": "540.." }
+  ],
+  "subjects": [
+    {
+      "subject": "duchy-of-arn",
+      "overlord": "kingdom-of-orrun",
+      "kind": "vassal",
+      "obligation": "high",
+      "terms": "Levies and a tenth of the harvest",
+      "time": "561..1124"
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { WorldIndex, needsStartDate } from "@lore/core";
-import { checkConsistency, loadEarth, loadFixtureWorld } from "./index.js";
+import { FIXTURES_DIR, checkConsistency, loadEarth, loadFixtureWorld } from "./index.js";
 
 function makeWorld(files: Record<string, unknown>): string {
   const dir = mkdtempSync(join(tmpdir(), "lore-fixture-"));
@@ -89,5 +89,25 @@ describe("start dates", () => {
       (e) => needsStartDate(e.type, earth.data.types) && e.time?.start == null,
     );
     expect(missing.map((e) => e.id)).toEqual([]);
+  });
+});
+
+describe("the example world of the fill-lore-world skill", () => {
+  const dir = join(FIXTURES_DIR, "../../.claude/skills/fill-lore-world/example");
+  const example = loadFixtureWorld(dir);
+
+  it("loads every file kind and passes every check", () => {
+    expect(checkConsistency(new WorldIndex(example.data))).toEqual([]);
+    expect(example.data.researchTags).toHaveLength(1);
+  });
+
+  it("links events to the things they enact and the changes they explain", () => {
+    const treaty = example.data.events.find((e) => e.entry === "treaty-of-harrowgate")!;
+    expect(treaty.parts.filter((p) => p.part === "thing").map((p) => p.entry)).toEqual([
+      "charter-of-harrowgate",
+    ]);
+    expect(treaty.changes.map((c) => c.kind).sort()).toEqual(["coverage", "coverage", "end", "start"]);
+    const battle = example.data.events.find((e) => e.entry === "battle-of-silverrun")!;
+    expect(battle.sides.map((s) => s.forces)).toEqual([9000, 6000]);
   });
 });

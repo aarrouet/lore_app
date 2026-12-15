@@ -1,0 +1,21 @@
+[
+  {
+    "key": "night-of-lamps",
+    "type": "event",
+    "title": "Night of Lamps",
+    "time": "1130-09-02",
+    "importance": 4,
+    "location": "lamp-quarter",
+    "participants": [
+      {
+        "key": "bram-oake",
+        "role": "host"
+      },
+      {
+        "key": "lamplighters-guild",
+        "role": "host"
+      }
+    ],
+    "summary": "Every lamp in the quarter is lit to celebrate the charter."
+  }
+]

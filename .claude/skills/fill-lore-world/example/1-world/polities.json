@@ -1,0 +1,33 @@
+[
+  {
+    "key": "kingdom-of-orrun",
+    "type": "state",
+    "title": "Kingdom of Orrun",
+    "time": "520..",
+    "importance": 8,
+    "summary": "The realm of House Varrow, ruled from Harrowgate.",
+    "fields": {
+      "capital": [{ "value": { "entry": "harrowgate" }, "time": "520.." }],
+      "government_type": { "entry": "ember-monarchy" },
+      "religion": { "entry": "emberite-orthodoxy" },
+      "motto": "The flame remembers."
+    },
+    "body": "Founded when [[aldric-varrow]] was crowned at [[harrowgate]], the kingdom spread along the [[silverrun]]."
+  },
+  {
+    "key": "duchy-of-arn",
+    "type": "province",
+    "title": "Duchy of Arn",
+    "time": "561..1130-08-30",
+    "importance": 6,
+    "summary": "The kingdom's richest duchy, until it broke away."
+  },
+  {
+    "key": "arnish-league",
+    "type": "state",
+    "title": "Arnish League",
+    "time": "1130-09-01..",
+    "importance": 6,
+    "summary": "The free duchy and its towns, independent since the Valley War."
+  }
+]
