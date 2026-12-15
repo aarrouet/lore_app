@@ -58,7 +58,7 @@ describe("when a relation holds", () => {
     const p = (id: string) => DEFAULT_RELATION_KINDS.find((k) => k.id === id)!.persistence;
     expect(p("parent_of")).toBe("permanent");
     expect(p("born_in")).toBe("permanent");
-    expect(p("participated_in")).toBe("permanent");
+    expect(p("led_to")).toBe("permanent");
     expect(p("friend_of")).toBe("lasting");
     expect(p("ruler_of")).toBe("lasting");
     expect(p("spouse_of")).toBe("lasting");

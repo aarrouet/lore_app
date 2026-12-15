@@ -19,6 +19,7 @@ export * from "./people-banks.js";
 export * from "./place-banks.js";
 export * from "./legacy-types.js";
 export * from "./group-banks.js";
+export * from "./event-banks.js";
 export * from "./holdings.js";
 export * from "./classify.js";
 export * from "./importance.js";

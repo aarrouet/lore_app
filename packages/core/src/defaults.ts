@@ -4,6 +4,7 @@ import { PERSISTENCES } from "./relations.js";
 import { PEOPLE_FIELDS } from "./people-banks.js";
 import { PLACE_FIELDS } from "./place-banks.js";
 import { GROUP_FIELDS } from "./group-banks.js";
+import { EVENT_FIELDS } from "./event-banks.js";
 
 export const FAMILIES = [
   "place",
@@ -75,9 +76,6 @@ export const DEFAULT_TYPES: readonly EntryType[] = [
   t("occupation", "Occupation", "idea", "idea"),
   // Time
   t("event", "Event", "time"),
-  t("war", "War", "time", "event"),
-  t("battle", "Battle", "time", "event"),
-  t("treaty", "Treaty", "time", "event"),
   t("era", "Era", "time"),
   // Meta
   t("note", "Note", "meta"),
@@ -127,6 +125,10 @@ export const PERMANENT_KINDS: readonly string[] = [
   "created",
   "caused",
   "participated_in",
+  "led_to",
+  "answered",
+  "ended",
+  "commemorates",
 ];
 
 export const DEFAULT_RELATION_KINDS: readonly RelationKind[] = [
@@ -157,8 +159,12 @@ export const DEFAULT_RELATION_KINDS: readonly RelationKind[] = [
   k("lives_in", "lives in", "home of", "location"),
   k("owns", "owns", "owned by", "ownership"),
   k("created", "created", "created by", "ownership"),
-  k("participated_in", "took part in", "had participant", "event"),
+  // Who took part in an event is on the event itself (see EventPartSchema).
   k("caused", "caused", "caused by", "event"),
+  k("led_to", "led to", "followed from", "event"),
+  k("answered", "answered", "answered by", "event"),
+  k("ended", "ended", "ended by", "event"),
+  k("commemorates", "commemorates", "commemorated by", "event"),
 ];
 
 export const FIELD_KINDS = ["text", "number", "entry", "choice"] as const;
@@ -352,6 +358,7 @@ const BASE_FIELDS: readonly FieldDef[] = [
   ...PEOPLE_FIELDS,
   ...PLACE_FIELDS,
   ...GROUP_FIELDS,
+  ...EVENT_FIELDS,
 ];
 
 export const DEFAULT_FIELDS: readonly FieldDef[] = BASE_FIELDS.map(withTargets);

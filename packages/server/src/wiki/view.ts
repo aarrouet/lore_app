@@ -18,6 +18,7 @@ import { type PersonViewOptions, lifeText, personView } from "./person.js";
 import { territoryView } from "./territory.js";
 import { polityView } from "./polity.js";
 import { blocksView } from "./blocks.js";
+import { eventView, lifeEvents } from "./event.js";
 
 export interface Ref {
   id: string;
@@ -137,14 +138,10 @@ export function entryView(w: WorldDb, id: string, t: number, opts: PersonViewOpt
       start: held.range.start,
     };
   });
-  const isParticipation = (r: { kind: string }) => r.kind === "participated_in";
-  const allRelations = all.filter((r) => !isParticipation(r));
+  const allRelations = all;
   const relations = allRelations.filter((r) => r.current);
-  /** Events a character or group took part in, or the participants of an event; always all of them. */
-  const participation = all
-    .filter(isParticipation)
-    .map((r) => ({ ...r, time: r.otherTime }))
-    .sort((a, b) => (a.start ?? -Infinity) - (b.start ?? -Infinity));
+  /** The events this entry took part in, or was a place or thing of, oldest first. */
+  const participation = isEvent ? [] : lifeEvents(w, id, t, ref, fmt);
 
   const detail = isEvent ? w.eventDetail(id) : undefined;
   const linkIds = extractMentions(e.body);
@@ -212,6 +209,8 @@ export function entryView(w: WorldDb, id: string, t: number, opts: PersonViewOpt
     relations,
     allRelations,
     participation,
+    /** An event's kind, participants by side, places, things, changes and warnings. */
+    event: isEvent ? eventView(w, id, t, ref, fmt) : null,
     children: isPlace || isFaith ? w.childrenAt(id, t).map((c) => ref(c.id)) : [],
     isFaith,
     events: isPlace ? dated(w.eventsInside(id)) : [],

@@ -59,7 +59,6 @@ export const TAGGING_RELATIONS = [
   "ruler_of",
   "leader_of",
   "owes_fealty_to",
-  "participated_in",
   "holy_site_of",
   "owns",
 ] as const;
@@ -67,8 +66,8 @@ export const TAGGING_RELATIONS = [
 /**
  * Where automatic tags come from, as SQL giving (entry, target, via, valid_start, valid_end):
  * members of a group or polity, office holders, rulers, entry fields that name an entry, where an
- * event happened, whatever an entry covers or holds on the map, and relations such as born in,
- * lives in, member of or took part in.
+ * event happened, whatever an entry covers or holds on the map, who took part in an event, an
+ * event's other places, and relations such as born in, lives in or member of.
  */
 const AUTO_SOURCES = [
   `SELECT member_id AS entry, polity_id AS target, 'member (' || standing || ')' AS via, valid_start, valid_end FROM memberships`,
@@ -80,6 +79,11 @@ const AUTO_SOURCES = [
   `SELECT entry_id AS entry, location_id AS target, 'where it happened' AS via, NULL AS valid_start, NULL AS valid_end
      FROM event_details WHERE location_id IS NOT NULL`,
   `SELECT holder_id AS entry, place_id AS target, '@layer:' || layer AS via, valid_start, valid_end FROM coverages`,
+  // Who took part in an event is tagged with it; the event with its other places.
+  `SELECT entry_id AS entry, event_id AS target, 'took part' || coalesce(' (' || role || ')', '') AS via, NULL AS valid_start, NULL AS valid_end
+     FROM event_parts WHERE part = 'participant'`,
+  `SELECT event_id AS entry, entry_id AS target, coalesce(role, 'place') AS via, NULL AS valid_start, NULL AS valid_end
+     FROM event_parts WHERE part = 'place'`,
   `SELECT r.from_id AS entry, r.to_id AS target, k.forward AS via, r.valid_start, r.valid_end
      FROM relations r JOIN relation_kinds k ON k.id = r.kind WHERE r.kind IN (${TAGGING_RELATIONS.map((k) => `'${k}'`).join(", ")})`,
 ];
@@ -181,7 +185,10 @@ export class ResearchDb {
       `SELECT place_id AS id FROM coverages c WHERE holder_id = @id AND layer = 'control'${at === undefined ? "" : ` AND ${heldAt("c")}`}`,
     );
     // Events count as inside the place where they happened.
-    const events = this.db.prepare("SELECT entry_id AS id FROM event_details WHERE location_id = @id");
+    const events = this.db.prepare(
+      `SELECT entry_id AS id FROM event_details WHERE location_id = @id
+       UNION SELECT event_id FROM event_parts WHERE entry_id = @id AND part = 'place'`,
+    );
     const queue = [...targets];
     while (queue.length) {
       const id = queue.pop()!;

@@ -74,6 +74,12 @@ import {
   GROUP_PRESETS,
   GROUP_SLOTS,
   GROUP_TYPE_KINDS,
+  EVENT_BLOCKS,
+  EVENT_FIELDS,
+  EVENT_PRESETS,
+  EVENT_SLOTS,
+  type EventDetail,
+  guessEventKind,
   HOLDINGS_LAYER,
   kindPicks,
   kindBlocks,
@@ -110,6 +116,7 @@ import {
   TransitionInputSchema,
 } from "./input.js";
 import { ResearchDb } from "./research-db.js";
+import { EventsDb } from "./events-db.js";
 import { SPANNED_TABLES, WORLD_MIGRATIONS, migrate } from "./schema.js";
 
 /** SQL condition "row is valid at @t" for a table alias. */
@@ -212,6 +219,7 @@ export class WorldDb {
   readonly blocks: BlockStore;
   /** Research tags: entries tagged with places, groups or any other entry. */
   readonly research: ResearchDb;
+  readonly events: EventsDb;
 
   private constructor(db: Database.Database) {
     this.db = db;
@@ -260,6 +268,12 @@ export class WorldDb {
       requireEntry: (id, what) => this.requireEntry(id, what),
       fieldLabel: (key) => this.fieldDefs().find((f) => f.key === key)?.label ?? key,
       layerName: (id) => this.layerName(id),
+    });
+    this.events = new EventsDb(db, {
+      requireEntry: (id, what) => this.requireEntry(id, what),
+      isEvent: (id) => this.typeIsA(this.entryInfo(id)?.type ?? "", "event"),
+      isA: (id, type) => this.entryIsA(id, type),
+      title: (id) => this.entryInfo(id)?.title ?? id,
     });
   }
 
@@ -421,6 +435,7 @@ export class WorldDb {
     w.upgradePolities();
     w.upgradeBlocks();
     w.retireLegacyTypes();
+    w.upgradeEvents();
     w.syncFieldDefs();
     return w;
   }
@@ -743,6 +758,28 @@ export class WorldDb {
             .run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0, k.persistence);
         this.setMeta("faith-fields-added", "1");
       }
+      if (this.getMeta("event-banks") === undefined) {
+        if (this.types().some((t) => t.id === "event")) {
+          this.blocks.addLibrary({
+            slots: [...EVENT_SLOTS],
+            blocks: [...EVENT_BLOCKS],
+            presets: [...EVENT_PRESETS],
+          });
+          const insField = this.db.prepare(
+            "INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort, when_blocks) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+          );
+          for (const f of EVENT_FIELDS)
+            insField.run(f.type, f.key, f.label, f.kind, 0, null, f.sort, JSON.stringify(f.when ?? []));
+          const insKind = this.db.prepare(
+            "INSERT OR IGNORE INTO relation_kinds (id, forward, reverse, category, symmetric, persistence) VALUES (?, ?, ?, ?, ?, ?)",
+          );
+          for (const k of DEFAULT_RELATION_KINDS.filter((x) =>
+            ["led_to", "answered", "ended", "commemorates"].includes(x.id),
+          ))
+            insKind.run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0, k.persistence);
+        }
+        this.setMeta("event-banks", "1");
+      }
       if (this.getMeta("scale-banks") === undefined) {
         this.upgradeScaleBanks();
         this.setMeta("scale-banks", "1");
@@ -1051,7 +1088,10 @@ export class WorldDb {
       const insEvent = this.db.prepare(
         "INSERT INTO event_details (entry_id, location_id, parent_event_id) VALUES (?, ?, ?)",
       );
-      for (const d of data.events) insEvent.run(d.entry, d.location ?? null, d.parent ?? null);
+      for (const d of data.events) {
+        if (d.location || d.parent) insEvent.run(d.entry, d.location ?? null, d.parent ?? null);
+        this.events.insertDetail(d);
+      }
       for (const r of data.researchTags) this.research.insert(r);
       for (const t of data.transitions) this.insertTransition(t);
       this.people.insertAll(converted.people);
@@ -1085,6 +1125,7 @@ export class WorldDb {
       this.assignGroupKinds();
     })();
     this.retireLegacyTypes();
+    this.upgradeEvents();
     this.syncFieldDefs();
     // Every imported entry starts with one version, so later edits can be undone back to it.
     const insRev = this.db.prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)");
@@ -1140,17 +1181,7 @@ export class WorldDb {
       researchTags: spanned<SpannedRow & { id: string; entry_id: string; target_id: string }>(
         "SELECT * FROM research_tags ORDER BY rowid",
       ).map((r) => ({ id: r.id, entry: r.entry_id, target: r.target_id, ...rowRange(r) })),
-      events: (
-        this.db.prepare("SELECT * FROM event_details ORDER BY entry_id").all() as {
-          entry_id: string;
-          location_id: string | null;
-          parent_event_id: string | null;
-        }[]
-      ).map((d) => ({
-        entry: d.entry_id,
-        ...(d.location_id ? { location: d.location_id } : {}),
-        ...(d.parent_event_id ? { parent: d.parent_event_id } : {}),
-      })),
+      events: this.eventData(),
       transitions: this.transitions(),
       people: this.people.data(),
       territory: this.territory.data(),
@@ -1565,7 +1596,7 @@ export class WorldDb {
         if (
           !block ||
           !slot ||
-          !["nature", "form", "group-kind"].includes(slot.id) ||
+          !["nature", "form", "group-kind", "event-kind"].includes(slot.id) ||
           !slot.appliesTo.some((t) => this.typeIsA(type, t))
         )
           throw new InputError(`"${kind}" is not a nature or form for a ${type}`);
@@ -1575,6 +1606,14 @@ export class WorldDb {
       this.requireStartDate(id);
       this.assignPlaceDefaults([id]);
       this.assignGroupKinds([id]);
+      // An event given no kind gets the one its title gives away ("Battle of", "Treaty of").
+      if (this.typeIsA(type, "event")) {
+        const guess = guessEventKind(this.entryInfo(id)?.title ?? "");
+        const hasKind = this.db
+          .prepare("SELECT 1 FROM picks WHERE entry_id = ? AND slot = 'event-kind'")
+          .get(id);
+        if (guess && !hasKind) this.addPicksWhereEmpty(id, guess);
+      }
     })();
     return id;
   }
@@ -1705,6 +1744,55 @@ export class WorldDb {
   }
 
   /**
+   * Events, once their banks are in: "took part in" relations become participants, and events
+   * with no kind get the one their title gives away ("Battle of", "Treaty of"), once.
+   */
+  private upgradeEvents(): void {
+    if (!this.types().some((t) => t.id === "event")) return;
+    this.events.convertParticipations();
+    if (this.getMeta("event-kinds-guessed") !== undefined) return;
+    if (!this.blocks.slots().some((x) => x.id === "event-kind")) return;
+    this.db.transaction(() => {
+      const slotOf = new Map(this.blocks.blocks().map((b) => [b.id, b.slot]));
+      const under = this.typeAndDescendants("event");
+      const rows = this.db
+        .prepare(
+          `SELECT id, title FROM entries WHERE type IN (SELECT value FROM json_each(?))
+           AND id NOT IN (SELECT entry_id FROM picks WHERE slot = 'event-kind')`,
+        )
+        .all(JSON.stringify(under)) as { id: string; title: string }[];
+      for (const r of rows) {
+        const guess = guessEventKind(r.title);
+        if (guess) this.addPicksWhereEmpty(r.id, guess, slotOf);
+      }
+      this.setMeta("event-kinds-guessed", "1");
+    })();
+  }
+
+  /** Every event's location, parent, parts, sides and changes, for an export. */
+  private eventData(): EventDetail[] {
+    const details = new Map(
+      (
+        this.db.prepare("SELECT * FROM event_details").all() as {
+          entry_id: string;
+          location_id: string | null;
+          parent_event_id: string | null;
+        }[]
+      ).map((d) => [d.entry_id, d]),
+    );
+    const ids = [...new Set([...details.keys(), ...this.events.eventIds()])].sort();
+    return ids.map((id) => {
+      const d = details.get(id);
+      return {
+        entry: id,
+        ...(d?.location_id ? { location: d.location_id } : {}),
+        ...(d?.parent_event_id ? { parent: d.parent_event_id } : {}),
+        ...this.events.data(id),
+      };
+    });
+  }
+
+  /**
    * Old types that natures and forms replaced (Character, Deity, City, Region, Ruin...): their
    * entries become People and Places with the matching picks (a Deity is Divine, a City a
    * Settlement, a Ruin a ruined Structure), types made under them move up, and the old types go.
@@ -1713,7 +1801,10 @@ export class WorldDb {
     const types = this.types();
     const family = new Map(types.map((t) => [t.id, t.family]));
     const old = Object.keys(LEGACY_TYPES).filter(
-      (id) => family.get(id) === LEGACY_TYPES[id]!.type && family.has(LEGACY_TYPES[id]!.type),
+      (id) =>
+        family.has(id) &&
+        family.has(LEGACY_TYPES[id]!.type) &&
+        (family.get(id) === LEGACY_TYPES[id]!.type || this.typeIsA(id, LEGACY_TYPES[id]!.type)),
     );
     const known = new Set(this.blocks.blocks().map((b) => b.id));
     const ready = old.filter((id) => LEGACY_TYPES[id]!.blocks.every((b) => known.has(b)));
@@ -2530,6 +2621,15 @@ export class WorldDb {
         "SELECT parent_event_id AS other FROM event_details WHERE entry_id = @id AND parent_event_id IS NOT NULL",
       ),
       () => "part of",
+    );
+    // Who and what an event involves, and the events an entry took part in.
+    add(
+      q("SELECT entry_id AS other, coalesce(role, part) AS name FROM event_parts WHERE event_id = @id"),
+      (r) => r.name,
+    );
+    add(
+      q("SELECT event_id AS other, coalesce(role, part) AS name FROM event_parts WHERE entry_id = @id"),
+      (r) => `took part (${r.name})`,
     );
     add(q("SELECT to_id AS other FROM mentions WHERE from_id = @id"), () => "mentioned");
     add(

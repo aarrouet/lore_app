@@ -17,6 +17,7 @@ import { group, slot } from "./banks-kit.js";
 import { PEOPLE_BLOCKS, PEOPLE_PRESETS, PEOPLE_SLOTS } from "./people-banks.js";
 import { PLACE_BLOCKS, PLACE_PRESETS, PLACE_SLOTS } from "./place-banks.js";
 import { GROUP_BLOCKS, GROUP_KINDS, GROUP_PRESETS, GROUP_SLOTS } from "./group-banks.js";
+import { EVENT_BLOCKS, EVENT_PRESETS, EVENT_SLOTS } from "./event-banks.js";
 
 const Id = z.string().regex(/^[a-z][a-z0-9-]*$/);
 
@@ -194,6 +195,7 @@ export const DEFAULT_SLOTS: readonly Slot[] = [
   ...PEOPLE_SLOTS,
   ...PLACE_SLOTS,
   ...GROUP_SLOTS,
+  ...EVENT_SLOTS,
 ];
 
 const coast = { text: "Covers an island or a sea", coversPlaceType: ["terrain-coast", "form-waterbody"] };
@@ -736,6 +738,7 @@ export const DEFAULT_BLOCKS: readonly Block[] = [
   ...PEOPLE_BLOCKS,
   ...PLACE_BLOCKS,
   ...GROUP_BLOCKS,
+  ...EVENT_BLOCKS,
 ];
 
 export const DEFAULT_PRESETS: readonly Preset[] = [
@@ -812,6 +815,7 @@ export const DEFAULT_PRESETS: readonly Preset[] = [
   ...PEOPLE_PRESETS,
   ...PLACE_PRESETS,
   ...GROUP_PRESETS,
+  ...EVENT_PRESETS,
 ];
 
 /* ------------------------------- the checks ----------------------------- */

@@ -101,10 +101,58 @@ export const ResearchTagSchema = z.object({
 });
 export type ResearchTag = z.infer<typeof ResearchTagSchema>;
 
+/** What an entry is to an event: someone who took part, a place with a role, a thing or idea. */
+export const EVENT_PARTS = ["participant", "place", "thing"] as const;
+
+export const EventPartSchema = z.object({
+  id: z.string().min(1).optional(),
+  entry: z.string().min(1),
+  part: z.enum(EVENT_PARTS),
+  /** Commander, signatory; theatre, origin; created, stolen. Any word. */
+  role: z.string().optional(),
+  /** The name of the side a participant was on (see sides). */
+  side: z.string().optional(),
+  /** What came of it for them: killed, crowned, exiled. */
+  outcome: z.string().optional(),
+  note: z.string().optional(),
+});
+export type EventPart = z.infer<typeof EventPartSchema>;
+
+/** A named side of a battle or a treaty, with its own result and forces. */
+export const EventSideSchema = z.object({
+  name: z.string().min(1),
+  result: z.string().optional(),
+  forces: z.number().int().nonnegative().optional(),
+});
+export type EventSide = z.infer<typeof EventSideSchema>;
+
+/**
+ * Dated changes an event explains: a coverage, a reign, an office, a membership, a pick, or an
+ * entry's start or end. The change keeps its own date.
+ */
+export const EVENT_CHANGE_KINDS = [
+  "coverage",
+  "reign",
+  "office",
+  "membership",
+  "pick",
+  "start",
+  "end",
+] as const;
+export const EventChangeSchema = z.object({
+  kind: z.enum(EVENT_CHANGE_KINDS),
+  /** The row's id; for a start or an end, the entry's. */
+  row: z.string().min(1),
+});
+export type EventChange = z.infer<typeof EventChangeSchema>;
+
 export const EventDetailSchema = z.object({
   entry: z.string().min(1),
   location: z.string().optional(),
   parent: z.string().optional(),
+  parts: z.array(EventPartSchema).default([]),
+  sides: z.array(EventSideSchema).default([]),
+  changes: z.array(EventChangeSchema).default([]),
 });
 export type EventDetail = z.infer<typeof EventDetailSchema>;
 

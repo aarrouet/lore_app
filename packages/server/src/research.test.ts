@@ -47,7 +47,7 @@ beforeAll(async () => {
   await post("/research-tags", { entry: "catherine", target: "paris", time: "1533..1589" });
   await entry("council", "event", { location: "florence", time: "1439" });
   await entry("gemistos", "person");
-  await post("/relations", { kind: "participated_in", from: "gemistos", to: "council" });
+  await post("/entries/council/event-parts", { entry: "gemistos", role: "council member" });
 });
 
 describe("research tags", () => {

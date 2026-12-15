@@ -29,13 +29,6 @@ export function checkConsistency(world: WorldIndex): Issue[] {
   for (const r of world.data.relations) {
     const from = world.require(r.from);
     const to = world.require(r.to);
-    if (r.kind === "participated_in") {
-      // A participant must exist at some point during the event.
-      if (to.time && from.time && !overlaps(from.time, to.time.start ?? -Infinity, to.time.end ?? Infinity)) {
-        add("participant-not-alive", r.from, `${from.title} does not exist during ${to.title}`);
-      }
-      continue;
-    }
     if (!r.valid || r.valid.start === null) continue;
     for (const side of [from, to]) {
       if (side.time && !overlaps(side.time, r.valid.start, r.valid.start + 1)) {
@@ -49,6 +42,18 @@ export function checkConsistency(world: WorldIndex): Issue[] {
   }
 
   for (const d of world.data.events) {
+    const event = world.require(d.entry);
+    for (const p of d.parts) {
+      if (p.part !== "participant") continue;
+      // A participant must exist at some point during the event.
+      const who = world.require(p.entry);
+      if (
+        event.time &&
+        who.time &&
+        !overlaps(who.time, event.time.start ?? -Infinity, event.time.end ?? Infinity)
+      )
+        add("participant-not-alive", p.entry, `${who.title} does not exist during ${event.title}`);
+    }
     if (!d.parent) continue;
     const child = world.require(d.entry);
     const parent = world.require(d.parent);

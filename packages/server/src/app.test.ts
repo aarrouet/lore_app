@@ -157,9 +157,9 @@ describe("entries", () => {
 
   it("lists the events someone took part in with full date ranges", async () => {
     const view = (await call("GET", url(`/entries/charles-v/view?t=${t(1520)}`))).body;
-    const events = view.participation.map((p: any) => p.other.id);
+    const events = view.participation.map((p: any) => p.event.id);
     expect(events.indexOf("diet-of-worms")).toBeLessThan(events.indexOf("battle-of-pavia"));
-    const worms = view.participation.find((p: any) => p.other.id === "diet-of-worms");
+    const worms = view.participation.find((p: any) => p.event.id === "diet-of-worms");
     expect(worms.time).toBe("28 January 1521 – 25 May 1521");
     expect(view.relations.some((r: any) => r.kind === "participated_in")).toBe(false);
     const war = (await call("GET", url(`/entries/thirty-years-war/view?t=${t(1620)}`))).body;
@@ -240,7 +240,7 @@ describe("entries", () => {
       "destruction-of-carthage",
     ]);
     expect(v.location.id).toBe("europe");
-    expect(v.participation.filter((r: { label: string }) => r.label === "had participant").length).toBe(2);
+    expect(v.event.participants.length).toBe(2);
     expect(v.relations.some((r: { kind: string }) => r.kind === "participated_in")).toBe(false);
   });
 
