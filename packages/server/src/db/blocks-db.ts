@@ -16,6 +16,7 @@ import {
   type TimeRange,
   checkPicks,
   fitsSlot,
+  heldBlocks,
   isValidAt,
 } from "@lore/core";
 import { InputError, NotFoundError } from "../errors.js";
@@ -37,6 +38,8 @@ export interface BlockHelpers {
   typeIsA(type: string, ancestor: string): boolean;
   /** Does the entry cover a place of one of these types during the range? */
   coversPlaceType(entry: string, placeTypes: string[], range: TimeRange): boolean | undefined;
+  /** What breaks a block's rule for the entry during the range (see RULES), if anything. */
+  ruleBroken(entry: string, rule: string, range: TimeRange): string | undefined;
 }
 
 interface SpannedRow {
@@ -58,6 +61,8 @@ interface BlockRow {
   rule: string | null;
   page_id: string | null;
   hidden: number;
+  owner_id: string | null;
+  suggested_with: string;
 }
 
 const json = (v: unknown) => (v === undefined || v === null ? null : JSON.stringify(v));
@@ -98,6 +103,10 @@ export class BlockStore {
         soft_limit: number | null;
         from_slots: string;
         sort: number;
+        when_blocks: string;
+        levels: string;
+        author_only: number;
+        default_block: string | null;
       }[]
     ).map((r) => ({
       id: r.id,
@@ -108,6 +117,10 @@ export class BlockStore {
       ...(r.soft_limit ? { softLimit: r.soft_limit } : {}),
       from: JSON.parse(r.from_slots) as string[],
       sort: r.sort,
+      when: JSON.parse(r.when_blocks) as string[],
+      levels: JSON.parse(r.levels) as string[],
+      authorOnly: r.author_only === 1,
+      ...(r.default_block ? { default: r.default_block } : {}),
     }));
   }
 
@@ -126,6 +139,8 @@ export class BlockStore {
       ...(r.rule ? { rule: r.rule } : {}),
       ...(r.page_id ? { page: r.page_id } : {}),
       hidden: r.hidden === 1,
+      ...(r.owner_id ? { owner: r.owner_id } : {}),
+      suggestedWith: JSON.parse(r.suggested_with) as string[],
     };
   }
 
@@ -139,6 +154,11 @@ export class BlockStore {
     const r = this.db.prepare("SELECT * FROM blocks WHERE id = ?").get(id) as BlockRow | undefined;
     if (!r) throw new NotFoundError(`No block "${id}"`);
     return this.rowToBlock(r);
+  }
+
+  /** The blocks an entry holds at any date, slot defaults included (see heldBlocks). */
+  held(entry: string): Set<string> {
+    return heldBlocks(this.slots(), this.picks("WHERE entry_id = ?", [entry]));
   }
 
   presets(): Preset[] {
@@ -162,8 +182,8 @@ export class BlockStore {
   /** Add slots, blocks and presets that are not there yet (by id). */
   addLibrary(lib: Pick3): void {
     const insSlot = this.db.prepare(
-      `INSERT OR IGNORE INTO slots (id, name, applies_to, grp, mode, soft_limit, from_slots, sort)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+      `INSERT OR IGNORE INTO slots (id, name, applies_to, grp, mode, soft_limit, from_slots, sort, when_blocks, levels, author_only, default_block)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
     for (const s of lib.slots)
       insSlot.run(
@@ -175,6 +195,10 @@ export class BlockStore {
         s.softLimit ?? null,
         JSON.stringify(s.from),
         s.sort,
+        JSON.stringify(s.when ?? []),
+        JSON.stringify(s.levels ?? []),
+        s.authorOnly ? 1 : 0,
+        s.default ?? null,
       );
     const slotIds = new Set(this.slots().map((s) => s.id));
     lib.blocks.forEach((b, i) => {
@@ -190,8 +214,8 @@ export class BlockStore {
   private insertBlock(b: Block, sort: number, ignore = false): void {
     this.db
       .prepare(
-        `INSERT ${ignore ? "OR IGNORE " : ""}INTO blocks (id, slot, name, meaning, kind, icon, requires, incompatible, opposite, rule, page_id, hidden, sort)
-         VALUES (@id, @slot, @name, @meaning, @kind, @icon, @requires, @incompatible, @opposite, @rule, @page, @hidden, @sort)`,
+        `INSERT ${ignore ? "OR IGNORE " : ""}INTO blocks (id, slot, name, meaning, kind, icon, requires, incompatible, opposite, rule, page_id, hidden, sort, owner_id, suggested_with)
+         VALUES (@id, @slot, @name, @meaning, @kind, @icon, @requires, @incompatible, @opposite, @rule, @page, @hidden, @sort, @owner, @suggested)`,
       )
       .run({
         id: b.id,
@@ -207,6 +231,8 @@ export class BlockStore {
         page: b.page ?? null,
         hidden: b.hidden ? 1 : 0,
         sort,
+        owner: b.owner ?? null,
+        suggested: JSON.stringify(b.suggestedWith ?? []),
       });
   }
 
@@ -217,10 +243,12 @@ export class BlockStore {
     for (const other of [...input.incompatible, ...(input.opposite ? [input.opposite] : [])])
       if (!known.has(other) && other !== id) throw new InputError(`No block "${other}"`);
     if (input.page) this.h.requireEntry(input.page, "Block page");
+    if (input.owner) this.h.requireEntry(input.owner, "Defined by");
     const requires = input.requires
       ? {
           text: input.requires,
           ...(old?.requires?.coversPlaceType ? { coversPlaceType: old.requires.coversPlaceType } : {}),
+          ...(old?.requires?.blocks ? { blocks: old.requires.blocks } : {}),
         }
       : undefined;
     return {
@@ -236,6 +264,8 @@ export class BlockStore {
       ...(input.rule ? { rule: input.rule } : {}),
       ...(input.page ? { page: input.page } : {}),
       hidden: input.hidden,
+      ...(input.owner ? { owner: input.owner } : {}),
+      suggestedWith: old?.suggestedWith ?? [],
     };
   }
 
@@ -258,7 +288,8 @@ export class BlockStore {
     this.db
       .prepare(
         `UPDATE blocks SET slot = @slot, name = @name, meaning = @meaning, kind = @kind, requires = @requires,
-         incompatible = @incompatible, opposite = @opposite, rule = @rule, page_id = @page, hidden = @hidden WHERE id = @id`,
+         incompatible = @incompatible, opposite = @opposite, rule = @rule, page_id = @page, hidden = @hidden,
+         owner_id = @owner WHERE id = @id`,
       )
       .run({
         id,
@@ -272,6 +303,7 @@ export class BlockStore {
         rule: b.rule ?? null,
         page: b.page ?? null,
         hidden: b.hidden ? 1 : 0,
+        owner: b.owner ?? null,
       });
   }
 
@@ -307,6 +339,7 @@ export class BlockStore {
         slot: string;
         block: string;
         note: string | null;
+        level: string | null;
       })[]
     ).map((r) => ({
       id: r.id,
@@ -314,6 +347,7 @@ export class BlockStore {
       slot: r.slot,
       block: r.block,
       ...(r.note ? { note: r.note } : {}),
+      ...(r.level ? { level: r.level } : {}),
       ...rowRange(r),
     }));
   }
@@ -321,8 +355,8 @@ export class BlockStore {
   private insertPick(p: BlockPick): void {
     this.db
       .prepare(
-        `INSERT INTO picks (id, entry_id, slot, block, note, valid_start, valid_end, start_span, end_span)
-         VALUES (@id, @entry, @slot, @block, @note, @valid_start, @valid_end, @start_span, @end_span)`,
+        `INSERT INTO picks (id, entry_id, slot, block, note, level, valid_start, valid_end, start_span, end_span)
+         VALUES (@id, @entry, @slot, @block, @note, @level, @valid_start, @valid_end, @start_span, @end_span)`,
       )
       .run({
         id: p.id,
@@ -330,6 +364,7 @@ export class BlockStore {
         slot: p.slot,
         block: p.block,
         note: p.note ?? null,
+        level: p.level ?? null,
         valid_start: p.valid?.start ?? null,
         valid_end: p.valid?.end ?? null,
         start_span: json(p.spans?.start),
@@ -349,12 +384,20 @@ export class BlockStore {
     if (info && !slot.appliesTo.some((t) => this.h.typeIsA(info.type, t)))
       throw new InputError(`${info.title} has no ${slot.name} slot`);
     const time = this.h.parseTime(input.time, `${block.name} dates`);
+    const level = input.level?.trim();
+    if (level && !(slot.levels ?? []).includes(level))
+      throw new InputError(
+        slot.levels?.length
+          ? `${slot.name} levels are ${slot.levels.join(", ")}`
+          : `${slot.name} has no levels`,
+      );
     return {
       id,
       entry: input.entry,
       slot: slot.id,
       block: block.id,
       ...(input.note?.trim() ? { note: input.note.trim() } : {}),
+      ...(level ? { level } : {}),
       ...(time ? { valid: time.valid, spans: time.spans } : {}),
     };
   }
@@ -421,6 +464,7 @@ export class BlockStore {
           slot: p.slot,
           block: p.block,
           ...(p.note ? { note: p.note } : {}),
+          ...(p.level ? { level: p.level } : {}),
           ...dated,
         } as BlockPick);
         ids.push(id);
@@ -449,6 +493,7 @@ export class BlockStore {
       (id) => this.h.info(id),
       (t, a) => this.h.typeIsA(t, a),
       (e, types, range) => this.h.coversPlaceType(e, types, range),
+      (e, rule, range) => this.h.ruleBroken(e, rule, range),
     );
   }
 }

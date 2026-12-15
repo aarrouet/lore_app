@@ -13,6 +13,8 @@
 import { z } from "zod";
 import { RangeSpansSchema } from "./dates.js";
 import { type TimeRange, TimeRangeSchema, isValidAt } from "./time.js";
+import { group, slot } from "./banks-kit.js";
+import { PEOPLE_BLOCKS, PEOPLE_PRESETS, PEOPLE_SLOTS } from "./people-banks.js";
 
 const Id = z.string().regex(/^[a-z][a-z0-9-]*$/);
 
@@ -30,6 +32,17 @@ export const SlotSchema = z.object({
   /** Take blocks from these other slots too (a faith's virtues are personality traits). */
   from: z.array(Id).default([]),
   sort: z.number().int().default(0),
+  /**
+   * Opens only for entries that pick one of these blocks (a nature or a calling): divine domains
+   * for gods, clergy ranks for clergy. Empty: always open.
+   */
+  when: z.array(Id).default([]),
+  /** A level each pick can carry: a skill's tier, a language's fluency, an ambition's status. */
+  levels: z.array(z.string().min(1)).default([]),
+  /** A writer's note, hidden from in-world views (life archetype, game role). */
+  authorOnly: z.boolean().default(false),
+  /** What an entry has when it picks nothing here (Mortal for a person's nature). */
+  default: Id.optional(),
 });
 export type Slot = z.infer<typeof SlotSchema>;
 
@@ -37,6 +50,8 @@ export type Slot = z.infer<typeof SlotSchema>;
 export const RequirementSchema = z.object({
   text: z.string().min(1),
   coversPlaceType: z.array(z.string().min(1)).optional(),
+  /** The entry also has one of these blocks picked at the same time (Archmage needs the Mage calling). */
+  blocks: z.array(z.string().min(1)).optional(),
 });
 export type Requirement = z.infer<typeof RequirementSchema>;
 
@@ -58,6 +73,13 @@ export const BlockSchema = z.object({
   /** A wiki page describing the block at length. */
   page: z.string().optional(),
   hidden: z.boolean().default(false),
+  /**
+   * The entry that defines this option: a faith's clergy ranks, a polity's court offices, a
+   * guild's grades. Empty: a world-wide option.
+   */
+  owner: z.string().optional(),
+  /** Offered first when the entry has one of these blocks (Sunlight for the Undead). */
+  suggestedWith: z.array(Id).default([]),
 });
 export type Block = z.infer<typeof BlockSchema>;
 
@@ -67,6 +89,8 @@ export const PickSchema = z.object({
   slot: Id,
   block: Id,
   note: z.string().optional(),
+  /** One of the slot's levels: skilled, fluent, pursuing... */
+  level: z.string().optional(),
   valid: TimeRangeSchema.optional(),
   spans: RangeSpansSchema.optional(),
 });
@@ -104,28 +128,11 @@ export const RULES: Record<string, string> = {
   "no-divorce": "Marriages cannot be dissolved",
   "no-magic": "Practising magic is a crime",
   "same-sex-unions": "Same-sex unions are recognised",
+  "needs-reign": "Holds a reign or an office while this lasts",
+  "no-spouse": "Has no spouse while this lasts",
 };
 
 /* ------------------------------ the library ----------------------------- */
-
-const slot = (
-  sort: number,
-  id: string,
-  name: string,
-  appliesTo: string[],
-  group: string,
-  mode: "one" | "many",
-  opts: { softLimit?: number; from?: string[] } = {},
-): Slot => ({
-  id,
-  name,
-  appliesTo,
-  group,
-  mode,
-  from: opts.from ?? [],
-  sort,
-  ...(opts.softLimit ? { softLimit: opts.softLimit } : {}),
-});
 
 export const DEFAULT_SLOTS: readonly Slot[] = [
   // Culture
@@ -155,12 +162,6 @@ export const DEFAULT_SLOTS: readonly Slot[] = [
   slot(61, "sin", "Sins", ["religion"], "Virtues and sins", "many", { softLimit: 3, from: ["personality"] }),
   slot(62, "faith-organisation", "Organisation", ["religion"], "Governance", "one"),
   slot(63, "clergy-appointment", "Who makes the clergy", ["religion"], "Governance", "one"),
-  // Person
-  slot(70, "personality", "Personality", ["person"], "Traits", "many", { softLimit: 3 }),
-  slot(71, "congenital", "Congenital", ["person"], "Traits", "many"),
-  slot(72, "education", "Education", ["person"], "Traits", "one"),
-  slot(73, "lifestyle", "Lifestyle", ["person"], "Traits", "many", { softLimit: 2 }),
-  slot(74, "health", "Health", ["person"], "Traits", "many"),
   // Polity laws
   slot(80, "succession-order", "Succession order", ["polity"], "Laws", "one"),
   slot(81, "succession-gender", "Succession gender", ["polity"], "Laws", "one"),
@@ -173,20 +174,9 @@ export const DEFAULT_SLOTS: readonly Slot[] = [
   slot(90, "government-family", "Family", ["government"], "Government", "one"),
   slot(91, "ruler-selection", "How the ruler is chosen", ["government"], "Government", "one"),
   slot(92, "power-structure", "Power structure", ["government"], "Government", "one"),
+  ...PEOPLE_SLOTS,
 ];
 
-type B = [id: string, name: string, meaning: string, extra?: Partial<Block>];
-const group = (slotId: string, items: B[], kind?: string): Block[] =>
-  items.map(([id, name, meaning, extra]) => ({
-    id,
-    name,
-    meaning,
-    slot: slotId,
-    incompatible: [],
-    hidden: false,
-    ...(kind ? { kind } : {}),
-    ...extra,
-  }));
 const coast = { text: "Covers an island or a sea", coversPlaceType: ["island", "sea"] };
 
 export const DEFAULT_BLOCKS: readonly Block[] = [
@@ -724,6 +714,7 @@ export const DEFAULT_BLOCKS: readonly Block[] = [
     ["ps-confederal", "Confederal", "Members keep their own rule and meet for common matters."],
     ["ps-bureaucratic", "Bureaucratic", "Appointed governors rotate; offices are not inherited."],
   ]),
+  ...PEOPLE_BLOCKS,
 ];
 
 export const DEFAULT_PRESETS: readonly Preset[] = [
@@ -797,6 +788,7 @@ export const DEFAULT_PRESETS: readonly Preset[] = [
     appliesTo: "culture",
     blocks: ["ethos-courtly", "martial-men-only", "trad-chivalry", "norm-monogamy", "kin-patrilineal"],
   },
+  ...PEOPLE_PRESETS,
 ];
 
 /* ------------------------------- the checks ----------------------------- */
@@ -810,7 +802,11 @@ export interface BlockIssue {
     | "two-in-one"
     | "over-limit"
     | "incompatible"
-    | "requirement-unmet";
+    | "requirement-unmet"
+    | "closed-slot"
+    | "outside-life"
+    | "unknown-level"
+    | "rule-broken";
   /** The pick concerned. */
   pick: string;
   entry: string;
@@ -824,15 +820,34 @@ export function fitsSlot(block: Block, slot: Slot): boolean {
 }
 
 /**
+ * The blocks an entry holds at any date, with each slot's default where it picks nothing
+ * (a person with no nature is Mortal).
+ */
+export function heldBlocks(slots: readonly Slot[], picks: readonly Pick[]): Set<string> {
+  const held = new Set(picks.map((p) => p.block));
+  const used = new Set(picks.map((p) => p.slot));
+  for (const s of slots) if (s.default && !used.has(s.id)) held.add(s.default);
+  return held;
+}
+
+/** Is the slot open for an entry holding these blocks: no condition, or one of its openers held. */
+export function slotIsOpen(slot: Slot, held: ReadonlySet<string>): boolean {
+  return !slot.when?.length || slot.when.some((b) => held.has(b));
+}
+
+/**
  * Problems with picks. All are warnings: unmet requirements are shown, never blocking.
  * `covers(entry, placeTypes, range)` answers whether the entry covers a place of those types
- * during the range (undefined skips the requirement check).
+ * during the range (undefined skips the requirement check). `rule(entry, rule, range)` checks a
+ * block's rule against the rest of the world (a vow of celibacy and a spouse) and returns what
+ * is wrong, if anything.
  */
 export function checkPicks(
   data: BlockData,
   info: (id: string) => { type: string; title: string; time?: TimeRange | null } | undefined,
   typeIsA: (type: string, ancestor: string) => boolean,
   covers?: (entry: string, placeTypes: string[], range: TimeRange) => boolean | undefined,
+  rule?: (entry: string, rule: string, range: TimeRange) => string | undefined,
 ): BlockIssue[] {
   const issues: BlockIssue[] = [];
   const slots = new Map(data.slots.map((s) => [s.id, s]));
@@ -885,6 +900,30 @@ export function checkPicks(
         });
       const r = range(p, entry);
       ok.push({ p, b, s, r: { start: fin(r.start), end: fin(r.end) } });
+      if (p.level && !(s.levels ?? []).includes(p.level))
+        issues.push({
+          code: "unknown-level",
+          pick: p.id,
+          entry,
+          message: `${s.name} has no level "${p.level}"`,
+        });
+      const life = e.time;
+      if (
+        life &&
+        p.valid &&
+        ((p.valid.start !== null && life.end !== null && p.valid.start >= life.end) ||
+          (p.valid.end !== null && life.start !== null && p.valid.end <= life.start))
+      )
+        issues.push({
+          code: "outside-life",
+          pick: p.id,
+          entry,
+          message: `${b.name} is dated outside the life of ${e.title}`,
+        });
+      if (b.rule && rule) {
+        const broken = rule(entry, b.rule, { start: fin(r.start), end: fin(r.end) });
+        if (broken) issues.push({ code: "rule-broken", pick: p.id, entry, message: `${b.name}: ${broken}` });
+      }
       if (b.requires?.coversPlaceType?.length && covers) {
         if (covers(entry, b.requires.coversPlaceType, { start: fin(r.start), end: fin(r.end) }) === false)
           issues.push({
@@ -894,6 +933,31 @@ export function checkPicks(
             message: `${b.name} needs: ${b.requires.text.charAt(0).toLowerCase()}${b.requires.text.slice(1)}`,
           });
       }
+    }
+    // Banks that open with a nature or calling, and blocks that need another block, at the same time.
+    const usedSlots = new Set(ok.map((x) => x.s.id));
+    const defaults = new Set(
+      data.slots.filter((s) => s.default && !usedSlots.has(s.id)).map((s) => s.default as string),
+    );
+    const heldDuring = (ids: readonly string[], r: TimeRange) =>
+      ids.some((id) => defaults.has(id)) || ok.some((x) => ids.includes(x.b.id) && overlap(x.r, r));
+    const blockName = (id: string) => blocks.get(id)?.name ?? id;
+    for (const x of ok) {
+      if (x.s.when?.length && !heldDuring(x.s.when, x.r))
+        issues.push({
+          code: "closed-slot",
+          pick: x.p.id,
+          entry,
+          message: `${x.s.name} is for ${x.s.when.map(blockName).join(" or ")}, which ${e.title} is not when ${x.b.name} is picked`,
+        });
+      const needs = x.b.requires?.blocks;
+      if (needs?.length && !heldDuring(needs, x.r))
+        issues.push({
+          code: "requirement-unmet",
+          pick: x.p.id,
+          entry,
+          message: `${x.b.name} needs: ${x.b.requires!.text.charAt(0).toLowerCase()}${x.b.requires!.text.slice(1)}`,
+        });
     }
     // One-choice slots with two picks at once; soft limits.
     const bySlot = new Map<string, typeof ok>();
@@ -927,17 +991,16 @@ export function checkPicks(
         }
       }
     }
-    // Incompatible or opposite blocks at the same time.
+    // Incompatible blocks at the same time, in any slot; opposites within one slot (a faith can
+    // count Brave among its virtues and Craven among its sins).
     for (let i = 0; i < ok.length; i++)
       for (let j = i + 1; j < ok.length; j++) {
         const a = ok[i]!;
         const b = ok[j]!;
-        const clash =
-          a.b.incompatible.includes(b.b.id) ||
-          b.b.incompatible.includes(a.b.id) ||
-          a.b.opposite === b.b.id ||
-          b.b.opposite === a.b.id;
-        if (clash && a.s.id === b.s.id && overlap(a.r, b.r))
+        const incompatible = a.b.incompatible.includes(b.b.id) || b.b.incompatible.includes(a.b.id);
+        const opposite = a.b.opposite === b.b.id || b.b.opposite === a.b.id;
+        const clash = incompatible || (opposite && a.s.id === b.s.id);
+        if (clash && overlap(a.r, b.r))
           issues.push({
             code: "incompatible",
             pick: b.p.id,

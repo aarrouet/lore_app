@@ -1,6 +1,7 @@
 /** Types and relation kinds every new world starts with. Users can add their own. */
 import { z } from "zod";
 import { PERSISTENCES } from "./relations.js";
+import { PEOPLE_FIELDS } from "./people-banks.js";
 
 export const FAMILIES = [
   "place",
@@ -182,6 +183,11 @@ export const FieldDefSchema = z.object({
   timeVarying: z.boolean().default(false),
   options: z.array(z.string()).optional(),
   sort: z.number().int().default(0),
+  /**
+   * Shows only on entries that pick one of these blocks: a nature or calling's own fields
+   * (Turned by for the Undead, Faith served for Clergy). Empty: always.
+   */
+  when: z.array(z.string()).optional(),
 });
 export type FieldDef = z.infer<typeof FieldDefSchema>;
 
@@ -238,17 +244,6 @@ export const DEFAULT_FIELDS: readonly FieldDef[] = [
     "Ascended",
     "Imprisoned",
   ]),
-  f("person", "death_cause", "Cause of death", "choice", false, 6, [
-    "Natural",
-    "Illness",
-    "Killed",
-    "Executed",
-    "Accident",
-    "Suicide",
-    "Sacrificed",
-    "Unknown",
-    "Other",
-  ]),
   f("person", "death_place", "Place of death", "entry", false, 7),
   f("group", "founder", "Founder", "entry", false, 1),
   f("group", "seat", "Seat", "entry", true, 2),
@@ -272,6 +267,7 @@ export const DEFAULT_FIELDS: readonly FieldDef[] = [
   f("event", "outcome", "Outcome", "text", false, 1),
   f("thing", "material", "Material", "text", false, 1),
   f("life", "habitat", "Habitat", "text", false, 1),
+  ...PEOPLE_FIELDS,
 ];
 
 /** Fields that apply to a type: its own plus those of every parent type, parents first. */
@@ -285,6 +281,11 @@ export function fieldsForType(
   for (let t: string | undefined = type; t !== undefined && !chain.includes(t); t = parent.get(t))
     chain.unshift(t);
   return chain.flatMap((t) => fields.filter((d) => d.type === t).sort((a, b) => a.sort - b.sort));
+}
+
+/** Of a type's fields, those open for an entry holding these blocks (see FieldDef.when). */
+export function openFields(fields: readonly FieldDef[], held: ReadonlySet<string>): FieldDef[] {
+  return fields.filter((d) => !d.when?.length || d.when.some((b) => held.has(b)));
 }
 
 /**

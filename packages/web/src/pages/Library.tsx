@@ -6,6 +6,7 @@ import { Fragment, useMemo, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { type BlockInput, type LibraryBlock, api } from "../api.js";
 import { BlockCard, useLibrary } from "../components/Blocks.js";
+import { EntryPicker } from "../components/EntryPicker.js";
 import { useWorldId } from "../hooks.js";
 
 export function Library() {
@@ -14,6 +15,8 @@ export function Library() {
   const { data: lib, error } = useLibrary();
   const [q, setQ] = useState("");
   const [slotFilter, setSlotFilter] = useState("");
+  /** Which kind of entry: person, culture, religion... */
+  const [kind, setKind] = useState("");
   const [editing, setEditing] = useState<LibraryBlock | "new" | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
   const refresh = () =>
@@ -26,6 +29,7 @@ export function Library() {
     const words = q.trim().toLowerCase();
     return lib.slots
       .filter((s) => !slotFilter || s.id === slotFilter)
+      .filter((s) => !kind || s.appliesTo.includes(kind))
       .map((s) => ({
         slot: s,
         blocks: lib.blocks.filter(
@@ -33,7 +37,8 @@ export function Library() {
         ),
       }))
       .filter((g) => g.blocks.length);
-  }, [lib, q, slotFilter]);
+  }, [lib, q, slotFilter, kind]);
+  const blockName = (id: string) => lib?.blocks.find((b) => b.id === id)?.name ?? id;
 
   if (error) return <p className="error">{error.message}</p>;
   if (!lib) return <p>Loading…</p>;
@@ -41,8 +46,9 @@ export function Library() {
     <article className="library">
       <h1>Block library</h1>
       <p className="muted">
-        Traditions, tenets, doctrines, laws, traits and government options. Pick them on an entry's page;
-        rename, hide or delete any of them here.
+        Traditions, tenets, doctrines, laws, government options, and every bank of a person: natures,
+        callings, traits, standing, skills and more. Pick them on an entry's page; rename, hide or delete any
+        of them here.
       </p>
       <div className="row">
         <input
@@ -51,13 +57,23 @@ export function Library() {
           value={q}
           onChange={(e) => setQ(e.target.value)}
         />
-        <select aria-label="Slot" value={slotFilter} onChange={(e) => setSlotFilter(e.target.value)}>
-          <option value="">Every slot</option>
-          {lib.slots.map((s) => (
-            <option key={s.id} value={s.id}>
-              {s.group}: {s.name}
+        <select aria-label="For" value={kind} onChange={(e) => setKind(e.target.value)}>
+          <option value="">For every kind of entry</option>
+          {[...new Set(lib.slots.flatMap((s) => s.appliesTo))].map((k) => (
+            <option key={k} value={k}>
+              {k}
             </option>
           ))}
+        </select>
+        <select aria-label="Slot" value={slotFilter} onChange={(e) => setSlotFilter(e.target.value)}>
+          <option value="">Every slot</option>
+          {lib.slots
+            .filter((s) => !kind || s.appliesTo.includes(kind))
+            .map((s) => (
+              <option key={s.id} value={s.id}>
+                {s.group}: {s.name}
+              </option>
+            ))}
         </select>
         <button
           onClick={() => {
@@ -90,6 +106,14 @@ export function Library() {
           <h2>
             {slot.name} <small className="muted">{slot.group}</small>
           </h2>
+          {(slot.when.length > 0 || slot.levels.length > 0 || slot.authorOnly || slot.default) && (
+            <p className="muted">
+              {slot.when.length > 0 && <>Opens with {slot.when.map(blockName).join(" or ")}. </>}
+              {slot.levels.length > 0 && <>Levels: {slot.levels.join(", ")}. </>}
+              {slot.default && <>Default: {blockName(slot.default)}. </>}
+              {slot.authorOnly && <>Author only, hidden from in-world views.</>}
+            </p>
+          )}
           <div className="block-grid">
             {blocks.map((b) => (
               <Fragment key={b.id}>
@@ -155,6 +179,7 @@ function BlockForm({
   const [requires, setRequires] = useState(initial?.requires ?? "");
   const [conflicts, setConflicts] = useState<string[]>(initial?.incompatible ?? []);
   const [hidden, setHidden] = useState(initial?.hidden ?? false);
+  const [owner, setOwner] = useState<string | null>(initial?.owner ?? null);
   const [err, setErr] = useState<string | null>(null);
   const sameSlot = lib?.blocks.filter((b) => b.slot === slot && b.id !== initial?.id) ?? [];
   return (
@@ -171,7 +196,9 @@ function BlockForm({
           ...(requires.trim() ? { requires } : {}),
           incompatible: conflicts,
           opposite: initial?.opposite ?? null,
+          rule: initial?.rule ?? null,
           hidden,
+          owner,
         };
         try {
           if (initial) await api.updateBlock(world, initial.id, input);
@@ -237,6 +264,23 @@ function BlockForm({
           ))}
         </select>
       </label>
+      <div className="field">
+        Defined by{" "}
+        {owner ? (
+          <>
+            <strong data-testid="block-owner">{owner}</strong>{" "}
+            <button type="button" className="link" onClick={() => setOwner(null)}>
+              Clear
+            </button>
+          </>
+        ) : (
+          <EntryPicker
+            world={world}
+            label="Defined by (a faith, polity or guild; empty: the whole world)"
+            onPick={(h) => setOwner(h?.id ?? null)}
+          />
+        )}
+      </div>
       <label>
         <input type="checkbox" checked={hidden} onChange={(e) => setHidden(e.target.checked)} /> Hidden
       </label>

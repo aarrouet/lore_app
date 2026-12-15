@@ -94,7 +94,15 @@ describe("picks", () => {
     expect(current(await blocks("norvish", 1400), "marriage-norm")).toEqual(["norm-polygyny"]);
     expect((await blocks("norvish", 1400)).issues).toEqual([]);
     const groups = (await blocks("aria", 150)).groups.map((g: any) => g.group);
-    expect(groups).toEqual(["Traits"]);
+    expect(groups).toEqual([
+      "Nature and callings",
+      "Standing",
+      "Mind",
+      "Body",
+      "Skill",
+      "Supernatural",
+      "Renown",
+    ]);
     expect((await call("GET", u(`/entries/vale/view?t=${t(1)}`))).body.blocks).toBeNull();
   });
 

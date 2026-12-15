@@ -9,6 +9,7 @@ import {
   extractMentions,
   formatSpan,
   isValidAt,
+  openFields,
   rangeToText,
   transitionRole,
 } from "@lore/core";
@@ -66,24 +67,37 @@ export function entryView(w: WorldDb, id: string, t: number, opts: PersonViewOpt
   };
 
   const values = w.fieldValues(id);
-  const fields = w.fieldsFor(e.type).map((def) => {
-    const own = values.filter((v) => v.field === def.key);
-    const history = own.map((v) => ({
-      ...display(v.value, v.valid?.start ?? t),
-      time: fmt.range(v.spans),
-      current: isValidAt(v.valid, t),
-    }));
-    const valid = own.filter((v) => isValidAt(v.valid, t));
-    const latest = valid.sort((a, b) => (b.valid?.start ?? -Infinity) - (a.valid?.start ?? -Infinity))[0];
-    return {
-      key: def.key,
-      label: def.label,
-      kind: def.kind,
-      timeVarying: def.timeVarying,
-      current: latest ? { ...display(latest.value), time: fmt.range(latest.spans) } : null,
-      history,
-    };
-  });
+  // A nature or calling's own fields show once the entry picks it (or has a value already).
+  const held = w.blocks.held(id);
+  const blockNames = new Map(w.blocks.blocks().map((b) => [b.id, b.name]));
+  const fields = openFields(w.fieldsFor(e.type), held)
+    .concat(
+      w
+        .fieldsFor(e.type)
+        .filter(
+          (d) => d.when?.length && !d.when.some((b) => held.has(b)) && values.some((v) => v.field === d.key),
+        ),
+    )
+    .map((def) => {
+      const own = values.filter((v) => v.field === def.key);
+      const history = own.map((v) => ({
+        ...display(v.value, v.valid?.start ?? t),
+        time: fmt.range(v.spans),
+        current: isValidAt(v.valid, t),
+      }));
+      const valid = own.filter((v) => isValidAt(v.valid, t));
+      const latest = valid.sort((a, b) => (b.valid?.start ?? -Infinity) - (a.valid?.start ?? -Infinity))[0];
+      return {
+        key: def.key,
+        label: def.label,
+        kind: def.kind,
+        timeVarying: def.timeVarying,
+        /** The nature or calling this field belongs to (Undead, Clergy), when it has one. */
+        section: def.when?.length ? def.when.map((b) => blockNames.get(b) ?? b).join(" or ") : null,
+        current: latest ? { ...display(latest.value), time: fmt.range(latest.spans) } : null,
+        history,
+      };
+    });
 
   // When a relation holds depends on its kind: permanent kinds (child of, born in) never end
   // on their own, lasting ones (friend of, ruler of) end with the first of their two entries.

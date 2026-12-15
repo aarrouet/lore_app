@@ -60,6 +60,7 @@ export function EntryPage() {
       </header>
       <p className="muted">
         {entry.typeName}
+        {view.person && <ProfileLine view={view} />}
         {entry.name !== entry.title && <> · usually called {entry.title}</>}
         {entry.status !== "canon" && <span className={`status ${entry.status}`}>{entry.status}</span>}
       </p>
@@ -93,6 +94,25 @@ export function EntryPage() {
         <Infobox view={view} link={link} />
       </div>
     </article>
+  );
+}
+
+/** A person's nature and callings at the date: "Undead · Clergy, Ruler". Mortal goes unsaid. */
+function ProfileLine({ view }: { view: EntryView }) {
+  const slots = view.blocks?.groups.flatMap((g) => g.slots) ?? [];
+  const now = (id: string) =>
+    slots
+      .find((s) => s.slot.id === id)
+      ?.picks.filter((p) => p.current)
+      .map((p) => p.block.name) ?? [];
+  const nature = now("nature")[0];
+  const callings = now("calling");
+  if (!nature && !callings.length) return null;
+  return (
+    <span data-testid="profile-line">
+      {nature && <> · {nature}</>}
+      {callings.length > 0 && <> · {callings.join(", ")}</>}
+    </span>
   );
 }
 
@@ -159,7 +179,7 @@ function Infobox({ view, link }: { view: EntryView; link: (r: Ref) => React.Reac
           .filter((f) => f.current || f.history.length > 0)
           .map((f) => (
             <div key={f.key} data-testid={`field-${f.key}`}>
-              <dt>{f.label}</dt>
+              <dt title={f.section ? `Part of ${f.section}` : undefined}>{f.label}</dt>
               <dd>
                 {f.current ? (
                   f.current.ref ? (

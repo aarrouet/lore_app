@@ -2,7 +2,7 @@
  * The blocks part of an entry's page: each slot the entry's type has (ethos, traditions,
  * tenets, laws, traits...), with what is picked at the time cursor t and every dated pick.
  */
-import { type Block, type RangeSpans, compareSlots, isValidAt } from "@lore/core";
+import { type Block, type RangeSpans, compareSlots, heldBlocks, isValidAt, slotIsOpen } from "@lore/core";
 import type { WorldDb } from "../db/world-db.js";
 import type { Ref } from "./view.js";
 
@@ -22,6 +22,8 @@ export function blockSummary(b: Block, names: Map<string, string>) {
     conflicts: [...b.incompatible, ...(b.opposite ? [b.opposite] : [])].map((x) => names.get(x) ?? x),
     rule: b.rule ?? null,
     hidden: b.hidden,
+    owner: b.owner ?? null,
+    suggestedWith: b.suggestedWith ?? [],
   };
 }
 
@@ -65,19 +67,42 @@ export function inheritedAt(
 
 export function blocksView(w: WorldDb, id: string, t: number, ref: (id: string) => Ref, fmt: Formatter) {
   const entry = w.getEntry(id);
-  const slots = w.blocks.slots().filter((s) => s.appliesTo.some((ty) => w.typeIsA(entry.type, ty)));
-  if (!slots.length) return null;
+  const typeSlots = w.blocks.slots().filter((s) => s.appliesTo.some((ty) => w.typeIsA(entry.type, ty)));
+  if (!typeSlots.length) return null;
   const blocks = new Map(w.blocks.blocks().map((b) => [b.id, b]));
   const names = new Map([...blocks.values()].map((b) => [b.id, b.name]));
   const picks = w.blocks.picks("WHERE entry_id = ?", [id]);
+  // Banks that belong to a nature or calling open once the entry picks it, at any date.
+  const held = heldBlocks(typeSlots, picks);
+  const used = new Set(picks.map((p) => p.slot));
+  const slots = typeSlots.filter((s) => slotIsOpen(s, held) || used.has(s.id));
+  const alive = isValidAt(entry.time, t);
+  /** Held at t: picked now, or a slot's default when the slot has no pick at all. */
+  const heldNow = new Set([
+    ...picks.filter((p) => alive && isValidAt(p.valid, t)).map((p) => p.block),
+    ...typeSlots.filter((s) => s.default && !used.has(s.id)).map((s) => s.default as string),
+  ]);
   const issues = w.blocks.issues(id);
   const unmet = new Set(issues.filter((i) => i.code === "requirement-unmet").map((i) => i.pick));
-  const alive = isValidAt(entry.time, t);
   const inherited = inheritedAt(w, id, t);
   const groups: { group: string; slots: unknown[] }[] = [];
   for (const s of slots) {
     const view = {
-      slot: { id: s.id, name: s.name, mode: s.mode, softLimit: s.softLimit ?? null, from: s.from },
+      slot: {
+        id: s.id,
+        name: s.name,
+        mode: s.mode,
+        softLimit: s.softLimit ?? null,
+        from: s.from,
+        levels: s.levels ?? [],
+        authorOnly: !!s.authorOnly,
+        opensWith: (s.when ?? []).map((b) => names.get(b) ?? b),
+      },
+      /** What the entry has here when it picks nothing (Mortal). */
+      default:
+        s.default && !used.has(s.id) && blocks.get(s.default)
+          ? blockSummary(blocks.get(s.default)!, names)
+          : null,
       picks: picks
         .filter((p) => p.slot === s.id)
         .map((p) => {
@@ -98,6 +123,7 @@ export function blocksView(w: WorldDb, id: string, t: number, ref: (id: string) 
                   hidden: false,
                 },
             note: p.note ?? null,
+            level: p.level ?? null,
             time: fmt.range(p.spans),
             timeText: fmt.text(p.spans),
             current: alive && isValidAt(p.valid, t),
@@ -132,6 +158,14 @@ export function blocksView(w: WorldDb, id: string, t: number, ref: (id: string) 
     }));
   return {
     groups,
+    /** Every block the entry holds at t, defaults included: openers for the chooser's suggestions. */
+    held: [...heldNow],
+    /** Names of who defines owned options (a faith's ranks), for the chooser. */
+    owners: Object.fromEntries(
+      [...new Set([...blocks.values()].flatMap((b) => (b.owner ? [b.owner] : [])))]
+        .filter((o) => w.exists(o))
+        .map((o) => [o, w.nameAt(o, t)]),
+    ),
     presets,
     issues: issues.map((i) => ({ code: i.code, message: i.message, pick: i.pick })),
     /** Entries of the same kind, to copy from or compare with. */

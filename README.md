@@ -81,6 +81,23 @@ Traditions, tenets, doctrines, laws, personality traits and government options a
 - On an entry's page, "+ Pick" opens cards that say what each block means, what it needs and what it conflicts with. "Fill from a preset" fills several slots at once, "Copy from…" starts a new faith or culture from another one, and "Compare with…" shows two entries side by side, slot by slot.
 - Warnings, never refusals: two picks at once in a one-choice slot, more than the usual number (five traditions, three tenets), two blocks that conflict (Brave and Craven), and a need that is not met, such as Seafarers on a culture that covers no island or sea.
 
+## People banks: nature, callings and traits
+
+A person's **Profile** works like a Crusader Kings character sheet, built on blocks:
+
+- **Nature**, exactly one at a time: Mortal (the default), Ageless, Divine, Spirit, Undead, Created, Collective or Legendary. It is dated, so a mortal turned in 1640 is "Mortal until 1640, then Undead" on one page.
+- **Callings**, any number, each dated: Ruler, Noble or courtier, Clergy, Practitioner of magic, Warrior or commander, Scholar or artisan, Merchant, Agent or outlaw, Explorer, Worker and Game role. The header reads "Character · Undead · Clergy, Ruler".
+- About **fifty banks in seven families**: Standing (notability, estate, legal status, wealth, upbringing, origin, life archetype), Mind (personality, core values, moral code, devotion, political leaning, vices, fears, mental state), Body (inborn traits, build, height, eyes, hair, skin, voice, marks, health, cause of death), Skill (education, skills, fighting style, fields of study, trades, lifestyle), Supernatural (magic aptitude, source of power, blessings and curses, afflictions, vulnerabilities), Renown (epithet, reputation, honours, secrets, ambitions) and Calling banks (noble rank, court offices, clergy rank, vows, power tier, disciplines, military rank, trade goods, guild grade, crimes, role in play).
+- **Banks open with their nature or calling**: divine domains only for the Divine, clergy ranks and vows only for Clergy. Empty banks fold into an "Add:" row so a farmer's page stays short. Natures and callings also open their own facts in the edit form (Turned by for the Undead, Faith served for Clergy, Employer for Workers).
+- **Levels** on a pick: a skill's tier (novice to legendary), education 1 to 4, a trade's grade, core values ranked first to third, an ambition's status (pursuing, achieved, failed, abandoned).
+- **Author only** banks (life archetype, role in play) are marked as writer's notes.
+- In the library, an option can be **defined by** an entry (a faith's own clergy ranks, a polity's court offices); the chooser names it and lists it after the world-wide options. Options **suggested** by what a person holds (Sunlight for the Undead) come first.
+- Eight person **presets** such as Village healer, Exiled prince, Court mage or Vampire lord.
+- Warnings, never refusals: a bank picked while the person lacked its nature or calling, a need that is not met (Archmage-class without the Mage calling), conflicts across banks (Royalty and Enslaved, a vow of poverty and great wealth), a pick dated outside the person's life, a Ruler with no reign or office, a vow of celibacy with a spouse.
+- **Filter by bank** on any list: every chip links to everyone holding it, and filters combine (Clergy and Celibacy), at the date shown. Mortal counts for people with no nature picked.
+
+Older worlds get the banks when they open: the old traits move into their families, gods become Divine, and the old "Cause of death" field becomes a pick.
+
 ## Religions: families, religions and faiths
 
 Religions have three levels, as in Crusader Kings: a **religion family** (Abrahamic religions), a **religion** (Christianity) and a **faith** (Calvinism). Heresies and sects are faiths too. A faith sits inside its religion through "Part of" on its edit form, and that place can change with the date (the Waldensians join Protestantism in 1532).

@@ -51,6 +51,11 @@ import {
   DEFAULT_BLOCKS,
   DEFAULT_PRESETS,
   DEFAULT_SLOTS,
+  PEOPLE_BLOCKS,
+  PEOPLE_FIELDS,
+  PEOPLE_PRESETS,
+  PEOPLE_SLOTS,
+  PERSON_SLOT_UPGRADES,
   type Membership,
   coverageRange,
   memberKind,
@@ -221,7 +226,46 @@ export class WorldDb {
       info: (id) => this.entryInfo(id),
       typeIsA: (type, ancestor) => this.typeIsA(type, ancestor),
       coversPlaceType: (entry, types, range) => this.coversPlaceType(entry, types, range),
+      ruleBroken: (entry, rule, range) => this.ruleBroken(entry, rule, range),
     });
+  }
+
+  /**
+   * What breaks a block's rule for an entry during a range, checked against the rest of the
+   * world: a vow of celibacy and a spouse, a Ruler calling with no reign or office.
+   */
+  ruleBroken(entry: string, rule: string, range: TimeRange): string | undefined {
+    const lo = range.start ?? -Infinity;
+    const hi = range.end ?? Infinity;
+    const overlaps = (r: { start: number | null; end: number | null } | undefined) =>
+      (r?.start ?? -Infinity) < hi && lo < (r?.end ?? Infinity);
+    const rows = (sql: string) =>
+      (
+        this.db.prepare(sql).all(entry) as {
+          valid_start: number | null;
+          valid_end: number | null;
+          other?: string;
+        }[]
+      ).filter((r) => overlaps({ start: r.valid_start, end: r.valid_end }));
+    if (rule === "no-spouse") {
+      const partners = this.people
+        .partnerships("WHERE a_id = ? OR b_id = ?", [entry, entry])
+        .filter((p) => p.forms.some((f) => f.value !== "betrothed" && f.value !== "separated"))
+        .filter((p) => overlaps(p.valid));
+      if (!partners.length) return undefined;
+      const other = partners[0]!.a === entry ? partners[0]!.b : partners[0]!.a;
+      return `has a partner (${this.entryInfo(other)?.title ?? other}) at the same time`;
+    }
+    if (rule === "needs-reign") {
+      const held = [
+        ...rows(
+          `SELECT r.valid_start, r.valid_end FROM reigns r JOIN reign_rulers x ON x.reign_id = r.id WHERE x.ruler_id = ?`,
+        ),
+        ...rows("SELECT valid_start, valid_end FROM offices WHERE holder_id = ?"),
+      ];
+      return held.length ? undefined : "holds no reign or office during these dates";
+    }
+    return undefined;
   }
 
   /** Type, title and lifetime of an entry, for the territory and polity checks. */
@@ -527,6 +571,10 @@ export class WorldDb {
             .run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, null, f.sort);
         this.setMeta("government-field-added", "1");
       }
+      if (this.getMeta("people-banks") === undefined) {
+        this.upgradePeopleBanks();
+        this.setMeta("people-banks", "1");
+      }
       // Religion families and faiths come with upgradeTerritory (every missing default type);
       // here the faith fields and the "holy site of" relation kind.
       if (this.getMeta("faith-fields-added") === undefined) {
@@ -546,6 +594,90 @@ export class WorldDb {
         this.setMeta("faith-fields-added", "1");
       }
     })();
+  }
+
+  /**
+   * People banks, once: natures, callings and the banks of standing, mind, body, skill, the
+   * supernatural, renown and callings; the fields natures and callings open; the old person
+   * slots move into their families. Gods get the Divine nature, and the old "Cause of death"
+   * field becomes a pick in the bank of the same name.
+   */
+  private upgradePeopleBanks(): void {
+    if (!this.types().some((t) => t.id === "person")) return;
+    this.blocks.addLibrary({
+      slots: [...PEOPLE_SLOTS],
+      blocks: [...PEOPLE_BLOCKS],
+      presets: [...PEOPLE_PRESETS],
+    });
+    const renamed: Record<string, string> = { congenital: "Congenital" };
+    const upd = this.db.prepare(
+      `UPDATE slots SET grp = @grp, sort = @sort, levels = @levels,
+       name = CASE WHEN name = @oldName THEN @name ELSE name END WHERE id = @id AND grp = @from`,
+    );
+    for (const u of PERSON_SLOT_UPGRADES)
+      upd.run({
+        id: u.id,
+        from: u.from,
+        grp: u.to.group,
+        sort: u.to.sort,
+        levels: JSON.stringify(u.to.levels ?? []),
+        name: u.to.name,
+        oldName: renamed[u.id] ?? u.to.name,
+      });
+    const insField = this.db.prepare(
+      "INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort, when_blocks) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+    );
+    for (const f of PEOPLE_FIELDS)
+      insField.run(
+        f.type,
+        f.key,
+        f.label,
+        f.kind,
+        f.timeVarying ? 1 : 0,
+        null,
+        f.sort,
+        JSON.stringify(f.when ?? []),
+      );
+    const blockIds = new Set(this.blocks.blocks().map((b) => b.id));
+    const insPick = this.db.prepare(
+      "INSERT INTO picks (id, entry_id, slot, block, note) VALUES (?, ?, ?, ?, ?)",
+    );
+    // Gods are Divine.
+    if (blockIds.has("nature-divine") && this.types().some((t) => t.id === "deity")) {
+      const gods = this.db
+        .prepare(
+          `SELECT id FROM entries WHERE type IN (${this.typeAndDescendants("deity")
+            .map(() => "?")
+            .join(", ")})
+           AND NOT EXISTS (SELECT 1 FROM picks p WHERE p.entry_id = entries.id AND p.slot = 'nature')`,
+        )
+        .all(...this.typeAndDescendants("deity")) as { id: string }[];
+      for (const g of gods) insPick.run(ulid().toLowerCase(), g.id, "nature", "nature-divine", null);
+    }
+    // Cause of death: from a field to a bank.
+    const causes: Record<string, [string, string | null]> = {
+      Natural: ["death-old-age", null],
+      Illness: ["death-illness", null],
+      Killed: ["death-battle", "Killed"],
+      Executed: ["death-execution", null],
+      Accident: ["death-accident", null],
+      Suicide: ["death-suicide", null],
+      Sacrificed: ["death-sacrifice", null],
+      Unknown: ["death-unknown", null],
+      Other: ["death-unknown", "Other"],
+    };
+    const values = this.db
+      .prepare("SELECT id, entry_id, value FROM field_values WHERE field = 'death_cause'")
+      .all() as { id: number; entry_id: string; value: string }[];
+    for (const v of values) {
+      const text = JSON.parse(v.value) as unknown;
+      const [block, note] = (typeof text === "string" && causes[text]) || ["death-unknown", String(text)];
+      if (blockIds.has(block)) insPick.run(ulid().toLowerCase(), v.entry_id, "death-cause", block, note);
+    }
+    if (blockIds.has("death-unknown")) {
+      this.db.prepare("DELETE FROM field_values WHERE field = 'death_cause'").run();
+      this.db.prepare("DELETE FROM field_defs WHERE key = 'death_cause' AND type = 'person'").run();
+    }
   }
 
   /** Is this entry a person (any type of the person family: character, deity...)? */
@@ -651,10 +783,19 @@ export class WorldDb {
         done.add(t.id);
       }
       const insField = this.db.prepare(
-        "INSERT INTO field_defs (type, key, label, kind, time_varying, options, sort) VALUES (?, ?, ?, ?, ?, ?, ?)",
+        "INSERT INTO field_defs (type, key, label, kind, time_varying, options, sort, when_blocks) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
       );
       for (const f of data.fields)
-        insField.run(f.type, f.key, f.label, f.kind, f.timeVarying ? 1 : 0, json(f.options), f.sort);
+        insField.run(
+          f.type,
+          f.key,
+          f.label,
+          f.kind,
+          f.timeVarying ? 1 : 0,
+          json(f.options),
+          f.sort,
+          JSON.stringify(f.when ?? []),
+        );
       const insKind = this.db.prepare(
         "INSERT INTO relation_kinds (id, forward, reverse, category, symmetric, persistence) VALUES (?, ?, ?, ?, ?, ?)",
       );
@@ -739,6 +880,7 @@ export class WorldDb {
         this.setMeta("blocks-seeded", "1");
         this.setMeta("faith-governance-blocks", "1");
       }
+      if (data.blocks.slots.some((x) => x.id === "nature")) this.setMeta("people-banks", "1");
       this.setMeta("government-field-added", "1");
       this.setMeta("faith-fields-added", "1");
       for (const e of data.entries) {
@@ -976,16 +1118,21 @@ export class WorldDb {
         time_varying: number;
         options: string | null;
         sort: number;
+        when_blocks: string;
       }[]
-    ).map((r) => ({
-      type: r.type,
-      key: r.key,
-      label: r.label,
-      kind: r.kind,
-      timeVarying: r.time_varying === 1,
-      sort: r.sort,
-      ...(r.options ? { options: JSON.parse(r.options) as string[] } : {}),
-    }));
+    ).map((r) => {
+      const when = JSON.parse(r.when_blocks) as string[];
+      return {
+        type: r.type,
+        key: r.key,
+        label: r.label,
+        kind: r.kind,
+        timeVarying: r.time_varying === 1,
+        sort: r.sort,
+        ...(r.options ? { options: JSON.parse(r.options) as string[] } : {}),
+        ...(when.length ? { when } : {}),
+      };
+    });
   }
 
   fieldsFor(type: string): FieldDef[] {
@@ -1662,6 +1809,11 @@ export class WorldDb {
     title?: string;
     /** Only entries that exist at this moment (entries without dates always do). */
     at?: number;
+    /**
+     * Only entries holding blocks: each group is "any of", every group must match (Undead and
+     * Clergy and Paranoid). Held at `at` when it is given, else at any date.
+     */
+    blocks?: string[][];
     limit?: number;
     offset?: number;
   }): {
@@ -1690,6 +1842,40 @@ export class WorldDb {
     if (q.at !== undefined) {
       where.push(existsAt("e"));
       params.t = q.at;
+    }
+    if (q.blocks?.length) {
+      const slots = this.blocks.slots();
+      const blockSlot = new Map(this.blocks.blocks().map((b) => [b.id, b.slot]));
+      const when =
+        q.at !== undefined
+          ? " AND (p.valid_start IS NULL OR p.valid_start <= @t) AND (p.valid_end IS NULL OR p.valid_end > @t)"
+          : "";
+      let n = 0;
+      for (const anyOf of q.blocks) {
+        const ors: string[] = [];
+        const ids = anyOf.map((b) => {
+          params[`blk${n}`] = b;
+          return `@blk${n++}`;
+        });
+        ors.push(
+          `EXISTS (SELECT 1 FROM picks p WHERE p.entry_id = e.id AND p.block IN (${ids.join(", ")})${when})`,
+        );
+        // A slot's default (Mortal) counts for entries of its types that pick nothing there.
+        for (const b of anyOf) {
+          const s = slots.find((x) => x.default === b && x.id === blockSlot.get(b));
+          if (!s) continue;
+          const types = s.appliesTo.flatMap((t) => this.typeAndDescendants(t));
+          const tp = types.map((t) => {
+            params[`blk${n}`] = t;
+            return `@blk${n++}`;
+          });
+          params[`blk${n}`] = s.id;
+          ors.push(
+            `(e.type IN (${tp.join(", ")}) AND NOT EXISTS (SELECT 1 FROM picks p WHERE p.entry_id = e.id AND p.slot = @blk${n++}))`,
+          );
+        }
+        where.push(`(${ors.join(" OR ")})`);
+      }
     }
     const clause = where.length ? `WHERE ${where.join(" AND ")}` : "";
     const total = (

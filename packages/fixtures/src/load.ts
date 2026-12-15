@@ -167,6 +167,8 @@ const PickFixtureSchema = z.union([
       slot: z.string().min(1).optional(),
       time: z.string().optional(),
       note: z.string().optional(),
+      /** One of the slot's levels: a skill's tier, an ambition's status. */
+      level: z.string().optional(),
     })
     .strict(),
   z.object({ entry: KeySchema, preset: z.string().min(1), time: z.string().optional() }).strict(),
@@ -530,6 +532,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
         slot: slotId,
         block: id,
         ...("note" in f && f.note ? { note: f.note } : {}),
+        ...("level" in f && f.level ? { level: f.level } : {}),
         ...time,
       });
     });

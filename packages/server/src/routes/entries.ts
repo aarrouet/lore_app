@@ -24,6 +24,15 @@ const ListQuery = z.object({
   title: z.string().optional(),
   /** Only entries that exist at this moment. */
   at: z.coerce.number().int().optional(),
+  /** Blocks held ("a,b" is either; repeat the parameter to need both). */
+  block: z
+    .union([z.string(), z.array(z.string())])
+    .optional()
+    .transform((v) =>
+      v === undefined
+        ? undefined
+        : (Array.isArray(v) ? v : [v]).map((x) => x.split(",").filter(Boolean)).filter((x) => x.length),
+    ),
   limit: z.coerce.number().int().min(1).max(500).default(50),
   offset: z.coerce.number().int().min(0).default(0),
 });
@@ -37,7 +46,8 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
 
     app.get("/api/worlds/:world/entries", async (request) => {
       const { w } = world(request.params);
-      return w.listEntries(ListQuery.parse(request.query));
+      const { block, ...q } = ListQuery.parse(request.query);
+      return w.listEntries({ ...q, ...(block?.length ? { blocks: block } : {}) });
     });
 
     app.get("/api/worlds/:world/counts", async (request) => {
@@ -55,7 +65,8 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
     app.get("/api/worlds/:world/entries/:id", async (request) => {
       const { id } = EntryParams.parse(request.params);
       const { w } = world(request.params);
-      return { id, ...w.entryState(id) };
+      // The blocks it holds open the fields of its nature and callings in the edit form.
+      return { id, ...w.entryState(id), held: [...w.blocks.held(id)] };
     });
 
     app.get("/api/worlds/:world/entries/:id/view", async (request) => {

@@ -158,6 +158,8 @@ export interface EntryView {
     label: string;
     kind: string;
     timeVarying: boolean;
+    /** The nature or calling this field belongs to (Undead, Clergy), if any. */
+    section: string | null;
     current: Shown | null;
     history: (Shown & { current: boolean })[];
   }[];
@@ -205,24 +207,45 @@ export interface BlockSummary {
   conflicts: string[];
   rule: string | null;
   hidden: boolean;
+  /** The entry defining this option (a faith's clergy ranks), if any. */
+  owner: string | null;
+  /** Offered first to entries holding one of these blocks. */
+  suggestedWith: string[];
 }
 export interface PickView {
   id: string;
   block: BlockSummary;
   note: string | null;
+  level: string | null;
   time: string | null;
   timeText: string;
   current: boolean;
   unmet: boolean;
 }
 export interface SlotView {
-  slot: { id: string; name: string; mode: "one" | "many"; softLimit: number | null; from: string[] };
+  slot: {
+    id: string;
+    name: string;
+    mode: "one" | "many";
+    softLimit: number | null;
+    from: string[];
+    levels: string[];
+    authorOnly: boolean;
+    /** The natures or callings this bank belongs to. */
+    opensWith: string[];
+  };
+  /** What the entry has here when it picks nothing (Mortal). */
+  default: BlockSummary | null;
   picks: PickView[];
   /** What the entry takes from its religion or family here, when it picks nothing itself. */
   inherited: { from: Ref; blocks: BlockSummary[] } | null;
 }
 export interface BlocksView {
   groups: { group: string; slots: SlotView[] }[];
+  /** Blocks the entry holds at the date, defaults included. */
+  held: string[];
+  /** Names of the entries that define owned options. */
+  owners: Record<string, string>;
   presets: { id: string; name: string; meaning: string; blocks: string[] }[];
   issues: { code: string; message: string; pick: string }[];
   kinds: string[];
@@ -244,6 +267,10 @@ export interface Library {
     softLimit?: number;
     from: string[];
     sort: number;
+    when: string[];
+    levels: string[];
+    authorOnly: boolean;
+    default?: string;
   }[];
   blocks: LibraryBlock[];
   presets: { id: string; name: string; meaning: string; appliesTo: string; blocks: string[] }[];
@@ -258,6 +285,7 @@ export interface BlockInput {
   opposite?: string | null;
   rule?: string | null;
   hidden?: boolean;
+  owner?: string | null;
 }
 export interface CompareResult {
   a: Ref;
@@ -626,10 +654,21 @@ export const api = {
     request<Record<string, number>>("GET", `${w(world)}/counts${t === undefined ? "" : `?t=${t}`}`),
   entries: (
     world: string,
-    q: { type?: string; tag?: string; at?: number; limit?: number; offset?: number } = {},
+    q: {
+      type?: string;
+      tag?: string;
+      at?: number;
+      limit?: number;
+      offset?: number;
+      /** Blocks held: each item is "any of" (comma-separated), all items must match. */
+      block?: string[];
+    } = {},
   ) => {
     const params = new URLSearchParams();
-    for (const [k, v] of Object.entries(q)) if (v !== undefined && v !== "") params.set(k, String(v));
+    for (const [k, v] of Object.entries(q)) {
+      if (Array.isArray(v)) for (const x of v) params.append(k, x);
+      else if (v !== undefined && v !== "") params.set(k, String(v));
+    }
     return request<{ items: EntrySummary[]; total: number }>("GET", `${w(world)}/entries?${params}`);
   },
   /** Search; with `at`, only among entries that exist then, and `hidden` counts the rest. */
@@ -644,7 +683,8 @@ export const api = {
       "GET",
       `${e(world, id)}/view?t=${t}${opts.family ? `&family=${opts.family}` : ""}${opts.depth ? `&depth=${opts.depth}` : ""}`,
     ),
-  entry: (world: string, id: string) => request<EntryState & { id: string }>("GET", e(world, id)),
+  entry: (world: string, id: string) =>
+    request<EntryState & { id: string; held: string[] }>("GET", e(world, id)),
   createEntry: (world: string, input: EntryPatch & { id?: string; type: string; title: string }) =>
     request<{ id: string }>("POST", `${w(world)}/entries`, input),
   updateEntry: (world: string, id: string, patch: EntryPatch) =>
@@ -737,12 +777,12 @@ export const api = {
     request<{ removedPicks: number }>("DELETE", `${w(world)}/blocks/${encodeURIComponent(id)}`),
   addPick: (
     world: string,
-    input: { entry: string; block: string; slot?: string; time?: string; note?: string },
+    input: { entry: string; block: string; slot?: string; time?: string; note?: string; level?: string },
   ) => request<{ id: string }>("POST", `${w(world)}/picks`, input),
   updatePick: (
     world: string,
     id: string,
-    input: { entry: string; block: string; slot?: string; time?: string; note?: string },
+    input: { entry: string; block: string; slot?: string; time?: string; note?: string; level?: string },
   ) => request<{ id: string }>("PUT", `${w(world)}/picks/${encodeURIComponent(id)}`, input),
   deletePick: (world: string, id: string) =>
     request<void>("DELETE", `${w(world)}/picks/${encodeURIComponent(id)}`),
