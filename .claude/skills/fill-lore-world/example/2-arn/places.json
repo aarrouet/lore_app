@@ -1,0 +1,34 @@
+[
+  {
+    "key": "lamp-quarter",
+    "type": "place",
+    "title": "Lamp Quarter",
+    "time": "700..",
+    "importance": 4,
+    "parents": [{ "key": "harrowgate" }],
+    "summary": "Narrow streets by the river, lit all night by the guild."
+  },
+  {
+    "key": "tower-of-echoes",
+    "type": "place",
+    "title": "Tower of Echoes",
+    "time": "545..",
+    "importance": 5,
+    "parents": [{ "key": "lamp-quarter" }],
+    "summary": "Ilsa Venn's tower, where the Glass Sea's songs are kept.",
+    "fields": {
+      "built_by": { "entry": "ilsa-venn" },
+      "owner": [{ "value": { "entry": "ilsa-venn" }, "time": "545.." }]
+    }
+  },
+  {
+    "key": "listening-room",
+    "type": "place",
+    "title": "Listening Room",
+    "time": "545..",
+    "importance": 3,
+    "parents": [{ "key": "tower-of-echoes" }],
+    "summary": "A round chamber of glass where echoes are sung back.",
+    "fields": { "floor_level": "Top floor", "keys": [{ "value": { "entry": "ilsa-venn" }, "time": "545.." }] }
+  }
+]

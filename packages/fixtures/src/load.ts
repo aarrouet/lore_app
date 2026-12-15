@@ -44,6 +44,7 @@ import {
   GREGORIAN_STANDARD,
   type Placement,
   type Relation,
+  type ResearchTag,
   STATUSES,
   type TimeRange,
   WorldDataSchema,
@@ -87,9 +88,22 @@ const EntryFixtureSchema = z
       .default([]),
     /** An event's other places, each with a role: theatre, origin, destination, route. */
     places: z.array(z.object({ key: KeySchema, role: z.string().min(1) }).strict()).default([]),
+    /** The things and ideas an event created, destroyed, stole, found or enacted. */
+    things: z.array(z.object({ key: KeySchema, role: z.string().min(1) }).strict()).default([]),
+    /** Entries an event starts or ends (a Founding starts a city, a Death ends a person). */
+    starts: z.array(KeySchema).default([]),
+    ends: z.array(KeySchema).default([]),
     /** An event's named sides, each with its result. */
     sides: z
-      .array(z.object({ name: z.string().min(1), result: z.string().min(1).optional() }).strict())
+      .array(
+        z
+          .object({
+            name: z.string().min(1),
+            result: z.string().min(1).optional(),
+            forces: z.number().int().nonnegative().optional(),
+          })
+          .strict(),
+      )
       .default([]),
     causes: z.array(KeySchema).default([]),
     /** Page text; paragraphs separated by blank lines, links as [[key]] or [[key|label]]. */
@@ -132,11 +146,13 @@ const CoverageFixtureSchema = z
     certainty: z.enum(CERTAINTIES).optional(),
     time: z.string().optional(),
     note: z.string().optional(),
+    /** The event that explains this change (a conquest, a treaty). */
+    event: KeySchema.optional(),
   })
   .strict();
 export type CoverageFixture = z.infer<typeof CoverageFixtureSchema>;
 
-const dated = { time: z.string().optional(), note: z.string().optional() };
+const dated = { time: z.string().optional(), note: z.string().optional(), event: KeySchema.optional() };
 /** governance.json: who ruled, who belonged, who held office, who stood under whom. */
 const GovernanceFixtureSchema = z
   .object({
@@ -170,7 +186,8 @@ const GovernanceFixtureSchema = z
             kind: z.enum(SUBJECT_KINDS),
             obligation: z.enum(OBLIGATIONS).optional(),
             terms: z.string().optional(),
-            ...dated,
+            time: z.string().optional(),
+            note: z.string().optional(),
           })
           .strict(),
       )
@@ -190,6 +207,8 @@ const PickFixtureSchema = z.union([
       note: z.string().optional(),
       /** One of the slot's levels: a skill's tier, an ambition's status. */
       level: z.string().optional(),
+      /** The event that explains this pick (a conversion, a law passed). */
+      event: KeySchema.optional(),
     })
     .strict(),
   z.object({ entry: KeySchema, preset: z.string().min(1), time: z.string().optional() }).strict(),
@@ -209,6 +228,11 @@ const TransitionFixtureSchema = z
   })
   .strict();
 export type TransitionFixture = z.infer<typeof TransitionFixtureSchema>;
+
+/** research.json: research tags, an entry tagged with another entry, optionally dated. */
+const ResearchFixtureSchema = z
+  .object({ entry: KeySchema, tag: KeySchema, time: z.string().optional() })
+  .strict();
 
 const WorldFixtureSchema = z
   .object({
@@ -259,6 +283,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
   const coverageFixtures: { fixture: CoverageFixture; file: string }[] = [];
   const governanceFixtures: { fixture: GovernanceFixture; file: string }[] = [];
   const pickFixtures: { fixture: PickFixture; file: string }[] = [];
+  const researchFixtures: { fixture: z.infer<typeof ResearchFixtureSchema>; file: string }[] = [];
   for (const level of levels) {
     const dir = join(worldDir, level);
     for (const file of readdirSync(dir)
@@ -291,6 +316,10 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
           const parsed = TransitionFixtureSchema.safeParse(item);
           if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
           transitionFixtures.push({ fixture: parsed.data, file: where });
+        } else if (kind === "research") {
+          const parsed = ResearchFixtureSchema.safeParse(item);
+          if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
+          researchFixtures.push({ fixture: parsed.data, file: where });
         } else if (kind === "relations") {
           const parsed = RelationFixtureSchema.safeParse(item);
           if (!parsed.success) throw new Error(`${where}: ${parsed.error.message}`);
@@ -333,6 +362,13 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
   const fieldValues: FieldValueRecord[] = [];
   const levelOf = new Map<string, string>();
   const keys = new Set<string>();
+  /** Changes events explain, from an "event" key on a coverage, reign, office, pick... */
+  const changeRefs: {
+    event: string;
+    kind: EventDetail["changes"][number]["kind"];
+    row: string;
+    where: string;
+  }[] = [];
   /** Picks an old type stands for: a Deity is Divine, a City a Settlement. */
   const legacyBlocks = new Map<string, readonly string[]>();
 
@@ -400,6 +436,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
             ...(p.outcome ? { outcome: p.outcome } : {}),
           })),
           ...f.places.map((p) => ({ entry: p.key, part: "place" as const, role: p.role })),
+          ...f.things.map((p) => ({ entry: p.key, part: "thing" as const, role: p.role })),
         ],
         sides: f.sides,
         changes: [],
@@ -413,12 +450,18 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       f.participants.length ||
       f.causes.length ||
       f.places.length ||
+      f.things.length ||
+      f.starts.length ||
+      f.ends.length ||
       f.sides.length
     ) {
       throw new Error(
-        `${file}: only events can have a location, parent event, participants, places, sides or causes`,
+        `${file}: only events can have a location, parent event, participants, places, things, sides, starts, ends or causes`,
       );
     }
+    for (const k of f.starts)
+      changeRefs.push({ event: f.key, kind: "start", row: k, where: `${file} starts` });
+    for (const k of f.ends) changeRefs.push({ event: f.key, kind: "end", row: k, where: `${file} ends` });
     f.causes.forEach((c, i) =>
       relations.push({ id: `${f.key}#caused-${i}`, kind: "caused", from: f.key, to: c }),
     );
@@ -483,8 +526,10 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       zone = `${f.place}#${slug(f.zone)}`;
       if (!zones.has(zone)) zones.set(zone, { id: zone, place: f.place, name: f.zone });
     }
+    const id = `${f.layer}:${f.place}:${f.holder}:${i}`;
+    if (f.event) changeRefs.push({ event: f.event, kind: "coverage", row: id, where: file });
     return {
-      id: `${f.layer}:${f.place}:${f.holder}:${i}`,
+      id,
       layer: f.layer,
       place: f.place,
       ...(zone ? { zone } : {}),
@@ -506,8 +551,10 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     g.reigns.forEach((r, i) => {
       const where = `${file} reign ${i}`;
       for (const k of [r.polity, ...r.rulers]) missing(k, where);
+      const id = `reign:${r.polity}:${r.rulers.join("+")}:${level}-${i}`;
+      if (r.event) changeRefs.push({ event: r.event, kind: "reign", row: id, where });
       polity.reigns.push({
-        id: `reign:${r.polity}:${r.rulers.join("+")}:${level}-${i}`,
+        id,
         polity: r.polity,
         rulers: r.rulers,
         ...(r.title ? { title: r.title } : {}),
@@ -519,8 +566,10 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       const where = `${file} member ${i}`;
       missing(m.polity, where);
       missing(m.member, where);
+      const id = `member:${m.polity}:${m.member}:${level}-${i}`;
+      if (m.event) changeRefs.push({ event: m.event, kind: "membership", row: id, where });
       polity.memberships.push({
-        id: `member:${m.polity}:${m.member}:${level}-${i}`,
+        id,
         polity: m.polity,
         member: m.member,
         standing: m.standing,
@@ -531,8 +580,10 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       const where = `${file} office ${i}`;
       missing(o.polity, where);
       missing(o.holder, where);
+      const id = `office:${o.polity}:${o.holder}:${level}-${i}`;
+      if (o.event) changeRefs.push({ event: o.event, kind: "office", row: id, where });
       polity.offices.push({
-        id: `office:${o.polity}:${o.holder}:${level}-${i}`,
+        id,
         polity: o.polity,
         office: o.office,
         holder: o.holder,
@@ -572,8 +623,11 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       if (!block) throw new Error(`${file}: unknown block "${id}"`);
       const slotId = "slot" in f && f.slot ? f.slot : block.slot;
       if (!slotIds.has(slotId)) throw new Error(`${file}: unknown slot "${slotId}"`);
+      const pickId = `pick:${f.entry}:${id}:${i}-${j}`;
+      if ("event" in f && f.event)
+        changeRefs.push({ event: f.event, kind: "pick", row: pickId, where: file });
       picks.push({
-        id: `pick:${f.entry}:${id}:${i}-${j}`,
+        id: pickId,
         entry: f.entry,
         slot: slotId,
         block: id,
@@ -592,6 +646,18 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     missing(r.from, `Relation ${r.id}`);
     missing(r.to, `Relation ${r.id}`);
   }
+  const eventOf = new Map(events.map((e) => [e.entry, e]));
+  for (const c of changeRefs) {
+    const detail = eventOf.get(c.event);
+    if (!detail) throw new Error(`${c.where}: "${c.event}" is not an event`);
+    if (c.kind === "start" || c.kind === "end") missing(c.row, c.where);
+    detail.changes.push({ kind: c.kind, row: c.row });
+  }
+  const researchTags: ResearchTag[] = researchFixtures.map(({ fixture: f, file }, i) => {
+    missing(f.entry, file);
+    missing(f.tag, file);
+    return { id: `research:${f.entry}:${f.tag}:${i}`, entry: f.entry, target: f.tag, ...range(f.time, file) };
+  });
   const titleOf = new Map(entries.map((e) => [e.id, e.title]));
   for (const { fixture: f } of entryFixtures) {
     if (f.body === undefined) continue;
@@ -663,6 +729,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     polity,
     blocks: { slots: DEFAULT_SLOTS, blocks: DEFAULT_BLOCKS, picks, presets: DEFAULT_PRESETS },
     importanceScale: IMPORTANCE_MAX,
+    researchTags,
   });
   return { data, calendars, dateContext, levelOf };
 }

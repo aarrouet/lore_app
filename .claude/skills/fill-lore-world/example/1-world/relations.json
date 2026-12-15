@@ -1,0 +1,16 @@
+[
+  { "kind": "parent_of", "from": "aldric-varrow", "to": "mirela-varrow" },
+  { "kind": "mentor_of", "from": "ilsa-venn", "to": "mirela-varrow", "time": "515..530" },
+  {
+    "kind": "serves",
+    "from": "ilsa-venn",
+    "to": "kingdom-of-orrun",
+    "role": "Court echo-singer",
+    "time": "540.."
+  },
+  { "kind": "born_in", "from": "mirela-varrow", "to": "harrowgate" },
+  { "kind": "holy_site_of", "from": "harrowgate", "to": "church-of-the-ember" },
+  { "kind": "owns", "from": "house-varrow", "to": "crown-of-cinders", "time": "520.." },
+  { "kind": "led_to", "from": "battle-of-silverrun", "to": "treaty-of-harrowgate" },
+  { "kind": "ended", "from": "treaty-of-harrowgate", "to": "valley-war" }
+]

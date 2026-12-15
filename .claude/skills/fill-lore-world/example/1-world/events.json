@@ -1,0 +1,105 @@
+[
+  {
+    "key": "age-of-embers",
+    "type": "era",
+    "title": "Age of Embers",
+    "time": "300..1130",
+    "importance": 9,
+    "summary": "From the first Ember temples to the breaking of the kingdom."
+  },
+  {
+    "key": "founding-of-harrowgate",
+    "type": "event",
+    "title": "Founding of Harrowgate",
+    "time": "412-03-10",
+    "importance": 6,
+    "location": "harrowgate",
+    "participants": [{ "key": "house-varrow", "role": "founder" }],
+    "starts": ["harrowgate"],
+    "fields": { "founded": { "entry": "harrowgate" } },
+    "summary": "Varrow settlers wall the ford of the Silverrun."
+  },
+  {
+    "key": "crowning-of-aldric",
+    "type": "event",
+    "title": "Crowning of Aldric",
+    "time": "520-06-01",
+    "importance": 8,
+    "location": "harrowgate",
+    "participants": [{ "key": "aldric-varrow", "role": "ruler crowned", "outcome": "crowned" }],
+    "things": [{ "key": "crown-of-cinders", "role": "created" }],
+    "starts": ["kingdom-of-orrun"],
+    "summary": "Aldric Varrow is crowned with the Crown of Cinders, founding the Kingdom of Orrun."
+  },
+  {
+    "key": "death-of-aldric",
+    "type": "event",
+    "title": "Death of Aldric Varrow",
+    "time": "561-11-02",
+    "importance": 6,
+    "location": "harrowgate",
+    "participants": [
+      { "key": "aldric-varrow", "role": "the person" },
+      { "key": "mirela-varrow", "role": "heir" }
+    ],
+    "ends": ["aldric-varrow"],
+    "summary": "The first king dies in his sleep; Mirela succeeds him."
+  },
+  {
+    "key": "valley-war",
+    "type": "event",
+    "title": "Valley War",
+    "time": "1124..1130",
+    "importance": 7,
+    "location": "arn-valley",
+    "participants": [
+      { "key": "kingdom-of-orrun", "role": "belligerent", "side": "Crown" },
+      { "key": "duchy-of-arn", "role": "belligerent", "side": "Arn" }
+    ],
+    "sides": [
+      { "name": "Crown", "result": "lost land" },
+      { "name": "Arn", "result": "won" }
+    ],
+    "fields": { "victor": { "entry": "arnish-league" } },
+    "summary": "The Duchy of Arn rises against the crown and wins its freedom."
+  },
+  {
+    "key": "battle-of-silverrun",
+    "type": "event",
+    "title": "Battle of Silverrun",
+    "time": "1128-04-17",
+    "importance": 6,
+    "location": "silverrun",
+    "parent": "valley-war",
+    "participants": [
+      { "key": "kingdom-of-orrun", "role": "combatant", "side": "Crown" },
+      { "key": "duchy-of-arn", "role": "combatant", "side": "Arn" }
+    ],
+    "sides": [
+      { "name": "Crown", "result": "lost", "forces": 9000 },
+      { "name": "Arn", "result": "won", "forces": 6000 }
+    ],
+    "fields": { "casualties": 3400 },
+    "summary": "Arnish bowmen hold the ford and break the royal army."
+  },
+  {
+    "key": "treaty-of-harrowgate",
+    "type": "event",
+    "title": "Treaty of Harrowgate",
+    "time": "1130-09-01",
+    "importance": 7,
+    "location": "harrowgate",
+    "participants": [
+      { "key": "kingdom-of-orrun", "role": "signatory", "side": "Crown" },
+      { "key": "arnish-league", "role": "signatory", "side": "Arn" }
+    ],
+    "sides": [
+      { "name": "Crown", "result": "lost land" },
+      { "name": "Arn", "result": "gained land" }
+    ],
+    "things": [{ "key": "charter-of-harrowgate", "role": "enacted" }],
+    "starts": ["arnish-league"],
+    "ends": ["duchy-of-arn"],
+    "summary": "The crown recognises the Arnish League and grants Harrowgate its charter."
+  }
+]

@@ -44,6 +44,19 @@ Inside a parent, entries of different kinds get their own collapsible sections: 
 
 **Research tags** tag an entry with any other entry, optionally dated: Catherine de' Medici with Paris, 1533..1589. An entry's page lists its tags and, below them, the tags that follow from its links (memberships, offices, reigns, entry fields such as Place of death, where its events happened, the events it took part in, an event's other places, land it covers or holds, and relations such as born in, lives in and member of). On a list, "Filter by tag" keeps the entries inside a chosen entry or tagged with anything inside it, at the date shown: a filter on Europe finds Catherine through Paris and France, a filter on the Kingdom of France finds her while the kingdom rules Paris, a filter on India finds Akbar through the Mughal Empire that rules it, and a filter on a dynasty finds the members of its branches. With several tags, any one of them will do. "Title contains" narrows the list by words in the title.
 
+## Writing a world as files
+
+A whole world can be written as a folder of JSON files (the same format as the Earth test world) and loaded into the app:
+
+```sh
+pnpm world new world-data/my-world "My world"   # start a folder
+pnpm world check world-data/my-world            # load it and list every problem
+pnpm world import world-data/my-world --replace # create it in worlds/ (or `build` for an .lore.json to import)
+pnpm world catalog                              # regenerate the lists of valid ids
+```
+
+The `fill-lore-world` skill in `.claude/skills/` explains every file to Claude, with a small example world (Orrun) that uses every feature.
+
 ## People
 
 A person's page has its own sections:

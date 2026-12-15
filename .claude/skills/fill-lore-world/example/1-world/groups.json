@@ -1,0 +1,46 @@
+[
+  {
+    "key": "arnish",
+    "type": "group",
+    "title": "Arnish",
+    "time": "-300..",
+    "importance": 6,
+    "summary": "The river folk of the Arn Valley.",
+    "fields": { "group_language": { "entry": "arnish-tongue" } }
+  },
+  {
+    "key": "church-of-the-ember",
+    "type": "religion",
+    "title": "Church of the Ember",
+    "time": "300..",
+    "importance": 8,
+    "summary": "Worship of Ember, the flame that remembers.",
+    "fields": { "adherents": "Emberites", "deities": "Ember, and the lesser sparks" }
+  },
+  {
+    "key": "emberite-orthodoxy",
+    "type": "faith",
+    "title": "Emberite Orthodoxy",
+    "time": "300..",
+    "importance": 7,
+    "parents": [{ "key": "church-of-the-ember" }],
+    "summary": "The mainstream Ember faith, led by the Hearth-Mother."
+  },
+  {
+    "key": "house-varrow",
+    "type": "group",
+    "title": "House Varrow",
+    "time": "400..",
+    "importance": 7,
+    "summary": "Royal house of Orrun."
+  },
+  {
+    "key": "lamplighters-guild",
+    "type": "group",
+    "title": "Lamplighters' Guild",
+    "time": "500..",
+    "importance": 4,
+    "summary": "Keepers of Harrowgate's street lamps and night watch.",
+    "fields": { "seat": { "entry": "harrowgate" } }
+  }
+]

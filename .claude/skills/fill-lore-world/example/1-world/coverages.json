@@ -1,0 +1,73 @@
+[
+  {
+    "layer": "control",
+    "place": "arn-valley",
+    "holder": "kingdom-of-orrun",
+    "strength": "direct",
+    "time": "520..560"
+  },
+  {
+    "layer": "control",
+    "place": "arn-valley",
+    "holder": "kingdom-of-orrun",
+    "strength": "through a subject",
+    "time": "561..1130-08-30"
+  },
+  {
+    "layer": "control",
+    "place": "arn-valley",
+    "holder": "duchy-of-arn",
+    "strength": "direct",
+    "time": "561..1130-08-30",
+    "note": "The duchy governs the valley for the crown."
+  },
+  {
+    "layer": "control",
+    "place": "arn-valley",
+    "holder": "arnish-league",
+    "strength": "direct",
+    "time": "1130-09-01..",
+    "event": "treaty-of-harrowgate"
+  },
+  {
+    "layer": "claims",
+    "place": "arn-valley",
+    "holder": "kingdom-of-orrun",
+    "strength": "claimed",
+    "zone": "Lower Silverrun",
+    "time": "1130-09-01..",
+    "certainty": "disputed"
+  },
+  { "layer": "culture", "place": "arn-valley", "holder": "arnish", "strength": "dominant", "time": "-300.." },
+  {
+    "layer": "religion",
+    "place": "orrun",
+    "holder": "emberite-orthodoxy",
+    "strength": "dominant",
+    "time": "450.."
+  },
+  {
+    "layer": "language",
+    "place": "arn-valley",
+    "holder": "arnish-tongue",
+    "strength": "spoken by most",
+    "time": "-300.."
+  },
+  {
+    "layer": "life",
+    "place": "glass-sea",
+    "holder": "glass-heron",
+    "strength": "native",
+    "time": "-20000.."
+  },
+  { "layer": "magic", "place": "glass-sea", "holder": "echo-singing", "strength": "strong", "time": "200.." },
+  {
+    "layer": "holdings",
+    "place": "harrowgate",
+    "holder": "lamplighters-guild",
+    "strength": "charter",
+    "zone": "Lamp Quarter",
+    "time": "1130-09-01..",
+    "event": "treaty-of-harrowgate"
+  }
+]
