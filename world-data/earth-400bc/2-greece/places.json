@@ -1,0 +1,380 @@
+[
+ {
+  "key": "acropolis",
+  "type": "place",
+  "title": "Acropolis of Athens",
+  "time": "-20000..",
+  "summary": "The sacred rock of Athens with the temples of Athena.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "athens"
+   }
+  ]
+ },
+ {
+  "key": "agora-of-athens",
+  "type": "place",
+  "title": "Agora of Athens",
+  "time": "-20000..",
+  "summary": "The market square and civic centre of Athens, where Socrates questioned passers-by.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "athens"
+   }
+  ]
+ },
+ {
+  "key": "pnyx",
+  "type": "place",
+  "title": "Pnyx",
+  "time": "-20000..",
+  "summary": "Hill where the Athenian assembly met.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "athens"
+   }
+  ]
+ },
+ {
+  "key": "kerameikos",
+  "type": "place",
+  "title": "Kerameikos",
+  "time": "-20000..",
+  "summary": "The potters' quarter and great cemetery of Athens, outside the Dipylon gate.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "athens"
+   }
+  ]
+ },
+ {
+  "key": "erechtheion",
+  "type": "place",
+  "title": "Erechtheion",
+  "time": "-420..",
+  "summary": "Ionic temple of Athena Polias and Erechtheus with the Porch of the Maidens, finished in 406 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "acropolis"
+   }
+  ]
+ },
+ {
+  "key": "theatre-of-dionysus",
+  "type": "place",
+  "title": "Theatre of Dionysus",
+  "time": "c.-499..",
+  "summary": "The theatre below the Acropolis, rebuilt in stone under Lycurgus about 330 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "acropolis"
+   }
+  ]
+ },
+ {
+  "key": "long-walls",
+  "type": "place",
+  "title": "Long Walls",
+  "time": "-460..",
+  "summary": "The walls joining Athens to Piraeus, razed in 404 BC and rebuilt by Conon in 394–391 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "attica"
+   }
+  ]
+ },
+ {
+  "key": "grove-of-academus",
+  "type": "place",
+  "title": "Grove of Academus",
+  "time": "c.-599..",
+  "summary": "The olive grove and gymnasium outside Athens where Plato taught.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "attica"
+   }
+  ]
+ },
+ {
+  "key": "lyceum-gymnasium",
+  "type": "place",
+  "title": "Lyceum",
+  "time": "c.-599..",
+  "summary": "Gymnasium sacred to Apollo Lyceius east of Athens where Aristotle taught walking in its covered walks.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "attica"
+   }
+  ]
+ },
+ {
+  "key": "stoa-poikile",
+  "type": "place",
+  "title": "Painted Stoa",
+  "time": "c.-459..",
+  "summary": "Colonnade with paintings of Marathon, where Zeno of Citium began teaching about 301 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "agora-of-athens"
+   }
+  ]
+ },
+ {
+  "key": "garden-of-epicurus",
+  "type": "place",
+  "title": "Garden of Epicurus",
+  "time": "-306..",
+  "summary": "The house and garden Epicurus bought in 306 BC for his school.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "attica"
+   }
+  ]
+ },
+ {
+  "key": "temple-of-zeus-olympia",
+  "type": "place",
+  "title": "Temple of Zeus at Olympia",
+  "time": "-469..",
+  "summary": "The great Doric temple that housed Phidias' statue of Zeus.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "olympia"
+   }
+  ]
+ },
+ {
+  "key": "philippeion",
+  "type": "place",
+  "title": "Philippeion",
+  "time": "-337..",
+  "summary": "Round memorial building begun by Philip II after Chaeronea, with statues of his family by Leochares.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "olympia"
+   }
+  ]
+ },
+ {
+  "key": "epidaurus",
+  "type": "place",
+  "title": "Epidaurus",
+  "time": "c.-999..",
+  "summary": "City of the healing god Asclepius, whose sanctuary drew the sick from all Greece.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "argolis"
+   }
+  ]
+ },
+ {
+  "key": "theatre-of-epidaurus",
+  "type": "place",
+  "title": "Theatre of Epidaurus",
+  "time": "c.-339..",
+  "summary": "The best preserved Greek theatre, built about 340–330 BC by Polyclitus the Younger.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "epidaurus"
+   }
+  ]
+ },
+ {
+  "key": "asclepieion-of-epidaurus",
+  "type": "place",
+  "title": "Sanctuary of Asclepius at Epidaurus",
+  "time": "c.-599..",
+  "summary": "Healing sanctuary where the sick slept in the abaton to receive dreams from the god.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "epidaurus"
+   }
+  ]
+ },
+ {
+  "key": "royal-tombs-of-aegae",
+  "type": "place",
+  "title": "Royal tombs of Aegae",
+  "time": "c.-999..",
+  "summary": "The burial mound of the Macedonian kings at Vergina; Tomb II may be Philip II's.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "aegae"
+   }
+  ],
+  "body": "Under the Great Tumulus at Vergina (ancient [[aegae]]) Manolis Andronikos found in 1977 the unplundered Tomb II, with the gold [[vergina-larnax]], armour and the painted Rape of Persephone. Whether it belongs to [[philip-ii]] or to [[philip-iii-arrhidaeus]] is still argued; Tomb I is often given to Philip II, and Tomb III to [[alexander-iv]]."
+ },
+ {
+  "key": "theatre-of-aegae",
+  "type": "place",
+  "title": "Theatre of Aegae",
+  "time": "c.-349..",
+  "summary": "The theatre where Philip II was assassinated in 336 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "aegae"
+   }
+  ]
+ },
+ {
+  "key": "palace-of-pella",
+  "type": "place",
+  "title": "Palace of Pella",
+  "time": "c.-399..",
+  "summary": "The royal palace of the Macedonian kings, enlarged by Philip II.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pella"
+   }
+  ]
+ },
+ {
+  "key": "mieza",
+  "type": "place",
+  "title": "Mieza",
+  "time": "c.-599..",
+  "summary": "Macedonian town where Aristotle taught Alexander in the sanctuary of the Nymphs.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "sanctuary-of-the-nymphs-mieza",
+  "type": "place",
+  "title": "Sanctuary of the Nymphs at Mieza",
+  "time": "c.-599..",
+  "summary": "The grove and caves where Aristotle's school for Alexander met in 343–340 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mieza"
+   }
+  ]
+ },
+ {
+  "key": "cadmea",
+  "type": "place",
+  "title": "Cadmea",
+  "time": "c.-1399..",
+  "summary": "The citadel of Thebes, held by a Spartan garrison in 382–379 BC and by a Macedonian one after 338 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "thebes"
+   }
+  ]
+ },
+ {
+  "key": "lion-of-chaeronea",
+  "type": "place",
+  "title": "Lion of Chaeronea",
+  "time": "c.-337..",
+  "summary": "Marble lion over the common grave of the Theban Sacred Band.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "chaeronea"
+   }
+  ]
+ },
+ {
+  "key": "acrocorinth",
+  "type": "place",
+  "title": "Acrocorinth",
+  "time": "c.-999..",
+  "summary": "The fortified mountain above Corinth, one of the 'fetters of Greece'.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "corinth"
+   }
+  ]
+ },
+ {
+  "key": "sanctuary-of-artemis-orthia",
+  "type": "place",
+  "title": "Sanctuary of Artemis Orthia",
+  "time": "c.-799..",
+  "summary": "Where Spartan boys were flogged at the altar in the ordeal of the agoge.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sparta"
+   }
+  ]
+ },
+ {
+  "key": "walls-of-messene",
+  "type": "place",
+  "title": "Walls of Messene",
+  "time": "-368..",
+  "summary": "Nine kilometres of stone walls built by Epaminondas' engineers in 369 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "messene"
+   }
+  ]
+ },
+ {
+  "key": "aetolia",
+  "type": "place",
+  "title": "Aetolia",
+  "time": "-20000..",
+  "summary": "Mountainous land north of the Gulf of Corinth, home of the Aetolian League.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "achaea",
+  "type": "place",
+  "title": "Achaea",
+  "time": "-20000..",
+  "summary": "The northern coast of the Peloponnese, with Helike destroyed by the sea in 373 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "greece"
+   }
+  ]
+ },
+ {
+  "key": "helike",
+  "type": "place",
+  "title": "Helike",
+  "time": "c.-999..-372",
+  "summary": "Achaean city swallowed by an earthquake and tsunami in 373 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "achaea"
+   }
+  ]
+ }
+]

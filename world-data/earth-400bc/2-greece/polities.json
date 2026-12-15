@@ -1,0 +1,69 @@
+[
+ {
+  "key": "arcadian-league",
+  "type": "state",
+  "title": "Arcadian League",
+  "time": "-369..c.-323",
+  "summary": "Federal state of the Arcadians founded with Theban help, with its seat at Megalopolis.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "megalopolis"
+     },
+     "time": "-368.."
+    }
+   ],
+   "government_type": {
+    "entry": "hegemonic-league"
+   }
+  }
+ },
+ {
+  "key": "phocian-league",
+  "type": "state",
+  "title": "Phocian League",
+  "time": "c.-599..",
+  "summary": "Federal state of the Phocians, which seized Delphi in the Third Sacred War.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "hegemonic-league"
+   }
+  }
+ },
+ {
+  "key": "aetolian-league",
+  "type": "state",
+  "title": "Aetolian League",
+  "time": "c.-369..",
+  "summary": "Federal state of the Aetolians, which fought Antipater in the Lamian War.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "hegemonic-league"
+   }
+  }
+ },
+ {
+  "key": "tyranny-of-pherae",
+  "type": "city-state",
+  "title": "Tyranny of Pherae",
+  "time": "c.-405..-351",
+  "summary": "Thessalian city whose tyrants, above all Jason, tried to unite Thessaly.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pherae"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "greek-tyranny"
+   }
+  }
+ }
+]

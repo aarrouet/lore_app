@@ -1,0 +1,678 @@
+[
+ {
+  "entry": "acropolis",
+  "block": "form-district"
+ },
+ {
+  "entry": "acropolis",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "acropolis",
+  "block": "shape-area"
+ },
+ {
+  "entry": "acropolis",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "agora-of-athens",
+  "block": "form-district"
+ },
+ {
+  "entry": "agora-of-athens",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "agora-of-athens",
+  "block": "shape-area"
+ },
+ {
+  "entry": "agora-of-athens",
+  "block": "function-market"
+ },
+ {
+  "entry": "agora-of-athens",
+  "block": "function-seat"
+ },
+ {
+  "entry": "pnyx",
+  "block": "form-district"
+ },
+ {
+  "entry": "pnyx",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "pnyx",
+  "block": "shape-area"
+ },
+ {
+  "entry": "pnyx",
+  "block": "function-seat"
+ },
+ {
+  "entry": "kerameikos",
+  "block": "form-district"
+ },
+ {
+  "entry": "kerameikos",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "kerameikos",
+  "block": "shape-area"
+ },
+ {
+  "entry": "kerameikos",
+  "block": "function-burial"
+ },
+ {
+  "entry": "erechtheion",
+  "block": "form-structure"
+ },
+ {
+  "entry": "erechtheion",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "erechtheion",
+  "block": "shape-point"
+ },
+ {
+  "entry": "erechtheion",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "erechtheion",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "erechtheion",
+  "block": "arch-classical"
+ },
+ {
+  "entry": "erechtheion",
+  "block": "built-marble"
+ },
+ {
+  "entry": "erechtheion",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "erechtheion",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "theatre-of-dionysus",
+  "block": "form-structure"
+ },
+ {
+  "entry": "theatre-of-dionysus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "theatre-of-dionysus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "theatre-of-dionysus",
+  "block": "structure-monument"
+ },
+ {
+  "entry": "theatre-of-dionysus",
+  "block": "built-stone"
+ },
+ {
+  "entry": "theatre-of-dionysus",
+  "block": "function-leisure"
+ },
+ {
+  "entry": "long-walls",
+  "block": "form-structure"
+ },
+ {
+  "entry": "long-walls",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "long-walls",
+  "block": "shape-point"
+ },
+ {
+  "entry": "long-walls",
+  "block": "marker-castle"
+ },
+ {
+  "entry": "long-walls",
+  "block": "structure-wall"
+ },
+ {
+  "entry": "long-walls",
+  "block": "built-stone"
+ },
+ {
+  "entry": "long-walls",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "grove-of-academus",
+  "block": "form-structure"
+ },
+ {
+  "entry": "grove-of-academus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "grove-of-academus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "grove-of-academus",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "grove-of-academus",
+  "block": "function-learning"
+ },
+ {
+  "entry": "lyceum-gymnasium",
+  "block": "form-structure"
+ },
+ {
+  "entry": "lyceum-gymnasium",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "lyceum-gymnasium",
+  "block": "shape-point"
+ },
+ {
+  "entry": "lyceum-gymnasium",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "lyceum-gymnasium",
+  "block": "function-learning"
+ },
+ {
+  "entry": "stoa-poikile",
+  "block": "form-structure"
+ },
+ {
+  "entry": "stoa-poikile",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "stoa-poikile",
+  "block": "shape-point"
+ },
+ {
+  "entry": "stoa-poikile",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "stoa-poikile",
+  "block": "function-learning"
+ },
+ {
+  "entry": "garden-of-epicurus",
+  "block": "form-structure"
+ },
+ {
+  "entry": "garden-of-epicurus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "garden-of-epicurus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "garden-of-epicurus",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "garden-of-epicurus",
+  "block": "function-learning"
+ },
+ {
+  "entry": "temple-of-zeus-olympia",
+  "block": "form-structure"
+ },
+ {
+  "entry": "temple-of-zeus-olympia",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "temple-of-zeus-olympia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "temple-of-zeus-olympia",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "temple-of-zeus-olympia",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "temple-of-zeus-olympia",
+  "block": "arch-classical"
+ },
+ {
+  "entry": "temple-of-zeus-olympia",
+  "block": "built-stone"
+ },
+ {
+  "entry": "temple-of-zeus-olympia",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "temple-of-zeus-olympia",
+  "block": "temple-temple"
+ },
+ {
+  "entry": "philippeion",
+  "block": "form-structure"
+ },
+ {
+  "entry": "philippeion",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "philippeion",
+  "block": "shape-point"
+ },
+ {
+  "entry": "philippeion",
+  "block": "structure-monument"
+ },
+ {
+  "entry": "philippeion",
+  "block": "arch-classical"
+ },
+ {
+  "entry": "philippeion",
+  "block": "built-marble"
+ },
+ {
+  "entry": "philippeion",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "epidaurus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "epidaurus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "epidaurus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "epidaurus",
+  "block": "size-town"
+ },
+ {
+  "entry": "epidaurus",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "epidaurus",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "theatre-of-epidaurus",
+  "block": "form-structure"
+ },
+ {
+  "entry": "theatre-of-epidaurus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "theatre-of-epidaurus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "theatre-of-epidaurus",
+  "block": "structure-monument"
+ },
+ {
+  "entry": "theatre-of-epidaurus",
+  "block": "built-stone"
+ },
+ {
+  "entry": "theatre-of-epidaurus",
+  "block": "function-leisure"
+ },
+ {
+  "entry": "asclepieion-of-epidaurus",
+  "block": "form-structure"
+ },
+ {
+  "entry": "asclepieion-of-epidaurus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "asclepieion-of-epidaurus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "asclepieion-of-epidaurus",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "asclepieion-of-epidaurus",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "asclepieion-of-epidaurus",
+  "block": "built-stone"
+ },
+ {
+  "entry": "asclepieion-of-epidaurus",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "royal-tombs-of-aegae",
+  "block": "form-structure"
+ },
+ {
+  "entry": "royal-tombs-of-aegae",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "royal-tombs-of-aegae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "royal-tombs-of-aegae",
+  "block": "structure-tomb"
+ },
+ {
+  "entry": "royal-tombs-of-aegae",
+  "block": "built-stone"
+ },
+ {
+  "entry": "royal-tombs-of-aegae",
+  "block": "function-burial"
+ },
+ {
+  "entry": "theatre-of-aegae",
+  "block": "form-structure"
+ },
+ {
+  "entry": "theatre-of-aegae",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "theatre-of-aegae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "theatre-of-aegae",
+  "block": "structure-monument"
+ },
+ {
+  "entry": "theatre-of-aegae",
+  "block": "built-stone"
+ },
+ {
+  "entry": "theatre-of-aegae",
+  "block": "function-leisure"
+ },
+ {
+  "entry": "palace-of-pella",
+  "block": "form-structure"
+ },
+ {
+  "entry": "palace-of-pella",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "palace-of-pella",
+  "block": "shape-point"
+ },
+ {
+  "entry": "palace-of-pella",
+  "block": "marker-castle"
+ },
+ {
+  "entry": "palace-of-pella",
+  "block": "structure-palace"
+ },
+ {
+  "entry": "palace-of-pella",
+  "block": "built-stone"
+ },
+ {
+  "entry": "palace-of-pella",
+  "block": "function-seat"
+ },
+ {
+  "entry": "mieza",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "mieza",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "mieza",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mieza",
+  "block": "size-village"
+ },
+ {
+  "entry": "mieza",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sanctuary-of-the-nymphs-mieza",
+  "block": "form-structure"
+ },
+ {
+  "entry": "sanctuary-of-the-nymphs-mieza",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "sanctuary-of-the-nymphs-mieza",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sanctuary-of-the-nymphs-mieza",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "sanctuary-of-the-nymphs-mieza",
+  "block": "function-learning"
+ },
+ {
+  "entry": "cadmea",
+  "block": "form-structure"
+ },
+ {
+  "entry": "cadmea",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "cadmea",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cadmea",
+  "block": "marker-castle"
+ },
+ {
+  "entry": "cadmea",
+  "block": "structure-castle"
+ },
+ {
+  "entry": "cadmea",
+  "block": "built-stone"
+ },
+ {
+  "entry": "cadmea",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "lion-of-chaeronea",
+  "block": "form-structure"
+ },
+ {
+  "entry": "lion-of-chaeronea",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "lion-of-chaeronea",
+  "block": "shape-point"
+ },
+ {
+  "entry": "lion-of-chaeronea",
+  "block": "structure-monument"
+ },
+ {
+  "entry": "lion-of-chaeronea",
+  "block": "built-marble"
+ },
+ {
+  "entry": "lion-of-chaeronea",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "lion-of-chaeronea",
+  "block": "function-burial"
+ },
+ {
+  "entry": "acrocorinth",
+  "block": "form-structure"
+ },
+ {
+  "entry": "acrocorinth",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "acrocorinth",
+  "block": "shape-point"
+ },
+ {
+  "entry": "acrocorinth",
+  "block": "marker-castle"
+ },
+ {
+  "entry": "acrocorinth",
+  "block": "structure-castle"
+ },
+ {
+  "entry": "acrocorinth",
+  "block": "built-stone"
+ },
+ {
+  "entry": "acrocorinth",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "sanctuary-of-artemis-orthia",
+  "block": "form-structure"
+ },
+ {
+  "entry": "sanctuary-of-artemis-orthia",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "sanctuary-of-artemis-orthia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sanctuary-of-artemis-orthia",
+  "block": "marker-temple"
+ },
+ {
+  "entry": "sanctuary-of-artemis-orthia",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "sanctuary-of-artemis-orthia",
+  "block": "built-stone"
+ },
+ {
+  "entry": "sanctuary-of-artemis-orthia",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "walls-of-messene",
+  "block": "form-structure"
+ },
+ {
+  "entry": "walls-of-messene",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "walls-of-messene",
+  "block": "shape-point"
+ },
+ {
+  "entry": "walls-of-messene",
+  "block": "marker-castle"
+ },
+ {
+  "entry": "walls-of-messene",
+  "block": "structure-wall"
+ },
+ {
+  "entry": "walls-of-messene",
+  "block": "built-stone"
+ },
+ {
+  "entry": "walls-of-messene",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "aetolia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "aetolia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "aetolia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "achaea",
+  "block": "form-landform"
+ },
+ {
+  "entry": "achaea",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "achaea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "helike",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "helike",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "helike",
+  "block": "shape-point"
+ },
+ {
+  "entry": "helike",
+  "block": "size-town"
+ },
+ {
+  "entry": "helike",
+  "block": "marker-city"
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "key": "tarquinii-state",
+  "type": "city-state",
+  "title": "Tarquinii",
+  "time": "c.-899..",
+  "summary": "Etruscan city-state, Rome's chief Etruscan enemy in 358–351 BC.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tarquinii"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "key": "caere-state",
+  "type": "city-state",
+  "title": "Caere",
+  "time": "c.-899..",
+  "summary": "Etruscan city-state allied to Rome, which sheltered the Vestals during the Gallic sack.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "caere"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "key": "veii-state",
+  "type": "city-state",
+  "title": "Veii",
+  "time": "c.-899..-395",
+  "summary": "Etruscan city-state across the Tiber from Rome, destroyed by Camillus in 396 BC.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "veii"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "key": "volsinii-state",
+  "type": "city-state",
+  "title": "Volsinii",
+  "time": "c.-899..",
+  "summary": "Etruscan city-state, seat of the league sanctuary of Voltumna.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "volsinii"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "key": "tarentum-state",
+  "type": "city-state",
+  "title": "Tarentum",
+  "time": "-705..",
+  "summary": "The richest Greek city of Italy, led by Archytas in the 360s BC.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tarentum"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "key": "massalia-state",
+  "type": "city-state",
+  "title": "Massalia",
+  "time": "-599..",
+  "summary": "Phocaean colony in Gaul, an oligarchy of 600 timouchoi and home of Pytheas.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "massalia"
+     }
+    }
+   ]
+  }
+ }
+]

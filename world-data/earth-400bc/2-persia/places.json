@@ -1,0 +1,119 @@
+[
+ {
+  "key": "apadana",
+  "type": "place",
+  "title": "Apadana of Persepolis",
+  "time": "c.-514..-329-05",
+  "summary": "The audience hall of the Persian kings, its stairs carved with tribute bearers from 23 peoples.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "persepolis"
+   }
+  ]
+ },
+ {
+  "key": "gate-of-all-nations",
+  "type": "place",
+  "title": "Gate of All Nations",
+  "time": "c.-479..",
+  "summary": "Xerxes' gateway to the terrace of Persepolis, guarded by human-headed bulls.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "persepolis"
+   }
+  ]
+ },
+ {
+  "key": "tomb-of-cyrus",
+  "type": "place",
+  "title": "Tomb of Cyrus",
+  "time": "c.-529..",
+  "summary": "The stepped stone tomb of Cyrus the Great, restored on Alexander's orders after it was robbed.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "pasargadae"
+   }
+  ]
+ },
+ {
+  "key": "royal-tombs-of-persepolis",
+  "type": "place",
+  "title": "Royal tombs at Persepolis",
+  "time": "c.-358..",
+  "summary": "Rock-cut tombs above the terrace, where Artaxerxes II and III were buried.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "persepolis"
+   }
+  ]
+ },
+ {
+  "key": "ishtar-gate",
+  "type": "place",
+  "title": "Ishtar Gate",
+  "time": "c.-574..",
+  "summary": "The blue glazed-brick gate of Babylon with dragons and bulls, built by Nebuchadnezzar II.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "babylon"
+   }
+  ]
+ },
+ {
+  "key": "etemenanki",
+  "type": "place",
+  "title": "Etemenanki",
+  "time": "c.-599..",
+  "summary": "The ziggurat of Marduk; Alexander had it cleared for rebuilding, which was never finished.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "babylon"
+   }
+  ]
+ },
+ {
+  "key": "palace-of-darius-at-susa",
+  "type": "place",
+  "title": "Palace of Darius at Susa",
+  "time": "c.-519..",
+  "summary": "The palace where the Susa weddings were held in 324 BC; rebuilt by Artaxerxes II after a fire.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "susa"
+   }
+  ]
+ },
+ {
+  "key": "pharos-island",
+  "type": "place",
+  "title": "Pharos",
+  "time": "-20000..",
+  "summary": "Island off Alexandria joined to the city by the Heptastadion mole; the lighthouse was begun under Ptolemy I.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "alexandria"
+   }
+  ]
+ },
+ {
+  "key": "mole-of-tyre",
+  "type": "place",
+  "title": "Alexander's mole at Tyre",
+  "time": "-331..",
+  "summary": "The causeway Alexander built to the island city in 332 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "tyre"
+   }
+  ]
+ }
+]

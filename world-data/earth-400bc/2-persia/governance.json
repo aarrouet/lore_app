@@ -1,0 +1,114 @@
+{
+ "reigns": [],
+ "members": [
+  {
+   "polity": "satrapy-of-caria",
+   "member": "hellenes",
+   "standing": "accepted"
+  }
+ ],
+ "offices": [
+  {
+   "polity": "satrapy-of-caria",
+   "office": "Satrap",
+   "holder": "mausolus",
+   "time": "-376..-352"
+  },
+  {
+   "polity": "satrapy-of-caria",
+   "office": "Satrap",
+   "holder": "artemisia-ii",
+   "time": "-352..-350"
+  },
+  {
+   "polity": "satrapy-of-caria",
+   "office": "Satrap",
+   "holder": "ada-of-caria",
+   "time": "-343..-339"
+  },
+  {
+   "polity": "satrapy-of-lydia",
+   "office": "Satrap",
+   "holder": "tissaphernes",
+   "time": "-400..-394"
+  },
+  {
+   "polity": "satrapy-of-hellespontine-phrygia",
+   "office": "Satrap",
+   "holder": "pharnabazus",
+   "time": "-412..-386"
+  },
+  {
+   "polity": "satrapy-of-bactria",
+   "office": "Satrap",
+   "holder": "bessus",
+   "time": "c.-335..-329-07"
+  }
+ ],
+ "subjects": [
+  {
+   "subject": "satrapy-of-lydia",
+   "overlord": "achaemenid-empire",
+   "kind": "member of an empire",
+   "time": "-538..-333-05",
+   "obligation": "high",
+   "terms": "Tribute in silver and kind, troops on demand"
+  },
+  {
+   "subject": "satrapy-of-hellespontine-phrygia",
+   "overlord": "achaemenid-empire",
+   "kind": "member of an empire",
+   "time": "-538..-333-04",
+   "obligation": "high",
+   "terms": "Tribute in silver and kind, troops on demand"
+  },
+  {
+   "subject": "satrapy-of-caria",
+   "overlord": "achaemenid-empire",
+   "kind": "member of an empire",
+   "time": "-394..-333-08",
+   "obligation": "high",
+   "terms": "Tribute in silver and kind, troops on demand"
+  },
+  {
+   "subject": "satrapy-of-cilicia",
+   "overlord": "achaemenid-empire",
+   "kind": "member of an empire",
+   "time": "-400..-332-07",
+   "obligation": "high",
+   "terms": "Tribute in silver and kind, troops on demand"
+  },
+  {
+   "subject": "satrapy-of-babylonia",
+   "overlord": "achaemenid-empire",
+   "kind": "member of an empire",
+   "time": "-538..-330-09",
+   "obligation": "high",
+   "terms": "Tribute in silver and kind, troops on demand"
+  },
+  {
+   "subject": "satrapy-of-media",
+   "overlord": "achaemenid-empire",
+   "kind": "member of an empire",
+   "time": "-538..-329-05",
+   "obligation": "high",
+   "terms": "Tribute in silver and kind, troops on demand"
+  },
+  {
+   "subject": "satrapy-of-bactria",
+   "overlord": "achaemenid-empire",
+   "kind": "member of an empire",
+   "time": "-538..-329-07",
+   "obligation": "high",
+   "terms": "Tribute in silver and kind, troops on demand"
+  },
+  {
+   "subject": "satrapy-of-egypt",
+   "overlord": "achaemenid-empire",
+   "kind": "member of an empire",
+   "time": "-342..-331-11",
+   "obligation": "high",
+   "terms": "Tribute in silver and kind, troops on demand"
+  }
+ ]
+}

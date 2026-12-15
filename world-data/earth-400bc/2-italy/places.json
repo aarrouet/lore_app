@@ -1,0 +1,145 @@
+[
+ {
+  "key": "volsinii",
+  "type": "place",
+  "title": "Volsinii",
+  "time": "c.-899..",
+  "summary": "Etruscan city whose sanctuary, the Fanum Voltumnae, was the meeting place of the Etruscan league.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "etruria"
+   }
+  ]
+ },
+ {
+  "key": "capitoline-hill",
+  "type": "place",
+  "title": "Capitoline Hill",
+  "time": "-20000..",
+  "summary": "The citadel of Rome, held against the Gauls in 390 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "temple-of-jupiter-capitolinus",
+  "type": "place",
+  "title": "Temple of Jupiter Optimus Maximus",
+  "time": "-508..",
+  "summary": "The chief temple of the Roman state on the Capitol.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "capitoline-hill"
+   }
+  ]
+ },
+ {
+  "key": "tarpeian-rock",
+  "type": "place",
+  "title": "Tarpeian Rock",
+  "time": "-20000..",
+  "summary": "The cliff from which traitors were thrown, among them Manlius Capitolinus in 384 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "capitoline-hill"
+   }
+  ]
+ },
+ {
+  "key": "forum-romanum",
+  "type": "place",
+  "title": "Roman Forum",
+  "time": "-20000..",
+  "summary": "The political and market centre of Rome below the Capitol.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "temple-of-vesta",
+  "type": "place",
+  "title": "Temple of Vesta",
+  "time": "c.-699..",
+  "summary": "Round temple of the sacred hearth of Rome, kept by the Vestal Virgins.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "forum-romanum"
+   }
+  ]
+ },
+ {
+  "key": "aqua-appia",
+  "type": "place",
+  "title": "Aqua Appia",
+  "time": "-311..",
+  "summary": "Rome's first aqueduct, built underground by Appius Claudius in 312 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "ortygia",
+  "type": "place",
+  "title": "Ortygia",
+  "time": "-20000..",
+  "summary": "The island citadel of Syracuse, fortified by Dionysius I as his residence.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "syracuse"
+   }
+  ]
+ },
+ {
+  "key": "euryalus-fortress",
+  "type": "place",
+  "title": "Euryalus fortress",
+  "time": "c.-401..",
+  "summary": "Dionysius I's great fortress on Epipolae, closing the landward side of Syracuse.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "syracuse"
+   }
+  ]
+ },
+ {
+  "key": "byrsa",
+  "type": "place",
+  "title": "Byrsa",
+  "time": "-20000..",
+  "summary": "The citadel hill of Carthage, crowned by the temple of Eshmun.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "carthage"
+   }
+  ]
+ },
+ {
+  "key": "tophet-of-carthage",
+  "type": "place",
+  "title": "Tophet of Carthage",
+  "time": "c.-799..",
+  "summary": "Sanctuary of Baal Hammon and Tanit where urns of burned infants and animals were buried.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "carthage"
+   }
+  ]
+ }
+]

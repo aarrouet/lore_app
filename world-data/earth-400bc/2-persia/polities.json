@@ -1,0 +1,162 @@
+[
+ {
+  "key": "satrapy-of-lydia",
+  "type": "province",
+  "title": "Satrapy of Lydia (Sparda)",
+  "time": "-538..-333-05",
+  "summary": "The western satrapy ruled from Sardis, the end of the Royal Road.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sardis"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "satrapal-rule"
+   }
+  }
+ },
+ {
+  "key": "satrapy-of-hellespontine-phrygia",
+  "type": "province",
+  "title": "Satrapy of Hellespontine Phrygia",
+  "time": "-538..-333-04",
+  "summary": "Satrapy on the Propontis ruled by the Pharnacid family from Dascylium.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dascylium"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "satrapal-rule"
+   }
+  }
+ },
+ {
+  "key": "satrapy-of-caria",
+  "type": "province",
+  "title": "Satrapy of Caria",
+  "time": "-394..-333-08",
+  "summary": "Satrapy ruled as a hereditary principality by the Hecatomnid dynasty.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "halicarnassus"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "satrapal-rule"
+   }
+  }
+ },
+ {
+  "key": "satrapy-of-cilicia",
+  "type": "province",
+  "title": "Satrapy of Cilicia",
+  "time": "-400..-332-07",
+  "summary": "Satrapy of the coastal plain behind the Taurus, a Persian base against Cyprus and Egypt.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tarsus"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "satrapal-rule"
+   }
+  }
+ },
+ {
+  "key": "satrapy-of-babylonia",
+  "type": "province",
+  "title": "Satrapy of Babylon",
+  "time": "-538..-330-09",
+  "summary": "The richest satrapy, paying 1,000 talents of silver a year.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "babylon"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "satrapal-rule"
+   }
+  }
+ },
+ {
+  "key": "satrapy-of-media",
+  "type": "province",
+  "title": "Satrapy of Media",
+  "time": "-538..-329-05",
+  "summary": "Satrapy around the summer capital Ecbatana.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ecbatana"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "satrapal-rule"
+   }
+  }
+ },
+ {
+  "key": "satrapy-of-bactria",
+  "type": "province",
+  "title": "Satrapy of Bactria",
+  "time": "-538..-329-07",
+  "summary": "The great north-eastern satrapy, often held by a royal prince.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bactra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "satrapal-rule"
+   }
+  }
+ },
+ {
+  "key": "satrapy-of-egypt",
+  "type": "province",
+  "title": "Satrapy of Egypt (second Persian period)",
+  "time": "-342..-331-11",
+  "summary": "Egypt under Persian rule again from 343 BC until Alexander.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "memphis"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "satrapal-rule"
+   }
+  }
+ }
+]
