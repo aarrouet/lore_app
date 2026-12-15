@@ -45,7 +45,7 @@ test("people banks: a nature opens its banks, levels are kept, and the list filt
   await expect(profile.getByTestId("slot-nature")).toContainText("Undead");
   await profile.getByRole("button", { name: "Add Sustenance and weaknesses" }).click();
   await page.getByRole("button", { name: "Pick Blood" }).click();
-  await expect(profile.getByTestId("slot-undead-need")).toContainText("Blood");
+  await expect(profile.getByRole("button", { name: "Remove Blood" })).toBeVisible();
 
   // A skill with its tier.
   await profile.getByRole("button", { name: "Add Skills" }).click();

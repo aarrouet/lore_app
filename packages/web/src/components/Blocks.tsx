@@ -126,7 +126,8 @@ function Blocks({ blocks, title, entryId }: { blocks: BlocksView; title: string;
                     held={blocks.held}
                     owners={blocks.owners}
                     startOpen={s.slot.id === adding}
-                    onClose={() => setAdding(null)}
+                    // Only this row's own close: a pick saved late must not shut a bank opened since.
+                    onClose={() => setAdding((a) => (a === s.slot.id ? null : a))}
                   />
                 ))}
               </dl>
