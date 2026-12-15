@@ -172,8 +172,10 @@ export interface EntryView {
   relations: RelationView[];
   /** Every relation, whatever the date; `current` marks those that hold at the cursor. */
   allRelations: RelationView[];
-  /** Events this entry took part in, or the participants of this event, oldest first. */
-  participation: RelationView[];
+  /** Events this entry took part in, or was a place or thing of, oldest first. */
+  participation: LifeEventView[];
+  /** An event's kind, participants by side, places, things, changes and warnings. */
+  event: EventView | null;
   /** Places inside a place, or the branches and faiths of a religion. */
   children: Ref[];
   /** A religion family, religion or faith. */
@@ -746,6 +748,23 @@ export const api = {
     request<EntryState>("GET", `${e(world, id)}/revisions/${rev}`),
   restore: (world: string, id: string, rev: number) =>
     request<EntryState>("POST", `${e(world, id)}/revisions/${rev}/restore`),
+  addEventPart: (world: string, event: string, input: EventPartInput) =>
+    request<{ id: string }>("POST", `${e(world, event)}/event-parts`, input),
+  updateEventPart: (world: string, id: string, input: EventPartInput) =>
+    request<{ id: string }>("PUT", `${w(world)}/event-parts/${encodeURIComponent(id)}`, input),
+  deleteEventPart: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/event-parts/${encodeURIComponent(id)}`),
+  setEventSides: (world: string, event: string, sides: EventSideView[]) =>
+    request<{ id: string }>("PUT", `${e(world, event)}/event-sides`, { sides }),
+  changeCandidates: (world: string, event: string, t: number) =>
+    request<{ items: ChangeCandidate[] }>("GET", `${e(world, event)}/event-changes/candidates?t=${t}`),
+  linkChange: (world: string, event: string, change: { kind: string; row: string }) =>
+    request<{ id: string }>("POST", `${e(world, event)}/event-changes`, change),
+  unlinkChange: (world: string, event: string, change: { kind: string; row: string }) =>
+    request<void>(
+      "DELETE",
+      `${e(world, event)}/event-changes/${change.kind}/${encodeURIComponent(change.row)}`,
+    ),
   addRelation: (
     world: string,
     input: { kind: string; from: string; to: string; role?: string; note?: string; time?: string },
@@ -886,3 +905,58 @@ export const api = {
   setSentiments: (world: string, labels: string[]) =>
     request<{ custom: string[] }>("PUT", `${w(world)}/sentiments`, { labels }),
 };
+
+export interface LifeEventView {
+  id: string;
+  part: "participant" | "place" | "thing";
+  event: Ref;
+  role: string | null;
+  side: string | null;
+  outcome: string | null;
+  time: string | null;
+  current: boolean;
+}
+
+export interface EventPartView {
+  id: string;
+  part: "participant" | "place" | "thing";
+  entry: Ref;
+  role: string | null;
+  side: string | null;
+  outcome: string | null;
+  note: string | null;
+}
+
+export interface EventSideView {
+  name: string;
+  result?: string;
+  forces?: number;
+}
+
+export interface EventPartInput {
+  entry: string;
+  part?: "participant" | "place" | "thing";
+  role?: string;
+  side?: string;
+  outcome?: string;
+  note?: string;
+}
+
+export interface ChangeCandidate {
+  kind: string;
+  row: string;
+  text: string;
+  date: string | null;
+}
+
+export interface EventView {
+  kind: string | null;
+  subkind: string | null;
+  participants: EventPartView[];
+  places: EventPartView[];
+  things: EventPartView[];
+  sides: EventSideView[];
+  changes: (ChangeCandidate & { subject: Ref })[];
+  warnings: string[];
+  suggestions: { roles: string[]; placeRoles: string[]; thingRoles: string[]; sideResults: string[] };
+}

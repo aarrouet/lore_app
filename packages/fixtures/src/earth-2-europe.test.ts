@@ -248,7 +248,7 @@ describe("chronology at Europe scale", () => {
 
   it("shows only the major events for the whole continent", () => {
     const r = world.eventsInScope({ ...range, scope: "europe" });
-    expect(r.threshold).toBe(4);
+    expect(r.threshold).toBe(7);
     const shown = ids(r.events);
     expect(shown).toEqual(
       expect.arrayContaining(["battle-of-lepanto", "battle-of-vienna", "thirty-years-war"]),
@@ -259,7 +259,7 @@ describe("chronology at Europe scale", () => {
 
   it("shows more detail when zoomed on Italy", () => {
     const r = world.eventsInScope({ ...range, scope: "italy" });
-    expect(r.threshold).toBe(3);
+    expect(r.threshold).toBe(5);
     expect(ids(r.events)).toEqual(
       expect.arrayContaining(["battle-of-pavia", "sack-of-rome", "council-of-trent"]),
     );

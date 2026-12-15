@@ -1,12 +1,14 @@
 /**
  * How the nested list sorts the entries inside a parent into sections: a place by its form,
  * then the kind of that form (a Settlement by size, a Waterbody by water type, a Landform by
- * terrain or map tier); a group by its kind, then its subtype; a person by nature, then calling.
+ * terrain or map tier); a group by its kind, then its subtype; a person by nature, then calling;
+ * an event by its kind, then its subkind (Conflict, then Battles and Sieges).
  * Other entries go by their type. Sections only show where the entries inside differ.
  */
 import { GROUP_KINDS } from "./group-banks.js";
 import { NATURES } from "./people-banks.js";
 import { FORMS } from "./place-banks.js";
+import { SUBKIND_SLOTS } from "./event-banks.js";
 
 /** Stands for the entry's own type (Religion family, Religion, Faith under the Faith kind). */
 export const BY_TYPE = "@type";
@@ -43,6 +45,10 @@ export const KIND_PATHS: Record<string, KindPath> = {
       [GROUP_KINDS.social]: ["class-rank"],
       [GROUP_KINDS.military]: ["military-arm"],
     },
+  },
+  event: {
+    slot: "event-kind",
+    then: Object.fromEntries(Object.entries(SUBKIND_SLOTS).map(([kind, sub]) => [kind, [sub]])),
   },
   person: {
     slot: "nature",

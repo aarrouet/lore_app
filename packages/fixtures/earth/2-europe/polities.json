@@ -3,7 +3,7 @@
     "key": "kingdom-of-portugal",
     "type": "state",
     "title": "Kingdom of Portugal",
-    "importance": 3,
+    "importance": 5,
     "time": "c.1139..",
     "fields": {
       "capital": {
@@ -17,7 +17,7 @@
     "key": "republic-of-venice",
     "type": "state",
     "title": "Republic of Venice",
-    "importance": 3,
+    "importance": 5,
     "time": "c.697..1797",
     "fields": {
       "capital": {
@@ -34,7 +34,7 @@
     "key": "papal-states",
     "type": "state",
     "title": "Papal States",
-    "importance": 3,
+    "importance": 5,
     "time": "c.756..1870",
     "fields": {
       "capital": {
@@ -56,7 +56,7 @@
         "name": "United Provinces"
       }
     ],
-    "importance": 4,
+    "importance": 7,
     "time": "1581-07-26..1795",
     "fields": {
       "capital": {
@@ -70,7 +70,7 @@
     "key": "kingdom-of-sweden",
     "type": "state",
     "title": "Sweden",
-    "importance": 4,
+    "importance": 7,
     "time": "1523..",
     "fields": {
       "capital": {
@@ -84,7 +84,7 @@
     "key": "denmark-norway",
     "type": "state",
     "title": "Denmark-Norway",
-    "importance": 3,
+    "importance": 5,
     "time": "1524..1814",
     "fields": {
       "capital": {
@@ -99,7 +99,7 @@
     "type": "state",
     "title": "Kingdom of Poland",
     "time": "1025..julian:1569-06-30",
-    "importance": 3,
+    "importance": 5,
     "fields": {
       "capital": {
         "entry": "krakow"
@@ -113,7 +113,7 @@
     "type": "state",
     "title": "Grand Duchy of Lithuania",
     "time": "c.1236..julian:1569-06-30",
-    "importance": 3,
+    "importance": 5,
     "fields": {
       "government": "Monarchy"
     },
@@ -124,7 +124,7 @@
     "type": "state",
     "title": "Duchy of Brittany",
     "time": "939..julian:1532-08-12",
-    "importance": 2,
+    "importance": 4,
     "fields": {
       "government": "Monarchy"
     },
@@ -134,7 +134,7 @@
     "key": "polish-lithuanian-commonwealth",
     "type": "state",
     "title": "Polish-Lithuanian Commonwealth",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1569-07-01..1795",
     "fields": {
       "capital": [
@@ -162,7 +162,7 @@
     "key": "kingdom-of-hungary",
     "type": "state",
     "title": "Kingdom of Hungary",
-    "importance": 3,
+    "importance": 5,
     "time": "1000..1918",
     "fields": {
       "government": "Monarchy"
@@ -173,7 +173,7 @@
     "key": "habsburg-monarchy",
     "type": "state",
     "title": "Habsburg Monarchy",
-    "importance": 4,
+    "importance": 7,
     "time": "1526..1804",
     "fields": {
       "capital": [
@@ -204,7 +204,7 @@
     "key": "kingdom-of-scotland",
     "type": "state",
     "title": "Kingdom of Scotland",
-    "importance": 3,
+    "importance": 5,
     "time": "843..1707-04-30",
     "fields": {
       "capital": {
@@ -218,7 +218,7 @@
     "key": "kingdom-of-naples",
     "type": "state",
     "title": "Kingdom of Naples",
-    "importance": 3,
+    "importance": 5,
     "time": "1282..1816",
     "fields": {
       "capital": {
@@ -232,7 +232,7 @@
     "key": "duchy-of-milan",
     "type": "state",
     "title": "Duchy of Milan",
-    "importance": 2,
+    "importance": 4,
     "time": "1395..1797",
     "fields": {
       "capital": {
@@ -246,7 +246,7 @@
     "key": "grand-duchy-of-tuscany",
     "type": "state",
     "title": "Grand Duchy of Tuscany",
-    "importance": 3,
+    "importance": 5,
     "time": "1569..1859",
     "fields": {
       "capital": {
@@ -260,7 +260,7 @@
     "key": "kingdom-of-bohemia",
     "type": "state",
     "title": "Kingdom of Bohemia",
-    "importance": 3,
+    "importance": 5,
     "time": "1198..1918",
     "fields": {
       "capital": {
@@ -274,7 +274,7 @@
     "key": "brandenburg-prussia",
     "type": "state",
     "title": "Brandenburg-Prussia",
-    "importance": 3,
+    "importance": 5,
     "time": "1618..1701-01-17",
     "fields": {
       "capital": {
@@ -288,7 +288,7 @@
     "key": "kingdom-of-prussia",
     "type": "state",
     "title": "Kingdom of Prussia",
-    "importance": 4,
+    "importance": 7,
     "time": "1701-01-18..1918",
     "fields": {
       "capital": {
@@ -302,7 +302,7 @@
     "key": "swiss-confederacy",
     "type": "state",
     "title": "Swiss Confederacy",
-    "importance": 2,
+    "importance": 4,
     "time": "1291..1798",
     "fields": {
       "government": "Confederation"
@@ -313,7 +313,7 @@
     "key": "commonwealth-of-england",
     "type": "state",
     "title": "Commonwealth of England",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1649-05-19..julian:1660-05-28",
     "fields": {
       "capital": {

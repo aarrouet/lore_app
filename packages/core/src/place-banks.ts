@@ -5,6 +5,7 @@
  * presence). A place stays geography only: rulers, cultures and faiths are still coverages.
  * A ruin is a Condition, not a form, so a ruined castle is still a Structure with its history.
  */
+import { scaleBlocks } from "./importance.js";
 import type { Block, Preset, Slot } from "./blocks.js";
 import type { FieldDef } from "./defaults.js";
 import { group, names, slot } from "./banks-kit.js";
@@ -286,13 +287,8 @@ export const PLACE_BLOCKS: readonly Block[] = [
   // ---- A. Standing
   ...group(
     "place-notability",
-    names("place-notability", [
-      ["World-famous", "Known everywhere; labelled from the widest zoom."],
-      ["Realm-known", "Known across a realm."],
-      ["Regional", "Known in its region."],
-      ["Local", "Known to its neighbours."],
-      ["Obscure", "Barely known."],
-    ]),
+    // How far it is known, on the importance scale every entry uses.
+    scaleBlocks("place-notability"),
   ),
   ...group(
     "size-tier",

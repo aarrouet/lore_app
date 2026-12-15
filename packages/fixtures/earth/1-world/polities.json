@@ -3,7 +3,7 @@
     "key": "achaemenid-empire",
     "type": "state",
     "title": "Achaemenid Empire",
-    "importance": 5,
+    "importance": 9,
     "time": "550 BC..330 BC",
     "summary": "First Persian Empire, conquered by Alexander."
   },
@@ -11,7 +11,7 @@
     "key": "macedonia",
     "type": "state",
     "title": "Kingdom of Macedonia",
-    "importance": 4,
+    "importance": 7,
     "time": "c.808 BC..168 BC",
     "summary": "Greek kingdom of Philip II and Alexander the Great."
   },
@@ -19,7 +19,7 @@
     "key": "carthage",
     "type": "state",
     "title": "Carthage",
-    "importance": 4,
+    "importance": 7,
     "time": "c.814 BC..146 BC",
     "summary": "Phoenician sea power, Rome's great rival."
   },
@@ -27,7 +27,7 @@
     "key": "roman-republic",
     "type": "state",
     "title": "Roman Republic",
-    "importance": 5,
+    "importance": 9,
     "time": "509 BC..julian:27-01-15 BC",
     "summary": "Rome governed by the Senate and elected magistrates.",
     "fields": {
@@ -41,7 +41,7 @@
     "key": "roman-empire",
     "type": "state",
     "title": "Roman Empire",
-    "importance": 5,
+    "importance": 9,
     "time": "julian:27-01-16 BC..julian:476-09-04",
     "summary": "Rome ruled by emperors, from Augustus to the fall of the West.",
     "fields": {
@@ -67,7 +67,7 @@
     "key": "ptolemaic-kingdom",
     "type": "state",
     "title": "Ptolemaic Kingdom",
-    "importance": 4,
+    "importance": 7,
     "time": "305 BC..30 BC",
     "summary": "Greek dynasty ruling Egypt, ending with Cleopatra.",
     "fields": {
@@ -81,7 +81,7 @@
     "key": "maurya-empire",
     "type": "state",
     "title": "Maurya Empire",
-    "importance": 4,
+    "importance": 7,
     "time": "c.322 BC..c.185 BC",
     "summary": "First empire to unite most of India."
   },
@@ -89,7 +89,7 @@
     "key": "qin-dynasty",
     "type": "state",
     "title": "Qin dynasty",
-    "importance": 4,
+    "importance": 7,
     "time": "221 BC..206 BC",
     "summary": "First imperial dynasty of China.",
     "fields": {
@@ -103,7 +103,7 @@
     "key": "han-dynasty",
     "type": "state",
     "title": "Han dynasty",
-    "importance": 4,
+    "importance": 7,
     "time": "202 BC..220",
     "summary": "Long-lived Chinese dynasty after the Qin."
   },
@@ -111,7 +111,7 @@
     "key": "byzantine-empire",
     "type": "state",
     "title": "Byzantine Empire",
-    "importance": 5,
+    "importance": 9,
     "time": "395..julian:1453-05-29",
     "aliases": [
       {
@@ -152,7 +152,7 @@
     "key": "abbasid-caliphate",
     "type": "state",
     "title": "Abbasid Caliphate",
-    "importance": 4,
+    "importance": 7,
     "time": "750..julian:1258-02-10",
     "summary": "Caliphate ruled from Baghdad.",
     "fields": {
@@ -174,7 +174,7 @@
     "key": "carolingian-empire",
     "type": "state",
     "title": "Carolingian Empire",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:800-12-25..julian:843-08-09",
     "summary": "Frankish empire of Charlemagne and his heirs."
   },
@@ -183,7 +183,7 @@
     "type": "state",
     "title": "West Francia",
     "time": "julian:843-08-10..julian:987-07-02",
-    "importance": 3,
+    "importance": 5,
     "summary": "Western kingdom of the Franks after the Treaty of Verdun; became the Kingdom of France."
   },
   {
@@ -191,7 +191,7 @@
     "type": "state",
     "title": "Middle Francia",
     "time": "julian:843-08-10..855",
-    "importance": 2,
+    "importance": 4,
     "summary": "Lothair I's middle kingdom, from the Low Countries to Italy."
   },
   {
@@ -199,14 +199,14 @@
     "type": "state",
     "title": "East Francia",
     "time": "julian:843-08-10..julian:962-02-01",
-    "importance": 3,
+    "importance": 5,
     "summary": "Eastern kingdom of the Franks; its kings became Holy Roman Emperors."
   },
   {
     "key": "holy-roman-empire",
     "type": "state",
     "title": "Holy Roman Empire",
-    "importance": 4,
+    "importance": 7,
     "time": "962..1806",
     "summary": "Central European empire of German princes.",
     "fields": {
@@ -219,7 +219,7 @@
     "key": "kingdom-of-france",
     "type": "state",
     "title": "Kingdom of France",
-    "importance": 5,
+    "importance": 9,
     "time": "987..1792-09-21",
     "summary": "French monarchy from Hugh Capet to the Revolution.",
     "fields": {
@@ -261,7 +261,7 @@
     "key": "kingdom-of-england",
     "type": "state",
     "title": "Kingdom of England",
-    "importance": 4,
+    "importance": 7,
     "time": "927..1707-04-30",
     "summary": "English kingdom until the union with Scotland.",
     "fields": {
@@ -278,7 +278,7 @@
     "key": "united-kingdom",
     "type": "state",
     "title": "United Kingdom",
-    "importance": 5,
+    "importance": 9,
     "time": "1707-05-01..",
     "aliases": [
       {
@@ -298,7 +298,7 @@
     "key": "spain",
     "type": "state",
     "title": "Spain",
-    "importance": 5,
+    "importance": 9,
     "time": "1479..",
     "summary": "Spanish Monarchy, from the union of Castile and Aragon."
   },
@@ -306,7 +306,7 @@
     "key": "mongol-empire",
     "type": "state",
     "title": "Mongol Empire",
-    "importance": 5,
+    "importance": 9,
     "time": "1206..1368",
     "summary": "Largest contiguous land empire in history.",
     "fields": {
@@ -331,7 +331,7 @@
     "key": "ottoman-empire",
     "type": "state",
     "title": "Ottoman Empire",
-    "importance": 5,
+    "importance": 9,
     "time": "c.1299..1922",
     "summary": "Turkish empire that took Constantinople in 1453.",
     "fields": {
@@ -353,7 +353,7 @@
     "key": "ming-dynasty",
     "type": "state",
     "title": "Ming dynasty",
-    "importance": 4,
+    "importance": 7,
     "time": "1368..1644",
     "summary": "Chinese dynasty after the Mongols.",
     "fields": {
@@ -372,7 +372,7 @@
     "key": "qing-dynasty",
     "type": "state",
     "title": "Qing dynasty",
-    "importance": 4,
+    "importance": 7,
     "time": "1644..1912",
     "summary": "Last imperial dynasty of China.",
     "fields": {
@@ -386,7 +386,7 @@
     "key": "mughal-empire",
     "type": "state",
     "title": "Mughal Empire",
-    "importance": 4,
+    "importance": 7,
     "time": "1526..1857",
     "summary": "Empire ruling most of India from Delhi and Agra.",
     "fields": {
@@ -400,7 +400,7 @@
     "key": "aztec-empire",
     "type": "state",
     "title": "Aztec Empire",
-    "importance": 4,
+    "importance": 7,
     "time": "1428..julian:1521-08-13",
     "summary": "Triple Alliance centred on Tenochtitlan.",
     "fields": {
@@ -414,7 +414,7 @@
     "key": "inca-empire",
     "type": "state",
     "title": "Inca Empire",
-    "importance": 4,
+    "importance": 7,
     "time": "1438..1533",
     "summary": "Andean empire ruled from Cusco.",
     "fields": {
@@ -428,7 +428,7 @@
     "key": "tsardom-of-russia",
     "type": "state",
     "title": "Tsardom of Russia",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1547-01-16..1721-11-01",
     "summary": "Russia under the tsars, before the Empire.",
     "fields": {
@@ -442,7 +442,7 @@
     "key": "russian-empire",
     "type": "state",
     "title": "Russian Empire",
-    "importance": 5,
+    "importance": 9,
     "time": "1721-11-02..1917-09-14",
     "summary": "Russia from Peter the Great's proclamation to the Revolution.",
     "fields": {
@@ -473,7 +473,7 @@
     "key": "french-empire",
     "type": "state",
     "title": "First French Empire",
-    "importance": 4,
+    "importance": 7,
     "time": "1804-05-18..1815",
     "summary": "Napoleon's empire."
   },
@@ -481,7 +481,7 @@
     "key": "united-states",
     "type": "state",
     "title": "United States",
-    "importance": 5,
+    "importance": 9,
     "time": "1776-07-04..",
     "summary": "Republic founded by the Declaration of Independence.",
     "fields": {

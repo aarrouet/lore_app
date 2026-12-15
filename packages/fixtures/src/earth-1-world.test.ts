@@ -197,7 +197,7 @@ describe("filters", () => {
   });
 
   it("combines tags, importance, text and negation", () => {
-    const explorers = run({ and: [{ tags: { any: ["explorer"] } }, { not: { importance: { gte: 4 } } }] }, 0);
+    const explorers = run({ and: [{ tags: { any: ["explorer"] } }, { not: { importance: { gte: 7 } } }] }, 0);
     expect(explorers).toEqual(["marco-polo"]);
     expect(run({ text: "sun king" }, 0)).toEqual(["louis-xiv"]);
     // A polity is inside the places it controls.
@@ -226,10 +226,10 @@ describe("filters", () => {
 describe("chronology: scope and automatic detail", () => {
   const range = { from: at(-400), to: at(1901) };
 
-  it("shows only key events (importance 4 and 5) for the whole world", () => {
+  it("shows only key events (Realm and above) for the whole world", () => {
     const r = world.eventsInScope(range);
-    expect(r.threshold).toBe(4);
-    expect(r.events.every((e) => e.importance >= 4)).toBe(true);
+    expect(r.threshold).toBe(7);
+    expect(r.events.every((e) => e.importance >= 7)).toBe(true);
     const shown = ids(r.events);
     expect(shown).toContain("fall-of-constantinople");
     expect(shown).not.toContain("travels-of-marco-polo");
@@ -250,12 +250,12 @@ describe("chronology: scope and automatic detail", () => {
     expect(shown).toContain("battle-of-waterloo");
     expect(shown).not.toContain("mongol-conquests");
     expect(ids(r.context)).toContain("mongol-conquests");
-    expect(r.context.every((e) => e.importance === 5)).toBe(true);
+    expect(r.context.every((e) => e.importance === 9)).toBe(true);
   });
 
   it("shows more detail for a country and everything for a city", () => {
     const france = world.eventsInScope({ ...range, scope: "france" });
-    expect(france.threshold).toBe(3);
+    expect(france.threshold).toBe(5);
     expect(ids(france.events)).toEqual([
       "battle-of-tours",
       "french-revolution",
@@ -265,7 +265,7 @@ describe("chronology: scope and automatic detail", () => {
       "treaty-of-verdun",
     ]);
     const paris = world.eventsInScope({ ...range, scope: "paris" });
-    expect(paris.threshold).toBe(1);
+    expect(paris.threshold).toBe(2);
     expect(ids(paris.events)).toEqual(["storming-of-the-bastille"]);
   });
 
@@ -277,9 +277,9 @@ describe("chronology: scope and automatic detail", () => {
 
   it("raises the threshold when too many events would be shown", () => {
     const r = world.eventsInScope({ ...range, maxEvents: 25 });
-    expect(r.threshold).toBe(5);
+    expect(r.threshold).toBe(8);
     expect(r.events.length).toBeLessThanOrEqual(25);
-    expect(r.events.every((e) => e.importance === 5)).toBe(true);
+    expect(r.events.every((e) => e.importance === 9)).toBe(true);
   });
 
   it("keeps sub-events under their parent", () => {

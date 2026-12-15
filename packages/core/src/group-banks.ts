@@ -8,6 +8,7 @@
  * Religions, religion families and faiths stay types of their own, of the Faith kind: their
  * faith tree, tenets and doctrines are built on those types.
  */
+import { scaleBlocks } from "./importance.js";
 import type { Block, Preset, Slot } from "./blocks.js";
 import type { FieldDef } from "./defaults.js";
 import { group, names, slot } from "./banks-kit.js";
@@ -187,14 +188,8 @@ export const GROUP_BLOCKS: readonly Block[] = [
   ),
   ...group(
     "group-reach",
-    names("greach", [
-      ["Local", "One town or valley."],
-      ["Regional", "A province or region."],
-      ["Realm-wide", "A whole realm."],
-      ["International", "Several realms."],
-      ["World-spanning", "Most of the known world."],
-      ["Planar", "Beyond this world."],
-    ]),
+    // How far it reaches, on the importance scale every entry uses.
+    scaleBlocks("greach"),
   ),
   ...group(
     "group-legal-standing",
@@ -716,7 +711,7 @@ export const GROUP_PRESETS: readonly Preset[] = [
       "family-royal-dynasty",
       "headship-eldest-son",
       "fmarry-alliance-marriages",
-      "greach-realm-wide",
+      "greach-realm",
     ],
   },
   {
@@ -732,7 +727,7 @@ export const GROUP_PRESETS: readonly Preset[] = [
       "ovow-chastity",
       "ovow-obedience",
       "ghier-federated",
-      "greach-international",
+      "greach-continental",
     ],
   },
   {

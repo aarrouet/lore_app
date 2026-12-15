@@ -12,6 +12,8 @@ import {
   type CompiledCalendar,
   type DateTextContext,
   ACCESSIONS,
+  IMPORTANCE_DEFAULT,
+  IMPORTANCE_MAX,
   DEFAULT_BLOCKS,
   DEFAULT_PRESETS,
   DEFAULT_SLOTS,
@@ -27,6 +29,7 @@ import {
   type Zone,
   DEFAULT_TYPES,
   LEGACY_TYPES,
+  guessEventKind,
   TRANSITION_KINDS,
   type Transition,
   needsStartDate,
@@ -62,7 +65,7 @@ const EntryFixtureSchema = z
     type: z.string().min(1),
     title: z.string().min(1),
     summary: z.string().default(""),
-    importance: z.number().int().min(1).max(5).default(3),
+    importance: z.number().int().min(1).max(IMPORTANCE_MAX).default(IMPORTANCE_DEFAULT),
     tags: z.array(z.string()).default([]),
     status: z.enum(STATUSES).default("canon"),
     time: z.string().optional(),
@@ -70,7 +73,24 @@ const EntryFixtureSchema = z
     parents: z.array(z.object({ key: KeySchema, time: z.string().optional() }).strict()).default([]),
     location: KeySchema.optional(),
     parent: KeySchema.optional(),
-    participants: z.array(z.object({ key: KeySchema, role: z.string().min(1) }).strict()).default([]),
+    participants: z
+      .array(
+        z
+          .object({
+            key: KeySchema,
+            role: z.string().min(1),
+            side: z.string().min(1).optional(),
+            outcome: z.string().min(1).optional(),
+          })
+          .strict(),
+      )
+      .default([]),
+    /** An event's other places, each with a role: theatre, origin, destination, route. */
+    places: z.array(z.object({ key: KeySchema, role: z.string().min(1) }).strict()).default([]),
+    /** An event's named sides, each with its result. */
+    sides: z
+      .array(z.object({ name: z.string().min(1), result: z.string().min(1).optional() }).strict())
+      .default([]),
     causes: z.array(KeySchema).default([]),
     /** Page text; paragraphs separated by blank lines, links as [[key]] or [[key|label]]. */
     body: z.string().optional(),
@@ -324,6 +344,11 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     const type = legacy?.type ?? f.type;
     if (!typeIds.has(type)) throw new Error(`${file}: unknown type "${f.type}"`);
     if (legacy) legacyBlocks.set(f.key, legacy.blocks);
+    else if (isEventType(type)) {
+      // An event's kind is read off its title where it is clear ("Battle of Hastings").
+      const guess = guessEventKind(f.title);
+      if (guess) legacyBlocks.set(f.key, guess);
+    }
     levelOf.set(f.key, level);
     let parsedTime: ReturnType<typeof parseRange> | undefined;
     try {
@@ -363,23 +388,37 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
         });
       }
     }
-    if (isEventType(f.type)) {
-      const detail: EventDetail = { entry: f.key };
+    if (isEventType(type)) {
+      const detail: EventDetail = {
+        entry: f.key,
+        parts: [
+          ...f.participants.map((p) => ({
+            entry: p.key,
+            part: "participant" as const,
+            role: p.role,
+            ...(p.side ? { side: p.side } : {}),
+            ...(p.outcome ? { outcome: p.outcome } : {}),
+          })),
+          ...f.places.map((p) => ({ entry: p.key, part: "place" as const, role: p.role })),
+        ],
+        sides: f.sides,
+        changes: [],
+      };
       if (f.location) detail.location = f.location;
       if (f.parent) detail.parent = f.parent;
       events.push(detail);
-    } else if (f.location || f.parent || f.participants.length || f.causes.length) {
-      throw new Error(`${file}: only events can have a location, parent event, participants or causes`);
+    } else if (
+      f.location ||
+      f.parent ||
+      f.participants.length ||
+      f.causes.length ||
+      f.places.length ||
+      f.sides.length
+    ) {
+      throw new Error(
+        `${file}: only events can have a location, parent event, participants, places, sides or causes`,
+      );
     }
-    f.participants.forEach((p, i) =>
-      relations.push({
-        id: `${f.key}#participant-${i}`,
-        kind: "participated_in",
-        from: p.key,
-        to: f.key,
-        role: p.role,
-      }),
-    );
     f.causes.forEach((c, i) =>
       relations.push({ id: `${f.key}#caused-${i}`, kind: "caused", from: f.key, to: c }),
     );
@@ -623,6 +662,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     territory: { layers: DEFAULT_LAYERS, zones: [...zones.values()], coverages },
     polity,
     blocks: { slots: DEFAULT_SLOTS, blocks: DEFAULT_BLOCKS, picks, presets: DEFAULT_PRESETS },
+    importanceScale: IMPORTANCE_MAX,
   });
   return { data, calendars, dateContext, levelOf };
 }

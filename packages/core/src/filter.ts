@@ -5,6 +5,7 @@
  * the server, compiled to SQL there, and evaluated in memory by `WorldIndex`
  * (the reference implementation the SQL version is tested against).
  */
+import { IMPORTANCE_MAX } from "./importance.js";
 import { z } from "zod";
 
 /** A moment in seconds, or "$t" for the shared time cursor. */
@@ -58,8 +59,8 @@ export const FilterSchema: z.ZodType<Filter> = z.lazy(() =>
       .object({
         importance: z
           .object({
-            gte: z.number().int().min(1).max(5).optional(),
-            lte: z.number().int().min(1).max(5).optional(),
+            gte: z.number().int().min(1).max(IMPORTANCE_MAX).optional(),
+            lte: z.number().int().min(1).max(IMPORTANCE_MAX).optional(),
           })
           .strict(),
       })

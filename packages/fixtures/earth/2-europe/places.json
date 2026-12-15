@@ -4,7 +4,7 @@
     "type": "region",
     "title": "Portugal",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "iberia"
@@ -17,7 +17,7 @@
     "type": "region",
     "title": "Scandinavia",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "europe"
@@ -30,7 +30,7 @@
     "type": "region",
     "title": "Poland",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "europe"
@@ -43,7 +43,7 @@
     "type": "region",
     "title": "Bohemia",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "central-europe"
@@ -56,7 +56,7 @@
     "type": "region",
     "title": "Hungary",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "central-europe"
@@ -69,7 +69,7 @@
     "type": "city",
     "title": "Lisbon",
     "time": "c.1200 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "portugal"
@@ -82,7 +82,7 @@
     "key": "madrid",
     "type": "city",
     "title": "Madrid",
-    "importance": 4,
+    "importance": 7,
     "time": "c.865..",
     "parents": [
       {
@@ -97,7 +97,7 @@
     "type": "city",
     "title": "Valladolid",
     "time": "1072..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "iberia"
@@ -110,7 +110,7 @@
     "type": "city",
     "title": "Seville",
     "time": "c.800 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "iberia"
@@ -124,7 +124,7 @@
     "type": "city",
     "title": "Amsterdam",
     "time": "c.1275..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "low-countries"
@@ -138,7 +138,7 @@
     "type": "city",
     "title": "Antwerp",
     "time": "c.726..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "low-countries"
@@ -152,7 +152,7 @@
     "type": "city",
     "title": "Brussels",
     "time": "c.979..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "low-countries"
@@ -165,7 +165,7 @@
     "type": "city",
     "title": "The Hague",
     "time": "1248..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "low-countries"
@@ -178,7 +178,7 @@
     "type": "city",
     "title": "Delft",
     "time": "1246..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "low-countries"
@@ -191,7 +191,7 @@
     "type": "city",
     "title": "Naples",
     "time": "c.600 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "italy"
@@ -205,7 +205,7 @@
     "type": "city",
     "title": "Milan",
     "time": "c.590 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "italy"
@@ -219,7 +219,7 @@
     "type": "city",
     "title": "Florence",
     "time": "59 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "italy"
@@ -233,7 +233,7 @@
     "type": "city",
     "title": "Pisa",
     "time": "c.600 BC..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "italy"
@@ -246,7 +246,7 @@
     "type": "city",
     "title": "Pavia",
     "time": "c.220 BC..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "italy"
@@ -264,7 +264,7 @@
         "name": "Trent"
       }
     ],
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "italy"
@@ -277,7 +277,7 @@
     "type": "city",
     "title": "Edinburgh",
     "time": "c.600..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "british-isles"
@@ -291,7 +291,7 @@
     "type": "city",
     "title": "Stockholm",
     "time": "1252..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "scandinavia"
@@ -305,7 +305,7 @@
     "type": "city",
     "title": "Copenhagen",
     "time": "1167..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "scandinavia"
@@ -319,7 +319,7 @@
     "type": "city",
     "title": "Kraków",
     "time": "c.965..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "poland"
@@ -333,7 +333,7 @@
     "type": "city",
     "title": "Warsaw",
     "time": "c.1300..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "poland"
@@ -347,7 +347,7 @@
     "type": "city",
     "title": "Prague",
     "time": "c.880..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "bohemia"
@@ -361,7 +361,7 @@
     "type": "city",
     "title": "Berlin",
     "time": "1237..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "germany"
@@ -375,7 +375,7 @@
     "type": "city",
     "title": "Augsburg",
     "time": "15 BC..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "germany"
@@ -388,7 +388,7 @@
     "type": "city",
     "title": "Worms",
     "time": "c.50 BC..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "germany"
@@ -401,7 +401,7 @@
     "type": "city",
     "title": "Nuremberg",
     "time": "1050..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "germany"
@@ -414,7 +414,7 @@
     "type": "landmark",
     "title": "Mohács",
     "time": "10000 BC..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "hungary"
@@ -427,7 +427,7 @@
     "type": "landmark",
     "title": "White Mountain",
     "time": "10000 BC..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "bohemia"
@@ -440,7 +440,7 @@
     "type": "landmark",
     "title": "Breitenfeld",
     "time": "10000 BC..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "germany"
@@ -453,7 +453,7 @@
     "type": "landmark",
     "title": "Lützen",
     "time": "10000 BC..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "germany"
@@ -466,7 +466,7 @@
     "type": "landmark",
     "title": "Gulf of Patras",
     "time": "10000 BC..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "greece"

@@ -490,6 +490,42 @@ export const WORLD_MIGRATIONS: readonly string[] = [
   CREATE INDEX research_tags_entry ON research_tags(entry_id);
   CREATE INDEX research_tags_target ON research_tags(target_id);
   `,
+  /* 13: importance on ten levels, insignificant to cosmic (the old column keeps 1-5 stars) */ `
+  ALTER TABLE entries ADD COLUMN level INTEGER NOT NULL DEFAULT 5 CHECK (level BETWEEN 1 AND 10);
+  UPDATE entries SET level = CASE importance WHEN 1 THEN 2 WHEN 2 THEN 4 WHEN 3 THEN 5 WHEN 4 THEN 7 ELSE 9 END;
+  `,
+  /* 14: events: who and what took part (with roles and sides), named sides, and the changes they explain */ `
+  CREATE TABLE event_parts (
+    id TEXT PRIMARY KEY,
+    event_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    entry_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    part TEXT NOT NULL CHECK (part IN ('participant', 'place', 'thing')),
+    role TEXT,
+    side TEXT,
+    outcome TEXT,
+    note TEXT,
+    sort INTEGER NOT NULL DEFAULT 0
+  );
+  CREATE INDEX event_parts_event ON event_parts(event_id);
+  CREATE INDEX event_parts_entry ON event_parts(entry_id);
+
+  CREATE TABLE event_sides (
+    event_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    name TEXT NOT NULL,
+    result TEXT,
+    forces INTEGER,
+    sort INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (event_id, name)
+  );
+
+  CREATE TABLE event_changes (
+    event_id TEXT NOT NULL REFERENCES entries(id) ON DELETE CASCADE,
+    kind TEXT NOT NULL CHECK (kind IN ('coverage', 'reign', 'office', 'membership', 'pick', 'start', 'end')),
+    row_id TEXT NOT NULL,
+    PRIMARY KEY (kind, row_id)
+  );
+  CREATE INDEX event_changes_event ON event_changes(event_id);
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [

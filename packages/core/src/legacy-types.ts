@@ -1,5 +1,5 @@
 /**
- * Entry types that natures and forms replaced. A Character is a Person; a Deity is a Person of
+ * Entry types that natures, forms and kinds replaced. A Character is a Person; a Deity is a Person of
  * the Divine nature; a City is a Place of the Settlement form, a Ruin a ruined Structure.
  * Worlds that still have them are converted when they open, and the API still accepts their ids
  * as shorthands when creating an entry or listing entries.
@@ -7,10 +7,11 @@
 import { NATURES } from "./people-banks.js";
 import { PLACE_TYPE_DEFAULTS } from "./place-banks.js";
 import { GROUP_KINDS } from "./group-banks.js";
+import { EVENT_TYPE_KINDS } from "./event-banks.js";
 
 export interface LegacyType {
   /** The type the entry gets instead. */
-  type: "person" | "place" | "group";
+  type: "person" | "place" | "group" | "event";
   /** Picks it gets, each in a slot it picks nothing in. */
   blocks: readonly string[];
   /** What it stands for, for "covers a mountain range" requirements and lists. */
@@ -43,6 +44,13 @@ export const LEGACY_TYPES: Readonly<Record<string, LegacyType>> = {
     signature: [K.order, K.guild, K.institution, K.military, K.secret, K.band],
   },
   deity: { type: "person", blocks: [NATURES.divine], signature: [NATURES.divine] },
+  // Events: a War is an Event of the Conflict kind and the War subkind, a Treaty a Politics one.
+  ...Object.fromEntries(
+    Object.entries(EVENT_TYPE_KINDS).map(([id, [kind, sub]]) => [
+      id,
+      { type: "event", blocks: [kind, sub], signature: [sub] } satisfies LegacyType,
+    ]),
+  ),
   ...Object.fromEntries(
     Object.entries(PLACE_TYPE_DEFAULTS).map(([id, blocks]) => [
       id,

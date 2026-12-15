@@ -11,7 +11,8 @@ import { TerritorySections } from "../components/Territory.js";
 import { PolitySections } from "../components/Polity.js";
 import { BlocksSection } from "../components/Blocks.js";
 import { ResearchTags } from "../components/ResearchTags.js";
-import { PERSON_RELATION_KINDS } from "@lore/core";
+import { EventSections } from "../components/EventSections.js";
+import { IMPORTANCE_LEVELS, PERSON_RELATION_KINDS, importanceName } from "@lore/core";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 
 export function EntryPage() {
@@ -228,7 +229,9 @@ function Infobox({ view, link }: { view: EntryView; link: (r: Ref) => React.Reac
           </>
         )}
         <dt>Importance</dt>
-        <dd>{"★".repeat(entry.importance)}</dd>
+        <dd title={IMPORTANCE_LEVELS.find((l) => l.value === entry.importance)?.meaning}>
+          {importanceName(entry.importance)}
+        </dd>
       </dl>
     </aside>
   );
@@ -254,7 +257,6 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
       ))}
     </ul>
   );
-  const isEvent = view.participation.some((p) => p.label === "had participant");
   const family = info?.types.find((ty) => ty.id === view.entry.type)?.family;
   const dateLabel = cursor.ok ? cursor.label : "this date";
 
@@ -303,7 +305,6 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
             entryId={view.entry.id}
             kinds={info.relationKinds.filter(
               (k) =>
-                k.id !== "participated_in" &&
                 // People's family and friendships have their own sections.
                 !(view.person && (PERSON_RELATION_KINDS as readonly string[]).includes(k.id)),
             )}
@@ -328,15 +329,18 @@ function Sections({ view, link }: { view: EntryView; link: (r: Ref) => React.Rea
         link={link}
         canAdd={family === "place" || family === "polity" || family === "group"}
       />
+      {view.event && <EventSections entryId={view.entry.id} event={view.event} link={link} />}
       {view.participation.length > 0 && (
-        <section aria-label={isEvent ? "Participants" : "Took part in"}>
-          <h2>{isEvent ? "Participants" : "Took part in"}</h2>
-          <ul>
+        <section aria-label="Took part in">
+          <h2>{view.person ? "Life events" : "Took part in"}</h2>
+          <ul className="timeline">
             {view.participation.map((p) => (
               <li key={p.id} className={p.current ? "current" : ""}>
-                {link(p.other)}
-                {p.role && <> ({p.role})</>}
-                {!isEvent && p.time && <small className="muted"> {p.time}</small>}
+                {p.time && <small className="muted">{p.time} </small>}
+                {link(p.event)}
+                {(p.role || p.part !== "participant") && <> ({p.role ?? p.part})</>}
+                {p.side && <small className="muted"> with {p.side}</small>}
+                {p.outcome && <small className="muted"> · {p.outcome}</small>}
               </li>
             ))}
           </ul>

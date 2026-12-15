@@ -4,6 +4,7 @@ import { join } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
 import {
   EMPTY_PEOPLE,
+  GREGORIAN_STANDARD,
   WorldIndex,
   bodyFromMarkup,
   convertPersonRelations,
@@ -277,6 +278,24 @@ describe("editing calendars", () => {
 });
 
 describe("upgrading older world files", () => {
+  it("moves 1-5 stars onto the ten-level importance scale", () => {
+    const file = join(mkdtempSync(join(tmpdir(), "lore-old-")), "old.sqlite");
+    const old = new Database(file);
+    migrate(old, WORLD_MIGRATIONS.slice(0, 12));
+    old
+      .prepare("INSERT INTO calendars (id, definition) VALUES ('gregorian', ?)")
+      .run(JSON.stringify(GREGORIAN_STANDARD));
+    old.prepare("INSERT INTO entry_types (id, name, family) VALUES ('note', 'Note', 'meta')").run();
+    const ins = old.prepare(
+      "INSERT INTO entries (id, type, title, importance, created_at, updated_at) VALUES (?, 'note', ?, ?, '', '')",
+    );
+    [1, 2, 3, 4, 5].forEach((stars) => ins.run(`n${stars}`, `N${stars}`, stars));
+    old.close();
+    const upgraded = WorldDb.open(file);
+    expect([1, 2, 3, 4, 5].map((n) => upgraded.entryState(`n${n}`).importance)).toEqual([2, 4, 5, 7, 9]);
+    upgraded.close();
+  });
+
   it("adds relation persistence to a world saved before it existed", () => {
     const file = join(mkdtempSync(join(tmpdir(), "lore-old-")), "old.sqlite");
     const old = new Database(file);
