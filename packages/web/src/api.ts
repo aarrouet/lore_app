@@ -76,6 +76,11 @@ export interface EntrySummary {
   importance: number;
   status: string;
 }
+/** An entry's research tags: added by hand (dated), and those that follow from its links. */
+export interface ResearchTagsView {
+  manual: { id: string; target: Ref; timeText: string; current: boolean }[];
+  auto: { target: Ref; via: string[]; current: boolean }[];
+}
 export interface SearchHit extends EntrySummary {
   snippet: string;
 }
@@ -673,6 +678,9 @@ export const api = {
       offset?: number;
       /** Blocks held: each item is "any of" (comma-separated), all items must match. */
       block?: string[];
+      /** Research filter: inside, or tagged with something inside, any one of these entries. */
+      within?: string[];
+      title?: string;
     } = {},
   ) => {
     const params = new URLSearchParams();
@@ -683,13 +691,16 @@ export const api = {
     return request<{ items: EntrySummary[]; total: number }>("GET", `${w(world)}/entries?${params}`);
   },
   /** The whole list at once, each entry with its parents (for the nested list). */
-  entryTree: (world: string, q: { type?: string; tag?: string; at?: number; block?: string[] } = {}) => {
+  entryTree: (
+    world: string,
+    q: { type?: string; tag?: string; at?: number; block?: string[]; within?: string[]; title?: string } = {},
+  ) => {
     const params = new URLSearchParams();
     for (const [k, v] of Object.entries(q)) {
       if (Array.isArray(v)) for (const x of v) params.append(k, x);
       else if (v !== undefined && v !== "") params.set(k, String(v));
     }
-    return request<{ items: (EntrySummary & { parents: string[] })[]; total: number }>(
+    return request<{ items: (EntrySummary & { parents: string[]; kinds: string[] })[]; total: number }>(
       "GET",
       `${w(world)}/entries/tree?${params}`,
     );
@@ -814,6 +825,12 @@ export const api = {
     request<{ id: string }>("PUT", `${w(world)}/blocks/${encodeURIComponent(id)}`, input),
   deleteBlock: (world: string, id: string) =>
     request<{ removedPicks: number }>("DELETE", `${w(world)}/blocks/${encodeURIComponent(id)}`),
+  researchTags: (world: string, id: string, t?: number) =>
+    request<ResearchTagsView>("GET", `${e(world, id)}/research-tags${t === undefined ? "" : `?t=${t}`}`),
+  addResearchTag: (world: string, input: { entry: string; target: string; time?: string }) =>
+    request<{ id: string }>("POST", `${w(world)}/research-tags`, input),
+  deleteResearchTag: (world: string, id: string) =>
+    request<void>("DELETE", `${w(world)}/research-tags/${encodeURIComponent(id)}`),
   addPick: (
     world: string,
     input: { entry: string; block: string; slot?: string; time?: string; note?: string; level?: string },

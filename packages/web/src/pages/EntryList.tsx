@@ -3,6 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { Link, useSearchParams } from "react-router";
 import { type EntrySummary, api } from "../api.js";
 import { useLibrary } from "../components/Blocks.js";
+import { EntryPicker } from "../components/EntryPicker.js";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 import { typeTree } from "../time.js";
 
@@ -19,6 +20,9 @@ export function EntryList() {
   const missing = params.get("missing") === "1";
   /** Blocks held, from the banks: every parameter must match, commas inside one mean "either". */
   const held = params.getAll("block");
+  /** Research filter: entries inside, or tagged with something inside, any one of these. */
+  const within = params.getAll("within");
+  const title = params.get("q") ?? "";
   /** Nested by parents (continents, then regions...) unless the flat list is asked for. */
   const [flat, setFlat] = useStoredFlag("lore.list.flat");
   const nested = !missing && !flat;
@@ -27,7 +31,7 @@ export function EntryList() {
   // The list follows the date unless "All dates" is on.
   const { data, error } = useQuery({
     enabled: !nested,
-    queryKey: ["entries", world, type, tag, page, at, missing, held.join("|")],
+    queryKey: ["entries", world, type, tag, page, at, missing, held.join("|"), within.join("|"), title],
     queryFn: async () => {
       if (!missing)
         return api.entries(world, {
@@ -37,6 +41,8 @@ export function EntryList() {
           limit: PAGE,
           offset: page * PAGE,
           ...(held.length ? { block: held } : {}),
+          ...(within.length ? { within } : {}),
+          ...(title ? { title } : {}),
         });
       const items = await api.missingStart(world);
       return { items, total: items.length };
@@ -56,6 +62,7 @@ export function EntryList() {
         {missing ? "Needs a start date" : type ? typeName(type) : tag ? `Tagged “${tag}”` : "All entries"}
       </h1>
       {!missing && <HeldFilter type={type} held={held} />}
+      {!missing && <ResearchFilter within={within} title={title} />}
       {!missing && (
         <p className="list-options">
           <label>
@@ -68,7 +75,9 @@ export function EntryList() {
           </label>
         </p>
       )}
-      {nested && <NestedList type={type} tag={tag} at={at} held={held} linked={linked} />}
+      {nested && (
+        <NestedList type={type} tag={tag} at={at} held={held} within={within} title={title} linked={linked} />
+      )}
       {error && <p className="error">{error.message}</p>}
       {!nested && data && (
         <>
@@ -170,6 +179,72 @@ function HeldFilter({ type, held }: { type: string | undefined; held: string[] }
   );
 }
 
+/**
+ * Narrow the list by research tags and words in the title: "Paris" keeps the entries in Paris and
+ * those tagged with it or with anything in it; with several tags, any one of them will do.
+ */
+function ResearchFilter({ within, title }: { within: string[]; title: string }) {
+  const world = useWorldId();
+  const [, setParams] = useSearchParams();
+  const [draft, setDraft] = useState(title);
+  const { data: names } = useQuery({
+    queryKey: ["titles", world, within.join("|")],
+    queryFn: async () =>
+      Object.fromEntries(
+        await Promise.all(within.map(async (id) => [id, (await api.entry(world, id)).title])),
+      ),
+    enabled: within.length > 0,
+  });
+  const set = (next: string[]) =>
+    setParams((x) => {
+      x.delete("within");
+      for (const id of next) x.append("within", id);
+      x.set("page", "0");
+      return x;
+    });
+  return (
+    <div className="research-filter" aria-label="Research filter">
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          setParams((x) => {
+            if (draft.trim()) x.set("q", draft.trim());
+            else x.delete("q");
+            x.set("page", "0");
+            return x;
+          });
+        }}
+      >
+        <input
+          aria-label="Title contains"
+          placeholder="Title contains…"
+          value={draft}
+          onChange={(e) => setDraft(e.target.value)}
+        />
+      </form>
+      {within.map((id) => (
+        <span key={id} className="chip" data-testid="within-filter">
+          {names?.[id] ?? id}{" "}
+          <button
+            className="link"
+            aria-label={`Remove tag filter ${names?.[id] ?? id}`}
+            onClick={() => set(within.filter((x) => x !== id))}
+          >
+            ×
+          </button>
+        </span>
+      ))}
+      <EntryPicker
+        world={world}
+        label="Filter by tag"
+        placeholder={within.length ? "Or also…" : "Tagged with or inside…"}
+        clearOnPick
+        onPick={(h) => h && !within.includes(h.id) && set([...within, h.id])}
+      />
+    </div>
+  );
+}
+
 /** A yes or no kept in the browser, so it holds from one list to the next. */
 function useStoredFlag(key: string): [boolean, (on: boolean) => void] {
   const [on, setOn] = useState(() => {
@@ -192,7 +267,7 @@ function useStoredFlag(key: string): [boolean, (on: boolean) => void] {
   ];
 }
 
-type TreeItem = EntrySummary & { parents: string[] };
+type TreeItem = EntrySummary & { parents: string[]; kinds: string[] };
 
 /**
  * Every entry at once, nested under its parents: continents, then the regions inside, then
@@ -203,20 +278,32 @@ function NestedList({
   tag,
   at,
   held,
+  within,
+  title,
   linked,
 }: {
   type: string | undefined;
   tag: string | undefined;
   at: number | undefined;
   held: string[];
+  within: string[];
+  title: string;
   linked: boolean;
 }) {
   const world = useWorldId();
   const { data: info } = useWorld();
   const { allDates, cursor } = useCursor();
   const { data, error } = useQuery({
-    queryKey: ["entries", world, "tree", type, tag, at, held.join("|")],
-    queryFn: () => api.entryTree(world, { type, tag, at, ...(held.length ? { block: held } : {}) }),
+    queryKey: ["entries", world, "tree", type, tag, at, held.join("|"), within.join("|"), title],
+    queryFn: () =>
+      api.entryTree(world, {
+        type,
+        tag,
+        at,
+        ...(held.length ? { block: held } : {}),
+        ...(within.length ? { within } : {}),
+        ...(title ? { title } : {}),
+      }),
     placeholderData: (prev) => prev,
   });
   if (error) return <p className="error">{error.message}</p>;
@@ -237,11 +324,10 @@ function NestedList({
     </p>
   );
   const tree = (items: TreeItem[]) => (
-    <ul className="entry-tree">
-      {items.map((e) => (
-        <TreeNode key={e.id} entry={e} kids={children} linked={linked} seen={new Set()} />
-      ))}
-    </ul>
+    <Sectioned
+      items={items}
+      render={(e) => <TreeNode key={e.id} entry={e} kids={children} linked={linked} seen={new Set()} />}
+    />
   );
   if (type)
     return (
@@ -268,6 +354,45 @@ function NestedList({
         </details>
       ))}
     </div>
+  );
+}
+
+/**
+ * Entries side by side, split into sections by kind where they differ: Landforms, Settlements
+ * and Structures; then, inside Landforms, Mountains and Forests... A level where every entry is
+ * of the same kind adds no section, and only kinds that have entries get one.
+ */
+function Sectioned({
+  items,
+  render,
+  level = 0,
+}: {
+  items: TreeItem[];
+  render: (e: TreeItem) => ReactNode;
+  level?: number;
+}) {
+  const OTHER = "Other";
+  const depth = Math.max(0, ...items.map((e) => e.kinds.length));
+  let at = level;
+  const label = (e: TreeItem) => e.kinds[at] ?? OTHER;
+  while (at < depth && new Set(items.map(label)).size < 2) at++;
+  if (items.length < 2 || at >= depth) return <ul className="entry-tree">{items.map(render)}</ul>;
+  const groups = new Map<string, TreeItem[]>();
+  for (const e of items) groups.set(label(e), [...(groups.get(label(e)) ?? []), e]);
+  const names = [...groups.keys()].sort((a, b) => (a === OTHER ? 1 : b === OTHER ? -1 : a.localeCompare(b)));
+  return (
+    <ul className="entry-tree kind-sections">
+      {names.map((name) => (
+        <li key={name}>
+          <details open className="kind-section" data-testid={`kind-${name}`}>
+            <summary>
+              {name} <small className="muted">{groups.get(name)!.length}</small>
+            </summary>
+            <Sectioned items={groups.get(name)!} render={render} level={at + 1} />
+          </details>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -318,11 +443,10 @@ function TreeNode({
           <EntryLine entry={entry} extra={<small className="muted"> · {below.length} inside</small>} />
         </summary>
         {more}
-        <ul className="entry-tree">
-          {below.map((e) => (
-            <TreeNode key={e.id} entry={e} kids={kids} linked={linked} seen={inner} />
-          ))}
-        </ul>
+        <Sectioned
+          items={below}
+          render={(e) => <TreeNode key={e.id} entry={e} kids={kids} linked={linked} seen={inner} />}
+        />
       </details>
     </li>
   );

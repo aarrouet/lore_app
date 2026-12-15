@@ -55,3 +55,66 @@ test("lists: religions sit under the Faith kind, places nest by parent, and link
   await expect(linked).toContainText("Cardinal Richelieu");
   await expect(linked.locator("summary", { hasText: /^Place/ })).toBeVisible();
 });
+
+test("lists split a place's insides by kind, and research tags find entries through the places around them", async ({
+  page,
+}) => {
+  await openEarth(page, "Earth research");
+  const box = page.getByLabel("Date", { exact: true });
+  await box.fill("1600");
+  await box.press("Enter");
+  await expect(page).toHaveURL((url) => url.searchParams.get("at") === "1600");
+  const sidebar = page.getByRole("navigation", { name: "Entry types" });
+  const tree = page.getByTestId("entry-tree");
+  const expand = (name: RegExp) =>
+    tree.locator("summary", { hasText: name }).first().locator("small").last().click();
+
+  // Central Europe holds regions and cities: one section for each.
+  await sidebar.getByRole("link", { name: /^Place \d/ }).click();
+  await expand(/^Earth/);
+  await expand(/^Europe/);
+  await expand(/^Central Europe/);
+  const central = tree
+    .locator("details", { has: page.locator("summary", { hasText: /^Central Europe/ }) })
+    .last();
+  await expect(central.getByTestId("kind-Landform")).toContainText("Bohemia");
+  await expect(central.getByTestId("kind-Settlement").last()).toContainText("Vienna");
+  // Earth holds only landforms: no section for a kind it lacks.
+  await expect(tree.getByTestId("kind-Waterbody")).toHaveCount(0);
+
+  // Tag Galileo with Paris.
+  await page.getByRole("combobox", { name: "Search" }).fill("Galileo");
+  await page
+    .getByRole("option", { name: /^Galileo Galilei/ })
+    .first()
+    .click();
+  const tags = page.getByRole("region", { name: "Research tags" });
+  await tags.getByRole("button", { name: "+ Add a research tag" }).click();
+  await page.getByRole("combobox", { name: "Tag with" }).fill("Paris");
+  await page
+    .getByRole("option", { name: /^Paris\b/ })
+    .first()
+    .click();
+  await page.getByLabel("Tag dates").fill("1590..1620");
+  await page.getByRole("button", { name: "Add tag" }).click();
+  await expect(tags.getByTestId("research-tag")).toContainText("Paris");
+
+  // People tagged with Paris, or with anything in it.
+  await sidebar.getByRole("link", { name: /^Person \d/ }).click();
+  await page.getByRole("combobox", { name: "Filter by tag" }).fill("Paris");
+  await page
+    .getByRole("option", { name: /^Paris\b/ })
+    .first()
+    .click();
+  await expect(page.getByTestId("within-filter")).toContainText("Paris");
+  await expect(tree.getByRole("link", { name: "Galileo Galilei" })).toBeVisible();
+  await expect(tree.getByRole("link", { name: "Akbar" })).toHaveCount(0);
+  // Any one of several tags: India brings Akbar in too.
+  await page.getByRole("combobox", { name: "Filter by tag" }).fill("India");
+  await page
+    .getByRole("option", { name: /^India\b/ })
+    .first()
+    .click();
+  await expect(tree.getByRole("link", { name: "Galileo Galilei" })).toBeVisible();
+  await expect(tree.getByRole("link", { name: /^Akbar/ })).toBeVisible();
+});

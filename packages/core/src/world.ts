@@ -86,6 +86,19 @@ export const PlacementSchema = z.object({
 });
 export type Placement = z.infer<typeof PlacementSchema>;
 
+/**
+ * A research tag: the entry is tagged with another (Catherine de' Medici with Paris), so filters
+ * on Paris, France or Europe find her. Dated when it held only for a while.
+ */
+export const ResearchTagSchema = z.object({
+  id: z.string().min(1).optional(),
+  entry: z.string().min(1),
+  target: z.string().min(1),
+  valid: TimeRangeSchema.optional(),
+  spans: RangeSpansSchema.optional(),
+});
+export type ResearchTag = z.infer<typeof ResearchTagSchema>;
+
 export const EventDetailSchema = z.object({
   entry: z.string().min(1),
   location: z.string().optional(),
@@ -122,6 +135,8 @@ export const WorldDataSchema = z.object({
   polity: PolityDataSchema.default(PolityDataSchema.parse({})),
   /** Slots, blocks, dated picks and presets: traditions, tenets, laws, traits. */
   blocks: BlockDataSchema.default(BlockDataSchema.parse({})),
+  /** Research tags added by hand; automatic ones come from members, fields and the like. */
+  researchTags: z.array(ResearchTagSchema).default([]),
 });
 export type WorldData = z.infer<typeof WorldDataSchema>;
 
