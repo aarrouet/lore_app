@@ -2351,6 +2351,140 @@ export class WorldDb {
     return { items, total };
   }
 
+  /**
+   * Where each entry sits in the tree, at `at` when given: its parent places, groups or events.
+   * The list page nests entries under these (continents, then regions, then cities...).
+   */
+  parentsOf(ids: readonly string[], at?: number): Record<string, string[]> {
+    const out: Record<string, string[]> = {};
+    if (!ids.length) return out;
+    const when =
+      at === undefined
+        ? ""
+        : " AND (valid_start IS NULL OR valid_start <= @t) AND (valid_end IS NULL OR valid_end > @t)";
+    const rows = this.db
+      .prepare(
+        `SELECT entry_id AS id, parent_id AS parent FROM placements
+         WHERE entry_id IN (SELECT value FROM json_each(@ids))${when}
+         UNION SELECT entry_id AS id, parent_event_id AS parent FROM event_details
+         WHERE parent_event_id IS NOT NULL AND entry_id IN (SELECT value FROM json_each(@ids))`,
+      )
+      .all({ ids: JSON.stringify(ids), t: at }) as { id: string; parent: string }[];
+    for (const r of rows) (out[r.id] ??= []).push(r.parent);
+    return out;
+  }
+
+  /**
+   * Every entry this one's page links to, and how: its parts and parents, the entries its
+   * fields and text name, its relations, members, rulers, office holders and land. Each comes
+   * once, with every way it is linked.
+   */
+  linkedEntries(id: string): (EntrySummary & { via: string[] })[] {
+    this.entryRow(id);
+    const labels = new Map<string, string>();
+    for (const f of this.fieldDefs()) if (!labels.has(f.key)) labels.set(f.key, f.label);
+    const fieldLabel = (key: string) => labels.get(key) ?? key;
+    const links: [string, string][] = [];
+    type Row = {
+      other: string | null;
+      field: string;
+      name: string;
+      standing: string;
+      office: string;
+      layer: string;
+    };
+    const add = (rows: unknown[], via: (r: Row) => string) =>
+      (rows as Row[]).forEach((r) => r.other && r.other !== id && links.push([r.other, via(r)]));
+    const q = (sql: string) => this.db.prepare(sql).all({ id });
+    add(q("SELECT entry_id AS other FROM placements WHERE parent_id = @id"), () => "sub-entry");
+    add(q("SELECT parent_id AS other FROM placements WHERE entry_id = @id"), () => "parent");
+    add(q("SELECT entry_id AS other FROM event_details WHERE parent_event_id = @id"), () => "sub-entry");
+    add(q("SELECT entry_id AS other FROM event_details WHERE location_id = @id"), () => "happened here");
+    add(
+      q("SELECT location_id AS other FROM event_details WHERE entry_id = @id AND location_id IS NOT NULL"),
+      () => "where",
+    );
+    add(
+      q(
+        "SELECT parent_event_id AS other FROM event_details WHERE entry_id = @id AND parent_event_id IS NOT NULL",
+      ),
+      () => "part of",
+    );
+    add(q("SELECT to_id AS other FROM mentions WHERE from_id = @id"), () => "mentioned");
+    add(
+      q(
+        "SELECT json_extract(value, '$.entry') AS other, field FROM field_values WHERE entry_id = @id AND json_valid(value) AND json_extract(value, '$.entry') IS NOT NULL",
+      ),
+      (r) => fieldLabel(r.field),
+    );
+    add(
+      q(
+        "SELECT entry_id AS other, field FROM field_values WHERE json_valid(value) AND json_extract(value, '$.entry') = @id",
+      ),
+      (r) => `${fieldLabel(r.field)} (of)`,
+    );
+    add(
+      q(
+        "SELECT r.to_id AS other, k.forward AS name FROM relations r JOIN relation_kinds k ON k.id = r.kind WHERE r.from_id = @id",
+      ),
+      (r) => r.name,
+    );
+    add(
+      q(
+        "SELECT r.from_id AS other, k.reverse AS name FROM relations r JOIN relation_kinds k ON k.id = r.kind WHERE r.to_id = @id",
+      ),
+      (r) => r.name,
+    );
+    add(
+      q("SELECT member_id AS other, standing FROM memberships WHERE polity_id = @id"),
+      (r) => `member (${r.standing})`,
+    );
+    add(
+      q("SELECT polity_id AS other, standing FROM memberships WHERE member_id = @id"),
+      (r) => `belongs to (${r.standing})`,
+    );
+    add(q("SELECT holder_id AS other, office FROM offices WHERE polity_id = @id"), (r) => r.office);
+    add(
+      q("SELECT polity_id AS other, office FROM offices WHERE holder_id = @id"),
+      (r) => `holds ${r.office}`,
+    );
+    add(
+      q(
+        "SELECT rr.ruler_id AS other FROM reigns g JOIN reign_rulers rr ON rr.reign_id = g.id WHERE g.polity_id = @id",
+      ),
+      () => "ruler",
+    );
+    add(
+      q(
+        "SELECT g.polity_id AS other FROM reigns g JOIN reign_rulers rr ON rr.reign_id = g.id WHERE rr.ruler_id = @id",
+      ),
+      () => "rules",
+    );
+    add(q("SELECT holder_id AS other, layer FROM coverages WHERE place_id = @id"), (r) =>
+      this.layerName(r.layer),
+    );
+    add(q("SELECT place_id AS other, layer FROM coverages WHERE holder_id = @id"), (r) =>
+      this.layerName(r.layer),
+    );
+    const via = new Map<string, Set<string>>();
+    for (const [other, how] of links) (via.get(other) ?? via.set(other, new Set()).get(other)!).add(how);
+    if (!via.size) return [];
+    const rows = this.db
+      .prepare(
+        `SELECT id, type, title, summary, importance, status FROM entries
+         WHERE id IN (SELECT value FROM json_each(?)) ORDER BY title COLLATE NOCASE`,
+      )
+      .all(JSON.stringify([...via.keys()])) as EntrySummary[];
+    return rows.map((r) => ({ ...r, via: [...via.get(r.id)!] }));
+  }
+
+  private layerName(layer: string): string {
+    return (
+      (this.db.prepare("SELECT name FROM layers WHERE id = ?").get(layer) as { name: string } | undefined)
+        ?.name ?? layer
+    );
+  }
+
   /** Number of entries per type (own type only). */
   countByType(at?: number): Record<string, number> {
     const rows = this.db

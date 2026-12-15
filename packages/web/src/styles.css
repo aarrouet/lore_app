@@ -610,3 +610,32 @@ ul.inline {
 .tenure-meaning {
   font-size: 0.9em;
 }
+
+/* The nested list: entries inside their parents, and what each one links to. */
+.list-options label {
+  margin-right: 1em;
+}
+.entry-tree {
+  list-style: none;
+  padding-left: 1.2em;
+  margin: 0.2em 0;
+}
+.entry-tree > li {
+  margin: 0.15em 0;
+}
+.entry-tree summary,
+.type-section > summary {
+  cursor: pointer;
+}
+.type-section > summary {
+  font-weight: 600;
+  margin: 0.4em 0;
+}
+details.linked > summary {
+  font-size: 0.85em;
+}
+.linked-groups {
+  list-style: none;
+  padding-left: 1.2em;
+  margin: 0.2em 0;
+}

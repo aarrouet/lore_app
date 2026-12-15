@@ -682,6 +682,24 @@ export const api = {
     }
     return request<{ items: EntrySummary[]; total: number }>("GET", `${w(world)}/entries?${params}`);
   },
+  /** The whole list at once, each entry with its parents (for the nested list). */
+  entryTree: (world: string, q: { type?: string; tag?: string; at?: number; block?: string[] } = {}) => {
+    const params = new URLSearchParams();
+    for (const [k, v] of Object.entries(q)) {
+      if (Array.isArray(v)) for (const x of v) params.append(k, x);
+      else if (v !== undefined && v !== "") params.set(k, String(v));
+    }
+    return request<{ items: (EntrySummary & { parents: string[] })[]; total: number }>(
+      "GET",
+      `${w(world)}/entries/tree?${params}`,
+    );
+  },
+  /** Everything an entry's page links to, each with how it is linked. */
+  linked: (world: string, id: string) =>
+    request<{ items: (EntrySummary & { via: string[] })[] }>(
+      "GET",
+      `${w(world)}/entries/${encodeURIComponent(id)}/linked`,
+    ),
   /** Search; with `at`, only among entries that exist then, and `hidden` counts the rest. */
   search: (
     world: string,
