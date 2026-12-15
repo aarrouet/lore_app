@@ -1,6 +1,6 @@
 /** Frame of a world: top bar with search and the time cursor, sidebar with entry types. */
 import { useMemo, useRef, useState } from "react";
-import { type Calendar, compileCalendar, formatYear, toCalendarDate } from "@lore/core";
+import { type Calendar, GROUP_TYPE_KINDS, compileCalendar, formatYear, toCalendarDate } from "@lore/core";
 import { Link, NavLink, Outlet, useNavigate } from "react-router";
 import { useQuery } from "@tanstack/react-query";
 import { api } from "../api.js";
@@ -118,6 +118,8 @@ export function WorldLayout() {
             </Link>
           )}
           {typeTree(world.types).map(({ type, depth }) => {
+            // Religions are groups of the Faith kind: they are listed under it, not on their own.
+            if (FAITH_TYPES.has(rootUnder(world.types, type.id, "group"))) return null;
             const n = countWithChildren(world.types, countsAt ?? world.counts, type.id);
             if (n === 0) return null;
             const slot =
@@ -137,14 +139,31 @@ export function WorldLayout() {
                   {type.name} <small className="muted">{n}</small>
                 </Link>
                 {kinds.map((b) => (
-                  <Link
-                    key={b.id}
-                    className="sidebar-kind"
-                    to={to(`/list?type=${type.id}&block=${b.id}`)}
-                    style={{ paddingLeft: `${depth + 1.5}em` }}
-                  >
-                    {b.name} <small className="muted">{profileCounts![b.id]}</small>
-                  </Link>
+                  <div key={b.id}>
+                    <Link
+                      className="sidebar-kind"
+                      to={to(`/list?type=${type.id}&block=${b.id}`)}
+                      style={{ paddingLeft: `${depth + 1.5}em` }}
+                    >
+                      {b.name} <small className="muted">{profileCounts![b.id]}</small>
+                    </Link>
+                    {b.id === "kind-faith" &&
+                      typeTree(world.types)
+                        .filter((x) => FAITH_TYPES.has(rootUnder(world.types, x.type.id, "group")))
+                        .map((x) => {
+                          const m = countWithChildren(world.types, countsAt ?? world.counts, x.type.id);
+                          return m === 0 ? null : (
+                            <Link
+                              key={x.type.id}
+                              className="sidebar-kind"
+                              to={to(`/list?type=${x.type.id}`)}
+                              style={{ paddingLeft: `${depth + x.depth + 1.5}em` }}
+                            >
+                              {x.type.name} <small className="muted">{m}</small>
+                            </Link>
+                          );
+                        })}
+                  </div>
                 ))}
               </div>
             );
@@ -156,6 +175,25 @@ export function WorldLayout() {
       </div>
     </div>
   );
+}
+
+/** Types that are groups of the Faith kind by nature (religions, their families and faiths). */
+const FAITH_TYPES = new Set(Object.keys(GROUP_TYPE_KINDS));
+
+/** The ancestor of a type just below `top` (a Faith's is Religion, under Group), or "". */
+function rootUnder(
+  types: readonly { id: string; parent?: string | null }[],
+  id: string,
+  top: string,
+): string {
+  let t = id;
+  for (
+    let p = types.find((x) => x.id === t)?.parent;
+    p && p !== top;
+    p = types.find((x) => x.id === t)?.parent
+  )
+    t = p;
+  return types.find((x) => x.id === t)?.parent === top ? t : "";
 }
 
 /** A year as date text: astronomical year 0 is 1 BC. */

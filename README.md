@@ -38,6 +38,8 @@ pnpm typecheck        # TypeScript in every package
 
 Inside a world, the date box in the top bar sets the moment every page is shown at: names, capitals, rulers, borders and who is alive all follow it. In the editor, type `@` to link another entry, or to create a draft entry for a name that does not exist yet.
 
+Lists nest entries under their parents in collapsible sections: Earth, then Europe, then France, then Paris; religion families, then religions, then faiths; parent groups, then the groups inside. "All entries" has one section per type. Untick "Nested by parent" for the flat, paged list. Tick "Show linked entries" and each entry gets a "Linked entries" section with everything its page links to (its parts and parents, members, rulers, office holders, field values, relations, mentions, land), sorted into People, Places, Groups and the other types; each linked entry opens the same way. Both choices stay from one list to the next. In the sidebar, religions sit under Group, inside its Faith kind.
+
 ## People
 
 A person's page has its own sections:

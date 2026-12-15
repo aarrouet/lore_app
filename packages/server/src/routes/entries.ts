@@ -37,6 +37,9 @@ const ListQuery = z.object({
   offset: z.coerce.number().int().min(0).default(0),
 });
 
+/** The nested list shows up to this many entries. */
+const TREE_LIMIT = 5000;
+
 export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
   return async (app) => {
     const world = (params: unknown) => {
@@ -48,6 +51,28 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
       const { w } = world(request.params);
       const { block, ...q } = ListQuery.parse(request.query);
       return w.listEntries({ ...q, ...(block?.length ? { blocks: block } : {}) });
+    });
+
+    // The whole list at once, each entry with its parents, for the nested list.
+    app.get("/api/worlds/:world/entries/tree", async (request) => {
+      const { w } = world(request.params);
+      const { block, limit: _l, offset: _o, ...q } = ListQuery.parse(request.query);
+      const { items, total } = w.listEntries({
+        ...q,
+        ...(block?.length ? { blocks: block } : {}),
+        limit: TREE_LIMIT,
+        offset: 0,
+      });
+      const parents = w.parentsOf(
+        items.map((e) => e.id),
+        q.at,
+      );
+      return { items: items.map((e) => ({ ...e, parents: parents[e.id] ?? [] })), total };
+    });
+
+    app.get("/api/worlds/:world/entries/:id/linked", async (request) => {
+      const { id } = EntryParams.parse(request.params);
+      return { items: world(request.params).w.linkedEntries(id) };
     });
 
     app.get("/api/worlds/:world/counts", async (request) => {
