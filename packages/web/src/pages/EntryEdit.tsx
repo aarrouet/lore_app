@@ -477,7 +477,35 @@ function FieldRows({
   rows: FieldRow[];
   onChange: (rows: FieldRow[]) => void;
 }) {
+  const { data: info } = useWorld();
+  const { data: library } = useLibrary();
+  const qc = useQueryClient();
   const empty: FieldRow = { field: def.key, value: def.kind === "entry" ? { entry: "" } : "" };
+  // An entry field links to its own kind of entry: a language, a place, a title.
+  const typeName = (id: string) => info?.types.find((t) => t.id === id)?.name.toLowerCase() ?? id;
+  const target = def.targets?.[0];
+  const all = def.targets?.length ? def.targets.map((t) => `${typeName(t)}s`).join(" and ") : "entries";
+  const create = target
+    ? {
+        label: `New ${typeName(target)}`,
+        make: async (title: string, exact: boolean) => {
+          // A new burial place is a burial ground; a new capital a settlement.
+          const fits = exact ? (def.prefer ?? []) : [];
+          const slotOf = (b: string) => library?.blocks.find((x) => x.id === b)?.slot;
+          const kind = fits.find((b) => ["nature", "form"].includes(slotOf(b) ?? ""));
+          const { id } = await api.createEntry(world, {
+            type: target,
+            title,
+            startKind: "beginning",
+            ...(kind ? { kind } : {}),
+          });
+          for (const b of fits.filter((x) => x !== kind && slotOf(x)))
+            await api.addPick(world, { entry: id, block: b });
+          await qc.invalidateQueries({ queryKey: ["counts", world] });
+          return { id, type: target, title, summary: "", importance: 3, status: "canon", snippet: "" };
+        },
+      }
+    : undefined;
   const shown = rows.length > 0 || def.timeVarying ? rows : [empty];
   const input = (row: FieldRow, update: (r: FieldRow) => void) => {
     const label = def.label;
@@ -488,6 +516,14 @@ function FieldRows({
           label={label}
           value={typeof row.value === "object" ? row.value.entry : ""}
           onPick={(h) => update({ ...row, value: { entry: h?.id ?? "" } })}
+          placeholder={
+            def.targets?.length
+              ? `Choose ${def.targets.length > 1 ? "from" : "a"} ${def.targets.length > 1 ? all : typeName(target!)}…`
+              : undefined
+          }
+          {...(def.targets?.length ? { types: def.targets } : {})}
+          {...(def.prefer?.length ? { prefer: def.prefer, allLabel: `Show all ${all}` } : {})}
+          {...(create ? { create } : {})}
         />
       );
     if (def.kind === "choice")

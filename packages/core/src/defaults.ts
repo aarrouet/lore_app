@@ -73,6 +73,8 @@ export const DEFAULT_TYPES: readonly EntryType[] = [
   t("law", "Law", "idea", "idea"),
   t("magic-tradition", "Magic tradition", "idea", "idea"),
   t("government", "Government type", "idea", "idea"),
+  t("title", "Title or office", "idea", "idea"),
+  t("occupation", "Occupation", "idea", "idea"),
   // Time
   t("event", "Event", "time"),
   t("war", "War", "time", "event"),
@@ -171,6 +173,16 @@ export const FieldDefSchema = z.object({
    * (Turned by for the Undead, Faith served for Clergy). Empty: always.
    */
   when: z.array(z.string()).optional(),
+  /**
+   * For entry fields: the types it may link to, sub-types included (a language for Languages
+   * spoken, a place for Place of death). Empty: any entry.
+   */
+  targets: z.array(z.string()).optional(),
+  /**
+   * For entry fields: what fits exactly, among the targets: entries holding one of these blocks
+   * (a burial ground for Burial place). Others are offered on request.
+   */
+  prefer: z.array(z.string()).optional(),
 });
 export type FieldDef = z.infer<typeof FieldDefSchema>;
 
@@ -195,9 +207,93 @@ const f = (
     ? { type, key, label, kind, timeVarying, sort, options }
     : { type, key, label, kind, timeVarying, sort };
 
-export const DEFAULT_FIELDS: readonly FieldDef[] = [
+/** What each entry field links to: [field key, targets, preferred blocks]. Keyed by type.key. */
+export const FIELD_TARGETS: Readonly<Record<string, readonly [string[], string[]?]>> = {
+  "polity.capital": [["place"], ["form-settlement"]],
+  "polity.religion": [["religion"]],
+  "polity.government_type": [["government"]],
+  "polity.seat": [["place"], ["function-seat"]],
+  "polity.ruling_class": [["estate", "group"]],
+  "person.titles": [["title"]],
+  "person.occupation": [["occupation"]],
+  "person.species": [["species"]],
+  "person.death_place": [["place"]],
+  "group.founder": [["person", "group", "polity"]],
+  "group.seat": [["place"], ["function-seat"]],
+  "faction.within": [["polity", "group"]],
+  "faction.leader": [["person"]],
+  "faction.target": [["person", "polity", "group", "law"]],
+  "faction.result": [["event"]],
+  // People
+  "person.languages": [["language"]],
+  "person.burial_place": [["place"], ["function-burial"]],
+  "person.ageless_since": [["thing", "idea", "event", "life"]],
+  "person.bound_to": [["place", "thing", "person"]],
+  "person.past_life": [["person"]],
+  "person.turned_by": [["person"]],
+  "person.turning_event": [["event"]],
+  "person.creator": [["person", "group"]],
+  "person.made_at": [["place"], ["function-production", "function-magic-site"]],
+  "person.mind_seat": [["person", "place", "thing"]],
+  "person.voice_of": [["person"]],
+  "person.real_figure": [["person"]],
+  "person.house": [["dynasty"]],
+  "person.liege": [["person"]],
+  "person.clergy_faith": [["religion"]],
+  "person.clergy_seat": [["place"], ["function-holy-site"]],
+  "person.magic_tradition": [["magic-tradition"]],
+  "person.school": [["place", "organization"], ["function-learning"]],
+  "person.guild": [["organization"]],
+  "person.handler": [["person"]],
+  "person.employer": [["person", "group", "polity"]],
+  "person.workplace": [["place"]],
+  // Places
+  "place.source": [["place"]],
+  "place.mouth": [["place"], ["form-waterbody"]],
+  "place.entrance": [["place"]],
+  "place.founders": [["person", "group", "polity"]],
+  "place.water_source": [["place"], ["form-waterbody"]],
+  "place.commissioned_by": [["person", "group", "polity"]],
+  "place.built_by": [["person", "group"]],
+  "place.owner": [["person", "group", "polity"]],
+  "place.keys": [["person", "group"]],
+  "place.position": [["place"]],
+  "place.home_port": [["place"], ["function-port"]],
+  "place.captain": [["person"]],
+  "place.plane_ruler": [["person", "group", "polity"]],
+  "place.seat_of": [["polity", "group"]],
+  "place.holy_to": [["religion"]],
+  "place.deity": [["person"], ["nature-divine"]],
+  "place.guards": [["person", "group", "polity"]],
+  "place.waters": [["place"], ["form-waterbody"]],
+  "place.draws_on": [["thing", "life", "place"], []],
+  "place.household_head": [["person"]],
+  "place.tradition": [["magic-tradition"]],
+};
+
+/** A field with what it links to filled in from FIELD_TARGETS. */
+export function withTargets(def: FieldDef): FieldDef {
+  const t = FIELD_TARGETS[`${def.type}.${def.key}`];
+  if (!t || def.kind !== "entry") return def;
+  const [targets, prefer] = t;
+  return { ...def, targets: [...targets], ...(prefer?.length ? { prefer: [...prefer] } : {}) };
+}
+
+/** The Climate bank's names, also offered by the Climate fact. */
+export const CLIMATES = [
+  "Polar",
+  "Subarctic",
+  "Temperate",
+  "Mediterranean",
+  "Arid",
+  "Monsoon",
+  "Tropical",
+  "Magical",
+];
+
+const BASE_FIELDS: readonly FieldDef[] = [
   f("place", "population", "Population", "number", true, 10),
-  f("place", "climate", "Climate", "text", false, 20),
+  f("place", "climate", "Climate", "choice", false, 20, CLIMATES),
   f("polity", "capital", "Capital", "entry", true, 1),
   f("polity", "government", "Government", "choice", true, 2, [
     "Monarchy",
@@ -214,8 +310,8 @@ export const DEFAULT_FIELDS: readonly FieldDef[] = [
   f("polity", "ruling_class", "Ruling class", "entry", true, 5),
   f("polity", "motto", "Motto", "text", true, 6),
   f("polity", "colours", "Colours", "text", true, 7),
-  f("person", "titles", "Titles", "text", true, 1),
-  f("person", "occupation", "Occupation", "text", true, 2),
+  f("person", "titles", "Titles", "entry", true, 1),
+  f("person", "occupation", "Occupation", "entry", true, 2),
   f("person", "species", "Species", "entry", false, 3),
   f("person", "gender", "Gender", "choice", true, 4, ["Male", "Female", "Neutral", "Other", "Unknown"]),
   f("person", "fate", "Fate", "choice", true, 5, [
@@ -253,6 +349,8 @@ export const DEFAULT_FIELDS: readonly FieldDef[] = [
   ...PEOPLE_FIELDS,
   ...PLACE_FIELDS,
 ];
+
+export const DEFAULT_FIELDS: readonly FieldDef[] = BASE_FIELDS.map(withTargets);
 
 /** Fields that apply to a type: its own plus those of every parent type, parents first. */
 export function fieldsForType(

@@ -675,10 +675,18 @@ export const api = {
     return request<{ items: EntrySummary[]; total: number }>("GET", `${w(world)}/entries?${params}`);
   },
   /** Search; with `at`, only among entries that exist then, and `hidden` counts the rest. */
-  search: (world: string, q: string, limit = 10, at?: number) =>
+  search: (
+    world: string,
+    q: string,
+    limit = 10,
+    at?: number,
+    only: { types?: string[]; blocks?: string[] } = {},
+  ) =>
     request<{ hits: SearchHit[]; hidden: number }>(
       "GET",
-      `${w(world)}/search?q=${encodeURIComponent(q)}&limit=${limit}${at === undefined ? "" : `&at=${at}`}`,
+      `${w(world)}/search?q=${encodeURIComponent(q)}&limit=${limit}${at === undefined ? "" : `&at=${at}`}${
+        only.types?.length ? `&types=${only.types.join(",")}` : ""
+      }${only.blocks?.length ? `&blocks=${only.blocks.join(",")}` : ""}`,
     ),
   missingStart: (world: string) => request<EntrySummary[]>("GET", `${w(world)}/missing-start`),
   view: (world: string, id: string, t: number, opts: { family?: "truth" | "public"; depth?: number } = {}) =>

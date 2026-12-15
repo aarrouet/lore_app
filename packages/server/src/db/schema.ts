@@ -473,6 +473,10 @@ export const WORLD_MIGRATIONS: readonly string[] = [
   ALTER TABLE picks ADD COLUMN level TEXT;
   ALTER TABLE field_defs ADD COLUMN when_blocks TEXT NOT NULL DEFAULT '[]';
   `,
+  /* 10: what an entry field links to (a language, a place), and what fits it exactly */ `
+  ALTER TABLE field_defs ADD COLUMN targets TEXT NOT NULL DEFAULT '[]';
+  ALTER TABLE field_defs ADD COLUMN prefer TEXT NOT NULL DEFAULT '[]';
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [

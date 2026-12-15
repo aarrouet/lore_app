@@ -396,6 +396,7 @@ export class WorldDb {
     w.upgradePolities();
     w.upgradeBlocks();
     w.retireLegacyTypes();
+    w.syncFieldDefs();
     return w;
   }
 
@@ -862,7 +863,7 @@ export class WorldDb {
         done.add(t.id);
       }
       const insField = this.db.prepare(
-        "INSERT INTO field_defs (type, key, label, kind, time_varying, options, sort, when_blocks) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+        "INSERT INTO field_defs (type, key, label, kind, time_varying, options, sort, when_blocks, targets, prefer) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
       );
       for (const f of data.fields)
         insField.run(
@@ -874,6 +875,8 @@ export class WorldDb {
           json(f.options),
           f.sort,
           JSON.stringify(f.when ?? []),
+          JSON.stringify(f.targets ?? []),
+          JSON.stringify(f.prefer ?? []),
         );
       const insKind = this.db.prepare(
         "INSERT INTO relation_kinds (id, forward, reverse, category, symmetric, persistence) VALUES (?, ?, ?, ?, ?, ?)",
@@ -977,6 +980,7 @@ export class WorldDb {
     // Imported places with no form get the one their type proposes; old types are retired.
     this.db.transaction(() => this.assignPlaceDefaults())();
     this.retireLegacyTypes();
+    this.syncFieldDefs();
     // Every imported entry starts with one version, so later edits can be undone back to it.
     const insRev = this.db.prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)");
     this.db.transaction(() => {
@@ -1201,9 +1205,13 @@ export class WorldDb {
         options: string | null;
         sort: number;
         when_blocks: string;
+        targets: string;
+        prefer: string;
       }[]
     ).map((r) => {
       const when = JSON.parse(r.when_blocks) as string[];
+      const targets = JSON.parse(r.targets) as string[];
+      const prefer = JSON.parse(r.prefer) as string[];
       return {
         type: r.type,
         key: r.key,
@@ -1213,8 +1221,87 @@ export class WorldDb {
         sort: r.sort,
         ...(r.options ? { options: JSON.parse(r.options) as string[] } : {}),
         ...(when.length ? { when } : {}),
+        ...(targets.length ? { targets } : {}),
+        ...(prefer.length ? { prefer } : {}),
       };
     });
+  }
+
+  /**
+   * Bring the built-in fields up to date: what each entry field links to, and fields that changed
+   * kind. Titles and occupations that were text become Title and Occupation entries (one per
+   * name); Climate and Passability become dropdowns that keep any value already written.
+   */
+  private syncFieldDefs(): void {
+    if (!this.types().length) return;
+    const defaults = new Map(DEFAULT_FIELDS.map((d) => [`${d.type}.${d.key}`, d]));
+    const rows = this.db.prepare("SELECT type, key, kind, options FROM field_defs").all() as {
+      type: string;
+      key: string;
+      kind: FieldDef["kind"];
+      options: string | null;
+    }[];
+    const values = this.db.prepare(
+      "SELECT f.id, f.value FROM field_values f JOIN entries e ON e.id = f.entry_id WHERE f.field = ? AND e.type IN (SELECT value FROM json_each(?))",
+    );
+    const setValue = this.db.prepare("UPDATE field_values SET value = ? WHERE id = ?");
+    const update = this.db.prepare(
+      "UPDATE field_defs SET kind = ?, options = ?, targets = ?, prefer = ? WHERE type = ? AND key = ?",
+    );
+    this.db.transaction(() => {
+      for (const r of rows) {
+        const d = defaults.get(`${r.type}.${r.key}`);
+        if (!d) continue;
+        const held = (
+          values.all(r.key, JSON.stringify(this.typeAndDescendants(r.type))) as {
+            id: number;
+            value: string;
+          }[]
+        ).map((v) => ({ id: v.id, value: JSON.parse(v.value) as FieldValue }));
+        let options = r.options ? (JSON.parse(r.options) as string[]) : null;
+        if (d.kind === "entry" && r.kind !== "entry" && d.targets?.length) {
+          // "King of Spain" written as text becomes a link to the Title entry of that name.
+          const type = d.targets[0]!;
+          const made = new Map<string, string>();
+          for (const v of held) {
+            if (typeof v.value === "object") continue;
+            const name = String(v.value).trim();
+            if (!name) continue;
+            const key = name.toLowerCase();
+            let id =
+              made.get(key) ??
+              (
+                this.db
+                  .prepare("SELECT id FROM entries WHERE type = ? AND lower(title) = ?")
+                  .get(type, key) as { id: string } | undefined
+              )?.id;
+            id ??= this.createEntry({ type, title: name, startKind: "beginning" });
+            made.set(key, id);
+            setValue.run(JSON.stringify({ entry: id }), v.id);
+          }
+        }
+        if (d.kind === "choice") {
+          // Keep what was written: a value outside the list is added to it.
+          const extra = held.map((v) => String(v.value)).filter((v) => v && !d.options?.includes(v));
+          options = [
+            ...new Set([
+              ...(d.options ?? []),
+              ...(options ?? []).filter((o) => !d.options?.includes(o) && r.kind === "choice"),
+              ...extra,
+            ]),
+          ];
+        }
+        update.run(
+          d.kind,
+          options ? JSON.stringify(options) : null,
+          JSON.stringify(d.targets ?? []),
+          JSON.stringify(d.prefer ?? []),
+          r.type,
+          r.key,
+        );
+      }
+    })();
+    this.typeCache = null;
   }
 
   fieldsFor(type: string): FieldDef[] {
@@ -1675,6 +1762,20 @@ export class WorldDb {
     if (def.kind === "entry") {
       if (typeof value !== "object") throw new InputError(`${def.label} must link to an entry`);
       this.requireEntry(value.entry, def.label);
+      if (def.targets?.length) {
+        const type = this.entryInfo(value.entry)?.type ?? "";
+        if (!def.targets.some((t) => this.typeIsA(type, t))) {
+          const names = def.targets.map(
+            (t) =>
+              this.types()
+                .find((x) => x.id === t)
+                ?.name.toLowerCase() ?? t,
+          );
+          throw new InputError(
+            `${def.label} must be ${names.length > 1 ? `one of: ${names.join(", ")}` : `a ${names[0]}`}`,
+          );
+        }
+      }
     }
   }
 
@@ -2146,21 +2247,54 @@ export class WorldDb {
   }
 
   /** Search, optionally among entries that exist at `at`; also says how many matches that hid. */
-  searchAt(query: string, limit = 20, at?: number): { hits: SearchHit[]; hidden: number } {
+  searchAt(
+    query: string,
+    limit = 20,
+    at?: number,
+    only: { types?: string[]; blocks?: string[] } = {},
+  ): { hits: SearchHit[]; hidden: number } {
     const words = query.match(/[\p{L}\p{N}]+/gu) ?? [];
-    if (!words.length) return { hits: [], hidden: 0 };
-    const match = words.map((w) => `"${w}"*`).join(" ");
-    const hits = this.db
-      .prepare(
-        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status,
-                snippet(entries_fts, 4, '[', ']', '…', 12) AS snippet,
-                (${at === undefined ? "1" : existsAt("e")}) AS present
+    const types = only.types?.length
+      ? [...new Set(only.types.flatMap((t) => this.typeAndDescendants(t)))]
+      : null;
+    const blocks = only.blocks?.length ? only.blocks : null;
+    // A field limited to some types (a language, a burial ground) lists them before anything is typed.
+    if (!words.length && !types && !blocks) return { hits: [], hidden: 0 };
+    const where = [
+      ...(types ? ["e.type IN (SELECT value FROM json_each(@types))"] : []),
+      ...(blocks
+        ? [
+            "EXISTS (SELECT 1 FROM picks p WHERE p.entry_id = e.id AND p.block IN (SELECT value FROM json_each(@blocks)))",
+          ]
+        : []),
+    ];
+    const params = {
+      limit: Math.max(limit, 100),
+      t: at ?? 0,
+      types: JSON.stringify(types ?? []),
+      blocks: JSON.stringify(blocks ?? []),
+    };
+    const present = `(${at === undefined ? "1" : existsAt("e")}) AS present`;
+    const hits = (
+      words.length
+        ? this.db
+            .prepare(
+              `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status,
+                snippet(entries_fts, 4, '[', ']', '…', 12) AS snippet, ${present}
          FROM entries_fts JOIN entries e ON e.id = entries_fts.id
-         WHERE entries_fts MATCH @match
+         WHERE entries_fts MATCH @match ${where.map((w) => `AND ${w}`).join(" ")}
          ORDER BY bm25(entries_fts, 0, 10, 8, 3, 1), e.importance DESC
          LIMIT @limit`,
-      )
-      .all({ match, limit: Math.max(limit, 100), t: at ?? 0 }) as (SearchHit & { present: number })[];
+            )
+            .all({ ...params, match: words.map((w) => `"${w}"*`).join(" ") })
+        : this.db
+            .prepare(
+              `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, '' AS snippet, ${present}
+         FROM entries e WHERE ${where.join(" AND ")}
+         ORDER BY e.importance DESC, e.title COLLATE NOCASE LIMIT @limit`,
+            )
+            .all(params)
+    ) as (SearchHit & { present: number })[];
     const fold = (s: string) =>
       s
         .normalize("NFD")
@@ -2171,6 +2305,7 @@ export class WorldDb {
     const q = fold(words.join(" "));
     const aliasStmt = this.db.prepare("SELECT name FROM entry_aliases WHERE entry_id = ?");
     const score = (h: SearchHit) => {
+      if (!q) return 0;
       const names = [h.title, ...(aliasStmt.all(h.id) as { name: string }[]).map((a) => a.name)].map(fold);
       if (names.includes(q)) return 0;
       if (names.some((n) => n.startsWith(q))) return 1;

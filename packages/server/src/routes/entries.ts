@@ -164,15 +164,23 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
     });
 
     app.get("/api/worlds/:world/search", async (request) => {
-      const { q, limit, at } = z
+      const { q, limit, at, types, blocks } = z
         .object({
           q: z.string().default(""),
           limit: z.coerce.number().int().min(1).max(100).default(20),
           /** Only entries that exist at this moment; the answer says how many matches that hid. */
           at: z.coerce.number().int().optional(),
+          /** Only entries of these types, sub-types included (comma-separated). */
+          types: z.string().optional(),
+          /** Only entries holding one of these blocks (comma-separated). */
+          blocks: z.string().optional(),
         })
         .parse(request.query);
-      return world(request.params).w.searchAt(q, limit, at);
+      const list = (v?: string) => v?.split(",").filter(Boolean);
+      return world(request.params).w.searchAt(q, limit, at, {
+        ...(list(types) ? { types: list(types)! } : {}),
+        ...(list(blocks) ? { blocks: list(blocks)! } : {}),
+      });
     });
 
     app.get("/api/worlds/:world/missing-start", async (request) =>

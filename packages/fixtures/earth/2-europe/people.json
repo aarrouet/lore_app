@@ -8,8 +8,8 @@
     "tags": ["ruler"],
     "fields": {
       "titles": [
-        { "value": "King of Spain", "time": "julian:1516-01-23..julian:1556-01-16" },
-        { "value": "Holy Roman Emperor", "time": "julian:1519-06-28..1556" }
+        { "value": { "entry": "king-of-spain" }, "time": "julian:1516-01-23..julian:1556-01-16" },
+        { "value": { "entry": "holy-roman-emperor" }, "time": "julian:1519-06-28..1556" }
       ]
     },
     "body": "Heir of four dynasties, Charles ruled [[spain]], the Netherlands and the [[holy-roman-empire]]. He fought [[francis-i]] for Italy and faced [[martin-luther]] at the [[diet-of-worms]].\n\nWorn out, he abdicated in 1556, leaving Spain to his son [[philip-ii-of-spain]] and the Empire to his brother [[ferdinand-i]].",

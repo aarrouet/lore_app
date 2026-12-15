@@ -94,7 +94,7 @@ test("new entries: a person picks a nature and a place a form, and the sidebar l
   await expect(type.locator("option", { hasText: "Deity" })).toHaveCount(0);
   await type.selectOption("person");
   await page.getByRole("combobox", { name: "Nature", exact: true }).selectOption({ label: "Divine" });
-  await page.getByLabel("Title").fill("The Hearth Mother");
+  await page.getByLabel("Title", { exact: true }).fill("The Hearth Mother");
   await page.getByLabel("Since the beginning").check();
   await page.getByRole("button", { name: "Save" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "The Hearth Mother" })).toBeVisible();
@@ -104,9 +104,52 @@ test("new entries: a person picks a nature and a place a form, and the sidebar l
   await page.getByRole("link", { name: "New entry", exact: true }).click();
   await type.selectOption("place");
   await page.getByRole("combobox", { name: "Form", exact: true }).selectOption({ label: "Settlement" });
-  await page.getByLabel("Title").fill("Brindle");
+  await page.getByLabel("Title", { exact: true }).fill("Brindle");
   await page.getByLabel("Start").fill("900");
   await page.getByRole("button", { name: "Save" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Brindle" })).toBeVisible();
   await expect(page.getByRole("region", { name: "Profile" })).toContainText("Settlement");
+});
+
+test("entry fields: only the right kind of entry, burial grounds first, and new ones made on the spot", async ({
+  page,
+}) => {
+  await openEarth(page, "Earth field targets");
+  await setDate(page, "1600");
+  await open(page, "Galileo", "Galileo Galilei");
+  await page.getByRole("link", { name: "Edit" }).click();
+
+  // Place of death offers places only: no dynasty, however it is typed.
+  const death = page.getByRole("combobox", { name: "Place of death" });
+  await death.fill("Habsburg");
+  await expect(page.getByRole("option", { name: /Habsburg/ })).toHaveCount(0);
+  await death.fill("Florence");
+  await page
+    .getByRole("option", { name: /^Florence/ })
+    .first()
+    .click();
+  await expect(death).toHaveValue("Florence");
+
+  // Languages spoken: a language that does not exist yet is made from the field.
+  await page
+    .locator("legend", { hasText: /^Languages spoken$/ })
+    .locator("..")
+    .getByRole("button", { name: "Add" })
+    .click();
+  const lang = page.getByRole("combobox", { name: "Languages spoken" });
+  await lang.fill("Tuscan");
+  await page.getByRole("option", { name: "+ New language “Tuscan”" }).click();
+  await expect(lang).toHaveValue("Tuscan");
+
+  // Burial place: burial grounds only, unless all places are asked for.
+  const burial = page.getByRole("combobox", { name: "Burial place" });
+  await burial.fill("Florence");
+  await expect(page.getByRole("option", { name: /^Florence/ })).toHaveCount(0);
+  await page.getByLabel("Show all places").check();
+  await burial.fill("Florenc");
+  await expect(page.getByRole("option", { name: /^Florence/ }).first()).toBeVisible();
+
+  await page.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Galileo Galilei" })).toBeVisible();
+  await expect(page.locator(".infobox")).toContainText("Tuscan");
 });

@@ -13,7 +13,11 @@ const app = buildApp({ worldsDir });
 const standard = compileCalendar(GREGORIAN_STANDARD);
 const t = (year: number) => fromCalendarDate({ year }, standard);
 
-async function call<T = any>(method: "GET" | "POST" | "PUT" | "DELETE", url: string, payload?: unknown) {
+async function call<T = any>(
+  method: "GET" | "POST" | "PUT" | "PATCH" | "DELETE",
+  url: string,
+  payload?: unknown,
+) {
   const res = await app.inject({
     method,
     url,
@@ -184,6 +188,59 @@ describe("older worlds", () => {
     // The City type is gone: Ys is a Place of the Settlement form.
     expect(w.types().some((x) => x.id === "city")).toBe(false);
     expect(w.getEntry("ys").type).toBe("place");
+    w.close();
+  });
+});
+
+describe("entry fields link the right kind of entry", () => {
+  it("refuses a group as a place of death, and lists burial grounds first", async () => {
+    await entry("ada", "person");
+    await entry("kin", "dynasty");
+    await entry("barrow", "place", "vale");
+    await pick({ entry: "barrow", block: "function-burial" });
+    const set = (field: string, to: string) =>
+      call("PATCH", u("/entries/ada"), { fields: [{ field, value: { entry: to } }] });
+    expect((await set("death_place", "kin")).body.error).toMatch(/Place of death must be a place/);
+    expect((await set("death_place", "harrow")).status).toBe(200);
+    expect((await set("languages", "harrow")).body.error).toMatch(/must be a language/);
+    // A burial place: burial grounds first, any place on request; nothing typed yet.
+    const search = async (q: string) =>
+      (await call("GET", u(`/search?${q}`))).body.hits.map((h: any) => h.id).sort();
+    expect(await search("types=place&blocks=function-burial")).toEqual(["barrow"]);
+    expect(await search("types=place")).toEqual(expect.arrayContaining(["barrow", "harrow", "vale"]));
+    expect(await search("q=har&types=person")).toEqual([]);
+    // The field says what it takes.
+    const def = (await call("GET", u(""))).body.fields.find((f: any) => f.key === "burial_place");
+    expect(def).toMatchObject({ targets: ["place"], prefer: ["function-burial"] });
+  });
+
+  it("turns titles written as text into Title entries in older worlds", () => {
+    const file = join(mkdtempSync(join(tmpdir(), "lore-old-titles-")), "old.sqlite");
+    const old = new Database(file);
+    migrate(old, WORLD_MIGRATIONS.slice(0, 9));
+    old.exec(`
+      INSERT INTO entry_types (id, name, family) VALUES ('person', 'Person', 'person'), ('place', 'Place', 'place');
+      INSERT INTO field_defs (type, key, label, kind, time_varying, options, sort)
+        VALUES ('person', 'titles', 'Titles', 'text', 1, NULL, 1), ('place', 'climate', 'Climate', 'text', 0, NULL, 20);
+      INSERT INTO entries (id, type, title, summary, importance, status, created_at, updated_at, start_kind)
+        VALUES ('ada', 'person', 'Ada', '', 3, 'canon', 'x', 'x', 'beginning'),
+               ('bo', 'person', 'Bo', '', 3, 'canon', 'x', 'x', 'beginning'),
+               ('ys', 'place', 'Ys', '', 3, 'canon', 'x', 'x', 'beginning');
+      INSERT INTO field_values (entry_id, field, value) VALUES
+        ('ada', 'titles', '"Queen of Ys"'), ('bo', 'titles', '"queen of ys"'), ('ys', 'climate', '"Drowned"');
+      INSERT INTO meta (key, value) VALUES ('layers-seeded', '1'), ('polity-fields-added', '1'), ('blocks-seeded', '1');
+    `);
+    old
+      .prepare("INSERT INTO calendars (id, definition, sort) VALUES (?, ?, 0)")
+      .run(GREGORIAN_STANDARD.id, JSON.stringify(GREGORIAN_STANDARD));
+    old.close();
+    const w = WorldDb.open(file);
+    const [a, b] = ["ada", "bo"].map((id) => w.entryState(id).fields[0]!.value as { entry: string });
+    expect(a!.entry).toBe(b!.entry);
+    expect(w.getEntry(a!.entry)).toMatchObject({ type: "title", title: "Queen of Ys" });
+    const climate = w.fieldsFor("place").find((f) => f.key === "climate")!;
+    expect(climate.kind).toBe("choice");
+    expect(climate.options).toEqual(expect.arrayContaining(["Temperate", "Drowned"]));
     w.close();
   });
 });

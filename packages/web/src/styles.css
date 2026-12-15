@@ -590,3 +590,10 @@ ul.inline {
   align-items: center;
   margin-bottom: 0.6em;
 }
+.picker-all {
+  margin-left: 0.5em;
+  font-size: 0.9em;
+}
+.picker-list .picker-create {
+  font-style: italic;
+}

@@ -98,6 +98,10 @@ A person's **Profile** works like a Crusader Kings character sheet, built on blo
 
 Older worlds get the banks when they open: the old traits move into their families, gods become Divine, and the old "Cause of death" field becomes a pick.
 
+## Fields that link to entries
+
+Each entry field takes its own kind of entry: Languages spoken a Language, Place of death a Place, Titles a Title or office, Occupation an Occupation, House a Dynasty, Faith served a Religion (see `FIELD_TARGETS` in core). The picker lists what fits as soon as it opens, the server refuses anything else, and when nothing matches it offers to make the entry from what was typed ("+ New language “Tuscan”"). Some fields prefer a narrower match: Burial place offers burial grounds (places with the Burial function), Capital settlements, Deity honoured Divine people; tick "Show all places" to choose from every place. Titles and occupations written as text in older worlds become Title and Occupation entries. Climate and Passability by season are dropdowns; a value already written is kept as one of the choices.
+
 ## Natures and forms replace the old subtypes
 
 Person and Place have no subtypes any more: a Deity is a Person of the Divine nature, a City a Place of the Settlement form. Worlds that still have the old types (Character, Deity, World, Continent, Region, Island, Sea, River, Mountains, Forest, Desert, City, Village, District, Street, Building, Floor, Room, Landmark, Ruin) are converted when they open: each entry becomes a Person or Place with the matching picks (an Island gets a coast, Mountains the mountain terrain, a Ruin the ruined condition), and fields and types made under the old types move up. The old ids still work as shorthands, in `?type=city` lists, filters, fixtures and the API. The sidebar lists people by nature and places by form under Person and Place.
