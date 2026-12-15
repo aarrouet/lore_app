@@ -1319,10 +1319,6 @@
  },
  {
   "entry": "olympias",
-  "block": "zealous"
- },
- {
-  "entry": "olympias",
   "block": "devotion-zealous"
  },
  {
@@ -1398,11 +1394,6 @@
   "entry": "alexander-the-great",
   "block": "edu-martial",
   "level": "4"
- },
- {
-  "entry": "alexander-the-great",
-  "block": "edu-learning",
-  "level": "3"
  },
  {
   "entry": "alexander-the-great",
@@ -1849,11 +1840,6 @@
  {
   "entry": "antipater",
   "block": "edu-stewardship",
-  "level": "4"
- },
- {
-  "entry": "antipater",
-  "block": "edu-diplomacy",
   "level": "4"
  },
  {
@@ -3797,11 +3783,6 @@
  },
  {
   "entry": "epaminondas",
-  "block": "edu-learning",
-  "level": "3"
- },
- {
-  "entry": "epaminondas",
   "block": "death-battle"
  },
  {
@@ -3958,11 +3939,6 @@
  {
   "entry": "jason-of-pherae",
   "block": "nature-mortal"
- },
- {
-  "entry": "jason-of-pherae",
-  "block": "calling-ruler",
-  "time": "-384..-369"
  },
  {
   "entry": "jason-of-pherae",
@@ -4202,11 +4178,6 @@
  {
   "entry": "archytas",
   "block": "calling-scholar"
- },
- {
-  "entry": "archytas",
-  "block": "calling-ruler",
-  "time": "-366..-360"
  },
  {
   "entry": "archytas",
@@ -5928,11 +5899,6 @@
  },
  {
   "entry": "nepherites-ii",
-  "block": "calling-ruler",
-  "time": "-379..-379"
- },
- {
-  "entry": "nepherites-ii",
   "block": "notability-realm"
  },
  {
@@ -5954,7 +5920,7 @@
  {
   "entry": "nectanebo-i",
   "block": "calling-ruler",
-  "time": "-379..-361"
+  "time": "-378..-361"
  },
  {
   "entry": "nectanebo-i",
@@ -6406,11 +6372,6 @@
  {
   "entry": "chanakya",
   "block": "edu-intrigue",
-  "level": "4"
- },
- {
-  "entry": "chanakya",
-  "block": "edu-stewardship",
   "level": "4"
  },
  {
@@ -8079,10 +8040,6 @@
  },
  {
   "entry": "shang-yang",
-  "block": "callous"
- },
- {
-  "entry": "shang-yang",
   "block": "genius"
  },
  {
@@ -8559,5 +8516,33 @@
  {
   "entry": "qu-yuan",
   "block": "death-suicide"
+ },
+ {
+  "entry": "jason-of-pherae",
+  "block": "calling-warrior"
+ },
+ {
+  "entry": "archytas",
+  "block": "calling-warrior"
+ },
+ {
+  "entry": "mahapadma-nanda",
+  "block": "calling-warrior"
+ },
+ {
+  "entry": "chandragupta-maurya",
+  "block": "calling-warrior"
+ },
+ {
+  "entry": "porus",
+  "block": "calling-warrior"
+ },
+ {
+  "entry": "jason-of-pherae",
+  "block": "calling-noble"
+ },
+ {
+  "entry": "nepherites-ii",
+  "block": "calling-ruler"
  }
 ]

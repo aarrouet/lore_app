@@ -273,10 +273,6 @@
  },
  {
   "entry": "battle-of-lechaeum",
-  "block": "evforces-army"
- },
- {
-  "entry": "battle-of-lechaeum",
   "block": "evtactic-ambush"
  },
  {
@@ -372,6 +368,10 @@
   "block": "evshape-moment"
  },
  {
+  "entry": "founding-of-the-second-athenian-league",
+  "block": "evterms-mutual-defence"
+ },
+ {
   "entry": "boeotian-war",
   "block": "evkind-conflict"
  },
@@ -414,10 +414,6 @@
  {
   "entry": "battle-of-tegyra",
   "block": "evtheatre-open-field"
- },
- {
-  "entry": "battle-of-tegyra",
-  "block": "evforces-army"
  },
  {
   "entry": "battle-of-tegyra",
@@ -1445,10 +1441,6 @@
  },
  {
   "entry": "battle-of-the-granicus",
-  "block": "evtheatre-open-field"
- },
- {
-  "entry": "battle-of-the-granicus",
   "block": "evforces-army"
  },
  {
@@ -1621,10 +1613,6 @@
  },
  {
   "entry": "alexander-in-egypt",
-  "block": "evwelcome-welcomed"
- },
- {
-  "entry": "alexander-in-egypt",
   "block": "evimpact-rulers"
  },
  {
@@ -1720,10 +1708,6 @@
   "block": "evshape-moment"
  },
  {
-  "entry": "fall-of-babylon-331",
-  "block": "evwelcome-welcomed"
- },
- {
   "entry": "battle-of-the-persian-gates",
   "block": "evkind-conflict"
  },
@@ -1734,10 +1718,6 @@
  {
   "entry": "battle-of-the-persian-gates",
   "block": "evshape-moment"
- },
- {
-  "entry": "battle-of-the-persian-gates",
-  "block": "evtheatre-open-field"
  },
  {
   "entry": "battle-of-the-persian-gates",
@@ -1781,11 +1761,11 @@
  },
  {
   "entry": "death-of-darius-iii",
-  "block": "evkind-politics"
+  "block": "evkind-life"
  },
  {
   "entry": "death-of-darius-iii",
-  "block": "evsub-assassination"
+  "block": "evsub-death"
  },
  {
   "entry": "death-of-darius-iii",
@@ -1793,11 +1773,11 @@
  },
  {
   "entry": "death-of-darius-iii",
-  "block": "evtone-tragedy"
+  "block": "evdeath-assassination"
  },
  {
   "entry": "death-of-darius-iii",
-  "block": "evcause-ambition"
+  "block": "evtone-tragedy"
  },
  {
   "entry": "death-of-darius-iii",
@@ -1921,10 +1901,6 @@
  },
  {
   "entry": "siege-of-the-sogdian-rock",
-  "block": "evtheatre-siege"
- },
- {
-  "entry": "siege-of-the-sogdian-rock",
   "block": "evtheatre-mountain-pass"
  },
  {
@@ -1986,10 +1962,6 @@
  {
   "entry": "battle-of-the-hydaspes",
   "block": "evshape-moment"
- },
- {
-  "entry": "battle-of-the-hydaspes",
-  "block": "evtheatre-open-field"
  },
  {
   "entry": "battle-of-the-hydaspes",
@@ -2725,7 +2697,7 @@
  },
  {
   "entry": "seleucus-returns-to-babylon",
-  "block": "evkind-politics"
+  "block": "evkind-revolution"
  },
  {
   "entry": "seleucus-returns-to-babylon",
@@ -2734,6 +2706,14 @@
  {
   "entry": "seleucus-returns-to-babylon",
   "block": "evshape-moment"
+ },
+ {
+  "entry": "seleucus-returns-to-babylon",
+  "block": "evaim-restoration"
+ },
+ {
+  "entry": "seleucus-returns-to-babylon",
+  "block": "evrresult-succeeded"
  },
  {
   "entry": "seleucus-returns-to-babylon",
@@ -2837,7 +2817,7 @@
  },
  {
   "entry": "demetrius-frees-athens",
-  "block": "evkind-politics"
+  "block": "evkind-revolution"
  },
  {
   "entry": "demetrius-frees-athens",
@@ -2846,6 +2826,14 @@
  {
   "entry": "demetrius-frees-athens",
   "block": "evshape-moment"
+ },
+ {
+  "entry": "demetrius-frees-athens",
+  "block": "evaim-restoration"
+ },
+ {
+  "entry": "demetrius-frees-athens",
+  "block": "evrresult-succeeded"
  },
  {
   "entry": "battle-of-salamis-306",
@@ -3181,10 +3169,6 @@
  },
  {
   "entry": "battle-of-the-crimisus",
-  "block": "evtheatre-open-field"
- },
- {
-  "entry": "battle-of-the-crimisus",
   "block": "evforces-army"
  },
  {
@@ -3233,7 +3217,7 @@
  },
  {
   "entry": "conflict-of-the-orders",
-  "block": "evsub-movement"
+  "block": "evsub-revolution"
  },
  {
   "entry": "conflict-of-the-orders",
@@ -3645,7 +3629,7 @@
  },
  {
   "entry": "partition-of-jin",
-  "block": "evkind-politics"
+  "block": "evkind-revolution"
  },
  {
   "entry": "partition-of-jin",
@@ -3657,11 +3641,15 @@
  },
  {
   "entry": "partition-of-jin",
-  "block": "evimpact-borders"
+  "block": "evaim-independence"
  },
  {
   "entry": "partition-of-jin",
-  "block": "evlegit-lawful"
+  "block": "evrresult-succeeded"
+ },
+ {
+  "entry": "partition-of-jin",
+  "block": "evimpact-borders"
  },
  {
   "entry": "tian-usurpation-of-qi",
@@ -3696,16 +3684,12 @@
   "block": "evshape-span"
  },
  {
-  "entry": "wu-qi-reforms-in-chu",
-  "block": "evaim-reform"
+  "entry": "death-of-wu-qi",
+  "block": "evkind-life"
  },
  {
   "entry": "death-of-wu-qi",
-  "block": "evkind-politics"
- },
- {
-  "entry": "death-of-wu-qi",
-  "block": "evsub-assassination"
+  "block": "evsub-death"
  },
  {
   "entry": "death-of-wu-qi",
@@ -3713,7 +3697,7 @@
  },
  {
   "entry": "death-of-wu-qi",
-  "block": "evtone-tragedy"
+  "block": "evdeath-assassination"
  },
  {
   "entry": "shang-yang-reforms",
@@ -3726,10 +3710,6 @@
  {
   "entry": "shang-yang-reforms",
   "block": "evshape-span"
- },
- {
-  "entry": "shang-yang-reforms",
-  "block": "evaim-reform"
  },
  {
   "entry": "shang-yang-reforms",
@@ -3834,10 +3814,6 @@
  {
   "entry": "battle-of-maling",
   "block": "evshape-moment"
- },
- {
-  "entry": "battle-of-maling",
-  "block": "evtheatre-open-field"
  },
  {
   "entry": "battle-of-maling",

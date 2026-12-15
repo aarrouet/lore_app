@@ -1578,5 +1578,777 @@
   "kind": "created",
   "from": "shang-yang",
   "to": "shang-yang-measure"
+ },
+ {
+  "kind": "parent_of",
+  "from": "darius-ii",
+  "to": "artaxerxes-ii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "darius-ii",
+  "to": "cyrus-the-younger"
+ },
+ {
+  "kind": "parent_of",
+  "from": "parysatis",
+  "to": "artaxerxes-ii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "parysatis",
+  "to": "cyrus-the-younger"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "darius-ii",
+  "to": "parysatis"
+ },
+ {
+  "kind": "parent_of",
+  "from": "artaxerxes-ii",
+  "to": "artaxerxes-iii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "artaxerxes-iii",
+  "to": "arses"
+ },
+ {
+  "kind": "parent_of",
+  "from": "sisygambis",
+  "to": "darius-iii"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "darius-iii",
+  "to": "stateira-ii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "archelaus-i",
+  "to": "orestes-of-macedon"
+ },
+ {
+  "kind": "parent_of",
+  "from": "aeropus-ii",
+  "to": "pausanias-of-macedon"
+ },
+ {
+  "kind": "parent_of",
+  "from": "amyntas-iii",
+  "to": "alexander-ii-of-macedon"
+ },
+ {
+  "kind": "parent_of",
+  "from": "amyntas-iii",
+  "to": "perdiccas-iii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "amyntas-iii",
+  "to": "philip-ii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "eurydice-i",
+  "to": "alexander-ii-of-macedon"
+ },
+ {
+  "kind": "parent_of",
+  "from": "eurydice-i",
+  "to": "perdiccas-iii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "eurydice-i",
+  "to": "philip-ii"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "amyntas-iii",
+  "to": "eurydice-i"
+ },
+ {
+  "kind": "parent_of",
+  "from": "philip-ii",
+  "to": "alexander-the-great"
+ },
+ {
+  "kind": "parent_of",
+  "from": "philip-ii",
+  "to": "philip-iii-arrhidaeus"
+ },
+ {
+  "kind": "parent_of",
+  "from": "philip-ii",
+  "to": "cleopatra-of-macedon"
+ },
+ {
+  "kind": "parent_of",
+  "from": "philip-ii",
+  "to": "thessalonike"
+ },
+ {
+  "kind": "parent_of",
+  "from": "olympias",
+  "to": "alexander-the-great"
+ },
+ {
+  "kind": "parent_of",
+  "from": "olympias",
+  "to": "cleopatra-of-macedon"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "philip-ii",
+  "to": "olympias",
+  "time": "-356..-335"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "philip-ii",
+  "to": "cleopatra-eurydice",
+  "time": "-336..-335"
+ },
+ {
+  "kind": "parent_of",
+  "from": "alexander-the-great",
+  "to": "alexander-iv"
+ },
+ {
+  "kind": "parent_of",
+  "from": "roxana",
+  "to": "alexander-iv"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "alexander-the-great",
+  "to": "roxana",
+  "time": "-326..-322-06-06"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "cassander",
+  "to": "thessalonike",
+  "time": "-315..-296"
+ },
+ {
+  "kind": "parent_of",
+  "from": "antipater",
+  "to": "cassander"
+ },
+ {
+  "kind": "parent_of",
+  "from": "antigonus-i",
+  "to": "demetrius-i"
+ },
+ {
+  "kind": "parent_of",
+  "from": "parmenion",
+  "to": "philotas"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "mausolus",
+  "to": "artemisia-ii"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "mausolus",
+  "to": "artemisia-ii"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "mausolus",
+  "to": "ada-of-caria"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "artaxerxes-ii",
+  "to": "cyrus-the-younger"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "alexander-the-great",
+  "to": "cleopatra-of-macedon"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "alexander-ii-of-macedon",
+  "to": "philip-ii"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "perdiccas-iii",
+  "to": "philip-ii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "dionysius-i",
+  "to": "dionysius-ii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "agesilaus-ii",
+  "to": "archidamus-iii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "archidamus-iii",
+  "to": "agis-iii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "archidamus-iii",
+  "to": "eudamidas-i"
+ },
+ {
+  "kind": "parent_of",
+  "from": "eudamidas-i",
+  "to": "archidamus-iv"
+ },
+ {
+  "kind": "parent_of",
+  "from": "pausanias-king-of-sparta",
+  "to": "agesipolis-i"
+ },
+ {
+  "kind": "parent_of",
+  "from": "pausanias-king-of-sparta",
+  "to": "cleombrotus-i"
+ },
+ {
+  "kind": "parent_of",
+  "from": "cleombrotus-i",
+  "to": "agesipolis-ii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "cleombrotus-i",
+  "to": "cleomenes-ii"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "agis-ii",
+  "to": "agesilaus-ii",
+  "note": "Half-brothers, sons of Archidamus II"
+ },
+ {
+  "kind": "parent_of",
+  "from": "hakor",
+  "to": "nepherites-ii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "shishunaga",
+  "to": "kalashoka"
+ },
+ {
+  "kind": "parent_of",
+  "from": "mahapadma-nanda",
+  "to": "dhana-nanda"
+ },
+ {
+  "kind": "parent_of",
+  "from": "chandragupta-maurya",
+  "to": "bindusara"
+ },
+ {
+  "kind": "parent_of",
+  "from": "duke-xian-of-qin",
+  "to": "duke-xiao-of-qin"
+ },
+ {
+  "kind": "parent_of",
+  "from": "duke-xiao-of-qin",
+  "to": "king-huiwen-of-qin"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-huiwen-of-qin",
+  "to": "king-wu-of-qin"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-huiwen-of-qin",
+  "to": "king-zhaoxiang-of-qin"
+ },
+ {
+  "kind": "parent_of",
+  "from": "tian-he",
+  "to": "tian-yan"
+ },
+ {
+  "kind": "parent_of",
+  "from": "tian-he",
+  "to": "duke-huan-of-tian-qi"
+ },
+ {
+  "kind": "parent_of",
+  "from": "duke-huan-of-tian-qi",
+  "to": "king-wei-of-qi"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-wei-of-qi",
+  "to": "king-xuan-of-qi"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-xuan-of-qi",
+  "to": "king-min-of-qi"
+ },
+ {
+  "kind": "parent_of",
+  "from": "marquess-wen-of-wei",
+  "to": "marquess-wu-of-wei"
+ },
+ {
+  "kind": "parent_of",
+  "from": "marquess-wu-of-wei",
+  "to": "king-hui-of-wei"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-hui-of-wei",
+  "to": "king-xiang-of-wei"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-weilie-of-zhou",
+  "to": "king-an-of-zhou"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-an-of-zhou",
+  "to": "king-lie-of-zhou"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-an-of-zhou",
+  "to": "king-xian-of-zhou"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-xian-of-zhou",
+  "to": "king-shenjing-of-zhou"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-shenjing-of-zhou",
+  "to": "king-nan-of-zhou"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-dao-of-chu",
+  "to": "king-su-of-chu"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-dao-of-chu",
+  "to": "king-xuan-of-chu"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-xuan-of-chu",
+  "to": "king-wei-of-chu"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-wei-of-chu",
+  "to": "king-huai-of-chu"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-huai-of-chu",
+  "to": "king-qingxiang-of-chu"
+ },
+ {
+  "kind": "parent_of",
+  "from": "marquess-su-of-zhao",
+  "to": "king-wuling-of-zhao"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-wuling-of-zhao",
+  "to": "king-huiwen-of-zhao"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-xuanhui-of-han",
+  "to": "king-xiang-of-han"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-yi-of-yan",
+  "to": "king-kuai-of-yan"
+ },
+ {
+  "kind": "parent_of",
+  "from": "king-kuai-of-yan",
+  "to": "king-zhao-of-yan"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "demosthenes",
+  "to": "philip-ii",
+  "time": "-350..-335"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "alexander-the-great",
+  "to": "darius-iii",
+  "time": "-333..-329"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "antigonus-i",
+  "to": "eumenes",
+  "time": "-319..-315"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "cassander",
+  "to": "olympias",
+  "time": "-318..-315"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "artaxerxes-ii",
+  "to": "cyrus-the-younger",
+  "time": "-403..-400"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "epaminondas",
+  "to": "agesilaus-ii",
+  "time": "-370..-361"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "dion",
+  "to": "dionysius-ii",
+  "time": "-365..-353"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "agathocles",
+  "to": "hamilcar-son-of-gisco",
+  "time": "-310..-308"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "timoleon",
+  "to": "dionysius-ii",
+  "time": "-343..-342"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "ptolemy-i",
+  "to": "perdiccas-regent",
+  "time": "-320..-319"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "chanakya",
+  "to": "dhana-nanda",
+  "time": "c.-324..c.-321"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "camillus",
+  "to": "brennus",
+  "time": "c.-389..c.-389"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "seleucus-i",
+  "to": "antigonus-i",
+  "time": "-314..-300"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "alexander-the-great",
+  "to": "porus",
+  "time": "-325..-325"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "bessus",
+  "to": "alexander-the-great",
+  "time": "-329..-328"
+ },
+ {
+  "kind": "rival_of",
+  "from": "ptolemy-i",
+  "to": "seleucus-i",
+  "time": "-300.."
+ },
+ {
+  "kind": "rival_of",
+  "from": "antigonus-i",
+  "to": "ptolemy-i",
+  "time": "-314..-300"
+ },
+ {
+  "kind": "rival_of",
+  "from": "isocrates",
+  "to": "plato",
+  "time": "c.-389..-347"
+ },
+ {
+  "kind": "rival_of",
+  "from": "aeschines",
+  "to": "demosthenes",
+  "time": "-345..-329"
+ },
+ {
+  "kind": "rival_of",
+  "from": "cassander",
+  "to": "polyperchon",
+  "time": "-318..-308"
+ },
+ {
+  "kind": "rival_of",
+  "from": "lysimachus",
+  "to": "seleucus-i",
+  "time": "-300.."
+ },
+ {
+  "kind": "rival_of",
+  "from": "demetrius-i",
+  "to": "cassander",
+  "time": "-306..-296"
+ },
+ {
+  "kind": "rival_of",
+  "from": "pelopidas",
+  "to": "agesilaus-ii",
+  "time": "-378..-363"
+ },
+ {
+  "kind": "serves",
+  "from": "hephaestion",
+  "to": "alexander-the-great",
+  "time": "-335..-323",
+  "role": "Bodyguard and closest friend"
+ },
+ {
+  "kind": "serves",
+  "from": "parmenion",
+  "to": "philip-ii",
+  "time": "c.-355..-335",
+  "role": "General"
+ },
+ {
+  "kind": "serves",
+  "from": "parmenion",
+  "to": "alexander-the-great",
+  "time": "-335..-329",
+  "role": "Second in command"
+ },
+ {
+  "kind": "serves",
+  "from": "antipater",
+  "to": "philip-ii",
+  "time": "c.-358..-335",
+  "role": "Minister and general"
+ },
+ {
+  "kind": "serves",
+  "from": "antipater",
+  "to": "alexander-the-great",
+  "time": "-335..-322",
+  "role": "Regent of Macedon"
+ },
+ {
+  "kind": "serves",
+  "from": "eumenes",
+  "to": "philip-ii",
+  "time": "c.-341..-335",
+  "role": "Royal secretary"
+ },
+ {
+  "kind": "serves",
+  "from": "eumenes",
+  "to": "alexander-the-great",
+  "time": "-335..-322",
+  "role": "Royal secretary"
+ },
+ {
+  "kind": "serves",
+  "from": "nearchus",
+  "to": "alexander-the-great",
+  "time": "-335..-322",
+  "role": "Admiral"
+ },
+ {
+  "kind": "serves",
+  "from": "ptolemy-i",
+  "to": "alexander-the-great",
+  "time": "-335..-322",
+  "role": "Bodyguard"
+ },
+ {
+  "kind": "serves",
+  "from": "seleucus-i",
+  "to": "alexander-the-great",
+  "time": "-333..-322",
+  "role": "Commander of the royal shield-bearers"
+ },
+ {
+  "kind": "serves",
+  "from": "lysimachus",
+  "to": "alexander-the-great",
+  "time": "-333..-322",
+  "role": "Bodyguard"
+ },
+ {
+  "kind": "serves",
+  "from": "perdiccas-regent",
+  "to": "alexander-the-great",
+  "time": "-335..-322",
+  "role": "Bodyguard and cavalry commander"
+ },
+ {
+  "kind": "serves",
+  "from": "craterus",
+  "to": "alexander-the-great",
+  "time": "-333..-322",
+  "role": "Infantry commander"
+ },
+ {
+  "kind": "serves",
+  "from": "callisthenes",
+  "to": "alexander-the-great",
+  "time": "-333..-326",
+  "role": "Court historian"
+ },
+ {
+  "kind": "serves",
+  "from": "cleitus-the-black",
+  "to": "alexander-the-great",
+  "time": "-335..-327",
+  "role": "Commander of the Royal Squadron"
+ },
+ {
+  "kind": "serves",
+  "from": "philotas",
+  "to": "alexander-the-great",
+  "time": "-335..-329",
+  "role": "Cavalry commander"
+ },
+ {
+  "kind": "serves",
+  "from": "mazaeus",
+  "to": "alexander-the-great",
+  "time": "-330..-327",
+  "role": "Satrap of Babylon"
+ },
+ {
+  "kind": "serves",
+  "from": "bagoas",
+  "to": "artaxerxes-iii",
+  "time": "c.-342..-337",
+  "role": "Chiliarch"
+ },
+ {
+  "kind": "serves",
+  "from": "memnon-of-rhodes",
+  "to": "darius-iii",
+  "time": "-335..-332",
+  "role": "Commander in the Aegean"
+ },
+ {
+  "kind": "serves",
+  "from": "philistus",
+  "to": "dionysius-i",
+  "time": "c.-404..-385",
+  "role": "Counsellor"
+ },
+ {
+  "kind": "serves",
+  "from": "chanakya",
+  "to": "chandragupta-maurya",
+  "time": "c.-324..c.-296",
+  "role": "Chief minister"
+ },
+ {
+  "kind": "serves",
+  "from": "shang-yang",
+  "to": "duke-xiao-of-qin",
+  "time": "-358..-337",
+  "role": "Chancellor"
+ },
+ {
+  "kind": "serves",
+  "from": "sun-bin",
+  "to": "king-wei-of-qi",
+  "time": "c.-353..-340",
+  "role": "Military adviser"
+ },
+ {
+  "kind": "serves",
+  "from": "pang-juan",
+  "to": "king-hui-of-wei",
+  "time": "c.-353..-341",
+  "role": "General"
+ },
+ {
+  "kind": "serves",
+  "from": "zhang-yi",
+  "to": "king-huiwen-of-qin",
+  "time": "-327..-310",
+  "role": "Chancellor"
+ },
+ {
+  "kind": "serves",
+  "from": "demetrius-of-phalerum",
+  "to": "cassander",
+  "time": "-316..-306",
+  "role": "Governor of Athens"
+ },
+ {
+  "kind": "serves",
+  "from": "xenophon",
+  "to": "agesilaus-ii",
+  "time": "-395..-393",
+  "role": "Officer"
+ },
+ {
+  "kind": "serves",
+  "from": "tissaphernes",
+  "to": "artaxerxes-ii",
+  "time": "-403..-394",
+  "role": "Satrap"
+ },
+ {
+  "kind": "serves",
+  "from": "pharnabazus",
+  "to": "artaxerxes-ii",
+  "time": "-403..c.-372",
+  "role": "Satrap"
+ },
+ {
+  "kind": "serves",
+  "from": "conon",
+  "to": "artaxerxes-ii",
+  "time": "c.-396..-391",
+  "role": "Admiral"
+ },
+ {
+  "kind": "serves",
+  "from": "iphicrates",
+  "to": "cotys-i",
+  "time": "c.-385..c.-364",
+  "role": "Mercenary commander and son-in-law"
+ },
+ {
+  "kind": "serves",
+  "from": "megasthenes",
+  "to": "seleucus-i",
+  "time": "c.-301..c.-294",
+  "role": "Ambassador"
  }
 ]

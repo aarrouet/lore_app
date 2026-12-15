@@ -1381,14 +1381,14 @@
   "place": "gandhara",
   "holder": "taxila-kingdom",
   "strength": "direct",
-  "time": "..c.-315"
+  "time": "..c.-316"
  },
  {
   "layer": "control",
   "place": "gandhara",
   "holder": "alexander-empire",
   "strength": "through a subject",
-  "time": "-325-03..c.-315"
+  "time": "-325-03..c.-316"
  },
  {
   "layer": "control",
@@ -1517,7 +1517,15 @@
   "place": "phoenicia",
   "holder": "antigonid-realm",
   "strength": "direct",
-  "time": "-314..-300"
+  "time": "-314..-301"
+ },
+ {
+  "layer": "control",
+  "place": "phoenicia",
+  "holder": "antigonid-realm",
+  "strength": "contested",
+  "time": "-300",
+  "event": "battle-of-ipsus"
  },
  {
   "layer": "control",
@@ -1538,7 +1546,15 @@
   "place": "syria",
   "holder": "antigonid-realm",
   "strength": "direct",
-  "time": "-314..-300"
+  "time": "-314..-301"
+ },
+ {
+  "layer": "control",
+  "place": "syria",
+  "holder": "antigonid-realm",
+  "strength": "contested",
+  "time": "-300",
+  "event": "battle-of-ipsus"
  },
  {
   "layer": "control",
@@ -1559,7 +1575,15 @@
   "place": "judea",
   "holder": "antigonid-realm",
   "strength": "direct",
-  "time": "-314..-300"
+  "time": "-314..-301"
+ },
+ {
+  "layer": "control",
+  "place": "judea",
+  "holder": "antigonid-realm",
+  "strength": "contested",
+  "time": "-300",
+  "event": "battle-of-ipsus"
  },
  {
   "layer": "control",
@@ -2342,8 +2366,9 @@
   "place": "rome",
   "holder": "senones",
   "strength": "occupied",
-  "time": "-386-07..-386",
+  "time": "-389-07..-389",
   "event": "gallic-sack-of-rome",
+  "note": "Varronian date; Polybius dates the sack to 387/386 BC",
   "zone": "City below the Capitol"
  },
  {
@@ -2660,5 +2685,103 @@
   "place": "macedonia",
   "holder": "macedonian-timber",
   "strength": "rich"
+ },
+ {
+  "layer": "control",
+  "place": "illyria",
+  "holder": "kingdom-of-bardylis",
+  "strength": "direct",
+  "time": "c.-392..c.-334",
+  "zone": "Dardania and Upper Illyria"
+ },
+ {
+  "layer": "control",
+  "place": "salamis-cyprus",
+  "holder": "salamis-kingdom",
+  "strength": "direct",
+  "time": "c.-1099.."
+ },
+ {
+  "layer": "culture",
+  "place": "nile",
+  "holder": "egyptians",
+  "strength": "dominant"
+ },
+ {
+  "layer": "culture",
+  "place": "euphrates",
+  "holder": "babylonians",
+  "strength": "dominant"
+ },
+ {
+  "layer": "culture",
+  "place": "tigris",
+  "holder": "babylonians",
+  "strength": "major"
+ },
+ {
+  "layer": "culture",
+  "place": "hindu-kush",
+  "holder": "east-iranians",
+  "strength": "dominant"
+ },
+ {
+  "layer": "culture",
+  "place": "adriatic-sea",
+  "holder": "illyrians",
+  "strength": "major",
+  "note": "Illyrian pirates and coastal tribes"
+ },
+ {
+  "layer": "culture",
+  "place": "pindus",
+  "holder": "illyrians",
+  "strength": "trace",
+  "note": "Northern hill tribes"
+ },
+ {
+  "layer": "culture",
+  "place": "tyrrhenian-sea",
+  "holder": "etruscans",
+  "strength": "major",
+  "time": "-799..",
+  "note": "The Etruscan sea, named after them"
+ },
+ {
+  "layer": "culture",
+  "place": "epirus",
+  "holder": "hellenes",
+  "strength": "dominant",
+  "note": "Epirotes spoke a north-western Greek dialect"
+ },
+ {
+  "layer": "culture",
+  "place": "thrace",
+  "holder": "macedonians",
+  "strength": "trace",
+  "time": "-322-06-07..",
+  "note": "Macedonian garrisons and settlers under Lysimachus"
+ },
+ {
+  "layer": "culture",
+  "place": "phrygia",
+  "holder": "macedonians",
+  "strength": "trace",
+  "time": "-332..",
+  "note": "Macedonian garrisons and colonists"
+ },
+ {
+  "layer": "culture",
+  "place": "syria",
+  "holder": "macedonians",
+  "strength": "trace",
+  "time": "-331..",
+  "note": "Macedonian garrisons and colonists"
+ },
+ {
+  "layer": "religion",
+  "place": "epirus",
+  "holder": "olympian-civic-cult",
+  "strength": "dominant"
  }
 ]

@@ -871,8 +871,8 @@
   "key": "wei-state",
   "type": "state",
   "title": "Wei",
-  "time": "-402..",
-  "summary": "One of the three successor states of Jin, the leading power of the early fourth century.",
+  "time": "-452..",
+  "summary": "One of the three successor states of Jin (independent in practice from 453 BC, recognised by Zhou in 403 BC), the leading power of the early fourth century.",
   "importance": 8,
   "aliases": [
    {
@@ -906,8 +906,8 @@
   "key": "zhao",
   "type": "state",
   "title": "Zhao",
-  "time": "-402..",
-  "summary": "Northern successor state of Jin, which adopted nomad cavalry under King Wuling.",
+  "time": "-452..",
+  "summary": "Northern successor state of Jin (independent in practice from 453 BC, recognised in 403 BC), which adopted nomad cavalry under King Wuling.",
   "importance": 7,
   "fields": {
    "capital": [
@@ -936,8 +936,8 @@
   "key": "han-state",
   "type": "state",
   "title": "Han",
-  "time": "-402..",
-  "summary": "The smallest successor state of Jin, squeezed between Qin, Wei and Chu.",
+  "time": "-452..",
+  "summary": "The smallest successor state of Jin (independent in practice from 453 BC, recognised in 403 BC), squeezed between Qin, Wei and Chu.",
   "importance": 6,
   "fields": {
    "capital": [
@@ -982,6 +982,39 @@
    },
    "religion": {
     "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-bardylis",
+  "type": "tribe",
+  "title": "Dardanian kingdom of Bardylis",
+  "time": "c.-392..c.-334",
+  "summary": "The Illyrian kingdom built by Bardylis, which dominated Macedon until Philip II broke it in 358 BC.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "salamis-kingdom",
+  "type": "city-state",
+  "title": "Kingdom of Salamis",
+  "time": "c.-1099..",
+  "summary": "Greek city-kingdom of Cyprus, under Evagoras I the strongest power on the island.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "salamis-cyprus"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
    }
   }
  }

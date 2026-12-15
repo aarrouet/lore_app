@@ -1,0 +1,137 @@
+[
+ {
+  "kind": "absorption",
+  "date": "-342",
+  "before": [
+   "egypt-late"
+  ],
+  "after": [
+   "achaemenid-empire"
+  ],
+  "event": "persian-reconquest-of-egypt",
+  "note": "Nectanebo II fled to Upper Egypt and Nubia"
+ },
+ {
+  "kind": "absorption",
+  "date": "-329-07",
+  "before": [
+   "achaemenid-empire"
+  ],
+  "after": [
+   "alexander-empire"
+  ],
+  "event": "death-of-darius-iii",
+  "note": "Alexander posed as Darius' avenger and heir"
+ },
+ {
+  "kind": "succession",
+  "date": "c.-344",
+  "before": [
+   "magadha-kingdom"
+  ],
+  "after": [
+   "nanda-empire"
+  ],
+  "event": "rise-of-the-nandas"
+ },
+ {
+  "kind": "succession",
+  "date": "c.-321",
+  "before": [
+   "nanda-empire"
+  ],
+  "after": [
+   "maurya-empire"
+  ],
+  "event": "maurya-conquest-of-magadha"
+ },
+ {
+  "kind": "partition",
+  "date": "c.-309",
+  "before": [
+   "alexander-empire"
+  ],
+  "after": [
+   "macedon",
+   "ptolemaic-kingdom",
+   "seleucid-empire",
+   "antigonid-realm",
+   "kingdom-of-lysimachus"
+  ],
+  "event": "murder-of-alexander-iv",
+  "note": "With the last Argead dead, the satrapies became kingdoms in their own right"
+ },
+ {
+  "kind": "partition",
+  "date": "-300",
+  "before": [
+   "antigonid-realm"
+  ],
+  "after": [
+   "kingdom-of-lysimachus",
+   "seleucid-empire",
+   "ptolemaic-kingdom"
+  ],
+  "event": "battle-of-ipsus",
+  "note": "Lysimachus took Anatolia, Seleucus Syria; Demetrius kept the fleet and some cities"
+ },
+ {
+  "kind": "absorption",
+  "date": "-337",
+  "before": [
+   "latin-league"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "settlement-of-338"
+ },
+ {
+  "kind": "absorption",
+  "date": "-316",
+  "before": [
+   "paurava-kingdom"
+  ],
+  "after": [
+   "maurya-empire"
+  ],
+  "note": "Porus was murdered by the Macedonian Eudemus about 317 BC; his kingdom passed to Chandragupta"
+ },
+ {
+  "kind": "absorption",
+  "date": "c.-315",
+  "before": [
+   "taxila-kingdom"
+  ],
+  "after": [
+   "maurya-empire"
+  ]
+ },
+ {
+  "kind": "dissolution",
+  "date": "c.-364",
+  "before": [
+   "peloponnesian-league"
+  ],
+  "after": [],
+  "note": "The league fell apart after Leuctra and the freeing of Messenia"
+ },
+ {
+  "kind": "dissolution",
+  "date": "-337",
+  "before": [
+   "second-athenian-league"
+  ],
+  "after": [],
+  "event": "battle-of-chaeronea"
+ },
+ {
+  "kind": "dissolution",
+  "date": "-321",
+  "before": [
+   "league-of-corinth"
+  ],
+  "after": [],
+  "event": "lamian-war"
+ }
+]
