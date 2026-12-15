@@ -86,7 +86,7 @@ Traditions, tenets, doctrines, laws, personality traits and government options a
 A person's **Profile** works like a Crusader Kings character sheet, built on blocks:
 
 - **Nature**, exactly one at a time: Mortal (the default), Ageless, Divine, Spirit, Undead, Created, Collective or Legendary. It is dated, so a mortal turned in 1640 is "Mortal until 1640, then Undead" on one page.
-- **Callings**, any number, each dated: Ruler, Noble or courtier, Clergy, Practitioner of magic, Warrior or commander, Scholar or artisan, Merchant, Agent or outlaw, Explorer, Worker and Game role. The header reads "Character · Undead · Clergy, Ruler".
+- **Callings**, any number, each dated: Ruler, Noble or courtier, Clergy, Practitioner of magic, Warrior or commander, Scholar or artisan, Merchant, Agent or outlaw, Explorer, Worker and Game role. The header reads "Person · Undead · Clergy, Ruler".
 - About **fifty banks in seven families**: Standing (notability, estate, legal status, wealth, upbringing, origin, life archetype), Mind (personality, core values, moral code, devotion, political leaning, vices, fears, mental state), Body (inborn traits, build, height, eyes, hair, skin, voice, marks, health, cause of death), Skill (education, skills, fighting style, fields of study, trades, lifestyle), Supernatural (magic aptitude, source of power, blessings and curses, afflictions, vulnerabilities), Renown (epithet, reputation, honours, secrets, ambitions) and Calling banks (noble rank, court offices, clergy rank, vows, power tier, disciplines, military rank, trade goods, guild grade, crimes, role in play).
 - **Banks open with their nature or calling**: divine domains only for the Divine, clergy ranks and vows only for Clergy. Empty banks fold into an "Add:" row so a farmer's page stays short. Natures and callings also open their own facts in the edit form (Turned by for the Undead, Faith served for Clergy, Employer for Workers).
 - **Levels** on a pick: a skill's tier (novice to legendary), education 1 to 4, a trade's grade, core values ranked first to third, an ambition's status (pursuing, achieved, failed, abandoned).
@@ -98,6 +98,10 @@ A person's **Profile** works like a Crusader Kings character sheet, built on blo
 
 Older worlds get the banks when they open: the old traits move into their families, gods become Divine, and the old "Cause of death" field becomes a pick.
 
+## Natures and forms replace the old subtypes
+
+Person and Place have no subtypes any more: a Deity is a Person of the Divine nature, a City a Place of the Settlement form. Worlds that still have the old types (Character, Deity, World, Continent, Region, Island, Sea, River, Mountains, Forest, Desert, City, Village, District, Street, Building, Floor, Room, Landmark, Ruin) are converted when they open: each entry becomes a Person or Place with the matching picks (an Island gets a coast, Mountains the mountain terrain, a Ruin the ruined condition), and fields and types made under the old types move up. The old ids still work as shorthands, in `?type=city` lists, filters, fixtures and the API. The sidebar lists people by nature and places by form under Person and Place.
+
 ## Place banks: form, functions and features
 
 Places get the same kind of **Profile** as people:
@@ -105,7 +109,7 @@ Places get the same kind of **Profile** as people:
 - **Form**, one at a time and dated: Landform (the default), Waterbody, Underground, Settlement, District, Structure, Room, Route, Mobile or Otherworldly. A ruin is not a form but a **Condition**, so a ruined castle stays a Structure with its history.
 - **Functions**, any number, each dated: Seat of power, Holy site, Fortification, Market and trade, Port, Production, Dwelling, Learning and culture, Magic site, Justice and confinement, Burial and memory, Hospitality and leisure, Lair or hideout and Game role. A cathedral that became a fortress, then a museum, is one Structure with three dated functions.
 - About **65 banks in 9 families**: Standing, Land and nature, Built form, Life, Supernatural, Renown, Function banks (kind of seat, holy site rank, port class, goods traded, which share the merchants' trade goods...) and **Map presence** (map tier, marker icon, label priority, shape).
-- Each place type **proposes** its form, map tier and shape when the place is created (a City is a Settlement at settlement tier drawn as a point; a Ruin a ruined Structure); change any of them on the page.
+- A new place **picks its form** in the new-entry form, and the form brings its map tier and shape (a Settlement is drawn as a point at settlement tier); change any of them on the page. "Make it a place" on a part of a map asks for a form too.
 - Climate, terrain, seasons, hazards, fertility, order, local laws and magic intensity **flow down the tree**: a village shows its valley's climate, dashed, until it picks its own. Condition and the rest do not.
 - Forms and functions open their banks (Water type for Waterbodies, Port class for Ports) and their facts (Founded by, Built by, Position for Mobile places, Holy to for Holy sites).
 - Warnings, never refusals: a place inside the wrong kind of parent (a Room directly in a region), a Port with no sea, lake, river or coast around it, a sealed or abandoned place with a Dwelling, Cliff-carved without mountains or hills.

@@ -36,19 +36,23 @@ describe("time cursor", () => {
 });
 
 describe("types", () => {
-  it("knows a city is a place and builds a tree", () => {
-    expect(isA(DEFAULT_TYPES, "city", "place")).toBe(true);
-    expect(isA(DEFAULT_TYPES, "city", "person")).toBe(false);
+  it("knows a state is a polity and builds a tree", () => {
+    expect(isA(DEFAULT_TYPES, "state", "polity")).toBe(true);
+    expect(isA(DEFAULT_TYPES, "state", "place")).toBe(false);
     const tree = typeTree(DEFAULT_TYPES);
     expect(tree).toHaveLength(DEFAULT_TYPES.length);
-    const place = tree.findIndex((n) => n.type.id === "place");
-    const city = tree.findIndex((n) => n.type.id === "city");
-    expect(city).toBeGreaterThan(place);
-    expect(tree[place]!.depth).toBe(0);
+    const polity = tree.findIndex((n) => n.type.id === "polity");
+    const state = tree.findIndex((n) => n.type.id === "state");
+    expect(state).toBeGreaterThan(polity);
+    expect(tree[polity]!.depth).toBe(0);
+  });
+
+  it("has no old place or person subtypes: natures and forms replaced them", () => {
+    expect(DEFAULT_TYPES.some((t) => ["city", "region", "character", "deity"].includes(t.id))).toBe(false);
   });
 
   it("counts sub-types with their parent", () => {
-    expect(countWithChildren(DEFAULT_TYPES, { city: 3, region: 2, character: 4 }, "place")).toBe(5);
+    expect(countWithChildren(DEFAULT_TYPES, { state: 3, tribe: 2, place: 4 }, "polity")).toBe(5);
   });
 });
 

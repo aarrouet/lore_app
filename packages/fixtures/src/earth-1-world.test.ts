@@ -29,7 +29,7 @@ describe("loading", () => {
     expect(count("place")).toBeGreaterThanOrEqual(55);
     expect(count("polity")).toBeGreaterThanOrEqual(30);
     expect(earth.data.territory.coverages.length).toBeGreaterThanOrEqual(45);
-    expect(count("character")).toBeGreaterThanOrEqual(30);
+    expect(count("person")).toBeGreaterThanOrEqual(30);
     expect(count("event")).toBeGreaterThanOrEqual(50);
     expect(count("era")).toBe(4);
     expect(count("group")).toBeGreaterThanOrEqual(10);
@@ -170,8 +170,8 @@ describe("filters", () => {
 
   it("includes sub-types when filtering on a parent type", () => {
     const places = world.filter({ type: ["place"] }, 0);
-    expect(places.some((e) => e.type === "city")).toBe(true);
-    expect(places.some((e) => e.type === "region")).toBe(true);
+    expect(places.some((e) => e.id === "paris")).toBe(true);
+    expect(places.some((e) => e.type !== "place")).toBe(false);
     expect(places.some((e) => e.type === "state")).toBe(false);
     expect(run({ type: ["polity"] }, 0)).toContain("kingdom-of-france");
     expect(run({ type: ["battle"] }, 0)).toContain("battle-of-waterloo");

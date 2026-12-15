@@ -77,3 +77,36 @@ test("place banks: a city is a Settlement, a port opens its banks, and climate f
     "Mediterranean",
   );
 });
+
+test("new entries: a person picks a nature and a place a form, and the sidebar lists them", async ({
+  page,
+}) => {
+  await openEarth(page, "Earth natures and forms");
+  const sidebar = page.getByRole("navigation", { name: "Entry types" });
+  // The old subtypes are gone: Person and Place stand alone, with natures and forms under them.
+  await expect(sidebar.getByRole("link", { name: /^Character/ })).toHaveCount(0);
+  await expect(sidebar.getByRole("link", { name: /^City/ })).toHaveCount(0);
+  await expect(sidebar.getByRole("link", { name: /^Settlement/ })).toBeVisible();
+
+  await page.getByRole("link", { name: "New entry", exact: true }).click();
+  const type = page.getByRole("combobox", { name: "Type", exact: true });
+  await expect(type.locator("option", { hasText: "Character" })).toHaveCount(0);
+  await expect(type.locator("option", { hasText: "Deity" })).toHaveCount(0);
+  await type.selectOption("person");
+  await page.getByRole("combobox", { name: "Nature", exact: true }).selectOption({ label: "Divine" });
+  await page.getByLabel("Title").fill("The Hearth Mother");
+  await page.getByLabel("Since the beginning").check();
+  await page.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "The Hearth Mother" })).toBeVisible();
+  await expect(page.getByRole("region", { name: "Profile" })).toContainText("Divine");
+  await expect(sidebar.getByRole("link", { name: /^Divine/ })).toBeVisible();
+
+  await page.getByRole("link", { name: "New entry", exact: true }).click();
+  await type.selectOption("place");
+  await page.getByRole("combobox", { name: "Form", exact: true }).selectOption({ label: "Settlement" });
+  await page.getByLabel("Title").fill("Brindle");
+  await page.getByLabel("Start").fill("900");
+  await page.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Brindle" })).toBeVisible();
+  await expect(page.getByRole("region", { name: "Profile" })).toContainText("Settlement");
+});

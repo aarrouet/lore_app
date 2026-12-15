@@ -172,7 +172,7 @@ test("a dated relation added on a page only shows in its years", async ({ page }
 test("lists, counts and search follow the date; All dates shows everything", async ({ page }) => {
   await openEarth(page, "Earth lists");
   await setDate(page, "1600");
-  await page.getByRole("link", { name: /^Character/ }).click();
+  await page.getByRole("link", { name: /^Person/ }).click();
   const list = page.locator(".entry-list");
   await expect(list).toContainText("Galileo Galilei");
   await expect(list).not.toContainText("Julius Caesar");

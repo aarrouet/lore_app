@@ -92,7 +92,7 @@ test("territory: add a coverage on a new part, then make that part a place", asy
 
   const zone = layers.getByTestId("zone").filter({ hasText: "Faubourg Saint-Germain" });
   await zone.getByRole("button", { name: "Make it a place" }).click();
-  await page.getByLabel("Type of the new place").selectOption("district");
+  await page.getByLabel("Form of the new place").selectOption({ label: "District" });
   await page.getByRole("button", { name: "Create the place" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Faubourg Saint-Germain" })).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Location" })).toContainText("Paris");

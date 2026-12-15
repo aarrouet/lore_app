@@ -34,7 +34,7 @@ export interface TerritoryHelpers {
   info(id: string): CoverageEntryInfo | undefined;
   typeIsA(type: string, ancestor: string): boolean;
   /** Create a place entry (for zones promoted to places); returns its id. */
-  createPlace(input: { type: string; title: string; parent: string; time?: string }): string;
+  createPlace(input: { type: string; kind?: string; title: string; parent: string; time?: string }): string;
 }
 
 interface SpannedRow {
@@ -261,6 +261,7 @@ export class TerritoryStore {
     this.db.transaction(() => {
       created = this.h.createPlace({
         type: input.type,
+        ...(input.kind ? { kind: input.kind } : {}),
         title: input.title ?? zone.name,
         parent: zone.place,
         ...(input.time !== undefined ? { time: input.time } : {}),

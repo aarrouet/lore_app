@@ -41,6 +41,8 @@ export const EntryCreateSchema = EntryPatchSchema.extend({
     .optional(),
   type: z.string().min(1),
   title: z.string().trim().min(1).max(300),
+  /** A person's nature or a place's form, picked as the entry is made. */
+  kind: z.string().min(1).optional(),
 }).strict();
 export type EntryCreate = z.infer<typeof EntryCreateSchema>;
 

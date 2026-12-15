@@ -5,6 +5,7 @@
  * The server will answer the same questions with SQL; its tests compare
  * against these functions on the Earth test world.
  */
+import { LEGACY_TYPES, kindBlocks } from "./legacy-types.js";
 import { z } from "zod";
 import { CalendarSchema } from "./calendar.js";
 import { DateSpanSchema, RangeSpansSchema } from "./dates.js";
@@ -258,6 +259,17 @@ export class WorldIndex {
     return false;
   }
 
+  /**
+   * Is an entry of this type? An old type id stands for what it became: "city" is a Place
+   * holding the Settlement form, "deity" a Divine Person, "character" any Person.
+   */
+  isOfType(entry: Entry, type: string): boolean {
+    const legacy = this.typeParent.has(type) ? undefined : LEGACY_TYPES[type];
+    if (!legacy) return this.typeIsA(entry.type, type);
+    if (!this.typeIsA(entry.type, legacy.type)) return false;
+    return !legacy.signature.length || this.picksOf(entry.id).some((p) => legacy.signature.includes(p.block));
+  }
+
   /* ------------------------- time and names ------------------------ */
 
   existsAt(id: string, t: number): boolean {
@@ -458,9 +470,14 @@ export class WorldIndex {
   coversPlaceType(entry: string, placeTypes: readonly string[], range: TimeRange): boolean {
     const lo = range.start ?? -Infinity;
     const hi = range.end ?? Infinity;
+    const blocks = new Set(kindBlocks(placeTypes));
     const fits = (id: string) => {
       const e = this.get(id);
-      return !!e && placeTypes.some((pt) => this.typeIsA(e.type, pt));
+      return (
+        !!e &&
+        (placeTypes.some((pt) => this.typeIsA(e.type, pt)) ||
+          this.picksOf(id).some((p) => blocks.has(p.block)))
+      );
     };
     return this.coveragesHeldBy(entry).some((c) => {
       const r = this.coverageRange(c);
@@ -620,7 +637,7 @@ export class WorldIndex {
     if ("and" in filter) return filter.and.every((f) => this.matches(entry, f, t));
     if ("or" in filter) return filter.or.some((f) => this.matches(entry, f, t));
     if ("not" in filter) return !this.matches(entry, filter.not, t);
-    if ("type" in filter) return filter.type.some((ty) => this.typeIsA(entry.type, ty));
+    if ("type" in filter) return filter.type.some((ty) => this.isOfType(entry, ty));
     if ("tags" in filter) {
       const { any, all } = filter.tags;
       if (any && !any.some((tag) => entry.tags.includes(tag))) return false;

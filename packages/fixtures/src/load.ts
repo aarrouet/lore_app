@@ -26,7 +26,7 @@ import {
   DEFAULT_RELATION_KINDS,
   type Zone,
   DEFAULT_TYPES,
-  PLACE_TYPE_DEFAULTS,
+  LEGACY_TYPES,
   TRANSITION_KINDS,
   type Transition,
   needsStartDate,
@@ -313,11 +313,17 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
   const fieldValues: FieldValueRecord[] = [];
   const levelOf = new Map<string, string>();
   const keys = new Set<string>();
+  /** Picks an old type stands for: a Deity is Divine, a City a Settlement. */
+  const legacyBlocks = new Map<string, readonly string[]>();
 
   for (const { fixture: f, level, file } of entryFixtures) {
     if (keys.has(f.key)) throw new Error(`${file}: duplicate key "${f.key}"`);
     keys.add(f.key);
-    if (!typeIds.has(f.type)) throw new Error(`${file}: unknown type "${f.type}"`);
+    // Old types are shorthands: "city" is a Place of the Settlement form (see LEGACY_TYPES).
+    const legacy = typeIds.has(f.type) ? undefined : LEGACY_TYPES[f.type];
+    const type = legacy?.type ?? f.type;
+    if (!typeIds.has(type)) throw new Error(`${file}: unknown type "${f.type}"`);
+    if (legacy) legacyBlocks.set(f.key, legacy.blocks);
     levelOf.set(f.key, level);
     let parsedTime: ReturnType<typeof parseRange> | undefined;
     try {
@@ -325,11 +331,11 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     } catch (err) {
       throw new Error(`${file} (${f.key}) time: ${(err as Error).message}`, { cause: err });
     }
-    if (needsStartDate(f.type, DEFAULT_TYPES) && parsedTime?.range.start == null)
+    if (needsStartDate(type, DEFAULT_TYPES) && parsedTime?.range.start == null)
       throw new Error(`${file} (${f.key}): in-world entries need a start date, e.g. "time": "1574.."`);
     const entry: Entry = {
       id: f.key,
-      type: f.type,
+      type,
       title: f.title,
       aliases: f.aliases.map((a) => ({ name: a.name, ...range(a.time, `${file} alias "${a.name}"`) })),
       summary: f.summary,
@@ -574,11 +580,10 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     }
   }
 
-  // Places get the form, map tier and shape their type proposes, where they pick none themselves.
+  // Entries written with an old type get what it stands for (a City's form, map tier and shape),
+  // where they pick nothing themselves.
   for (const e of entries) {
-    let proposal: readonly string[] | undefined;
-    for (let t: string | undefined = e.type; t !== undefined && !proposal; t = typeParent.get(t))
-      proposal = PLACE_TYPE_DEFAULTS[t];
+    const proposal = legacyBlocks.get(e.id);
     if (!proposal) continue;
     const used = new Set(picks.filter((p) => p.entry === e.id).map((p) => p.slot));
     for (const id of proposal) {

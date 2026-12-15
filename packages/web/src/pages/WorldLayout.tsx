@@ -4,6 +4,7 @@ import { type Calendar, compileCalendar, formatYear, toCalendarDate } from "@lor
 import { Link, NavLink, Outlet, useNavigate } from "react-router";
 import { useQuery } from "@tanstack/react-query";
 import { api } from "../api.js";
+import { useLibrary } from "../components/Blocks.js";
 import { EntryPicker } from "../components/EntryPicker.js";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 import { countWithChildren, typeTree } from "../time.js";
@@ -20,6 +21,13 @@ export function WorldLayout() {
     queryFn: () => api.counts(worldId, filterAt),
     placeholderData: (prev) => prev,
   });
+  // People by nature and places by form, listed under Person and Place.
+  const { data: profileCounts } = useQuery({
+    queryKey: ["counts", worldId, "profile", filterAt],
+    queryFn: () => api.profileCounts(worldId, filterAt),
+    placeholderData: (prev) => prev,
+  });
+  const { data: library } = useLibrary();
   const [shownText, setShownText] = useState(text);
   if (text !== shownText) {
     setShownText(text);
@@ -112,14 +120,26 @@ export function WorldLayout() {
           {typeTree(world.types).map(({ type, depth }) => {
             const n = countWithChildren(world.types, countsAt ?? world.counts, type.id);
             if (n === 0) return null;
+            const slot = type.id === "person" ? "nature" : type.id === "place" ? "form" : null;
+            const kinds = slot
+              ? (library?.blocks ?? []).filter((b) => b.slot === slot && profileCounts?.[b.id])
+              : [];
             return (
-              <Link
-                key={type.id}
-                to={to(`/list?type=${type.id}`)}
-                style={{ paddingLeft: `${depth + 0.5}em` }}
-              >
-                {type.name} <small className="muted">{n}</small>
-              </Link>
+              <div key={type.id} className="sidebar-type">
+                <Link to={to(`/list?type=${type.id}`)} style={{ paddingLeft: `${depth + 0.5}em` }}>
+                  {type.name} <small className="muted">{n}</small>
+                </Link>
+                {kinds.map((b) => (
+                  <Link
+                    key={b.id}
+                    className="sidebar-kind"
+                    to={to(`/list?type=${type.id}&block=${b.id}`)}
+                    style={{ paddingLeft: `${depth + 1.5}em` }}
+                  >
+                    {b.name} <small className="muted">{profileCounts![b.id]}</small>
+                  </Link>
+                ))}
+              </div>
             );
           })}
         </nav>

@@ -118,7 +118,7 @@ describe("members", () => {
     const groups = Object.fromEntries(v.polity.members.map((g: any) => [g.kind, g]));
     expect(groups.culture.members[0]).toMatchObject({ standing: "primary", current: true });
     expect(groups.culture.members[0].presence).toEqual([
-      { place: { id: "vale", name: "Vale", type: "region" }, strength: "dominant", share: null },
+      { place: { id: "vale", name: "Vale", type: "place" }, strength: "dominant", share: null },
     ]);
     expect(groups.faith.suggestions).toContain("state faith");
     expect(groups.faith.members.filter((m: any) => m.current).map((m: any) => m.standing)).toEqual([
@@ -152,7 +152,7 @@ describe("subject links", () => {
     ]);
     expect(elden.polity.throughSubjects).toEqual([
       {
-        place: { id: "vale", name: "Vale", type: "region" },
+        place: { id: "vale", name: "Vale", type: "place" },
         via: { id: "norvic", name: "Norvic", type: "state" },
       },
     ]);

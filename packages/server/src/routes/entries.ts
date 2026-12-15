@@ -55,6 +55,11 @@ export function entryRoutes(registry: WorldRegistry): FastifyPluginAsync {
       return world(request.params).w.countByType(t);
     });
 
+    app.get("/api/worlds/:world/counts/profile", async (request) => {
+      const { t } = z.object({ t: z.coerce.number().int().optional() }).parse(request.query);
+      return world(request.params).w.profileCounts(t);
+    });
+
     app.post("/api/worlds/:world/entries", async (request, reply) => {
       const { id: worldId, w } = world(request.params);
       const id = w.createEntry(EntryCreateSchema.parse(request.body));
