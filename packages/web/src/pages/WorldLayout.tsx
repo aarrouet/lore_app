@@ -129,7 +129,9 @@ export function WorldLayout() {
                   ? "form"
                   : type.id === "group"
                     ? "group-kind"
-                    : null;
+                    : type.id === "event"
+                      ? "event-kind"
+                      : null;
             const kinds = slot
               ? (library?.blocks ?? []).filter((b) => b.slot === slot && profileCounts?.[b.id])
               : [];

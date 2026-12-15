@@ -120,11 +120,21 @@ function EntryForm({
   const isEvent = isA(info.types, state.type, "event");
   const dated = needsStartDate(state.type, info.types);
   const isPerson = info.types.find((t) => t.id === state.type)?.family === "person";
-  // New people choose a nature and new places a form, from the block library.
+  // New people choose a nature, places a form, groups and events a kind, from the block library.
   const kindSlot = id
     ? undefined
     : library?.slots.find(
-        (s) => s.id === (isPerson ? "nature" : isPlace ? "form" : isGroup && !isFaith ? "group-kind" : ""),
+        (s) =>
+          s.id ===
+          (isPerson
+            ? "nature"
+            : isPlace
+              ? "form"
+              : isGroup && !isFaith
+                ? "group-kind"
+                : isEvent
+                  ? "event-kind"
+                  : ""),
       );
   const kinds = kindSlot ? library!.blocks.filter((b) => b.slot === kindSlot.id) : [];
   const kindDefault = kinds.find((b) => b.id === kindSlot?.default);

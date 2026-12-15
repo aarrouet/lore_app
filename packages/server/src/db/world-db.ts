@@ -2720,12 +2720,12 @@ export class WorldDb {
   }
 
   /**
-   * How many people hold each nature and how many places each form, for the sidebar.
+   * How many people hold each nature, places each form, groups and events each kind, for the sidebar.
    * Only blocks someone holds are listed; at `at`, only entries and picks of that moment.
    */
   profileCounts(at?: number): Record<string, number> {
     const out: Record<string, number> = {};
-    for (const slot of ["nature", "form", "group-kind"]) {
+    for (const slot of ["nature", "form", "group-kind", "event-kind"]) {
       for (const b of this.blocks.blocks()) {
         if (b.slot !== slot) continue;
         const n = this.listEntries({ blocks: [[b.id]], ...(at === undefined ? {} : { at }), limit: 0 }).total;

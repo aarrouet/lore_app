@@ -22,8 +22,12 @@
     "location": "pavia",
     "parent": "italian-wars",
     "participants": [
-      { "key": "charles-v", "role": "victor" },
-      { "key": "francis-i", "role": "captured" }
+      { "key": "charles-v", "role": "victor", "side": "Imperial and Spanish army" },
+      { "key": "francis-i", "role": "commander", "side": "French army", "outcome": "captured" }
+    ],
+    "sides": [
+      { "name": "Imperial and Spanish army", "result": "won" },
+      { "name": "French army", "result": "lost" }
     ],
     "summary": "Imperial troops rout the French; Francis I is taken prisoner."
   },
