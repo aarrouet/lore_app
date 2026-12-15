@@ -39,6 +39,9 @@ test("people banks: a nature opens its banks, levels are kept, and the list filt
   await profile.getByRole("button", { name: "Pick Nature" }).click();
   await page.getByLabel("When, pick").fill("1640..");
   await page.getByRole("button", { name: "Pick Undead" }).click();
+  // In 1630 the Undead pick is still to come; it shows from 1640.
+  await expect(profile.getByTestId("slot-nature")).toContainText("every date (1)");
+  await setDate(page, "1641");
   await expect(profile.getByTestId("slot-nature")).toContainText("Undead");
   await profile.getByRole("button", { name: "Add Sustenance and weaknesses" }).click();
   await page.getByRole("button", { name: "Pick Blood" }).click();
