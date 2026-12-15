@@ -5,7 +5,7 @@
  */
 import { Fragment, useMemo, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { useNavigate } from "react-router";
+import { Link, useNavigate } from "react-router";
 import {
   type BlocksView,
   type EntryView,
@@ -18,6 +18,8 @@ import { useCursor, useWorldId } from "../hooks.js";
 import { EntryPicker } from "./EntryPicker.js";
 
 const TITLES: Record<string, string> = {
+  "Nature and callings": "Profile",
+  "Form and functions": "Profile",
   Pillars: "Culture",
   Tenets: "Beliefs",
   Traits: "Traits",
@@ -40,18 +42,24 @@ function useRefresh() {
     ]);
 }
 
+/** Above this many slots (a person's fifty banks), empty ones fold into an "Add" row. */
+const FOLD_EMPTY_ABOVE = 12;
+
 /** A block as a small card: name, meaning, what it needs and what it conflicts with. */
 export function BlockCard({
   b,
   children,
+  badge,
 }: {
   b: LibraryBlock | PickView["block"];
   children?: React.ReactNode;
+  badge?: string | null;
 }) {
   return (
     <div className="block-card" data-testid="block-card">
       <strong>{b.name}</strong>
       {b.kind && <small className="muted"> · {b.kind}</small>}
+      {badge && <small className="badge"> {badge}</small>}
       {b.meaning && <div className="muted">{b.meaning}</div>}
       {b.requires && <div className="block-needs">Needs: {b.requires}</div>}
       {b.conflicts.length > 0 && (
@@ -77,7 +85,9 @@ function Blocks({ blocks, title, entryId }: { blocks: BlocksView; title: string;
   const [notice, setNotice] = useState<string | null>(null);
   const [preset, setPreset] = useState("");
   const [tool, setTool] = useState<"copy" | "compare" | null>(null);
+  const [adding, setAdding] = useState<string | null>(null);
   const t = cursor.ok ? cursor.t : undefined;
+  const fold = blocks.groups.reduce((n, g) => n + g.slots.length, 0) > FOLD_EMPTY_ABOVE;
 
   return (
     <section aria-label={title} className="blocks">
@@ -91,18 +101,52 @@ function Blocks({ blocks, title, entryId }: { blocks: BlocksView; title: string;
           ))}
         </ul>
       )}
-      {blocks.groups.map((g) => (
-        <Fragment key={g.group}>
-          {blocks.groups.length > 1 && !(g.slots.length === 1 && g.slots[0]?.slot.name === g.group) && (
-            <h3>{g.group}</h3>
-          )}
-          <dl className="layers">
-            {g.slots.map((s) => (
-              <SlotRow key={s.slot.id} slot={s} entryId={entryId} all={allDates} onNotice={setNotice} />
-            ))}
-          </dl>
-        </Fragment>
-      ))}
+      {blocks.groups.map((g) => {
+        const filled = (s: SlotView) =>
+          !fold || s.picks.length > 0 || !!s.inherited || !!s.default || s.slot.id === adding;
+        const shown = g.slots.filter(filled);
+        const empty = g.slots.filter((s) => !filled(s));
+        return (
+          <Fragment key={g.group}>
+            {blocks.groups.length > 1 && !(g.slots.length === 1 && g.slots[0]?.slot.name === g.group) && (
+              <h3>{g.group}</h3>
+            )}
+            {shown.length > 0 && (
+              <dl className="layers">
+                {shown.map((s) => (
+                  <SlotRow
+                    key={s.slot.id}
+                    slot={s}
+                    entryId={entryId}
+                    all={allDates}
+                    onNotice={setNotice}
+                    held={blocks.held}
+                    owners={blocks.owners}
+                    startOpen={s.slot.id === adding}
+                    onClose={() => setAdding(null)}
+                  />
+                ))}
+              </dl>
+            )}
+            {empty.length > 0 && (
+              <p className="add-banks" data-testid={`add-${g.group}`}>
+                <small className="muted">Add: </small>
+                {empty.map((s) => (
+                  <button
+                    key={s.slot.id}
+                    className="link"
+                    aria-label={`Add ${s.slot.name}`}
+                    title={s.slot.opensWith.length ? `For ${s.slot.opensWith.join(" or ")}` : undefined}
+                    onClick={() => setAdding(s.slot.id)}
+                  >
+                    {s.slot.name}
+                  </button>
+                ))}
+              </p>
+            )}
+          </Fragment>
+        );
+      })}
       {notice && (
         <p className="notice" role="status">
           {notice}
@@ -171,15 +215,28 @@ function SlotRow({
   entryId,
   all,
   onNotice,
+  held,
+  owners,
+  startOpen = false,
+  onClose,
 }: {
   slot: SlotView;
   entryId: string;
   all: boolean;
   onNotice: (m: string | null) => void;
+  held: string[];
+  owners: Record<string, string>;
+  startOpen?: boolean;
+  onClose?: () => void;
 }) {
   const world = useWorldId();
   const refresh = useRefresh();
-  const [open, setOpen] = useState(false);
+  const { to } = useCursor();
+  const [open, setOpenState] = useState(startOpen);
+  const setOpen = (v: boolean) => {
+    setOpenState(v);
+    if (!v) onClose?.();
+  };
   const [history, setHistory] = useState(false);
   const shown = all || history ? slot.picks : slot.picks.filter((p) => p.current);
   const past = slot.picks.length - slot.picks.filter((p) => p.current).length;
@@ -189,6 +246,13 @@ function SlotRow({
       <dt>
         {s.name}
         {s.mode === "many" && s.softLimit && <small className="muted"> (up to {s.softLimit})</small>}
+        {s.opensWith.length > 0 && <small className="muted"> · {s.opensWith.join(", ")}</small>}
+        {s.authorOnly && (
+          <small className="badge" title="A writer's note, hidden from in-world views">
+            {" "}
+            author only
+          </small>
+        )}
       </dt>
       <dd data-testid={`slot-${s.id}`}>
         <ul className="chips">
@@ -200,7 +264,13 @@ function SlotRow({
                 .filter(Boolean)
                 .join("\n")}
             >
-              {p.block.name}
+              <Link
+                to={to(`/list?block=${encodeURIComponent(p.block.id)}`)}
+                title={`Everyone with ${p.block.name}`}
+              >
+                {p.block.name}
+              </Link>
+              {p.level && <small className="level"> · {p.level}</small>}
               {p.unmet && <span className="warning"> (needs: {p.block.requires})</span>}
               {p.time && <small className="muted"> {p.time}</small>}
               {p.note && <small className="muted"> {p.note}</small>}{" "}
@@ -217,6 +287,15 @@ function SlotRow({
               </button>
             </li>
           ))}
+          {slot.default && (
+            <li
+              className="chip inherited"
+              data-testid="default"
+              title={`${slot.default.meaning}\nThe default; pick something here to change it.`}
+            >
+              {slot.default.name} <small className="muted">default</small>
+            </li>
+          )}
           {slot.inherited &&
             !shown.some((p) => p.current) &&
             slot.inherited.blocks.map((b) => (
@@ -243,13 +322,16 @@ function SlotRow({
         {open && (
           <BlockChooser
             slot={slot}
-            onPick={async (blockId, time) => {
+            held={held}
+            owners={owners}
+            onPick={async (blockId, time, level) => {
               try {
                 await api.addPick(world, {
                   entry: entryId,
                   block: blockId,
                   slot: s.id,
                   ...(time ? { time } : {}),
+                  ...(level ? { level } : {}),
                 });
                 setOpen(false);
                 onNotice(null);
@@ -265,23 +347,47 @@ function SlotRow({
   );
 }
 
-/** Cards for every block that fits the slot, with search. */
-function BlockChooser({ slot, onPick }: { slot: SlotView; onPick: (block: string, time: string) => void }) {
+/**
+ * Cards for every block that fits the slot, with search. Blocks suggested by what the entry
+ * holds (Sunlight for the Undead) come first; options defined by an entry (a faith's ranks)
+ * come last, named after it.
+ */
+function BlockChooser({
+  slot,
+  held,
+  owners,
+  onPick,
+}: {
+  slot: SlotView;
+  held: string[];
+  owners: Record<string, string>;
+  onPick: (block: string, time: string, level: string) => void;
+}) {
   const { data: lib } = useLibrary();
   const [q, setQ] = useState("");
   const [time, setTime] = useState("");
+  const [level, setLevel] = useState("");
   const picked = new Set(slot.picks.filter((p) => p.current).map((p) => p.block.id));
+  const suggested = (b: LibraryBlock) => b.suggestedWith.some((x) => held.includes(x));
   const cards = useMemo(() => {
     if (!lib) return [];
     const pool = new Set([slot.slot.id, ...slot.slot.from]);
     const words = q.trim().toLowerCase();
-    return lib.blocks.filter(
-      (b) =>
-        pool.has(b.slot) &&
-        !b.hidden &&
-        (!words || `${b.name} ${b.meaning} ${b.kind ?? ""}`.toLowerCase().includes(words)),
-    );
-  }, [lib, q, slot]);
+    const rank = (b: LibraryBlock) => (b.suggestedWith.some((x) => held.includes(x)) ? 0 : b.owner ? 2 : 1);
+    return lib.blocks
+      .filter(
+        (b) =>
+          pool.has(b.slot) &&
+          !b.hidden &&
+          (!words ||
+            `${b.name} ${b.meaning} ${b.kind ?? ""} ${b.owner ? (owners[b.owner] ?? "") : ""}`
+              .toLowerCase()
+              .includes(words)),
+      )
+      .map((b, i) => ({ b, i }))
+      .sort((x, y) => rank(x.b) - rank(y.b) || x.i - y.i)
+      .map((x) => x.b);
+  }, [lib, q, slot, held, owners]);
   return (
     <div className="block-chooser card" aria-label={`Blocks for ${slot.slot.name}`}>
       <div className="row">
@@ -297,13 +403,27 @@ function BlockChooser({ slot, onPick }: { slot: SlotView; onPick: (block: string
           value={time}
           onChange={(e) => setTime(e.target.value)}
         />
+        {slot.slot.levels.length > 0 && (
+          <select aria-label="Level" value={level} onChange={(e) => setLevel(e.target.value)}>
+            <option value="">Level…</option>
+            {slot.slot.levels.map((l) => (
+              <option key={l} value={l}>
+                {l}
+              </option>
+            ))}
+          </select>
+        )}
       </div>
       <div className="block-grid">
         {cards.map((b) => (
-          <BlockCard key={b.id} b={b}>
+          <BlockCard
+            key={b.id}
+            b={b}
+            badge={suggested(b) ? "suggested" : b.owner ? `from ${owners[b.owner] ?? b.owner}` : null}
+          >
             <button
               disabled={picked.has(b.id)}
-              onClick={() => onPick(b.id, time)}
+              onClick={() => onPick(b.id, time, level)}
               aria-label={`Pick ${b.name}`}
             >
               {picked.has(b.id) ? "Picked" : "Pick"}

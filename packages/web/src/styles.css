@@ -556,3 +556,30 @@ ul.inline {
 .compare tr.differs td {
   background: #fff6e5;
 }
+
+/* Banks: empty banks fold into an "Add" row; a chip's level; links to everyone with a block. */
+.add-banks {
+  margin: 0.2em 0 0.8em;
+  line-height: 1.8;
+}
+.add-banks .link {
+  margin-right: 0.6em;
+}
+.chip a {
+  color: inherit;
+  text-decoration: none;
+}
+.chip a:hover {
+  text-decoration: underline;
+}
+.chip .level {
+  color: #555;
+  font-weight: 600;
+}
+.held-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  align-items: center;
+  margin-bottom: 0.6em;
+}

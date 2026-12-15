@@ -20,6 +20,8 @@ export const BlockInputSchema = z
     rule: z.string().max(60).nullable().optional(),
     page: id.nullable().optional(),
     hidden: z.boolean().default(false),
+    /** The entry that defines this option (a faith's clergy ranks). */
+    owner: id.nullable().optional(),
   })
   .strict();
 export type BlockInput = z.input<typeof BlockInputSchema>;
@@ -31,6 +33,8 @@ export const PickInputSchema = z
     /** Defaults to the block's own slot. */
     slot: id.optional(),
     note: z.string().max(4000).optional(),
+    /** One of the slot's levels (a skill's tier, an ambition's status). */
+    level: z.string().max(60).optional(),
     /** When it held, e.g. "..1310". Empty: always, while the entry exists. */
     time: z.string().max(200).optional(),
   })

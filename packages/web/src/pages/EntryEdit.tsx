@@ -2,7 +2,14 @@
 import { useMemo, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router";
-import { type FieldDef, type FieldValue, STATUSES, fieldsForType, needsStartDate } from "@lore/core";
+import {
+  type FieldDef,
+  type FieldValue,
+  STATUSES,
+  fieldsForType,
+  needsStartDate,
+  openFields,
+} from "@lore/core";
 import { type EntryState, api } from "../api.js";
 import { Editor } from "../components/Editor.js";
 import { EntryPicker } from "../components/EntryPicker.js";
@@ -42,11 +49,11 @@ export function EntryEdit() {
   if (loadError) return <p className="error">{loadError.message}</p>;
   if (!info || (id && !saved)) return <p>Loading…</p>;
   if (!saved) return <EntryForm key="new" initial={blank(params.get("type") ?? "note")} />;
-  const { id: savedId, ...initial } = saved;
-  return <EntryForm key={savedId} id={savedId} initial={initial} />;
+  const { id: savedId, held, ...initial } = saved;
+  return <EntryForm key={savedId} id={savedId} initial={initial} held={held} />;
 }
 
-function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
+function EntryForm({ id, initial, held = [] }: { id?: string; initial: EntryState; held?: string[] }) {
   const world = useWorldId();
   const { data: info } = useWorld();
   const { to } = useCursor();
@@ -64,9 +71,16 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
 
-  const fieldDefs = useMemo(
-    () => (info ? fieldsForType(state.type, info.types, info.fields) : []),
-    [info, state.type],
+  // A nature or calling's own fields (Turned by, Faith served) show once it is picked on the page.
+  const fieldDefs = useMemo(() => {
+    if (!info) return [];
+    const all = fieldsForType(state.type, info.types, info.fields);
+    const open = new Set(openFields(all, new Set(held)).map((d) => d.key));
+    return all.filter((d) => open.has(d.key) || initial.fields.some((f) => f.field === d.key));
+  }, [info, state.type, held, initial.fields]);
+  const closedFields = useMemo(
+    () => (info ? fieldsForType(state.type, info.types, info.fields).length - fieldDefs.length : 0),
+    [info, state.type, fieldDefs],
   );
   if (!info) return null;
   const set = <K extends keyof EntryState>(k: K, v: EntryState[K]) => setState({ ...state, [k]: v });
@@ -243,6 +257,11 @@ function EntryForm({ id, initial }: { id?: string; initial: EntryState }) {
       {fieldDefs.length > 0 && (
         <fieldset>
           <legend>Facts</legend>
+          {closedFields > 0 && (
+            <p className="muted" data-testid="closed-fields">
+              {closedFields} more facts open with a nature or calling: pick one on the page.
+            </p>
+          )}
           {fieldDefs.map((def) => (
             <FieldRows
               key={`${def.type}.${def.key}`}

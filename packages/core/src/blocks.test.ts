@@ -9,6 +9,8 @@ import {
   checkPicks,
   compareSlots,
 } from "./blocks.js";
+import { DEFAULT_FIELDS } from "./defaults.js";
+import { FORM_PARENTS, PLACE_TYPE_DEFAULTS } from "./place-banks.js";
 
 const Y = 31_556_952;
 const range = (a: number | null, b: number | null) => ({
@@ -66,6 +68,101 @@ describe("the starting library", () => {
     }
     for (const p of DEFAULT_PRESETS)
       for (const b of p.blocks) expect(ids.includes(b), `${p.id}: ${b}`).toBe(true);
+  });
+
+  it("gives people a nature, callings and about fifty banks in seven families, all linked up", () => {
+    const ids = new Set(DEFAULT_BLOCKS.map((b) => b.id));
+    const person = DEFAULT_SLOTS.filter((s) => s.appliesTo.includes("person"));
+    expect(person.length).toBeGreaterThanOrEqual(50);
+    expect(new Set(person.map((s) => s.group))).toEqual(
+      new Set([
+        "Nature and callings",
+        "Standing",
+        "Mind",
+        "Body",
+        "Skill",
+        "Supernatural",
+        "Renown",
+        "Calling",
+      ]),
+    );
+    expect(DEFAULT_BLOCKS.filter((b) => b.slot === "nature")).toHaveLength(8);
+    expect(DEFAULT_BLOCKS.filter((b) => b.slot === "calling").length).toBeGreaterThanOrEqual(10);
+    for (const s of DEFAULT_SLOTS) {
+      for (const w of s.when) expect(ids.has(w), `${s.id} opens with ${w}`).toBe(true);
+      if (s.default) expect(DEFAULT_BLOCKS.find((b) => b.id === s.default)?.slot).toBe(s.id);
+      if (!s.from.length)
+        expect(
+          DEFAULT_BLOCKS.some((b) => b.slot === s.id),
+          `${s.id} has options`,
+        ).toBe(true);
+    }
+    for (const b of DEFAULT_BLOCKS) {
+      for (const x of [...(b.requires?.blocks ?? []), ...b.suggestedWith])
+        expect(ids.has(x), `${b.id} -> ${x}`).toBe(true);
+    }
+    for (const f of DEFAULT_FIELDS)
+      for (const w of f.when ?? []) expect(ids.has(w), `${f.key} opens with ${w}`).toBe(true);
+  });
+});
+
+describe("place banks", () => {
+  it("gives places 10 forms, 14 functions and about sixty banks in nine families", () => {
+    const place = DEFAULT_SLOTS.filter((s) => s.appliesTo.includes("place"));
+    expect(place.length).toBeGreaterThanOrEqual(60);
+    expect(new Set(place.map((s) => s.group))).toEqual(
+      new Set([
+        "Form and functions",
+        "Standing",
+        "Land and nature",
+        "Built form",
+        "Life",
+        "Supernatural",
+        "Renown",
+        "Function",
+        "Map presence",
+      ]),
+    );
+    expect(DEFAULT_BLOCKS.filter((b) => b.slot === "form")).toHaveLength(10);
+    expect(DEFAULT_BLOCKS.filter((b) => b.slot === "function").length).toBeGreaterThanOrEqual(13);
+    const ids = new Set(DEFAULT_BLOCKS.map((b) => b.id));
+    for (const proposal of Object.values(PLACE_TYPE_DEFAULTS))
+      for (const b of proposal) expect(ids.has(b), b).toBe(true);
+    for (const [form, parents] of Object.entries(FORM_PARENTS))
+      for (const x of [form, ...parents]) expect(ids.has(x), x).toBe(true);
+    // Climate flows down the tree; a ruin's condition does not.
+    expect(DEFAULT_SLOTS.find((s) => s.id === "place-climate")?.inherit).toBe(true);
+    expect(DEFAULT_SLOTS.find((s) => s.id === "condition")?.inherit).toBe(false);
+  });
+});
+
+describe("people banks", () => {
+  const P = (slot: string, block: string, valid?: { start: number | null; end: number | null }) =>
+    pick("aria", slot, block, valid);
+  it("flags a nature's bank picked while the person had another nature, and a missing calling", () => {
+    expect(codes([P("divine-domain", "domain-war")])).toEqual(["closed-slot"]);
+    expect(
+      codes([
+        P("nature", "nature-divine", range(150, null)),
+        P("divine-domain", "domain-war", range(160, null)),
+      ]),
+    ).toEqual([]);
+    expect(
+      codes([
+        P("nature", "nature-divine", range(150, null)),
+        P("divine-domain", "domain-war", range(130, 140)),
+      ]),
+    ).toEqual(["closed-slot"]);
+    expect(codes([P("magic-aptitude", "aptitude-archmage")])).toEqual(["requirement-unmet"]);
+    expect(codes([P("calling", "calling-mage"), P("magic-aptitude", "aptitude-archmage")])).toEqual([]);
+  });
+
+  it("counts the default nature, flags conflicts across banks and picks outside a life", () => {
+    expect(codes([P("vulnerability", "weak-iron")])).toEqual([]);
+    expect(codes([P("estate", "estate-royalty"), P("legal-status", "legal-enslaved")])).toEqual([
+      "incompatible",
+    ]);
+    expect(codes([P("wealth", "wealth-rich", range(190, 200))])).toEqual(["outside-life"]);
   });
 });
 

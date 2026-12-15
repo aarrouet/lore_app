@@ -15,3 +15,5 @@ export * from "./bonds.js";
 export * from "./territory.js";
 export * from "./polity.js";
 export * from "./blocks.js";
+export * from "./people-banks.js";
+export * from "./place-banks.js";

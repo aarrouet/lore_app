@@ -94,8 +94,18 @@ describe("picks", () => {
     expect(current(await blocks("norvish", 1400), "marriage-norm")).toEqual(["norm-polygyny"]);
     expect((await blocks("norvish", 1400)).issues).toEqual([]);
     const groups = (await blocks("aria", 150)).groups.map((g: any) => g.group);
-    expect(groups).toEqual(["Traits"]);
-    expect((await call("GET", u(`/entries/vale/view?t=${t(1)}`))).body.blocks).toBeNull();
+    expect(groups).toEqual([
+      "Nature and callings",
+      "Standing",
+      "Mind",
+      "Body",
+      "Skill",
+      "Supernatural",
+      "Renown",
+    ]);
+    const vale = (await call("GET", u(`/entries/vale/view?t=${t(1)}`))).body.blocks;
+    expect(vale.groups[0].group).toBe("Form and functions");
+    expect(slot(vale, "ethos")).toBeUndefined();
   });
 
   it("refuses a block in the wrong slot or on the wrong entry, and warns about the rest", async () => {
