@@ -20,6 +20,7 @@ import { EntryPicker } from "./EntryPicker.js";
 const TITLES: Record<string, string> = {
   "Nature and callings": "Profile",
   "Form and functions": "Profile",
+  "Kind and purposes": "Profile",
   Pillars: "Culture",
   Tenets: "Beliefs",
   Traits: "Traits",

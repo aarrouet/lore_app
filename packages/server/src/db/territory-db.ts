@@ -5,6 +5,11 @@
 import type Database from "better-sqlite3";
 import { ulid } from "ulid";
 import {
+  HOLDINGS_LAYER,
+  HOLDING_TERMS,
+  coverageRange,
+  termConflicts,
+  termName,
   type Coverage,
   type CoverageEntryInfo,
   type CoverageIssue,
@@ -33,6 +38,10 @@ export interface TerritoryHelpers {
   requireEntry(id: string, what: string): void;
   info(id: string): CoverageEntryInfo | undefined;
   typeIsA(type: string, ancestor: string): boolean;
+  /** Is this entry of this type, its kind included (a Culture is a Group of the Culture kind)? */
+  entryIsA(id: string, ancestor: string): boolean;
+  /** Does a polity control this place, or a place it lies in, at t? */
+  controlledAt(place: string, t: number): boolean;
   /** Create a place entry (for zones promoted to places); returns its id. */
   createPlace(input: { type: string; kind?: string; title: string; parent: string; time?: string }): string;
 }
@@ -53,6 +62,7 @@ interface CoverageRow extends SpannedRow {
   share: number | null;
   certainty: Coverage["certainty"];
   note: string | null;
+  terms: string;
 }
 
 const json = (v: unknown) => (v === undefined || v === null ? null : JSON.stringify(v));
@@ -295,6 +305,7 @@ export class TerritoryStore {
       ...(r.share !== null ? { share: r.share } : {}),
       certainty: r.certainty,
       ...(r.note ? { note: r.note } : {}),
+      ...(r.terms && r.terms !== "[]" ? { terms: JSON.parse(r.terms) as string[] } : {}),
       ...rowRange(r),
     };
   }
@@ -313,8 +324,8 @@ export class TerritoryStore {
   private insertCoverage(c: Coverage): void {
     this.db
       .prepare(
-        `INSERT INTO coverages (id, layer, place_id, zone_id, holder_id, strength, share, certainty, note, valid_start, valid_end, start_span, end_span)
-         VALUES (@id, @layer, @place, @zone, @holder, @strength, @share, @certainty, @note, @valid_start, @valid_end, @start_span, @end_span)`,
+        `INSERT INTO coverages (id, layer, place_id, zone_id, holder_id, strength, share, certainty, note, terms, valid_start, valid_end, start_span, end_span)
+         VALUES (@id, @layer, @place, @zone, @holder, @strength, @share, @certainty, @note, @terms, @valid_start, @valid_end, @start_span, @end_span)`,
       )
       .run({
         id: c.id,
@@ -326,6 +337,7 @@ export class TerritoryStore {
         share: c.share ?? null,
         certainty: c.certainty,
         note: c.note ?? null,
+        terms: JSON.stringify(c.terms ?? []),
         ...spanColumns(c.valid, c.spans),
       });
   }
@@ -350,6 +362,9 @@ export class TerritoryStore {
       throw new InputError("That part belongs to another place");
     }
     const time = this.h.parseTime(input.time, `${layer.name} dates`);
+    const terms = [...new Set(input.terms ?? [])];
+    for (const t of terms)
+      if (!HOLDING_TERMS.some((x) => x.id === t)) throw new InputError(`No holding term "${t}"`);
     return {
       id,
       layer: layer.id,
@@ -360,6 +375,7 @@ export class TerritoryStore {
       ...(input.share !== null && input.share !== undefined ? { share: input.share } : {}),
       certainty: input.certainty,
       ...(input.note?.trim() ? { note: input.note.trim() } : {}),
+      ...(terms.length ? { terms } : {}),
       ...(time ? { valid: time.valid, spans: time.spans } : {}),
     };
   }
@@ -412,10 +428,35 @@ export class TerritoryStore {
       const keep = new Set(places);
       data.coverages = data.coverages.filter((c) => keep.has(c.place));
     }
-    return checkCoverages(
+    const issues = checkCoverages(
       data,
       (id) => this.h.info(id),
-      (t, a) => this.h.typeIsA(t, a),
+      (t, a, id) => (id ? this.h.entryIsA(id, a) : this.h.typeIsA(t, a)),
     );
+    // Landholdings sit inside a polity, and their terms must fit their tenure.
+    for (const c of data.coverages) {
+      if (c.layer !== HOLDINGS_LAYER.id) continue;
+      const place = this.h.info(c.place);
+      const holder = this.h.info(c.holder);
+      if (!place || !holder) continue;
+      const base = { coverage: c.id, coverages: [c.id], place: c.place, layer: c.layer };
+      const bad = termConflicts(c.strength, c.terms ?? []);
+      if (bad.length)
+        issues.push({
+          ...base,
+          code: "term-conflict",
+          message: `${holder.title} holds ${place.title} by ${c.strength}, which rules out: ${bad.map(termName).join(", ")}`,
+        });
+      const range = coverageRange(c, place.time, holder.time).range;
+      const at = range.start ?? place.time?.start ?? null;
+      if (at !== null && !this.h.controlledAt(c.place, at))
+        issues.push({
+          ...base,
+          code: "holding-outside-polity",
+          at,
+          message: `${holder.title} holds ${place.title}, but no polity rules it then: a holding sits inside a polity`,
+        });
+    }
+    return issues;
   }
 }

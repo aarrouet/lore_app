@@ -70,6 +70,7 @@ describe("layers", () => {
       "organizations",
       "danger",
       "knowledge",
+      "holdings",
     ]);
     expect(world.types.find((x: any) => x.id === "state")).toMatchObject({
       family: "polity",
@@ -286,7 +287,7 @@ describe("upgrading older world files", () => {
       ["control", "amara", "norvic", "direct", null],
       ["control", "vale", "norvic", "direct", "Since the conquest."],
     ]);
-    expect(w.territory.layers()).toHaveLength(12);
+    expect(w.territory.layers()).toHaveLength(13);
     w.close();
     // Opening again changes nothing.
     const again = WorldDb.open(file);

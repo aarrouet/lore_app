@@ -9,6 +9,7 @@ import {
   ACCESSIONS,
   type Accession,
   DEFAULT_STANDINGS,
+  GROUP_STANDINGS,
   OBLIGATIONS,
   type Obligation,
   SUBJECT_KINDS,
@@ -17,6 +18,7 @@ import {
 } from "@lore/core";
 import {
   type EntryView,
+  type MemberGroup,
   type MembershipView,
   type OfficeView,
   type PolityRow,
@@ -197,7 +199,62 @@ function useSave(kind: PolityRow, id: string | null, onDone: (m: string | null) 
 export function PolitySections({ view, link }: { view: EntryView; link: LinkFn }) {
   const p = view.polity;
   if (p.polity) return <PolityPage view={view} link={link} />;
+  if (p.group)
+    return (
+      <>
+        <GroupPage view={view} link={link} />
+        <HolderSections view={view} link={link} />
+      </>
+    );
   return <HolderSections view={view} link={link} />;
+}
+
+/** A group's offices and members: an order's grand master, a guild's masters. */
+function GroupPage({ view, link }: { view: EntryView; link: LinkFn }) {
+  const { allDates } = useCursor();
+  const g = view.polity.group!;
+  const self: Ref = { id: view.entry.id, name: view.entry.name, type: view.entry.type };
+  const offices = useEditing<OfficeView>();
+  const shown = allDates ? g.offices : g.offices.filter((o) => o.current);
+  return (
+    <>
+      <section aria-label="Offices">
+        <h2>Offices</h2>
+        {shown.length === 0 ? (
+          <p className="muted">No offices held at this date.</p>
+        ) : (
+          <ul aria-label="Offices">
+            {shown.map((o) => (
+              <li key={o.id} className={o.current ? "current" : ""}>
+                {o.office}: {link(o.holder)}
+                <Dates x={o} />
+                {o.note && <span className="muted"> {o.note}</span>}
+                <RowActions
+                  kind="offices"
+                  id={o.id}
+                  label={`${o.office} ${o.holder.name}`}
+                  onEdit={() => offices.start(o)}
+                  onDone={offices.done}
+                />
+              </li>
+            ))}
+          </ul>
+        )}
+        <Notice text={offices.notice} />
+        {offices.editing ? (
+          <OfficeForm
+            key={offices.editing === "new" ? "new" : offices.editing.id}
+            polity={self}
+            initial={offices.editing === "new" ? null : offices.editing}
+            onDone={offices.done}
+          />
+        ) : (
+          <button onClick={() => offices.start("new")}>Add an office</button>
+        )}
+      </section>
+      <Members groups={g.members} link={link} self={self} extra={g.ranks} empty="No members yet." />
+    </>
+  );
 }
 
 function Issues({ issues }: { issues: EntryView["polity"]["issues"] }) {
@@ -310,7 +367,12 @@ function PolityPage({ view, link }: { view: EntryView; link: LinkFn }) {
           <button onClick={() => offices.start("new")}>Add an office</button>
         )}
       </section>
-      <Members view={view} link={link} self={self} />
+      <Members
+        groups={p.members}
+        link={link}
+        self={self}
+        empty="No cultures, faiths, estates or people with a standing yet."
+      />
       <Realm view={view} link={link} self={self} />
       {p.factions.length > 0 && (
         <section aria-label="Factions">
@@ -328,14 +390,26 @@ function PolityPage({ view, link }: { view: EntryView; link: LinkFn }) {
   );
 }
 
-function Members({ view, link, self }: { view: EntryView; link: LinkFn; self: Ref }) {
+function Members({
+  groups: memberGroups,
+  link,
+  self,
+  extra = [],
+  empty,
+}: {
+  groups: MemberGroup[];
+  link: LinkFn;
+  self: Ref;
+  /** Standings to offer first (a group's ranks). */
+  extra?: string[];
+  empty: string;
+}) {
   const { allDates } = useCursor();
-  const p = view.polity.polity!;
   const edit = useEditing<MembershipView>();
   const [showAll, setShowAll] = useState(false);
   const all = allDates || showAll;
-  const total = p.members.reduce((n, g) => n + g.members.length, 0);
-  const groups = p.members
+  const total = memberGroups.reduce((n, g) => n + g.members.length, 0);
+  const groups = memberGroups
     .map((g) => ({ ...g, members: all ? g.members : g.members.filter((m) => m.current) }))
     .filter((g) => g.members.length);
 
@@ -343,9 +417,7 @@ function Members({ view, link, self }: { view: EntryView; link: LinkFn; self: Re
     <section aria-label="Members">
       <h2>Members</h2>
       {groups.length === 0 ? (
-        <p className="muted">
-          {total ? "No members at this date." : "No cultures, faiths, estates or people with a standing yet."}
-        </p>
+        <p className="muted">{total ? "No members at this date." : empty}</p>
       ) : (
         <dl className="layers">
           {groups.map((g) => (
@@ -396,6 +468,7 @@ function Members({ view, link, self }: { view: EntryView; link: LinkFn; self: Re
         <MemberForm
           key={edit.editing === "new" ? "new" : edit.editing.id}
           polity={self}
+          extra={extra}
           initial={edit.editing === "new" ? null : edit.editing}
           onDone={edit.done}
         />
@@ -683,14 +756,19 @@ function OfficeForm({
   );
 }
 
+/** What can belong to a group: people, and other groups, faiths or peoples. */
+const GROUP_MEMBER_TYPES = ["person", "group", "religion", "species"];
+
 function MemberForm({
   polity,
   initial,
   onDone,
+  extra = [],
 }: {
   polity: Ref;
   initial: MembershipView | null;
   onDone: (m: string | null) => void;
+  extra?: string[];
 }) {
   const world = useWorldId();
   const { data: info } = useWorld();
@@ -700,7 +778,18 @@ function MemberForm({
   const [note, setNote] = useState(initial?.note ?? "");
   const { err, save } = useSave("memberships", initial?.id ?? null, onDone);
   const kind = member && info ? memberKind(member.type, (t, a) => isA(info.types, t, a)) : null;
-  const suggestions = kind ? DEFAULT_STANDINGS[kind] : [...new Set(Object.values(DEFAULT_STANDINGS).flat())];
+  const isGroup = info ? isA(info.types, polity.type, "group") : false;
+  // In a group, people take its ranks and standings (Grand master, novice, honorary...).
+  const suggestions = [
+    ...new Set([
+      ...extra,
+      ...(isGroup && (!kind || kind === "person")
+        ? GROUP_STANDINGS
+        : kind
+          ? DEFAULT_STANDINGS[kind]
+          : Object.values(DEFAULT_STANDINGS).flat()),
+    ]),
+  ];
   return (
     <form
       className="card coverage-form"
@@ -716,7 +805,8 @@ function MemberForm({
       <EntryPicker
         world={world}
         label="Member"
-        placeholder="A culture, a faith, an estate, a person…"
+        placeholder={isGroup ? "A person or another group…" : "A culture, a faith, an estate, a person…"}
+        {...(isGroup ? { types: GROUP_MEMBER_TYPES } : {})}
         value={initial?.member.name ?? null}
         onPick={(h) => setMember(h ? { id: h.id, name: h.title, type: h.type } : null)}
       />

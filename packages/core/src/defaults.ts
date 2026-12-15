@@ -3,6 +3,7 @@ import { z } from "zod";
 import { PERSISTENCES } from "./relations.js";
 import { PEOPLE_FIELDS } from "./people-banks.js";
 import { PLACE_FIELDS } from "./place-banks.js";
+import { GROUP_FIELDS } from "./group-banks.js";
 
 export const FAMILIES = [
   "place",
@@ -45,15 +46,12 @@ export const DEFAULT_TYPES: readonly EntryType[] = [
   // What a person is (mortal, divine, undead...) is their nature, picked on their page.
   // Groups
   t("group", "Group", "group"),
-  t("faction", "Faction", "group", "group"),
-  t("dynasty", "Dynasty or house", "group", "group"),
+  // What a group is (a family, an order, a guild...) is its kind, picked on its page.
+  // Religions keep their own types: their faith tree and doctrines are built on them.
   t("religion", "Religion", "group", "group"),
   // A religion family groups religions; a faith is what people believe (heresies and sects too).
   t("religion-family", "Religion family", "group", "religion"),
   t("faith", "Faith", "group", "religion"),
-  t("culture", "Culture", "group", "group"),
-  t("organization", "Organization", "group", "group"),
-  t("estate", "Social class or estate", "group", "group"),
   // Things
   t("thing", "Thing", "thing"),
   t("object", "Object", "thing", "thing"),
@@ -147,6 +145,13 @@ export const DEFAULT_RELATION_KINDS: readonly RelationKind[] = [
   k("allied_with", "allied with", "allied with", "political", true),
   k("at_war_with", "at war with", "at war with", "political", true),
   k("controls", "controls", "controlled by", "political"),
+  // Between groups (and groups and polities)
+  k("patron_of", "patron of", "client of", "political"),
+  k("front_for", "front for", "hidden behind", "political"),
+  k("recruits_from", "recruits from", "recruited by", "political"),
+  k("persecutes", "persecutes", "persecuted by", "political"),
+  k("infiltrated", "has infiltrated", "infiltrated by", "political"),
+  k("owes_fealty_to", "owes fealty to", "receives fealty from", "political"),
   k("born_in", "born in", "birthplace of", "location"),
   k("holy_site_of", "holy site of", "holy site", "location"),
   k("lives_in", "lives in", "home of", "location"),
@@ -213,17 +218,24 @@ export const FIELD_TARGETS: Readonly<Record<string, readonly [string[], string[]
   "polity.religion": [["religion"]],
   "polity.government_type": [["government"]],
   "polity.seat": [["place"], ["function-seat"]],
-  "polity.ruling_class": [["estate", "group"]],
+  "polity.ruling_class": [["group"], ["kind-social-class"]],
   "person.titles": [["title"]],
   "person.occupation": [["occupation"]],
   "person.species": [["species"]],
   "person.death_place": [["place"]],
   "group.founder": [["person", "group", "polity"]],
   "group.seat": [["place"], ["function-seat"]],
-  "faction.within": [["polity", "group"]],
-  "faction.leader": [["person"]],
-  "faction.target": [["person", "polity", "group", "law"]],
-  "faction.result": [["event"]],
+  "group.within": [["polity", "group"]],
+  "group.leader": [["person"]],
+  "group.target": [["person", "polity", "group", "law"]],
+  "group.result": [["event"]],
+  "group.head_title": [["title"]],
+  "group.patron": [["person"], ["nature-divine"]],
+  "group.group_language": [["language"]],
+  "group.charter": [["thing", "law"]],
+  "group.loyal_to": [["polity", "person", "group"]],
+  "group.front": [["group", "place"]],
+  "group.base": [["place"]],
   // People
   "person.languages": [["language"]],
   "person.burial_place": [["place"], ["function-burial"]],
@@ -237,13 +249,16 @@ export const FIELD_TARGETS: Readonly<Record<string, readonly [string[], string[]
   "person.mind_seat": [["person", "place", "thing"]],
   "person.voice_of": [["person"]],
   "person.real_figure": [["person"]],
-  "person.house": [["dynasty"]],
+  "person.house": [["group"], ["kind-family"]],
   "person.liege": [["person"]],
   "person.clergy_faith": [["religion"]],
   "person.clergy_seat": [["place"], ["function-holy-site"]],
   "person.magic_tradition": [["magic-tradition"]],
-  "person.school": [["place", "organization"], ["function-learning"]],
-  "person.guild": [["organization"]],
+  "person.school": [
+    ["place", "group"],
+    ["function-learning", "kind-institution", "kind-order"],
+  ],
+  "person.guild": [["group"], ["kind-guild"]],
   "person.handler": [["person"]],
   "person.employer": [["person", "group", "polity"]],
   "person.workplace": [["place"]],
@@ -331,23 +346,12 @@ const BASE_FIELDS: readonly FieldDef[] = [
   f("religion", "scriptures", "Scriptures", "text", false, 22),
   f("religion", "deities", "Deities and spirits", "text", false, 23),
   f("religion", "afterlife", "Cosmology and afterlife", "text", false, 24),
-  f("faction", "within", "Within", "entry", false, 10),
-  f("faction", "goal", "Goal", "choice", true, 11, [
-    "Independence",
-    "A claimant on the throne",
-    "More rights",
-    "A new faith",
-    "Change a law",
-    "Other",
-  ]),
-  f("faction", "leader", "Leader", "entry", true, 12),
-  f("faction", "target", "Target", "entry", false, 13),
-  f("faction", "result", "Result", "entry", false, 14),
   f("event", "outcome", "Outcome", "text", false, 1),
   f("thing", "material", "Material", "text", false, 1),
   f("life", "habitat", "Habitat", "text", false, 1),
   ...PEOPLE_FIELDS,
   ...PLACE_FIELDS,
+  ...GROUP_FIELDS,
 ];
 
 export const DEFAULT_FIELDS: readonly FieldDef[] = BASE_FIELDS.map(withTargets);

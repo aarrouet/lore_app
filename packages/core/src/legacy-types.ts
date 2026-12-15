@@ -6,10 +6,11 @@
  */
 import { NATURES } from "./people-banks.js";
 import { PLACE_TYPE_DEFAULTS } from "./place-banks.js";
+import { GROUP_KINDS } from "./group-banks.js";
 
 export interface LegacyType {
   /** The type the entry gets instead. */
-  type: "person" | "place";
+  type: "person" | "place" | "group";
   /** Picks it gets, each in a slot it picks nothing in. */
   blocks: readonly string[];
   /** What it stands for, for "covers a mountain range" requirements and lists. */
@@ -26,8 +27,21 @@ const SIGNATURE: Record<string, readonly string[]> = {
   ruin: ["condition-ruined"],
 };
 
+const K = GROUP_KINDS;
+const kindOf = (kind: string): LegacyType => ({ type: "group", blocks: [kind], signature: [kind] });
+
 export const LEGACY_TYPES: Readonly<Record<string, LegacyType>> = {
   character: { type: "person", blocks: [], signature: [] },
+  // Groups: a Dynasty is a Group of the Family kind, an Organization any order, guild or company.
+  dynasty: kindOf(K.family),
+  culture: kindOf(K.culture),
+  estate: kindOf(K.social),
+  faction: kindOf(K.faction),
+  organization: {
+    type: "group",
+    blocks: [K.guild],
+    signature: [K.order, K.guild, K.institution, K.military, K.secret, K.band],
+  },
   deity: { type: "person", blocks: [NATURES.divine], signature: [NATURES.divine] },
   ...Object.fromEntries(
     Object.entries(PLACE_TYPE_DEFAULTS).map(([id, blocks]) => [

@@ -477,6 +477,9 @@ export const WORLD_MIGRATIONS: readonly string[] = [
   ALTER TABLE field_defs ADD COLUMN targets TEXT NOT NULL DEFAULT '[]';
   ALTER TABLE field_defs ADD COLUMN prefer TEXT NOT NULL DEFAULT '[]';
   `,
+  /* 11: a landholding's rights and duties */ `
+  ALTER TABLE coverages ADD COLUMN terms TEXT NOT NULL DEFAULT '[]';
+  `,
 ];
 
 export const REGISTRY_MIGRATIONS: readonly string[] = [

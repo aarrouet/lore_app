@@ -327,6 +327,12 @@ export interface SubjectLinkView extends Dated {
   obligation: Obligation;
   terms: string | null;
 }
+export interface MemberGroup {
+  kind: MemberKind;
+  label: string;
+  suggestions: string[];
+  members: (MembershipView & { presence: { place: Ref; strength: string; share: number | null }[] })[];
+}
 export interface PolityView {
   isPolity: boolean;
   ruled: ReignView[];
@@ -337,18 +343,15 @@ export interface PolityView {
     reign: ReignView | null;
     reigns: ReignView[];
     offices: OfficeView[];
-    members: {
-      kind: MemberKind;
-      label: string;
-      suggestions: string[];
-      members: (MembershipView & { presence: { place: Ref; strength: string; share: number | null }[] })[];
-    }[];
+    members: MemberGroup[];
     overlords: SubjectLinkView[];
     subjects: SubjectLinkView[];
     throughSubjects: { place: Ref; via: Ref }[];
     lost: { place: Ref; until: string | null }[];
     factions: (Ref & { current: boolean; time: string | null })[];
   } | null;
+  /** On a group: its members (people first) and offices, and the ranks its kind offers. */
+  group: { ranks: string[]; offices: OfficeView[]; members: MemberGroup[] } | null;
 }
 interface DatedInput {
   note?: string;
@@ -393,6 +396,8 @@ export interface CoverageView {
   share: number | null;
   certainty: Certainty;
   note: string | null;
+  /** A landholding's rights and duties. */
+  terms: { id: string; name: string }[];
   /** The typed dates, formatted; null means "while both exist". */
   time: string | null;
   /** The typed dates as text, for the edit form. */
@@ -402,6 +407,8 @@ export interface CoverageView {
 }
 export interface TerritoryView {
   isPlace: boolean;
+  /** Layers this entry may hold places on. */
+  holderLayers: string[];
   here: CoverageView[];
   allHere: CoverageView[];
   zones: { id: string; name: string; note: string | null }[];
@@ -418,6 +425,7 @@ export interface CoverageInput {
   share?: number | null;
   certainty?: Certainty;
   note?: string;
+  terms?: string[];
   time?: string;
 }
 

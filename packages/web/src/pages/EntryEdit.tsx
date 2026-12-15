@@ -113,13 +113,17 @@ function EntryForm({
   const isPlace = isA(info.types, state.type, "place");
   /** Religion families, religions and faiths nest like places: a faith in its religion. */
   const isFaith = isA(info.types, state.type, "religion");
+  /** Groups nest too: a chapter in its order, a cadet branch in its house. */
+  const isGroup = isA(info.types, state.type, "group");
   const isEvent = isA(info.types, state.type, "event");
   const dated = needsStartDate(state.type, info.types);
   const isPerson = info.types.find((t) => t.id === state.type)?.family === "person";
   // New people choose a nature and new places a form, from the block library.
   const kindSlot = id
     ? undefined
-    : library?.slots.find((s) => s.id === (isPerson ? "nature" : isPlace ? "form" : ""));
+    : library?.slots.find(
+        (s) => s.id === (isPerson ? "nature" : isPlace ? "form" : isGroup && !isFaith ? "group-kind" : ""),
+      );
   const kinds = kindSlot ? library!.blocks.filter((b) => b.slot === kindSlot.id) : [];
   const kindDefault = kinds.find((b) => b.id === kindSlot?.default);
 
@@ -151,7 +155,7 @@ function EntryForm({
       location: isEvent ? state.location : null,
       parentEvent: isEvent ? state.parentEvent : null,
     };
-    if (!isPlace && !isFaith) body.parents = [];
+    if (!isPlace && !isGroup) body.parents = [];
     try {
       const savedId = id
         ? (await api.updateEntry(world, id, body)).id
@@ -345,16 +349,16 @@ function EntryForm({
         )}
       />
 
-      {(isPlace || isFaith) && (
+      {(isPlace || isGroup) && (
         <Rows
-          legend={isFaith ? "Part of" : "Inside"}
+          legend={isGroup ? "Part of" : "Inside"}
           rows={state.parents}
           empty={{ parent: "" }}
           onChange={(rows) => set("parents", rows)}
           render={(row, update) => (
             <EntryPicker
               world={world}
-              label={isFaith ? "Parent religion" : "Parent place"}
+              label={isFaith ? "Parent religion" : isGroup ? "Parent group" : "Parent place"}
               value={row.parent}
               onPick={(h) => update({ ...row, parent: h?.id ?? "" })}
             />

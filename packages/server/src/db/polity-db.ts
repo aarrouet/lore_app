@@ -72,6 +72,14 @@ export class PolityStore {
     private readonly h: PolityHelpers,
   ) {}
 
+  /** A polity or a group: both have members and offices. */
+  private requireBody(id: string, what: string): void {
+    this.h.requireEntry(id, what);
+    const info = this.h.info(id);
+    if (!info || !(this.h.typeIsA(info.type, "polity") || this.h.typeIsA(info.type, "group")))
+      throw new InputError(`${what}: ${info?.title ?? id} is not a polity or a group`);
+  }
+
   private requirePolity(id: string, what: string): void {
     this.h.requireEntry(id, what);
     const info = this.h.info(id);
@@ -125,9 +133,18 @@ export class PolityStore {
 
   private membershipFromInput(id: string, raw: MembershipInput): Membership {
     const input = MembershipInputSchema.parse(raw);
-    this.requirePolity(input.polity, "Members");
+    this.requireBody(input.polity, "Members");
     this.h.requireEntry(input.member, "Member");
-    if (input.member === input.polity) throw new InputError("A polity cannot be its own member");
+    if (input.member === input.polity) throw new InputError("Nothing can be its own member");
+    const body = this.h.info(input.polity);
+    const member = this.h.info(input.member);
+    if (body && member && this.h.typeIsA(body.type, "group")) {
+      const can = ["person", "group", "religion", "species"].some((t) => this.h.typeIsA(member.type, t));
+      if (!can)
+        throw new InputError(
+          `Member: ${member.title} can't belong to a group (only people, groups, faiths and species)`,
+        );
+    }
     return {
       id,
       polity: input.polity,
@@ -271,7 +288,7 @@ export class PolityStore {
 
   private officeFromInput(id: string, raw: OfficeInput): Office {
     const input = OfficeInputSchema.parse(raw);
-    this.requirePolity(input.polity, "Office");
+    this.requireBody(input.polity, "Office");
     this.h.requireEntry(input.holder, "Office holder");
     return {
       id,

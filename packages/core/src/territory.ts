@@ -10,6 +10,7 @@
  * A zone is a part of one place without a page of its own ("north of the river"). It can be
  * promoted to a full place later; its coverages move with it.
  */
+import { HOLDING_TENURES } from "./holdings.js";
 import { z } from "zod";
 import { RangeSpansSchema } from "./dates.js";
 import { type RelationHolding, relationRange } from "./relations.js";
@@ -55,6 +56,8 @@ export const CoverageSchema = z.object({
   share: z.number().min(0).max(100).optional(),
   certainty: z.enum(CERTAINTIES).default("certain"),
   note: z.string().optional(),
+  /** A holding's rights and duties (see HOLDING_TERMS): its own laws, free of taxes, may sell... */
+  terms: z.array(z.string().min(1)).optional(),
   valid: TimeRangeSchema.optional(),
   spans: RangeSpansSchema.optional(),
 });
@@ -66,6 +69,21 @@ export const TerritoryDataSchema = z.object({
   coverages: z.array(CoverageSchema).default([]),
 });
 export type TerritoryData = z.infer<typeof TerritoryDataSchema>;
+
+/**
+ * Land a group or a person holds inside a polity without ruling it: a guild's quarter, a
+ * family's estates, a faith's pilgrimage site. The strength is the tenure; terms go on each one.
+ */
+export const HOLDINGS_LAYER: Layer = {
+  id: "holdings",
+  name: "Landholdings",
+  holderTypes: ["group", "person"],
+  strengths: HOLDING_TENURES.map((t) => t.id),
+  addsUp: true,
+  inherits: true,
+  exclusive: [],
+  sort: 13,
+};
 
 const layer = (
   sort: number,
@@ -128,6 +146,7 @@ export const DEFAULT_LAYERS: readonly Layer[] = [
     { inherits: false },
   ),
   layer(11, "danger", "Danger and order", [], ["safe", "lawless", "war zone", "plague"]),
+  HOLDINGS_LAYER,
   layer(12, "knowledge", "Knowledge", ["culture", "polity"], ["known", "mapped", "rumoured", "unknown"]),
 ];
 
@@ -156,7 +175,9 @@ export interface CoverageIssue {
     | "zone-elsewhere"
     | "outside-lifespan"
     | "over-100"
-    | "exclusive-overlap";
+    | "exclusive-overlap"
+    | "term-conflict"
+    | "holding-outside-polity";
   /** The coverage concerned (the first of a group, for group problems). */
   coverage: string;
   /** Every coverage concerned. */
@@ -179,7 +200,8 @@ export interface CoverageIssue {
 export function checkCoverages(
   data: TerritoryData,
   info: (id: string) => CoverageEntryInfo | undefined,
-  typeIsA: (type: string, ancestor: string) => boolean,
+  /** Is the entry of this type? Gets the entry's id too, for kinds held as picks (a Culture). */
+  typeIsA: (type: string, ancestor: string, id?: string) => boolean,
 ): CoverageIssue[] {
   const issues: CoverageIssue[] = [];
   const layers = new Map(data.layers.map((l) => [l.id, l]));
@@ -215,7 +237,7 @@ export function checkCoverages(
     }
     if (!l.strengths.includes(c.strength))
       add(c, "unknown-strength", `${l.name}: “${c.strength}” is not one of ${l.strengths.join(", ")}`);
-    if (l.holderTypes.length && !l.holderTypes.some((t) => typeIsA(holder.type, t)))
+    if (l.holderTypes.length && !l.holderTypes.some((t) => typeIsA(holder.type, t, c.holder)))
       add(
         c,
         "wrong-holder-type",

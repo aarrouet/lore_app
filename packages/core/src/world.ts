@@ -604,9 +604,10 @@ export class WorldIndex {
    * `range`? Undefined for other members, which have no layer to check.
    */
   livesThere(m: Membership, range: TimeRange): boolean | undefined {
+    if (!this.typeIsA(this.get(m.polity)?.type ?? "", "polity")) return undefined;
     const member = this.get(m.member);
     if (!member) return undefined;
-    const kind = memberKind(member.type, (t, a) => this.typeIsA(t, a));
+    const kind = memberKind(member.type, (_t, a) => this.isOfType(member, a));
     if (kind !== "culture" && kind !== "faith") return undefined;
     const held = this.coveragesHeldBy(m.polity).filter((c) => c.layer === "control");
     const lives = this.coveragesHeldBy(m.member);

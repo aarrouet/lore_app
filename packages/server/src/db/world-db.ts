@@ -63,6 +63,12 @@ import {
   PLACE_SLOTS,
   PLACE_TYPE_DEFAULTS,
   LEGACY_TYPES,
+  GROUP_BLOCKS,
+  GROUP_FIELDS,
+  GROUP_PRESETS,
+  GROUP_SLOTS,
+  GROUP_TYPE_KINDS,
+  HOLDINGS_LAYER,
   kindPicks,
   kindBlocks,
   type Membership,
@@ -212,6 +218,8 @@ export class WorldDb {
       requireEntry: (id, what) => this.requireEntry(id, what),
       info: (id) => this.entryInfo(id),
       typeIsA: (type, ancestor) => this.typeIsA(type, ancestor),
+      entryIsA: (id, ancestor) => this.entryIsA(id, ancestor),
+      controlledAt: (place, t) => this.controlledAt(place, t),
       createPlace: ({ type, kind, title, parent, time }) => {
         const inherited = time ?? this.entryState(parent).time;
         return this.createEntry({
@@ -325,9 +333,11 @@ export class WorldDb {
    * at some moment of `range`? The same place, or one inside the other, counts.
    */
   livesThere(m: Membership, range: TimeRange): boolean | undefined {
+    // Only a polity has land of its own to live on.
+    if (!this.typeIsA(this.entryInfo(m.polity)?.type ?? "", "polity")) return undefined;
     const member = this.entryInfo(m.member);
     if (!member) return undefined;
-    const kind = memberKind(member.type, (t, a) => this.typeIsA(t, a));
+    const kind = memberKind(member.type, (_t, a) => this.entryIsA(m.member, a));
     if (kind !== "culture" && kind !== "faith") return undefined;
     const life = (id: string) => this.entryInfo(id)?.time;
     const ranged = (where: string, id: string) =>
@@ -452,6 +462,10 @@ export class WorldDb {
       if (this.getMeta("layers-seeded") === undefined) {
         this.territory.addLayers(DEFAULT_LAYERS);
         this.setMeta("layers-seeded", "1");
+      }
+      if (this.getMeta("holdings-layer") === undefined) {
+        this.territory.addLayers([HOLDINGS_LAYER]);
+        this.setMeta("holdings-layer", "1");
       }
 
       const polityTypes = this.typeAndDescendants("polity");
@@ -654,6 +668,47 @@ export class WorldDb {
         // Places with no form get the one their type proposes.
         this.assignPlaceDefaults();
         this.setMeta("place-banks", "1");
+      }
+      if (this.getMeta("group-banks") === undefined) {
+        if (this.types().some((t) => t.id === "group")) {
+          this.blocks.addLibrary({
+            slots: [...GROUP_SLOTS],
+            blocks: [...GROUP_BLOCKS],
+            presets: [...GROUP_PRESETS],
+          });
+          const insField = this.db.prepare(
+            "INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort, when_blocks) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+          );
+          for (const f of GROUP_FIELDS.filter(
+            (x) => !["within", "goal", "leader", "target", "result"].includes(x.key),
+          ))
+            insField.run(
+              f.type,
+              f.key,
+              f.label,
+              f.kind,
+              f.timeVarying ? 1 : 0,
+              f.options ? JSON.stringify(f.options) : null,
+              f.sort,
+              JSON.stringify(f.when ?? []),
+            );
+          const insKind = this.db.prepare(
+            "INSERT OR IGNORE INTO relation_kinds (id, forward, reverse, category, symmetric, persistence) VALUES (?, ?, ?, ?, ?, ?)",
+          );
+          for (const k of DEFAULT_RELATION_KINDS.filter((x) =>
+            [
+              "patron_of",
+              "front_for",
+              "recruits_from",
+              "persecutes",
+              "infiltrated",
+              "owes_fealty_to",
+            ].includes(x.id),
+          ))
+            insKind.run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0, k.persistence);
+          this.assignGroupKinds();
+        }
+        this.setMeta("group-banks", "1");
       }
       // Religion families and faiths come with upgradeTerritory (every missing default type);
       // here the faith fields and the "holy site of" relation kind.
@@ -978,7 +1033,10 @@ export class WorldDb {
     this.upgradePolities();
     this.upgradeBlocks();
     // Imported places with no form get the one their type proposes; old types are retired.
-    this.db.transaction(() => this.assignPlaceDefaults())();
+    this.db.transaction(() => {
+      this.assignPlaceDefaults();
+      this.assignGroupKinds();
+    })();
     this.retireLegacyTypes();
     this.syncFieldDefs();
     // Every imported entry starts with one version, so later edits can be undone back to it.
@@ -1246,7 +1304,7 @@ export class WorldDb {
     );
     const setValue = this.db.prepare("UPDATE field_values SET value = ? WHERE id = ?");
     const update = this.db.prepare(
-      "UPDATE field_defs SET kind = ?, options = ?, targets = ?, prefer = ? WHERE type = ? AND key = ?",
+      "UPDATE field_defs SET kind = ?, options = ?, targets = ?, prefer = ?, when_blocks = ? WHERE type = ? AND key = ?",
     );
     this.db.transaction(() => {
       for (const r of rows) {
@@ -1296,6 +1354,7 @@ export class WorldDb {
           options ? JSON.stringify(options) : null,
           JSON.stringify(d.targets ?? []),
           JSON.stringify(d.prefer ?? []),
+          JSON.stringify(d.when ?? []),
           r.type,
           r.key,
         );
@@ -1455,7 +1514,7 @@ export class WorldDb {
         if (
           !block ||
           !slot ||
-          !["nature", "form"].includes(slot.id) ||
+          !["nature", "form", "group-kind"].includes(slot.id) ||
           !slot.appliesTo.some((t) => this.typeIsA(type, t))
         )
           throw new InputError(`"${kind}" is not a nature or form for a ${type}`);
@@ -1464,6 +1523,7 @@ export class WorldDb {
       }
       this.requireStartDate(id);
       this.assignPlaceDefaults([id]);
+      this.assignGroupKinds([id]);
     })();
     return id;
   }
@@ -1506,6 +1566,56 @@ export class WorldDb {
     }
   }
 
+  /**
+   * Religions, religion families and faiths are groups of the Faith kind: each gets that pick
+   * where it has no kind. Without ids: every group.
+   */
+  assignGroupKinds(ids?: string[]): void {
+    if (!this.blocks.slots().some((s) => s.id === "group-kind")) return;
+    const rows = (
+      ids
+        ? ids.map((id) => this.db.prepare("SELECT id, type FROM entries WHERE id = ?").get(id))
+        : this.db.prepare("SELECT id, type FROM entries").all()
+    ) as ({ id: string; type: string } | undefined)[];
+    for (const r of rows) {
+      if (!r) continue;
+      const kind = Object.entries(GROUP_TYPE_KINDS).find(([t]) => this.typeIsA(r.type, t))?.[1];
+      if (kind) this.addPicksWhereEmpty(r.id, [kind]);
+    }
+  }
+
+  /**
+   * Is the entry of this type? An old type id stands for what it became: "culture" is a Group
+   * of the Culture kind, "city" a Place of the Settlement form.
+   */
+  entryIsA(id: string, type: string): boolean {
+    const info = this.entryInfo(id);
+    if (!info) return false;
+    const legacy = this.types().some((t) => t.id === type) ? undefined : LEGACY_TYPES[type];
+    if (!legacy) return this.typeIsA(info.type, type);
+    if (!this.typeIsA(info.type, legacy.type)) return false;
+    if (!legacy.signature.length) return true;
+    return (
+      this.db
+        .prepare(
+          `SELECT 1 FROM picks WHERE entry_id = ? AND block IN (${legacy.signature.map(() => "?").join(", ")}) LIMIT 1`,
+        )
+        .get(id, ...legacy.signature) !== undefined
+    );
+  }
+
+  /** Does a polity control this place, or a place it lies in, at t? */
+  controlledAt(place: string, t: number): boolean {
+    const chain = this.breadcrumbAt(place, t);
+    return chain.some((p) =>
+      this.territory
+        .coverages("WHERE place_id = ? AND layer = 'control'", [p])
+        .some((c) =>
+          isValidAt(coverageRange(c, this.entryInfo(c.place)?.time, this.entryInfo(c.holder)?.time).range, t),
+        ),
+    );
+  }
+
   /** A type id, or the type an old one became (City is a Place now; see LEGACY_TYPES). */
   resolveType(type: string): string {
     if (this.types().some((t) => t.id === type)) return type;
@@ -1542,6 +1652,9 @@ export class WorldDb {
     const old = Object.keys(LEGACY_TYPES).filter(
       (id) => family.get(id) === LEGACY_TYPES[id]!.type && family.has(LEGACY_TYPES[id]!.type),
     );
+    const known = new Set(this.blocks.blocks().map((b) => b.id));
+    const ready = old.filter((id) => LEGACY_TYPES[id]!.blocks.every((b) => known.has(b)));
+    old.splice(0, old.length, ...ready);
     if (!old.length || !this.blocks.slots().some((s) => s.id === "form" || s.id === "nature")) return;
     this.db.transaction(() => {
       const parent = new Map(types.map((t) => [t.id, t.parent]));
@@ -1558,6 +1671,26 @@ export class WorldDb {
         this.db.prepare("UPDATE entries SET type = ? WHERE type = ?").run(target(id), id);
         this.db.prepare("UPDATE OR IGNORE field_defs SET type = ? WHERE type = ?").run(target(id), id);
         this.db.prepare("DELETE FROM field_defs WHERE type = ?").run(id);
+        // Banks of the old type open on the new one with its kind (Culture banks on Culture groups).
+        const sig = LEGACY_TYPES[id]!.signature;
+        const slotRows = this.db.prepare("SELECT id, applies_to, when_blocks FROM slots").all() as {
+          id: string;
+          applies_to: string;
+          when_blocks: string;
+        }[];
+        for (const s of slotRows) {
+          const applies = JSON.parse(s.applies_to) as string[];
+          if (!applies.includes(id)) continue;
+          const when = JSON.parse(s.when_blocks) as string[];
+          this.db
+            .prepare("UPDATE slots SET applies_to = ?, when_blocks = ? WHERE id = ?")
+            .run(
+              JSON.stringify([...new Set(applies.map((a) => (a === id ? target(id) : a)))]),
+              JSON.stringify(when.length ? when : [...sig]),
+              s.id,
+            );
+        }
+        this.db.prepare("UPDATE presets SET applies_to = ? WHERE applies_to = ?").run(target(id), id);
         this.db.prepare("DELETE FROM entry_types WHERE id = ?").run(id);
       }
     })();
@@ -1719,6 +1852,11 @@ export class WorldDb {
       for (const p of patch.parents) {
         this.requireEntry(p.parent, "Parent place");
         if (p.parent === id) throw new InputError("A place cannot be inside itself");
+        // A group sits inside another group: a chapter in its order, a faith in its religion.
+        if (this.typeIsA(type, "group") && !this.typeIsA(this.entryInfo(p.parent)?.type ?? "", "group"))
+          throw new InputError(
+            `${this.entryInfo(p.parent)?.title ?? p.parent} is not a group: a group is part of another group`,
+          );
         const r = this.parseTime(p.time, "Parent place");
         ins.run({ entry: id, parent: p.parent, ...spanColumns(r?.valid, r?.spans) });
       }
@@ -2219,7 +2357,7 @@ export class WorldDb {
    */
   profileCounts(at?: number): Record<string, number> {
     const out: Record<string, number> = {};
-    for (const slot of ["nature", "form"]) {
+    for (const slot of ["nature", "form", "group-kind"]) {
       for (const b of this.blocks.blocks()) {
         if (b.slot !== slot) continue;
         const n = this.listEntries({ blocks: [[b.id]], ...(at === undefined ? {} : { at }), limit: 0 }).total;

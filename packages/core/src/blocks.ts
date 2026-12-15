@@ -16,6 +16,7 @@ import { type TimeRange, TimeRangeSchema, isValidAt } from "./time.js";
 import { group, slot } from "./banks-kit.js";
 import { PEOPLE_BLOCKS, PEOPLE_PRESETS, PEOPLE_SLOTS } from "./people-banks.js";
 import { PLACE_BLOCKS, PLACE_PRESETS, PLACE_SLOTS } from "./place-banks.js";
+import { GROUP_BLOCKS, GROUP_KINDS, GROUP_PRESETS, GROUP_SLOTS } from "./group-banks.js";
 
 const Id = z.string().regex(/^[a-z][a-z0-9-]*$/);
 
@@ -145,15 +146,20 @@ export const RULES: Record<string, string> = {
 
 /* ------------------------------ the library ----------------------------- */
 
+/** Culture banks open on groups of the Culture kind. */
+const CULTURE = GROUP_KINDS.culture;
+
 export const DEFAULT_SLOTS: readonly Slot[] = [
   // Culture
-  slot(10, "ethos", "Ethos", ["culture"], "Pillars", "one"),
-  slot(11, "martial-custom", "Martial custom", ["culture"], "Pillars", "one"),
-  slot(20, "tradition", "Traditions", ["culture"], "Traditions", "many", { softLimit: 5 }),
-  slot(30, "marriage-norm", "Marriage", ["culture"], "Norms", "one"),
-  slot(31, "kinship", "Kinship and inheritance", ["culture"], "Norms", "one"),
-  slot(32, "culture-consanguinity", "Closest allowed marriage", ["culture"], "Norms", "one"),
-  slot(33, "magic-attitude", "Attitude to magic", ["culture"], "Norms", "one"),
+  slot(10, "ethos", "Ethos", ["group"], "Pillars", "one", { when: [CULTURE] }),
+  slot(11, "martial-custom", "Martial custom", ["group"], "Pillars", "one", { when: [CULTURE] }),
+  slot(20, "tradition", "Traditions", ["group"], "Traditions", "many", { softLimit: 5, when: [CULTURE] }),
+  slot(30, "marriage-norm", "Marriage", ["group"], "Norms", "one", { when: [CULTURE] }),
+  slot(31, "kinship", "Kinship and inheritance", ["group"], "Norms", "one", { when: [CULTURE] }),
+  slot(32, "culture-consanguinity", "Closest allowed marriage", ["group"], "Norms", "one", {
+    when: [CULTURE],
+  }),
+  slot(33, "magic-attitude", "Attitude to magic", ["group"], "Norms", "one", { when: [CULTURE] }),
   // Faith
   slot(40, "tenet", "Tenets", ["religion"], "Tenets", "many", { softLimit: 3 }),
   slot(50, "head-of-faith", "Head of faith", ["religion"], "Governance", "one"),
@@ -187,6 +193,7 @@ export const DEFAULT_SLOTS: readonly Slot[] = [
   slot(92, "power-structure", "Power structure", ["government"], "Government", "one"),
   ...PEOPLE_SLOTS,
   ...PLACE_SLOTS,
+  ...GROUP_SLOTS,
 ];
 
 const coast = { text: "Covers an island or a sea", coversPlaceType: ["terrain-coast", "form-waterbody"] };
@@ -728,6 +735,7 @@ export const DEFAULT_BLOCKS: readonly Block[] = [
   ]),
   ...PEOPLE_BLOCKS,
   ...PLACE_BLOCKS,
+  ...GROUP_BLOCKS,
 ];
 
 export const DEFAULT_PRESETS: readonly Preset[] = [
@@ -798,11 +806,12 @@ export const DEFAULT_PRESETS: readonly Preset[] = [
     id: "feudal-culture",
     name: "Courtly feudal culture",
     meaning: "Knights, manners, and inheritance through the father.",
-    appliesTo: "culture",
+    appliesTo: "group",
     blocks: ["ethos-courtly", "martial-men-only", "trad-chivalry", "norm-monogamy", "kin-patrilineal"],
   },
   ...PEOPLE_PRESETS,
   ...PLACE_PRESETS,
+  ...GROUP_PRESETS,
 ];
 
 /* ------------------------------- the checks ----------------------------- */
@@ -957,7 +966,8 @@ export function checkPicks(
       ids.some((id) => defaults.has(id)) || ok.some((x) => ids.includes(x.b.id) && overlap(x.r, r));
     const blockName = (id: string) => blocks.get(id)?.name ?? id;
     for (const x of ok) {
-      if (x.s.when?.length && !heldDuring(x.s.when, x.r))
+      // A bank for another type of entry is reported once, as wrong-type.
+      if (x.s.when?.length && x.s.appliesTo.some((t) => typeIsA(e.type, t)) && !heldDuring(x.s.when, x.r))
         issues.push({
           code: "closed-slot",
           pick: x.p.id,
