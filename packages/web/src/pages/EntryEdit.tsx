@@ -5,6 +5,8 @@ import { Link, useNavigate, useParams, useSearchParams } from "react-router";
 import {
   type FieldDef,
   type FieldValue,
+  IMPORTANCE_DEFAULT,
+  IMPORTANCE_LEVELS,
   LEGACY_TYPES,
   STATUSES,
   fieldsForType,
@@ -23,7 +25,7 @@ const blank = (type: string): EntryState => ({
   title: "",
   summary: "",
   body: null,
-  importance: 3,
+  importance: IMPORTANCE_DEFAULT,
   status: "canon",
   tags: [],
   time: "",
@@ -233,9 +235,9 @@ function EntryForm({
         <label>
           Importance{" "}
           <select value={state.importance} onChange={(e) => set("importance", Number(e.target.value))}>
-            {[1, 2, 3, 4, 5].map((n) => (
-              <option key={n} value={n}>
-                {n}
+            {IMPORTANCE_LEVELS.map((l) => (
+              <option key={l.value} value={l.value} title={l.meaning}>
+                {l.name}
               </option>
             ))}
           </select>
@@ -506,7 +508,15 @@ function FieldRows({
           for (const b of fits.filter((x) => x !== kind && slotOf(x)))
             await api.addPick(world, { entry: id, block: b });
           await qc.invalidateQueries({ queryKey: ["counts", world] });
-          return { id, type: target, title, summary: "", importance: 3, status: "canon", snippet: "" };
+          return {
+            id,
+            type: target,
+            title,
+            summary: "",
+            importance: IMPORTANCE_DEFAULT,
+            status: "canon",
+            snippet: "",
+          };
         },
       }
     : undefined;

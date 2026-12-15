@@ -20,7 +20,7 @@ describe("filter language", () => {
 
   it("rejects unknown keys, bad importance and empty type lists", () => {
     expect(() => parseFilter({ colour: "red" })).toThrow();
-    expect(() => parseFilter({ importance: { gte: 9 } })).toThrow();
+    expect(() => parseFilter({ importance: { gte: 11 } })).toThrow();
     expect(() => parseFilter({ type: [] })).toThrow();
     expect(() => parseFilter({ tags: {} })).toThrow();
     expect(() => parseFilter({ type: ["city"], text: "x" })).toThrow();

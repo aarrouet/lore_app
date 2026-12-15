@@ -4,14 +4,14 @@
     "type": "dynasty",
     "title": "House of Habsburg",
     "time": "c.1020..",
-    "importance": 4,
+    "importance": 7,
     "summary": "Dynasty ruling Spain, Austria and the Empire."
   },
   {
     "key": "house-of-valois",
     "type": "dynasty",
     "title": "House of Valois",
-    "importance": 3,
+    "importance": 5,
     "time": "1328..1589",
     "summary": "French royal house until Henry III."
   },
@@ -20,7 +20,7 @@
     "type": "dynasty",
     "title": "House of Stuart",
     "time": "1371..",
-    "importance": 3,
+    "importance": 5,
     "summary": "Royal house of Scotland, then of England."
   },
   {
@@ -28,7 +28,7 @@
     "type": "dynasty",
     "title": "House of Vasa",
     "time": "1523..",
-    "importance": 3,
+    "importance": 5,
     "summary": "Royal house of Sweden and Poland."
   },
   {
@@ -36,7 +36,7 @@
     "type": "dynasty",
     "title": "House of Medici",
     "time": "c.1230..",
-    "importance": 3,
+    "importance": 5,
     "summary": "Florentine bankers who became grand dukes and popes."
   },
   {
@@ -44,7 +44,7 @@
     "type": "dynasty",
     "title": "House of Jagiellon",
     "time": "1386..1572",
-    "importance": 2,
+    "importance": 4,
     "summary": "Royal house of Poland-Lithuania, extinct in the male line in 1572."
   },
   {
@@ -52,7 +52,7 @@
     "type": "dynasty",
     "title": "House of Hohenzollern",
     "time": "c.1061..",
-    "importance": 3,
+    "importance": 5,
     "summary": "Electors of Brandenburg, later kings of Prussia."
   },
   {
@@ -60,7 +60,7 @@
     "type": "dynasty",
     "title": "House of Orange-Nassau",
     "time": "1544..",
-    "importance": 3,
+    "importance": 5,
     "summary": "Stadtholders of the Dutch Republic."
   },
   {
@@ -72,7 +72,7 @@
         "name": "Jesuits"
       }
     ],
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1540-09-27..",
     "fields": {
       "founder": {
@@ -89,7 +89,7 @@
     "type": "estate",
     "title": "First Estate",
     "time": "987..1789-08-04",
-    "importance": 2,
+    "importance": 4,
     "summary": "The clergy of the Kingdom of France."
   },
   {
@@ -97,7 +97,7 @@
     "type": "estate",
     "title": "Second Estate",
     "time": "987..1789-08-04",
-    "importance": 2,
+    "importance": 4,
     "summary": "The nobility of the Kingdom of France."
   },
   {
@@ -105,7 +105,7 @@
     "type": "estate",
     "title": "Third Estate",
     "time": "987..1789-08-04",
-    "importance": 2,
+    "importance": 4,
     "summary": "Everyone else in France: burghers, peasants, labourers."
   },
   {
@@ -113,7 +113,7 @@
     "type": "faction",
     "title": "Catholic League",
     "time": "1576..1595",
-    "importance": 3,
+    "importance": 5,
     "summary": "Catholic nobles and cities that fought to keep a Protestant off the French throne.",
     "fields": {
       "within": {
@@ -130,7 +130,7 @@
     "type": "faction",
     "title": "The Fronde",
     "time": "1648..1653",
-    "importance": 3,
+    "importance": 5,
     "summary": "Parlements and great nobles who rose against the crown during the minority of Louis XIV.",
     "fields": {
       "within": {

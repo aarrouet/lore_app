@@ -12,6 +12,8 @@ import {
   type CompiledCalendar,
   type DateTextContext,
   ACCESSIONS,
+  IMPORTANCE_DEFAULT,
+  IMPORTANCE_MAX,
   DEFAULT_BLOCKS,
   DEFAULT_PRESETS,
   DEFAULT_SLOTS,
@@ -62,7 +64,7 @@ const EntryFixtureSchema = z
     type: z.string().min(1),
     title: z.string().min(1),
     summary: z.string().default(""),
-    importance: z.number().int().min(1).max(5).default(3),
+    importance: z.number().int().min(1).max(IMPORTANCE_MAX).default(IMPORTANCE_DEFAULT),
     tags: z.array(z.string()).default([]),
     status: z.enum(STATUSES).default("canon"),
     time: z.string().optional(),
@@ -623,6 +625,7 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     territory: { layers: DEFAULT_LAYERS, zones: [...zones.values()], coverages },
     polity,
     blocks: { slots: DEFAULT_SLOTS, blocks: DEFAULT_BLOCKS, picks, presets: DEFAULT_PRESETS },
+    importanceScale: IMPORTANCE_MAX,
   });
   return { data, calendars, dateContext, levelOf };
 }

@@ -6,6 +6,10 @@ import Database from "better-sqlite3";
 import { ulid } from "ulid";
 import {
   BY_TYPE,
+  IMPORTANCE_MAX,
+  SCALE_RENAMES,
+  SCALE_SLOTS,
+  fromStars,
   KIND_PATHS,
   type Calendar,
   CalendarSchema,
@@ -123,7 +127,7 @@ interface EntryRow {
   summary: string;
   body: string | null;
   body_text: string;
-  importance: number;
+  level: number;
   status: string;
   time_start: number | null;
   time_end: number | null;
@@ -739,7 +743,37 @@ export class WorldDb {
             .run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0, k.persistence);
         this.setMeta("faith-fields-added", "1");
       }
+      if (this.getMeta("scale-banks") === undefined) {
+        this.upgradeScaleBanks();
+        this.setMeta("scale-banks", "1");
+      }
     })();
+  }
+
+  /**
+   * Notability (people and places) and Reach (groups) move onto the ten importance levels: the
+   * new levels join the library, picks of the old blocks move to the level each became, and the
+   * old blocks go.
+   */
+  private upgradeScaleBanks(): void {
+    const slots = new Set(this.blocks.slots().map((x) => x.id));
+    const scale = DEFAULT_BLOCKS.filter((b) => b.slot in SCALE_SLOTS && slots.has(b.slot));
+    if (!scale.length) return;
+    this.blocks.addLibrary({ slots: [], blocks: scale, presets: [] });
+    const setBlock = this.db.prepare("UPDATE blocks SET name = ?, meaning = ?, sort = ? WHERE id = ?");
+    scale.forEach((b, i) => setBlock.run(b.name, b.meaning, i, b.id));
+    for (const [from, to] of Object.entries(SCALE_RENAMES)) {
+      if (!scale.some((b) => b.id === to)) continue;
+      this.db.prepare("UPDATE picks SET block = ? WHERE block = ?").run(to, from);
+      this.db.prepare("DELETE FROM blocks WHERE id = ?").run(from);
+      const presets = this.db
+        .prepare("SELECT id, blocks FROM presets WHERE blocks LIKE ?")
+        .all(`%"${from}"%`) as { id: string; blocks: string }[];
+      for (const p of presets)
+        this.db
+          .prepare("UPDATE presets SET blocks = ? WHERE id = ?")
+          .run(JSON.stringify((JSON.parse(p.blocks) as string[]).map((x) => (x === from ? to : x))), p.id);
+    }
   }
 
   /**
@@ -951,7 +985,7 @@ export class WorldDb {
         insKind.run(k.id, k.forward, k.reverse, k.category, k.symmetric ? 1 : 0, k.persistence);
 
       const insEntry = this.db.prepare(`INSERT INTO entries
-        (id, type, title, summary, body, body_text, importance, status, time_start, time_end, time_start_span, time_end_span, start_kind, end_kind, created_at, updated_at)
+        (id, type, title, summary, body, body_text, level, status, time_start, time_end, time_start_span, time_end_span, start_kind, end_kind, created_at, updated_at)
         VALUES (@id, @type, @title, @summary, @body, @body_text, @importance, @status, @time_start, @time_end, @time_start_span, @time_end_span, @start_kind, @end_kind, @at, @at)`);
       const at = now();
       for (const e of data.entries) {
@@ -962,7 +996,8 @@ export class WorldDb {
           summary: e.summary,
           body: json(e.body),
           body_text: extractText(e.body),
-          importance: e.importance,
+          // Exports from before the ten-level scale carry 1-5 stars.
+          importance: data.importanceScale === IMPORTANCE_MAX ? e.importance : fromStars(e.importance),
           status: e.status,
           time_start: e.time?.start ?? null,
           time_end: e.time?.end ?? null,
@@ -1067,6 +1102,7 @@ export class WorldDb {
     const spanned = <T extends SpannedRow>(sql: string) => this.db.prepare(sql).all() as T[];
     return WorldDataSchema.parse({
       name: this.name,
+      importanceScale: IMPORTANCE_MAX,
       calendars: this.calendars(),
       types: this.types(),
       relationKinds: this.relationKinds(),
@@ -1433,7 +1469,7 @@ export class WorldDb {
       type: row.type,
       title: row.title,
       summary: row.summary,
-      importance: row.importance,
+      importance: row.level,
       status: row.status as Entry["status"],
       tags,
       aliases,
@@ -1780,7 +1816,7 @@ export class WorldDb {
       .map((t) => t.id);
     return this.db
       .prepare(
-        `SELECT id, type, title, summary, importance, status FROM entries
+        `SELECT id, type, title, summary, level AS importance, status FROM entries
          WHERE time_start IS NULL AND start_kind <> 'beginning' AND type NOT IN (${meta.map(() => "?").join(", ") || "''"})
          ORDER BY title COLLATE NOCASE`,
       )
@@ -1803,7 +1839,7 @@ export class WorldDb {
     }
     if (patch.title !== undefined) set("title", patch.title);
     if (patch.summary !== undefined) set("summary", patch.summary);
-    if (patch.importance !== undefined) set("importance", patch.importance);
+    if (patch.importance !== undefined) set("level", patch.importance);
     if (patch.status !== undefined) set("status", patch.status);
     if (patch.body !== undefined) {
       set("body", json(patch.body));
@@ -2365,7 +2401,7 @@ export class WorldDb {
     ).n;
     const items = this.db
       .prepare(
-        `SELECT id, type, title, summary, importance, status FROM entries e ${clause}
+        `SELECT id, type, title, summary, level AS importance, status FROM entries e ${clause}
          ORDER BY e.title COLLATE NOCASE LIMIT @limit OFFSET @offset`,
       )
       .all(params) as EntrySummary[];
@@ -2556,7 +2592,7 @@ export class WorldDb {
     if (!via.size) return [];
     const rows = this.db
       .prepare(
-        `SELECT id, type, title, summary, importance, status FROM entries
+        `SELECT id, type, title, summary, level AS importance, status FROM entries
          WHERE id IN (SELECT value FROM json_each(?)) ORDER BY title COLLATE NOCASE`,
       )
       .all(JSON.stringify([...via.keys()])) as EntrySummary[];
@@ -2649,19 +2685,19 @@ export class WorldDb {
       words.length
         ? this.db
             .prepare(
-              `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status,
+              `SELECT e.id, e.type, e.title, e.summary, e.level AS importance, e.status,
                 snippet(entries_fts, 4, '[', ']', '…', 12) AS snippet, ${present}
          FROM entries_fts JOIN entries e ON e.id = entries_fts.id
          WHERE entries_fts MATCH @match ${where.map((w) => `AND ${w}`).join(" ")}
-         ORDER BY bm25(entries_fts, 0, 10, 8, 3, 1), e.importance DESC
+         ORDER BY bm25(entries_fts, 0, 10, 8, 3, 1), e.level DESC
          LIMIT @limit`,
             )
             .all({ ...params, match: words.map((w) => `"${w}"*`).join(" ") })
         : this.db
             .prepare(
-              `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, '' AS snippet, ${present}
+              `SELECT e.id, e.type, e.title, e.summary, e.level AS importance, e.status, '' AS snippet, ${present}
          FROM entries e WHERE ${where.join(" AND ")}
-         ORDER BY e.importance DESC, e.title COLLATE NOCASE LIMIT @limit`,
+         ORDER BY e.level DESC, e.title COLLATE NOCASE LIMIT @limit`,
             )
             .all(params)
     ) as (SearchHit & { present: number })[];
@@ -2754,10 +2790,10 @@ export class WorldDb {
   childrenAt(id: string, t: number): EntrySummary[] {
     return this.db
       .prepare(
-        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status FROM placements p JOIN entries e ON e.id = p.entry_id
+        `SELECT e.id, e.type, e.title, e.summary, e.level AS importance, e.status FROM placements p JOIN entries e ON e.id = p.entry_id
          WHERE p.parent_id = @id AND ${validAt("p")}
            AND (e.time_start IS NULL OR e.time_start <= @t) AND (e.time_end IS NULL OR e.time_end > @t)
-         ORDER BY e.importance DESC, e.title COLLATE NOCASE`,
+         ORDER BY e.level DESC, e.title COLLATE NOCASE`,
       )
       .all({ id, t }) as EntrySummary[];
   }
@@ -2826,7 +2862,7 @@ export class WorldDb {
   backlinks(id: string): EntrySummary[] {
     return this.db
       .prepare(
-        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status FROM mentions m JOIN entries e ON e.id = m.from_id
+        `SELECT e.id, e.type, e.title, e.summary, e.level AS importance, e.status FROM mentions m JOIN entries e ON e.id = m.from_id
          WHERE m.to_id = ? ORDER BY e.title COLLATE NOCASE`,
       )
       .all(id) as EntrySummary[];
@@ -2842,7 +2878,7 @@ export class WorldDb {
   subEvents(id: string) {
     return this.db
       .prepare(
-        `SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, e.time_start_span, e.time_end_span FROM event_details d
+        `SELECT e.id, e.type, e.title, e.summary, e.level AS importance, e.status, e.time_start_span, e.time_end_span FROM event_details d
          JOIN entries e ON e.id = d.entry_id WHERE d.parent_event_id = ? ORDER BY e.time_start`,
       )
       .all(id) as (EntrySummary & { time_start_span: string | null; time_end_span: string | null })[];
@@ -2857,9 +2893,9 @@ export class WorldDb {
            UNION SELECT p.entry_id, sub.depth + 1 FROM placements p JOIN sub ON p.parent_id = sub.id WHERE sub.depth < 50
          )
          SELECT * FROM (
-           SELECT e.id, e.type, e.title, e.summary, e.importance, e.status, e.time_start, e.time_start_span, e.time_end_span FROM event_details d
+           SELECT e.id, e.type, e.title, e.summary, e.level AS importance, e.status, e.time_start, e.time_start_span, e.time_end_span FROM event_details d
            JOIN entries e ON e.id = d.entry_id WHERE d.location_id IN (SELECT id FROM sub)
-           ORDER BY e.importance DESC, e.time_start LIMIT @limit
+           ORDER BY e.level DESC, e.time_start LIMIT @limit
          ) ORDER BY time_start`,
       )
       .all({ id: placeId, limit }) as (EntrySummary & {

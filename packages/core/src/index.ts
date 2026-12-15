@@ -21,3 +21,4 @@ export * from "./legacy-types.js";
 export * from "./group-banks.js";
 export * from "./holdings.js";
 export * from "./classify.js";
+export * from "./importance.js";

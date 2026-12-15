@@ -3,7 +3,7 @@
     "key": "charles-v",
     "type": "character",
     "title": "Charles V",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1500-02-24..julian:1558-09-21",
     "tags": ["ruler"],
     "fields": {
@@ -19,7 +19,7 @@
     "key": "ferdinand-i",
     "type": "character",
     "title": "Ferdinand I",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1503-03-10..julian:1564-07-25",
     "tags": ["ruler"],
     "summary": "Brother of Charles V, first Habsburg ruler of Austria, Bohemia and Hungary."
@@ -28,7 +28,7 @@
     "key": "philip-ii-of-spain",
     "type": "character",
     "title": "Philip II of Spain",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1527-05-21..1598-09-13",
     "tags": ["ruler"],
     "summary": "King of Spain and Portugal at the height of Spanish power."
@@ -38,7 +38,7 @@
     "type": "character",
     "title": "John of Austria",
     "aliases": [{ "name": "Don John" }],
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1547-02-24..1578-10-01",
     "tags": ["general"],
     "summary": "Natural son of Charles V, victor of Lepanto."
@@ -47,7 +47,7 @@
     "key": "francis-i",
     "type": "character",
     "title": "Francis I of France",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1494-09-12..julian:1547-03-31",
     "tags": ["ruler"],
     "summary": "Renaissance king of France, rival of Charles V."
@@ -56,7 +56,7 @@
     "key": "henry-ii-of-france",
     "type": "character",
     "title": "Henry II of France",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1519-03-31..julian:1559-07-10",
     "tags": ["ruler"],
     "summary": "King of France, killed in a joust."
@@ -65,7 +65,7 @@
     "key": "catherine-de-medici",
     "type": "character",
     "title": "Catherine de' Medici",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1519-04-13..1589-01-05",
     "tags": ["ruler"],
     "summary": "Queen of France and mother of three kings."
@@ -75,7 +75,7 @@
     "type": "character",
     "title": "Henry IV of France",
     "aliases": [{ "name": "Henry of Navarre", "time": "julian:1553-12-13..1589-08-01" }],
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1553-12-13..1610-05-14",
     "tags": ["ruler"],
     "summary": "First Bourbon king of France, author of the Edict of Nantes."
@@ -84,7 +84,7 @@
     "key": "louis-xiii",
     "type": "character",
     "title": "Louis XIII",
-    "importance": 3,
+    "importance": 5,
     "time": "1601-09-27..1643-05-14",
     "tags": ["ruler"],
     "summary": "King of France, who governed with Cardinal Richelieu."
@@ -93,7 +93,7 @@
     "key": "richelieu",
     "type": "character",
     "title": "Cardinal Richelieu",
-    "importance": 3,
+    "importance": 5,
     "time": "1585-09-09..1642-12-04",
     "tags": ["statesman", "religious-figure"],
     "summary": "Chief minister of Louis XIII."
@@ -102,7 +102,7 @@
     "key": "henry-viii",
     "type": "character",
     "title": "Henry VIII",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1491-06-28..julian:1547-01-28",
     "tags": ["ruler"],
     "summary": "Tudor king who broke with Rome."
@@ -111,7 +111,7 @@
     "key": "mary-i-of-england",
     "type": "character",
     "title": "Mary I of England",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1516-02-18..julian:1558-11-17",
     "tags": ["ruler"],
     "summary": "Catholic queen of England, wife of Philip II."
@@ -120,7 +120,7 @@
     "key": "mary-queen-of-scots",
     "type": "character",
     "title": "Mary, Queen of Scots",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1542-12-08..julian:1587-02-08",
     "tags": ["ruler"],
     "summary": "Queen of Scotland, executed in England."
@@ -129,7 +129,7 @@
     "key": "james-i",
     "type": "character",
     "title": "James VI and I",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1566-06-19..julian:1625-03-27",
     "tags": ["ruler"],
     "summary": "King of Scotland, then also of England from 1603."
@@ -138,7 +138,7 @@
     "key": "charles-i-of-england",
     "type": "character",
     "title": "Charles I of England",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1600-11-19..julian:1649-01-30",
     "tags": ["ruler"],
     "summary": "Stuart king executed after the Civil War."
@@ -147,7 +147,7 @@
     "key": "oliver-cromwell",
     "type": "character",
     "title": "Oliver Cromwell",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1599-04-25..julian:1658-09-03",
     "tags": ["general", "statesman"],
     "summary": "Parliamentary general and Lord Protector."
@@ -156,7 +156,7 @@
     "key": "charles-ii-of-england",
     "type": "character",
     "title": "Charles II of England",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1630-05-29..julian:1685-02-06",
     "tags": ["ruler"],
     "summary": "King restored in 1660."
@@ -166,7 +166,7 @@
     "type": "character",
     "title": "William the Silent",
     "aliases": [{ "name": "William of Orange" }],
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1533-04-24..1584-07-10",
     "tags": ["statesman"],
     "summary": "Leader of the Dutch revolt against Spain."
@@ -175,7 +175,7 @@
     "key": "gustavus-adolphus",
     "type": "character",
     "title": "Gustavus Adolphus",
-    "importance": 4,
+    "importance": 7,
     "time": "1594-12-19..1632-11-16",
     "tags": ["ruler", "general"],
     "summary": "King of Sweden and Protestant champion in the Thirty Years' War."
@@ -184,7 +184,7 @@
     "key": "christina-of-sweden",
     "type": "character",
     "title": "Christina of Sweden",
-    "importance": 3,
+    "importance": 5,
     "time": "1626-12-18..1689-04-19",
     "tags": ["ruler"],
     "summary": "Queen of Sweden who abdicated and became Catholic."
@@ -193,7 +193,7 @@
     "key": "ferdinand-ii",
     "type": "character",
     "title": "Ferdinand II",
-    "importance": 3,
+    "importance": 5,
     "time": "1578-07-09..1637-02-15",
     "tags": ["ruler"],
     "summary": "Holy Roman Emperor whose policies started the Thirty Years' War."
@@ -202,7 +202,7 @@
     "key": "leopold-i",
     "type": "character",
     "title": "Leopold I",
-    "importance": 3,
+    "importance": 5,
     "time": "1640-06-09..1705-05-05",
     "tags": ["ruler"],
     "summary": "Holy Roman Emperor during the siege of Vienna."
@@ -211,7 +211,7 @@
     "key": "sigismund-ii-augustus",
     "type": "character",
     "title": "Sigismund II Augustus",
-    "importance": 2,
+    "importance": 4,
     "time": "julian:1520-08-01..julian:1572-07-07",
     "tags": ["ruler"],
     "summary": "Last Jagiellonian king of Poland."
@@ -220,7 +220,7 @@
     "key": "john-iii-sobieski",
     "type": "character",
     "title": "John III Sobieski",
-    "importance": 3,
+    "importance": 5,
     "time": "1629-08-17..1696-06-17",
     "tags": ["ruler", "general"],
     "summary": "King of Poland who relieved Vienna in 1683."
@@ -229,7 +229,7 @@
     "key": "kara-mustafa",
     "type": "character",
     "title": "Kara Mustafa Pasha",
-    "importance": 2,
+    "importance": 4,
     "time": "1634..1683-12-25",
     "tags": ["general", "statesman"],
     "summary": "Ottoman grand vizier who besieged Vienna."
@@ -238,7 +238,7 @@
     "key": "pius-v",
     "type": "character",
     "title": "Pope Pius V",
-    "importance": 2,
+    "importance": 4,
     "time": "julian:1504-01-17..julian:1572-05-01",
     "tags": ["religious-figure"],
     "summary": "Pope who formed the Holy League."
@@ -248,7 +248,7 @@
     "type": "character",
     "title": "Ivan the Terrible",
     "aliases": [{ "name": "Ivan IV" }],
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1530-08-25..julian:1584-03-28",
     "tags": ["ruler"],
     "summary": "First Tsar of Russia."
@@ -257,7 +257,7 @@
     "key": "frederick-william",
     "type": "character",
     "title": "Frederick William, the Great Elector",
-    "importance": 3,
+    "importance": 5,
     "time": "1620-02-16..1688-05-09",
     "tags": ["ruler"],
     "summary": "Elector who rebuilt Brandenburg-Prussia."
@@ -266,7 +266,7 @@
     "key": "copernicus",
     "type": "character",
     "title": "Nicolaus Copernicus",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1473-02-19..julian:1543-05-24",
     "tags": ["scientist"],
     "summary": "Astronomer who put the Sun at the centre."
@@ -275,7 +275,7 @@
     "key": "galileo",
     "type": "character",
     "title": "Galileo Galilei",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1564-02-15..1642-01-08",
     "tags": ["scientist"],
     "body": "Galileo turned a telescope to the sky in 1609 and defended the system of [[copernicus]]. Court mathematician of the [[grand-duchy-of-tuscany]], he was tried in [[rome]] in 1633.",
@@ -285,7 +285,7 @@
     "key": "michelangelo",
     "type": "character",
     "title": "Michelangelo",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:1475-03-06..julian:1564-02-18",
     "tags": ["artist"],
     "summary": "Sculptor, painter and architect."
@@ -294,7 +294,7 @@
     "key": "machiavelli",
     "type": "character",
     "title": "Niccolò Machiavelli",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1469-05-03..julian:1527-06-21",
     "tags": ["statesman", "writer"],
     "summary": "Florentine diplomat, author of The Prince."
@@ -303,7 +303,7 @@
     "key": "erasmus",
     "type": "character",
     "title": "Erasmus",
-    "importance": 3,
+    "importance": 5,
     "time": "c.1466..julian:1536-07-12",
     "tags": ["writer"],
     "summary": "Humanist scholar of Rotterdam."
@@ -312,7 +312,7 @@
     "key": "john-calvin",
     "type": "character",
     "title": "John Calvin",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1509-07-10..julian:1564-05-27",
     "tags": ["religious-figure"],
     "summary": "Reformer of Geneva."
@@ -321,7 +321,7 @@
     "key": "ignatius-of-loyola",
     "type": "character",
     "title": "Ignatius of Loyola",
-    "importance": 3,
+    "importance": 5,
     "time": "c.1491..julian:1556-07-31",
     "tags": ["religious-figure"],
     "summary": "Founder of the Jesuits."
@@ -330,7 +330,7 @@
     "key": "cervantes",
     "type": "character",
     "title": "Miguel de Cervantes",
-    "importance": 3,
+    "importance": 5,
     "time": "julian:1547-09-29..1616-04-22",
     "tags": ["writer"],
     "summary": "Author of Don Quixote, wounded at Lepanto."
@@ -339,7 +339,7 @@
     "key": "shakespeare",
     "type": "character",
     "title": "William Shakespeare",
-    "importance": 4,
+    "importance": 7,
     "time": "julian:c.1564-04-23..julian:1616-04-23",
     "tags": ["writer"],
     "summary": "English playwright. He died on 23 April 1616 in the Julian calendar, eleven days after Cervantes."
@@ -348,7 +348,7 @@
     "key": "rembrandt",
     "type": "character",
     "title": "Rembrandt",
-    "importance": 3,
+    "importance": 5,
     "time": "1606-07-15..1669-10-04",
     "tags": ["artist"],
     "summary": "Painter of the Dutch Golden Age."
@@ -357,7 +357,7 @@
     "key": "descartes",
     "type": "character",
     "title": "René Descartes",
-    "importance": 3,
+    "importance": 5,
     "time": "1596-03-31..1650-02-11",
     "tags": ["scientist", "philosopher"],
     "summary": "Philosopher who died at Queen Christina's court."

@@ -1,6 +1,13 @@
 /** Shapes accepted by the API when creating or editing entries. Dates are text (see @lore/core dates). */
 import { z } from "zod";
-import { EndKindSchema, FieldValueSchema, STATUSES, StartKindSchema, TRANSITION_KINDS } from "@lore/core";
+import {
+  EndKindSchema,
+  FieldValueSchema,
+  IMPORTANCE_MAX,
+  STATUSES,
+  StartKindSchema,
+  TRANSITION_KINDS,
+} from "@lore/core";
 
 const timeText = z.string().max(200);
 
@@ -10,7 +17,7 @@ export const EntryPatchSchema = z
     title: z.string().trim().min(1).max(300).optional(),
     summary: z.string().max(2000).optional(),
     body: z.unknown().optional(),
-    importance: z.number().int().min(1).max(5).optional(),
+    importance: z.number().int().min(1).max(IMPORTANCE_MAX).optional(),
     status: z.enum(STATUSES).optional(),
     tags: z.array(z.string().trim().min(1).max(60)).max(100).optional(),
     /** Lifespan or date, e.g. "356 BC..323 BC". Empty text clears it. */

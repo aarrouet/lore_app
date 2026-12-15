@@ -11,7 +11,7 @@ import { TerritorySections } from "../components/Territory.js";
 import { PolitySections } from "../components/Polity.js";
 import { BlocksSection } from "../components/Blocks.js";
 import { ResearchTags } from "../components/ResearchTags.js";
-import { PERSON_RELATION_KINDS } from "@lore/core";
+import { IMPORTANCE_LEVELS, PERSON_RELATION_KINDS, importanceName } from "@lore/core";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 
 export function EntryPage() {
@@ -228,7 +228,9 @@ function Infobox({ view, link }: { view: EntryView; link: (r: Ref) => React.Reac
           </>
         )}
         <dt>Importance</dt>
-        <dd>{"★".repeat(entry.importance)}</dd>
+        <dd title={IMPORTANCE_LEVELS.find((l) => l.value === entry.importance)?.meaning}>
+          {importanceName(entry.importance)}
+        </dd>
       </dl>
     </aside>
   );

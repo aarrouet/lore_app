@@ -4,7 +4,7 @@
     "type": "world",
     "title": "Earth",
     "time": "10000 BC..",
-    "importance": 5,
+    "importance": 9,
     "summary": "The test world: our own planet, from 401 BC to 1900."
   },
   {
@@ -12,7 +12,7 @@
     "type": "continent",
     "title": "Europe",
     "time": "10000 BC..",
-    "importance": 5,
+    "importance": 9,
     "parents": [
       {
         "key": "earth"
@@ -25,7 +25,7 @@
     "type": "continent",
     "title": "Asia",
     "time": "10000 BC..",
-    "importance": 5,
+    "importance": 9,
     "parents": [
       {
         "key": "earth"
@@ -38,7 +38,7 @@
     "type": "continent",
     "title": "Africa",
     "time": "10000 BC..",
-    "importance": 5,
+    "importance": 9,
     "parents": [
       {
         "key": "earth"
@@ -51,7 +51,7 @@
     "type": "continent",
     "title": "The Americas",
     "time": "10000 BC..",
-    "importance": 5,
+    "importance": 9,
     "parents": [
       {
         "key": "earth"
@@ -64,7 +64,7 @@
     "type": "region",
     "title": "Italy",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "europe"
@@ -77,7 +77,7 @@
     "type": "region",
     "title": "Greece",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "europe"
@@ -90,7 +90,7 @@
     "type": "region",
     "title": "Balkans",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "europe"
@@ -103,7 +103,7 @@
     "type": "region",
     "title": "France",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "europe"
@@ -122,7 +122,7 @@
     "type": "region",
     "title": "Iberian Peninsula",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "europe"
@@ -135,7 +135,7 @@
     "type": "region",
     "title": "British Isles",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "europe"
@@ -148,7 +148,7 @@
     "type": "region",
     "title": "Germany",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "europe"
@@ -167,7 +167,7 @@
     "type": "region",
     "title": "Low Countries",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "europe"
@@ -180,7 +180,7 @@
     "type": "region",
     "title": "Central Europe",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "europe"
@@ -193,7 +193,7 @@
     "type": "region",
     "title": "Russia",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "europe"
@@ -206,7 +206,7 @@
     "type": "region",
     "title": "Anatolia",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "asia"
@@ -219,7 +219,7 @@
     "type": "region",
     "title": "Levant",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "asia"
@@ -232,7 +232,7 @@
     "type": "region",
     "title": "Mesopotamia",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "asia"
@@ -245,7 +245,7 @@
     "type": "region",
     "title": "Persia",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "asia"
@@ -258,7 +258,7 @@
     "type": "region",
     "title": "Arabia",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "asia"
@@ -271,7 +271,7 @@
     "type": "region",
     "title": "India",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "asia"
@@ -284,7 +284,7 @@
     "type": "region",
     "title": "China",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "asia"
@@ -297,7 +297,7 @@
     "type": "region",
     "title": "Mongolia",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "asia"
@@ -310,7 +310,7 @@
     "type": "region",
     "title": "Japan",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "asia"
@@ -323,7 +323,7 @@
     "type": "region",
     "title": "Egypt",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "africa"
@@ -336,7 +336,7 @@
     "type": "region",
     "title": "North Africa",
     "time": "10000 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "africa"
@@ -349,7 +349,7 @@
     "type": "region",
     "title": "North America",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "americas"
@@ -362,7 +362,7 @@
     "type": "region",
     "title": "Mesoamerica",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "americas"
@@ -375,7 +375,7 @@
     "type": "region",
     "title": "Andes",
     "time": "10000 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "americas"
@@ -387,7 +387,7 @@
     "key": "rome",
     "type": "city",
     "title": "Rome",
-    "importance": 5,
+    "importance": 9,
     "time": "c.753 BC..",
     "parents": [
       {
@@ -417,7 +417,7 @@
     "key": "venice",
     "type": "city",
     "title": "Venice",
-    "importance": 3,
+    "importance": 5,
     "time": "c.421..",
     "parents": [
       {
@@ -432,7 +432,7 @@
     "type": "city",
     "title": "Athens",
     "time": "c.1400 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "greece"
@@ -444,7 +444,7 @@
     "key": "constantinople",
     "type": "city",
     "title": "Constantinople",
-    "importance": 5,
+    "importance": 9,
     "time": "c.657 BC..",
     "parents": [
       {
@@ -468,7 +468,7 @@
     "key": "paris",
     "type": "city",
     "title": "Paris",
-    "importance": 5,
+    "importance": 9,
     "time": "c.250 BC..",
     "parents": [
       {
@@ -501,7 +501,7 @@
     "type": "city",
     "title": "Orléans",
     "time": "c.100 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "france"
@@ -513,7 +513,7 @@
     "key": "london",
     "type": "city",
     "title": "London",
-    "importance": 5,
+    "importance": 9,
     "time": "c.47..",
     "parents": [
       {
@@ -534,7 +534,7 @@
     "type": "city",
     "title": "Hastings",
     "time": "c.771..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "british-isles"
@@ -547,7 +547,7 @@
     "type": "city",
     "title": "Córdoba",
     "time": "c.169 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "iberia"
@@ -560,7 +560,7 @@
     "type": "city",
     "title": "Wittenberg",
     "time": "1180..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "germany"
@@ -573,7 +573,7 @@
     "type": "city",
     "title": "Waterloo",
     "time": "c.1102..",
-    "importance": 2,
+    "importance": 4,
     "parents": [
       {
         "key": "low-countries"
@@ -586,7 +586,7 @@
     "type": "city",
     "title": "Vienna",
     "time": "c.15 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "central-europe"
@@ -599,7 +599,7 @@
     "key": "moscow",
     "type": "city",
     "title": "Moscow",
-    "importance": 4,
+    "importance": 7,
     "time": "1147..",
     "parents": [
       {
@@ -613,7 +613,7 @@
     "key": "saint-petersburg",
     "type": "city",
     "title": "Saint Petersburg",
-    "importance": 4,
+    "importance": 7,
     "time": "1703-05-27..",
     "parents": [
       {
@@ -634,7 +634,7 @@
     "type": "city",
     "title": "Jerusalem",
     "time": "c.3000 BC..",
-    "importance": 5,
+    "importance": 9,
     "parents": [
       {
         "key": "levant"
@@ -647,7 +647,7 @@
     "type": "city",
     "title": "Babylon",
     "time": "c.2300 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "mesopotamia"
@@ -659,7 +659,7 @@
     "key": "baghdad",
     "type": "city",
     "title": "Baghdad",
-    "importance": 4,
+    "importance": 7,
     "time": "762..",
     "parents": [
       {
@@ -674,7 +674,7 @@
     "type": "city",
     "title": "Mecca",
     "time": "c.400..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "arabia"
@@ -687,7 +687,7 @@
     "type": "city",
     "title": "Medina",
     "time": "c.600 BC..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "arabia"
@@ -706,7 +706,7 @@
     "type": "city",
     "title": "Delhi",
     "time": "c.736..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "india"
@@ -720,7 +720,7 @@
     "type": "city",
     "title": "Xianyang",
     "time": "350 BC..206 BC",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "china"
@@ -733,7 +733,7 @@
     "type": "city",
     "title": "Beijing",
     "time": "c.1045 BC..",
-    "importance": 4,
+    "importance": 7,
     "parents": [
       {
         "key": "china"
@@ -756,7 +756,7 @@
     "key": "karakorum",
     "type": "city",
     "title": "Karakorum",
-    "importance": 3,
+    "importance": 5,
     "time": "1220..",
     "parents": [
       {
@@ -769,7 +769,7 @@
     "key": "kyoto",
     "type": "city",
     "title": "Kyoto",
-    "importance": 4,
+    "importance": 7,
     "time": "794..",
     "parents": [
       {
@@ -783,7 +783,7 @@
     "key": "alexandria",
     "type": "city",
     "title": "Alexandria",
-    "importance": 4,
+    "importance": 7,
     "time": "c.331 BC..",
     "parents": [
       {
@@ -797,7 +797,7 @@
     "key": "mexico-city",
     "type": "city",
     "title": "Mexico City",
-    "importance": 4,
+    "importance": 7,
     "time": "1325..",
     "parents": [
       {
@@ -818,7 +818,7 @@
     "type": "city",
     "title": "Cusco",
     "time": "c.1100..",
-    "importance": 3,
+    "importance": 5,
     "parents": [
       {
         "key": "andes"
@@ -831,7 +831,7 @@
     "key": "philadelphia",
     "type": "city",
     "title": "Philadelphia",
-    "importance": 3,
+    "importance": 5,
     "time": "1682..",
     "parents": [
       {

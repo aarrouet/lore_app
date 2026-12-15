@@ -5,6 +5,7 @@
  * The server will answer the same questions with SQL; its tests compare
  * against these functions on the Earth test world.
  */
+import { IMPORTANCE_DEFAULT, IMPORTANCE_MAX } from "./importance.js";
 import { LEGACY_TYPES, kindBlocks } from "./legacy-types.js";
 import { z } from "zod";
 import { CalendarSchema } from "./calendar.js";
@@ -49,7 +50,8 @@ export const EntrySchema = z.object({
   title: z.string().min(1),
   aliases: z.array(AliasSchema).default([]),
   summary: z.string().default(""),
-  importance: z.number().int().min(1).max(5).default(3),
+  /** How far the entry matters, 1 (insignificant) to 10 (cosmic): see IMPORTANCE_LEVELS. */
+  importance: z.number().int().min(1).max(IMPORTANCE_MAX).default(IMPORTANCE_DEFAULT),
   tags: z.array(z.string()).default([]),
   status: z.enum(STATUSES).default("canon"),
   /** Lifespan, or for an event: when it happened. */
@@ -135,13 +137,18 @@ export const WorldDataSchema = z.object({
   polity: PolityDataSchema.default(PolityDataSchema.parse({})),
   /** Slots, blocks, dated picks and presets: traditions, tenets, laws, traits. */
   blocks: BlockDataSchema.default(BlockDataSchema.parse({})),
+  /**
+   * 10 when importance runs from 1 to 10 (see IMPORTANCE_LEVELS). Exports from before carry
+   * none: their 1-5 stars are converted on import.
+   */
+  importanceScale: z.literal(IMPORTANCE_MAX).optional(),
   /** Research tags added by hand; automatic ones come from members, fields and the like. */
   researchTags: z.array(ResearchTagSchema).default([]),
 });
 export type WorldData = z.infer<typeof WorldDataSchema>;
 
 /** Minimum importance shown by default, by depth of the scope in the place tree. */
-export const DEFAULT_DETAIL_BY_DEPTH: readonly number[] = [4, 4, 3, 1];
+export const DEFAULT_DETAIL_BY_DEPTH: readonly number[] = [7, 7, 5, 2];
 
 export function detailThresholdForDepth(
   depth: number,
@@ -789,9 +796,10 @@ export class WorldIndex {
     }
     let threshold = q.minImportance ?? detailThresholdForDepth(depth);
     const visible = () => candidates.filter((e) => e.importance >= threshold);
-    while (q.maxEvents !== undefined && visible().length > q.maxEvents && threshold < 5) threshold++;
+    while (q.maxEvents !== undefined && visible().length > q.maxEvents && threshold < IMPORTANCE_MAX)
+      threshold++;
     const events = visible().sort(byStart);
-    const context = q.scope === undefined ? [] : outside.filter((e) => e.importance >= 5).sort(byStart);
+    const context = q.scope === undefined ? [] : outside.filter((e) => e.importance >= 9).sort(byStart);
     return { events, context, threshold, hiddenCount: candidates.length - events.length };
   }
 

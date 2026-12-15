@@ -5,6 +5,7 @@
  * character picks traits. Natures and callings are blocks too, so a world can rename, hide or
  * add them in the library; banks that belong to one nature or calling open only with it.
  */
+import { scaleBlocks } from "./importance.js";
 import type { Block, Preset, Slot } from "./blocks.js";
 import type { FieldDef } from "./defaults.js";
 import { group, names, slot } from "./banks-kit.js";
@@ -153,14 +154,8 @@ export const PEOPLE_BLOCKS: readonly Block[] = [
     [C.game, "Game role", "Gameplay data kept apart from the lore: playable, companion, vendor..."],
   ]),
   // ---- A. Standing
-  ...group("notability", [
-    ["notability-world", "World-shaping", "Changes the course of the whole world."],
-    ["notability-realm", "Realm", "Matters to a whole realm or faith."],
-    ["notability-regional", "Regional", "Known across a region."],
-    ["notability-local", "Local", "Known in their town or valley."],
-    ["notability-minor", "Minor", "A name in someone else's story."],
-    ["notability-background", "Background", "Fills the world; rarely named."],
-  ]),
+  // How far they are known, on the importance scale every entry uses.
+  ...group("notability", scaleBlocks("notability")),
   ...group("estate", [
     ["estate-royalty", "Royalty", "Of a ruling house.", { incompatible: ["legal-enslaved"] }],
     ["estate-high-nobility", "High nobility", "Great lords, dukes and counts."],
