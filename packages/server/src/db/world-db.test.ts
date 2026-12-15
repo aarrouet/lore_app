@@ -163,7 +163,7 @@ describe("entries", () => {
       /no field "capital"/,
     );
     expect(() =>
-      w.updateEntry("vel-amara", { fields: [{ field: "climate", value: "Mild", time: "1000..1100" }] }),
+      w.updateEntry("vel-amara", { fields: [{ field: "climate", value: "Temperate", time: "1000..1100" }] }),
     ).toThrow(/does not change over time/);
     expect(() => w.updateEntry("vel-amara", { parents: [{ parent: "vel-amara" }] })).toThrow(/inside itself/);
     expect(() => w.updateEntry("vel-amara", { location: "vel-amara" })).toThrow(/Only events/);

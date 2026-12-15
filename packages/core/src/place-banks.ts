@@ -1136,6 +1136,18 @@ export const PLACE_PRESETS: readonly Preset[] = [
   },
 ];
 
+/** How a pass, a road or a stretch of land can be crossed through the year. */
+export const PASSABILITY = [
+  "Open all year",
+  "Hard in winter",
+  "Closed in winter",
+  "Closed in the wet season",
+  "Only in the dry season",
+  "Closed in summer",
+  "Only by special means",
+  "Impassable",
+];
+
 const f = (
   key: string,
   label: string,
@@ -1150,7 +1162,10 @@ export const PLACE_FIELDS: readonly FieldDef[] = [
   // Forms
   f("elevation", "Elevation", "text", [F.landform], 30),
   f("area", "Area", "text", [F.landform, F.waterbody], 31),
-  f("passability", "Passability by season", "text", [F.landform, F.route], 32),
+  {
+    ...f("passability", "Passability by season", "choice", [F.landform, F.route], 32),
+    options: [...PASSABILITY],
+  },
   f("source", "Source", "entry", [F.waterbody], 33),
   f("mouth", "Mouth", "entry", [F.waterbody], 34),
   f("depth", "Depth", "text", [F.waterbody, F.underground], 35),

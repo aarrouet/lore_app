@@ -572,6 +572,20 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
     if (def.kind === "entry") {
       if (typeof v.value !== "object") throw new Error(`Field ${v.entry}.${v.field} must link an entry`);
       missing(v.value.entry, `Field ${v.entry}.${v.field}`);
+      // A language for Languages spoken, a place for Place of death.
+      const target = typeOf.get(v.value.entry);
+      if (
+        def.targets?.length &&
+        target !== undefined &&
+        !def.targets.some((t) => {
+          for (let x: string | undefined = target; x !== undefined; x = typeParent.get(x))
+            if (x === t) return true;
+          return false;
+        })
+      )
+        throw new Error(
+          `Field ${v.entry}.${v.field} links ${v.value.entry}, a ${target}: it takes ${def.targets.join(" or ")}`,
+        );
     }
     if (def.kind === "number" && typeof v.value !== "number")
       throw new Error(`Field ${v.entry}.${v.field} must be a number`);

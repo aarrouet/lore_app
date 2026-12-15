@@ -78,7 +78,7 @@ test("a person's page shows family, partners and relationships, and edits them",
 test("an entry can exist since the beginning, or end at an unknown date", async ({ page }) => {
   await openEarth(page, "Earth bounds");
   await page.goto(page.url().replace(/\/w\/([^/?]+).*/, "/w/$1/new?type=deity"));
-  await page.getByLabel("Title").fill("The First Flame");
+  await page.getByLabel("Title", { exact: true }).fill("The First Flame");
   await page.getByLabel("Since the beginning").check();
   await page.getByRole("button", { name: "Save" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "The First Flame" })).toBeVisible();
