@@ -55,3 +55,22 @@ test("people banks: a nature opens its banks, levels are kept, and the list filt
   await expect(page.getByTestId("held-filter")).toContainText("Celibacy");
   await expect(page.getByRole("link", { name: "Cardinal Richelieu" })).toBeVisible();
 });
+
+test("place banks: a city is a Settlement, a port opens its banks, and climate flows down", async ({
+  page,
+}) => {
+  await openEarth(page, "Earth place banks");
+  await setDate(page, "1500");
+  await open(page, "Venice", "Venice");
+  await expect(page.getByTestId("profile-line")).toContainText("Settlement");
+  await expect(page.getByTestId("profile-line")).toContainText("Port");
+  const profile = page.getByRole("region", { name: "Profile" });
+  await expect(profile.getByTestId("slot-port-class")).toContainText("Harbour");
+  await expect(profile.getByTestId("slot-goods")).toContainText("Spices");
+  await expect(profile.getByTestId("slot-map-tier")).toContainText("Settlement");
+  // Florence picks no climate, so it shows Italy's.
+  await open(page, "Florence", "Florence");
+  await expect(profile.getByTestId("slot-place-climate").getByTestId("inherited")).toContainText(
+    "Mediterranean",
+  );
+});

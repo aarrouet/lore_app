@@ -10,6 +10,7 @@ import {
   compareSlots,
 } from "./blocks.js";
 import { DEFAULT_FIELDS } from "./defaults.js";
+import { FORM_PARENTS, PLACE_TYPE_DEFAULTS } from "./place-banks.js";
 
 const Y = 31_556_952;
 const range = (a: number | null, b: number | null) => ({
@@ -102,6 +103,36 @@ describe("the starting library", () => {
     }
     for (const f of DEFAULT_FIELDS)
       for (const w of f.when ?? []) expect(ids.has(w), `${f.key} opens with ${w}`).toBe(true);
+  });
+});
+
+describe("place banks", () => {
+  it("gives places 10 forms, 14 functions and about sixty banks in nine families", () => {
+    const place = DEFAULT_SLOTS.filter((s) => s.appliesTo.includes("place"));
+    expect(place.length).toBeGreaterThanOrEqual(60);
+    expect(new Set(place.map((s) => s.group))).toEqual(
+      new Set([
+        "Form and functions",
+        "Standing",
+        "Land and nature",
+        "Built form",
+        "Life",
+        "Supernatural",
+        "Renown",
+        "Function",
+        "Map presence",
+      ]),
+    );
+    expect(DEFAULT_BLOCKS.filter((b) => b.slot === "form")).toHaveLength(10);
+    expect(DEFAULT_BLOCKS.filter((b) => b.slot === "function").length).toBeGreaterThanOrEqual(13);
+    const ids = new Set(DEFAULT_BLOCKS.map((b) => b.id));
+    for (const proposal of Object.values(PLACE_TYPE_DEFAULTS))
+      for (const b of proposal) expect(ids.has(b), b).toBe(true);
+    for (const [form, parents] of Object.entries(FORM_PARENTS))
+      for (const x of [form, ...parents]) expect(ids.has(x), x).toBe(true);
+    // Climate flows down the tree; a ruin's condition does not.
+    expect(DEFAULT_SLOTS.find((s) => s.id === "place-climate")?.inherit).toBe(true);
+    expect(DEFAULT_SLOTS.find((s) => s.id === "condition")?.inherit).toBe(false);
   });
 });
 

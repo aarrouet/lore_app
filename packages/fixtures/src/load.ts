@@ -26,6 +26,7 @@ import {
   DEFAULT_RELATION_KINDS,
   type Zone,
   DEFAULT_TYPES,
+  PLACE_TYPE_DEFAULTS,
   TRANSITION_KINDS,
   type Transition,
   needsStartDate,
@@ -570,6 +571,21 @@ export function loadFixtureWorld(worldDir: string, options: { upTo?: string } = 
       throw new Error(`Field ${v.entry}.${v.field} must be a number`);
     if (def.kind === "choice" && !def.options?.includes(String(v.value))) {
       throw new Error(`Field ${v.entry}.${v.field}: "${String(v.value)}" is not one of its choices`);
+    }
+  }
+
+  // Places get the form, map tier and shape their type proposes, where they pick none themselves.
+  for (const e of entries) {
+    let proposal: readonly string[] | undefined;
+    for (let t: string | undefined = e.type; t !== undefined && !proposal; t = typeParent.get(t))
+      proposal = PLACE_TYPE_DEFAULTS[t];
+    if (!proposal) continue;
+    const used = new Set(picks.filter((p) => p.entry === e.id).map((p) => p.slot));
+    for (const id of proposal) {
+      const block = blockById.get(id)!;
+      if (used.has(block.slot)) continue;
+      picks.push({ id: `pick:${e.id}:${id}:type`, entry: e.id, slot: block.slot, block: id });
+      used.add(block.slot);
     }
   }
 

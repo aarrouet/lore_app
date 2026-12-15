@@ -2,6 +2,7 @@
 import { z } from "zod";
 import { PERSISTENCES } from "./relations.js";
 import { PEOPLE_FIELDS } from "./people-banks.js";
+import { PLACE_FIELDS } from "./place-banks.js";
 
 export const FAMILIES = [
   "place",
@@ -268,6 +269,7 @@ export const DEFAULT_FIELDS: readonly FieldDef[] = [
   f("thing", "material", "Material", "text", false, 1),
   f("life", "habitat", "Habitat", "text", false, 1),
   ...PEOPLE_FIELDS,
+  ...PLACE_FIELDS,
 ];
 
 /** Fields that apply to a type: its own plus those of every parent type, parents first. */

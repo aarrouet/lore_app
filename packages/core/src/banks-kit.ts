@@ -9,6 +9,8 @@ export interface SlotOptions {
   levels?: string[];
   authorOnly?: boolean;
   default?: string;
+  /** Picks flow down to children that pick nothing here (true unless said otherwise). */
+  inherit?: boolean;
 }
 
 export const slot = (
@@ -30,6 +32,7 @@ export const slot = (
   when: opts.when ?? [],
   levels: opts.levels ?? [],
   authorOnly: opts.authorOnly ?? false,
+  inherit: opts.inherit ?? true,
   ...(opts.softLimit ? { softLimit: opts.softLimit } : {}),
   ...(opts.default ? { default: opts.default } : {}),
 });

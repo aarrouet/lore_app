@@ -56,6 +56,12 @@ import {
   PEOPLE_PRESETS,
   PEOPLE_SLOTS,
   PERSON_SLOT_UPGRADES,
+  FORM_PARENTS,
+  PLACE_BLOCKS,
+  PLACE_FIELDS,
+  PLACE_PRESETS,
+  PLACE_SLOTS,
+  PLACE_TYPE_DEFAULTS,
   type Membership,
   coverageRange,
   memberKind,
@@ -264,6 +270,39 @@ export class WorldDb {
         ...rows("SELECT valid_start, valid_end FROM offices WHERE holder_id = ?"),
       ];
       return held.length ? undefined : "holds no reign or office during these dates";
+    }
+    if (rule === "form-parent" || rule === "needs-water") {
+      const life = this.entryInfo(entry)?.time;
+      const t = [range.start, life?.start, range.end !== null ? range.end - 1 : null, 0].find(
+        (x): x is number => x !== null && x !== undefined && Number.isFinite(x),
+      )!;
+      const chain = this.breadcrumbAt(entry, t);
+      const parentId = chain.length > 1 ? chain[chain.length - 2] : undefined;
+      const form = this.formAt(entry, t);
+      const name = (b: string) => this.blocks.blocks().find((x) => x.id === b)?.name ?? b;
+      if (rule === "form-parent") {
+        const allowed = FORM_PARENTS[form];
+        if (!parentId || !allowed?.length || !this.typeIsA(this.entryInfo(parentId)?.type ?? "", "place"))
+          return undefined;
+        const pf = this.formAt(parentId, t);
+        if (!pf || allowed.includes(pf)) return undefined;
+        const list = allowed.map(name);
+        const or = list.length > 1 ? `${list.slice(0, -1).join(", ")} or ${list[list.length - 1]}` : list[0];
+        return `a ${name(form)} usually sits inside a ${or}; ${this.entryInfo(parentId)?.title ?? parentId} is a ${name(pf)}`;
+      }
+      const watery = (id: string) => ["form-waterbody", "form-mobile"].includes(this.formAt(id, t));
+      const coast = (id: string) =>
+        this.blocks
+          .picks("WHERE entry_id = ? AND block = 'terrain-coast'", [id])
+          .some((p) => isValidAt(p.valid, t));
+      const near = [
+        ...chain,
+        ...this.childrenAt(entry, t).map((c) => c.id),
+        ...(parentId ? this.childrenAt(parentId, t).map((c) => c.id) : []),
+      ];
+      return near.some((id) => watery(id) || coast(id))
+        ? undefined
+        : "no sea, lake, river or coast here or next to it";
     }
     return undefined;
   }
@@ -574,6 +613,32 @@ export class WorldDb {
       if (this.getMeta("people-banks") === undefined) {
         this.upgradePeopleBanks();
         this.setMeta("people-banks", "1");
+      }
+      if (this.getMeta("place-banks") === undefined) {
+        if (this.types().some((t) => t.id === "place")) {
+          this.blocks.addLibrary({
+            slots: [...PLACE_SLOTS],
+            blocks: [...PLACE_BLOCKS],
+            presets: [...PLACE_PRESETS],
+          });
+          const insField = this.db.prepare(
+            "INSERT OR IGNORE INTO field_defs (type, key, label, kind, time_varying, options, sort, when_blocks) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+          );
+          for (const f of PLACE_FIELDS)
+            insField.run(
+              f.type,
+              f.key,
+              f.label,
+              f.kind,
+              f.timeVarying ? 1 : 0,
+              null,
+              f.sort,
+              JSON.stringify(f.when ?? []),
+            );
+        }
+        // Places with no form get the one their type proposes.
+        this.assignPlaceDefaults();
+        this.setMeta("place-banks", "1");
       }
       // Religion families and faiths come with upgradeTerritory (every missing default type);
       // here the faith fields and the "holy site of" relation kind.
@@ -895,6 +960,8 @@ export class WorldDb {
     this.upgradeTerritory();
     this.upgradePolities();
     this.upgradeBlocks();
+    // Imported places with no form get the one their type proposes.
+    this.db.transaction(() => this.assignPlaceDefaults())();
     // Every imported entry starts with one version, so later edits can be undone back to it.
     const insRev = this.db.prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)");
     this.db.transaction(() => {
@@ -1281,8 +1348,54 @@ export class WorldDb {
       const { id: _id, ...patch } = input;
       this.applyPatch(id, patch);
       this.requireStartDate(id);
+      this.assignPlaceDefaults([id]);
     })();
     return id;
+  }
+
+  /**
+   * A place with no form gets the form, map tier and shape its type proposes (a City is a
+   * Settlement at settlement tier, drawn as a point; a Ruin a ruined Structure), in each slot
+   * it picks nothing in. Each is an ordinary pick, changed on the page like any other.
+   * Without ids: every place.
+   */
+  assignPlaceDefaults(ids?: string[]): void {
+    const slots = new Set(this.blocks.slots().map((s) => s.id));
+    if (!slots.has("form")) return;
+    const blocks = new Map(this.blocks.blocks().map((b) => [b.id, b.slot]));
+    const parent = new Map(this.types().map((t) => [t.id, t.parent]));
+    const proposal = (type: string) => {
+      for (let t: string | undefined = type; t; t = parent.get(t))
+        if (PLACE_TYPE_DEFAULTS[t]) return PLACE_TYPE_DEFAULTS[t]!;
+      return undefined;
+    };
+    const rows = (
+      ids
+        ? ids.map((id) => this.db.prepare("SELECT id, type FROM entries WHERE id = ?").get(id))
+        : this.db.prepare("SELECT id, type FROM entries").all()
+    ) as ({ id: string; type: string } | undefined)[];
+    const ins = this.db.prepare("INSERT INTO picks (id, entry_id, slot, block) VALUES (?, ?, ?, ?)");
+    for (const r of rows) {
+      if (!r || !this.typeIsA(r.type, "place")) continue;
+      const used = new Set(
+        (this.db.prepare("SELECT slot FROM picks WHERE entry_id = ?").all(r.id) as { slot: string }[]).map(
+          (x) => x.slot,
+        ),
+      );
+      for (const b of proposal(r.type) ?? []) {
+        const slot = blocks.get(b);
+        if (!slot || used.has(slot)) continue;
+        ins.run(ulid().toLowerCase(), r.id, slot, b);
+        used.add(slot);
+      }
+    }
+  }
+
+  /** A place's form at t: its pick then, else Landform (the slot's default). */
+  formAt(id: string, t: number): string {
+    const p = this.blocks.picks("WHERE entry_id = ? AND slot = 'form'", [id]);
+    if (!p.length) return "form-landform";
+    return p.find((x) => isValidAt(x.valid, t))?.block ?? "";
   }
 
   updateEntry(id: string, patch: EntryPatch): void {

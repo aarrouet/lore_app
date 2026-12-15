@@ -103,7 +103,9 @@ describe("picks", () => {
       "Supernatural",
       "Renown",
     ]);
-    expect((await call("GET", u(`/entries/vale/view?t=${t(1)}`))).body.blocks).toBeNull();
+    const vale = (await call("GET", u(`/entries/vale/view?t=${t(1)}`))).body.blocks;
+    expect(vale.groups[0].group).toBe("Form and functions");
+    expect(slot(vale, "ethos")).toBeUndefined();
   });
 
   it("refuses a block in the wrong slot or on the wrong entry, and warns about the rest", async () => {

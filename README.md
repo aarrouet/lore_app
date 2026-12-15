@@ -98,6 +98,19 @@ A person's **Profile** works like a Crusader Kings character sheet, built on blo
 
 Older worlds get the banks when they open: the old traits move into their families, gods become Divine, and the old "Cause of death" field becomes a pick.
 
+## Place banks: form, functions and features
+
+Places get the same kind of **Profile** as people:
+
+- **Form**, one at a time and dated: Landform (the default), Waterbody, Underground, Settlement, District, Structure, Room, Route, Mobile or Otherworldly. A ruin is not a form but a **Condition**, so a ruined castle stays a Structure with its history.
+- **Functions**, any number, each dated: Seat of power, Holy site, Fortification, Market and trade, Port, Production, Dwelling, Learning and culture, Magic site, Justice and confinement, Burial and memory, Hospitality and leisure, Lair or hideout and Game role. A cathedral that became a fortress, then a museum, is one Structure with three dated functions.
+- About **65 banks in 9 families**: Standing, Land and nature, Built form, Life, Supernatural, Renown, Function banks (kind of seat, holy site rank, port class, goods traded, which share the merchants' trade goods...) and **Map presence** (map tier, marker icon, label priority, shape).
+- Each place type **proposes** its form, map tier and shape when the place is created (a City is a Settlement at settlement tier drawn as a point; a Ruin a ruined Structure); change any of them on the page.
+- Climate, terrain, seasons, hazards, fertility, order, local laws and magic intensity **flow down the tree**: a village shows its valley's climate, dashed, until it picks its own. Condition and the rest do not.
+- Forms and functions open their banks (Water type for Waterbodies, Port class for Ports) and their facts (Founded by, Built by, Position for Mobile places, Holy to for Holy sites).
+- Warnings, never refusals: a place inside the wrong kind of parent (a Room directly in a region), a Port with no sea, lake, river or coast around it, a sealed or abandoned place with a Dwelling, Cliff-carved without mountains or hills.
+- Six place presets: Border fortress town, Pirate cove, Dwarven hold, Cathedral city, Roadside inn, Haunted ruin.
+
 ## Religions: families, religions and faiths
 
 Religions have three levels, as in Crusader Kings: a **religion family** (Abrahamic religions), a **religion** (Christianity) and a **faith** (Calvinism). Heresies and sects are faiths too. A faith sits inside its religion through "Part of" on its edit form, and that place can change with the date (the Waldensians join Protestantism in 1532).

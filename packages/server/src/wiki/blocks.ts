@@ -42,7 +42,7 @@ export function inheritedAt(
   if (!isValidAt(entry.time, t)) return out;
   const slots = w.blocks.slots();
   const has = (type: string, slot: string) =>
-    slots.some((s) => s.id === slot && s.appliesTo.some((ty) => w.typeIsA(type, ty)));
+    slots.some((s) => s.id === slot && s.inherit !== false && s.appliesTo.some((ty) => w.typeIsA(type, ty)));
   const own = new Set(
     w.blocks
       .picks("WHERE entry_id = ?", [id])

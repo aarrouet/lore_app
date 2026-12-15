@@ -15,6 +15,7 @@ import { RangeSpansSchema } from "./dates.js";
 import { type TimeRange, TimeRangeSchema, isValidAt } from "./time.js";
 import { group, slot } from "./banks-kit.js";
 import { PEOPLE_BLOCKS, PEOPLE_PRESETS, PEOPLE_SLOTS } from "./people-banks.js";
+import { PLACE_BLOCKS, PLACE_PRESETS, PLACE_SLOTS } from "./place-banks.js";
 
 const Id = z.string().regex(/^[a-z][a-z0-9-]*$/);
 
@@ -43,6 +44,11 @@ export const SlotSchema = z.object({
   authorOnly: z.boolean().default(false),
   /** What an entry has when it picks nothing here (Mortal for a person's nature). */
   default: Id.optional(),
+  /**
+   * Picks flow down to children that pick nothing here: a faith takes its religion's doctrines,
+   * a village its valley's climate.
+   */
+  inherit: z.boolean().default(true),
 });
 export type Slot = z.infer<typeof SlotSchema>;
 
@@ -130,6 +136,8 @@ export const RULES: Record<string, string> = {
   "same-sex-unions": "Same-sex unions are recognised",
   "needs-reign": "Holds a reign or an office while this lasts",
   "no-spouse": "Has no spouse while this lasts",
+  "form-parent": "Sits inside a place of a form it belongs in (a Room in a Structure)",
+  "needs-water": "Lies on or by water: a sea, lake or river, or a coast",
 };
 
 /* ------------------------------ the library ----------------------------- */
@@ -175,6 +183,7 @@ export const DEFAULT_SLOTS: readonly Slot[] = [
   slot(91, "ruler-selection", "How the ruler is chosen", ["government"], "Government", "one"),
   slot(92, "power-structure", "Power structure", ["government"], "Government", "one"),
   ...PEOPLE_SLOTS,
+  ...PLACE_SLOTS,
 ];
 
 const coast = { text: "Covers an island or a sea", coversPlaceType: ["island", "sea"] };
@@ -715,6 +724,7 @@ export const DEFAULT_BLOCKS: readonly Block[] = [
     ["ps-bureaucratic", "Bureaucratic", "Appointed governors rotate; offices are not inherited."],
   ]),
   ...PEOPLE_BLOCKS,
+  ...PLACE_BLOCKS,
 ];
 
 export const DEFAULT_PRESETS: readonly Preset[] = [
@@ -789,6 +799,7 @@ export const DEFAULT_PRESETS: readonly Preset[] = [
     blocks: ["ethos-courtly", "martial-men-only", "trad-chivalry", "norm-monogamy", "kin-patrilineal"],
   },
   ...PEOPLE_PRESETS,
+  ...PLACE_PRESETS,
 ];
 
 /* ------------------------------- the checks ----------------------------- */

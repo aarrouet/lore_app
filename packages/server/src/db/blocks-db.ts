@@ -107,6 +107,7 @@ export class BlockStore {
         levels: string;
         author_only: number;
         default_block: string | null;
+        inherit: number;
       }[]
     ).map((r) => ({
       id: r.id,
@@ -120,6 +121,7 @@ export class BlockStore {
       when: JSON.parse(r.when_blocks) as string[],
       levels: JSON.parse(r.levels) as string[],
       authorOnly: r.author_only === 1,
+      inherit: r.inherit === 1,
       ...(r.default_block ? { default: r.default_block } : {}),
     }));
   }
@@ -182,8 +184,8 @@ export class BlockStore {
   /** Add slots, blocks and presets that are not there yet (by id). */
   addLibrary(lib: Pick3): void {
     const insSlot = this.db.prepare(
-      `INSERT OR IGNORE INTO slots (id, name, applies_to, grp, mode, soft_limit, from_slots, sort, when_blocks, levels, author_only, default_block)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      `INSERT OR IGNORE INTO slots (id, name, applies_to, grp, mode, soft_limit, from_slots, sort, when_blocks, levels, author_only, default_block, inherit)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
     for (const s of lib.slots)
       insSlot.run(
@@ -199,6 +201,7 @@ export class BlockStore {
         JSON.stringify(s.levels ?? []),
         s.authorOnly ? 1 : 0,
         s.default ?? null,
+        s.inherit === false ? 0 : 1,
       );
     const slotIds = new Set(this.slots().map((s) => s.id));
     lib.blocks.forEach((b, i) => {

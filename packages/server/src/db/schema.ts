@@ -459,13 +459,15 @@ export const WORLD_MIGRATIONS: readonly string[] = [
   CREATE INDEX transitions_time ON transitions(valid_start);
   CREATE INDEX transition_sides_entry ON transition_sides(entry_id);
   `,
-  /* 9: banks: slots that open with a nature or calling, levels, author-only slots, defaults;
+  /* 9: banks: slots that open with a nature, calling or form, levels, author-only slots,
+     defaults, slots that do not flow down the tree;
      blocks owned by an entry and suggested by others; a level on a pick; fields that open
      with a block */ `
   ALTER TABLE slots ADD COLUMN when_blocks TEXT NOT NULL DEFAULT '[]';
   ALTER TABLE slots ADD COLUMN levels TEXT NOT NULL DEFAULT '[]';
   ALTER TABLE slots ADD COLUMN author_only INTEGER NOT NULL DEFAULT 0;
   ALTER TABLE slots ADD COLUMN default_block TEXT;
+  ALTER TABLE slots ADD COLUMN inherit INTEGER NOT NULL DEFAULT 1;
   ALTER TABLE blocks ADD COLUMN owner_id TEXT REFERENCES entries(id) ON DELETE CASCADE;
   ALTER TABLE blocks ADD COLUMN suggested_with TEXT NOT NULL DEFAULT '[]';
   ALTER TABLE picks ADD COLUMN level TEXT;

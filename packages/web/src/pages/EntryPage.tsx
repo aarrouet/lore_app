@@ -60,7 +60,7 @@ export function EntryPage() {
       </header>
       <p className="muted">
         {entry.typeName}
-        {view.person && <ProfileLine view={view} />}
+        <ProfileLine view={view} />
         {entry.name !== entry.title && <> · usually called {entry.title}</>}
         {entry.status !== "canon" && <span className={`status ${entry.status}`}>{entry.status}</span>}
       </p>
@@ -97,7 +97,10 @@ export function EntryPage() {
   );
 }
 
-/** A person's nature and callings at the date: "Undead · Clergy, Ruler". Mortal goes unsaid. */
+/**
+ * A person's nature and callings, or a place's form and functions, at the date:
+ * "Undead · Clergy, Ruler", "Settlement · Port, Market and trade". Defaults go unsaid.
+ */
 function ProfileLine({ view }: { view: EntryView }) {
   const slots = view.blocks?.groups.flatMap((g) => g.slots) ?? [];
   const now = (id: string) =>
@@ -105,8 +108,8 @@ function ProfileLine({ view }: { view: EntryView }) {
       .find((s) => s.slot.id === id)
       ?.picks.filter((p) => p.current)
       .map((p) => p.block.name) ?? [];
-  const nature = now("nature")[0];
-  const callings = now("calling");
+  const nature = now("nature")[0] ?? now("form")[0];
+  const callings = [...now("calling"), ...now("function")];
   if (!nature && !callings.length) return null;
   return (
     <span data-testid="profile-line">
