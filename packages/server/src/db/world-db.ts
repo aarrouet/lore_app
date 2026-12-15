@@ -62,6 +62,9 @@ import {
   PLACE_PRESETS,
   PLACE_SLOTS,
   PLACE_TYPE_DEFAULTS,
+  LEGACY_TYPES,
+  kindPicks,
+  kindBlocks,
   type Membership,
   coverageRange,
   memberKind,
@@ -209,10 +212,11 @@ export class WorldDb {
       requireEntry: (id, what) => this.requireEntry(id, what),
       info: (id) => this.entryInfo(id),
       typeIsA: (type, ancestor) => this.typeIsA(type, ancestor),
-      createPlace: ({ type, title, parent, time }) => {
+      createPlace: ({ type, kind, title, parent, time }) => {
         const inherited = time ?? this.entryState(parent).time;
         return this.createEntry({
           type,
+          ...(kind ? { kind } : {}),
           title,
           parents: [{ parent }],
           ...(inherited.trim() ? { time: inherited } : { startKind: "beginning" }),
@@ -355,9 +359,18 @@ export class WorldDb {
     const lo = range.start ?? -Infinity;
     const hi = range.end ?? Infinity;
     const life = (id: string) => this.entryInfo(id)?.time;
+    // A place counts when it holds one of the blocks (a coast, a waterbody), or has the type.
+    const kinds = kindBlocks(placeTypes);
+    const holds = this.db.prepare(
+      `SELECT 1 FROM picks WHERE entry_id = ? AND block IN (${kinds.map(() => "?").join(", ") || "NULL"})`,
+    );
     const fits = (id: string) => {
       const info = this.entryInfo(id);
-      return !!info && placeTypes.some((t) => this.typeIsA(info.type, t));
+      return (
+        !!info &&
+        (placeTypes.some((t) => this.types().some((x) => x.id === t) && this.typeIsA(info.type, t)) ||
+          !!holds.get(id, ...kinds))
+      );
     };
     const inside = this.db.prepare("SELECT DISTINCT entry_id FROM placements WHERE parent_id = ?");
     const below = (id: string, depth: number): boolean =>
@@ -382,6 +395,7 @@ export class WorldDb {
     w.upgradeTerritory();
     w.upgradePolities();
     w.upgradeBlocks();
+    w.retireLegacyTypes();
     return w;
   }
 
@@ -960,8 +974,9 @@ export class WorldDb {
     this.upgradeTerritory();
     this.upgradePolities();
     this.upgradeBlocks();
-    // Imported places with no form get the one their type proposes.
+    // Imported places with no form get the one their type proposes; old types are retired.
     this.db.transaction(() => this.assignPlaceDefaults())();
+    this.retireLegacyTypes();
     // Every imported entry starts with one version, so later edits can be undone back to it.
     const insRev = this.db.prepare("INSERT INTO revisions (entry_id, at, snapshot) VALUES (?, ?, ?)");
     this.db.transaction(() => {
@@ -1339,14 +1354,27 @@ export class WorldDb {
   createEntry(input: EntryCreate): string {
     const id = input.id ?? ulid().toLowerCase();
     if (this.exists(id)) throw new InputError(`An entry "${id}" already exists`);
-    if (!this.types().some((t) => t.id === input.type)) throw new InputError(`Unknown type "${input.type}"`);
+    const type = this.resolveType(input.type);
     const at = now();
     this.db.transaction(() => {
       this.db
         .prepare("INSERT INTO entries (id, type, title, created_at, updated_at) VALUES (?, ?, ?, ?, ?)")
-        .run(id, input.type, input.title, at, at);
-      const { id: _id, ...patch } = input;
+        .run(id, type, input.title, at, at);
+      const { id: _id, kind, ...patch } = input;
       this.applyPatch(id, patch);
+      if (kind) {
+        const block = this.blocks.blocks().find((b) => b.id === kind);
+        const slot = block && this.blocks.slots().find((s) => s.id === block.slot);
+        if (
+          !block ||
+          !slot ||
+          !["nature", "form"].includes(slot.id) ||
+          !slot.appliesTo.some((t) => this.typeIsA(type, t))
+        )
+          throw new InputError(`"${kind}" is not a nature or form for a ${type}`);
+        this.db.prepare("DELETE FROM picks WHERE entry_id = ? AND slot = ?").run(id, slot.id);
+        this.addPicksWhereEmpty(id, kindPicks(kind));
+      }
       this.requireStartDate(id);
       this.assignPlaceDefaults([id]);
     })();
@@ -1389,6 +1417,64 @@ export class WorldDb {
         used.add(slot);
       }
     }
+  }
+
+  /** A type id, or the type an old one became (City is a Place now; see LEGACY_TYPES). */
+  resolveType(type: string): string {
+    if (this.types().some((t) => t.id === type)) return type;
+    const legacy = LEGACY_TYPES[type];
+    if (legacy && this.types().some((t) => t.id === legacy.type)) return legacy.type;
+    throw new InputError(`Unknown type "${type}"`);
+  }
+
+  /** Pick these blocks for an entry, each in a slot where it picks nothing yet. */
+  private addPicksWhereEmpty(id: string, blocks: readonly string[]): void {
+    const slotOf = new Map(this.blocks.blocks().map((b) => [b.id, b.slot]));
+    const used = new Set(
+      (this.db.prepare("SELECT slot FROM picks WHERE entry_id = ?").all(id) as { slot: string }[]).map(
+        (x) => x.slot,
+      ),
+    );
+    const ins = this.db.prepare("INSERT INTO picks (id, entry_id, slot, block) VALUES (?, ?, ?, ?)");
+    for (const b of blocks) {
+      const slot = slotOf.get(b);
+      if (!slot || used.has(slot)) continue;
+      ins.run(ulid().toLowerCase(), id, slot, b);
+      used.add(slot);
+    }
+  }
+
+  /**
+   * Old types that natures and forms replaced (Character, Deity, City, Region, Ruin...): their
+   * entries become People and Places with the matching picks (a Deity is Divine, a City a
+   * Settlement, a Ruin a ruined Structure), types made under them move up, and the old types go.
+   */
+  private retireLegacyTypes(): void {
+    const types = this.types();
+    const family = new Map(types.map((t) => [t.id, t.family]));
+    const old = Object.keys(LEGACY_TYPES).filter(
+      (id) => family.get(id) === LEGACY_TYPES[id]!.type && family.has(LEGACY_TYPES[id]!.type),
+    );
+    if (!old.length || !this.blocks.slots().some((s) => s.id === "form" || s.id === "nature")) return;
+    this.db.transaction(() => {
+      const parent = new Map(types.map((t) => [t.id, t.parent]));
+      const target = (id: string) => LEGACY_TYPES[id]!.type;
+      for (const t of types)
+        if (t.parent && old.includes(t.parent)) {
+          let p: string | undefined = t.parent;
+          while (p && old.includes(p)) p = parent.get(p);
+          this.db.prepare("UPDATE entry_types SET parent = ? WHERE id = ?").run(p ?? target(t.parent), t.id);
+        }
+      for (const id of old) {
+        const rows = this.db.prepare("SELECT id FROM entries WHERE type = ?").all(id) as { id: string }[];
+        for (const r of rows) this.addPicksWhereEmpty(r.id, LEGACY_TYPES[id]!.blocks);
+        this.db.prepare("UPDATE entries SET type = ? WHERE type = ?").run(target(id), id);
+        this.db.prepare("UPDATE OR IGNORE field_defs SET type = ? WHERE type = ?").run(target(id), id);
+        this.db.prepare("DELETE FROM field_defs WHERE type = ?").run(id);
+        this.db.prepare("DELETE FROM entry_types WHERE id = ?").run(id);
+      }
+    })();
+    this.typeCache = null;
   }
 
   /** A place's form at t: its pick then, else Landform (the slot's default). */
@@ -1462,9 +1548,10 @@ export class WorldDb {
       params[col] = value;
     };
     if (patch.type !== undefined) {
-      if (!this.types().some((t) => t.id === patch.type))
-        throw new InputError(`Unknown type "${patch.type}"`);
-      set("type", patch.type);
+      set("type", this.resolveType(patch.type));
+      // An old type (City, Deity) becomes its nature or form, as picks.
+      if (!this.types().some((t) => t.id === patch.type) && LEGACY_TYPES[patch.type])
+        this.addPicksWhereEmpty(id, LEGACY_TYPES[patch.type]!.blocks);
     }
     if (patch.title !== undefined) set("title", patch.title);
     if (patch.summary !== undefined) set("summary", patch.summary);
@@ -1935,6 +2022,15 @@ export class WorldDb {
   } {
     const where: string[] = [];
     const params: Record<string, unknown> = { limit: q.limit ?? 50, offset: q.offset ?? 0 };
+    // An old type (?type=city) lists the places of its form.
+    if (q.type && !this.types().some((t) => t.id === q.type) && LEGACY_TYPES[q.type]) {
+      const legacy = LEGACY_TYPES[q.type]!;
+      q = {
+        ...q,
+        type: legacy.type,
+        blocks: [...(q.blocks ?? []), ...(legacy.signature.length ? [[...legacy.signature]] : [])],
+      };
+    }
     if (q.type) {
       const types = this.typeAndDescendants(q.type);
       where.push(`e.type IN (${types.map((_, i) => `@type${i}`).join(", ")})`);
@@ -2014,6 +2110,22 @@ export class WorldDb {
       n: number;
     }[];
     return Object.fromEntries(rows.map((r) => [r.type, r.n]));
+  }
+
+  /**
+   * How many people hold each nature and how many places each form, for the sidebar.
+   * Only blocks someone holds are listed; at `at`, only entries and picks of that moment.
+   */
+  profileCounts(at?: number): Record<string, number> {
+    const out: Record<string, number> = {};
+    for (const slot of ["nature", "form"]) {
+      for (const b of this.blocks.blocks()) {
+        if (b.slot !== slot) continue;
+        const n = this.listEntries({ blocks: [[b.id]], ...(at === undefined ? {} : { at }), limit: 0 }).total;
+        if (n > 0) out[b.id] = n;
+      }
+    }
+    return out;
   }
 
   tags(): { tag: string; count: number }[] {

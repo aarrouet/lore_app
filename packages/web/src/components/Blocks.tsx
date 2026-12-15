@@ -39,6 +39,8 @@ function useRefresh() {
     Promise.all([
       qc.invalidateQueries({ queryKey: ["view", world] }),
       qc.invalidateQueries({ queryKey: ["library", world] }),
+      // The sidebar counts people by nature and places by form.
+      qc.invalidateQueries({ queryKey: ["counts", world] }),
     ]);
 }
 

@@ -9,7 +9,8 @@ import { useNavigate } from "react-router";
 import { CERTAINTIES, type Certainty, type Layer } from "@lore/core";
 import { type CoverageInput, type CoverageView, type EntryView, type Ref, api } from "../api.js";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
-import { isA, typeTree } from "../time.js";
+import { isA } from "../time.js";
+import { useLibrary } from "./Blocks.js";
 import { EntryPicker } from "./EntryPicker.js";
 
 type LinkFn = (r: Ref) => React.ReactNode;
@@ -209,10 +210,11 @@ function Zones({
   const refresh = useRefresh();
   const navigate = useNavigate();
   const { to } = useCursor();
-  const { data: info } = useWorld();
   const [promoting, setPromoting] = useState<string | null>(null);
-  const [type, setType] = useState("region");
-  const placeTypes = info ? typeTree(info.types).filter((x) => isA(info.types, x.type.id, "place")) : [];
+  // A part becomes a Place of a form: a district, a structure, a stretch of land.
+  const { data: library } = useLibrary();
+  const forms = (library?.blocks ?? []).filter((b) => b.slot === "form");
+  const [form, setForm] = useState("form-district");
   return (
     <div className="zones" aria-label="Parts">
       <h3>Parts</h3>
@@ -224,21 +226,23 @@ function Zones({
             {promoting === z.id ? (
               <span className="row">
                 <select
-                  aria-label="Type of the new place"
-                  value={type}
-                  onChange={(e) => setType(e.target.value)}
+                  aria-label="Form of the new place"
+                  value={form}
+                  onChange={(e) => setForm(e.target.value)}
                 >
-                  {placeTypes.map(({ type: ty, depth }) => (
-                    <option key={ty.id} value={ty.id}>
-                      {" ".repeat(depth * 2)}
-                      {ty.name}
+                  {forms.map((b) => (
+                    <option key={b.id} value={b.id} title={b.meaning}>
+                      {b.name}
                     </option>
                   ))}
                 </select>
                 <button
                   onClick={async () => {
                     try {
-                      const { id } = await api.promoteZone(world, z.id, { type });
+                      const { id } = await api.promoteZone(world, z.id, {
+                        type: "place",
+                        ...(forms.some((b) => b.id === form) ? { kind: form } : {}),
+                      });
                       setPromoting(null);
                       await refresh();
                       void navigate(to(`/e/${id}`));

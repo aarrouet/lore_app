@@ -52,7 +52,10 @@ export const SlotSchema = z.object({
 });
 export type Slot = z.infer<typeof SlotSchema>;
 
-/** A requirement the app can check: the entry covers (any layer) a place of one of these types. */
+/**
+ * A requirement the app can check: the entry covers (any layer) a place holding one of these
+ * blocks (a coast, a waterbody). Old type ids (island, sea) still work; see kindBlocks.
+ */
 export const RequirementSchema = z.object({
   text: z.string().min(1),
   coversPlaceType: z.array(z.string().min(1)).optional(),
@@ -186,7 +189,7 @@ export const DEFAULT_SLOTS: readonly Slot[] = [
   ...PLACE_SLOTS,
 ];
 
-const coast = { text: "Covers an island or a sea", coversPlaceType: ["island", "sea"] };
+const coast = { text: "Covers an island or a sea", coversPlaceType: ["terrain-coast", "form-waterbody"] };
 
 export const DEFAULT_BLOCKS: readonly Block[] = [
   // ---- Culture: ethos
@@ -280,7 +283,7 @@ export const DEFAULT_BLOCKS: readonly Block[] = [
         "Highlanders",
         "Hardy people at home in steep valleys and high passes.",
         {
-          requires: { text: "Covers a mountain range", coversPlaceType: ["mountains"] },
+          requires: { text: "Covers a mountain range", coversPlaceType: ["terrain-mountains"] },
         },
       ],
       [
@@ -288,7 +291,7 @@ export const DEFAULT_BLOCKS: readonly Block[] = [
         "Forest folk",
         "The woods are home, larder and fortress.",
         {
-          requires: { text: "Covers a forest", coversPlaceType: ["forest"] },
+          requires: { text: "Covers a forest", coversPlaceType: ["terrain-forest"] },
         },
       ],
       [
@@ -296,7 +299,7 @@ export const DEFAULT_BLOCKS: readonly Block[] = [
         "Desert travellers",
         "They know the wells, the stars and the dunes.",
         {
-          requires: { text: "Covers a desert", coversPlaceType: ["desert"] },
+          requires: { text: "Covers a desert", coversPlaceType: ["terrain-desert"] },
         },
       ],
       [
@@ -304,7 +307,7 @@ export const DEFAULT_BLOCKS: readonly Block[] = [
         "River people",
         "Trade, farming and war follow the great rivers.",
         {
-          requires: { text: "Covers a river", coversPlaceType: ["river"] },
+          requires: { text: "Covers a river", coversPlaceType: ["form-waterbody"] },
         },
       ],
       [

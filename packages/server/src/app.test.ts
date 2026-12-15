@@ -87,8 +87,14 @@ describe("entries", () => {
   it("lists entries by type, including sub-types", async () => {
     const places = await call("GET", url("/entries?type=place&limit=500"));
     expect(places.body.total).toBeGreaterThan(80);
+    // An old type id still works: "city" lists the places of the Settlement form.
     const cities = await call("GET", url("/entries?type=city&limit=500"));
-    expect(cities.body.items.every((e: { type: string }) => e.type === "city")).toBe(true);
+    const ids = cities.body.items.map((e: { id: string }) => e.id);
+    expect(ids).toContain("paris");
+    expect(ids).not.toContain("france");
+    expect(cities.body.items.every((e: { type: string }) => e.type === "place")).toBe(true);
+    const settlements = await call("GET", url("/entries?type=place&block=form-settlement&limit=500"));
+    expect(settlements.body.total).toBe(cities.body.total);
     expect((await call("GET", url("/entries?tag=explorer"))).body.total).toBe(3);
   });
 
@@ -201,7 +207,7 @@ describe("entries", () => {
     const all = (await call("GET", url(`/entries?type=character&limit=500`))).body;
     expect(all.total).toBeGreaterThan(at1600.total);
     const counts = (await call("GET", url(`/counts?t=${t(1600)}`))).body;
-    expect(counts.character).toBe(at1600.total);
+    expect(counts.person).toBe(at1600.total);
   });
 
   it("shows breadcrumbs, children, events and backlinks", async () => {

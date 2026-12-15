@@ -36,6 +36,8 @@ export type ZoneInput = z.input<typeof ZoneInputSchema>;
 export const PromoteZoneSchema = z
   .object({
     type: id,
+    /** The new place's form (Settlement, District...). */
+    kind: z.string().min(1).optional(),
     title: z.string().trim().min(1).max(300).optional(),
     /** The new place's dates; by default those of the place it sits in. */
     time: z.string().max(200).optional(),

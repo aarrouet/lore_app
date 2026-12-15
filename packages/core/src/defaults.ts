@@ -33,24 +33,7 @@ const t = (id: string, name: string, family: Family, parent?: string): EntryType
 export const DEFAULT_TYPES: readonly EntryType[] = [
   // Places
   t("place", "Place", "place"),
-  t("world", "World", "place", "place"),
-  t("continent", "Continent", "place", "place"),
-  t("region", "Region", "place", "place"),
-  t("island", "Island", "place", "place"),
-  t("sea", "Sea or lake", "place", "place"),
-  t("river", "River", "place", "place"),
-  t("mountains", "Mountain range", "place", "place"),
-  t("forest", "Forest", "place", "place"),
-  t("desert", "Desert", "place", "place"),
-  t("city", "City", "place", "place"),
-  t("village", "Town or village", "place", "place"),
-  t("district", "District", "place", "place"),
-  t("street", "Street", "place", "place"),
-  t("building", "Building", "place", "place"),
-  t("floor", "Floor", "place", "place"),
-  t("room", "Room", "place", "place"),
-  t("landmark", "Landmark", "place", "place"),
-  t("ruin", "Ruin", "place", "place"),
+  // What a place is (land, a settlement, a building, a room...) is its form, picked on its page.
   // Polities: whoever rules land or people. A place is geography only; polities cover places.
   t("polity", "Polity", "polity"),
   t("state", "Country", "polity", "polity"),
@@ -59,8 +42,7 @@ export const DEFAULT_TYPES: readonly EntryType[] = [
   t("province", "Province or vassal", "polity", "polity"),
   // People
   t("person", "Person", "person"),
-  t("character", "Character", "person", "person"),
-  t("deity", "Deity", "person", "person"),
+  // What a person is (mortal, divine, undead...) is their nature, picked on their page.
   // Groups
   t("group", "Group", "group"),
   t("faction", "Faction", "group", "group"),

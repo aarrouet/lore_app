@@ -650,6 +650,9 @@ export const api = {
       { definition: calendar, mode },
     ),
 
+  /** People per nature and places per form (block id to count). */
+  profileCounts: (world: string, t?: number) =>
+    request<Record<string, number>>("GET", `${w(world)}/counts/profile${t === undefined ? "" : `?t=${t}`}`),
   counts: (world: string, t?: number) =>
     request<Record<string, number>>("GET", `${w(world)}/counts${t === undefined ? "" : `?t=${t}`}`),
   entries: (
@@ -685,8 +688,10 @@ export const api = {
     ),
   entry: (world: string, id: string) =>
     request<EntryState & { id: string; held: string[] }>("GET", e(world, id)),
-  createEntry: (world: string, input: EntryPatch & { id?: string; type: string; title: string }) =>
-    request<{ id: string }>("POST", `${w(world)}/entries`, input),
+  createEntry: (
+    world: string,
+    input: EntryPatch & { id?: string; type: string; title: string; kind?: string },
+  ) => request<{ id: string }>("POST", `${w(world)}/entries`, input),
   updateEntry: (world: string, id: string, patch: EntryPatch) =>
     request<EntryState & { id: string }>("PATCH", e(world, id), patch),
   deleteEntry: (world: string, id: string) => request<void>("DELETE", e(world, id)),
@@ -822,8 +827,11 @@ export const api = {
     request<{ id: string }>("PUT", `${w(world)}/zones/${encodeURIComponent(id)}`, { place, name }),
   deleteZone: (world: string, id: string) =>
     request<void>("DELETE", `${w(world)}/zones/${encodeURIComponent(id)}`),
-  promoteZone: (world: string, id: string, input: { type: string; title?: string; time?: string }) =>
-    request<{ id: string }>("POST", `${w(world)}/zones/${encodeURIComponent(id)}/promote`, input),
+  promoteZone: (
+    world: string,
+    id: string,
+    input: { type: string; kind?: string; title?: string; time?: string },
+  ) => request<{ id: string }>("POST", `${w(world)}/zones/${encodeURIComponent(id)}/promote`, input),
   setSentiments: (world: string, labels: string[]) =>
     request<{ custom: string[] }>("PUT", `${w(world)}/sentiments`, { labels }),
 };

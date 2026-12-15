@@ -5,6 +5,7 @@ import { Link, useNavigate, useParams, useSearchParams } from "react-router";
 import {
   type FieldDef,
   type FieldValue,
+  LEGACY_TYPES,
   STATUSES,
   fieldsForType,
   needsStartDate,
@@ -12,6 +13,7 @@ import {
 } from "@lore/core";
 import { type EntryState, api } from "../api.js";
 import { Editor } from "../components/Editor.js";
+import { useLibrary } from "../components/Blocks.js";
 import { EntryPicker } from "../components/EntryPicker.js";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 import { isA, joinRange, splitRange, typeTree } from "../time.js";
@@ -48,14 +50,38 @@ export function EntryEdit() {
   });
   if (loadError) return <p className="error">{loadError.message}</p>;
   if (!info || (id && !saved)) return <p>Loading…</p>;
-  if (!saved) return <EntryForm key="new" initial={blank(params.get("type") ?? "note")} />;
+  if (!saved) {
+    // Old type ids still work in links: ?type=city opens a Place of the Settlement form.
+    const asked = params.get("type") ?? "note";
+    const legacy = info.types.some((t) => t.id === asked) ? undefined : LEGACY_TYPES[asked];
+    return (
+      <EntryForm
+        key="new"
+        initial={blank(legacy?.type ?? asked)}
+        initialKind={params.get("kind") ?? legacy?.blocks[0] ?? ""}
+      />
+    );
+  }
   const { id: savedId, held, ...initial } = saved;
   return <EntryForm key={savedId} id={savedId} initial={initial} held={held} />;
 }
 
-function EntryForm({ id, initial, held = [] }: { id?: string; initial: EntryState; held?: string[] }) {
+function EntryForm({
+  id,
+  initial,
+  held = [],
+  initialKind = "",
+}: {
+  id?: string;
+  initial: EntryState;
+  held?: string[];
+  initialKind?: string;
+}) {
   const world = useWorldId();
   const { data: info } = useWorld();
+  const { data: library } = useLibrary();
+  /** A new person's nature or a new place's form ("" keeps the bank's default). */
+  const [kind, setKind] = useState(initialKind);
   const { to } = useCursor();
   const navigate = useNavigate();
   const qc = useQueryClient();
@@ -90,6 +116,12 @@ function EntryForm({ id, initial, held = [] }: { id?: string; initial: EntryStat
   const isEvent = isA(info.types, state.type, "event");
   const dated = needsStartDate(state.type, info.types);
   const isPerson = info.types.find((t) => t.id === state.type)?.family === "person";
+  // New people choose a nature and new places a form, from the block library.
+  const kindSlot = id
+    ? undefined
+    : library?.slots.find((s) => s.id === (isPerson ? "nature" : isPlace ? "form" : ""));
+  const kinds = kindSlot ? library!.blocks.filter((b) => b.slot === kindSlot.id) : [];
+  const kindDefault = kinds.find((b) => b.id === kindSlot?.default);
 
   const save = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -123,7 +155,12 @@ function EntryForm({ id, initial, held = [] }: { id?: string; initial: EntryStat
     try {
       const savedId = id
         ? (await api.updateEntry(world, id, body)).id
-        : (await api.createEntry(world, body)).id;
+        : (
+            await api.createEntry(world, {
+              ...body,
+              ...(kinds.some((b) => b.id === kind) ? { kind } : {}),
+            })
+          ).id;
       await qc.invalidateQueries({ queryKey: ["view", world] });
       await qc.invalidateQueries({ queryKey: ["entry", world] });
       await qc.invalidateQueries({ queryKey: ["world", world] });
@@ -163,6 +200,24 @@ function EntryForm({ id, initial, held = [] }: { id?: string; initial: EntryStat
             ))}
           </select>
         </label>
+        {kindSlot && kinds.length > 0 && (
+          <label>
+            {kindSlot.name}{" "}
+            <select
+              value={kinds.some((b) => b.id === kind) ? kind : ""}
+              onChange={(e) => setKind(e.target.value)}
+            >
+              <option value="">{kindDefault ? `${kindDefault.name} (default)` : "—"}</option>
+              {kinds
+                .filter((b) => b.id !== kindDefault?.id)
+                .map((b) => (
+                  <option key={b.id} value={b.id} title={b.meaning}>
+                    {b.name}
+                  </option>
+                ))}
+            </select>
+          </label>
+        )}
         <label>
           Status{" "}
           <select value={state.status} onChange={(e) => set("status", e.target.value)}>

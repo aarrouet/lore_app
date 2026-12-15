@@ -123,6 +123,42 @@ describe("forms and functions", () => {
   });
 });
 
+describe("natures and forms in place of the old types", () => {
+  it("takes old type ids as shorthands, and makes entries of a chosen form", async () => {
+    const types = (await call("GET", u(""))).body.types.map((x: any) => x.id);
+    expect(types).not.toContain("city");
+    expect(types).not.toContain("character");
+    expect((await call("GET", u("/entries/harrow"))).body.type).toBe("place");
+    // A new place made with the Settlement form is drawn like a city.
+    const res = await call("POST", u("/entries"), {
+      id: "brin",
+      type: "place",
+      kind: "form-settlement",
+      title: "Brin",
+      time: "0..",
+      parents: [{ parent: "vale" }],
+    });
+    expect(res.status, JSON.stringify(res.body)).toBe(201);
+    const b = await blocks("brin");
+    expect(current(b, "form")).toEqual(["form-settlement"]);
+    expect(current(b, "shape")).toEqual(["shape-point"]);
+    const bad = await call("POST", u("/entries"), { type: "place", kind: "nature-divine", title: "X" });
+    expect(bad.status).toBe(400);
+    const god = await call("POST", u("/entries"), {
+      type: "person",
+      kind: "nature-divine",
+      title: "Sol",
+      time: "0..",
+    });
+    expect(god.status, JSON.stringify(god.body)).toBe(201);
+    // The sidebar counts people by nature and places by form.
+    const counts = (await call("GET", u("/counts/profile"))).body;
+    expect(counts["form-settlement"]).toBe(2);
+    expect(counts["nature-divine"]).toBe(1);
+    expect(counts["form-room"]).toBe(2);
+  });
+});
+
 describe("older worlds", () => {
   it("gives an older world the place banks and its places their forms", () => {
     const file = join(mkdtempSync(join(tmpdir(), "lore-old-places-")), "old.sqlite");
@@ -145,6 +181,9 @@ describe("older worlds", () => {
         .sort(),
     ).toEqual(["form-settlement", "map-tier-settlement", "shape-point"]);
     expect(w.fieldsFor("place").find((f) => f.key === "founders")?.when).toEqual(["form-settlement"]);
+    // The City type is gone: Ys is a Place of the Settlement form.
+    expect(w.types().some((x) => x.id === "city")).toBe(false);
+    expect(w.getEntry("ys").type).toBe("place");
     w.close();
   });
 });

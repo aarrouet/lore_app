@@ -329,6 +329,13 @@ ul.inline {
 .all-dates {
   white-space: nowrap;
 }
+.sidebar-type {
+  display: flex;
+  flex-direction: column;
+}
+.sidebar .sidebar-kind {
+  font-size: 0.9em;
+}
 .sidebar .warning {
   color: #b9770e;
 }

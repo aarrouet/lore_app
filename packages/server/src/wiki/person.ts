@@ -501,10 +501,17 @@ function residenceSuggestions(w: WorldDb, id: string, myBonds: Bond[], ref: (pid
        WHERE r.kind = 'lives_in'`,
     )
     .all() as { person: string; place: string; place_type: string; s: number; e: number }[];
-  const homeTypes = ["building", "floor", "room"];
-  const isHome = (type: string) => homeTypes.some((h) => w.typeIsA(type, h));
-  const mine = rows.filter((r) => r.person === id && isHome(r.place_type));
-  const others = rows.filter((r) => r.person !== id && w.isPerson(r.person) && isHome(r.place_type));
+  // A home is a building or a room: a place of the Structure or Room form.
+  const homeForm = w.db.prepare(
+    "SELECT 1 FROM picks WHERE entry_id = ? AND slot = 'form' AND block IN ('form-structure', 'form-room')",
+  );
+  const homes = new Map<string, boolean>();
+  const isHome = (place: string) => {
+    if (!homes.has(place)) homes.set(place, !!homeForm.get(place));
+    return homes.get(place)!;
+  };
+  const mine = rows.filter((r) => r.person === id && isHome(r.place));
+  const others = rows.filter((r) => r.person !== id && w.isPerson(r.person) && isHome(r.place));
   const suggestions: {
     kind: "cohabitation" | "neighbour";
     other: PersonRef;

@@ -188,6 +188,9 @@ describe("older worlds", () => {
     );
     expect(w.fieldsFor("person").map((f) => f.key)).not.toContain("death_cause");
     expect(w.fieldsFor("person").find((f) => f.key === "turned_by")?.when).toEqual(["nature-undead"]);
+    // The Deity type is gone: Thun is a Person of the Divine nature.
+    expect(w.types().some((x) => x.id === "deity")).toBe(false);
+    expect(w.getEntry("thun").type).toBe("person");
     w.close();
   });
 });
