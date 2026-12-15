@@ -57,6 +57,8 @@ export const CoverageInputSchema = z
     share: z.number().min(0).max(100).nullable().optional(),
     certainty: z.enum(CERTAINTIES).default("certain"),
     note: z.string().max(4000).optional(),
+    /** A landholding's rights and duties (HOLDING_TERMS ids). */
+    terms: z.array(z.string().min(1)).max(40).optional(),
     /** When it held, e.g. "1541..1699". Empty: as long as both the place and the holder exist. */
     time: z.string().max(200).optional(),
   })

@@ -446,8 +446,10 @@ export class BlockStore {
     const input = CopyPicksSchema.parse(raw);
     this.h.requireEntry(input.from, "Copy from");
     if (input.from === entry) throw new InputError("Pick another entry to copy from");
+    // What the entry already holds is not copied again (a culture's kind).
+    const has = new Set(this.picks("WHERE entry_id = ?", [entry]).map((p) => p.block));
     const source = this.picks("WHERE entry_id = ?", [input.from]).filter(
-      (p) => input.at === undefined || isValidAt(p.valid, input.at),
+      (p) => (input.at === undefined || isValidAt(p.valid, input.at)) && !has.has(p.block),
     );
     const time = input.time ? this.h.parseTime(input.time, "Copy dates") : undefined;
     const ids: string[] = [];

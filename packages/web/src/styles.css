@@ -597,3 +597,16 @@ ul.inline {
 .picker-list .picker-create {
   font-style: italic;
 }
+.holding-terms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em 1.4em;
+}
+.holding-terms .term-family {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9em;
+}
+.tenure-meaning {
+  font-size: 0.9em;
+}

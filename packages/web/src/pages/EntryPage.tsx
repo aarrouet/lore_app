@@ -108,8 +108,8 @@ function ProfileLine({ view }: { view: EntryView }) {
       .find((s) => s.slot.id === id)
       ?.picks.filter((p) => p.current)
       .map((p) => p.block.name) ?? [];
-  const nature = now("nature")[0] ?? now("form")[0];
-  const callings = [...now("calling"), ...now("function")];
+  const nature = now("nature")[0] ?? now("form")[0] ?? now("group-kind")[0];
+  const callings = [...now("calling"), ...now("function"), ...now("group-purpose")];
   if (!nature && !callings.length) return null;
   return (
     <span data-testid="profile-line">

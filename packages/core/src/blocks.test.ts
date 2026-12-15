@@ -21,12 +21,12 @@ const entries: Record<
   string,
   { type: string; title: string; time?: { start: number | null; end: number | null } }
 > = {
-  norvish: { type: "culture", title: "Norvish", time: range(0, null) },
-  eldish: { type: "culture", title: "Eldish", time: range(0, null) },
+  norvish: { type: "group", title: "Norvish", time: range(0, null) },
+  eldish: { type: "group", title: "Eldish", time: range(0, null) },
   aria: { type: "person", title: "Aria", time: range(120, 180) },
   vale: { type: "region", title: "The Vale", time: range(0, null) },
 };
-const parents: Record<string, string> = { region: "place", culture: "group" };
+const parents: Record<string, string> = { region: "place" };
 const typeIsA = (type: string, anc: string) => type === anc || parents[type] === anc;
 const info = (id: string) => entries[id];
 const library = { slots: [...DEFAULT_SLOTS], blocks: [...DEFAULT_BLOCKS], presets: [...DEFAULT_PRESETS] };
@@ -43,8 +43,17 @@ const pick = (
   block,
   ...(valid ? { valid } : {}),
 });
+// Norvish and Eldish are groups of the Culture kind: their culture banks open with it.
+const cultures: Pick[] = ["norvish", "eldish"].map((entry) => ({
+  id: `kind-${entry}`,
+  entry,
+  slot: "group-kind",
+  block: "kind-culture",
+}));
 const codes = (picks: Pick[], covers?: Parameters<typeof checkPicks>[3]) =>
-  checkPicks({ ...library, picks } as BlockData, info, typeIsA, covers).map((i) => i.code);
+  checkPicks({ ...library, picks: [...cultures, ...picks] } as BlockData, info, typeIsA, covers).map(
+    (i) => i.code,
+  );
 
 describe("the starting library", () => {
   it("is large, with unique ids and consistent links", () => {

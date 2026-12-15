@@ -6,7 +6,17 @@
 import { Fragment, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useNavigate } from "react-router";
-import { CERTAINTIES, type Certainty, type Layer } from "@lore/core";
+import {
+  CERTAINTIES,
+  type Certainty,
+  HOLDINGS_LAYER,
+  HOLDING_TENURES,
+  HOLDING_TERMS,
+  LEGACY_TYPES,
+  type Layer,
+  TERM_FAMILIES,
+  termConflicts,
+} from "@lore/core";
 import { type CoverageInput, type CoverageView, type EntryView, type Ref, api } from "../api.js";
 import { useCursor, useWorld, useWorldId } from "../hooks.js";
 import { isA } from "../time.js";
@@ -27,6 +37,8 @@ function details(c: CoverageView): string {
   const parts = [c.strength];
   if (c.share !== null) parts.push(`${c.share}%`);
   if (c.certainty !== "certain") parts.push(CERTAINTY_LABELS[c.certainty]);
+  // A landholding's terms: "lease, own laws, free of taxes"
+  parts.push(...c.terms.map((t) => t.name.charAt(0).toLowerCase() + t.name.slice(1)));
   return parts.join(", ");
 }
 
@@ -54,8 +66,8 @@ export function TerritorySections({ view, link }: { view: EntryView; link: LinkF
   if (!info) return null;
   const layers = info.layers;
   if (territory.isPlace) return <PlaceLayers view={view} link={link} layers={layers} />;
-  // Any entry a layer names as a possible holder can hold territory.
-  const canHold = layers.some((l) => l.holderTypes.some((ht) => isA(info.types, view.entry.type, ht)));
+  // Any entry a layer names as a possible holder can hold territory (a group can hold land).
+  const canHold = territory.holderLayers.some((id) => layers.find((l) => l.id === id)?.holderTypes.length);
   if (!canHold && territory.held.length === 0) return null;
   return <HeldTerritory view={view} link={link} layers={layers} />;
 }
@@ -347,7 +359,7 @@ function HeldTerritory({ view, link, layers }: { view: EntryView; link: LinkFn; 
       {editing ? (
         <CoverageForm
           key={editing === "new" ? "new" : editing.id}
-          layers={layers}
+          layers={layers.filter((l) => view.territory.holderLayers.includes(l.id))}
           fixed={{ holder: { id: self.id, name: self.name, type: self.type } }}
           zones={[]}
           initial={editing === "new" ? null : editing}
@@ -395,10 +407,19 @@ function CoverageForm({
   const [holderType, setHolderType] = useState<string | null>(
     initial?.holder.type ?? fixed.holder?.type ?? null,
   );
+  // An old type (Culture) stands for its new one (a Group): the server checks the kind.
   const accepts = (l: Layer) =>
     !holderType ||
     l.holderTypes.length === 0 ||
-    (info ? l.holderTypes.some((ht) => isA(info.types, holderType, ht)) : true);
+    (info
+      ? l.holderTypes.some((ht) =>
+          isA(
+            info.types,
+            holderType,
+            LEGACY_TYPES[ht] && !info.types.some((x) => x.id === ht) ? LEGACY_TYPES[ht]!.type : ht,
+          ),
+        )
+      : true);
   const offered = layers.filter(accepts);
   const [layerId, setLayerId] = useState(initial?.layer ?? offered[0]?.id ?? layers[0]?.id ?? "");
   const layer = layers.find((l) => l.id === layerId);
@@ -409,7 +430,9 @@ function CoverageForm({
   const [certainty, setCertainty] = useState<Certainty>(initial?.certainty ?? "certain");
   const [time, setTime] = useState(initial?.timeText ?? "");
   const [note, setNote] = useState(initial?.note ?? "");
+  const [terms, setTerms] = useState<string[]>(initial?.terms.map((t) => t.id) ?? []);
   const [err, setErr] = useState<string | null>(null);
+  const isHolding = layerId === HOLDINGS_LAYER.id;
   // Parts of the place: the place's own on its page; on a holder page only an edited coverage's.
   const zoneChoices = fixed.place ? zones : initial?.zone ? [initial.zone] : [];
 
@@ -438,6 +461,7 @@ function CoverageForm({
           share: share.trim() === "" ? null : Number(share),
           time: time.trim(),
           note: note.trim(),
+          terms: isHolding ? terms : [],
           ...(zone === "new" ? { newZone: newZone.trim() } : { zone: zone || null }),
         };
         try {
@@ -481,15 +505,44 @@ function CoverageForm({
         />
       )}
       <label>
-        Strength{" "}
+        {isHolding ? "Tenure" : "Strength"}{" "}
         <select aria-label="Strength" value={strength} onChange={(e) => setStrength(e.target.value)}>
           {(layer?.strengths ?? []).map((s) => (
-            <option key={s} value={s}>
+            <option key={s} value={s} title={HOLDING_TENURES.find((x) => x.id === s)?.meaning}>
               {s}
             </option>
           ))}
         </select>
       </label>
+      {isHolding && (
+        <p className="muted tenure-meaning">{HOLDING_TENURES.find((x) => x.id === strength)?.meaning}</p>
+      )}
+      {isHolding && (
+        <fieldset className="holding-terms" aria-label="Terms of the holding">
+          <legend>Terms</legend>
+          {TERM_FAMILIES.map((family) => (
+            <div key={family} className="term-family">
+              <strong>{family}</strong>
+              {HOLDING_TERMS.filter((t) => t.family === family).map((t) => {
+                const ruledOut = termConflicts(strength, [t.id]).length > 0;
+                return (
+                  <label key={t.id} title={t.meaning} className={ruledOut ? "muted" : ""}>
+                    <input
+                      type="checkbox"
+                      checked={terms.includes(t.id)}
+                      disabled={ruledOut && !terms.includes(t.id)}
+                      onChange={(e) =>
+                        setTerms(e.target.checked ? [...terms, t.id] : terms.filter((x) => x !== t.id))
+                      }
+                    />{" "}
+                    {t.name}
+                  </label>
+                );
+              })}
+            </div>
+          ))}
+        </fieldset>
+      )}
       <label>
         Share{" "}
         <input

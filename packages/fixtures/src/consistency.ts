@@ -107,7 +107,10 @@ export function checkConsistency(world: WorldIndex): Issue[] {
   for (const issue of checkCoverages(
     world.data.territory,
     (id) => world.get(id),
-    (type, anc) => world.typeIsA(type, anc),
+    (type, anc, id) => {
+      const e = id ? world.get(id) : undefined;
+      return e ? world.isOfType(e, anc) : world.typeIsA(type, anc);
+    },
   ))
     add(`coverage-${issue.code}`, issue.place, issue.message);
 

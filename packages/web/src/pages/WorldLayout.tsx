@@ -120,7 +120,14 @@ export function WorldLayout() {
           {typeTree(world.types).map(({ type, depth }) => {
             const n = countWithChildren(world.types, countsAt ?? world.counts, type.id);
             if (n === 0) return null;
-            const slot = type.id === "person" ? "nature" : type.id === "place" ? "form" : null;
+            const slot =
+              type.id === "person"
+                ? "nature"
+                : type.id === "place"
+                  ? "form"
+                  : type.id === "group"
+                    ? "group-kind"
+                    : null;
             const kinds = slot
               ? (library?.blocks ?? []).filter((b) => b.slot === slot && profileCounts?.[b.id])
               : [];

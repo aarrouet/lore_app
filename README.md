@@ -53,7 +53,7 @@ Starts can be "since the beginning", and ends "still existing", "unknown" or "no
 
 A place is only geography: a continent, a region, a river, a city. Countries, city-states, tribes and provinces are polities, and they sit on places through **coverages** rather than inside the place tree, so borders can change without moving any entry.
 
-A coverage says that a holder covers a place on a **layer**, with a strength, from one date to another. The default layers are political control, claims, culture, religion, language, biome, life, resources, magic, organizations, danger and knowledge, each with its own strengths (control: direct, through a subject, occupied, contested, nominal). A coverage can carry a share in percent, a certainty (certain, claimed, believed, disputed) and a note.
+A coverage says that a holder covers a place on a **layer**, with a strength, from one date to another. The default layers are political control, claims, culture, religion, language, biome, life, resources, magic, organizations, landholdings, danger and knowledge, each with its own strengths (control: direct, through a subject, occupied, contested, nominal). A coverage can carry a share in percent, a certainty (certain, claimed, believed, disputed) and a note.
 
 - A place with nothing of its own on a layer shows what covers the place around it (Paris shows the Kingdom of France through France), except on claims, resources and organizations.
 - A coverage can cover only a **part** of a place, such as Royal Hungary from 1541 to 1699. A part has a name but no page until "Make it a place" turns it into a place inside the first one, taking its coverages along.
@@ -69,7 +69,7 @@ A polity page (a country, a city-state, a tribe, a province) has three more sect
 - **Members**: cultures, faiths, estates, organizations, species and people, each with a dated standing. Suggested standings depend on the kind of member (a culture is primary, accepted, tolerated, marginalised or persecuted; a faith is the state faith, tolerated, restricted or banned), and any other word works too. A culture or faith also shows where it lives on the polity's territory.
 - **Overlords and subjects**: dated links such as vassal, tributary, protectorate, personal union, colony, puppet, or member of a confederation or an empire, with an obligation (low, normal, high) and terms. The direct control of a subject counts as land held through subjects for its overlord. The section also lists land the polity has lost.
 
-Factions are groups with fields for the polity they work within, their goal, leader, target and result. A person, a dynasty, a culture or a faith lists the reigns, offices and standings it holds.
+Factions are groups of the Faction kind, with fields for the polity they work within, their goal, leader, target and result. A person, a family, a culture or a faith lists the reigns, offices and standings it holds.
 
 Warnings, never refusals: two reigns of one polity at once, a reign or standing outside someone's lifetime, a polity that ends up as its own overlord, or a culture or faith with a standing in a polity where it covers no place. Older worlds are upgraded when they open: "ruler of" relations become reigns, and a polity that "controls" another becomes its overlord.
 
@@ -100,7 +100,18 @@ Older worlds get the banks when they open: the old traits move into their famili
 
 ## Fields that link to entries
 
-Each entry field takes its own kind of entry: Languages spoken a Language, Place of death a Place, Titles a Title or office, Occupation an Occupation, House a Dynasty, Faith served a Religion (see `FIELD_TARGETS` in core). The picker lists what fits as soon as it opens, the server refuses anything else, and when nothing matches it offers to make the entry from what was typed ("+ New language “Tuscan”"). Some fields prefer a narrower match: Burial place offers burial grounds (places with the Burial function), Capital settlements, Deity honoured Divine people; tick "Show all places" to choose from every place. Titles and occupations written as text in older worlds become Title and Occupation entries. Climate and Passability by season are dropdowns; a value already written is kept as one of the choices.
+Each entry field takes its own kind of entry: Languages spoken a Language, Place of death a Place, Titles a Title or office, Occupation an Occupation, House a Group of the Family kind, Faith served a Religion (see `FIELD_TARGETS` in core). The picker lists what fits as soon as it opens, the server refuses anything else, and when nothing matches it offers to make the entry from what was typed ("+ New language “Tuscan”"). Some fields prefer a narrower match: Burial place offers burial grounds (places with the Burial function), Capital settlements, Deity honoured Divine people; tick "Show all places" to choose from every place. Titles and occupations written as text in older worlds become Title and Occupation entries. Climate and Passability by season are dropdowns; a value already written is kept as one of the choices.
+
+## Groups: kinds, purposes and landholdings
+
+Every group is a Group with a **kind**: Family, Faith, Culture, Social class, Order, Guild or company, Institution, Faction, Military force, Secret society or Band. Purposes (rule, worship, learning, magic, trade, craft, war, law, care, crime, exploration, art, kinship) say what it is for. The old Dynasty, Culture, Estate, Faction and Organization types are converted when a world opens (a Dynasty becomes a Family, an Estate a Social class); their ids still work as shorthands. Religions, religion families and faiths keep their own types for the faith tree and count as the Faith kind.
+
+- Shared banks for every group: size, reach, legal standing, public face, condition, leadership, hierarchy, decisions, how one joins and leaves, who may join, loyalty, cohesion, wealth, income, secrets (author only) and reputation.
+- Each kind opens its own banks (inheritance and marriage for families, vows and initiation for orders, privileges for guilds, methods for factions, arm and recruitment for armies, cells for secret societies) and each purpose its own (studies, magic arts, trade goods, crafts, war style).
+- Eleven presets, from Royal dynasty and Merchant guild to Mage college and Adventuring party.
+- A group page has **Offices** and **Members**, with ranks suggested by its kind (Apprentice, Journeyman, Master for a guild). Its members are people, other groups, faiths and species. A group can sit inside a parent group.
+
+**Landholdings** are a coverage layer for groups and people that hold land inside a polity without being the polity. Each holding has a tenure (free use, owned outright, endowment, fief, charter, grant, concession, lease, pledge, stewardship, shared use, occupied) and its own **terms** from a bank in six families: Rule (its own laws, low and high justice, immunity, sanctuary), Money (tax exemption, tolls, rent, tribute, coinage, markets), Arms (fortify, garrison, troops owed), Use (sell, bequeath, sublet, build, mine, farm, hunt), Limits (revocable, for life, reverts, inspected, public access) and Faith (own worship, pilgrims, burial, consecrated). The same group can hold one quarter by charter with its own laws and another on a lease paying rent. Warnings: a term the tenure rules out (a lease that may be sold) and a holding on land no polity rules.
 
 ## Natures and forms replace the old subtypes
 

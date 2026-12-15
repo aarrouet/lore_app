@@ -5,7 +5,10 @@
  * entry: the reigns, offices and standings it holds in polities.
  */
 import {
+  DEFAULT_RANKS,
   DEFAULT_STANDINGS,
+  GROUP_STANDINGS,
+  type MemberKind,
   MEMBER_KIND_LABELS,
   MEMBER_KINDS,
   type Membership,
@@ -31,7 +34,6 @@ export function polityView(w: WorldDb, id: string, t: number, ref: (id: string) 
   const entry = w.getEntry(id);
   const isPolity = w.typeIsA(entry.type, "polity");
   const life = (eid: string) => w.entryInfo(eid)?.time;
-  const typeIsA = (ty: string, a: string) => w.typeIsA(ty, a);
   const dates = (x: { spans?: RangeSpans | undefined }) => ({
     time: fmt.range(x.spans),
     timeText: fmt.text(x.spans),
@@ -58,7 +60,7 @@ export function polityView(w: WorldDb, id: string, t: number, ref: (id: string) 
   });
   const memberView = (m: Membership) => {
     const info = w.entryInfo(m.member);
-    const kind = info ? memberKind(info.type, typeIsA) : "other";
+    const kind = info ? memberKind(info.type, (_t, a) => w.entryIsA(m.member, a)) : "other";
     return {
       id: m.id,
       polity: ref(m.polity),
@@ -90,7 +92,37 @@ export function polityView(w: WorldDb, id: string, t: number, ref: (id: string) 
     .map(reignView);
   const officesHeld = w.polity.offices("WHERE holder_id = ?", [id]).map(officeView);
   const standings = w.polity.memberships("WHERE member_id = ?", [id]).map(memberView);
-  if (!isPolity) return { isPolity, ruled, officesHeld, standings, issues, polity: null };
+  if (!isPolity) {
+    // A group's members by kind (its people first), and its offices; ranks come from its kind.
+    const isGroup = w.typeIsA(entry.type, "group");
+    if (!isGroup) return { isPolity, ruled, officesHeld, standings, issues, polity: null, group: null };
+    const kind = w.blocks
+      .picks("WHERE entry_id = ? AND slot = 'group-kind'", [id])
+      .find((p) => isValidAt(p.valid, t))?.block;
+    const ranks = [...(kind ? (DEFAULT_RANKS[kind] ?? []) : [])];
+    const groupMembers = w.polity.memberships("WHERE polity_id = ?", [id]).map(memberView);
+    const order: MemberKind[] = ["person", ...MEMBER_KINDS.filter((k) => k !== "person")];
+    return {
+      isPolity,
+      ruled,
+      officesHeld,
+      standings,
+      issues,
+      polity: null,
+      group: {
+        ranks,
+        offices: w.polity.offices("WHERE polity_id = ?", [id]).map(officeView),
+        members: order
+          .map((k) => ({
+            kind: k,
+            label: k === "person" ? "People" : MEMBER_KIND_LABELS[k],
+            suggestions: k === "person" ? [...ranks, ...GROUP_STANDINGS] : ["member", "chapter", "affiliate"],
+            members: groupMembers.filter((m) => m.kind === k).map((m) => ({ ...m, presence: [] })),
+          }))
+          .filter((g) => g.members.length),
+      },
+    };
+  }
 
   const reigns = w.polity.reigns("WHERE polity_id = ?", [id]).map(reignView);
   const offices = w.polity.offices("WHERE polity_id = ?", [id]).map(officeView);
@@ -195,6 +227,7 @@ export function polityView(w: WorldDb, id: string, t: number, ref: (id: string) 
       lost: [...lostMap.values()],
       factions,
     },
+    group: null,
   };
 }
 

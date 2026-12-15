@@ -152,6 +152,7 @@ describe("presets, copies and comparing", () => {
       ["ethos", true],
       ["tradition", false],
       ["marriage-norm", true],
+      ["group-kind", true],
     ]);
     expect(cmp.rows[1].b.map((x: any) => x.name)).toEqual(["Code of chivalry", "Seafarers"]);
   });

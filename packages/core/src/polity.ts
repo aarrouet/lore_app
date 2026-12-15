@@ -254,7 +254,8 @@ export function checkPolities(
 
   for (const m of data.memberships) {
     if (!known(m.id, m.polity, [m.polity, m.member])) continue;
-    notPolity(m.id, m.polity, "given members");
+    // Groups have members too: a guild's masters, an order's knights.
+    if (!typeIsA(info(m.polity)?.type ?? "", "group")) notPolity(m.id, m.polity, "given members");
     const what = `${title(m.member)} as ${m.standing} in ${title(m.polity)}`;
     outside(m.id, m.polity, m.valid, m.polity, what);
     outside(m.id, m.polity, m.valid, m.member, what);

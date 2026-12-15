@@ -3,7 +3,7 @@
  * each layer (its own coverages, or what it inherits from the places above it) and its zones;
  * for a polity, a culture, a faith or any other holder, the places it covers.
  */
-import { type Coverage, byStrength, coverageRange, isValidAt, rangeToText } from "@lore/core";
+import { type Coverage, byStrength, coverageRange, isValidAt, rangeToText, termName } from "@lore/core";
 import type { WorldDb } from "../db/world-db.js";
 import type { Ref } from "./view.js";
 
@@ -38,6 +38,8 @@ export function territoryView(w: WorldDb, id: string, t: number, ref: (id: strin
     share: c.share ?? null,
     certainty: c.certainty,
     note: c.note ?? null,
+    /** A landholding's rights and duties. */
+    terms: (c.terms ?? []).map((tid) => ({ id: tid, name: termName(tid) })),
     /** The typed dates; none means "while both the place and the holder exist". */
     time: fmt.range(c.spans),
     timeText: c.spans ? rangeToText(c.spans.start, c.spans.end, ctx) : "",
@@ -83,6 +85,10 @@ export function territoryView(w: WorldDb, id: string, t: number, ref: (id: strin
 
   return {
     isPlace,
+    /** Layers this entry may hold places on (a Culture group on Culture, any group on Landholdings). */
+    holderLayers: layers
+      .filter((l) => !l.holderTypes.length || l.holderTypes.some((ht) => w.entryIsA(id, ht)))
+      .map((l) => l.id),
     /** What covers this place at t, layer by layer (inherited ones carry `inheritedFrom`). */
     here,
     /** Every coverage on this place, at any date. */
