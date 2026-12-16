@@ -15805,5 +15805,1679 @@
     "key": "americas"
    }
   ]
+ },
+ {
+  "key": "georgia-region",
+  "type": "place",
+  "title": "Georgia (Sakartvelo)",
+  "time": "-20000..",
+  "summary": "The lands of Kartli, Kakheti and Abkhazia south of the Caucasus, united as one kingdom in 1008.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "caucasus"
+   }
+  ]
+ },
+ {
+  "key": "aragon-region",
+  "type": "place",
+  "title": "Aragon",
+  "time": "-20000..",
+  "summary": "Pyrenean valley of the Aragón river, a kingdom from 1035.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "catalonia",
+  "type": "place",
+  "title": "Catalonia",
+  "time": "-20000..",
+  "summary": "The counties around Barcelona, Girona and Urgell.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "portugal-region",
+  "type": "place",
+  "title": "Portucale",
+  "time": "-20000..",
+  "summary": "Land between the Minho and the Mondego around Porto, a county from 1096.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "al-andalus-south",
+  "type": "place",
+  "title": "Granada and Málaga",
+  "time": "-20000..",
+  "summary": "The mountainous south-east of al-Andalus.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "apulia-calabria",
+  "type": "place",
+  "title": "Apulia and Calabria",
+  "time": "-20000..",
+  "summary": "The heel and toe of Italy, Byzantine until the Norman conquest.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "tuscany",
+  "type": "place",
+  "title": "Tuscany",
+  "time": "-20000..",
+  "summary": "The march of Tuscany, ruled by Matilda of Canossa.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "lombardy",
+  "type": "place",
+  "title": "Lombardy",
+  "time": "-20000..",
+  "summary": "The Po plain around Milan and Pavia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "flanders",
+  "type": "place",
+  "title": "Flanders",
+  "time": "-20000..",
+  "summary": "The county around Bruges and Ghent on the North Sea.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "burgundy-region",
+  "type": "place",
+  "title": "Burgundy",
+  "time": "-20000..",
+  "summary": "The duchy of Burgundy around Dijon.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "anjou",
+  "type": "place",
+  "title": "Anjou",
+  "time": "-20000..",
+  "summary": "County on the Loire around Angers.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "swabia",
+  "type": "place",
+  "title": "Swabia",
+  "time": "-20000..",
+  "summary": "Duchy of the upper Rhine and Danube.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "franconia",
+  "type": "place",
+  "title": "Franconia",
+  "time": "-20000..",
+  "summary": "Duchy of the Main valley, home of the Salian kings.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "cumania",
+  "type": "place",
+  "title": "Cumania (Desht-i Kipchak)",
+  "time": "-20000..",
+  "summary": "The steppe from the Danube to the Irtysh dominated by the Kipchaks and Cumans from the 1050s.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "anatolian-plateau",
+  "type": "place",
+  "title": "Central Anatolian plateau",
+  "time": "-20000..",
+  "summary": "The high plains of Cappadocia and Lycaonia, settled by Turkmen after 1071.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "xia-region",
+  "type": "place",
+  "title": "Hexi and the Ordos (Xi Xia)",
+  "time": "-20000..",
+  "summary": "The Gansu corridor and the loop of the Yellow River, ruled by the Tanguts.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "ghana-region",
+  "type": "place",
+  "title": "Wagadu",
+  "time": "-20000..",
+  "summary": "The Soninke heartland of the Ghana empire.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sahel"
+   }
+  ]
+ },
+ {
+  "key": "gujarat",
+  "type": "place",
+  "title": "Gujarat",
+  "time": "-20000..",
+  "summary": "Coastland of western India, ruled by the Chaulukyas.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "western-india"
+   }
+  ]
+ },
+ {
+  "key": "malwa",
+  "type": "place",
+  "title": "Malwa",
+  "time": "-20000..",
+  "summary": "Plateau of central India, land of the Paramaras.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "kedah",
+  "type": "place",
+  "title": "Kadaram (Kedah)",
+  "time": "-20000..",
+  "summary": "Port kingdom on the Malay Peninsula raided by Rajendra Chola in 1025.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "malay-peninsula"
+   }
+  ]
+ },
+ {
+  "key": "mississippi-valley",
+  "type": "place",
+  "title": "Mississippi valley",
+  "time": "-20000..",
+  "summary": "The valley of the great river, home of the Mississippian cultures.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "americas"
+   }
+  ]
+ },
+ {
+  "key": "yucatan",
+  "type": "place",
+  "title": "Yucatán",
+  "time": "-20000..",
+  "summary": "The flat limestone north of the Maya lowlands.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "hastings",
+  "type": "place",
+  "title": "Hastings (Senlac)",
+  "time": "-20000..",
+  "summary": "Ridge north of Hastings where William of Normandy defeated Harold II on 14 October 1066.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "stamford-bridge",
+  "type": "place",
+  "title": "Stamford Bridge",
+  "time": "-20000..",
+  "summary": "Crossing of the Derwent east of York where Harold II destroyed the Norwegian army in 1066.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "fulford",
+  "type": "place",
+  "title": "Fulford",
+  "time": "-20000..",
+  "summary": "Battlefield south of York where Harald Hardrada beat the northern earls in 1066.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "assandun",
+  "type": "place",
+  "title": "Assandun",
+  "time": "-20000..",
+  "summary": "Battlefield in Essex where Cnut defeated Edmund Ironside in 1016.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "westminster-abbey",
+  "type": "place",
+  "title": "Westminster Abbey",
+  "time": "1065..",
+  "summary": "Abbey rebuilt by Edward the Confessor, consecrated in 1065; coronation church of the English kings.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "londinium"
+   }
+  ]
+ },
+ {
+  "key": "tower-of-london",
+  "type": "place",
+  "title": "Tower of London",
+  "time": "c.1078..",
+  "summary": "Stone keep (the White Tower) begun by William I about 1078.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "londinium"
+   }
+  ]
+ },
+ {
+  "key": "durham",
+  "type": "place",
+  "title": "Durham",
+  "time": "995..",
+  "summary": "Hilltop shrine of St Cuthbert, with a cathedral begun in 1093.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "durham-cathedral",
+  "type": "place",
+  "title": "Durham Cathedral",
+  "time": "1093..",
+  "summary": "Romanesque cathedral begun in 1093, with the earliest rib vaults on a large scale.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "durham"
+   }
+  ]
+ },
+ {
+  "key": "dover",
+  "type": "place",
+  "title": "Dover",
+  "time": "-20000..",
+  "summary": "Channel port and castle.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "lumphanan",
+  "type": "place",
+  "title": "Lumphanan",
+  "time": "-20000..",
+  "summary": "Place in Aberdeenshire where Macbeth was killed in 1057.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "pictland"
+   }
+  ]
+ },
+ {
+  "key": "dunfermline",
+  "type": "place",
+  "title": "Dunfermline",
+  "time": "-20000..",
+  "summary": "Seat of Malcolm III and Queen Margaret, who founded a priory there.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pictland"
+   }
+  ]
+ },
+ {
+  "key": "clontarf",
+  "type": "place",
+  "title": "Clontarf",
+  "time": "-20000..",
+  "summary": "Shore north of Dublin where Brian Boru defeated Leinster and the Norse on Good Friday 1014 and was killed.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "hibernia"
+   }
+  ]
+ },
+ {
+  "key": "roskilde",
+  "type": "place",
+  "title": "Roskilde",
+  "time": "-20000..",
+  "summary": "Royal and episcopal seat on Zealand.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "lund",
+  "type": "place",
+  "title": "Lund",
+  "time": "c.990..",
+  "summary": "Town in Scania, made the archbishopric of the North in 1103.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "stiklestad",
+  "type": "place",
+  "title": "Stiklestad",
+  "time": "-20000..",
+  "summary": "Farm north of Nidaros where Olaf Haraldsson fell in 1030.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "norway"
+   }
+  ]
+ },
+ {
+  "key": "lanse-aux-meadows",
+  "type": "place",
+  "title": "L'Anse aux Meadows",
+  "time": "c.1000..c.1025",
+  "summary": "Norse camp on the northern tip of Newfoundland, dated by tree rings to 1021.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "vinland"
+   }
+  ]
+ },
+ {
+  "key": "bayeux",
+  "type": "place",
+  "title": "Bayeux",
+  "time": "-20000..",
+  "summary": "Cathedral town of Bishop Odo.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "normandy"
+   }
+  ]
+ },
+ {
+  "key": "caen",
+  "type": "place",
+  "title": "Caen",
+  "time": "c.1025..",
+  "summary": "Town of William the Conqueror, with his abbey of Saint-Étienne.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "normandy"
+   }
+  ]
+ },
+ {
+  "key": "falaise",
+  "type": "place",
+  "title": "Falaise",
+  "time": "-20000..",
+  "summary": "Castle where William the Conqueror was born about 1028.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "normandy"
+   }
+  ]
+ },
+ {
+  "key": "clermont",
+  "type": "place",
+  "title": "Clermont",
+  "time": "-20000..",
+  "summary": "City in the Auvergne where Pope Urban II preached the First Crusade in 1095.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "citeaux",
+  "type": "place",
+  "title": "Cîteaux Abbey",
+  "time": "1098..",
+  "summary": "Abbey founded in 1098 by Robert of Molesme, mother house of the Cistercians.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "burgundy-region"
+   }
+  ]
+ },
+ {
+  "key": "speyer",
+  "type": "place",
+  "title": "Speyer",
+  "time": "-20000..",
+  "summary": "City on the Rhine whose great cathedral was the burial church of the Salian emperors.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "speyer-cathedral",
+  "type": "place",
+  "title": "Speyer Cathedral",
+  "time": "1030..",
+  "summary": "Romanesque cathedral begun by Conrad II about 1030.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "speyer"
+   }
+  ]
+ },
+ {
+  "key": "goslar",
+  "type": "place",
+  "title": "Goslar",
+  "time": "-20000..",
+  "summary": "Silver-mining town at the foot of the Harz with a Salian palace.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "bamberg",
+  "type": "place",
+  "title": "Bamberg",
+  "time": "-20000..",
+  "summary": "Bishopric founded by Henry II in 1007.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "franconia"
+   }
+  ]
+ },
+ {
+  "key": "hildesheim",
+  "type": "place",
+  "title": "Hildesheim",
+  "time": "-20000..",
+  "summary": "Bishopric of Bernward, with bronze doors of 1015.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "worms-concordat-site",
+  "type": "place",
+  "title": "Lobwiese of Worms",
+  "time": "-20000..",
+  "summary": "Meadow outside Worms.",
+  "importance": 2,
+  "parents": [
+   {
+    "key": "worms"
+   }
+  ]
+ },
+ {
+  "key": "tribur",
+  "type": "place",
+  "title": "Tribur",
+  "time": "-20000..",
+  "summary": "Palace near Mainz where the princes met in 1076.",
+  "importance": 2,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "brixen",
+  "type": "place",
+  "title": "Brixen",
+  "time": "-20000..",
+  "summary": "Bishopric in the Alps where Henry IV's synod elected an antipope in 1080.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "alps"
+   }
+  ]
+ },
+ {
+  "key": "unstrut",
+  "type": "place",
+  "title": "Homburg on the Unstrut",
+  "time": "-20000..",
+  "summary": "Battlefield where Henry IV beat the Saxon rebels in 1075.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "pisa",
+  "type": "place",
+  "title": "Pisa",
+  "time": "-20000..",
+  "summary": "Seafaring city on the Arno that raided Sardinia and Mahdia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "tuscany"
+   }
+  ]
+ },
+ {
+  "key": "genoa",
+  "type": "place",
+  "title": "Genoa",
+  "time": "-20000..",
+  "summary": "Ligurian port that rose to rival Pisa and Venice.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "milan",
+  "type": "place",
+  "title": "Milan",
+  "time": "-20000..",
+  "summary": "Archiepiscopal city of Lombardy, scene of the Pataria.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Mediolanum"
+   }
+  ],
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "florence",
+  "type": "place",
+  "title": "Florence",
+  "time": "-20000..",
+  "summary": "City on the Arno under the margraves of Tuscany.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "tuscany"
+   }
+  ]
+ },
+ {
+  "key": "bologna",
+  "type": "place",
+  "title": "Bologna",
+  "time": "-20000..",
+  "summary": "City whose law school, by tradition founded in 1088, became the first university.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "melfi",
+  "type": "place",
+  "title": "Melfi",
+  "time": "-20000..",
+  "summary": "Norman stronghold where the papacy invested Robert Guiscard in 1059.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "apulia-calabria"
+   }
+  ]
+ },
+ {
+  "key": "civitate",
+  "type": "place",
+  "title": "Civitate",
+  "time": "-20000..",
+  "summary": "Battlefield where the Normans defeated Pope Leo IX in 1053.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "apulia-calabria"
+   }
+  ]
+ },
+ {
+  "key": "cerami",
+  "type": "place",
+  "title": "Cerami",
+  "time": "-20000..",
+  "summary": "Battlefield where Roger I beat the Sicilian Muslims in 1063.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "sicily"
+   }
+  ]
+ },
+ {
+  "key": "sutri",
+  "type": "place",
+  "title": "Sutri",
+  "time": "-20000..",
+  "summary": "Town north of Rome where Henry III deposed three rival popes in 1046.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "st-marks-basilica",
+  "type": "place",
+  "title": "St Mark's Basilica",
+  "time": "1063..",
+  "summary": "Church of the doges, rebuilt from 1063 on the model of the Holy Apostles in Constantinople.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "venice"
+   }
+  ]
+ },
+ {
+  "key": "valencia",
+  "type": "place",
+  "title": "Valencia",
+  "time": "-20000..",
+  "summary": "Port city, a taifa kingdom, taken by El Cid in 1094.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "granada",
+  "type": "place",
+  "title": "Granada",
+  "time": "c.1013..",
+  "summary": "City founded by the Zirid taifa kings of Granada.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "al-andalus-south"
+   }
+  ]
+ },
+ {
+  "key": "badajoz",
+  "type": "place",
+  "title": "Badajoz",
+  "time": "-20000..",
+  "summary": "Seat of the Aftasid taifa kings.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "sagrajas",
+  "type": "place",
+  "title": "Sagrajas (al-Zallaqa)",
+  "time": "-20000..",
+  "summary": "Plain near Badajoz where the Almoravids beat Alfonso VI in 1086.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "coimbra",
+  "type": "place",
+  "title": "Coimbra",
+  "time": "-20000..",
+  "summary": "City on the Mondego taken by Ferdinand I in 1064.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "portugal-region"
+   }
+  ]
+ },
+ {
+  "key": "graus",
+  "type": "place",
+  "title": "Graus",
+  "time": "-20000..",
+  "summary": "Town where Ramiro I of Aragon was killed in 1063.",
+  "importance": 2,
+  "parents": [
+   {
+    "key": "aragon-region"
+   }
+  ]
+ },
+ {
+  "key": "marrakesh",
+  "type": "place",
+  "title": "Marrakesh",
+  "time": "1070..",
+  "summary": "City founded by the Almoravids about 1070 as their capital.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "aghmat",
+  "type": "place",
+  "title": "Aghmat",
+  "time": "-20000..",
+  "summary": "Town in the High Atlas, early Almoravid seat.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "ribat-of-the-almoravids",
+  "type": "place",
+  "title": "Ribat of Abd Allah ibn Yasin",
+  "time": "c.1040..",
+  "summary": "Fortified retreat where, in tradition, Ibn Yasin gathered the first Almoravids.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "sahel"
+   }
+  ]
+ },
+ {
+  "key": "qala-of-beni-hammad",
+  "type": "place",
+  "title": "Qal'a of the Banu Hammad",
+  "time": "1007..",
+  "summary": "Mountain capital of the Hammadids in the Hodna.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "bejaia",
+  "type": "place",
+  "title": "Béjaïa (Bougie)",
+  "time": "-20000..",
+  "summary": "Port made the Hammadid capital in 1067.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "kleidion",
+  "type": "place",
+  "title": "Kleidion pass",
+  "time": "-20000..",
+  "summary": "Pass in the Belasica mountains where Basil II destroyed Samuel's army in 1014.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "manzikert",
+  "type": "place",
+  "title": "Manzikert",
+  "time": "-20000..",
+  "summary": "Fortress north of Lake Van where Alp Arslan captured Romanos IV in 1071.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "armenia"
+   }
+  ]
+ },
+ {
+  "key": "ani-city",
+  "type": "place",
+  "title": "Ani",
+  "time": "-20000..",
+  "summary": "City of a thousand and one churches, Bagratid capital, sacked by the Seljuks in 1064.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "armenia"
+   }
+  ]
+ },
+ {
+  "key": "kutaisi",
+  "type": "place",
+  "title": "Kutaisi",
+  "time": "-20000..",
+  "summary": "Capital of the kings of Georgia before Tbilisi was retaken.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "georgia-region"
+   }
+  ]
+ },
+ {
+  "key": "gelati",
+  "type": "place",
+  "title": "Gelati Monastery",
+  "time": "1106..",
+  "summary": "Monastery and academy founded by David the Builder.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "georgia-region"
+   }
+  ]
+ },
+ {
+  "key": "levounion",
+  "type": "place",
+  "title": "Mount Levounion",
+  "time": "-20000..",
+  "summary": "Hill on the Hebros where Alexios I and the Cumans annihilated the Pechenegs in 1091.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "philippopolis",
+  "type": "place",
+  "title": "Philippopolis",
+  "time": "-20000..",
+  "summary": "City on the Hebros, a Byzantine bulwark.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "dorylaeum",
+  "type": "place",
+  "title": "Dorylaeum",
+  "time": "-20000..",
+  "summary": "Plain where the crusaders beat Kilij Arslan in 1097.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "iconium",
+  "type": "place",
+  "title": "Iconium (Konya)",
+  "time": "-20000..",
+  "summary": "City of Lycaonia, later capital of the Seljuk sultans of Rum.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "ascalon",
+  "type": "place",
+  "title": "Ascalon",
+  "time": "-20000..",
+  "summary": "Fatimid coastal fortress where the crusaders beat an Egyptian army in 1099.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "acre",
+  "type": "place",
+  "title": "Acre",
+  "time": "-20000..",
+  "summary": "Harbour city of Galilee.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Akko"
+   }
+  ],
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "tripoli-levant",
+  "type": "place",
+  "title": "Tripoli (Lebanon)",
+  "time": "-20000..",
+  "summary": "Coastal city of the Banu Ammar judges.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "dandanaqan",
+  "type": "place",
+  "title": "Dandanaqan",
+  "time": "-20000..",
+  "summary": "Desert fort near Merv where the Seljuks crushed Mas'ud of Ghazni in 1040.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "khorasan"
+   }
+  ]
+ },
+ {
+  "key": "nizamiyya-of-baghdad",
+  "type": "place",
+  "title": "Nizamiyya of Baghdad",
+  "time": "1067..",
+  "summary": "Madrasa founded by Nizam al-Mulk in 1065–1067, where al-Ghazali taught.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "baghdad"
+   }
+  ]
+ },
+ {
+  "key": "alamut",
+  "type": "place",
+  "title": "Alamut",
+  "time": "-20000..",
+  "summary": "Mountain fortress in Daylam seized by Hasan-i Sabbah in 1090, headquarters of the Nizaris.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "zagros"
+   }
+  ]
+ },
+ {
+  "key": "somnath",
+  "type": "place",
+  "title": "Somnath",
+  "time": "-20000..",
+  "summary": "Great Shiva temple on the coast of Gujarat sacked by Mahmud of Ghazni in 1025.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "gujarat"
+   }
+  ]
+ },
+ {
+  "key": "lahore",
+  "type": "place",
+  "title": "Lahore",
+  "time": "-20000..",
+  "summary": "City of the Punjab, Ghaznavid capital in India.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "indus"
+   }
+  ]
+ },
+ {
+  "key": "kashgar-mosque",
+  "type": "place",
+  "title": "Kashgar madrasa",
+  "time": "-20000..",
+  "summary": "School at Kashgar where Mahmud al-Kashgari studied.",
+  "importance": 2,
+  "parents": [
+   {
+    "key": "kashgar"
+   }
+  ]
+ },
+ {
+  "key": "brihadisvara-temple",
+  "type": "place",
+  "title": "Brihadisvara temple",
+  "time": "1010..",
+  "summary": "Great Shiva temple of Thanjavur completed by Rajaraja I in 1010, its tower 66 metres high.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "thanjavur"
+   }
+  ]
+ },
+ {
+  "key": "gangaikonda-cholapuram",
+  "type": "place",
+  "title": "Gangaikonda Cholapuram",
+  "time": "c.1025..",
+  "summary": "New capital of Rajendra I, 'city of the Chola who took the Ganges'.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "chola-nadu"
+   }
+  ]
+ },
+ {
+  "key": "dhar",
+  "type": "place",
+  "title": "Dhar",
+  "time": "-20000..",
+  "summary": "Capital of Bhoja of Malwa, with his college of Sanskrit.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "malwa"
+   }
+  ]
+ },
+ {
+  "key": "kandariya-mahadeva",
+  "type": "place",
+  "title": "Kandariya Mahadeva temple",
+  "time": "c.1030..",
+  "summary": "Largest temple of Khajuraho, built about 1030.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "khajuraho"
+   }
+  ]
+ },
+ {
+  "key": "modhera-sun-temple",
+  "type": "place",
+  "title": "Sun temple of Modhera",
+  "time": "1026..",
+  "summary": "Chaulukya temple to the sun built in 1026.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gujarat"
+   }
+  ]
+ },
+ {
+  "key": "angkor-baphuon",
+  "type": "place",
+  "title": "Baphuon",
+  "time": "c.1060..",
+  "summary": "Temple-mountain of Udayadityavarman II.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yashodharapura"
+   }
+  ]
+ },
+ {
+  "key": "west-baray",
+  "type": "place",
+  "title": "West Baray",
+  "time": "c.1020..",
+  "summary": "Reservoir 8 kilometres long built at Angkor in the eleventh century.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "yashodharapura"
+   }
+  ]
+ },
+ {
+  "key": "shwezigon",
+  "type": "place",
+  "title": "Shwezigon Pagoda",
+  "time": "1059..",
+  "summary": "Golden stupa begun by Anawrahta and finished by Kyansittha in 1102.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pagan"
+   }
+  ]
+ },
+ {
+  "key": "ananda-temple",
+  "type": "place",
+  "title": "Ananda Temple",
+  "time": "1105..",
+  "summary": "Great temple of Kyansittha.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pagan"
+   }
+  ]
+ },
+ {
+  "key": "thaton",
+  "type": "place",
+  "title": "Thaton",
+  "time": "-20000..",
+  "summary": "Mon city conquered by Anawrahta in 1057.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "thang-long",
+  "type": "place",
+  "title": "Thăng Long",
+  "time": "1010..",
+  "summary": "'Ascending Dragon', capital founded by Lý Thái Tổ in 1010; modern Hanoi.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "dai-viet-region"
+   }
+  ]
+ },
+ {
+  "key": "temple-of-literature",
+  "type": "place",
+  "title": "Temple of Literature",
+  "time": "1070..",
+  "summary": "Confucian temple founded in 1070, with the national academy from 1076.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "thang-long"
+   }
+  ]
+ },
+ {
+  "key": "nhu-nguyet",
+  "type": "place",
+  "title": "Như Nguyệt river",
+  "time": "-20000..",
+  "summary": "River line where Lý Thường Kiệt halted the Song invasion in 1077.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "dai-viet-region"
+   }
+  ]
+ },
+ {
+  "key": "vijaya",
+  "type": "place",
+  "title": "Vijaya (Chà Bàn)",
+  "time": "c.1000..",
+  "summary": "Cham capital from about 1000.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "champa-coast"
+   }
+  ]
+ },
+ {
+  "key": "chanyuan",
+  "type": "place",
+  "title": "Chanyuan",
+  "time": "-20000..",
+  "summary": "Town on the Yellow River where the Song and Liao made peace in 1005.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "xingqing",
+  "type": "place",
+  "title": "Xingqing (Yinchuan)",
+  "time": "1020..",
+  "summary": "Capital of the Tangut state of Xi Xia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "xia-region"
+   }
+  ]
+ },
+ {
+  "key": "liao-nanjing",
+  "type": "place",
+  "title": "Nanjing of Liao (Yanjing)",
+  "time": "938..",
+  "summary": "Southern capital of the Liao, on the site of Beijing.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sixteen-prefectures"
+   }
+  ]
+ },
+ {
+  "key": "kaifeng-iron-pagoda",
+  "type": "place",
+  "title": "Iron Pagoda of Kaifeng",
+  "time": "1049..",
+  "summary": "Brick pagoda glazed to look like iron, built in 1049.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "bianzhou"
+   }
+  ]
+ },
+ {
+  "key": "gwiju",
+  "type": "place",
+  "title": "Gwiju",
+  "time": "-20000..",
+  "summary": "Fortress in north-west Korea where Gang Gam-chan destroyed a Liao army in 1019.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "byodoin",
+  "type": "place",
+  "title": "Byōdō-in",
+  "time": "1052..",
+  "summary": "Villa of Fujiwara no Yorimichi at Uji, made a temple in 1052, with the Phoenix Hall of 1053.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "hiraizumi",
+  "type": "place",
+  "title": "Hiraizumi",
+  "time": "c.1090..",
+  "summary": "Seat of the Northern Fujiwara in Mutsu.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "mapungubwe",
+  "type": "place",
+  "title": "Mapungubwe",
+  "time": "c.1075..c.1220",
+  "summary": "Hilltop town on the Limpopo, the first state of southern Africa, famous for its golden rhinoceros.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "kilwa",
+  "type": "place",
+  "title": "Kilwa Kisiwani",
+  "time": "c.1000..",
+  "summary": "Island town on the Swahili coast, later the gold port of the south.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "swahili-coast"
+   }
+  ]
+ },
+ {
+  "key": "ife",
+  "type": "place",
+  "title": "Ile-Ife",
+  "time": "-20000..",
+  "summary": "Sacred city of the Yoruba, known for naturalistic bronze and terracotta heads.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "monks-mound",
+  "type": "place",
+  "title": "Monks Mound",
+  "time": "c.950..",
+  "summary": "Earthen platform mound 30 metres high at Cahokia, the largest north of Mexico.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "cahokia"
+   }
+  ]
+ },
+ {
+  "key": "mayapan",
+  "type": "place",
+  "title": "Mayapán",
+  "time": "c.1100..",
+  "summary": "Walled city that later dominated northern Yucatán.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yucatan"
+   }
+  ]
+ },
+ {
+  "key": "mesa-verde",
+  "type": "place",
+  "title": "Mesa Verde",
+  "time": "-20000..",
+  "summary": "Mesa in the Four Corners region settled by the Ancestral Puebloans.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pueblo-southwest"
+   }
+  ]
+ },
+ {
+  "key": "jaca",
+  "type": "place",
+  "title": "Jaca",
+  "time": "c.-200..",
+  "summary": "Pyrenean town, first seat of the kings of Aragon.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "aragon-region"
+   }
+  ]
+ },
+ {
+  "key": "huesca",
+  "type": "place",
+  "title": "Huesca",
+  "time": "c.-200..",
+  "summary": "Town of the Ebro plain (Roman Osca), taken by Peter I of Aragon in 1096.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "aragon-region"
+   }
+  ]
+ },
+ {
+  "key": "barbastro",
+  "type": "place",
+  "title": "Barbastro",
+  "time": "c.800..",
+  "summary": "Town of the taifa of Zaragoza taken and lost by a Christian army in 1064.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "aragon-region"
+   }
+  ]
+ },
+ {
+  "key": "odense",
+  "type": "place",
+  "title": "Odense",
+  "time": "c.988..",
+  "summary": "Town on Funen where Cnut IV was killed in 1086 in St Alban's church.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "carham",
+  "type": "place",
+  "title": "Carham",
+  "time": "-20000..",
+  "summary": "Place on the Tweed where the Scots beat the Northumbrians about 1018.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "new-forest",
+  "type": "place",
+  "title": "New Forest",
+  "time": "1079..",
+  "summary": "Royal hunting forest made by William I, where William Rufus was killed.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "civetot",
+  "type": "place",
+  "title": "Civetot",
+  "time": "-20000..",
+  "summary": "Camp near Nicaea where the People's Crusade was destroyed in 1096.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "bithynia"
+   }
+  ]
+ },
+ {
+  "key": "jaffa",
+  "type": "place",
+  "title": "Jaffa",
+  "time": "c.-1800..",
+  "summary": "Port of Jerusalem.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "tilantongo",
+  "type": "place",
+  "title": "Tilantongo",
+  "time": "c.900..",
+  "summary": "Mixtec town of the Mixteca Alta, seat of the dynasty of Eight Deer Jaguar Claw.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
+ },
+ {
+  "key": "kumbi-saleh",
+  "type": "place",
+  "title": "Kumbi Saleh",
+  "time": "c.700..",
+  "summary": "Probable capital of ancient Ghana, the twin town described by al-Bakri.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "ghana-region"
+   }
+  ]
  }
 ]

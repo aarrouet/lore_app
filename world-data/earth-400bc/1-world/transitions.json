@@ -1617,7 +1617,7 @@
  },
  {
   "kind": "succession",
-  "date": "1000-12-25",
+  "date": "1000-12-31",
   "before": [
    "magyar-principality"
   ],
@@ -1966,5 +1966,179 @@
    "western-chalukya-empire"
   ],
   "event": "tailapa-overthrows-the-rashtrakutas"
+ },
+ {
+  "kind": "succession",
+  "date": "1025-04-24",
+  "before": [
+   "duchy-of-poland"
+  ],
+  "after": [
+   "kingdom-of-poland"
+  ],
+  "event": "coronation-of-boleslaw-i"
+ },
+ {
+  "kind": "succession",
+  "date": "1065-12-31",
+  "before": [
+   "county-of-castile"
+  ],
+  "after": [
+   "kingdom-of-castile"
+  ]
+ },
+ {
+  "kind": "partition",
+  "date": "1031-12-06",
+  "before": [
+   "caliphate-of-cordoba"
+  ],
+  "after": [
+   "taifa-of-seville",
+   "taifa-of-zaragoza",
+   "taifa-of-granada",
+   "taifa-of-badajoz"
+  ],
+  "event": "abolition-of-the-caliphate-of-cordoba"
+ },
+ {
+  "kind": "absorption",
+  "date": "1032-09-12",
+  "before": [
+   "kingdom-of-arles"
+  ],
+  "after": [
+   "holy-roman-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1018-03",
+  "before": [
+   "bulgarian-khanate"
+  ],
+  "after": [
+   "eastern-roman-empire"
+  ],
+  "event": "byzantine-conquest-of-bulgaria"
+ },
+ {
+  "kind": "succession",
+  "date": "1054-11-09",
+  "before": [
+   "dai-co-viet"
+  ],
+  "after": [
+   "dai-viet"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1045",
+  "before": [
+   "kahuripan"
+  ],
+  "after": [
+   "kediri-kingdom"
+  ],
+  "event": "division-of-airlangga"
+ },
+ {
+  "kind": "absorption",
+  "date": "1062",
+  "before": [
+   "buyid-emirate"
+  ],
+  "after": [
+   "seljuk-empire"
+  ],
+  "event": "tughril-enters-baghdad"
+ },
+ {
+  "kind": "absorption",
+  "date": "1091-02",
+  "before": [
+   "emirate-of-sicily"
+  ],
+  "after": [
+   "county-of-sicily"
+  ],
+  "event": "norman-conquest-of-sicily"
+ },
+ {
+  "kind": "absorption",
+  "date": "1017",
+  "before": [
+   "anuradhapura-kingdom"
+  ],
+  "after": [
+   "chola-empire"
+  ],
+  "event": "chola-conquest-of-lanka-1017"
+ },
+ {
+  "kind": "absorption",
+  "date": "c.1031",
+  "before": [
+   "kingdom-of-strathclyde"
+  ],
+  "after": [
+   "kingdom-of-alba"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1026",
+  "before": [
+   "hindu-shahi"
+  ],
+  "after": [
+   "ghaznavid-state"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1090",
+  "before": [
+   "taifa-of-granada"
+  ],
+  "after": [
+   "almoravid-empire"
+  ],
+  "event": "almoravid-conquest-of-the-taifas"
+ },
+ {
+  "kind": "absorption",
+  "date": "1091-09",
+  "before": [
+   "taifa-of-seville"
+  ],
+  "after": [
+   "almoravid-empire"
+  ],
+  "event": "almoravid-conquest-of-the-taifas"
+ },
+ {
+  "kind": "absorption",
+  "date": "1094",
+  "before": [
+   "taifa-of-badajoz"
+  ],
+  "after": [
+   "almoravid-empire"
+  ],
+  "event": "almoravid-conquest-of-the-taifas"
+ },
+ {
+  "kind": "absorption",
+  "date": "1085-05-31",
+  "before": [
+   "taifa-of-toledo"
+  ],
+  "after": [
+   "kingdom-of-castile"
+  ],
+  "event": "capture-of-toledo"
  }
 ]

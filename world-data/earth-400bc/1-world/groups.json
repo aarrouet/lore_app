@@ -5895,5 +5895,532 @@
   "time": "910..",
   "summary": "The Isma'ili mission of the Fatimid imams, run from Cairo through chief missionaries.",
   "importance": 6
+ },
+ {
+  "key": "georgians",
+  "type": "group",
+  "title": "Georgians (Kartvelians)",
+  "time": "c.-300..",
+  "summary": "Christian people of the southern Caucasus, united in one kingdom in 1008.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "old-georgian"
+   }
+  },
+  "body": "The Georgians, who call themselves Kartvelebi, live in the valleys between the Greater and Lesser Caucasus. Their ancestors formed the kingdoms of Colchis in the west and Iberia (Kartli) in the east, and King Mirian III of Kartli adopted Christianity about 337, after the preaching of Saint Nino. An alphabet of their own was created in the fifth century.\n\nFor centuries the Georgian lands were contested by Rome and Persia, then by Byzantium and the caliphate; Arab emirs held Tbilisi from the seventh century. The Bagratid family, who claimed descent from King David, rose in Tao-Klarjeti, and in 1008 Bagrat III united Abkhazia and Kartli into one kingdom.\n\nGeorgian society was led by a king and great princes (eristavi) and nobles (aznauri) who owed military service; monasteries in Georgia, on Mount Athos, Sinai and in Palestine translated Greek learning into Georgian. Churches with high drums and carved stone facades mark their architecture.\n\nGeorgian warriors fought Byzantium, the Seljuks and the Muslim emirs; the Seljuk invasions after 1068 devastated the country until David IV the Builder (1089–1125) drove them out, retook Tbilisi (1122) and began Georgia's golden age."
+ },
+ {
+  "key": "cumans",
+  "type": "group",
+  "title": "Cumans and Kipchaks",
+  "time": "c.900..",
+  "summary": "Turkic nomads who took over the western steppe from the Pechenegs in the mid-eleventh century.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "kipchak-language"
+   }
+  },
+  "body": "The Kipchaks came from the Irtysh and the steppes north of the Aral Sea. In the eleventh century, pressed by other peoples moving west, they and the related Cumans swept into the Pontic steppe, displacing the Oghuz and the Pechenegs. The Rus' called them Polovtsy, the Byzantines Koumanoi; their land became known as the Desht-i Kipchak, 'Kipchak steppe'.\n\nThey were organised in many independent clans and tribes under their own khans, never united in a single state. They lived from herds of horses, sheep and cattle, moving between winter and summer pastures, and traded slaves, furs and horses with the cities of the Crimea and the Rus'.\n\nTheir religion honoured Tengri, the sky, and their ancestors, whose stone statues (kamennye baby) stood on the steppe kurgans. Some later became Christians or Muslims.\n\nThe Cumans first raided the Rus' in 1061 and beat the princes on the Alta in 1068. In 1091 they helped Alexios I annihilate the Pechenegs at Levounion. Their alliances and marriages with Rus', Georgian, Hungarian and Bulgarian rulers made them a major force until the Mongol conquest; many Kipchaks later became Mamluks in Egypt."
+ },
+ {
+  "key": "tanguts",
+  "type": "group",
+  "title": "Tanguts",
+  "time": "c.600..",
+  "summary": "Tibeto-Burman people of the north-western Chinese borderlands who founded Xi Xia.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "tangut-language"
+   }
+  },
+  "body": "The Tanguts (Mi-nyag) were a people related to the Tibetans who moved from the eastern Tibetan plateau into the Ordos and Gansu under Tang protection in the seventh and eighth centuries. Their leaders, of the Tuoba clan, were given the Tang imperial surname Li and governed the Xiazhou region as military governors.\n\nIn the early eleventh century Li Deming and his son Li Yuanhao took the Hexi corridor from the Uyghurs, and in 1038 Yuanhao proclaimed himself emperor of the Great Xia (Xi Xia). He ordered a script of his own people, a new hairstyle and court dress to set them apart from the Chinese.\n\nThe Tangut state combined herding with irrigated farming along the Yellow River and controlled the Silk Road trade. Its armies of heavy cavalry and crossbowmen fought the Song for decades until the peace of 1044 gave them an annual gift of silk, silver and tea.\n\nThe Tanguts were devoted Buddhists, printing the Buddhist canon in their own script and patronising Tibetan lamas. Tangut culture flourished until the Mongols destroyed the state in 1227."
+ },
+ {
+  "key": "castilians",
+  "type": "group",
+  "title": "Castilians",
+  "time": "c.950..",
+  "summary": "Christian people of the county and kingdom of Castile, speakers of Old Spanish.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "old-spanish"
+   }
+  },
+  "body": "Castile, the 'land of castles', began as the eastern frontier of the kingdom of León in the ninth century, settled by Basques, Cantabrians and Mozarabs who repopulated the empty plain of the Duero valley under charters (fueros) granting them freedom and land in return for defence.\n\nUnder Count Fernán González in the tenth century the county became hereditary and almost independent, and in 1035 Ferdinand I made it a kingdom; from 1037 he also ruled León. Castilian society was a frontier society of free peasant soldiers (caballeros villanos), who fought on horseback and won land and booty, and of towns governed by their own customs.\n\nTheir Romance speech, Old Spanish, developed vigorously and spread south with the Reconquista; the first written traces are glosses of about 1000.\n\nCastilians fought the Muslim taifa kingdoms and took their tribute (parias). Alfonso VI took Toledo in 1085, and the career of Rodrigo Díaz, El Cid, became the subject of their great epic. Cluniac monks and the pilgrimage road to Santiago tied Castile closely to France and Rome."
+ },
+ {
+  "key": "eastern-orthodox-church",
+  "type": "faith",
+  "title": "Eastern Orthodox Church",
+  "time": "1054-07-22..",
+  "summary": "The churches in communion with the patriarch of Constantinople, which separated from Rome in the schism of 1054.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ],
+  "fields": {
+   "adherents": "Orthodox Christians",
+   "deities": "The Holy Trinity",
+   "scriptures": "The Bible (Septuagint); the Fathers; the canons of the seven councils"
+  },
+  "body": "The Orthodox Church is the communion of the churches of the Byzantine tradition: the patriarchates of Constantinople, Alexandria, Antioch and Jerusalem, and the churches of Bulgaria, Serbia, the Rus' and Georgia. It holds to the faith of the seven ecumenical councils from Nicaea (325) to Nicaea II (787), and regards itself as the one church of the apostles, from which Rome departed.\n\nDifferences with the Latin West had grown over centuries: the Latin addition of the Filioque ('and the Son') to the Creed, the use of unleavened bread, clerical celibacy, and above all the pope's claim to authority over the whole church. In July 1054 the papal legate Cardinal Humbert laid a bull of excommunication on the altar of Hagia Sophia, and Patriarch Michael Keroularios excommunicated the legates in return. The break hardened after the crusaders sacked Constantinople in 1204.\n\nOrthodox worship centres on the Divine Liturgy of Saints John Chrysostom and Basil, sung in Greek, Slavonic or Georgian, in churches whose iconostasis of icons separates the sanctuary from the nave. Icons are venerated as windows onto the holy. Fasting periods structure the year, Easter is its greatest feast.\n\nBishops must be monks, while parish priests may marry before ordination. Monasticism, above all on Mount Athos, is the heart of spiritual life, and the hesychast tradition of the Jesus Prayer later became central.\n\nThe church spread from Constantinople to the Bulgarians, Serbs and Rus'; after 1054 Kiev's metropolitans were appointed from Constantinople, and the Orthodox faith became the mark of Byzantine and Slavic identity."
+ },
+ {
+  "key": "druze-faith",
+  "type": "faith",
+  "title": "Druze faith",
+  "time": "1017..",
+  "summary": "Esoteric monotheist faith that grew out of Isma'ilism in Fatimid Cairo, revering the caliph al-Hakim as a manifestation of the divine.",
+  "importance": 5,
+  "status": "draft",
+  "parents": [
+   {
+    "key": "islam"
+   }
+  ],
+  "fields": {
+   "adherents": "Druze (Muwahhidun)",
+   "deities": "God, manifested in al-Hakim",
+   "scriptures": "Epistles of Wisdom (Rasa'il al-Hikma)"
+  },
+  "body": "The Druze faith began in Cairo in 1017, when Isma'ili preachers, among them Hamza ibn Ali and al-Darazi (from whom the name Druze comes), proclaimed that the Fatimid caliph al-Hakim was the manifestation of the one God. They called their teaching the 'call to unity' (al-da'wa al-tawhid) and themselves Muwahhidun, 'unitarians'.\n\nAfter al-Hakim vanished in 1021, his successor persecuted the movement, and the call was closed to new believers in 1043. Since then one can only be born a Druze; there is no conversion and marriage outside the community is forbidden.\n\nThe Druze believe in one God beyond all attributes, in the transmigration of souls into new human bodies at death, and in the return of al-Hakim and Hamza at the end of time. Their scripture, the Epistles of Wisdom (Rasa'il al-Hikma), is reserved for the initiated.\n\nThe community is divided into the initiated ('uqqal), who wear dark dress and white turbans and keep the secret doctrines, and the uninitiated (juhhal). There are no mosques, no pilgrimage and no Ramadan fast; believers meet in plain houses of prayer (khalwa).\n\nThe faith survived in the mountains of Lebanon, Syria (the Hawran) and Galilee, where the Druze became known as warriors and a close-knit community."
+ },
+ {
+  "key": "nizari-ismailism",
+  "type": "faith",
+  "title": "Nizari Isma'ilism",
+  "time": "1094..",
+  "summary": "Branch of Isma'ilism that followed Nizar after the Fatimid succession dispute of 1094, led from Alamut by Hasan-i Sabbah.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "islam"
+   }
+  ],
+  "fields": {
+   "adherents": "Nizari Isma'ilis",
+   "deities": "God",
+   "scriptures": "The Qur'an and the teaching of the imam"
+  },
+  "body": "The Nizaris took their name from Nizar, eldest son of the Fatimid caliph al-Mustansir, who was passed over in 1094 by the vizier al-Afdal in favour of his younger brother al-Musta'li and died in prison. The Isma'ilis of Iran, led by Hasan-i Sabbah, refused to accept al-Musta'li and recognised Nizar and his descendants as the true imams.\n\nHasan, a Persian missionary trained in Cairo, had seized the mountain fortress of Alamut in Daylam in 1090. From there his followers took a chain of castles across Iran and later Syria, forming a scattered state that resisted the Seljuks for over a century and a half.\n\nUnable to match Seljuk armies in the field, the Nizaris used the assassination of key enemies by devoted agents (fida'is), beginning with the vizier Nizam al-Mulk in 1092. Their enemies called them hashishiyyun, the source of the European word 'assassin'.\n\nTheir doctrine stressed the need for an authoritative teacher (ta'lim), the imam, to explain the hidden (batin) meaning of revelation. Learning was prized: Alamut had a famous library. In 1164 the leader Hasan II proclaimed the Resurrection (qiyama), freeing believers from the outward law.\n\nThe Mongols took Alamut in 1256, but the Nizari imamate survived, and its imams are today known by the title Aga Khan."
+ },
+ {
+  "key": "salians",
+  "type": "group",
+  "title": "Salian dynasty",
+  "time": "1024..1125",
+  "summary": "Franconian dynasty of the emperors Conrad II, Henry III, Henry IV and Henry V.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "conrad-ii"
+   },
+   "seat": {
+    "entry": "speyer"
+   }
+  }
+ },
+ {
+  "key": "house-of-godwin",
+  "type": "group",
+  "title": "House of Godwin",
+  "time": "c.1018..1066",
+  "summary": "English family of Earl Godwin and King Harold II.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "godwin-of-wessex"
+   }
+  }
+ },
+ {
+  "key": "house-of-dunkeld",
+  "type": "group",
+  "title": "House of Dunkeld",
+  "time": "1034..1286",
+  "summary": "Scottish royal house of Duncan I and Malcolm III Canmore.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "duncan-i-of-scotland"
+   },
+   "seat": {
+    "entry": "dunfermline"
+   }
+  }
+ },
+ {
+  "key": "house-of-moray",
+  "type": "group",
+  "title": "House of Moray",
+  "time": "c.1000..1130",
+  "summary": "Family of the mormaers of Moray, including Macbeth and Lulach.",
+  "importance": 4
+ },
+ {
+  "key": "estridsen-dynasty",
+  "type": "group",
+  "title": "House of Estridsen",
+  "time": "1047..1412",
+  "summary": "Danish royal dynasty of Sweyn II Estridsen.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "sweyn-ii-estridsen"
+   },
+   "seat": {
+    "entry": "roskilde"
+   }
+  }
+ },
+ {
+  "key": "hardrada-dynasty",
+  "type": "group",
+  "title": "Hardrada dynasty",
+  "time": "1046..1135",
+  "summary": "Norwegian royal line of Harald Hardrada.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "harald-hardrada"
+   },
+   "seat": {
+    "entry": "nidaros"
+   }
+  }
+ },
+ {
+  "key": "house-of-munso",
+  "type": "group",
+  "title": "House of Munsö",
+  "time": "c.970..c.1060",
+  "summary": "Early Swedish royal house of Eric the Victorious and Olof Skötkonung.",
+  "importance": 4,
+  "fields": {
+   "seat": {
+    "entry": "uppsala"
+   }
+  }
+ },
+ {
+  "key": "house-of-stenkil",
+  "type": "group",
+  "title": "House of Stenkil",
+  "time": "c.1060..c.1125",
+  "summary": "Swedish royal house of Stenkil and Inge the Elder.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "stenkil"
+   }
+  }
+ },
+ {
+  "key": "komnenos-dynasty",
+  "type": "group",
+  "title": "Komnenos dynasty",
+  "time": "1057..1185",
+  "summary": "Byzantine imperial family of Isaac I and Alexios I.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "isaac-i-komnenos"
+   },
+   "seat": {
+    "entry": "byzantium"
+   }
+  }
+ },
+ {
+  "key": "doukas-dynasty",
+  "type": "group",
+  "title": "Doukas dynasty",
+  "time": "1059..1078",
+  "summary": "Byzantine imperial family of Constantine X and Michael VII.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "constantine-x-doukas"
+   },
+   "seat": {
+    "entry": "byzantium"
+   }
+  }
+ },
+ {
+  "key": "bagrationi",
+  "type": "group",
+  "title": "Bagrationi dynasty",
+  "time": "c.780..1801",
+  "summary": "Royal family of Georgia, kings of the united kingdom from 1008.",
+  "importance": 7,
+  "fields": {
+   "seat": {
+    "entry": "kutaisi"
+   }
+  }
+ },
+ {
+  "key": "abbadids",
+  "type": "group",
+  "title": "Abbadids",
+  "time": "1023..1091",
+  "summary": "Arab dynasty of qadis who ruled the taifa of Seville.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "abbad-i-of-seville"
+   },
+   "seat": {
+    "entry": "seville"
+   }
+  }
+ },
+ {
+  "key": "hautevilles",
+  "type": "group",
+  "title": "House of Hauteville",
+  "time": "c.1035..1194",
+  "summary": "Norman family of Tancred of Hauteville, whose sons conquered southern Italy and Sicily.",
+  "importance": 7,
+  "fields": {
+   "seat": {
+    "entry": "melfi"
+   }
+  }
+ },
+ {
+  "key": "seljuks",
+  "type": "group",
+  "title": "Seljuk dynasty",
+  "time": "c.1000..1194",
+  "summary": "Oghuz Turkish dynasty descended from Seljuk, sultans of Iran, Iraq and Anatolia.",
+  "importance": 9,
+  "fields": {
+   "founder": {
+    "entry": "seljuk-beg"
+   },
+   "seat": {
+    "entry": "isfahan"
+   }
+  }
+ },
+ {
+  "key": "tuoba-of-xia",
+  "type": "group",
+  "title": "Weiming clan of Xi Xia",
+  "time": "c.982..1227",
+  "summary": "Tangut ruling family, descendants of the Tuoba chiefs, emperors of Xi Xia.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "li-jiqian"
+   },
+   "seat": {
+    "entry": "xingqing"
+   }
+  }
+ },
+ {
+  "key": "ly-dynasty",
+  "type": "group",
+  "title": "Lý dynasty",
+  "time": "1009..1225",
+  "summary": "Vietnamese dynasty founded by Lý Công Uẩn.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "ly-thai-to"
+   },
+   "seat": {
+    "entry": "thang-long"
+   }
+  }
+ },
+ {
+  "key": "pagan-dynasty",
+  "type": "group",
+  "title": "Pagan dynasty",
+  "time": "c.849..1297",
+  "summary": "Burmese royal house of Pagan, of Anawrahta and Kyansittha.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "anawrahta"
+   },
+   "seat": {
+    "entry": "pagan"
+   }
+  }
+ },
+ {
+  "key": "minamoto-clan",
+  "type": "group",
+  "title": "Minamoto (Seiwa Genji)",
+  "time": "c.960..1333",
+  "summary": "Warrior clan descended from Emperor Seiwa, champions of the court in the north-east.",
+  "importance": 7
+ },
+ {
+  "key": "mississippians",
+  "type": "group",
+  "title": "Mississippians",
+  "time": "c.800..c.1600",
+  "summary": "Maize-farming peoples of the Mississippi valley and the south-east, builders of platform mounds and towns.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "mississippian-languages"
+   }
+  },
+  "body": "The Mississippian way of life took shape in the central Mississippi valley in the ninth and tenth centuries, when the peoples of the woodlands adopted maize as their staple and began to build towns around plazas and flat-topped earth mounds. The rich bottomlands of the American Bottom, opposite modern St Louis, became its heart.\n\nSociety was ranked: hereditary chiefs and priestly lineages lived on the mounds, and descent was most probably traced through the mother's line, as among their historic descendants. At Cahokia, after a 'big bang' of building about 1050, ten to twenty thousand people lived around Monks Mound, the largest earthwork in the Americas north of Mexico, raised in stages from about 900 to 1200.\n\nTheir customs revolved around the agricultural year, with feasts such as the green-corn ceremony, the game of chunkey played with stone discs, and the burial of great persons with rich offerings; Mound 72 at Cahokia held a man laid on a cape of shell beads with sacrificed retainers. Woodhenges of posts marked the solstices.\n\nTheir art, the so-called Southeastern Ceremonial Complex, shows falcon-dancers, serpents and the 'birdman' on copper plates, engraved shells and stone figures; they traded marine shell from the Gulf, copper from the Great Lakes and mica from the Appalachians.\n\nWar between chiefdoms was common, and towns were ringed with palisades of timber with bastions; Cahokia's central palisade was built about 1175. The chiefdoms rose and fell in cycles, and Cahokia was largely abandoned by about 1350."
+ },
+ {
+  "key": "mixtecs",
+  "type": "group",
+  "title": "Mixtecs (Ñuu Savi)",
+  "time": "c.-1500..",
+  "summary": "People of the mountains of western Oaxaca, organised in small kingdoms whose lords recorded their genealogies in painted books.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "mixtec-language"
+   }
+  },
+  "body": "The Mixtecs, who call themselves Ñuu Savi, 'people of the rain', live in the Mixteca of Oaxaca and Puebla: the high valleys of the Mixteca Alta, the dry Mixteca Baja and the Pacific coast. After the decline of Monte Albán they were organised in many small kingdoms (ñuu), each ruled by a lord and lady of noble descent.\n\nTheir society was sharply divided between a hereditary nobility, commoners and serfs. Kingdoms were linked by marriage alliances among the ruling families, and both men and women could inherit and rule; royal couples are shown side by side in their books.\n\nThe Mixtec codices, folded screen-books of deerskin painted in brilliant colour, record the genealogies, marriages, wars and rituals of these lords in a pictorial script of dates, names and place-signs. The most famous tell the life of Lord Eight Deer Jaguar Claw of Tilantongo in the eleventh and early twelfth centuries.\n\nThey were masters of crafts: goldwork cast by lost wax, turquoise mosaic, carved bone and polychrome pottery in the Mixteca-Puebla style that spread across Mesoamerica.\n\nWar among the kingdoms was frequent and is recorded in the codices with captives taken and sacrificed. In the fourteenth century Mixtec lords spread into the valley of Oaxaca, and in the fifteenth many kingdoms were made to pay tribute to the Aztecs."
+ },
+ {
+  "key": "carthusian-order",
+  "type": "group",
+  "title": "Carthusian order",
+  "time": "1084-06-30..",
+  "summary": "Order of hermit monks founded by Bruno of Cologne at the Grande Chartreuse, living in silence in separate cells.",
+  "importance": 6
+ },
+ {
+  "key": "cistercian-order",
+  "type": "group",
+  "title": "Cistercian order",
+  "time": "1098-03-27..",
+  "summary": "Reformed Benedictine order founded at Cîteaux to follow the Rule strictly, in poverty and manual labour.",
+  "importance": 8
+ },
+ {
+  "key": "college-of-cardinals",
+  "type": "group",
+  "title": "College of Cardinals",
+  "time": "1059-04-19..",
+  "summary": "The cardinal bishops, priests and deacons of Rome, given the election of the pope by Nicholas II's decree of 1059.",
+  "importance": 7
+ },
+ {
+  "key": "gregorian-reformers",
+  "type": "group",
+  "title": "Gregorian reformers",
+  "time": "c.1049..c.1125",
+  "summary": "Churchmen around the reforming popes who fought simony, clerical marriage and lay investiture.",
+  "importance": 7
+ },
+ {
+  "key": "pataria",
+  "type": "group",
+  "title": "Pataria",
+  "time": "1057..1075",
+  "summary": "Popular movement in Milan against married and simoniac clergy, backed by the reforming popes.",
+  "importance": 4
+ },
+ {
+  "key": "school-of-salerno",
+  "type": "group",
+  "title": "Medical school of Salerno",
+  "time": "c.1000..",
+  "summary": "The first medical school of Europe, where Greek, Latin and Arabic medicine met.",
+  "importance": 6
+ },
+ {
+  "key": "university-of-bologna",
+  "type": "group",
+  "title": "University of Bologna",
+  "time": "1088..",
+  "summary": "School of law at Bologna, traditionally founded in 1088, where Irnerius taught Roman law; the oldest university.",
+  "importance": 7
+ },
+ {
+  "key": "nizamiyya-colleges",
+  "type": "group",
+  "title": "Nizamiyya colleges",
+  "time": "1065..",
+  "summary": "Colleges (madrasas) of Shafi'i law and Ash'ari theology founded by Nizam al-Mulk in Baghdad, Nishapur and other cities.",
+  "importance": 7
+ },
+ {
+  "key": "first-crusade-army",
+  "type": "group",
+  "title": "Armies of the First Crusade",
+  "time": "1096-08-21..1099-08-18",
+  "summary": "The princes' armies of the First Crusade from France, Lorraine, Normandy and southern Italy.",
+  "importance": 8
+ },
+ {
+  "key": "peoples-crusade",
+  "type": "group",
+  "title": "People's Crusade",
+  "time": "1096-04..1096-10-27",
+  "summary": "Crowds of poor pilgrims and knights led by Peter the Hermit and Walter Sans-Avoir, destroyed by the Turks at Civetot.",
+  "importance": 5
+ },
+ {
+  "key": "knights-hospitaller",
+  "type": "group",
+  "title": "Hospital of Saint John of Jerusalem",
+  "time": "c.1080..",
+  "summary": "Brotherhood running a hospital for pilgrims in Jerusalem, founded by merchants of Amalfi; recognised as an order in 1113.",
+  "importance": 6
+ },
+ {
+  "key": "new-policies-reformers",
+  "type": "group",
+  "title": "Reformers of the New Policies",
+  "time": "1069..1126",
+  "summary": "Officials who supported Wang Anshi's reforms (the 'New Party').",
+  "importance": 6
+ },
+ {
+  "key": "yuanyou-conservatives",
+  "type": "group",
+  "title": "Yuanyou party (conservatives)",
+  "time": "1069..1126",
+  "summary": "Officials led by Sima Guang who opposed the New Policies (the 'Old Party').",
+  "importance": 6
+ },
+ {
+  "key": "almoravid-ribat",
+  "type": "group",
+  "title": "Almoravid brotherhood (al-Murabitun)",
+  "time": "c.1040..c.1056",
+  "summary": "Community of warriors of the faith gathered by Abdallah ibn Yasin, from which the Almoravid movement grew.",
+  "importance": 5
+ },
+ {
+  "key": "caves-monastery",
+  "type": "group",
+  "title": "Kiev Monastery of the Caves",
+  "time": "1051..",
+  "summary": "Monastery founded by Anthony and Theodosius in caves above the Dnieper, the cradle of Rus' monasticism.",
+  "importance": 6
+ },
+ {
+  "key": "cheontae-school",
+  "type": "group",
+  "title": "Cheontae school",
+  "time": "1097..",
+  "summary": "Korean school of Tiantai Buddhism founded by Uicheon.",
+  "importance": 4
  }
 ]

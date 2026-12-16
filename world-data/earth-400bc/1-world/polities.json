@@ -1239,7 +1239,7 @@
   "key": "anuradhapura-kingdom",
   "type": "state",
   "title": "Kingdom of Anuradhapura",
-  "time": "c.-436..",
+  "time": "c.-436..1017",
   "summary": "The kingdom of Lanka ruled from Anuradhapura.",
   "importance": 6,
   "fields": {
@@ -2815,9 +2815,20 @@
    "government_type": {
     "entry": "dominate"
    },
-   "religion": {
-    "entry": "nicene-church"
-   }
+   "religion": [
+    {
+     "value": {
+      "entry": "nicene-church"
+     },
+     "time": "395-01-18..1054-07-21"
+    },
+    {
+     "value": {
+      "entry": "eastern-orthodox-church"
+     },
+     "time": "1054-07-22.."
+    }
+   ]
   },
   "body": "When [[theodosius-i]] died in January 395 the empire passed to his two sons, [[arcadius]] in the east and [[honorius]] in the west. Such divisions had happened before, but this one proved final. The east, richer and more urban, survived the fall of the west by a thousand years."
  },
@@ -4252,7 +4263,7 @@
   "key": "bulgarian-khanate",
   "type": "state",
   "title": "Bulgarian Khanate (First Bulgarian Empire)",
-  "time": "681..1018",
+  "time": "681..1018-02",
   "summary": "State founded by Asparukh's Bulgars and the Slavs of Moesia, recognised by Constantinople in 681.",
   "importance": 7,
   "fields": {
@@ -4903,7 +4914,7 @@
   "key": "gurjara-pratihara",
   "type": "state",
   "title": "Gurjara-Pratihara empire",
-  "time": "c.730..1036",
+  "time": "c.730..c.1036",
   "summary": "Empire of western and northern India that held back the Arabs and later ruled from Kannauj.",
   "importance": 7,
   "fields": {
@@ -5603,9 +5614,26 @@
    "government_type": {
     "entry": "princely-rule"
    },
-   "religion": {
-    "entry": "slavic-paganism"
-   }
+   "religion": [
+    {
+     "value": {
+      "entry": "slavic-paganism"
+     },
+     "time": "c.862..988"
+    },
+    {
+     "value": {
+      "entry": "nicene-church"
+     },
+     "time": "988..1054-07-21"
+    },
+    {
+     "value": {
+      "entry": "eastern-orthodox-church"
+     },
+     "time": "1054-07-22.."
+    }
+   ]
   }
  },
  {
@@ -5697,7 +5725,7 @@
   "key": "magyar-principality",
   "type": "tribe",
   "title": "Principality of Hungary (the Magyar tribes)",
-  "time": "c.830..1000-12-24",
+  "time": "c.830..1000-12-30",
   "summary": "Federation of seven Magyar tribes and the Kabars under the house of Árpád.",
   "importance": 6,
   "fields": {
@@ -6289,7 +6317,7 @@
   "key": "kingdom-of-arles",
   "type": "state",
   "title": "Kingdom of Burgundy (Arles)",
-  "time": "933..1032",
+  "time": "933..1032-09-11",
   "summary": "Kingdom formed when Rudolph II of Upper Burgundy received Provence, under Ottonian protection.",
   "importance": 5,
   "fields": {
@@ -6312,7 +6340,7 @@
   "key": "kingdom-of-hungary",
   "type": "state",
   "title": "Kingdom of Hungary",
-  "time": "1000-12-25..1946",
+  "time": "1000-12-31..1946",
   "summary": "Christian kingdom of the Magyars from the coronation of Stephen I.",
   "importance": 8,
   "fields": {
@@ -6358,7 +6386,7 @@
   "key": "duchy-of-poland",
   "type": "state",
   "title": "Duchy of Poland (Civitas Schinesghe)",
-  "time": "c.960..1025",
+  "time": "c.960..1025-04-23",
   "summary": "Realm of the Piasts around Gniezno and Poznań, baptised in 966.",
   "importance": 7,
   "fields": {
@@ -6496,7 +6524,7 @@
   "key": "caliphate-of-cordoba",
   "type": "state",
   "title": "Caliphate of Córdoba",
-  "time": "929-01-21..1031",
+  "time": "929-01-21..1031-12-05",
   "summary": "The Umayyad caliphate proclaimed by Abd al-Rahman III, the richest state in western Europe.",
   "importance": 9,
   "fields": {
@@ -6549,7 +6577,7 @@
   "key": "county-of-castile",
   "type": "state",
   "title": "County of Castile",
-  "time": "c.931..1065",
+  "time": "c.931..1065-12-30",
   "summary": "Frontier county of León, of castles, made hereditary and nearly independent by Fernán González.",
   "importance": 6,
   "fields": {
@@ -6608,7 +6636,7 @@
   "key": "emirate-of-sicily",
   "type": "state",
   "title": "Emirate of Sicily",
-  "time": "948..1091",
+  "time": "948..1091-02",
   "summary": "Sicily under the Kalbid emirs, subjects of the Fatimids.",
   "importance": 5,
   "fields": {
@@ -6983,7 +7011,7 @@
   "key": "song-dynasty",
   "type": "state",
   "title": "Song dynasty",
-  "time": "960-02-09..1279-03-19",
+  "time": "960-02-09..1279-03-26",
   "summary": "The dynasty founded by Zhao Kuangyin, which reunited China proper and ruled through an examined civil bureaucracy.",
   "importance": 10,
   "fields": {
@@ -7291,7 +7319,7 @@
   "key": "dai-co-viet",
   "type": "state",
   "title": "Đại Cồ Việt",
-  "time": "968..1054",
+  "time": "968..1054-11-08",
   "summary": "Vietnamese empire of the Đinh and Early Lê dynasties at Hoa Lư.",
   "importance": 6,
   "fields": {
@@ -7299,7 +7327,14 @@
     {
      "value": {
       "entry": "hoa-lu"
-     }
+     },
+     "time": "968..1010"
+    },
+    {
+     "value": {
+      "entry": "thang-long"
+     },
+     "time": "1010..1054"
     }
    ],
    "government_type": {
@@ -7527,6 +7562,825 @@
    },
    "religion": {
     "entry": "andean-religion"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-poland",
+  "type": "state",
+  "title": "Kingdom of Poland",
+  "time": "1025-04-24..1795",
+  "summary": "The realm of the Piasts from Bolesław I's coronation in 1025; crowned kings were rare until 1295.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "gniezno"
+     },
+     "time": "1025..1038"
+    },
+    {
+     "value": {
+      "entry": "krakow"
+     },
+     "time": "1038.."
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-georgia",
+  "type": "state",
+  "title": "Kingdom of Georgia",
+  "time": "1008..1490",
+  "summary": "United kingdom of Abkhazia and Kartli under the Bagrationi from Bagrat III.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kutaisi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-aragon",
+  "type": "state",
+  "title": "Kingdom of Aragon",
+  "time": "1035-10-25..1707",
+  "summary": "Pyrenean kingdom of Ramiro I, son of Sancho the Great.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jaca"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-castile",
+  "type": "state",
+  "title": "Kingdom of Castile",
+  "time": "1065-12-31..1230",
+  "summary": "The kingdom of the Castilians from the partition of Ferdinand I's realms.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "burgos"
+     },
+     "time": "1065..1085"
+    },
+    {
+     "value": {
+      "entry": "toledo"
+     },
+     "time": "1085.."
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "county-of-portugal",
+  "type": "state",
+  "title": "County of Portugal",
+  "time": "1096..1139",
+  "summary": "County between the Minho and the Mondego granted by Alfonso VI to Henry of Burgundy.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "coimbra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "taifa-of-seville",
+  "type": "state",
+  "title": "Taifa of Seville",
+  "time": "1023..1091-09",
+  "summary": "Kingdom of the Abbadids, the strongest of the taifas.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "seville"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "taifa-of-toledo",
+  "type": "state",
+  "title": "Taifa of Toledo",
+  "time": "1035..1085-05-31",
+  "summary": "Kingdom of the Berber Dhu al-Nunids in the old Visigothic capital.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "toledo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "taifa-of-zaragoza",
+  "type": "state",
+  "title": "Taifa of Zaragoza",
+  "time": "1018..1110",
+  "summary": "Kingdom of the Tujibids and, from 1039, the Hudids on the Ebro.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "caesaraugusta"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "taifa-of-granada",
+  "type": "state",
+  "title": "Taifa of Granada",
+  "time": "1013..1090",
+  "summary": "Kingdom of the Zirid Berbers of Granada.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "granada"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "taifa-of-badajoz",
+  "type": "state",
+  "title": "Taifa of Badajoz",
+  "time": "1022..1094",
+  "summary": "Kingdom of the Aftasids in the old Lusitania.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "badajoz"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "valencia-of-el-cid",
+  "type": "state",
+  "title": "Valencia under El Cid",
+  "time": "1094-06-21..1102-05",
+  "summary": "Valencia ruled by Rodrigo Díaz and then his widow Jimena, nominally for Alfonso VI.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "valencia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "almoravid-empire",
+  "type": "state",
+  "title": "Almoravid empire",
+  "time": "c.1056..1147",
+  "summary": "Empire of the Lamtuna Berbers of the desert, of Maliki reform, which conquered Morocco and al-Andalus.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "aghmat"
+     },
+     "time": "c.1058..c.1070"
+    },
+    {
+     "value": {
+      "entry": "marrakesh"
+     },
+     "time": "c.1070.."
+    }
+   ],
+   "government_type": {
+    "entry": "almoravid-emirate"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "hammadid-emirate",
+  "type": "state",
+  "title": "Hammadid emirate",
+  "time": "1015..1152",
+  "summary": "Berber kingdom of the central Maghreb, split from the Zirids.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "qala-of-beni-hammad"
+     },
+     "time": "1015..1090"
+    },
+    {
+     "value": {
+      "entry": "bejaia"
+     },
+     "time": "1090.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-apulia",
+  "type": "state",
+  "title": "Duchy of Apulia and Calabria",
+  "time": "1059-08..1130",
+  "summary": "The Norman duchy of Robert Guiscard, held from the pope.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "melfi"
+     },
+     "time": "1059..1077"
+    },
+    {
+     "value": {
+      "entry": "salerno"
+     },
+     "time": "1077.."
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "county-of-sicily",
+  "type": "state",
+  "title": "County of Sicily",
+  "time": "1071..1130",
+  "summary": "The Norman county of Roger I, conquered from the Muslims.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "panormus"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "republic-of-pisa",
+  "type": "city-state",
+  "title": "Republic of Pisa",
+  "time": "c.1085..1406",
+  "summary": "Maritime commune of Pisa, ruled by consuls from about 1085.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pisa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "italian-commune"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "republic-of-genoa",
+  "type": "city-state",
+  "title": "Republic of Genoa",
+  "time": "1099..1797",
+  "summary": "Maritime commune of Genoa, founded as a sworn association (compagna) in 1099.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "genoa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "italian-commune"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "seljuk-empire",
+  "type": "state",
+  "title": "Great Seljuk empire",
+  "time": "1037..1194",
+  "summary": "Empire of the Oghuz Seljuks, from Khorasan to Syria and Anatolia.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nishapur"
+     },
+     "time": "1037..1043"
+    },
+    {
+     "value": {
+      "entry": "rayy"
+     },
+     "time": "1043..1051"
+    },
+    {
+     "value": {
+      "entry": "isfahan"
+     },
+     "time": "1051.."
+    }
+   ],
+   "government_type": {
+    "entry": "seljuk-sultanate"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "sultanate-of-rum",
+  "type": "state",
+  "title": "Sultanate of Rum",
+  "time": "1077..1308",
+  "summary": "Seljuk sultanate of Anatolia ('Rome'), with its capital at Nicaea and, after 1097, Iconium.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nicaea"
+     },
+     "time": "1081..1097"
+    },
+    {
+     "value": {
+      "entry": "iconium"
+     },
+     "time": "1097.."
+    }
+   ],
+   "government_type": {
+    "entry": "seljuk-sultanate"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "nizari-state",
+  "type": "state",
+  "title": "Nizari Isma'ili state",
+  "time": "1090-09-10..1256",
+  "summary": "Network of Nizari Isma'ili fortresses in Iran and Syria, centred on Alamut.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "alamut"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "nizari-fortress-state"
+   },
+   "religion": {
+    "entry": "nizari-ismailism"
+   }
+  }
+ },
+ {
+  "key": "principality-of-antioch",
+  "type": "state",
+  "title": "Principality of Antioch",
+  "time": "1098-06-09..1268",
+  "summary": "Crusader state of Bohemond of Taranto in northern Syria.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "antioch"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "county-of-edessa",
+  "type": "state",
+  "title": "County of Edessa",
+  "time": "1098-03-16..1144",
+  "summary": "First crusader state, taken by Baldwin of Boulogne beyond the Euphrates.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "edessa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-jerusalem",
+  "type": "state",
+  "title": "Kingdom of Jerusalem",
+  "time": "1099-07-28..1291",
+  "summary": "Crusader kingdom founded after the capture of Jerusalem in 1099.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jerusalem"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "xi-xia",
+  "type": "state",
+  "title": "Xi Xia (Great Xia)",
+  "time": "982..1227",
+  "summary": "State of the Tanguts in the Ordos and Gansu corridor, a Song vassal under Li Jiqian and Li Deming and an empire from 1038.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lingwu"
+     },
+     "time": "1002..1020"
+    },
+    {
+     "value": {
+      "entry": "xingqing"
+     },
+     "time": "1020.."
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "tribal-confederation"
+     },
+     "time": "982..1038"
+    },
+    {
+     "value": {
+      "entry": "liao-dual-administration"
+     },
+     "time": "1038.."
+    }
+   ],
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "dai-viet",
+  "type": "state",
+  "title": "Đại Việt",
+  "time": "1054-11-09..1400",
+  "summary": "The Vietnamese empire under the name given by Lý Thánh Tông.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thang-long"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "chaulukya-kingdom",
+  "type": "state",
+  "title": "Chaulukya (Solanki) kingdom",
+  "time": "c.940..1244",
+  "summary": "Kingdom of Gujarat, at Anahilapataka.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "polonnaruwa-kingdom",
+  "type": "state",
+  "title": "Kingdom of Polonnaruwa",
+  "time": "1055..1232",
+  "summary": "Sinhalese kingdom restored by Vijayabahu I with its capital at Polonnaruwa.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "polonnaruwa"
+     },
+     "time": "1070.."
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "thaton-kingdom",
+  "type": "state",
+  "title": "Thaton",
+  "time": "c.900..1057",
+  "summary": "Mon kingdom of Lower Burma, conquered by Anawrahta.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thaton"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "kahuripan",
+  "type": "state",
+  "title": "Kahuripan",
+  "time": "1019..1045",
+  "summary": "Javanese kingdom of Airlangga.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "kediri-kingdom",
+  "type": "state",
+  "title": "Kediri",
+  "time": "1045..1222",
+  "summary": "East Javanese kingdom of Airlangga's heirs.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "lohara-kingdom",
+  "type": "state",
+  "title": "Lohara kingdom of Kashmir",
+  "time": "1003..1339",
+  "summary": "Kashmir under the Lohara dynasty of Queen Didda's family.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-mapungubwe",
+  "type": "state",
+  "title": "Mapungubwe",
+  "time": "c.1075..c.1220",
+  "summary": "First state of southern Africa, on the Limpopo, rich from ivory and gold traded to the coast.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mapungubwe"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "tilantongo-kingdom",
+  "type": "city-state",
+  "title": "Tilantongo",
+  "time": "c.900..1522",
+  "summary": "Mixtec kingdom (ñuu) of the Mixteca Alta, whose lords are the heroes of the codices.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tilantongo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   }
+  }
+ },
+ {
+  "key": "cahokia-chiefdom",
+  "type": "tribe",
+  "title": "Cahokia",
+  "time": "c.1050..c.1350",
+  "summary": "Chiefdom of the Mississippians around the great earth mound of Monks Mound, the largest town north of Mexico.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "monks-mound"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
    }
   }
  }
