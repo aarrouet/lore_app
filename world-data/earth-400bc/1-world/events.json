@@ -17380,5 +17380,1528 @@
     "role": "patron"
    }
   ]
+ },
+ {
+  "key": "second-century-ad",
+  "type": "era",
+  "title": "The Second Century AD",
+  "time": "101..200",
+  "summary": "The century of the 'five good emperors', the Antonine Plague, Kanishka's Kushan empire and the collapse of Eastern Han.",
+  "importance": 10
+ },
+ {
+  "key": "nerva-antonine-era",
+  "type": "era",
+  "title": "Age of the Five Good Emperors",
+  "time": "96..180",
+  "summary": "Nerva, Trajan, Hadrian, Antoninus Pius and Marcus Aurelius, emperors chosen by adoption, in Gibbon's phrase the happiest age of mankind.",
+  "importance": 7
+ },
+ {
+  "key": "end-of-han",
+  "type": "era",
+  "title": "End of the Han dynasty",
+  "time": "184..220",
+  "summary": "From the Yellow Turban rebellion to the abdication of the last Han emperor, an age of warlords.",
+  "importance": 7
+ },
+ {
+  "key": "trajans-dacian-wars",
+  "type": "event",
+  "title": "Trajan's Dacian Wars",
+  "time": "101..106",
+  "summary": "Two wars in which Trajan beat Decebalus, took Sarmizegetusa and made Dacia a province, bringing home a vast treasure of gold.",
+  "importance": 8,
+  "location": "dacia",
+  "participants": [
+   {
+    "key": "trajan",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "decebalus",
+    "role": "commander",
+    "side": "Dacia",
+    "outcome": "killed"
+   },
+   {
+    "key": "apollodorus-of-damascus",
+    "role": "engineer",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Dacia",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "decebalus"
+  ],
+  "body": "The first war (101–102) ended with [[decebalus]] a client king. When he rearmed, Trajan crossed the Danube on [[trajans-bridge]] in 105 and took [[sarmizegetusa]] in 106; Decebalus cut his own throat rather than be captured. The story is carved on [[trajans-column]]. The gold of Dacia paid for the [[trajans-forum|Forum of Trajan]] and 123 days of games."
+ },
+ {
+  "key": "battle-of-tapae-101",
+  "type": "event",
+  "title": "Second Battle of Tapae",
+  "time": "101",
+  "summary": "Trajan's army beat the Dacians in a bloody battle at the pass of Tapae.",
+  "importance": 4,
+  "location": "tapae",
+  "parent": "trajans-dacian-wars",
+  "participants": [
+   {
+    "key": "trajan",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "decebalus",
+    "role": "commander",
+    "side": "Dacia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Dacia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-adamclisi",
+  "type": "event",
+  "title": "Battle of Adamclisi",
+  "time": "102",
+  "summary": "Romans beat a Dacian and Roxolan counter-attack in the Dobruja; Trajan set up the Tropaeum Traiani on the site.",
+  "importance": 4,
+  "location": "adamclisi",
+  "parent": "trajans-dacian-wars",
+  "participants": [
+   {
+    "key": "trajan",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Dacians and Roxolani",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-sarmizegetusa",
+  "type": "event",
+  "title": "Siege of Sarmizegetusa",
+  "time": "106",
+  "summary": "Roman legions stormed the Dacian royal city in the Orastie mountains.",
+  "importance": 5,
+  "location": "sarmizegetusa",
+  "parent": "trajans-dacian-wars",
+  "participants": [
+   {
+    "key": "trajan",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "decebalus",
+    "role": "commander",
+    "side": "Dacia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Dacia",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "sarmizegetusa",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "annexation-of-nabataea",
+  "type": "event",
+  "title": "Annexation of Nabataea",
+  "time": "106-03",
+  "summary": "On the death of King Rabbel II Rome took over the Nabataean kingdom and made it the province of Arabia Petraea.",
+  "importance": 6,
+  "location": "nabataea",
+  "participants": [
+   {
+    "key": "trajan",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "nabataean-kingdom"
+  ]
+ },
+ {
+  "key": "trajans-parthian-war",
+  "type": "event",
+  "title": "Trajan's Parthian War",
+  "time": "114..117",
+  "summary": "Trajan annexed Armenia, took Ctesiphon and sailed down to the Persian Gulf, but revolts behind him and his death in 117 undid the conquests.",
+  "importance": 7,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "trajan",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "osroes-i",
+    "role": "commander",
+    "side": "Parthia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won battles"
+   },
+   {
+    "name": "Parthia",
+    "result": "recovered its land"
+   }
+  ],
+  "places": [
+   {
+    "key": "ctesiphon",
+    "role": "captured"
+   },
+   {
+    "key": "hatra",
+    "role": "besieged"
+   }
+  ]
+ },
+ {
+  "key": "kitos-war",
+  "type": "event",
+  "title": "Kitos War",
+  "time": "115..117",
+  "summary": "Jewish communities of Cyrenaica, Egypt, Cyprus and Mesopotamia rose against Rome and were crushed with great loss of life.",
+  "importance": 6,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "trajan",
+    "role": "suppressor"
+   }
+  ],
+  "places": [
+   {
+    "key": "alexandria",
+    "role": "fighting"
+   },
+   {
+    "key": "cyrene",
+    "role": "fighting"
+   }
+  ]
+ },
+ {
+  "key": "death-of-trajan",
+  "type": "event",
+  "title": "Death of Trajan",
+  "time": "117-08",
+  "summary": "Trajan died of a stroke at Selinus in Cilicia on his way home; Plotina announced that he had adopted Hadrian.",
+  "importance": 7,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "trajan",
+    "role": "the person"
+   },
+   {
+    "key": "hadrian",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "hadrians-travels",
+  "type": "event",
+  "title": "Travels of Hadrian",
+  "time": "121..132",
+  "summary": "Hadrian spent more than half his reign touring the provinces, inspecting armies and founding cities.",
+  "importance": 6,
+  "location": "europe",
+  "participants": [
+   {
+    "key": "hadrian",
+    "role": "traveller"
+   },
+   {
+    "key": "antinous",
+    "role": "companion"
+   }
+  ],
+  "places": [
+   {
+    "key": "britannia",
+    "role": "visited"
+   },
+   {
+    "key": "athens",
+    "role": "visited"
+   },
+   {
+    "key": "egypt",
+    "role": "visited"
+   }
+  ]
+ },
+ {
+  "key": "building-of-hadrians-wall",
+  "type": "event",
+  "title": "Building of Hadrian's Wall",
+  "time": "122..c.128",
+  "summary": "On Hadrian's orders three legions built a stone wall with forts and milecastles across northern Britain.",
+  "importance": 7,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "hadrian",
+    "role": "patron"
+   }
+  ],
+  "places": [
+   {
+    "key": "hadrians-wall",
+    "role": "built"
+   }
+  ]
+ },
+ {
+  "key": "rebuilding-of-the-pantheon",
+  "type": "event",
+  "title": "Rebuilding of the Pantheon",
+  "time": "c.113..c.125",
+  "summary": "The Pantheon was rebuilt with the largest unreinforced concrete dome ever made, still standing today.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "hadrian",
+    "role": "patron"
+   }
+  ],
+  "places": [
+   {
+    "key": "pantheon",
+    "role": "rebuilt"
+   }
+  ]
+ },
+ {
+  "key": "death-of-antinous",
+  "type": "event",
+  "title": "Death of Antinous",
+  "time": "130-10",
+  "summary": "Hadrian's favourite drowned in the Nile; Hadrian founded Antinoopolis on the spot and had him worshipped as a god.",
+  "importance": 5,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "antinous",
+    "role": "the person"
+   },
+   {
+    "key": "hadrian",
+    "role": "mourner"
+   }
+  ]
+ },
+ {
+  "key": "bar-kokhba-revolt",
+  "type": "event",
+  "title": "Bar Kokhba revolt",
+  "time": "132..135",
+  "summary": "The Jews of Judea rose under Simon bar Kokhba and held the country for three years; Hadrian crushed them and barred Jews from Jerusalem.",
+  "importance": 8,
+  "location": "judea",
+  "participants": [
+   {
+    "key": "simon-bar-kokhba",
+    "role": "leader",
+    "side": "Jewish rebels",
+    "outcome": "killed"
+   },
+   {
+    "key": "rabbi-akiva",
+    "role": "supporter",
+    "side": "Jewish rebels"
+   },
+   {
+    "key": "hadrian",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Jewish rebels",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "bar-kokhba-state"
+  ],
+  "ends": [
+   "bar-kokhba-state",
+   "simon-bar-kokhba"
+  ],
+  "body": "Cassius Dio says that 50 fortresses and 985 villages were destroyed and 580,000 men killed, numbers that may be exaggerated. Judea was renamed Syria Palaestina, Jerusalem became the Roman colony of Aelia Capitolina, and Jews could enter it only once a year. The centre of Jewish life moved to [[galilee]]."
+ },
+ {
+  "key": "siege-of-betar",
+  "type": "event",
+  "title": "Siege of Betar",
+  "time": "135-08",
+  "summary": "The Romans stormed Bar Kokhba's last fortress; by tradition it fell on the 9th of Av.",
+  "importance": 5,
+  "location": "betar",
+  "parent": "bar-kokhba-revolt",
+  "participants": [
+   {
+    "key": "simon-bar-kokhba",
+    "role": "commander",
+    "side": "Jewish rebels",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Jewish rebels",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "betar",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "martyrdom-of-rabbi-akiva",
+  "type": "event",
+  "title": "Martyrdom of Rabbi Akiva",
+  "time": "135",
+  "summary": "Akiva was imprisoned for teaching Torah and executed by flaying, reciting the Shema as he died.",
+  "importance": 6,
+  "status": "draft",
+  "location": "judea",
+  "participants": [
+   {
+    "key": "rabbi-akiva",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "death-of-hadrian",
+  "type": "event",
+  "title": "Death of Hadrian",
+  "time": "138-07",
+  "summary": "Hadrian died at Baiae after long illness, having adopted Antoninus on condition that he adopt Marcus and Lucius.",
+  "importance": 6,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "hadrian",
+    "role": "the person"
+   },
+   {
+    "key": "antoninus-pius",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-antonine-wall",
+  "type": "event",
+  "title": "Building of the Antonine Wall",
+  "time": "142..c.162",
+  "summary": "Antoninus Pius pushed the frontier north to a turf wall between the Forth and the Clyde, abandoned some twenty years later.",
+  "importance": 5,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "antoninus-pius",
+    "role": "patron"
+   }
+  ],
+  "places": [
+   {
+    "key": "antonine-wall",
+    "role": "built"
+   }
+  ]
+ },
+ {
+  "key": "excommunication-of-marcion",
+  "type": "event",
+  "title": "Excommunication of Marcion",
+  "time": "c.144",
+  "summary": "The church of Rome expelled Marcion and returned his gift of 200,000 sesterces; he founded his own church.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "marcion",
+    "role": "expelled"
+   }
+  ],
+  "starts": [
+   "marcionite-church"
+  ]
+ },
+ {
+  "key": "martyrdom-of-polycarp",
+  "type": "event",
+  "title": "Martyrdom of Polycarp",
+  "time": "155-02",
+  "summary": "The 86-year-old bishop of Smyrna refused to curse Christ and was burned in the stadium.",
+  "importance": 6,
+  "location": "ionia",
+  "participants": [
+   {
+    "key": "polycarp",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "death-of-antoninus-pius",
+  "type": "event",
+  "title": "Death of Antoninus Pius",
+  "time": "161-03",
+  "summary": "Antoninus died peacefully, giving the watchword 'equanimity'; Marcus became emperor and shared power with Lucius Verus.",
+  "importance": 5,
+  "location": "latium",
+  "participants": [
+   {
+    "key": "antoninus-pius",
+    "role": "the person"
+   },
+   {
+    "key": "marcus-aurelius",
+    "role": "heir"
+   },
+   {
+    "key": "lucius-verus",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "roman-parthian-war-of-161",
+  "type": "event",
+  "title": "Roman–Parthian War of 161–166",
+  "time": "161..166",
+  "summary": "Vologases IV invaded Armenia and Syria; Avidius Cassius counter-attacked and burned Seleucia and Ctesiphon.",
+  "importance": 6,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "lucius-verus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "avidius-cassius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "vologases-iv",
+    "role": "commander",
+    "side": "Parthia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Parthia",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "seleucia-tigris",
+    "role": "destroyed"
+   },
+   {
+    "key": "ctesiphon",
+    "role": "captured"
+   }
+  ]
+ },
+ {
+  "key": "antonine-plague",
+  "type": "event",
+  "title": "Antonine Plague",
+  "time": "165..c.180",
+  "summary": "An epidemic, probably smallpox, brought back by the army from the east killed perhaps a tenth of the empire's people.",
+  "importance": 9,
+  "location": "europe",
+  "participants": [
+   {
+    "key": "galen",
+    "role": "witness"
+   },
+   {
+    "key": "marcus-aurelius",
+    "role": "ruler"
+   },
+   {
+    "key": "lucius-verus",
+    "role": "victim"
+   }
+  ],
+  "body": "Galen, who saw it at Aquileia in 168, describes fever, diarrhoea and a black rash, which suggests smallpox. Estimates of the deaths range from 2 to 10 percent or more of a population of about 75 million. Recruits ran short and Marcus enrolled slaves and gladiators. A Chinese source records an epidemic in 166, the year a 'Roman' embassy reached the Han court."
+ },
+ {
+  "key": "roman-embassy-to-han",
+  "type": "event",
+  "title": "Roman embassy to Han",
+  "time": "166",
+  "summary": "Men claiming to be envoys of 'King Andun' of Da Qin (Marcus Antoninus) reached Luoyang by sea from Rinan.",
+  "importance": 6,
+  "status": "draft",
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-huan-of-han",
+    "role": "host"
+   }
+  ],
+  "body": "The Book of Later Han says they brought ivory, rhinoceros horn and tortoiseshell. They were probably merchants rather than official envoys."
+ },
+ {
+  "key": "marcomannic-wars",
+  "type": "event",
+  "title": "Marcomannic Wars",
+  "time": "166..180",
+  "summary": "Germanic and Sarmatian peoples crossed the Danube, besieged Aquileia and were driven back by Marcus Aurelius in a decade of campaigns.",
+  "importance": 7,
+  "location": "danube",
+  "participants": [
+   {
+    "key": "marcus-aurelius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "ballomar",
+    "role": "commander",
+    "side": "Marcomanni"
+   },
+   {
+    "key": "commodus",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "held the frontier"
+   },
+   {
+    "name": "Marcomanni and Quadi",
+    "result": "made peace"
+   }
+  ],
+  "places": [
+   {
+    "key": "carnuntum",
+    "role": "headquarters"
+   }
+  ],
+  "body": "About 170 the [[ballomar|Marcomanni]] and Quadi broke into Italy and besieged Aquileia. [[marcus-aurelius]] sold palace treasures to raise money and fought from [[carnuntum]] and Sirmium. A Roman army saved by a sudden storm in the land of the Quadi was later claimed as a miracle of the gods and of Christian prayer. Marcus may have planned new provinces of Marcomannia and Sarmatia; [[commodus]] made peace on his death in 180."
+ },
+ {
+  "key": "revolt-of-avidius-cassius",
+  "type": "event",
+  "title": "Revolt of Avidius Cassius",
+  "time": "175-04..175-07",
+  "summary": "On a false report of Marcus' death, Avidius Cassius had himself proclaimed emperor in the east; a centurion killed him after three months.",
+  "importance": 5,
+  "location": "syria",
+  "participants": [
+   {
+    "key": "avidius-cassius",
+    "role": "leader",
+    "outcome": "killed"
+   },
+   {
+    "key": "marcus-aurelius",
+    "role": "opponent"
+   }
+  ],
+  "ends": [
+   "avidius-cassius"
+  ]
+ },
+ {
+  "key": "martyrs-of-lyon",
+  "type": "event",
+  "title": "Martyrs of Lyon",
+  "time": "177",
+  "summary": "A mob and the governor of Lugdunum tortured and killed some fifty Christians, among them the slave Blandina.",
+  "importance": 5,
+  "location": "lugdunum",
+  "participants": [
+   {
+    "key": "blandina",
+    "role": "victim"
+   },
+   {
+    "key": "irenaeus",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "death-of-marcus-aurelius",
+  "type": "event",
+  "title": "Death of Marcus Aurelius",
+  "time": "180-03",
+  "summary": "Marcus died in camp on the Danube; his son Commodus made peace and went back to Rome.",
+  "importance": 8,
+  "location": "danube",
+  "participants": [
+   {
+    "key": "marcus-aurelius",
+    "role": "the person"
+   },
+   {
+    "key": "commodus",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-commodus",
+  "type": "event",
+  "title": "Assassination of Commodus",
+  "time": "192-12-31",
+  "summary": "Commodus' mistress and chamberlain had the wrestler Narcissus strangle him in his bath on New Year's Eve.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "commodus",
+    "role": "victim"
+   },
+   {
+    "key": "pertinax",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "commodus"
+  ]
+ },
+ {
+  "key": "year-of-the-five-emperors",
+  "type": "event",
+  "title": "Year of the Five Emperors",
+  "time": "193..197",
+  "summary": "After Commodus' murder Pertinax and Didius Julianus were killed in turn, and Septimius Severus beat his rivals Niger and Albinus in four years of civil war.",
+  "importance": 7,
+  "location": "europe",
+  "participants": [
+   {
+    "key": "pertinax",
+    "role": "victim"
+   },
+   {
+    "key": "didius-julianus",
+    "role": "victim"
+   },
+   {
+    "key": "septimius-severus",
+    "role": "victor",
+    "side": "Severus"
+   },
+   {
+    "key": "pescennius-niger",
+    "role": "rival",
+    "side": "Niger",
+    "outcome": "killed"
+   },
+   {
+    "key": "clodius-albinus",
+    "role": "rival",
+    "side": "Albinus",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Severus",
+    "result": "won"
+   },
+   {
+    "name": "Niger",
+    "result": "lost"
+   },
+   {
+    "name": "Albinus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "auction-of-the-empire",
+  "type": "event",
+  "title": "Auction of the empire",
+  "time": "193-03-28",
+  "summary": "After killing Pertinax the Praetorians sold the throne to the highest bidder, Didius Julianus, for 25,000 sesterces a man.",
+  "importance": 6,
+  "location": "rome",
+  "parent": "year-of-the-five-emperors",
+  "participants": [
+   {
+    "key": "pertinax",
+    "role": "victim"
+   },
+   {
+    "key": "didius-julianus",
+    "role": "buyer"
+   }
+  ],
+  "ends": [
+   "pertinax"
+  ]
+ },
+ {
+  "key": "battle-of-issus-194",
+  "type": "event",
+  "title": "Battle of Issus (194)",
+  "time": "194",
+  "summary": "Severus' generals beat Pescennius Niger near the site of Alexander's victory; Niger was caught and killed.",
+  "importance": 5,
+  "location": "issus",
+  "parent": "year-of-the-five-emperors",
+  "participants": [
+   {
+    "key": "pescennius-niger",
+    "role": "commander",
+    "side": "Niger",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Severus",
+    "result": "won"
+   },
+   {
+    "name": "Niger",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "pescennius-niger"
+  ]
+ },
+ {
+  "key": "battle-of-lugdunum",
+  "type": "event",
+  "title": "Battle of Lugdunum",
+  "time": "197-02",
+  "summary": "In one of the largest Roman battles, Severus beat Clodius Albinus outside Lyon; Albinus killed himself.",
+  "importance": 6,
+  "location": "lugdunum",
+  "parent": "year-of-the-five-emperors",
+  "participants": [
+   {
+    "key": "septimius-severus",
+    "role": "commander",
+    "side": "Severus"
+   },
+   {
+    "key": "clodius-albinus",
+    "role": "commander",
+    "side": "Albinus",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Severus",
+    "result": "won"
+   },
+   {
+    "name": "Albinus",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "clodius-albinus"
+  ]
+ },
+ {
+  "key": "parthian-war-of-severus",
+  "type": "event",
+  "title": "Parthian War of Severus",
+  "time": "197..198",
+  "summary": "Severus sacked Ctesiphon, enslaved its people and made northern Mesopotamia a province, but failed twice before Hatra.",
+  "importance": 6,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "septimius-severus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "vologases-v",
+    "role": "commander",
+    "side": "Parthia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Parthia",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "ctesiphon",
+    "role": "sacked"
+   },
+   {
+    "key": "hatra",
+    "role": "besieged"
+   }
+  ]
+ },
+ {
+  "key": "severus-campaign-in-caledonia",
+  "type": "event",
+  "title": "Severus' campaign in Caledonia",
+  "time": "208..211",
+  "summary": "Severus and his sons campaigned beyond Hadrian's Wall; he died at Eboracum in 211.",
+  "importance": 5,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "septimius-severus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "caracalla",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "geta",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won battles"
+   },
+   {
+    "name": "Caledonians",
+    "result": "held out"
+   }
+  ]
+ },
+ {
+  "key": "death-of-septimius-severus",
+  "type": "event",
+  "title": "Death of Septimius Severus",
+  "time": "211-02-04",
+  "summary": "Severus died at Eboracum telling his sons to 'get on, enrich the soldiers and scorn everyone else'.",
+  "importance": 6,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "septimius-severus",
+    "role": "the person"
+   },
+   {
+    "key": "caracalla",
+    "role": "heir"
+   },
+   {
+    "key": "geta",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-geta",
+  "type": "event",
+  "title": "Murder of Geta",
+  "time": "211-12-26",
+  "summary": "Caracalla had his brother Geta killed in their mother's arms and erased his name from monuments.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "geta",
+    "role": "victim"
+   },
+   {
+    "key": "caracalla",
+    "role": "instigator"
+   },
+   {
+    "key": "julia-domna",
+    "role": "witness"
+   }
+  ],
+  "ends": [
+   "geta"
+  ]
+ },
+ {
+  "key": "gautamiputra-defeats-the-sakas",
+  "type": "event",
+  "title": "Gautamiputra's victory over the Western Satraps",
+  "time": "c.124",
+  "summary": "Gautamiputra Satakarni beat the Saka satrap Nahapana and overstruck his coins, restoring Satavahana power in the west.",
+  "importance": 5,
+  "status": "draft",
+  "location": "western-india",
+  "participants": [
+   {
+    "key": "gautamiputra-satakarni",
+    "role": "commander",
+    "side": "Satavahanas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Satavahanas",
+    "result": "won"
+   },
+   {
+    "name": "Western Satraps",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "reign-of-kanishka",
+  "type": "event",
+  "title": "Reign of Kanishka",
+  "time": "c.127..c.150",
+  "summary": "Kanishka ruled the Kushan empire at its height from Bactria to the Ganges, patron of Buddhism and of Gandhara art.",
+  "importance": 7,
+  "status": "draft",
+  "location": "gandhara",
+  "participants": [
+   {
+    "key": "kanishka-i",
+    "role": "ruler"
+   }
+  ],
+  "places": [
+   {
+    "key": "purushapura",
+    "role": "capital"
+   },
+   {
+    "key": "mathura",
+    "role": "conquered"
+   }
+  ]
+ },
+ {
+  "key": "fourth-buddhist-council",
+  "type": "event",
+  "title": "Fourth Buddhist Council",
+  "time": "c.130",
+  "summary": "By tradition Kanishka called monks to Kashmir to compile commentaries on the scriptures.",
+  "importance": 5,
+  "status": "draft",
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "kanishka-i",
+    "role": "patron"
+   }
+  ],
+  "body": "Only northern Buddhist sources record this council, and many historians doubt it took place as described."
+ },
+ {
+  "key": "rudradaman-defeats-the-satavahanas",
+  "type": "event",
+  "title": "Rudradaman's wars with the Satavahanas",
+  "time": "c.150",
+  "summary": "Rudradaman twice beat the 'lord of the Deccan', by his own inscription sparing him because they were related.",
+  "importance": 5,
+  "status": "draft",
+  "location": "western-india",
+  "participants": [
+   {
+    "key": "rudradaman-i",
+    "role": "commander",
+    "side": "Western Satraps"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Western Satraps",
+    "result": "won"
+   },
+   {
+    "name": "Satavahanas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "invention-of-paper",
+  "type": "event",
+  "title": "Cai Lun presents paper",
+  "time": "105",
+  "summary": "The eunuch Cai Lun presented to Emperor He a way of making paper from bark, hemp, rags and nets.",
+  "importance": 8,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "cai-lun",
+    "role": "inventor"
+   },
+   {
+    "key": "emperor-he-of-han",
+    "role": "patron"
+   }
+  ],
+  "body": "Archaeologists have found paper from the Western Han, two centuries earlier, so Cai Lun improved and promoted the craft rather than inventing it."
+ },
+ {
+  "key": "zhang-heng-seismoscope",
+  "type": "event",
+  "title": "Zhang Heng's seismoscope",
+  "time": "132",
+  "summary": "Zhang Heng presented a bronze instrument that showed the direction of distant earthquakes; it is said to have detected one in Longxi in 138.",
+  "importance": 6,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "zhang-heng",
+    "role": "inventor"
+   },
+   {
+    "key": "emperor-shun-of-han",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "destruction-of-the-liang-clan",
+  "type": "event",
+  "title": "Purge of the Liang clan",
+  "time": "159-09",
+  "summary": "Emperor Huan, with five eunuchs, sent troops against Liang Ji, who killed himself; hundreds of his clan and clients died.",
+  "importance": 6,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-huan-of-han",
+    "role": "instigator"
+   },
+   {
+    "key": "liang-ji",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "liang-ji"
+  ]
+ },
+ {
+  "key": "an-shigao-arrives-in-luoyang",
+  "type": "event",
+  "title": "An Shigao arrives in Luoyang",
+  "time": "148",
+  "summary": "The Parthian monk An Shigao came to Luoyang and began the first translations of Buddhist texts into Chinese.",
+  "importance": 6,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "an-shigao",
+    "role": "translator"
+   }
+  ]
+ },
+ {
+  "key": "disasters-of-the-partisan-prohibitions",
+  "type": "event",
+  "title": "Disasters of the Partisan Prohibitions",
+  "time": "166..184",
+  "summary": "The eunuchs had hundreds of scholar officials who opposed them banned from office, imprisoned or killed.",
+  "importance": 6,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-huan-of-han",
+    "role": "ruler"
+   },
+   {
+    "key": "emperor-ling-of-han",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "xiping-stone-classics",
+  "type": "event",
+  "title": "Xiping Stone Classics",
+  "time": "175..183",
+  "summary": "The Confucian classics were carved on 46 stone tablets outside the imperial academy to fix the correct text.",
+  "importance": 5,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-ling-of-han",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "yellow-turban-rebellion",
+  "type": "event",
+  "title": "Yellow Turban Rebellion",
+  "time": "184..205",
+  "summary": "Followers of Zhang Jue's Way of Great Peace rose across eastern China in 184; the generals who crushed them became the warlords who ended Han.",
+  "importance": 8,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "zhang-jue",
+    "role": "leader",
+    "side": "Yellow Turbans"
+   },
+   {
+    "key": "he-jin",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "cao-cao",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "sun-jian",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "liu-bei",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "emperor-ling-of-han",
+    "role": "ruler",
+    "side": "Han"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Yellow Turbans",
+    "result": "lost"
+   }
+  ],
+  "body": "[[zhang-jue]] healed the sick by confession and charms and organised his followers into 36 'directions'. The rising was planned for 184, the first year of a new sixty-year cycle, under the slogan 'the blue heaven is dead, the yellow heaven shall rise'. The main armies were destroyed within the year and Zhang Jue died of illness, but bands went on fighting for twenty years. To fight them the court gave provincial governors armies of their own."
+ },
+ {
+  "key": "massacre-of-the-eunuchs",
+  "type": "event",
+  "title": "Massacre of the eunuchs",
+  "time": "189-09",
+  "summary": "After the eunuchs murdered the regent He Jin, Yuan Shao's troops stormed the palace and killed some 2,000 eunuchs.",
+  "importance": 6,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "he-jin",
+    "role": "victim"
+   },
+   {
+    "key": "yuan-shao",
+    "role": "instigator"
+   },
+   {
+    "key": "dong-zhuo",
+    "role": "beneficiary"
+   }
+  ],
+  "ends": [
+   "he-jin"
+  ]
+ },
+ {
+  "key": "dong-zhuo-seizes-luoyang",
+  "type": "event",
+  "title": "Dong Zhuo seizes Luoyang",
+  "time": "189-09..190",
+  "summary": "Dong Zhuo took the capital, deposed the young emperor for his brother Xian, and in 190 burned Luoyang and moved the court to Chang'an.",
+  "importance": 7,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "dong-zhuo",
+    "role": "instigator"
+   },
+   {
+    "key": "emperor-xian-of-han",
+    "role": "puppet"
+   }
+  ],
+  "places": [
+   {
+    "key": "luoyang",
+    "role": "burned"
+   },
+   {
+    "key": "chang-an",
+    "role": "new capital"
+   }
+  ]
+ },
+ {
+  "key": "campaign-against-dong-zhuo",
+  "type": "event",
+  "title": "Campaign against Dong Zhuo",
+  "time": "190..191",
+  "summary": "A coalition of eastern governors under Yuan Shao rose against Dong Zhuo; Sun Jian drove him out of the ruins of Luoyang.",
+  "importance": 5,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "yuan-shao",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "cao-cao",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "sun-jian",
+    "role": "commander",
+    "side": "Coalition"
+   },
+   {
+    "key": "dong-zhuo",
+    "role": "commander",
+    "side": "Dong Zhuo"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Coalition",
+    "result": "won"
+   },
+   {
+    "name": "Dong Zhuo",
+    "result": "withdrew"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-dong-zhuo",
+  "type": "event",
+  "title": "Assassination of Dong Zhuo",
+  "time": "192-05",
+  "summary": "Lü Bu, bribed by the minister Wang Yun, killed his adoptive father Dong Zhuo at the palace gate in Chang'an.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "dong-zhuo",
+    "role": "victim"
+   },
+   {
+    "key": "lu-bu",
+    "role": "assassin"
+   }
+  ],
+  "ends": [
+   "dong-zhuo"
+  ]
+ },
+ {
+  "key": "death-of-sun-jian",
+  "type": "event",
+  "title": "Death of Sun Jian",
+  "time": "191",
+  "summary": "Sun Jian was killed by an arrow in an ambush while besieging Xiangyang.",
+  "importance": 4,
+  "location": "jingchu",
+  "participants": [
+   {
+    "key": "sun-jian",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "cao-cao-receives-the-emperor",
+  "type": "event",
+  "title": "Cao Cao receives the emperor",
+  "time": "196",
+  "summary": "Cao Cao took Emperor Xian into his care and moved the court to Xu, ruling in the emperor's name.",
+  "importance": 7,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "cao-cao",
+    "role": "instigator"
+   },
+   {
+    "key": "emperor-xian-of-han",
+    "role": "puppet"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-lu-bu",
+  "type": "event",
+  "title": "Execution of Lü Bu",
+  "time": "199-02",
+  "summary": "Cao Cao besieged Lü Bu at Xiapi, flooded the city and had him strangled.",
+  "importance": 5,
+  "location": "shandong",
+  "participants": [
+   {
+    "key": "lu-bu",
+    "role": "the person"
+   },
+   {
+    "key": "cao-cao",
+    "role": "executioner"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-guandu",
+  "type": "event",
+  "title": "Battle of Guandu",
+  "time": "200",
+  "summary": "Cao Cao, heavily outnumbered, burned Yuan Shao's supply depot at Wuchao and routed his army, winning the north of China.",
+  "importance": 8,
+  "location": "guandu",
+  "participants": [
+   {
+    "key": "cao-cao",
+    "role": "commander",
+    "side": "Cao Cao"
+   },
+   {
+    "key": "yuan-shao",
+    "role": "commander",
+    "side": "Yuan Shao"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Cao Cao",
+    "result": "won",
+    "forces": 20000
+   },
+   {
+    "name": "Yuan Shao",
+    "result": "lost",
+    "forces": 100000
+   }
+  ]
+ },
+ {
+  "key": "death-of-sun-ce",
+  "type": "event",
+  "title": "Death of Sun Ce",
+  "time": "200",
+  "summary": "Sun Ce was wounded by retainers of a man he had killed and died, leaving the south to his brother Sun Quan.",
+  "importance": 5,
+  "location": "jingchu",
+  "participants": [
+   {
+    "key": "sun-ce",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "tanshihuai-unites-the-xianbei",
+  "type": "event",
+  "title": "Tanshihuai unites the Xianbei",
+  "time": "c.156",
+  "summary": "Tanshihuai made himself chief of all the Xianbei, divided the steppe into three parts and raided Han year after year.",
+  "importance": 5,
+  "status": "draft",
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "tanshihuai",
+    "role": "leader"
+   }
+  ]
  }
 ]

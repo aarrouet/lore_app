@@ -3865,7 +3865,7 @@
   "place": "nabataea",
   "holder": "nabataean-kingdom",
   "strength": "direct",
-  "time": "c.-167.."
+  "time": "c.-167..106-03"
  },
  {
   "layer": "control",
@@ -4270,7 +4270,7 @@
   "place": "dacia",
   "holder": "dacian-kingdom",
   "strength": "direct",
-  "time": "c.-81.."
+  "time": "c.-81..106-08"
  },
  {
   "layer": "control",
@@ -4615,7 +4615,7 @@
   "place": "judea",
   "holder": "roman-republic",
   "strength": "direct",
-  "time": "44-04..",
+  "time": "44-04..132-09",
   "note": "Province of Judaea under procurators"
  },
  {
@@ -4735,5 +4735,175 @@
   "holder": "kingdom-of-aksum",
   "strength": "direct",
   "time": "c.50.."
+ },
+ {
+  "layer": "religion",
+  "place": "carthaginian-africa",
+  "holder": "early-christianity",
+  "strength": "minor",
+  "time": "c.180.."
+ },
+ {
+  "layer": "religion",
+  "place": "gaul",
+  "holder": "early-christianity",
+  "strength": "minor",
+  "time": "c.170.."
+ },
+ {
+  "layer": "religion",
+  "place": "anatolia",
+  "holder": "early-christianity",
+  "strength": "minor",
+  "time": "c.100.."
+ },
+ {
+  "layer": "religion",
+  "place": "mesopotamia",
+  "holder": "early-christianity",
+  "strength": "minor",
+  "time": "c.180.."
+ },
+ {
+  "layer": "religion",
+  "place": "phrygia",
+  "holder": "montanism",
+  "strength": "minor",
+  "time": "c.160.."
+ },
+ {
+  "layer": "control",
+  "place": "dacia",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "106-09..",
+  "event": "trajans-dacian-wars",
+  "note": "Province of Dacia"
+ },
+ {
+  "layer": "control",
+  "place": "nabataea",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "106-04..",
+  "event": "annexation-of-nabataea",
+  "note": "Province of Arabia Petraea"
+ },
+ {
+  "layer": "control",
+  "place": "armenia",
+  "holder": "roman-republic",
+  "strength": "occupied",
+  "time": "114..117",
+  "event": "trajans-parthian-war"
+ },
+ {
+  "layer": "control",
+  "place": "babylonia",
+  "holder": "roman-republic",
+  "strength": "occupied",
+  "time": "116..117",
+  "event": "trajans-parthian-war"
+ },
+ {
+  "layer": "control",
+  "place": "assyria",
+  "holder": "roman-republic",
+  "strength": "occupied",
+  "time": "116..117",
+  "event": "trajans-parthian-war"
+ },
+ {
+  "layer": "control",
+  "place": "babylonia",
+  "holder": "roman-republic",
+  "strength": "occupied",
+  "time": "165..166",
+  "event": "roman-parthian-war-of-161"
+ },
+ {
+  "layer": "control",
+  "place": "babylonia",
+  "holder": "roman-republic",
+  "strength": "occupied",
+  "time": "198",
+  "event": "parthian-war-of-severus"
+ },
+ {
+  "layer": "control",
+  "place": "caledonia",
+  "holder": "roman-republic",
+  "strength": "contested",
+  "time": "142..c.162",
+  "event": "building-of-the-antonine-wall"
+ },
+ {
+  "layer": "control",
+  "place": "caledonia",
+  "holder": "roman-republic",
+  "strength": "contested",
+  "time": "208..210",
+  "event": "severus-campaign-in-caledonia"
+ },
+ {
+  "layer": "control",
+  "place": "germania",
+  "holder": "roman-republic",
+  "strength": "contested",
+  "time": "172..175",
+  "event": "marcomannic-wars"
+ },
+ {
+  "layer": "control",
+  "place": "judea",
+  "holder": "bar-kokhba-state",
+  "strength": "direct",
+  "time": "132-10..135-08",
+  "event": "bar-kokhba-revolt"
+ },
+ {
+  "layer": "control",
+  "place": "judea",
+  "holder": "roman-republic",
+  "strength": "contested",
+  "time": "132-10..135-08",
+  "event": "bar-kokhba-revolt"
+ },
+ {
+  "layer": "control",
+  "place": "judea",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "135-09..",
+  "note": "Province of Syria Palaestina; Jerusalem refounded as Aelia Capitolina"
+ },
+ {
+  "layer": "control",
+  "place": "deccan",
+  "holder": "satavahana-empire",
+  "strength": "direct",
+  "time": "c.-100..c.225"
+ },
+ {
+  "layer": "control",
+  "place": "western-india",
+  "holder": "western-satraps",
+  "strength": "direct",
+  "time": "c.35..c.415"
+ },
+ {
+  "layer": "control",
+  "place": "western-india",
+  "holder": "kushan-empire",
+  "strength": "through a subject",
+  "time": "c.35..c.127"
+ },
+ {
+  "layer": "control",
+  "place": "madhyadesha",
+  "holder": "kushan-empire",
+  "strength": "direct",
+  "time": "c.127..c.230",
+  "event": "reign-of-kanishka"
  }
 ]

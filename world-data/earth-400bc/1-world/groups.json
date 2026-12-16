@@ -2195,5 +2195,68 @@
    }
   ],
   "body": "After the destruction of the Temple in 70, [[johanan-ben-zakkai]] and the sages at [[yavne]] rebuilt Jewish life around prayer, study of the Torah and the oral law, inheriting the traditions of the [[pharisees]]."
+ },
+ {
+  "key": "severan-dynasty",
+  "type": "group",
+  "title": "Severan dynasty",
+  "time": "193..235",
+  "summary": "Septimius Severus and his family, the emperors from 193 to 235.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "septimius-severus"
+   },
+   "seat": {
+    "entry": "rome"
+   }
+  }
+ },
+ {
+  "key": "satavahana-dynasty",
+  "type": "group",
+  "title": "Satavahana dynasty",
+  "time": "c.-100..c.225",
+  "summary": "The kings of the Deccan, also called the Andhras, who ruled from Pratishthana and Amaravati.",
+  "importance": 6
+ },
+ {
+  "key": "gnosticism",
+  "type": "faith",
+  "title": "Gnostic schools",
+  "time": "c.120..",
+  "summary": "Christian teachers such as Basilides and Valentinus who taught salvation by secret knowledge (gnosis) from a God above the creator of the world.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ]
+ },
+ {
+  "key": "marcionite-church",
+  "type": "faith",
+  "title": "Marcionite church",
+  "time": "c.144..",
+  "summary": "The church founded by Marcion, who rejected the Jewish scriptures and kept only Luke and ten letters of Paul.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ]
+ },
+ {
+  "key": "montanism",
+  "type": "faith",
+  "title": "Montanism",
+  "time": "c.156..",
+  "summary": "The 'New Prophecy' of Montanus, Priscilla and Maximilla in Phrygia, which expected the heavenly Jerusalem to descend there.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ]
  }
 ]

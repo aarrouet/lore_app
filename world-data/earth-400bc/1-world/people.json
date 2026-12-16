@@ -15230,5 +15230,1432 @@
     "entry": "human"
    }
   }
+ },
+ {
+  "key": "hadrian",
+  "type": "person",
+  "title": "Hadrian",
+  "time": "76..138",
+  "summary": "Cousin and heir of Trajan who gave up his eastern conquests, toured the whole empire and built walls along its frontiers.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nerva-antonine-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "117..138"
+    }
+   ]
+  }
+ },
+ {
+  "key": "antoninus-pius",
+  "type": "person",
+  "title": "Antoninus Pius",
+  "time": "86..161",
+  "summary": "Emperor of a long, peaceful reign who never left Italy.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nerva-antonine-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "138..161"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marcus-aurelius",
+  "type": "person",
+  "title": "Marcus Aurelius",
+  "time": "121..180",
+  "summary": "Philosopher-emperor who spent his reign fighting on the Danube and wrote his Meditations in camp.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nerva-antonine-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "161..180"
+    }
+   ]
+  },
+  "body": "Adopted by [[antoninus-pius]] at Hadrian's wish, Marcus was educated by the best teachers of Greek and Latin and turned to Stoic philosophy. On becoming emperor in 161 he made his adoptive brother [[lucius-verus]] co-emperor, the first time Rome had two Augusti.\n\nHis reign was a long emergency: the [[roman-parthian-war-of-161]], the [[antonine-plague]] brought back by the army, and from 166 the [[marcomannic-wars]] on the Danube, where he spent most of his last decade. In his tent he wrote in Greek the private notes later called the Meditations. He put down the revolt of [[avidius-cassius]] in 175 and died at Vindobona or Sirmium in 180, leaving the empire to his son [[commodus]]."
+ },
+ {
+  "key": "lucius-verus",
+  "type": "person",
+  "title": "Lucius Verus",
+  "time": "130..169",
+  "summary": "Co-emperor with Marcus Aurelius, nominal commander of the Parthian war.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nerva-antonine-dynasty"
+   }
+  }
+ },
+ {
+  "key": "commodus",
+  "type": "person",
+  "title": "Commodus",
+  "time": "161..192",
+  "summary": "Son of Marcus Aurelius who fought as a gladiator, renamed Rome after himself and was strangled by a wrestler.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nerva-antonine-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "177..192"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pertinax",
+  "type": "person",
+  "title": "Pertinax",
+  "time": "126..193",
+  "summary": "Freedman's son and veteran general, emperor for 87 days until the Praetorians killed him.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "193-01-01..193-03-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "didius-julianus",
+  "type": "person",
+  "title": "Didius Julianus",
+  "time": "133..193",
+  "summary": "Rich senator who bought the empire from the Praetorians at auction and was killed after 66 days.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "193-03-29..193-06-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "septimius-severus",
+  "type": "person",
+  "title": "Septimius Severus",
+  "time": "145..211",
+  "summary": "African general who won the civil wars of 193–197, enlarged and paid the army and sacked Ctesiphon.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "severan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "193-06-02..211"
+    }
+   ],
+   "death_place": {
+    "entry": "britannia"
+   }
+  }
+ },
+ {
+  "key": "julia-domna",
+  "type": "person",
+  "title": "Julia Domna",
+  "time": "c.160..217",
+  "summary": "Syrian wife of Septimius Severus, patron of philosophers and the power behind her son Caracalla.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "severan-dynasty"
+   }
+  }
+ },
+ {
+  "key": "caracalla",
+  "type": "person",
+  "title": "Caracalla",
+  "time": "188..217",
+  "summary": "Son of Severus who murdered his brother Geta and gave Roman citizenship to all free men of the empire.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "severan-dynasty"
+   }
+  }
+ },
+ {
+  "key": "geta",
+  "type": "person",
+  "title": "Geta",
+  "time": "189..211",
+  "summary": "Younger son of Severus, co-emperor with his brother for ten months until Caracalla had him killed in their mother's arms.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "severan-dynasty"
+   }
+  }
+ },
+ {
+  "key": "pescennius-niger",
+  "type": "person",
+  "title": "Pescennius Niger",
+  "time": "c.135..194",
+  "summary": "Governor of Syria proclaimed emperor in 193 and beaten by Severus at Issus.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "clodius-albinus",
+  "type": "person",
+  "title": "Clodius Albinus",
+  "time": "c.150..197",
+  "summary": "Governor of Britain, first Severus' Caesar and then his rival, killed after Lugdunum.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "avidius-cassius",
+  "type": "person",
+  "title": "Avidius Cassius",
+  "time": "c.130..175",
+  "summary": "Victorious general of the Parthian war who proclaimed himself emperor in 175 on a false report of Marcus' death and was killed by his own officers.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "faustina-the-younger",
+  "type": "person",
+  "title": "Faustina the Younger",
+  "time": "c.130..175",
+  "summary": "Daughter of Antoninus Pius and wife of Marcus Aurelius, 'mother of the camps'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "antinous",
+  "type": "person",
+  "title": "Antinous",
+  "time": "c.111..130",
+  "summary": "Bithynian youth, Hadrian's beloved, who drowned in the Nile; Hadrian made him a god and founded a city in his name.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "apollodorus-of-damascus",
+  "type": "person",
+  "title": "Apollodorus of Damascus",
+  "time": "c.60..c.130",
+  "summary": "Trajan's architect, builder of the Danube bridge and Trajan's Forum and Column.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ballomar",
+  "type": "person",
+  "title": "Ballomar",
+  "time": "c.120..c.175",
+  "summary": "King of the Marcomanni who led the invasion of Italy in about 170.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "galen",
+  "type": "person",
+  "title": "Galen",
+  "time": "129..c.216",
+  "summary": "Greek physician of Pergamon, doctor to gladiators and emperors, whose writings ruled medicine for 1,400 years.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ptolemy-astronomer",
+  "type": "person",
+  "title": "Claudius Ptolemy",
+  "time": "c.100..c.170",
+  "summary": "Alexandrian astronomer and geographer whose Almagest and Geography set the picture of the heavens and the earth for centuries.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Ptolemy"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arrian",
+  "type": "person",
+  "title": "Arrian of Nicomedia",
+  "time": "c.86..c.160",
+  "summary": "Governor of Cappadocia, pupil of Epictetus and historian of Alexander.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "appian",
+  "type": "person",
+  "title": "Appian of Alexandria",
+  "time": "c.95..c.165",
+  "summary": "Historian of Rome's wars and civil wars.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pausanias",
+  "type": "person",
+  "title": "Pausanias",
+  "time": "c.110..c.180",
+  "summary": "Traveller whose Description of Greece records its temples, statues and legends.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lucian",
+  "type": "person",
+  "title": "Lucian of Samosata",
+  "time": "c.125..c.180",
+  "summary": "Syrian satirist who wrote in Greek, including a tale of a voyage to the Moon.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "apuleius",
+  "type": "person",
+  "title": "Apuleius",
+  "time": "c.124..c.170",
+  "summary": "African author of the Golden Ass, the only Latin novel to survive whole.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "juvenal",
+  "type": "person",
+  "title": "Juvenal",
+  "time": "c.55..c.130",
+  "summary": "Satirist of Roman vices, who coined 'bread and circuses'.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "herodes-atticus",
+  "type": "person",
+  "title": "Herodes Atticus",
+  "time": "101..177",
+  "summary": "Athenian millionaire, orator and builder of the Odeon below the Acropolis.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "marcus-cornelius-fronto",
+  "type": "person",
+  "title": "Marcus Cornelius Fronto",
+  "time": "c.100..c.170",
+  "summary": "Orator and tutor of Marcus Aurelius.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ignatius-of-antioch",
+  "type": "person",
+  "title": "Ignatius of Antioch",
+  "time": "c.35..c.108",
+  "summary": "Bishop of Antioch who wrote seven letters on his way to martyrdom in Rome.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "polycarp",
+  "type": "person",
+  "title": "Polycarp of Smyrna",
+  "time": "c.69..155",
+  "summary": "Aged bishop of Smyrna burned alive, the subject of the oldest martyr narrative.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "justin-martyr",
+  "type": "person",
+  "title": "Justin Martyr",
+  "time": "c.100..165",
+  "summary": "Philosopher who defended Christianity in Greek apologies and was beheaded in Rome.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "marcion",
+  "type": "person",
+  "title": "Marcion of Sinope",
+  "time": "c.85..c.160",
+  "summary": "Shipowner who taught that the God of the Old Testament was not the Father of Jesus and made the first Christian canon.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "valentinus",
+  "type": "person",
+  "title": "Valentinus",
+  "time": "c.100..c.160",
+  "summary": "Gnostic teacher at Rome who nearly became its bishop.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "montanus",
+  "type": "person",
+  "title": "Montanus",
+  "time": "c.120..c.175",
+  "summary": "Phrygian prophet whose 'New Prophecy' announced the coming of the heavenly Jerusalem.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "irenaeus",
+  "type": "person",
+  "title": "Irenaeus of Lyon",
+  "time": "c.130..c.202",
+  "summary": "Bishop of Lugdunum whose Against Heresies defended the four Gospels and the apostolic succession.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tertullian",
+  "type": "person",
+  "title": "Tertullian",
+  "time": "c.155..c.220",
+  "summary": "Carthaginian lawyer and the first great Christian writer in Latin, who coined the word Trinity.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "clement-of-alexandria",
+  "type": "person",
+  "title": "Clement of Alexandria",
+  "time": "c.150..c.215",
+  "summary": "Teacher of the catechetical school of Alexandria who joined Greek philosophy to Christian faith.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "blandina",
+  "type": "person",
+  "title": "Blandina",
+  "time": "c.150..177",
+  "summary": "Slave girl martyred in the arena of Lugdunum in 177.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rabbi-akiva",
+  "type": "person",
+  "title": "Rabbi Akiva",
+  "time": "c.50..135",
+  "summary": "Leading sage of his age, organiser of the oral law, who hailed Bar Kokhba as Messiah and was flayed by the Romans.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "simon-bar-kokhba",
+  "type": "person",
+  "title": "Simon bar Kokhba",
+  "time": "c.90..135",
+  "summary": "Leader of the last great Jewish revolt, ruler of an independent Judea for three years as 'Prince of Israel'.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Simon ben Kosiba"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "judah-ha-nasi",
+  "type": "person",
+  "title": "Judah ha-Nasi",
+  "time": "c.135..c.217",
+  "summary": "Patriarch of the Jews of Palestine who compiled the Mishnah about 200.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Rabbi"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "osroes-i",
+  "type": "person",
+  "title": "Osroes I",
+  "time": "c.70..c.129",
+  "summary": "Parthian king whose deposition of the king of Armenia gave Trajan his pretext for war.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.110..c.129"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vologases-iii",
+  "type": "person",
+  "title": "Vologases III",
+  "time": "c.80..147",
+  "summary": "Arsacid who ruled the east of Parthia against Osroes and then the whole kingdom.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.129..147"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vologases-iv",
+  "type": "person",
+  "title": "Vologases IV",
+  "time": "c.120..191",
+  "summary": "Parthian king who invaded Armenia and Syria in 161 and lost Ctesiphon to Rome in 165.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "147..191"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vologases-v",
+  "type": "person",
+  "title": "Vologases V",
+  "time": "c.150..208",
+  "summary": "Parthian king who backed Pescennius Niger and lost Ctesiphon to Severus.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "191..208"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kanishka-i",
+  "type": "person",
+  "title": "Kanishka I",
+  "time": "c.100..c.150",
+  "summary": "Greatest Kushan emperor, ruler from the Oxus to the Ganges, patron of Buddhism and of the Gandhara and Mathura schools of art.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kushan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.127..c.150"
+    }
+   ]
+  },
+  "body": "Kanishka's era, from which Kushan documents are dated, most probably began in 127. The Rabatak inscription, found in Afghanistan in 1993, lists the cities he ruled down to the Ganges valley and records that he replaced Greek with Bactrian as the language of government.\n\nBuddhist tradition remembers him as a second [[ashoka]]: he is said to have built a giant stupa at [[purushapura]] and called a council of monks in Kashmir. His coins also honour Iranian and Indian gods. In his time artists of [[gandhara]] and [[mathura]] made the first images of the Buddha in human form."
+ },
+ {
+  "key": "huvishka",
+  "type": "person",
+  "title": "Huvishka",
+  "time": "c.120..c.190",
+  "summary": "Kushan emperor whose coins show a crowd of Greek, Iranian and Indian gods.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kushan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.150..c.190"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vasudeva-i",
+  "type": "person",
+  "title": "Vasudeva I",
+  "time": "c.160..c.230",
+  "summary": "Last great Kushan emperor, devoted to Shiva.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kushan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.190..c.230"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ashvaghosha",
+  "type": "person",
+  "title": "Ashvaghosha",
+  "time": "c.80..c.150",
+  "summary": "Buddhist poet and playwright whose Buddhacharita tells the life of the Buddha in classical Sanskrit.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "nagarjuna",
+  "type": "person",
+  "title": "Nagarjuna",
+  "time": "c.150..c.250",
+  "summary": "Buddhist philosopher who founded the Madhyamaka school and its teaching of emptiness.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gautamiputra-satakarni",
+  "type": "person",
+  "title": "Gautamiputra Satakarni",
+  "time": "c.80..c.130",
+  "summary": "Satavahana king who crushed the Western Satraps and restored his dynasty.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "satavahana-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.106..c.130"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vasishthiputra-pulumavi",
+  "type": "person",
+  "title": "Vasishthiputra Pulumavi",
+  "time": "c.100..c.158",
+  "summary": "Satavahana king who ruled from Pratishthana.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "satavahana-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.130..c.158"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yajna-sri-satakarni",
+  "type": "person",
+  "title": "Yajna Sri Satakarni",
+  "time": "c.140..c.199",
+  "summary": "Last great Satavahana king, whose coins show ships.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "satavahana-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.170..c.199"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rudradaman-i",
+  "type": "person",
+  "title": "Rudradaman I",
+  "time": "c.100..c.150",
+  "summary": "Saka satrap of Ujjain whose Junagadh inscription of 150 is the first long inscription in classical Sanskrit.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "emperor-an-of-han",
+  "type": "person",
+  "title": "Emperor An of Han",
+  "time": "94..125",
+  "summary": "Emperor under the regency of Empress Dowager Deng.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "106..125"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-shun-of-han",
+  "type": "person",
+  "title": "Emperor Shun of Han",
+  "time": "115..144",
+  "summary": "Emperor put on the throne by eunuchs, who rewarded them with fiefs.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "125..144"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-huan-of-han",
+  "type": "person",
+  "title": "Emperor Huan of Han",
+  "time": "132..168",
+  "summary": "Emperor who destroyed the Liang clan with eunuch help and persecuted the scholar officials.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "146..168"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-ling-of-han",
+  "type": "person",
+  "title": "Emperor Ling of Han",
+  "time": "156..189",
+  "summary": "Emperor who sold offices and left power to the eunuchs while the Yellow Turbans rose.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "168..189"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-xian-of-han",
+  "type": "person",
+  "title": "Emperor Xian of Han",
+  "time": "181..234",
+  "summary": "Last Han emperor, a puppet of Dong Zhuo and then of Cao Cao, who abdicated in 220.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "189..220"
+    }
+   ]
+  }
+ },
+ {
+  "key": "empress-deng-sui",
+  "type": "person",
+  "title": "Empress Deng Sui",
+  "time": "81..121",
+  "summary": "Empress of Emperor He and regent for sixteen years, patron of Ban Zhao and Cai Lun.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cai-lun",
+  "type": "person",
+  "title": "Cai Lun",
+  "time": "c.50..121",
+  "summary": "Eunuch official who in 105 presented to the throne a method of making paper from bark, hemp, rags and nets.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-heng",
+  "type": "person",
+  "title": "Zhang Heng",
+  "time": "78..139",
+  "summary": "Astronomer, poet and inventor of a seismoscope and a water-driven armillary sphere.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "xu-shen",
+  "type": "person",
+  "title": "Xu Shen",
+  "time": "c.58..c.148",
+  "summary": "Scholar of the Shuowen Jiezi, the first Chinese dictionary to analyse characters.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zheng-xuan",
+  "type": "person",
+  "title": "Zheng Xuan",
+  "time": "127..200",
+  "summary": "Greatest classical scholar of the Han, whose commentaries harmonised rival traditions.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hua-tuo",
+  "type": "person",
+  "title": "Hua Tuo",
+  "time": "c.140..208",
+  "summary": "Physician said to have operated under a herbal anaesthetic.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-zhongjing",
+  "type": "person",
+  "title": "Zhang Zhongjing",
+  "time": "c.150..c.219",
+  "summary": "Physician whose Treatise on Cold Damage became a foundation of Chinese medicine.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "an-shigao",
+  "type": "person",
+  "title": "An Shigao",
+  "time": "c.120..c.180",
+  "summary": "Parthian prince turned monk who came to Luoyang in 148 and made the first Chinese translations of Buddhist texts.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lokaksema",
+  "type": "person",
+  "title": "Lokaksema",
+  "time": "c.147..c.189",
+  "summary": "Kushan monk who translated Mahayana sutras into Chinese at Luoyang.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "liang-ji",
+  "type": "person",
+  "title": "Liang Ji",
+  "time": "c.100..159",
+  "summary": "Brother of empresses who dominated the court for twenty years, poisoned an emperor and was destroyed by eunuchs.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-jue",
+  "type": "person",
+  "title": "Zhang Jue",
+  "time": "c.140..184",
+  "summary": "Faith healer and leader of the Way of Great Peace, who raised the Yellow Turban rebellion.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "he-jin",
+  "type": "person",
+  "title": "He Jin",
+  "time": "c.135..189",
+  "summary": "Butcher's son, brother of the empress and regent, killed by eunuchs as he plotted against them.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dong-zhuo",
+  "type": "person",
+  "title": "Dong Zhuo",
+  "time": "c.140..192",
+  "summary": "Frontier general who seized Luoyang in 189, deposed the emperor, burned the city and was killed by his adopted son Lü Bu.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lu-bu",
+  "type": "person",
+  "title": "Lü Bu",
+  "time": "c.160..199",
+  "summary": "Unbeatable warrior and serial traitor, executed by Cao Cao.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cao-cao",
+  "type": "person",
+  "title": "Cao Cao",
+  "time": "155..220",
+  "summary": "Warlord who held the last Han emperor, reunited the north of China and was also a fine poet.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Mengde"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yuan-shao",
+  "type": "person",
+  "title": "Yuan Shao",
+  "time": "c.154..202",
+  "summary": "Aristocratic warlord of the north, beaten by Cao Cao at Guandu.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "liu-bei",
+  "type": "person",
+  "title": "Liu Bei",
+  "time": "161..223",
+  "summary": "Distant kinsman of the Han house who rose from selling straw sandals to found the kingdom of Shu.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   }
+  }
+ },
+ {
+  "key": "sun-jian",
+  "type": "person",
+  "title": "Sun Jian",
+  "time": "155..191",
+  "summary": "General of the south who fought the Yellow Turbans and Dong Zhuo; killed by an arrow.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sun-ce",
+  "type": "person",
+  "title": "Sun Ce",
+  "time": "175..200",
+  "summary": "Sun Jian's son, 'the Little Conqueror', who won the lower Yangtze and was killed by assassins.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tanshihuai",
+  "type": "person",
+  "title": "Tanshihuai",
+  "time": "c.137..181",
+  "summary": "Chief who united the Xianbei into a great confederation and raided Han every year.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
  }
 ]

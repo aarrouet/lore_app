@@ -649,5 +649,38 @@
    "southern-xiongnu"
   ],
   "event": "division-of-the-xiongnu"
+ },
+ {
+  "kind": "absorption",
+  "date": "106",
+  "before": [
+   "dacian-kingdom"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "trajans-dacian-wars"
+ },
+ {
+  "kind": "absorption",
+  "date": "106",
+  "before": [
+   "nabataean-kingdom"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "annexation-of-nabataea"
+ },
+ {
+  "kind": "absorption",
+  "date": "135",
+  "before": [
+   "bar-kokhba-state"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "bar-kokhba-revolt"
  }
 ]

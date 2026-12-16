@@ -1213,5 +1213,215 @@
   "fields": {
    "material": "Onyx"
   }
+ },
+ {
+  "key": "almagest",
+  "type": "thing",
+  "title": "Almagest",
+  "time": "c.150..",
+  "summary": "Ptolemy's great treatise on the motions of the Sun, Moon and planets around a fixed Earth, with a catalogue of 1,022 stars.",
+  "importance": 9,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "geography-of-ptolemy",
+  "type": "thing",
+  "title": "Geography",
+  "time": "c.150..",
+  "summary": "Ptolemy's guide to drawing a map of the known world, with coordinates for some 8,000 places.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "meditations",
+  "type": "thing",
+  "title": "Meditations",
+  "time": "c.170..",
+  "summary": "Marcus Aurelius' private notes to himself in Greek on Stoic self-discipline.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "against-heresies",
+  "type": "thing",
+  "title": "Against Heresies",
+  "time": "c.180..",
+  "summary": "Irenaeus' five books against the Gnostics, the first defence of a four-Gospel canon.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "first-apology",
+  "type": "thing",
+  "title": "First Apology",
+  "time": "c.155..",
+  "summary": "Justin Martyr's defence of the Christians addressed to Antoninus Pius.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "golden-ass",
+  "type": "thing",
+  "title": "The Golden Ass",
+  "time": "c.160..",
+  "summary": "Apuleius' novel of a man turned into a donkey, with the tale of Cupid and Psyche.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "description-of-greece",
+  "type": "thing",
+  "title": "Description of Greece",
+  "time": "c.175..",
+  "summary": "Pausanias' guide to the sites and monuments of Greece in ten books.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "anabasis-of-alexander",
+  "type": "thing",
+  "title": "Anabasis of Alexander",
+  "time": "c.140..",
+  "summary": "Arrian's history of Alexander's campaigns, based on the lost accounts of Ptolemy and Aristobulus.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "true-history",
+  "type": "thing",
+  "title": "A True Story",
+  "time": "c.170..",
+  "summary": "Lucian's parody of travellers' tales, with a voyage to the Moon.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "satires-of-juvenal",
+  "type": "thing",
+  "title": "Satires",
+  "time": "c.110..",
+  "summary": "Juvenal's sixteen verse satires on the vices of Rome.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "mishnah",
+  "type": "thing",
+  "title": "Mishnah",
+  "time": "c.200..",
+  "summary": "Judah ha-Nasi's code of the Jewish oral law in six orders, the foundation of the Talmud.",
+  "importance": 9,
+  "tags": [
+   "work"
+  ],
+  "status": "draft"
+ },
+ {
+  "key": "shuowen-jiezi",
+  "type": "thing",
+  "title": "Shuowen Jiezi",
+  "time": "100..",
+  "summary": "Xu Shen's dictionary of 9,353 characters arranged under 540 radicals.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "buddhacharita",
+  "type": "thing",
+  "title": "Buddhacharita",
+  "time": "c.120..",
+  "summary": "Ashvaghosha's Sanskrit epic of the life of the Buddha.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "mulamadhyamakakarika",
+  "type": "thing",
+  "title": "Fundamental Verses on the Middle Way",
+  "time": "c.200..",
+  "summary": "Nagarjuna's verses on emptiness, the root text of the Madhyamaka school.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "treatise-on-cold-damage",
+  "type": "thing",
+  "title": "Treatise on Cold Damage",
+  "time": "c.200..",
+  "summary": "Zhang Zhongjing's handbook of fevers and their treatment.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "rabatak-inscription",
+  "type": "artifact",
+  "title": "Rabatak inscription",
+  "time": "c.127..",
+  "summary": "Bactrian inscription of Kanishka, found in Afghanistan in 1993, listing his ancestors and the cities he ruled.",
+  "importance": 5,
+  "fields": {
+   "material": "Stone"
+  }
+ },
+ {
+  "key": "junagadh-inscription",
+  "type": "artifact",
+  "title": "Junagadh inscription of Rudradaman",
+  "time": "150..",
+  "summary": "Rock inscription of 150 on the repair of the Sudarshana lake, the earliest long text in classical Sanskrit.",
+  "importance": 5,
+  "fields": {
+   "material": "Stone"
+  }
+ },
+ {
+  "key": "bar-kokhba-letters",
+  "type": "artifact",
+  "title": "Bar Kokhba letters",
+  "time": "c.134..",
+  "summary": "Letters and documents of Bar Kokhba's administration found in caves of the Judean desert in the 1950s and 1960s.",
+  "importance": 5,
+  "fields": {
+   "material": "Papyrus"
+  }
+ },
+ {
+  "key": "equestrian-statue-of-marcus-aurelius",
+  "type": "artifact",
+  "title": "Equestrian statue of Marcus Aurelius",
+  "time": "c.175..",
+  "summary": "Gilded bronze statue of the emperor on horseback, which survived because it was thought to show Constantine.",
+  "importance": 6,
+  "fields": {
+   "material": "Gilded bronze"
+  }
  }
 ]

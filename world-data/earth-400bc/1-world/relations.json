@@ -6755,5 +6755,716 @@
   "kind": "led_to",
   "from": "yellow-river-flood-of-11",
   "to": "red-eyebrows-rebellion"
+ },
+ {
+  "kind": "created",
+  "from": "ptolemy-astronomer",
+  "to": "almagest"
+ },
+ {
+  "kind": "created",
+  "from": "ptolemy-astronomer",
+  "to": "geography-of-ptolemy"
+ },
+ {
+  "kind": "created",
+  "from": "marcus-aurelius",
+  "to": "meditations"
+ },
+ {
+  "kind": "created",
+  "from": "irenaeus",
+  "to": "against-heresies"
+ },
+ {
+  "kind": "created",
+  "from": "justin-martyr",
+  "to": "first-apology"
+ },
+ {
+  "kind": "created",
+  "from": "apuleius",
+  "to": "golden-ass"
+ },
+ {
+  "kind": "created",
+  "from": "pausanias",
+  "to": "description-of-greece"
+ },
+ {
+  "kind": "created",
+  "from": "arrian",
+  "to": "anabasis-of-alexander"
+ },
+ {
+  "kind": "created",
+  "from": "lucian",
+  "to": "true-history"
+ },
+ {
+  "kind": "created",
+  "from": "juvenal",
+  "to": "satires-of-juvenal"
+ },
+ {
+  "kind": "created",
+  "from": "judah-ha-nasi",
+  "to": "mishnah"
+ },
+ {
+  "kind": "created",
+  "from": "xu-shen",
+  "to": "shuowen-jiezi"
+ },
+ {
+  "kind": "created",
+  "from": "ashvaghosha",
+  "to": "buddhacharita"
+ },
+ {
+  "kind": "created",
+  "from": "nagarjuna",
+  "to": "mulamadhyamakakarika"
+ },
+ {
+  "kind": "created",
+  "from": "zhang-zhongjing",
+  "to": "treatise-on-cold-damage"
+ },
+ {
+  "kind": "created",
+  "from": "cai-lun",
+  "to": "paper"
+ },
+ {
+  "kind": "created",
+  "from": "zhang-heng",
+  "to": "seismoscope"
+ },
+ {
+  "kind": "created",
+  "from": "galen",
+  "to": "galenic-medicine"
+ },
+ {
+  "kind": "created",
+  "from": "nagarjuna",
+  "to": "madhyamaka"
+ },
+ {
+  "kind": "created",
+  "from": "kanishka-i",
+  "to": "rabatak-inscription"
+ },
+ {
+  "kind": "created",
+  "from": "rudradaman-i",
+  "to": "junagadh-inscription"
+ },
+ {
+  "kind": "created",
+  "from": "simon-bar-kokhba",
+  "to": "bar-kokhba-letters"
+ },
+ {
+  "kind": "parent_of",
+  "from": "trajan",
+  "to": "hadrian",
+  "role": "adoptive father"
+ },
+ {
+  "kind": "parent_of",
+  "from": "hadrian",
+  "to": "antoninus-pius",
+  "role": "adoptive father"
+ },
+ {
+  "kind": "parent_of",
+  "from": "antoninus-pius",
+  "to": "marcus-aurelius",
+  "role": "adoptive father"
+ },
+ {
+  "kind": "parent_of",
+  "from": "antoninus-pius",
+  "to": "lucius-verus",
+  "role": "adoptive father"
+ },
+ {
+  "kind": "parent_of",
+  "from": "antoninus-pius",
+  "to": "faustina-the-younger"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "marcus-aurelius",
+  "to": "faustina-the-younger",
+  "time": "145..175"
+ },
+ {
+  "kind": "parent_of",
+  "from": "marcus-aurelius",
+  "to": "commodus"
+ },
+ {
+  "kind": "parent_of",
+  "from": "faustina-the-younger",
+  "to": "commodus"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "septimius-severus",
+  "to": "julia-domna",
+  "time": "187..211"
+ },
+ {
+  "kind": "parent_of",
+  "from": "septimius-severus",
+  "to": "caracalla"
+ },
+ {
+  "kind": "parent_of",
+  "from": "septimius-severus",
+  "to": "geta"
+ },
+ {
+  "kind": "parent_of",
+  "from": "julia-domna",
+  "to": "caracalla"
+ },
+ {
+  "kind": "parent_of",
+  "from": "julia-domna",
+  "to": "geta"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "caracalla",
+  "to": "geta"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "marcus-aurelius",
+  "to": "lucius-verus",
+  "note": "Adoptive brothers"
+ },
+ {
+  "kind": "lover_of",
+  "from": "hadrian",
+  "to": "antinous",
+  "time": "c.123..130"
+ },
+ {
+  "kind": "parent_of",
+  "from": "kanishka-i",
+  "to": "huvishka",
+  "role": "probable father"
+ },
+ {
+  "kind": "parent_of",
+  "from": "emperor-he-of-han",
+  "to": "emperor-shun-of-han",
+  "role": "grandfather"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "emperor-he-of-han",
+  "to": "empress-deng-sui",
+  "time": "96..105"
+ },
+ {
+  "kind": "parent_of",
+  "from": "emperor-ling-of-han",
+  "to": "emperor-xian-of-han"
+ },
+ {
+  "kind": "parent_of",
+  "from": "sun-jian",
+  "to": "sun-ce"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "hadrian",
+  "to": "simon-bar-kokhba",
+  "time": "132..135"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "cao-cao",
+  "to": "yuan-shao",
+  "time": "190..200"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "cao-cao",
+  "to": "lu-bu",
+  "time": "194..199"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "cao-cao",
+  "to": "liu-bei",
+  "time": "199..200"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "septimius-severus",
+  "to": "pescennius-niger",
+  "time": "193..194"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "septimius-severus",
+  "to": "clodius-albinus",
+  "time": "195..197"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "marcus-aurelius",
+  "to": "ballomar",
+  "time": "c.166..c.175"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "dong-zhuo",
+  "to": "sun-jian",
+  "time": "190..191"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "trajan",
+  "to": "decebalus",
+  "time": "101..106"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "trajan",
+  "to": "osroes-i",
+  "time": "114..117"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "caracalla",
+  "to": "geta",
+  "time": "209..211"
+ },
+ {
+  "kind": "serves",
+  "from": "galen",
+  "to": "marcus-aurelius",
+  "time": "169..180",
+  "role": "Court physician"
+ },
+ {
+  "kind": "serves",
+  "from": "marcus-cornelius-fronto",
+  "to": "marcus-aurelius",
+  "time": "139..161",
+  "role": "Tutor"
+ },
+ {
+  "kind": "serves",
+  "from": "apollodorus-of-damascus",
+  "to": "trajan",
+  "time": "c.100..117",
+  "role": "Architect"
+ },
+ {
+  "kind": "serves",
+  "from": "arrian",
+  "to": "hadrian",
+  "time": "131..137",
+  "role": "Governor of Cappadocia"
+ },
+ {
+  "kind": "serves",
+  "from": "avidius-cassius",
+  "to": "marcus-aurelius",
+  "time": "161..175",
+  "role": "General"
+ },
+ {
+  "kind": "serves",
+  "from": "lu-bu",
+  "to": "dong-zhuo",
+  "time": "189..192",
+  "role": "Adopted son and guard"
+ },
+ {
+  "kind": "serves",
+  "from": "cai-lun",
+  "to": "empress-deng-sui",
+  "time": "105..121",
+  "role": "Eunuch official"
+ },
+ {
+  "kind": "serves",
+  "from": "sun-jian",
+  "to": "yuan-shao",
+  "time": "190..191",
+  "role": "Ally"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "marcus-cornelius-fronto",
+  "to": "marcus-aurelius",
+  "time": "139..161"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "polycarp",
+  "to": "irenaeus",
+  "time": "c.145..155"
+ },
+ {
+  "kind": "lives_in",
+  "from": "marcus-aurelius",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "marcus-aurelius",
+  "to": "carnuntum",
+  "time": "171..173"
+ },
+ {
+  "kind": "lives_in",
+  "from": "lucius-verus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "lucius-verus",
+  "to": "antioch",
+  "time": "162..166"
+ },
+ {
+  "kind": "lives_in",
+  "from": "commodus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pertinax",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "didius-julianus",
+  "to": "rome"
+ },
+ {
+  "kind": "born_in",
+  "from": "septimius-severus",
+  "to": "leptis-magna"
+ },
+ {
+  "kind": "lives_in",
+  "from": "septimius-severus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "julia-domna",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "caracalla",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "geta",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pescennius-niger",
+  "to": "antioch"
+ },
+ {
+  "kind": "lives_in",
+  "from": "clodius-albinus",
+  "to": "britannia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "avidius-cassius",
+  "to": "antioch"
+ },
+ {
+  "kind": "lives_in",
+  "from": "faustina-the-younger",
+  "to": "rome"
+ },
+ {
+  "kind": "born_in",
+  "from": "antinous",
+  "to": "bithynia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "antinous",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "apollodorus-of-damascus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ballomar",
+  "to": "germania"
+ },
+ {
+  "kind": "born_in",
+  "from": "galen",
+  "to": "pergamon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "galen",
+  "to": "pergamon"
+ },
+ {
+  "kind": "lives_in",
+  "from": "galen",
+  "to": "rome",
+  "time": "162..c.216"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ptolemy-astronomer",
+  "to": "alexandria"
+ },
+ {
+  "kind": "lives_in",
+  "from": "arrian",
+  "to": "nicomedia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "appian",
+  "to": "alexandria"
+ },
+ {
+  "kind": "lives_in",
+  "from": "appian",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pausanias",
+  "to": "greece"
+ },
+ {
+  "kind": "lives_in",
+  "from": "lucian",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "apuleius",
+  "to": "carthage"
+ },
+ {
+  "kind": "lives_in",
+  "from": "juvenal",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "herodes-atticus",
+  "to": "athens"
+ },
+ {
+  "kind": "lives_in",
+  "from": "marcus-cornelius-fronto",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ignatius-of-antioch",
+  "to": "antioch"
+ },
+ {
+  "kind": "lives_in",
+  "from": "polycarp",
+  "to": "ionia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "justin-martyr",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "marcion",
+  "to": "sinope"
+ },
+ {
+  "kind": "lives_in",
+  "from": "marcion",
+  "to": "rome",
+  "time": "c.140..c.144"
+ },
+ {
+  "kind": "lives_in",
+  "from": "valentinus",
+  "to": "alexandria"
+ },
+ {
+  "kind": "lives_in",
+  "from": "valentinus",
+  "to": "rome",
+  "time": "c.136..c.160"
+ },
+ {
+  "kind": "lives_in",
+  "from": "montanus",
+  "to": "phrygia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "irenaeus",
+  "to": "ionia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "irenaeus",
+  "to": "lugdunum"
+ },
+ {
+  "kind": "lives_in",
+  "from": "tertullian",
+  "to": "carthage"
+ },
+ {
+  "kind": "lives_in",
+  "from": "clement-of-alexandria",
+  "to": "alexandria"
+ },
+ {
+  "kind": "lives_in",
+  "from": "blandina",
+  "to": "lugdunum"
+ },
+ {
+  "kind": "lives_in",
+  "from": "rabbi-akiva",
+  "to": "judea"
+ },
+ {
+  "kind": "lives_in",
+  "from": "simon-bar-kokhba",
+  "to": "judea"
+ },
+ {
+  "kind": "lives_in",
+  "from": "judah-ha-nasi",
+  "to": "galilee"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ashvaghosha",
+  "to": "purushapura"
+ },
+ {
+  "kind": "lives_in",
+  "from": "nagarjuna",
+  "to": "deccan"
+ },
+ {
+  "kind": "lives_in",
+  "from": "rudradaman-i",
+  "to": "ujjain"
+ },
+ {
+  "kind": "lives_in",
+  "from": "empress-deng-sui",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "cai-lun",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "zhang-heng",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "xu-shen",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "zheng-xuan",
+  "to": "shandong"
+ },
+ {
+  "kind": "lives_in",
+  "from": "hua-tuo",
+  "to": "central-plain"
+ },
+ {
+  "kind": "lives_in",
+  "from": "zhang-zhongjing",
+  "to": "jingchu"
+ },
+ {
+  "kind": "lives_in",
+  "from": "an-shigao",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "lokaksema",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "liang-ji",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "zhang-jue",
+  "to": "zhao-north"
+ },
+ {
+  "kind": "lives_in",
+  "from": "he-jin",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "dong-zhuo",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "dong-zhuo",
+  "to": "chang-an",
+  "time": "190..192"
+ },
+ {
+  "kind": "lives_in",
+  "from": "cao-cao",
+  "to": "central-plain"
+ },
+ {
+  "kind": "lives_in",
+  "from": "yuan-shao",
+  "to": "zhao-north"
+ },
+ {
+  "kind": "lives_in",
+  "from": "tanshihuai",
+  "to": "mongolian-steppe"
  }
 ]

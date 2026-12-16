@@ -6684,5 +6684,213 @@
     "key": "dacia"
    }
   ]
+ },
+ {
+  "key": "western-india",
+  "type": "place",
+  "title": "Saurashtra and Malwa",
+  "time": "-20000..",
+  "summary": "Western India from the Gujarat coast to Ujjain, land of the Western Satraps.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "carnuntum",
+  "type": "place",
+  "title": "Carnuntum",
+  "time": "c.6..",
+  "summary": "Legionary fortress and city on the Danube east of Vienna, Marcus Aurelius' headquarters in the Marcomannic Wars.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "danube"
+   }
+  ]
+ },
+ {
+  "key": "leptis-magna",
+  "type": "place",
+  "title": "Leptis Magna",
+  "time": "c.-650..",
+  "summary": "Punic and Roman city on the Libyan coast, birthplace of Septimius Severus, who rebuilt it in marble.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "carthaginian-africa"
+   }
+  ]
+ },
+ {
+  "key": "lugdunum",
+  "type": "place",
+  "title": "Lugdunum",
+  "time": "-42..",
+  "summary": "Capital of Roman Gaul (Lyon), seat of the imperial cult of the Three Gauls and of a Christian church martyred in 177.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "edessa",
+  "type": "place",
+  "title": "Edessa",
+  "time": "c.-302..",
+  "summary": "Capital of the kingdom of Osroene (Urfa), an early centre of Syriac Christianity.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "hatra",
+  "type": "place",
+  "title": "Hatra",
+  "time": "c.-100..",
+  "summary": "Desert city of the sun god that beat off Trajan in 117 and Severus twice.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "betar",
+  "type": "place",
+  "title": "Betar",
+  "time": "c.-1000..135",
+  "summary": "Hill fortress south-west of Jerusalem, Bar Kokhba's last stronghold, taken in 135.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "hadrians-wall",
+  "type": "place",
+  "title": "Hadrian's Wall",
+  "time": "122..",
+  "summary": "Stone wall of 80 Roman miles from the Tyne to the Solway, built from 122 on Hadrian's orders.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "antonine-wall",
+  "type": "place",
+  "title": "Antonine Wall",
+  "time": "142..c.162",
+  "summary": "Turf wall between the Forth and the Clyde built under Antoninus Pius and abandoned after about twenty years.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "trajans-column",
+  "type": "place",
+  "title": "Trajan's Column",
+  "time": "113..",
+  "summary": "Marble column whose spiral frieze of 155 scenes tells the story of Trajan's Dacian wars.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "trajans-forum",
+  "type": "place",
+  "title": "Forum of Trajan",
+  "time": "112..",
+  "summary": "The last and largest of the imperial forums, built by Apollodorus with the spoils of Dacia.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "trajans-bridge",
+  "type": "place",
+  "title": "Trajan's Bridge",
+  "time": "105..c.270",
+  "summary": "Bridge of twenty stone piers over the Danube at the Iron Gates, built by Apollodorus in 103–105.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "danube"
+   }
+  ]
+ },
+ {
+  "key": "hadrians-villa",
+  "type": "place",
+  "title": "Hadrian's Villa",
+  "time": "c.118..",
+  "summary": "Hadrian's vast country palace at Tibur, with buildings recalling the places he had seen.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "latium"
+   }
+  ]
+ },
+ {
+  "key": "mausoleum-of-hadrian",
+  "type": "place",
+  "title": "Mausoleum of Hadrian",
+  "time": "139..",
+  "summary": "Round tomb of Hadrian and his successors by the Tiber, later the Castel Sant'Angelo.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "guandu",
+  "type": "place",
+  "title": "Guandu",
+  "time": "-20000..",
+  "summary": "Ford on the Yellow River plain where Cao Cao beat Yuan Shao in 200.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "adamclisi",
+  "type": "place",
+  "title": "Adamclisi",
+  "time": "-20000..",
+  "summary": "Place in the Dobruja where Trajan beat the Dacians and Roxolani in 102 and set up the Tropaeum Traiani.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "danube"
+   }
+  ]
  }
 ]

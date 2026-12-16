@@ -9841,6 +9841,374 @@
   "block": "marker-battlefield"
  },
  {
+  "entry": "western-india",
+  "block": "form-landform"
+ },
+ {
+  "entry": "western-india",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "western-india",
+  "block": "shape-area"
+ },
+ {
+  "entry": "carnuntum",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "carnuntum",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "carnuntum",
+  "block": "shape-point"
+ },
+ {
+  "entry": "carnuntum",
+  "block": "size-town"
+ },
+ {
+  "entry": "carnuntum",
+  "block": "marker-city"
+ },
+ {
+  "entry": "carnuntum",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "carnuntum",
+  "block": "function-seat"
+ },
+ {
+  "entry": "leptis-magna",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "leptis-magna",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "leptis-magna",
+  "block": "shape-point"
+ },
+ {
+  "entry": "leptis-magna",
+  "block": "size-city"
+ },
+ {
+  "entry": "leptis-magna",
+  "block": "marker-city"
+ },
+ {
+  "entry": "leptis-magna",
+  "block": "function-port"
+ },
+ {
+  "entry": "leptis-magna",
+  "block": "function-market"
+ },
+ {
+  "entry": "leptis-magna",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "lugdunum",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "lugdunum",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "lugdunum",
+  "block": "shape-point"
+ },
+ {
+  "entry": "lugdunum",
+  "block": "size-city"
+ },
+ {
+  "entry": "lugdunum",
+  "block": "marker-city"
+ },
+ {
+  "entry": "lugdunum",
+  "block": "function-seat"
+ },
+ {
+  "entry": "lugdunum",
+  "block": "function-market"
+ },
+ {
+  "entry": "edessa",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "edessa",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "edessa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "edessa",
+  "block": "size-town"
+ },
+ {
+  "entry": "edessa",
+  "block": "marker-city"
+ },
+ {
+  "entry": "edessa",
+  "block": "function-seat"
+ },
+ {
+  "entry": "edessa",
+  "block": "function-market"
+ },
+ {
+  "entry": "hatra",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "hatra",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "hatra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hatra",
+  "block": "size-town"
+ },
+ {
+  "entry": "hatra",
+  "block": "marker-city"
+ },
+ {
+  "entry": "hatra",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "hatra",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "betar",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "betar",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "betar",
+  "block": "shape-point"
+ },
+ {
+  "entry": "betar",
+  "block": "size-village"
+ },
+ {
+  "entry": "betar",
+  "block": "marker-city"
+ },
+ {
+  "entry": "betar",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "hadrians-wall",
+  "block": "form-structure"
+ },
+ {
+  "entry": "hadrians-wall",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "hadrians-wall",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hadrians-wall",
+  "block": "structure-wall"
+ },
+ {
+  "entry": "hadrians-wall",
+  "block": "built-stone"
+ },
+ {
+  "entry": "hadrians-wall",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "antonine-wall",
+  "block": "form-structure"
+ },
+ {
+  "entry": "antonine-wall",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "antonine-wall",
+  "block": "shape-point"
+ },
+ {
+  "entry": "antonine-wall",
+  "block": "structure-wall"
+ },
+ {
+  "entry": "antonine-wall",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "trajans-column",
+  "block": "form-structure"
+ },
+ {
+  "entry": "trajans-column",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "trajans-column",
+  "block": "shape-point"
+ },
+ {
+  "entry": "trajans-column",
+  "block": "structure-monument"
+ },
+ {
+  "entry": "trajans-column",
+  "block": "built-marble"
+ },
+ {
+  "entry": "trajans-forum",
+  "block": "form-structure"
+ },
+ {
+  "entry": "trajans-forum",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "trajans-forum",
+  "block": "shape-point"
+ },
+ {
+  "entry": "trajans-forum",
+  "block": "structure-monument"
+ },
+ {
+  "entry": "trajans-forum",
+  "block": "built-marble"
+ },
+ {
+  "entry": "trajans-forum",
+  "block": "function-market"
+ },
+ {
+  "entry": "trajans-bridge",
+  "block": "form-structure"
+ },
+ {
+  "entry": "trajans-bridge",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "trajans-bridge",
+  "block": "shape-point"
+ },
+ {
+  "entry": "trajans-bridge",
+  "block": "structure-bridge"
+ },
+ {
+  "entry": "trajans-bridge",
+  "block": "built-stone"
+ },
+ {
+  "entry": "hadrians-villa",
+  "block": "form-structure"
+ },
+ {
+  "entry": "hadrians-villa",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "hadrians-villa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hadrians-villa",
+  "block": "structure-palace"
+ },
+ {
+  "entry": "hadrians-villa",
+  "block": "function-seat"
+ },
+ {
+  "entry": "hadrians-villa",
+  "block": "function-leisure"
+ },
+ {
+  "entry": "mausoleum-of-hadrian",
+  "block": "form-structure"
+ },
+ {
+  "entry": "mausoleum-of-hadrian",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "mausoleum-of-hadrian",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mausoleum-of-hadrian",
+  "block": "structure-tomb"
+ },
+ {
+  "entry": "mausoleum-of-hadrian",
+  "block": "built-stone"
+ },
+ {
+  "entry": "mausoleum-of-hadrian",
+  "block": "function-burial"
+ },
+ {
+  "entry": "guandu",
+  "block": "form-landform"
+ },
+ {
+  "entry": "guandu",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "guandu",
+  "block": "shape-point"
+ },
+ {
+  "entry": "guandu",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "adamclisi",
+  "block": "form-landform"
+ },
+ {
+  "entry": "adamclisi",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "adamclisi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "adamclisi",
+  "block": "marker-battlefield"
+ },
+ {
   "entry": "seleucia-pieria",
   "block": "terrain-coast"
  },

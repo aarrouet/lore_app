@@ -1631,7 +1631,7 @@
   "key": "nabataean-kingdom",
   "type": "state",
   "title": "Nabataean kingdom",
-  "time": "c.-167..",
+  "time": "c.-167..106-03",
   "summary": "Arab kingdom of the incense trade, ruled from Petra.",
   "importance": 5,
   "fields": {
@@ -1726,7 +1726,7 @@
   "key": "dacian-kingdom",
   "type": "state",
   "title": "Dacian kingdom",
-  "time": "c.-81..",
+  "time": "c.-81..106-08",
   "summary": "Realm of the Dacians and Getae united by Burebista; after his murder in 44 BC it broke into four or five kingdoms.",
   "importance": 6,
   "fields": {
@@ -1976,6 +1976,84 @@
   "fields": {
    "government_type": {
     "entry": "steppe-kingship"
+   }
+  }
+ },
+ {
+  "key": "bar-kokhba-state",
+  "type": "state",
+  "title": "Judea under Bar Kokhba",
+  "time": "132..135",
+  "summary": "The independent Jewish state of Simon bar Kokhba, who minted coins dated 'year one of the redemption of Israel'.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "betar"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "temple-province"
+   },
+   "religion": {
+    "entry": "rabbinic-judaism"
+   }
+  },
+  "body": "In 132 the Jews of Judea rose against Rome, angered by Hadrian's plan to rebuild Jerusalem as a pagan colony, Aelia Capitolina. Under [[simon-bar-kokhba]], whom [[rabbi-akiva]] hailed as the Messiah, they held most of Judea for three years. Letters found in caves near the Dead Sea show him running the land, leasing state farms and ordering his officers about. Hadrian brought legions from as far as Britain; the last fortress, [[betar]], fell in 135."
+ },
+ {
+  "key": "satavahana-empire",
+  "type": "state",
+  "title": "Satavahana kingdom",
+  "time": "c.-100..c.225",
+  "summary": "Kingdom of the Deccan that grew rich on the trade with Rome and fought the Western Satraps for western India.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Andhra kingdom"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "deccan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "vedic-religion"
+   }
+  },
+  "body": "The Satavahanas rose in the western Deccan in the first century BC. Under [[gautamiputra-satakarni]] about 106–130 they crushed the Saka satraps, but [[rudradaman-i]] beat his successors twice. Their kings sponsored Buddhist caves and stupas at Karle, Nashik and Amaravati while honouring Brahmins. The dates of the dynasty are much disputed; the kingdom broke up about 225."
+ },
+ {
+  "key": "western-satraps",
+  "type": "state",
+  "title": "Western Satraps",
+  "time": "c.35..c.415",
+  "summary": "Saka rulers of Gujarat and Malwa, at first governors of the Kushans, then independent kings at Ujjain.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Kshatrapas of Ujjain"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ujjain"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "satrapal-rule"
    }
   }
  }

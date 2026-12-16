@@ -3024,7 +3024,7 @@
    ],
    "title": "King",
    "how": "election",
-   "time": "87..106"
+   "time": "87..106-08"
   },
   {
    "polity": "parthian-kingdom",
@@ -3161,6 +3161,282 @@
    "title": "Queens",
    "how": "conquest",
    "time": "40..43"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "hadrian"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "117..138"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "antoninus-pius"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "138..161"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "marcus-aurelius",
+    "lucius-verus"
+   ],
+   "title": "Co-emperors",
+   "how": "appointment",
+   "time": "161..169"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "marcus-aurelius"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "169..177"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "marcus-aurelius",
+    "commodus"
+   ],
+   "title": "Co-emperors",
+   "how": "inheritance",
+   "time": "177..180"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "commodus"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "180..192"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "pertinax"
+   ],
+   "title": "Emperor",
+   "how": "election",
+   "time": "193-01-01..193-03-28"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "didius-julianus"
+   ],
+   "title": "Emperor",
+   "how": "election",
+   "time": "193-03-29..193-06-01"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "septimius-severus"
+   ],
+   "title": "Emperor",
+   "how": "conquest",
+   "time": "193-06-02..197"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "septimius-severus",
+    "caracalla"
+   ],
+   "title": "Co-emperors",
+   "how": "inheritance",
+   "time": "198..208"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "septimius-severus",
+    "caracalla",
+    "geta"
+   ],
+   "title": "Co-emperors",
+   "how": "inheritance",
+   "time": "209..211-02-04"
+  },
+  {
+   "polity": "roman-republic",
+   "rulers": [
+    "caracalla",
+    "geta"
+   ],
+   "title": "Co-emperors",
+   "how": "inheritance",
+   "time": "211-02-05..211-12-26"
+  },
+  {
+   "polity": "bar-kokhba-state",
+   "rulers": [
+    "simon-bar-kokhba"
+   ],
+   "title": "Nasi (Prince) of Israel",
+   "how": "election",
+   "time": "132..135"
+  },
+  {
+   "polity": "parthian-kingdom",
+   "rulers": [
+    "osroes-i"
+   ],
+   "title": "King of Kings",
+   "how": "usurpation",
+   "time": "c.110..c.129"
+  },
+  {
+   "polity": "parthian-kingdom",
+   "rulers": [
+    "vologases-iii"
+   ],
+   "title": "King of Kings",
+   "how": "inheritance",
+   "time": "c.129..147"
+  },
+  {
+   "polity": "parthian-kingdom",
+   "rulers": [
+    "vologases-iv"
+   ],
+   "title": "King of Kings",
+   "how": "inheritance",
+   "time": "147..191"
+  },
+  {
+   "polity": "parthian-kingdom",
+   "rulers": [
+    "vologases-v"
+   ],
+   "title": "King of Kings",
+   "how": "inheritance",
+   "time": "191..208"
+  },
+  {
+   "polity": "kushan-empire",
+   "rulers": [
+    "kanishka-i"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "c.127..c.150"
+  },
+  {
+   "polity": "kushan-empire",
+   "rulers": [
+    "huvishka"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "c.150..c.190"
+  },
+  {
+   "polity": "kushan-empire",
+   "rulers": [
+    "vasudeva-i"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "c.190..c.230"
+  },
+  {
+   "polity": "satavahana-empire",
+   "rulers": [
+    "gautamiputra-satakarni"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.106..c.130"
+  },
+  {
+   "polity": "satavahana-empire",
+   "rulers": [
+    "vasishthiputra-pulumavi"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.130..c.158"
+  },
+  {
+   "polity": "satavahana-empire",
+   "rulers": [
+    "yajna-sri-satakarni"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.170..c.199"
+  },
+  {
+   "polity": "western-satraps",
+   "rulers": [
+    "rudradaman-i"
+   ],
+   "title": "Great Satrap",
+   "how": "inheritance",
+   "time": "c.130..c.150"
+  },
+  {
+   "polity": "eastern-han",
+   "rulers": [
+    "emperor-an-of-han"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "106..125"
+  },
+  {
+   "polity": "eastern-han",
+   "rulers": [
+    "emperor-shun-of-han"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "125..144"
+  },
+  {
+   "polity": "eastern-han",
+   "rulers": [
+    "emperor-huan-of-han"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "146..168"
+  },
+  {
+   "polity": "eastern-han",
+   "rulers": [
+    "emperor-ling-of-han"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "168..189"
+  },
+  {
+   "polity": "eastern-han",
+   "rulers": [
+    "emperor-xian-of-han"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "189..220"
+  },
+  {
+   "polity": "xianbei",
+   "rulers": [
+    "tanshihuai"
+   ],
+   "title": "Great chief",
+   "how": "election",
+   "time": "c.156..181"
   }
  ],
  "members": [
@@ -4092,6 +4368,83 @@
    "polity": "kingdom-of-agrippa",
    "member": "second-temple-judaism",
    "standing": "state faith"
+  },
+  {
+   "polity": "early-christianity",
+   "member": "ignatius-of-antioch",
+   "standing": "bishop",
+   "time": "c.70..c.108"
+  },
+  {
+   "polity": "early-christianity",
+   "member": "polycarp",
+   "standing": "bishop",
+   "time": "c.110..155"
+  },
+  {
+   "polity": "early-christianity",
+   "member": "irenaeus",
+   "standing": "bishop",
+   "time": "177..c.202"
+  },
+  {
+   "polity": "early-christianity",
+   "member": "justin-martyr",
+   "standing": "teacher",
+   "time": "c.130..165"
+  },
+  {
+   "polity": "early-christianity",
+   "member": "tertullian",
+   "standing": "teacher",
+   "time": "c.197..c.207"
+  },
+  {
+   "polity": "early-christianity",
+   "member": "clement-of-alexandria",
+   "standing": "teacher",
+   "time": "c.190..c.202"
+  },
+  {
+   "polity": "early-christianity",
+   "member": "blandina",
+   "standing": "member",
+   "time": "c.170..177"
+  },
+  {
+   "polity": "marcionite-church",
+   "member": "marcion",
+   "standing": "founder",
+   "time": "c.144..c.160"
+  },
+  {
+   "polity": "gnosticism",
+   "member": "valentinus",
+   "standing": "teacher",
+   "time": "c.136..c.160"
+  },
+  {
+   "polity": "montanism",
+   "member": "montanus",
+   "standing": "founder",
+   "time": "c.156..c.175"
+  },
+  {
+   "polity": "rabbinic-judaism",
+   "member": "rabbi-akiva",
+   "standing": "sage",
+   "time": "c.90..135"
+  },
+  {
+   "polity": "rabbinic-judaism",
+   "member": "judah-ha-nasi",
+   "standing": "patriarch",
+   "time": "c.170..c.217"
+  },
+  {
+   "polity": "satavahana-empire",
+   "member": "satavahana-dynasty",
+   "standing": "ruling house"
   }
  ],
  "offices": [
@@ -5246,6 +5599,90 @@
    "office": "Commander in Germania",
    "holder": "germanicus",
    "time": "13..16"
+  },
+  {
+   "polity": "roman-republic",
+   "office": "Governor of Syria",
+   "holder": "avidius-cassius",
+   "time": "166..175"
+  },
+  {
+   "polity": "roman-republic",
+   "office": "Governor of Syria",
+   "holder": "pescennius-niger",
+   "time": "191..193"
+  },
+  {
+   "polity": "roman-republic",
+   "office": "Governor of Britain",
+   "holder": "clodius-albinus",
+   "time": "191..196"
+  },
+  {
+   "polity": "roman-republic",
+   "office": "Governor of Cappadocia",
+   "holder": "arrian",
+   "time": "131..137"
+  },
+  {
+   "polity": "roman-republic",
+   "office": "Consul",
+   "holder": "herodes-atticus",
+   "time": "143"
+  },
+  {
+   "polity": "roman-republic",
+   "office": "Consul",
+   "holder": "marcus-cornelius-fronto",
+   "time": "142"
+  },
+  {
+   "polity": "roman-republic",
+   "office": "Praetorian commander in the east",
+   "holder": "lucius-verus",
+   "time": "162..166"
+  },
+  {
+   "polity": "eastern-han",
+   "office": "Grand General",
+   "holder": "liang-ji",
+   "time": "141..159"
+  },
+  {
+   "polity": "eastern-han",
+   "office": "Grand General",
+   "holder": "he-jin",
+   "time": "184..189"
+  },
+  {
+   "polity": "eastern-han",
+   "office": "Chancellor",
+   "holder": "dong-zhuo",
+   "time": "189..192"
+  },
+  {
+   "polity": "eastern-han",
+   "office": "Director of the Imperial Workshops",
+   "holder": "cai-lun",
+   "time": "97..121"
+  },
+  {
+   "polity": "eastern-han",
+   "office": "Grand Astrologer",
+   "holder": "zhang-heng",
+   "time": "115..126"
+  },
+  {
+   "polity": "eastern-han",
+   "office": "Minister of Works",
+   "holder": "cao-cao",
+   "time": "196..208"
+  },
+  {
+   "polity": "eastern-han",
+   "office": "Empress dowager regent",
+   "holder": "empress-deng-sui",
+   "time": "106..121"
   }
  ],
  "subjects": [
@@ -5489,7 +5926,7 @@
    "subject": "nabataean-kingdom",
    "overlord": "roman-republic",
    "kind": "vassal",
-   "time": "-61..",
+   "time": "-61..106-03",
    "obligation": "low"
   },
   {
@@ -5506,6 +5943,14 @@
    "time": "50..",
    "obligation": "low",
    "terms": "Settled inside the frontier as allies"
+  },
+  {
+   "subject": "western-satraps",
+   "overlord": "kushan-empire",
+   "kind": "vassal",
+   "time": "c.35..c.127",
+   "obligation": "normal",
+   "terms": "Governors of the Kushans, later independent"
   }
  ]
 }
