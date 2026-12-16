@@ -752,11 +752,16 @@
  {
   "key": "israelite-religion",
   "type": "religion-family",
-  "title": "Israelite religion",
+  "title": "Abrahamic religions",
   "time": "c.-1200..",
   "summary": "The worship of the God of Israel and the traditions that grew from it.",
   "importance": 7,
-  "body": "The family of [[judaism]] and its Samaritan sister tradition, both rooted in the worship of the God of Israel and the Torah."
+  "body": "The family of [[judaism]] and its Samaritan sister tradition, both rooted in the worship of the God of Israel and the Torah.",
+  "aliases": [
+   {
+    "name": "Israelite religion"
+   }
+  ]
  },
  {
   "key": "judaism",
@@ -3655,5 +3660,394 @@
   "time": "c.300..c.900",
   "summary": "Colonies of Sogdian traders along the Silk Road from Samarkand to China, under headmen called sabao.",
   "importance": 6
+ },
+ {
+  "key": "tibetans",
+  "type": "group",
+  "title": "Tibetans",
+  "time": "c.600..",
+  "summary": "The people of the Tibetan plateau, united in the seventh century by the kings of Yarlung.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "old-tibetan"
+   }
+  },
+  "body": "The Tibetans lived on the high plateau between the Himalayas and the Kunlun, herding yaks, sheep and horses on the grasslands and growing barley in the river valleys of the south. Their own tradition traces their kings to Nyatri Tsenpo, who descended from heaven on a sky-cord in the Yarlung valley.\n\nSociety was led by aristocratic clans bound to the tsenpo by sworn oaths renewed every year with animal sacrifices; clans such as the Gar and the Nyang provided ministers and generals. Below them stood free herders and farmers and bonded servants. Polyandry and polygyny both existed.\n\nThe old religion honoured the divine king, mountain gods, the spirits of earth and water, and complex funeral rites carried out by priests later called Bon. From the seventh century the kings patronised Buddhism, brought by their Nepali and Chinese queens.\n\nUnder [[songtsen-gampo]] the Tibetans adopted writing in an Indian-derived script, codified laws and built the first temples of Lhasa. Their art in this period is known mainly from gold and silver vessels and textiles traded with Persia and China.\n\nTibetan armies of armoured cavalry fought the Tuyuhun, the Tang and the Nanzhao, and in the following centuries dominated the Silk Road from the Tarim basin to Gansu."
+ },
+ {
+  "key": "bulgars",
+  "type": "group",
+  "title": "Bulgars",
+  "time": "c.480..",
+  "summary": "Turkic-speaking nomads of the Pontic steppe, who founded Old Great Bulgaria and the Danube Bulgar khanate.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "bulgar-language"
+   }
+  },
+  "body": "The Bulgars appear in the late fifth century north of the Black Sea, Oghur Turkic nomads related to the Huns and the Onogurs. They served or fought the Romans and were for a time subjects of the Avars and the Turks.\n\nUnder the khan [[kubrat]] of the Dulo clan they won their freedom in the 630s and founded Old Great Bulgaria between the Don and the Kuban. After his death the Khazars broke up his realm and his sons led their hordes in different directions: Kotrag to the Volga, Asparukh to the Danube, Kuber to Pannonia and Macedonia.\n\nThe Bulgar state was ruled by the khan (later khagan) with a council of boyars and bagains. The ruling clans traced descent from Attila in the Nominalia of the Bulgarian khans.\n\nThey worshipped Tangra, the sky god, and their khans ruled 'from God'. They built great earth ramparts, stone palaces at Pliska and the rock relief of the Madara Horseman.\n\nAsparukh's Bulgars settled in Moesia in 681 over seven Slavic tribes; over two centuries the two peoples merged into a Slavic-speaking Christian Bulgarian nation."
+ },
+ {
+  "key": "khazars",
+  "type": "group",
+  "title": "Khazars",
+  "time": "c.600..c.1000",
+  "summary": "Turkic people of the lower Volga and North Caucasus who built a great trading empire.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "khazar-language"
+   }
+  },
+  "body": "The Khazars emerged from the western Turkic khaganate in the seventh century, ruled by a branch of the Ashina clan. They broke Old Great Bulgaria after Kubrat's death and took over the steppe from the Dnieper to the Caspian.\n\nTheir state had a dual kingship: a sacred khagan, kept secluded, and a beg or king who led the army and government. Their capital [[atil]] on the Volga delta was a city of tents and wooden houses with markets for Muslims, Jews, Christians and pagans, each with their own judges.\n\nAt first they followed the steppe religion of Tengri. In the eighth or ninth century their ruling class adopted Judaism, an event recorded in Hebrew letters of the tenth century.\n\nThey grew rich on tolls from the trade between the Baltic, the Islamic world and Byzantium, in furs, slaves, honey and silver.\n\nThe Khazars fought the Arabs in the Caucasus for a century and were the allies of Byzantium, to which they gave princesses as empresses."
+ },
+ {
+  "key": "berbers",
+  "type": "group",
+  "title": "Berbers (Imazighen)",
+  "time": "c.-1000..",
+  "summary": "The native peoples of the Maghreb, heirs of the ancient Libyans, who resisted and then joined the Arab conquests.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "berber-language"
+   }
+  },
+  "body": "The Berbers, as the Arabs called them, or Imazighen, 'free men', as they call themselves, are the descendants of the ancient Libyans of North Africa: the Numidians and Mauri of Roman times. By the seventh century some lived in Romanised towns as Christians, while tribal confederations of farmers, mountain-dwellers and camel nomads held the interior.\n\nSociety was tribal, organised in clans and large confederations such as the Sanhaja, Zanata and Masmuda. Councils of elders governed villages; warlords and holy women could lead whole confederations.\n\nMany Berbers were Christian, some Jewish, and many kept their own cults of local saints, sacred places and the dead.\n\nThey were skilled horsemen and herders; their women wove carpets and made jewellery; their trans-Saharan caravans would later carry gold from West Africa.\n\nThey fought the Arab invaders fiercely under [[kusaila]] and the queen [[dihya]] in the late seventh century, then converted to Islam and formed the bulk of the armies that conquered Spain in 711."
+ },
+ {
+  "key": "malays",
+  "type": "group",
+  "title": "Malays",
+  "time": "c.300..",
+  "summary": "The Austronesian seafaring people of Sumatra and the Malay peninsula, founders of Srivijaya.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "old-malay"
+   }
+  },
+  "body": "The Malays descend from Austronesian peoples who spread by sea from Taiwan through the islands of Southeast Asia from about 3000 BC. By the first millennium AD they lived along the rivers and coasts of eastern Sumatra and the Malay peninsula.\n\nTheir chiefs, the datu, ruled river towns that traded jungle products, camphor, resins, gold and spices with Indian and Chinese ships. Around 670 the rulers of Palembang built the trading empire of Srivijaya, which controlled the Strait of Malacca.\n\nTheir kings adopted Indian titles, Sanskrit learning and Buddhism, and Srivijaya became a great centre of Buddhist study visited by the Chinese pilgrim [[yijing]]. Older beliefs in ancestral spirits and the power of oaths remained strong: Srivijayan inscriptions curse those who betray the king.\n\nThe Malays were masters of the sea, sailing outrigger ships with layered hulls across the Indian Ocean; they had reached Madagascar centuries earlier.\n\nSrivijaya's fleets enforced its control of the straits against rival ports."
+ },
+ {
+  "key": "khmer",
+  "type": "group",
+  "title": "Khmer",
+  "time": "c.500..",
+  "summary": "The Austroasiatic people of Cambodia, builders of Chenla and later Angkor.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "old-khmer"
+   }
+  },
+  "body": "The Khmer lived along the middle Mekong and around the Great Lake (Tonle Sap), growing rice by the floods. Chinese sources call their early states Funan and Chenla.\n\nIn the seventh century Chenla kings such as Isanavarman I ruled from Isanapura, with many local lords. Inheritance and royal claims often passed through women.\n\nThe kings adopted Shaivism and Vaishnavism and Sanskrit, and built brick temples; local spirits (neak ta) were also worshipped.\n\nKhmer inscriptions in Sanskrit and Old Khmer record gifts of land, slaves and cattle to temples.\n\nFrom 802 Jayavarman II united the Khmer lands and founded the Angkor empire."
+ },
+ {
+  "key": "islam",
+  "type": "religion",
+  "title": "Islam",
+  "time": "610..",
+  "summary": "Monotheistic religion preached by Muhammad, who received the Qur'an as the word of God through the angel Gabriel.",
+  "importance": 10,
+  "parents": [
+   {
+    "key": "israelite-religion"
+   }
+  ],
+  "fields": {
+   "adherents": "Muslims",
+   "deities": "Allah (God)",
+   "scriptures": "The Qur'an; the hadith",
+   "afterlife": "Resurrection, judgement, paradise or hell",
+   "head_title": "Caliph"
+  },
+  "body": "Islam, 'submission' to God, is the faith preached by [[muhammad]] at Mecca from about 610 and at Medina from 622. Muslims believe in one God (Allah), the same God worshipped by Abraham, Moses and Jesus, who sent a final revelation, the Qur'an, to Muhammad as the seal of the prophets.\n\nIts core beliefs are the oneness of God, his angels, his revealed books, his prophets, the Day of Judgement, and divine decree. Paradise and hell await the righteous and the wicked after the resurrection.\n\nPractice rests on the Five Pillars: the profession of faith (shahada), five daily prayers facing Mecca, almsgiving (zakat), fasting in the month of Ramadan, and pilgrimage to Mecca (hajj) once in a lifetime for those who can. Friday congregational prayer is held in the mosque, led by an imam.\n\nThere is no priesthood or sacrament. Authority rests on the Qur'an and on the example (sunna) of the Prophet, transmitted in reports (hadith), interpreted by scholars (ulama) who developed Islamic law (sharia) over the following centuries. The caliph led the community as the Prophet's successor in political matters.\n\nWithin a century of the Prophet's death Arab armies carried Islam from Spain to Central Asia. Disputes over the succession produced the division between Sunnis, Shi'a and Kharijites."
+ },
+ {
+  "key": "sunni-islam",
+  "type": "faith",
+  "title": "Sunni Islam",
+  "time": "632..",
+  "summary": "The majority form of Islam, which accepted the caliphs chosen by the community and follows the sunna of the Prophet.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "islam"
+   }
+  ],
+  "body": "Sunni Islam takes its name from the 'people of the sunna and the community', those who accepted the succession of [[abu-bakr]], [[umar]], [[uthman]] and [[ali]] as rightly guided caliphs, and then the Umayyad caliphs.\n\nIts identity took shape over the first three centuries of Islam, as scholars collected the hadith and founded the schools of law (madhhabs) of Abu Hanifa, Malik, al-Shafi'i and Ibn Hanbal.\n\nIt holds that leadership of the community belongs to whoever the community accepts, and that religious authority lies with the consensus of the scholars.\n\nIn this world it is the faith of the caliphate and of most Muslims from the Atlantic to Central Asia."
+ },
+ {
+  "key": "shia-islam",
+  "type": "faith",
+  "title": "Shi'a Islam",
+  "time": "661..",
+  "summary": "The 'party of Ali', who hold that leadership of the community belongs to Ali and his descendants, the imams.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "islam"
+   }
+  ],
+  "body": "Shi'a Islam grew from the supporters of [[ali]], the Prophet's cousin and son-in-law, who believed that Muhammad had designated him as his successor at Ghadir Khumm.\n\nAfter Ali's murder in 661, his son [[husayn]]'s death at [[karbala]] in 680 became the defining tragedy of the Shi'a, mourned every year on Ashura.\n\nThe Shi'a hold that the community should be led by imams from the Prophet's family, infallible guides in faith; they disagree among themselves about the line of imams.\n\nKufa in Iraq was the early centre of the movement, which led several revolts against the Umayyads.\n\nLater the Twelver, Ismaili and Zaydi branches formed around different lines of imams."
+ },
+ {
+  "key": "kharijism",
+  "type": "faith",
+  "title": "Kharijites",
+  "time": "657..",
+  "summary": "Puritan Muslims who left Ali's army after Siffin, holding that any pious Muslim could be caliph and that grave sinners were unbelievers.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "islam"
+   }
+  ],
+  "body": "The Kharijites ('those who went out') left Ali's camp in 657 when he agreed to arbitration with Muawiya, crying 'judgement belongs to God alone'.\n\nThey taught that the caliph should be the best Muslim, whatever his tribe or race, and could be deposed if he sinned; some declared all who disagreed with them to be apostates.\n\nA Kharijite assassinated Ali in 661, and Kharijite rebels fought the Umayyads for decades in Iraq and Iran.\n\nThe moderate Ibadi branch survives in Oman and among Berbers of North Africa."
+ },
+ {
+  "key": "tibetan-religions",
+  "type": "religion-family",
+  "title": "Tibetan religions",
+  "time": "c.-500..",
+  "summary": "The native religions of the Tibetan plateau.",
+  "importance": 5
+ },
+ {
+  "key": "bon",
+  "type": "religion",
+  "title": "Bon (Tibetan old religion)",
+  "time": "c.-500..",
+  "summary": "The pre-Buddhist religion of Tibet, centred on the divine king, mountain gods and funeral rites.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "tibetan-religions"
+   }
+  ],
+  "body": "The old religion of Tibet honoured the tsenpo as a divine king descended from heaven, the gods of mountains (such as Yarlha Shampo), lakes and the earth, and the spirits of the dead.\n\nPriests called bon and shen performed sacrifices, divinations and elaborate funerals that guided the dead to a happy land, with animals killed to accompany them.\n\nThe yearly oaths of the nobles to the king were sealed with sacrifices of animals invoking the gods as witnesses.\n\nWhen Buddhism came in the seventh and eighth centuries the old priests resisted, and some were exiled.\n\nFrom the eleventh century a reformed Bon religion organised itself as a rival tradition with its own scriptures and monasteries."
+ },
+ {
+  "key": "tibetan-imperial-cult",
+  "type": "faith",
+  "title": "Tibetan imperial cult",
+  "time": "c.600..c.850",
+  "summary": "The state rites of the Yarlung dynasty: royal tomb cult, oath sacrifices and worship of the sacred mountains.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "bon"
+   }
+  ],
+  "body": "The tombs of the tsenpos in the Chongye valley were served by priests and guarded by attendants.\n\nOath ceremonies bound the clans to the king.\n\nThe king's body and person were protected by mountain gods.\n\nThe cult faded with the fall of the empire in 842."
+ },
+ {
+  "key": "picts",
+  "type": "group",
+  "title": "Picts",
+  "time": "c.250..c.900",
+  "summary": "The people of northern and eastern Scotland, known for their symbol stones, who merged with the Scots in the ninth century.",
+  "importance": 5,
+  "fields": {
+   "group_language": {
+    "entry": "brittonic"
+   }
+  },
+  "body": "The Picts, 'painted people' to the Romans, were the descendants of the Caledonian tribes who fought Agricola and raided Roman Britain. They spoke a Celtic language related to Brittonic and lived north of the Forth.\n\nBede reports that their royal succession passed through the female line, so that kings were often sons of royal mothers and foreign fathers; modern historians debate this. Their kingdom was divided into provinces under sub-kings, united at times under a high king such as [[bridei-son-of-beli]].\n\nThey were converted to Christianity in the sixth and seventh centuries by British and Irish monks, among them Columba, and their church followed Iona until the king Nechtan adopted Roman customs about 710.\n\nTheir most famous works are the symbol stones carved with mirrors, combs, crescents and V-rods, beasts and, later, crosses; their silversmiths made massive chains and brooches.\n\nThey fought the Northumbrians, the Scots of Dál Riata and the Britons; their victory at Nechtansmere in 685 ended Northumbrian expansion. In the ninth century, under Viking pressure, Pictland merged with Dál Riata into the kingdom of Alba."
+ },
+ {
+  "key": "heraclian-dynasty",
+  "type": "group",
+  "title": "Heraclian dynasty",
+  "time": "610..711",
+  "summary": "Family of Heraclius, rulers of the eastern empire through the Persian and Arab wars.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "heraclius"
+   },
+   "seat": {
+    "entry": "byzantium"
+   }
+  }
+ },
+ {
+  "key": "umayyads",
+  "type": "group",
+  "title": "Umayyads",
+  "time": "c.600..1031",
+  "summary": "Clan of Quraysh descended from Umayya, which ruled the caliphate from Damascus 661–750 and then al-Andalus.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "muawiya-i"
+   },
+   "seat": {
+    "entry": "damascus"
+   }
+  }
+ },
+ {
+  "key": "li-clan-of-longxi",
+  "type": "group",
+  "title": "Li clan of Longxi (Tang imperial house)",
+  "time": "c.500..907",
+  "summary": "Family of the Tang emperors, claiming descent from Laozi.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "li-yuan"
+   },
+   "seat": {
+    "entry": "chang-an"
+   }
+  }
+ },
+ {
+  "key": "yarlung-dynasty",
+  "type": "group",
+  "title": "Yarlung dynasty",
+  "time": "c.500..842",
+  "summary": "The line of the Tibetan emperors, from the Yarlung valley.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "songtsen-gampo"
+   },
+   "seat": {
+    "entry": "lhasa"
+   }
+  }
+ },
+ {
+  "key": "dulo-clan",
+  "type": "group",
+  "title": "Dulo clan",
+  "time": "c.400..c.750",
+  "summary": "Ruling clan of the Bulgars, claiming descent from Attila.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "kubrat"
+   },
+   "seat": {
+    "entry": "phanagoria"
+   }
+  }
+ },
+ {
+  "key": "pippinids",
+  "type": "group",
+  "title": "Pippinids (Arnulfings)",
+  "time": "c.600..751",
+  "summary": "Austrasian family of Pepin of Landen and Arnulf of Metz, mayors of the palace and ancestors of the Carolingians.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "pepin-of-landen"
+   },
+   "seat": {
+    "entry": "metz"
+   }
+  }
+ },
+ {
+  "key": "pushyabhuti-dynasty",
+  "type": "group",
+  "title": "Pushyabhuti dynasty",
+  "time": "c.500..647",
+  "summary": "Dynasty of Thanesar and Kannauj, to which Harsha belonged.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "prabhakaravardhana"
+   },
+   "seat": {
+    "entry": "kannauj"
+   }
+  }
+ },
+ {
+  "key": "fujiwara-clan",
+  "type": "group",
+  "title": "Fujiwara clan",
+  "time": "669..",
+  "summary": "Clan founded by Nakatomi no Kamatari, which dominated the Japanese court for centuries.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "nakatomi-no-kamatari"
+   },
+   "seat": {
+    "entry": "asuka"
+   }
+  }
+ },
+ {
+  "key": "muhajirun",
+  "type": "group",
+  "title": "Muhajirun",
+  "time": "622..",
+  "summary": "The Meccan Muslims who emigrated with Muhammad to Medina in 622.",
+  "importance": 6
+ },
+ {
+  "key": "ansar",
+  "type": "group",
+  "title": "Ansar",
+  "time": "622..",
+  "summary": "The 'helpers': the Muslims of Medina, of the tribes of Aws and Khazraj, who took in the Prophet.",
+  "importance": 6
+ },
+ {
+  "key": "ahl-al-bayt",
+  "type": "group",
+  "title": "Ahl al-Bayt",
+  "time": "c.600..",
+  "summary": "The 'people of the house': the family of the Prophet, Fatima, Ali, Hasan and Husayn and their descendants.",
+  "importance": 7
+ },
+ {
+  "key": "sahaba",
+  "type": "group",
+  "title": "Companions of the Prophet (Sahaba)",
+  "time": "610..",
+  "summary": "Those who knew Muhammad and believed in him, whose reports became the basis of the hadith.",
+  "importance": 7
+ },
+ {
+  "key": "guozijian",
+  "type": "group",
+  "title": "Guozijian (Imperial Academy)",
+  "time": "c.276..",
+  "summary": "The state university of the capital, expanded by Taizong for the training of officials.",
+  "importance": 5
+ },
+ {
+  "key": "imperial-examination-candidates",
+  "type": "group",
+  "title": "Jinshi graduates",
+  "time": "605..",
+  "summary": "The holders of the 'presented scholar' degree of the imperial examinations, started by the Sui.",
+  "importance": 5
+ },
+ {
+  "key": "canterbury-school",
+  "type": "group",
+  "title": "School of Canterbury",
+  "time": "669..",
+  "summary": "School founded by Theodore and Hadrian, teaching Greek, Latin, law, astronomy and music.",
+  "importance": 4
+ },
+ {
+  "key": "lindisfarne-community",
+  "type": "group",
+  "title": "Community of Saint Cuthbert",
+  "time": "635..",
+  "summary": "The monks of Lindisfarne, keepers of Cuthbert's body.",
+  "importance": 4
  }
 ]

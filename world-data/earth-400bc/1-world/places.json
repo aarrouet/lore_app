@@ -9652,5 +9652,1487 @@
     "key": "japan"
    }
   ]
+ },
+ {
+  "key": "tibetan-plateau",
+  "type": "place",
+  "title": "Tibetan Plateau",
+  "time": "-20000..",
+  "summary": "The high plateau north of the Himalayas, home of the Tibetans.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "yarlung-valley",
+  "type": "place",
+  "title": "Yarlung valley",
+  "time": "-20000..",
+  "summary": "Valley south of the Tsangpo, cradle of the Tibetan kings.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "tibetan-plateau"
+   }
+  ]
+ },
+ {
+  "key": "pontic-steppe",
+  "type": "place",
+  "title": "Pontic steppe",
+  "time": "-20000..",
+  "summary": "Grasslands north of the Black Sea and Caspian, home of Bulgars and Khazars.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "lower-volga",
+  "type": "place",
+  "title": "Lower Volga",
+  "time": "-20000..",
+  "summary": "The lower course of the Volga, heart of the Khazar khaganate.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "bohemia",
+  "type": "place",
+  "title": "Bohemia",
+  "time": "-20000..",
+  "summary": "Basin of the upper Elbe and Vltava, settled by Slavs.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "moesia",
+  "type": "place",
+  "title": "Moesia",
+  "time": "-20000..",
+  "summary": "The land between the lower Danube and the Balkan mountains, where the Bulgars settled in 681.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "ifriqiya",
+  "type": "place",
+  "title": "Ifriqiya",
+  "time": "-20000..",
+  "summary": "The Arab name of Roman Africa (Tunisia and eastern Algeria).",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "maghreb",
+  "type": "place",
+  "title": "Maghreb",
+  "time": "-20000..",
+  "summary": "North-west Africa from Ifriqiya to the Atlantic, land of the Berbers.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "aures-mountains",
+  "type": "place",
+  "title": "Aurès Mountains",
+  "time": "-20000..",
+  "summary": "Mountains of eastern Algeria, stronghold of the Berber queen Dihya.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "northumbria-region",
+  "type": "place",
+  "title": "Northumbria",
+  "time": "-20000..",
+  "summary": "Britain north of the Humber, kingdom of Bernicia and Deira.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "mercia-region",
+  "type": "place",
+  "title": "Mercia",
+  "time": "-20000..",
+  "summary": "The English midlands, 'the march', kingdom of Penda.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "wessex-region",
+  "type": "place",
+  "title": "Wessex",
+  "time": "-20000..",
+  "summary": "The land of the West Saxons in southern Britain.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "wales",
+  "type": "place",
+  "title": "Wales",
+  "time": "-20000..",
+  "summary": "The western peninsula held by the Britons.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "pictland",
+  "type": "place",
+  "title": "Pictland",
+  "time": "-20000..",
+  "summary": "Eastern and northern Scotland, kingdom of the Picts.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "liaodong",
+  "type": "place",
+  "title": "Liaodong",
+  "time": "-20000..",
+  "summary": "Peninsula and plain east of the Liao river, Goguryeo's western frontier.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "manchuria",
+  "type": "place",
+  "title": "Manchuria",
+  "time": "-20000..",
+  "summary": "Forests and plains north of Korea, home of the Mohe, founders of Balhae.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "malay-peninsula",
+  "type": "place",
+  "title": "Malay Peninsula",
+  "time": "-20000..",
+  "summary": "Peninsula between the Gulf of Siam and the Strait of Malacca.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "strait-of-malacca",
+  "type": "place",
+  "title": "Strait of Malacca",
+  "time": "-20000..",
+  "summary": "Sea lane between Sumatra and Malaya, key to the trade of India and China.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "cambodia-region",
+  "type": "place",
+  "title": "Cambodia",
+  "time": "-20000..",
+  "summary": "The middle Mekong and the great lake, land of the Khmer.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "petexbatun",
+  "type": "place",
+  "title": "Petexbatun",
+  "time": "-20000..",
+  "summary": "Lake and river region of the south-western Petén.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "mount-hira",
+  "type": "place",
+  "title": "Mount Hira",
+  "time": "-20000..",
+  "summary": "Mountain near Mecca with the cave where Muhammad received his first revelation.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "prophets-mosque",
+  "type": "place",
+  "title": "Mosque of the Prophet",
+  "time": "622..",
+  "summary": "Mosque built by Muhammad beside his house in Medina, where he is buried.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "yathrib"
+   }
+  ]
+ },
+ {
+  "key": "quba-mosque",
+  "type": "place",
+  "title": "Quba Mosque",
+  "time": "622..",
+  "summary": "The first mosque, built on Muhammad's arrival at Medina.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yathrib"
+   }
+  ]
+ },
+ {
+  "key": "badr",
+  "type": "place",
+  "title": "Badr",
+  "time": "-20000..",
+  "summary": "Wells south-west of Medina where the Muslims defeated the Meccans in 624.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "uhud",
+  "type": "place",
+  "title": "Mount Uhud",
+  "time": "-20000..",
+  "summary": "Hill north of Medina where the Meccans defeated the Muslims in 625.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "khaybar",
+  "type": "place",
+  "title": "Khaybar",
+  "time": "-20000..",
+  "summary": "Jewish oasis north of Medina, taken by the Muslims in 628.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "hudaybiyya",
+  "type": "place",
+  "title": "Hudaybiyya",
+  "time": "-20000..",
+  "summary": "Place outside Mecca where Muhammad and the Quraysh signed a truce in 628.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "hunayn",
+  "type": "place",
+  "title": "Hunayn",
+  "time": "-20000..",
+  "summary": "Valley near Ta'if where the Muslims defeated the Hawazin in 630.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "mutah",
+  "type": "place",
+  "title": "Mu'tah",
+  "time": "-20000..",
+  "summary": "Village east of the Dead Sea where a Muslim army met the Romans in 629.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "tabuk",
+  "type": "place",
+  "title": "Tabuk",
+  "time": "-20000..",
+  "summary": "Oasis on the road to Syria, reached by Muhammad's last expedition in 630.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "kufa",
+  "type": "place",
+  "title": "Kufa",
+  "time": "638..",
+  "summary": "Garrison city founded on the Euphrates in 638, capital of Ali.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ]
+ },
+ {
+  "key": "basra",
+  "type": "place",
+  "title": "Basra",
+  "time": "636..",
+  "summary": "Garrison city near the head of the Persian Gulf, founded in 636.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ]
+ },
+ {
+  "key": "fustat",
+  "type": "place",
+  "title": "Fustat",
+  "time": "641..",
+  "summary": "Garrison capital of Arab Egypt, founded beside the Roman fortress of Babylon.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "kairouan",
+  "type": "place",
+  "title": "Kairouan",
+  "time": "670..",
+  "summary": "Camp city founded by Uqba ibn Nafi in 670, capital of Arab Ifriqiya.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "ifriqiya"
+   }
+  ]
+ },
+ {
+  "key": "karbala",
+  "type": "place",
+  "title": "Karbala",
+  "time": "-20000..",
+  "summary": "Place on the Euphrates where Husayn was killed in 680; his shrine is holy to the Shia.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ]
+ },
+ {
+  "key": "siffin",
+  "type": "place",
+  "title": "Siffin",
+  "time": "-20000..",
+  "summary": "Plain on the Euphrates where Ali and Muawiya fought in 657.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ]
+ },
+ {
+  "key": "yarmouk",
+  "type": "place",
+  "title": "Yarmouk",
+  "time": "-20000..",
+  "summary": "River valley east of Galilee where the Arabs destroyed the Roman army in 636.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "ajnadayn",
+  "type": "place",
+  "title": "Ajnadayn",
+  "time": "-20000..",
+  "summary": "Place in Palestine where the Arabs first beat a Roman army in 634.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "qadisiyyah",
+  "type": "place",
+  "title": "Qadisiyyah",
+  "time": "-20000..",
+  "summary": "Place near al-Hira where the Arabs defeated the Persian army in 636.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ]
+ },
+ {
+  "key": "nahavand",
+  "type": "place",
+  "title": "Nahavand",
+  "time": "-20000..",
+  "summary": "Town in the Zagros where the last Sasanian army was crushed in 642.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "media"
+   }
+  ]
+ },
+ {
+  "key": "dome-of-the-rock",
+  "type": "place",
+  "title": "Dome of the Rock",
+  "time": "691..",
+  "summary": "Octagonal shrine built by Abd al-Malik over the rock on the Temple Mount, finished in 691.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "jerusalem"
+   }
+  ]
+ },
+ {
+  "key": "al-aqsa-mosque",
+  "type": "place",
+  "title": "Al-Aqsa Mosque",
+  "time": "c.680..",
+  "summary": "Congregational mosque on the Temple Mount, first built in timber in the seventh century.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "jerusalem"
+   }
+  ]
+ },
+ {
+  "key": "babylon-fortress",
+  "type": "place",
+  "title": "Babylon fortress",
+  "time": "-20000..",
+  "summary": "Roman fortress at the head of the Nile delta, taken by Amr in 641.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "dvin",
+  "type": "place",
+  "title": "Dvin",
+  "time": "-20000..",
+  "summary": "Capital of Armenia under Persians and Arabs.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "armenia"
+   }
+  ]
+ },
+ {
+  "key": "derbent",
+  "type": "place",
+  "title": "Derbent",
+  "time": "-20000..",
+  "summary": "Sasanian fortress closing the coastal pass of the Caucasus.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "caucasus"
+   }
+  ]
+ },
+ {
+  "key": "atil",
+  "type": "place",
+  "title": "Atil",
+  "time": "c.650..",
+  "summary": "Capital of the Khazars on the Volga delta.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "lower-volga"
+   }
+  ]
+ },
+ {
+  "key": "phanagoria",
+  "type": "place",
+  "title": "Phanagoria",
+  "time": "-20000..",
+  "summary": "Greek city on the Taman peninsula, centre of Old Great Bulgaria.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "pliska",
+  "type": "place",
+  "title": "Pliska",
+  "time": "681..",
+  "summary": "First capital of the Bulgarian khanate.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "moesia"
+   }
+  ]
+ },
+ {
+  "key": "ongal",
+  "type": "place",
+  "title": "Ongal",
+  "time": "-20000..",
+  "summary": "Marshland in the Danube delta where Asparukh's Bulgars beat Constantine IV in 680.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "moesia"
+   }
+  ]
+ },
+ {
+  "key": "istakhr",
+  "type": "place",
+  "title": "Istakhr",
+  "time": "-20000..",
+  "summary": "City near Persepolis, home of the Sasanian house, taken by the Arabs.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "persis"
+   }
+  ]
+ },
+ {
+  "key": "takht-e-soleyman",
+  "type": "place",
+  "title": "Takht-e Soleyman",
+  "time": "-20000..",
+  "summary": "Site of Adur Gushnasp, the great fire temple of the warrior class, sacked by Heraclius in 624.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "media"
+   }
+  ]
+ },
+ {
+  "key": "dastagird",
+  "type": "place",
+  "title": "Dastagird",
+  "time": "-20000..",
+  "summary": "Favourite palace of Khosrow II, sacked by Heraclius in 628.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ]
+ },
+ {
+  "key": "nineveh-field",
+  "type": "place",
+  "title": "Nineveh",
+  "time": "-20000..",
+  "summary": "Ruins on the Tigris near which Heraclius beat the Persians in 627.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "assyria"
+   }
+  ]
+ },
+ {
+  "key": "blachernae",
+  "type": "place",
+  "title": "Blachernae",
+  "time": "-20000..",
+  "summary": "Quarter of Constantinople with the church of the Virgin whose robe was credited with saving the city in 626.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "byzantium"
+   }
+  ]
+ },
+ {
+  "key": "septem",
+  "type": "place",
+  "title": "Septem (Ceuta)",
+  "time": "-20000..",
+  "summary": "Byzantine fortress on the African side of the Strait of Gibraltar.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "tangier",
+  "type": "place",
+  "title": "Tangier",
+  "time": "-20000..",
+  "summary": "Port on the Strait of Gibraltar.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "whitby",
+  "type": "place",
+  "title": "Whitby",
+  "time": "657..",
+  "summary": "Double monastery of Abbess Hilda, where the synod of 664 met.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "lindisfarne",
+  "type": "place",
+  "title": "Lindisfarne",
+  "time": "635..",
+  "summary": "Island monastery founded by Aidan in 635.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "jarrow",
+  "type": "place",
+  "title": "Monkwearmouth–Jarrow",
+  "time": "674..",
+  "summary": "Twin monastery founded by Benedict Biscop, home of Bede.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "heavenfield",
+  "type": "place",
+  "title": "Heavenfield",
+  "time": "-20000..",
+  "summary": "Place near Hadrian's Wall where Oswald beat Cadwallon in 634.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "hatfield-chase",
+  "type": "place",
+  "title": "Hatfield Chase",
+  "time": "-20000..",
+  "summary": "Marsh where Penda and Cadwallon killed Edwin in 633.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "maserfield",
+  "type": "place",
+  "title": "Maserfield",
+  "time": "-20000..",
+  "summary": "Place where Penda killed Oswald in 642.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "winwaed",
+  "type": "place",
+  "title": "Winwaed",
+  "time": "-20000..",
+  "summary": "River where Oswiu killed Penda in 655.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "nechtansmere",
+  "type": "place",
+  "title": "Nechtansmere",
+  "time": "-20000..",
+  "summary": "Lake where the Picts destroyed the Northumbrian army in 685.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pictland"
+   }
+  ]
+ },
+ {
+  "key": "lichfield",
+  "type": "place",
+  "title": "Lichfield",
+  "time": "669..",
+  "summary": "Seat of the bishops of Mercia from 669.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "winchester",
+  "type": "place",
+  "title": "Winchester",
+  "time": "-20000..",
+  "summary": "Former Roman town, seat of the West Saxon kings and bishops.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "bobbio",
+  "type": "place",
+  "title": "Bobbio",
+  "time": "614..",
+  "summary": "Monastery founded by Columbanus in the Apennines, with a great library.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "monza",
+  "type": "place",
+  "title": "Monza",
+  "time": "-20000..",
+  "summary": "Town near Milan where Theodelinda built her palace and basilica.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "cividale",
+  "type": "place",
+  "title": "Cividale",
+  "time": "-20000..",
+  "summary": "Seat of the Lombard dukes of Friuli.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "saint-denis",
+  "type": "place",
+  "title": "Saint-Denis",
+  "time": "-20000..",
+  "summary": "Abbey north of Paris, burial place of Dagobert and later French kings.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "northern-gaul"
+   }
+  ]
+ },
+ {
+  "key": "tertry",
+  "type": "place",
+  "title": "Tertry",
+  "time": "-20000..",
+  "summary": "Place where Pepin of Herstal defeated the Neustrians in 687.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northern-gaul"
+   }
+  ]
+ },
+ {
+  "key": "guarrazar",
+  "type": "place",
+  "title": "Guarrazar",
+  "time": "-20000..",
+  "summary": "Place near Toledo where a treasure of Visigothic votive crowns was buried.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "wogastisburg",
+  "type": "place",
+  "title": "Wogastisburg",
+  "time": "-20000..",
+  "summary": "Fortress, of unknown site, where Samo beat the Franks in 631.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "bohemia"
+   }
+  ]
+ },
+ {
+  "key": "nivelles",
+  "type": "place",
+  "title": "Nivelles",
+  "time": "c.640..",
+  "summary": "Abbey founded by Itta and Gertrude, family of the Pippinids.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "belgica"
+   }
+  ]
+ },
+ {
+  "key": "daming-palace",
+  "type": "place",
+  "title": "Daming Palace",
+  "time": "634..",
+  "summary": "Imperial palace north-east of Chang'an, seat of the Tang court from 663.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "chang-an"
+   }
+  ]
+ },
+ {
+  "key": "xuanwu-gate",
+  "type": "place",
+  "title": "Xuanwu Gate",
+  "time": "-20000..",
+  "summary": "North gate of the palace city where Li Shimin killed his brothers in 626.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "chang-an"
+   }
+  ]
+ },
+ {
+  "key": "big-wild-goose-pagoda",
+  "type": "place",
+  "title": "Big Wild Goose Pagoda",
+  "time": "652..",
+  "summary": "Pagoda built to hold the scriptures Xuanzang brought from India.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "chang-an"
+   }
+  ]
+ },
+ {
+  "key": "zhaoling",
+  "type": "place",
+  "title": "Zhaoling",
+  "time": "636..",
+  "summary": "Mountain tomb of Taizong of Tang.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "qianling",
+  "type": "place",
+  "title": "Qianling",
+  "time": "684..",
+  "summary": "Joint tomb of Gaozong and Wu Zetian.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "hulao-pass",
+  "type": "place",
+  "title": "Hulao Pass",
+  "time": "-20000..",
+  "summary": "Pass east of Luoyang where Li Shimin beat Dou Jiande in 621.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "grand-canal",
+  "type": "place",
+  "title": "Grand Canal",
+  "time": "605..",
+  "summary": "The canal system dug under Emperor Yang of Sui, joining the Yellow River and the Yangtze.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "jiangdu-palace",
+  "type": "place",
+  "title": "Jiangdu palace",
+  "time": "605..",
+  "summary": "Emperor Yang's southern palace at Yangzhou, where he was murdered in 618.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "yangzhou"
+   }
+  ]
+ },
+ {
+  "key": "salsu-river",
+  "type": "place",
+  "title": "Salsu river",
+  "time": "-20000..",
+  "summary": "River (Chongchon) where Eulji Mundeok destroyed a Sui army in 612.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "ansi-fortress",
+  "type": "place",
+  "title": "Ansi fortress",
+  "time": "-20000..",
+  "summary": "Goguryeo fortress that resisted Taizong in 645.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "liaodong"
+   }
+  ]
+ },
+ {
+  "key": "liaodong-city",
+  "type": "place",
+  "title": "Liaodong fortress",
+  "time": "-20000..",
+  "summary": "Goguryeo fortress city taken by Taizong in 645.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "liaodong"
+   }
+  ]
+ },
+ {
+  "key": "hwangsanbeol",
+  "type": "place",
+  "title": "Hwangsanbeol",
+  "time": "-20000..",
+  "summary": "Plain where Gyebaek's Baekje army fell to Kim Yushin in 660.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "baekje-region"
+   }
+  ]
+ },
+ {
+  "key": "baekgang",
+  "type": "place",
+  "title": "Baekgang",
+  "time": "-20000..",
+  "summary": "Estuary of the Geum river where the Tang fleet destroyed the Yamato fleet in 663.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "baekje-region"
+   }
+  ]
+ },
+ {
+  "key": "hwangnyongsa",
+  "type": "place",
+  "title": "Hwangnyongsa",
+  "time": "553..",
+  "summary": "Royal temple of Silla with a nine-storey wooden pagoda (645).",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gyeongju"
+   }
+  ]
+ },
+ {
+  "key": "cheomseongdae",
+  "type": "place",
+  "title": "Cheomseongdae",
+  "time": "c.640..",
+  "summary": "Stone observatory tower built under Queen Seondeok.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gyeongju"
+   }
+  ]
+ },
+ {
+  "key": "horyu-ji",
+  "type": "place",
+  "title": "Hōryū-ji",
+  "time": "607..",
+  "summary": "Temple founded by Prince Shōtoku, rebuilt after 670; its buildings are among the oldest wooden structures in the world.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "yamato-basin"
+   }
+  ]
+ },
+ {
+  "key": "otsu",
+  "type": "place",
+  "title": "Ōtsu",
+  "time": "667..672",
+  "summary": "Capital of Tenji on Lake Biwa.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "fujiwara-kyo",
+  "type": "place",
+  "title": "Fujiwara-kyō",
+  "time": "694..710",
+  "summary": "First Chinese-style grid capital of Japan.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yamato-basin"
+   }
+  ]
+ },
+ {
+  "key": "dazaifu",
+  "type": "place",
+  "title": "Dazaifu",
+  "time": "c.664..",
+  "summary": "Government headquarters of Kyushu, defended by the Mizuki dyke.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "kyushu"
+   }
+  ]
+ },
+ {
+  "key": "lhasa",
+  "type": "place",
+  "title": "Lhasa",
+  "time": "c.633..",
+  "summary": "Capital of Songtsen Gampo.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "tibetan-plateau"
+   }
+  ]
+ },
+ {
+  "key": "jokhang",
+  "type": "place",
+  "title": "Jokhang",
+  "time": "c.639..",
+  "summary": "Temple founded by Songtsen Gampo for the Buddha images of his Nepali and Chinese queens.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lhasa"
+   }
+  ]
+ },
+ {
+  "key": "potala-red-palace",
+  "type": "place",
+  "title": "Red Hill palace",
+  "time": "c.637..",
+  "summary": "Palace of Songtsen Gampo on the hill where the Potala stands.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lhasa"
+   }
+  ]
+ },
+ {
+  "key": "mahabalipuram",
+  "type": "place",
+  "title": "Mahabalipuram",
+  "time": "-20000..",
+  "summary": "Port of the Pallavas, with rock-cut temples and reliefs carved under Narasimhavarman I.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "south-india"
+   }
+  ]
+ },
+ {
+  "key": "aihole",
+  "type": "place",
+  "title": "Aihole",
+  "time": "-20000..",
+  "summary": "Temple town of the Chalukyas, with Ravikirti's inscription of 634.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "pattadakal",
+  "type": "place",
+  "title": "Pattadakal",
+  "time": "-20000..",
+  "summary": "Coronation town of the Chalukyas with its group of temples.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "narmada",
+  "type": "place",
+  "title": "Narmada",
+  "time": "-20000..",
+  "summary": "River dividing north India from the Deccan, where Pulakeshin II stopped Harsha.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "palembang",
+  "type": "place",
+  "title": "Palembang",
+  "time": "c.670..",
+  "summary": "Capital of Srivijaya on the Musi river.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "sumatra"
+   }
+  ]
+ },
+ {
+  "key": "kedukan-bukit",
+  "type": "place",
+  "title": "Kedukan Bukit",
+  "time": "682..",
+  "summary": "Hill where the Old Malay inscription of 682 records the founding expedition of Srivijaya.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "palembang"
+   }
+  ]
+ },
+ {
+  "key": "isanapura",
+  "type": "place",
+  "title": "Isanapura",
+  "time": "c.616..",
+  "summary": "Capital of Chenla under Isanavarman I (Sambor Prei Kuk).",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "cambodia-region"
+   }
+  ]
+ },
+ {
+  "key": "dos-pilas",
+  "type": "place",
+  "title": "Dos Pilas",
+  "time": "629..",
+  "summary": "City founded by a Tikal prince who became a vassal of Calakmul.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "petexbatun"
+   }
+  ]
+ },
+ {
+  "key": "temple-of-the-inscriptions",
+  "type": "place",
+  "title": "Temple of the Inscriptions",
+  "time": "c.675..",
+  "summary": "Pyramid over the tomb of Pakal, with its long hieroglyphic text.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "palenque"
+   }
+  ]
+ },
+ {
+  "key": "palenque-palace",
+  "type": "place",
+  "title": "Palace of Palenque",
+  "time": "c.654..",
+  "summary": "Royal palace of Pakal with its tower.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "palenque"
+   }
+  ]
+ },
+ {
+  "key": "tikal-temple-i",
+  "type": "place",
+  "title": "Temple I (Tikal)",
+  "time": "c.734..",
+  "summary": "Funerary pyramid of Jasaw Chan K'awiil.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "tikal"
+   }
+  ]
+ },
+ {
+  "key": "el-peru",
+  "type": "place",
+  "title": "El Perú–Waka'",
+  "time": "-20000..",
+  "summary": "City on the San Pedro Mártir river, a Snake kingdom ally.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "la-corona",
+  "type": "place",
+  "title": "La Corona",
+  "time": "-20000..",
+  "summary": "Small Maya city allied to Calakmul by royal marriages.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "yaxchilan-structure-23",
+  "type": "place",
+  "title": "Structure 23 (Yaxchilan)",
+  "time": "726..",
+  "summary": "Temple of Lady K'abal Xook with the carved lintels of bloodletting.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "yaxchilan"
+   }
+  ]
+ },
+ {
+  "key": "quirigua",
+  "type": "place",
+  "title": "Quirigua",
+  "time": "-20000..",
+  "summary": "Small Maya city on the Motagua, vassal of Copan.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maya-highlands"
+   }
+  ]
+ },
+ {
+  "key": "tonina",
+  "type": "place",
+  "title": "Toniná",
+  "time": "-20000..",
+  "summary": "Maya city in Chiapas, rival of Palenque.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maya-highlands"
+   }
+  ]
+ },
+ {
+  "key": "pikillacta",
+  "type": "place",
+  "title": "Pikillacta",
+  "time": "c.650..",
+  "summary": "Wari administrative centre near Cuzco.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "andes"
+   }
+  ]
+ },
+ {
+  "key": "bengal",
+  "type": "place",
+  "title": "Bengal",
+  "time": "-20000..",
+  "summary": "The delta of the Ganges and Brahmaputra, land of the kingdom of Gauda.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
  }
 ]

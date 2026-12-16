@@ -28039,5 +28039,4616 @@
    }
   ],
   "body": "Procopius wrote that 'the sun gave forth its light without brightness, like the moon, during this whole year'. Tree rings and ice cores show the coldest decade in two thousand years; the eruption of 536 may have been in Iceland, and that of 539/540 at Ilopango in El Salvador."
+ },
+ {
+  "key": "seventh-century-ad",
+  "type": "era",
+  "title": "The Seventh Century AD",
+  "time": "601..700",
+  "summary": "The century of Muhammad and the Arab conquests, the last great Roman–Persian war, the early Tang and Tibetan empires, Harsha in India and the unification of Korea under Silla.",
+  "importance": 10
+ },
+ {
+  "key": "rashidun-era",
+  "type": "era",
+  "title": "Rashidun era",
+  "time": "632..661",
+  "summary": "The rule of the first four caliphs, Abu Bakr, Umar, Uthman and Ali, during which the Arabs conquered Syria, Iraq, Egypt and Persia.",
+  "importance": 8
+ },
+ {
+  "key": "early-tang",
+  "type": "era",
+  "title": "Early Tang",
+  "time": "618..712",
+  "summary": "The founding and consolidation of the Tang under Gaozu, Taizong, Gaozong and Wu Zetian.",
+  "importance": 8
+ },
+ {
+  "key": "unified-silla-period",
+  "type": "era",
+  "title": "Unified Silla period",
+  "time": "668..935",
+  "summary": "Period when Silla ruled most of the Korean peninsula.",
+  "importance": 7
+ },
+ {
+  "key": "northumbrian-golden-age",
+  "type": "era",
+  "title": "Northumbrian golden age",
+  "time": "c.635..c.735",
+  "summary": "Period of Northumbrian art and learning from Aidan to Bede: Lindisfarne, Jarrow and the Lindisfarne Gospels.",
+  "importance": 6
+ },
+ {
+  "key": "phocas-usurpation",
+  "type": "event",
+  "title": "Phocas overthrows Maurice",
+  "time": "602-11-23..602-11-27",
+  "summary": "A mutiny of the Danube army made the centurion Phocas emperor; Maurice and his sons were executed at Chalcedon.",
+  "importance": 7,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "phocas",
+    "role": "usurper",
+    "outcome": "won"
+   },
+   {
+    "key": "maurice",
+    "role": "deposed ruler",
+    "outcome": "killed"
+   }
+  ],
+  "places": [
+   {
+    "key": "chalcedon",
+    "role": "site of the executions"
+   }
+  ]
+ },
+ {
+  "key": "byzantine-sasanian-war-602",
+  "type": "event",
+  "title": "Byzantine–Sasanian War of 602–628",
+  "time": "602..628",
+  "summary": "The last and greatest war between Rome and Persia: Khosrow II took Syria, Jerusalem and Egypt and besieged Constantinople, until Heraclius struck into Persia and won.",
+  "importance": 10,
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "khosrow-ii",
+    "role": "leader",
+    "side": "Persians",
+    "outcome": "deposed"
+   },
+   {
+    "key": "heraclius",
+    "role": "leader",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "shahrbaraz",
+    "role": "commander",
+    "side": "Persians"
+   },
+   {
+    "key": "shahin-vahmanzadegan",
+    "role": "commander",
+    "side": "Persians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Eastern Roman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Sasanian Empire",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "phocas-usurpation"
+  ],
+  "body": "Khosrow II went to war claiming to avenge his benefactor Maurice. Under Phocas the Roman frontier collapsed; after Heraclius took power the Persians still conquered Syria (613), Jerusalem (614), Egypt (619) and reached the Bosporus.\n\nIn 622 Heraclius took the field himself, campaigning in Armenia and the Caucasus with Turkic allies. While the Avars and Persians besieged Constantinople in 626, he stayed in the east, and in December 627 he defeated the Persians near Nineveh. Khosrow was overthrown and killed in 628, and the new king made peace on the old borders.\n\nThe war exhausted both empires a few years before the Arab conquests."
+ },
+ {
+  "key": "heraclian-revolt",
+  "type": "event",
+  "title": "Revolt of Heraclius",
+  "time": "608..610-10-05",
+  "summary": "The exarch of Africa sent his son Heraclius by sea and his nephew Niketas overland against Phocas; Heraclius took Constantinople and executed Phocas.",
+  "importance": 7,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "heraclius",
+    "role": "leader",
+    "side": "rebels",
+    "outcome": "won"
+   },
+   {
+    "key": "phocas",
+    "role": "ruler",
+    "side": "Phocas",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Heraclius",
+    "result": "won"
+   },
+   {
+    "name": "Phocas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "heraclius-crowned",
+  "type": "event",
+  "title": "Heraclius crowned emperor",
+  "time": "610-10-05",
+  "summary": "Heraclius was crowned by the patriarch Sergius on the day Phocas was executed.",
+  "importance": 7,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "heraclius",
+    "role": "new ruler"
+   },
+   {
+    "key": "sergius-of-constantinople",
+    "role": "officiant"
+   }
+  ]
+ },
+ {
+  "key": "persian-conquest-of-jerusalem",
+  "type": "event",
+  "title": "Persian capture of Jerusalem",
+  "time": "614-05",
+  "summary": "Shahrbaraz's army took Jerusalem after a short siege, killed many inhabitants and carried off the patriarch and the True Cross.",
+  "importance": 8,
+  "location": "jerusalem",
+  "parent": "byzantine-sasanian-war-602",
+  "participants": [
+   {
+    "key": "shahrbaraz",
+    "role": "commander",
+    "side": "Persians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Jerusalem",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "true-cross-relic",
+    "role": "carried off"
+   }
+  ]
+ },
+ {
+  "key": "persian-conquest-of-egypt",
+  "type": "event",
+  "title": "Persian conquest of Egypt",
+  "time": "618..621",
+  "summary": "Shahrbaraz took Alexandria in 619 and held Egypt for ten years, cutting the grain supply of Constantinople.",
+  "importance": 7,
+  "location": "egypt",
+  "parent": "byzantine-sasanian-war-602",
+  "participants": [
+   {
+    "key": "shahrbaraz",
+    "role": "commander",
+    "side": "Persians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Romans",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "alexandria",
+    "role": "captured"
+   }
+  ]
+ },
+ {
+  "key": "heraclius-persian-campaigns",
+  "type": "event",
+  "title": "Heraclius' campaigns in Persia",
+  "time": "622..628",
+  "summary": "Heraclius led the army in person through Armenia and Azerbaijan, burning the fire temple at Takht-e Soleyman in 624.",
+  "importance": 8,
+  "location": "armenia",
+  "parent": "byzantine-sasanian-war-602",
+  "participants": [
+   {
+    "key": "heraclius",
+    "role": "commander",
+    "side": "Romans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Romans",
+    "result": "won"
+   },
+   {
+    "name": "Persians",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "takht-e-soleyman",
+    "role": "sacked"
+   }
+  ]
+ },
+ {
+  "key": "avar-persian-siege-of-constantinople",
+  "type": "event",
+  "title": "Siege of Constantinople (626)",
+  "time": "626-07-29..626-08-10",
+  "summary": "The Avars, Slavs and Bulgars attacked Constantinople by land while a Persian army waited across the Bosporus; the city held and the Slav canoes were destroyed.",
+  "importance": 9,
+  "location": "byzantium",
+  "parent": "byzantine-sasanian-war-602",
+  "participants": [
+   {
+    "key": "bonus-patrician",
+    "role": "defender",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "sergius-of-constantinople",
+    "role": "defender",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "shahrbaraz",
+    "role": "commander",
+    "side": "Persians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Eastern Roman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Avars, Slavs and Persians",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "blachernae",
+    "role": "attacked"
+   }
+  ],
+  "body": "With Heraclius far away in the Caucasus, the regent Bonus and Patriarch Sergius defended the city. The Avar khagan brought a vast army of Avars, Slavs and Bulgars with siege engines, while Shahrbaraz camped at Chalcedon unable to cross. The Roman fleet destroyed the Slav boats in the Golden Horn and the khagan withdrew.\n\nThe Byzantines credited the Virgin Mary with the victory; the Akathist hymn was later associated with it. The defeat badly weakened the Avar khaganate."
+ },
+ {
+  "key": "battle-of-nineveh-627",
+  "type": "event",
+  "title": "Battle of Nineveh",
+  "time": "627-12-12",
+  "summary": "Heraclius destroyed the Persian army of Rhahzadh near the ruins of Nineveh, killing its general in single combat by tradition, and marched on Ctesiphon.",
+  "importance": 9,
+  "location": "nineveh-field",
+  "parent": "byzantine-sasanian-war-602",
+  "participants": [
+   {
+    "key": "heraclius",
+    "role": "commander",
+    "side": "Romans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Romans",
+    "result": "won"
+   },
+   {
+    "name": "Persians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "overthrow-of-khosrow-ii",
+  "type": "event",
+  "title": "Overthrow of Khosrow II",
+  "time": "628-02-25..628-02-28",
+  "summary": "Nobles freed Khosrow's son Kavad II (Sheroe), who had his father killed and made peace with Rome.",
+  "importance": 8,
+  "location": "ctesiphon",
+  "participants": [
+   {
+    "key": "khosrow-ii",
+    "role": "deposed ruler",
+    "outcome": "killed"
+   },
+   {
+    "key": "kavad-ii",
+    "role": "new ruler",
+    "outcome": "won"
+   }
+  ],
+  "ends": [
+   "byzantine-sasanian-war-602"
+  ]
+ },
+ {
+  "key": "restoration-of-the-true-cross",
+  "type": "event",
+  "title": "Restoration of the True Cross",
+  "time": "630-03-21",
+  "summary": "Heraclius returned the True Cross to Jerusalem in triumph.",
+  "importance": 7,
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "heraclius",
+    "role": "ruler"
+   },
+   {
+    "key": "shahrbaraz",
+    "role": "returns the relic"
+   }
+  ],
+  "things": [
+   {
+    "key": "true-cross-relic",
+    "role": "restored"
+   }
+  ]
+ },
+ {
+  "key": "sasanian-civil-war",
+  "type": "event",
+  "title": "Sasanian civil war",
+  "time": "628..632",
+  "summary": "After Kavad II's death about ten rulers, among them Shahrbaraz and the queens Boran and Azarmidokht, followed one another in four years.",
+  "importance": 7,
+  "location": "ctesiphon",
+  "participants": [
+   {
+    "key": "ardashir-iii",
+    "role": "ruler",
+    "outcome": "killed"
+   },
+   {
+    "key": "shahrbaraz",
+    "role": "usurper",
+    "outcome": "killed"
+   },
+   {
+    "key": "boran",
+    "role": "ruler"
+   },
+   {
+    "key": "azarmidokht",
+    "role": "ruler",
+    "outcome": "killed"
+   },
+   {
+    "key": "yazdegerd-iii",
+    "role": "final victor",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "monothelete-controversy",
+  "type": "event",
+  "title": "Monothelete controversy",
+  "time": "633..681",
+  "summary": "Dispute over whether Christ had one will or two, launched by Heraclius and Sergius to win back the miaphysites, resisted by Sophronius, Maximus and the popes.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "heraclius",
+    "role": "promoter"
+   },
+   {
+    "key": "sergius-of-constantinople",
+    "role": "theologian"
+   },
+   {
+    "key": "sophronius",
+    "role": "opponent"
+   },
+   {
+    "key": "maximus-the-confessor",
+    "role": "opponent"
+   },
+   {
+    "key": "pope-honorius-i",
+    "role": "supporter"
+   },
+   {
+    "key": "pope-martin-i",
+    "role": "opponent"
+   },
+   {
+    "key": "constans-ii",
+    "role": "promoter"
+   }
+  ],
+  "things": [
+   {
+    "key": "monothelitism",
+    "role": "subject"
+   },
+   {
+    "key": "ekthesis",
+    "role": "issued"
+   },
+   {
+    "key": "typos-of-constans",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "lateran-council-649",
+  "type": "event",
+  "title": "Lateran Council of 649",
+  "time": "649-10-05..649-10-31",
+  "summary": "Pope Martin I and Maximus condemned monothelitism and the imperial edicts in Rome.",
+  "importance": 5,
+  "location": "rome",
+  "parent": "monothelete-controversy",
+  "participants": [
+   {
+    "key": "pope-martin-i",
+    "role": "presiding"
+   },
+   {
+    "key": "maximus-the-confessor",
+    "role": "theologian"
+   }
+  ]
+ },
+ {
+  "key": "arrest-of-pope-martin",
+  "type": "event",
+  "title": "Arrest and exile of Pope Martin I",
+  "time": "653-06-17..655-09-16",
+  "summary": "The exarch arrested Martin; he was tried in Constantinople and died in exile at Cherson. Maximus was mutilated in 662.",
+  "importance": 5,
+  "location": "byzantium",
+  "parent": "monothelete-controversy",
+  "participants": [
+   {
+    "key": "pope-martin-i",
+    "role": "accused",
+    "outcome": "died"
+   },
+   {
+    "key": "constans-ii",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "third-council-of-constantinople",
+  "type": "event",
+  "title": "Third Council of Constantinople",
+  "time": "680-11-07..681-09-16",
+  "summary": "The Sixth Ecumenical Council condemned monothelitism, and with it Pope Honorius, and defined two wills in Christ.",
+  "importance": 7,
+  "location": "byzantium",
+  "parent": "monothelete-controversy",
+  "participants": [
+   {
+    "key": "constantine-iv",
+    "role": "convener"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-constans-ii",
+  "type": "event",
+  "title": "Murder of Constans II",
+  "time": "668-07-18",
+  "summary": "Constans II, who had moved his court to Syracuse, was killed in his bath by a chamberlain.",
+  "importance": 6,
+  "location": "syracuse",
+  "participants": [
+   {
+    "key": "constans-ii",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "constantine-iv",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "first-arab-siege-of-constantinople",
+  "type": "event",
+  "title": "Arab siege of Constantinople (674–678)",
+  "time": "674..678",
+  "summary": "An Umayyad fleet blockaded Constantinople from Cyzicus for several summers; Greek fire burned the Arab ships and Muawiya made a thirty-year peace.",
+  "importance": 9,
+  "status": "draft",
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "constantine-iv",
+    "role": "defender",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "muawiya-i",
+    "role": "attacker",
+    "side": "Arabs",
+    "outcome": "lost"
+   },
+   {
+    "key": "callinicus-of-heliopolis",
+    "role": "inventor",
+    "side": "Romans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Eastern Roman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Umayyad Caliphate",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "greek-fire",
+    "role": "weapon"
+   }
+  ],
+  "body": "Theophanes describes a seven-year siege; many historians now think it was a series of naval campaigns and raids from bases in the Sea of Marmara rather than a continuous siege."
+ },
+ {
+  "key": "battle-of-ongal",
+  "type": "event",
+  "title": "Battle of Ongal",
+  "time": "680",
+  "summary": "Constantine IV's attack on Asparukh's Bulgars in the Danube delta failed; the Bulgars crossed the Danube and the emperor recognised their state in 681.",
+  "importance": 7,
+  "location": "ongal",
+  "participants": [
+   {
+    "key": "asparukh",
+    "role": "commander",
+    "side": "Bulgars",
+    "outcome": "won"
+   },
+   {
+    "key": "constantine-iv",
+    "role": "commander",
+    "side": "Romans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Bulgars",
+    "result": "won"
+   },
+   {
+    "name": "Romans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "bulgar-settlement-in-moesia",
+  "type": "event",
+  "title": "Bulgars settle in Moesia",
+  "time": "681",
+  "summary": "Asparukh's Bulgars settled between the Danube and the Balkan mountains with the Slavs, and Constantinople agreed to pay tribute.",
+  "importance": 8,
+  "location": "moesia",
+  "participants": [
+   {
+    "key": "asparukh",
+    "role": "founder"
+   },
+   {
+    "key": "constantine-iv",
+    "role": "ruler"
+   }
+  ],
+  "starts": [
+   "bulgarian-khanate"
+  ]
+ },
+ {
+  "key": "deposition-of-justinian-ii",
+  "type": "event",
+  "title": "Deposition of Justinian II",
+  "time": "695",
+  "summary": "Leontios overthrew Justinian II, slit his nose and exiled him to Cherson.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "justinian-ii",
+    "role": "deposed ruler",
+    "outcome": "mutilated"
+   },
+   {
+    "key": "leontios",
+    "role": "usurper",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "arab-capture-of-carthage",
+  "type": "event",
+  "title": "Arab capture of Carthage",
+  "time": "698",
+  "summary": "Hassan ibn al-Numan took Carthage for good after a brief Byzantine recovery, ending Roman Africa.",
+  "importance": 7,
+  "location": "carthage",
+  "participants": [
+   {
+    "key": "hassan-ibn-numan",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyad Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Eastern Roman Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "usurpation-of-tiberius-iii",
+  "type": "event",
+  "title": "Tiberius III seizes the throne",
+  "time": "698",
+  "summary": "The fleet that failed to save Carthage mutinied and made the admiral Apsimar emperor as Tiberius III.",
+  "importance": 5,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "tiberius-iii",
+    "role": "usurper",
+    "outcome": "won"
+   },
+   {
+    "key": "leontios",
+    "role": "deposed ruler",
+    "outcome": "mutilated"
+   }
+  ]
+ },
+ {
+  "key": "first-revelation",
+  "type": "event",
+  "title": "First revelation to Muhammad",
+  "time": "c.610",
+  "summary": "According to Muslim tradition the angel Gabriel appeared to Muhammad in the cave of Hira and recited the first verses of the Qur'an.",
+  "importance": 10,
+  "location": "mount-hira",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "prophet"
+   },
+   {
+    "key": "khadija",
+    "role": "first believer"
+   }
+  ],
+  "things": [
+   {
+    "key": "quran",
+    "role": "begun"
+   }
+  ]
+ },
+ {
+  "key": "migration-to-abyssinia",
+  "type": "event",
+  "title": "Migration to Abyssinia",
+  "time": "c.615",
+  "summary": "Persecuted Muslims took refuge with the Christian king (Negus) of Aksum, Ashama ibn Abjar.",
+  "importance": 6,
+  "location": "aksum",
+  "participants": [
+   {
+    "key": "ashama-ibn-abjar",
+    "role": "protector"
+   },
+   {
+    "key": "uthman",
+    "role": "refugee"
+   }
+  ]
+ },
+ {
+  "key": "year-of-sorrow",
+  "type": "event",
+  "title": "Year of Sorrow",
+  "time": "c.619",
+  "summary": "Khadija and Muhammad's uncle and protector Abu Talib both died.",
+  "importance": 6,
+  "location": "mecca",
+  "participants": [
+   {
+    "key": "khadija",
+    "role": "the person",
+    "outcome": "died"
+   },
+   {
+    "key": "abu-talib",
+    "role": "the person",
+    "outcome": "died"
+   },
+   {
+    "key": "muhammad",
+    "role": "mourner"
+   }
+  ]
+ },
+ {
+  "key": "hijra",
+  "type": "event",
+  "title": "Hijra",
+  "time": "622-09",
+  "summary": "Muhammad and his followers emigrated from Mecca to Yathrib, renamed Medina; the event marks year 1 of the Islamic calendar.",
+  "importance": 10,
+  "location": "yathrib",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "leader"
+   },
+   {
+    "key": "abu-bakr",
+    "role": "companion"
+   },
+   {
+    "key": "ali",
+    "role": "remained behind"
+   }
+  ],
+  "places": [
+   {
+    "key": "mecca",
+    "role": "left"
+   },
+   {
+    "key": "quba-mosque",
+    "role": "built"
+   }
+  ],
+  "starts": [
+   "medina-state"
+  ],
+  "body": "The Muslims had been persecuted in Mecca, and after Abu Talib's death Muhammad lost the protection of his clan. Pilgrims from Yathrib agreed at al-Aqaba to protect him. The companions left in small groups; Muhammad and Abu Bakr left last, hiding in a cave on Mount Thawr, and reached Quba in September 622.\n\nIn Medina he built a mosque and drew up the covenant known as the Constitution of Medina. Caliph Umar later chose the year of the Hijra as the start of the Islamic calendar."
+ },
+ {
+  "key": "constitution-of-medina-agreed",
+  "type": "event",
+  "title": "Constitution of Medina agreed",
+  "time": "c.622..624",
+  "summary": "Muhammad drew up a covenant uniting the emigrants, the Medinan clans and the Jewish tribes as one community.",
+  "importance": 6,
+  "location": "yathrib",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "constitution-of-medina",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "muslim-meccan-wars",
+  "type": "event",
+  "title": "Muslim–Quraysh war",
+  "time": "624..630",
+  "summary": "War between the Muslims of Medina and the Quraysh of Mecca, ending with the Muslim capture of Mecca.",
+  "importance": 8,
+  "location": "hejaz",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "leader",
+    "side": "Muslims",
+    "outcome": "won"
+   },
+   {
+    "key": "abu-sufyan",
+    "role": "leader",
+    "side": "Quraysh",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Muslims of Medina",
+    "result": "won"
+   },
+   {
+    "name": "Quraysh",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-badr",
+  "type": "event",
+  "title": "Battle of Badr",
+  "time": "624-03-16",
+  "summary": "About 313 Muslims defeated a Meccan force three times larger at the wells of Badr; Abu Jahl was killed.",
+  "importance": 9,
+  "location": "badr",
+  "parent": "muslim-meccan-wars",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "commander",
+    "side": "Muslims",
+    "outcome": "won"
+   },
+   {
+    "key": "hamza",
+    "role": "fighter",
+    "side": "Muslims"
+   },
+   {
+    "key": "ali",
+    "role": "fighter",
+    "side": "Muslims"
+   },
+   {
+    "key": "abu-jahl",
+    "role": "commander",
+    "side": "Quraysh",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Muslims",
+    "result": "won",
+    "forces": 313
+   },
+   {
+    "name": "Quraysh",
+    "result": "lost",
+    "forces": 950
+   }
+  ]
+ },
+ {
+  "key": "battle-of-uhud",
+  "type": "event",
+  "title": "Battle of Uhud",
+  "time": "625-03-23",
+  "summary": "The Meccans under Abu Sufyan, with Khalid ibn al-Walid's cavalry, defeated the Muslims at Mount Uhud; Hamza was killed and Muhammad wounded.",
+  "importance": 8,
+  "location": "uhud",
+  "parent": "muslim-meccan-wars",
+  "participants": [
+   {
+    "key": "abu-sufyan",
+    "role": "commander",
+    "side": "Quraysh",
+    "outcome": "won"
+   },
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "cavalry commander",
+    "side": "Quraysh"
+   },
+   {
+    "key": "hind-bint-utba",
+    "role": "present",
+    "side": "Quraysh"
+   },
+   {
+    "key": "muhammad",
+    "role": "commander",
+    "side": "Muslims",
+    "outcome": "wounded"
+   },
+   {
+    "key": "hamza",
+    "role": "fighter",
+    "side": "Muslims",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Quraysh",
+    "result": "won"
+   },
+   {
+    "name": "Muslims",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-trench",
+  "type": "event",
+  "title": "Battle of the Trench",
+  "time": "627",
+  "summary": "A coalition of 10,000 besieged Medina, which Muhammad had protected with a trench on Salman the Persian's advice; the siege failed.",
+  "importance": 8,
+  "location": "yathrib",
+  "parent": "muslim-meccan-wars",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "defender",
+    "side": "Muslims",
+    "outcome": "won"
+   },
+   {
+    "key": "salman-the-persian",
+    "role": "adviser",
+    "side": "Muslims"
+   },
+   {
+    "key": "abu-sufyan",
+    "role": "attacker",
+    "side": "Confederates",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Muslims",
+    "result": "won"
+   },
+   {
+    "name": "Confederates",
+    "result": "lost",
+    "forces": 10000
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-hudaybiyya",
+  "type": "event",
+  "title": "Treaty of Hudaybiyya",
+  "time": "628-03",
+  "summary": "Muhammad and the Quraysh agreed a ten-year truce, allowing the Muslims to make the pilgrimage the next year.",
+  "importance": 8,
+  "location": "hudaybiyya",
+  "parent": "muslim-meccan-wars",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "signatory",
+    "side": "Muslims"
+   },
+   {
+    "key": "ali",
+    "role": "scribe",
+    "side": "Muslims"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Muslims",
+    "result": "signed"
+   },
+   {
+    "name": "Quraysh",
+    "result": "signed"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-khaybar",
+  "type": "event",
+  "title": "Battle of Khaybar",
+  "time": "628-05",
+  "summary": "The Muslims took the Jewish oasis of Khaybar, whose people kept their lands for half the harvest.",
+  "importance": 6,
+  "location": "khaybar",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "commander",
+    "side": "Muslims",
+    "outcome": "won"
+   },
+   {
+    "key": "ali",
+    "role": "fighter",
+    "side": "Muslims"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Muslims",
+    "result": "won"
+   },
+   {
+    "name": "Jews of Khaybar",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mutah",
+  "type": "event",
+  "title": "Battle of Mu'tah",
+  "time": "629-09",
+  "summary": "First Muslim clash with the Romans east of the Jordan; Zayd ibn Haritha and Jafar were killed and Khalid led the retreat.",
+  "importance": 6,
+  "location": "mutah",
+  "participants": [
+   {
+    "key": "zayd-ibn-haritha",
+    "role": "commander",
+    "side": "Muslims",
+    "outcome": "killed"
+   },
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "commander",
+    "side": "Muslims"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Muslims",
+    "result": "retreated"
+   },
+   {
+    "name": "Romans and Ghassanids",
+    "result": "held"
+   }
+  ]
+ },
+ {
+  "key": "conquest-of-mecca",
+  "type": "event",
+  "title": "Conquest of Mecca",
+  "time": "630-01",
+  "summary": "Muhammad entered Mecca almost without fighting, pardoned his enemies and destroyed the idols of the Kaaba.",
+  "importance": 9,
+  "location": "mecca",
+  "parent": "muslim-meccan-wars",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "commander",
+    "side": "Muslims",
+    "outcome": "won"
+   },
+   {
+    "key": "abu-sufyan",
+    "role": "submits",
+    "side": "Quraysh"
+   },
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "commander",
+    "side": "Muslims"
+   },
+   {
+    "key": "bilal-ibn-rabah",
+    "role": "called the prayer"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Muslims",
+    "result": "won"
+   },
+   {
+    "name": "Quraysh",
+    "result": "submitted"
+   }
+  ],
+  "places": [
+   {
+    "key": "kaaba",
+    "role": "cleansed"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-hunayn",
+  "type": "event",
+  "title": "Battle of Hunayn",
+  "time": "630-01",
+  "summary": "The Muslims defeated the Hawazin and Thaqif after an early rout.",
+  "importance": 6,
+  "location": "hunayn",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "commander",
+    "side": "Muslims",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Muslims",
+    "result": "won"
+   },
+   {
+    "name": "Hawazin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "expedition-of-tabuk",
+  "type": "event",
+  "title": "Expedition of Tabuk",
+  "time": "630-10",
+  "summary": "Muhammad led a large army north to Tabuk against the Romans; no battle was fought but border towns submitted.",
+  "importance": 5,
+  "location": "tabuk",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "commander",
+    "side": "Muslims"
+   }
+  ]
+ },
+ {
+  "key": "farewell-pilgrimage",
+  "type": "event",
+  "title": "Farewell Pilgrimage",
+  "time": "632-03",
+  "summary": "Muhammad's only Islamic pilgrimage to Mecca, where he preached his last sermon at Arafat.",
+  "importance": 7,
+  "location": "mecca",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "pilgrim"
+   }
+  ]
+ },
+ {
+  "key": "death-of-muhammad",
+  "type": "event",
+  "title": "Death of Muhammad",
+  "time": "632-06-11",
+  "summary": "Muhammad died at Medina in Aisha's house; Abu Bakr was chosen as his successor (caliph) at the Saqifa.",
+  "importance": 10,
+  "location": "yathrib",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "the person",
+    "outcome": "died"
+   },
+   {
+    "key": "abu-bakr",
+    "role": "successor"
+   },
+   {
+    "key": "aisha",
+    "role": "present"
+   },
+   {
+    "key": "umar",
+    "role": "elector"
+   },
+   {
+    "key": "ali",
+    "role": "family"
+   }
+  ],
+  "places": [
+   {
+    "key": "prophets-mosque",
+    "role": "burial"
+   }
+  ],
+  "starts": [
+   "rashidun-caliphate"
+  ],
+  "ends": [
+   "medina-state"
+  ]
+ },
+ {
+  "key": "ridda-wars",
+  "type": "event",
+  "title": "Ridda wars",
+  "time": "632..633",
+  "summary": "Abu Bakr's campaigns against the Arabian tribes that broke away and against rival prophets such as Musaylima, uniting Arabia.",
+  "importance": 8,
+  "location": "najd",
+  "participants": [
+   {
+    "key": "abu-bakr",
+    "role": "leader",
+    "side": "Caliphate",
+    "outcome": "won"
+   },
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "commander",
+    "side": "Caliphate",
+    "outcome": "won"
+   },
+   {
+    "key": "musaylima",
+    "role": "rival prophet",
+    "side": "Rebels",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Rebel tribes",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-yamama",
+  "type": "event",
+  "title": "Battle of Yamama",
+  "time": "632-12",
+  "summary": "Khalid defeated and killed Musaylima at Aqraba; many reciters of the Qur'an died, which encouraged its collection.",
+  "importance": 6,
+  "location": "najd",
+  "parent": "ridda-wars",
+  "participants": [
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "commander",
+    "side": "Caliphate",
+    "outcome": "won"
+   },
+   {
+    "key": "musaylima",
+    "role": "commander",
+    "side": "Banu Hanifa",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Banu Hanifa",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "early-muslim-conquests",
+  "type": "event",
+  "title": "Early Muslim conquests",
+  "time": "633..709",
+  "summary": "The Arab conquests that in two generations took Syria, Iraq, Egypt, Persia, Armenia and North Africa from the Roman and Persian empires.",
+  "importance": 10,
+  "location": "arabia",
+  "participants": [
+   {
+    "key": "abu-bakr",
+    "role": "leader",
+    "side": "Arabs"
+   },
+   {
+    "key": "umar",
+    "role": "leader",
+    "side": "Arabs"
+   },
+   {
+    "key": "uthman",
+    "role": "leader",
+    "side": "Arabs"
+   },
+   {
+    "key": "muawiya-i",
+    "role": "leader",
+    "side": "Arabs"
+   },
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "commander",
+    "side": "Arabs"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Eastern Roman Empire",
+    "result": "lost"
+   },
+   {
+    "name": "Sasanian Empire",
+    "result": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "arab-conquest-of-iraq",
+  "type": "event",
+  "title": "Arab conquest of Iraq",
+  "time": "633..638",
+  "summary": "Khalid and then Sa'd ibn Abi Waqqas conquered Sasanian Mesopotamia, taking Ctesiphon in 637.",
+  "importance": 8,
+  "location": "babylonia",
+  "parent": "early-muslim-conquests",
+  "participants": [
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "commander",
+    "side": "Arabs"
+   },
+   {
+    "key": "sad-ibn-abi-waqqas",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "rostam-farrokhzad",
+    "role": "commander",
+    "side": "Persians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Sasanian Empire",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "al-hira",
+    "role": "taken"
+   },
+   {
+    "key": "ctesiphon",
+    "role": "taken"
+   },
+   {
+    "key": "kufa",
+    "role": "founded"
+   },
+   {
+    "key": "basra",
+    "role": "founded"
+   }
+  ]
+ },
+ {
+  "key": "arab-conquest-of-syria",
+  "type": "event",
+  "title": "Arab conquest of the Levant",
+  "time": "634..640",
+  "summary": "Arab armies took Roman Syria and Palestine, with Damascus (634–636), Jerusalem (637) and Caesarea (640).",
+  "importance": 9,
+  "location": "syria",
+  "parent": "early-muslim-conquests",
+  "participants": [
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "abu-ubayda",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "amr-ibn-al-as",
+    "role": "commander",
+    "side": "Arabs"
+   },
+   {
+    "key": "heraclius",
+    "role": "ruler",
+    "side": "Romans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Eastern Roman Empire",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "damascus",
+    "role": "taken"
+   },
+   {
+    "key": "jerusalem",
+    "role": "taken"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ajnadayn",
+  "type": "event",
+  "title": "Battle of Ajnadayn",
+  "time": "634-07",
+  "summary": "First major Arab victory over a Roman army, in Palestine.",
+  "importance": 6,
+  "location": "ajnadayn",
+  "parent": "arab-conquest-of-syria",
+  "participants": [
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Arabs",
+    "result": "won"
+   },
+   {
+    "name": "Romans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-yarmouk",
+  "type": "event",
+  "title": "Battle of the Yarmouk",
+  "time": "636-08-15..636-08-20",
+  "summary": "In six days by the Yarmouk river the Arabs destroyed Heraclius' great army; Syria was lost to Rome for good.",
+  "importance": 10,
+  "location": "yarmouk",
+  "parent": "arab-conquest-of-syria",
+  "participants": [
+   {
+    "key": "khalid-ibn-al-walid",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "abu-ubayda",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "heraclius",
+    "role": "ruler",
+    "side": "Romans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rashidun Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Eastern Roman Empire",
+    "result": "lost"
+   }
+  ],
+  "body": "Heraclius gathered Romans, Armenians and Ghassanid Arabs under Vahan and Theodore Trithyrius. Over six days of fighting the Arabs, with Khalid commanding the cavalry, cut the Roman line of retreat and drove much of the army into the gorges of the Wadi al-Raqqad.\n\nThe numbers are uncertain and probably exaggerated in all sources. Heraclius is said to have bidden farewell to Syria. Jerusalem surrendered to Umar the next year."
+ },
+ {
+  "key": "battle-of-qadisiyyah",
+  "type": "event",
+  "title": "Battle of al-Qadisiyyah",
+  "time": "636-11",
+  "summary": "Sa'd ibn Abi Waqqas defeated the Sasanian army and its elephants over three or four days; Rostam was killed.",
+  "importance": 9,
+  "status": "draft",
+  "location": "qadisiyyah",
+  "parent": "arab-conquest-of-iraq",
+  "participants": [
+   {
+    "key": "sad-ibn-abi-waqqas",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "rostam-farrokhzad",
+    "role": "commander",
+    "side": "Persians",
+    "outcome": "killed"
+   },
+   {
+    "key": "yazdegerd-iii",
+    "role": "ruler",
+    "side": "Persians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rashidun Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Sasanian Empire",
+    "result": "lost"
+   }
+  ],
+  "body": "The year is given as 636, 637 or 638 in different sources; 636 is most often preferred."
+ },
+ {
+  "key": "surrender-of-jerusalem-637",
+  "type": "event",
+  "title": "Surrender of Jerusalem to Umar",
+  "time": "637",
+  "summary": "Patriarch Sophronius surrendered Jerusalem to Caliph Umar, who came in person and granted the Christians protection.",
+  "importance": 8,
+  "location": "jerusalem",
+  "parent": "arab-conquest-of-syria",
+  "participants": [
+   {
+    "key": "umar",
+    "role": "caliph",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "sophronius",
+    "role": "patriarch",
+    "side": "Jerusalem"
+   }
+  ]
+ },
+ {
+  "key": "arab-conquest-of-egypt",
+  "type": "event",
+  "title": "Arab conquest of Egypt",
+  "time": "639-12..642-09",
+  "summary": "Amr ibn al-As took Babylon fortress and Alexandria, and founded Fustat.",
+  "importance": 9,
+  "location": "egypt",
+  "parent": "early-muslim-conquests",
+  "participants": [
+   {
+    "key": "amr-ibn-al-as",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Eastern Roman Empire",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "babylon-fortress",
+    "role": "taken"
+   },
+   {
+    "key": "alexandria",
+    "role": "surrendered"
+   },
+   {
+    "key": "fustat",
+    "role": "founded"
+   }
+  ]
+ },
+ {
+  "key": "arab-conquest-of-persia",
+  "type": "event",
+  "title": "Arab conquest of Persia",
+  "time": "636..651",
+  "summary": "After Qadisiyyah and Nahavand the Arabs took the Iranian plateau province by province; Yazdegerd III was killed near Merv in 651.",
+  "importance": 9,
+  "location": "iranian-plateau",
+  "parent": "early-muslim-conquests",
+  "participants": [
+   {
+    "key": "sad-ibn-abi-waqqas",
+    "role": "commander",
+    "side": "Arabs"
+   },
+   {
+    "key": "yazdegerd-iii",
+    "role": "ruler",
+    "side": "Persians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Sasanian Empire",
+    "result": "destroyed"
+   }
+  ],
+  "ends": [
+   "sasanian-empire"
+  ]
+ },
+ {
+  "key": "battle-of-nahavand",
+  "type": "event",
+  "title": "Battle of Nahavand",
+  "time": "642",
+  "summary": "The 'victory of victories': the last great Sasanian army was destroyed in the Zagros, opening the plateau to the Arabs.",
+  "importance": 8,
+  "location": "nahavand",
+  "parent": "arab-conquest-of-persia",
+  "participants": [
+   {
+    "key": "yazdegerd-iii",
+    "role": "ruler",
+    "side": "Persians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rashidun Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Sasanian Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-yazdegerd-iii",
+  "type": "event",
+  "title": "Killing of Yazdegerd III",
+  "time": "651",
+  "summary": "The last Sasanian king, a fugitive, was killed near Merv, by a miller according to the story.",
+  "importance": 8,
+  "location": "merv",
+  "participants": [
+   {
+    "key": "yazdegerd-iii",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "peroz-iii",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-masts",
+  "type": "event",
+  "title": "Battle of the Masts",
+  "time": "654",
+  "summary": "Muawiya's new fleet defeated Constans II off Lycia, the first great Arab naval victory.",
+  "importance": 6,
+  "status": "draft",
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "constans-ii",
+    "role": "commander",
+    "side": "Romans",
+    "outcome": "lost"
+   },
+   {
+    "key": "muawiya-i",
+    "role": "leader",
+    "side": "Arabs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Eastern Roman Empire",
+    "result": "lost"
+   }
+  ],
+  "body": "Dated 654 or 655."
+ },
+ {
+  "key": "arab-raids-on-cyprus",
+  "type": "event",
+  "title": "Arab invasion of Cyprus",
+  "time": "649",
+  "summary": "Muawiya's fleet attacked Cyprus, which then paid tribute to both empires.",
+  "importance": 5,
+  "location": "cyprus",
+  "participants": [
+   {
+    "key": "muawiya-i",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-dongola",
+  "type": "event",
+  "title": "First Battle of Dongola",
+  "time": "652",
+  "summary": "The Nubian archers of Makuria held off the Arab army of Egypt, which made the baqt truce instead.",
+  "importance": 6,
+  "location": "nile",
+  "participants": [
+   {
+    "key": "qalidurut",
+    "role": "ruler",
+    "side": "Makuria",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Makuria",
+    "result": "held"
+   },
+   {
+    "name": "Caliphate",
+    "result": "withdrew"
+   }
+  ]
+ },
+ {
+  "key": "baqt-treaty",
+  "type": "event",
+  "title": "Baqt treaty",
+  "time": "652",
+  "summary": "Truce and exchange agreement between the Arabs of Egypt and Makuria that lasted about six centuries.",
+  "importance": 6,
+  "location": "nile",
+  "participants": [
+   {
+    "key": "qalidurut",
+    "role": "signatory",
+    "side": "Makuria"
+   }
+  ],
+  "things": [
+   {
+    "key": "baqt",
+    "role": "agreed"
+   }
+  ]
+ },
+ {
+  "key": "introduction-of-the-hijri-calendar",
+  "type": "event",
+  "title": "Introduction of the Hijri calendar",
+  "time": "638",
+  "summary": "Umar adopted a calendar counting from the Hijra.",
+  "importance": 6,
+  "location": "yathrib",
+  "participants": [
+   {
+    "key": "umar",
+    "role": "ruler"
+   },
+   {
+    "key": "ali",
+    "role": "adviser"
+   }
+  ],
+  "things": [
+   {
+    "key": "hijri-calendar",
+    "role": "introduced"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-umar",
+  "type": "event",
+  "title": "Assassination of Umar",
+  "time": "644-11-03..644-11-07",
+  "summary": "Umar was stabbed during morning prayer by Abu Lu'lu'a, a Persian slave, and named a council of six to choose his successor.",
+  "importance": 7,
+  "location": "prophets-mosque",
+  "participants": [
+   {
+    "key": "umar",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "uthman",
+    "role": "successor"
+   },
+   {
+    "key": "ali",
+    "role": "council member"
+   },
+   {
+    "key": "sad-ibn-abi-waqqas",
+    "role": "council member"
+   }
+  ]
+ },
+ {
+  "key": "uthmanic-codex",
+  "type": "event",
+  "title": "Compilation of the Uthmanic codex",
+  "time": "c.650..656",
+  "summary": "Uthman had Zayd ibn Thabit and others prepare one standard text of the Qur'an, sent copies to the garrison cities and had other versions burned.",
+  "importance": 9,
+  "status": "draft",
+  "location": "yathrib",
+  "participants": [
+   {
+    "key": "uthman",
+    "role": "patron"
+   },
+   {
+    "key": "zayd-ibn-thabit",
+    "role": "compiler"
+   }
+  ],
+  "things": [
+   {
+    "key": "quran",
+    "role": "standardised"
+   }
+  ],
+  "body": "Dated variously between about 650 and 653; the Birmingham fragments show that some Qur'an text was being written on parchment very early."
+ },
+ {
+  "key": "assassination-of-uthman",
+  "type": "event",
+  "title": "Assassination of Uthman",
+  "time": "656-06-17",
+  "summary": "Rebels from Egypt and Iraq besieged Uthman in his house and killed him while he read the Qur'an, setting off the First Fitna.",
+  "importance": 8,
+  "location": "yathrib",
+  "participants": [
+   {
+    "key": "uthman",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "ali",
+    "role": "successor"
+   }
+  ]
+ },
+ {
+  "key": "first-fitna",
+  "type": "event",
+  "title": "First Fitna",
+  "time": "656..661",
+  "summary": "The first civil war of the Muslims, between Ali and his opponents, Aisha, Talha and Zubayr, and then Muawiya, governor of Syria.",
+  "importance": 9,
+  "location": "babylonia",
+  "participants": [
+   {
+    "key": "ali",
+    "role": "caliph",
+    "side": "Ali",
+    "outcome": "killed"
+   },
+   {
+    "key": "muawiya-i",
+    "role": "rival",
+    "side": "Muawiya",
+    "outcome": "won"
+   },
+   {
+    "key": "aisha",
+    "role": "opponent",
+    "side": "Aisha, Talha and Zubayr",
+    "outcome": "lost"
+   },
+   {
+    "key": "amr-ibn-al-as",
+    "role": "ally",
+    "side": "Muawiya"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ali",
+    "result": "lost"
+   },
+   {
+    "name": "Muawiya",
+    "result": "won"
+   }
+  ],
+  "starts": [
+   "umayyad-caliphate"
+  ],
+  "ends": [
+   "rashidun-caliphate"
+  ],
+  "body": "Ali was acclaimed caliph at Medina after Uthman's murder, but did not punish the killers. Aisha, Talha and Zubayr rose against him and were beaten near Basra at the Battle of the Camel. Muawiya, Uthman's kinsman and governor of Syria, demanded vengeance.\n\nAfter an indecisive battle at Siffin both sides agreed to arbitration, and a group of Ali's soldiers who rejected it left him, becoming the Kharijites. Ali crushed them at Nahrawan, but in 661 one of them killed him at Kufa. His son Hasan abdicated in favour of Muawiya.\n\nThe war is the origin of the division between Sunni and Shia Muslims and of the Kharijites."
+ },
+ {
+  "key": "battle-of-the-camel",
+  "type": "event",
+  "title": "Battle of the Camel",
+  "time": "656-12",
+  "summary": "Ali defeated Aisha, Talha and Zubayr near Basra; the battle is named after the camel on which Aisha sat.",
+  "importance": 8,
+  "location": "basra",
+  "parent": "first-fitna",
+  "participants": [
+   {
+    "key": "ali",
+    "role": "commander",
+    "side": "Ali",
+    "outcome": "won"
+   },
+   {
+    "key": "aisha",
+    "role": "leader",
+    "side": "Aisha",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ali",
+    "result": "won"
+   },
+   {
+    "name": "Aisha, Talha and Zubayr",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-siffin",
+  "type": "event",
+  "title": "Battle of Siffin",
+  "time": "657-07",
+  "summary": "Months of skirmishes and a great battle on the Euphrates between Ali and Muawiya ended when Muawiya's men raised Qur'ans on their spears and called for arbitration.",
+  "importance": 8,
+  "location": "siffin",
+  "parent": "first-fitna",
+  "participants": [
+   {
+    "key": "ali",
+    "role": "commander",
+    "side": "Ali"
+   },
+   {
+    "key": "muawiya-i",
+    "role": "commander",
+    "side": "Muawiya"
+   },
+   {
+    "key": "amr-ibn-al-as",
+    "role": "adviser",
+    "side": "Muawiya"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ali",
+    "result": "drew"
+   },
+   {
+    "name": "Muawiya",
+    "result": "drew"
+   }
+  ]
+ },
+ {
+  "key": "kharijite-secession",
+  "type": "event",
+  "title": "Secession of the Kharijites",
+  "time": "657..658",
+  "summary": "Soldiers who rejected arbitration ('judgement belongs to God alone') left Ali; he defeated them at Nahrawan in 658.",
+  "importance": 6,
+  "location": "kufa",
+  "parent": "first-fitna",
+  "participants": [
+   {
+    "key": "ali",
+    "role": "opponent"
+   }
+  ],
+  "starts": [
+   "kharijism"
+  ]
+ },
+ {
+  "key": "assassination-of-ali",
+  "type": "event",
+  "title": "Assassination of Ali",
+  "time": "661-01-26..661-01-28",
+  "summary": "The Kharijite Ibn Muljam struck Ali with a poisoned sword in the mosque of Kufa; he died two days later.",
+  "importance": 9,
+  "location": "kufa",
+  "participants": [
+   {
+    "key": "ali",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "hasan-ibn-ali",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "abdication-of-hasan",
+  "type": "event",
+  "title": "Treaty of Hasan and Muawiya",
+  "time": "661-08",
+  "summary": "Hasan ibn Ali gave up the caliphate to Muawiya, who became sole caliph; Sunnis call it the Year of Unity.",
+  "importance": 7,
+  "location": "kufa",
+  "parent": "first-fitna",
+  "participants": [
+   {
+    "key": "hasan-ibn-ali",
+    "role": "abdicating caliph"
+   },
+   {
+    "key": "muawiya-i",
+    "role": "new caliph",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "arab-conquest-of-north-africa",
+  "type": "event",
+  "title": "Arab conquest of North Africa",
+  "time": "647..709",
+  "summary": "Raids from 647, then Uqba ibn Nafi's founding of Kairouan (670) and the long war against Byzantines and Berbers, Kusaila and the Kahina, until Carthage fell (698).",
+  "importance": 8,
+  "location": "ifriqiya",
+  "parent": "early-muslim-conquests",
+  "participants": [
+   {
+    "key": "uqba-ibn-nafi",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "killed"
+   },
+   {
+    "key": "hassan-ibn-numan",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "kusaila",
+    "role": "leader",
+    "side": "Berbers",
+    "outcome": "killed"
+   },
+   {
+    "key": "dihya",
+    "role": "leader",
+    "side": "Berbers",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyad Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Berbers and Byzantines",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-kairouan",
+  "type": "event",
+  "title": "Founding of Kairouan",
+  "time": "670",
+  "summary": "Uqba ibn Nafi founded the camp city of Kairouan as the base of Arab Ifriqiya.",
+  "importance": 7,
+  "location": "kairouan",
+  "parent": "arab-conquest-of-north-africa",
+  "participants": [
+   {
+    "key": "uqba-ibn-nafi",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-vescera",
+  "type": "event",
+  "title": "Battle of Vescera",
+  "time": "682",
+  "summary": "Kusaila's Berbers and Byzantine allies ambushed and killed Uqba ibn Nafi returning from the Atlantic.",
+  "importance": 6,
+  "status": "draft",
+  "location": "aures-mountains",
+  "parent": "arab-conquest-of-north-africa",
+  "participants": [
+   {
+    "key": "kusaila",
+    "role": "commander",
+    "side": "Berbers",
+    "outcome": "won"
+   },
+   {
+    "key": "uqba-ibn-nafi",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Berbers",
+    "result": "won"
+   },
+   {
+    "name": "Arabs",
+    "result": "lost"
+   }
+  ],
+  "body": "Dated 682 or 683."
+ },
+ {
+  "key": "defeat-of-the-kahina",
+  "type": "event",
+  "title": "Defeat of the Kahina",
+  "time": "c.698..c.703",
+  "summary": "Hassan ibn al-Numan defeated the Berber queen Dihya in the Aurès; she was killed.",
+  "importance": 6,
+  "status": "draft",
+  "location": "aures-mountains",
+  "parent": "arab-conquest-of-north-africa",
+  "participants": [
+   {
+    "key": "hassan-ibn-numan",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "dihya",
+    "role": "commander",
+    "side": "Berbers",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Arabs",
+    "result": "won"
+   },
+   {
+    "name": "Berbers",
+    "result": "lost"
+   }
+  ],
+  "body": "The date is uncertain, between about 698 and 703."
+ },
+ {
+  "key": "muawiya-names-yazid-heir",
+  "type": "event",
+  "title": "Muawiya names Yazid as heir",
+  "time": "676",
+  "summary": "Muawiya had the oath sworn to his son Yazid, making the caliphate hereditary.",
+  "importance": 6,
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "muawiya-i",
+    "role": "ruler"
+   },
+   {
+    "key": "yazid-i",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-karbala",
+  "type": "event",
+  "title": "Battle of Karbala",
+  "time": "680-10-10",
+  "summary": "Husayn, grandson of the Prophet, and about seventy companions were killed by the army of Yazid's governor at Karbala; Shia Muslims mourn the day as Ashura.",
+  "importance": 10,
+  "location": "karbala",
+  "participants": [
+   {
+    "key": "husayn",
+    "role": "commander",
+    "side": "Husayn",
+    "outcome": "killed"
+   },
+   {
+    "key": "yazid-i",
+    "role": "ruler",
+    "side": "Umayyads",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyad army",
+    "result": "won"
+   },
+   {
+    "name": "Husayn",
+    "result": "killed",
+    "forces": 72
+   }
+  ],
+  "body": "After Muawiya's death the people of Kufa invited Husayn to lead them against Yazid. Husayn set out from Mecca with his family, but the governor Ubayd Allah ibn Ziyad had already crushed the movement in Kufa.\n\nIntercepted at Karbala and cut off from the Euphrates, Husayn refused to swear allegiance. On the tenth of Muharram his small band was killed; the women and his son Ali Zayn al-Abidin were taken to Damascus.\n\nKarbala became the founding tragedy of Shia Islam, commemorated each year at Ashura, and his tomb one of its holiest shrines."
+ },
+ {
+  "key": "second-fitna",
+  "type": "event",
+  "title": "Second Fitna",
+  "time": "680..692",
+  "summary": "The second Muslim civil war, between the Umayyads and Abdullah ibn al-Zubayr's caliphate at Mecca, with the revolts of the Kufans and Mukhtar.",
+  "importance": 8,
+  "location": "arabia",
+  "participants": [
+   {
+    "key": "abdullah-ibn-al-zubayr",
+    "role": "rival caliph",
+    "side": "Zubayrids",
+    "outcome": "killed"
+   },
+   {
+    "key": "abd-al-malik",
+    "role": "caliph",
+    "side": "Umayyads",
+    "outcome": "won"
+   },
+   {
+    "key": "marwan-i",
+    "role": "caliph",
+    "side": "Umayyads"
+   },
+   {
+    "key": "mukhtar",
+    "role": "rebel",
+    "side": "Mukhtar",
+    "outcome": "killed"
+   },
+   {
+    "key": "al-hajjaj",
+    "role": "commander",
+    "side": "Umayyads",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyads",
+    "result": "won"
+   },
+   {
+    "name": "Zubayrids",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "zubayrid-caliphate"
+  ],
+  "ends": [
+   "zubayrid-caliphate"
+  ]
+ },
+ {
+  "key": "siege-of-mecca-683",
+  "type": "event",
+  "title": "Siege of Mecca (683)",
+  "time": "683-09..683-11",
+  "summary": "An Umayyad army besieged Ibn al-Zubayr in Mecca; the Kaaba caught fire, and the siege was lifted when Yazid died.",
+  "importance": 6,
+  "location": "mecca",
+  "parent": "second-fitna",
+  "participants": [
+   {
+    "key": "abdullah-ibn-al-zubayr",
+    "role": "defender",
+    "side": "Zubayrids",
+    "outcome": "won"
+   }
+  ],
+  "places": [
+   {
+    "key": "kaaba",
+    "role": "burned"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-marj-rahit",
+  "type": "event",
+  "title": "Battle of Marj Rahit",
+  "time": "684-08",
+  "summary": "Marwan I and the Kalb tribe defeated the pro-Zubayrid Qays, saving Umayyad rule in Syria.",
+  "importance": 6,
+  "location": "damascus",
+  "parent": "second-fitna",
+  "participants": [
+   {
+    "key": "marwan-i",
+    "role": "commander",
+    "side": "Umayyads",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyads and Kalb",
+    "result": "won"
+   },
+   {
+    "name": "Qays",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-mukhtar",
+  "type": "event",
+  "title": "Revolt of al-Mukhtar",
+  "time": "685..687",
+  "summary": "Mukhtar took Kufa in the name of Muhammad ibn al-Hanafiyya and avenged Husayn on his killers, until Mus'ab ibn al-Zubayr killed him.",
+  "importance": 6,
+  "location": "kufa",
+  "parent": "second-fitna",
+  "participants": [
+   {
+    "key": "mukhtar",
+    "role": "leader",
+    "side": "Mukhtar",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mukhtar",
+    "result": "lost"
+   },
+   {
+    "name": "Zubayrids",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-mecca-692",
+  "type": "event",
+  "title": "Siege of Mecca (692)",
+  "time": "692-03..692-11-04",
+  "summary": "Al-Hajjaj besieged Mecca and killed Ibn al-Zubayr, ending the Second Fitna.",
+  "importance": 7,
+  "location": "mecca",
+  "parent": "second-fitna",
+  "participants": [
+   {
+    "key": "al-hajjaj",
+    "role": "commander",
+    "side": "Umayyads",
+    "outcome": "won"
+   },
+   {
+    "key": "abdullah-ibn-al-zubayr",
+    "role": "defender",
+    "side": "Zubayrids",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyads",
+    "result": "won"
+   },
+   {
+    "name": "Zubayrids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-dome-of-the-rock",
+  "type": "event",
+  "title": "Building of the Dome of the Rock",
+  "time": "c.688..691",
+  "summary": "Abd al-Malik built the Dome of the Rock on the Temple Mount, the oldest surviving great Islamic monument.",
+  "importance": 8,
+  "status": "draft",
+  "location": "dome-of-the-rock",
+  "participants": [
+   {
+    "key": "abd-al-malik",
+    "role": "patron"
+   }
+  ],
+  "body": "The inscription gives 691–692 (AH 72); building is thought to have begun about 688."
+ },
+ {
+  "key": "reforms-of-abd-al-malik",
+  "type": "event",
+  "title": "Reforms of Abd al-Malik",
+  "time": "c.693..697",
+  "summary": "Abd al-Malik made Arabic the language of administration and minted purely Islamic gold and silver coins.",
+  "importance": 7,
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "abd-al-malik",
+    "role": "ruler"
+   }
+  ],
+  "things": [
+   {
+    "key": "dinar-of-abd-al-malik",
+    "role": "minted"
+   }
+  ]
+ },
+ {
+  "key": "goguryeo-sui-wars",
+  "type": "event",
+  "title": "Goguryeo–Sui wars",
+  "time": "598..614",
+  "summary": "Four Sui invasions of Goguryeo, which failed with huge losses and helped bring down the dynasty.",
+  "importance": 8,
+  "location": "liaodong",
+  "participants": [
+   {
+    "key": "yang-guang",
+    "role": "attacker",
+    "side": "Sui",
+    "outcome": "lost"
+   },
+   {
+    "key": "yeongyang-of-goguryeo",
+    "role": "defender",
+    "side": "Goguryeo",
+    "outcome": "won"
+   },
+   {
+    "key": "eulji-mundeok",
+    "role": "commander",
+    "side": "Goguryeo",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goguryeo",
+    "result": "won"
+   },
+   {
+    "name": "Sui",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-salsu",
+  "type": "event",
+  "title": "Battle of Salsu River",
+  "time": "612",
+  "summary": "Eulji Mundeok lured a Sui army towards Pyongyang and destroyed it as it crossed the Salsu river; very few of a reported 305,000 returned.",
+  "importance": 8,
+  "location": "salsu-river",
+  "parent": "goguryeo-sui-wars",
+  "participants": [
+   {
+    "key": "eulji-mundeok",
+    "role": "commander",
+    "side": "Goguryeo",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goguryeo",
+    "result": "won"
+   },
+   {
+    "name": "Sui",
+    "result": "lost",
+    "forces": 305000
+   }
+  ]
+ },
+ {
+  "key": "completion-of-the-grand-canal",
+  "type": "event",
+  "title": "Completion of the Grand Canal",
+  "time": "605..611",
+  "summary": "Yang Guang (Emperor Yang) linked the Yellow River and Yangzi by canals, joining north and south China.",
+  "importance": 8,
+  "location": "grand-canal",
+  "participants": [
+   {
+    "key": "yang-guang",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-the-sui",
+  "type": "event",
+  "title": "Revolts at the end of the Sui",
+  "time": "611..621",
+  "summary": "Famine, conscription and the Korean wars set off revolts across China; Emperor Yang was strangled at Jiangdu in 618.",
+  "importance": 8,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "yang-guang",
+    "role": "ruler",
+    "side": "Sui",
+    "outcome": "killed"
+   },
+   {
+    "key": "li-yuan",
+    "role": "rebel",
+    "side": "Tang",
+    "outcome": "won"
+   },
+   {
+    "key": "li-mi",
+    "role": "rebel"
+   },
+   {
+    "key": "dou-jiande",
+    "role": "rebel",
+    "outcome": "killed"
+   },
+   {
+    "key": "wang-shichong",
+    "role": "rebel",
+    "outcome": "killed"
+   },
+   {
+    "key": "yuwen-huaji",
+    "role": "assassin"
+   }
+  ],
+  "places": [
+   {
+    "key": "jiangdu-palace",
+    "role": "murder of the emperor"
+   }
+  ],
+  "ends": [
+   "sui-dynasty"
+  ]
+ },
+ {
+  "key": "li-yuan-founds-the-tang",
+  "type": "event",
+  "title": "Li Yuan proclaims the Tang dynasty",
+  "time": "618-06-21",
+  "summary": "Li Yuan, who had taken Chang'an in 617, proclaimed himself emperor of the Tang.",
+  "importance": 9,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "li-yuan",
+    "role": "founder"
+   },
+   {
+    "key": "li-shimin",
+    "role": "son"
+   },
+   {
+    "key": "princess-pingyang",
+    "role": "commander"
+   }
+  ],
+  "starts": [
+   "tang-dynasty"
+  ]
+ },
+ {
+  "key": "battle-of-hulao",
+  "type": "event",
+  "title": "Battle of Hulao",
+  "time": "621-05-28",
+  "summary": "Li Shimin, besieging Wang Shichong at Luoyang, crushed the relief army of Dou Jiande at Hulao Pass; both rivals surrendered.",
+  "importance": 8,
+  "location": "hulao-pass",
+  "parent": "fall-of-the-sui",
+  "participants": [
+   {
+    "key": "li-shimin",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   },
+   {
+    "key": "dou-jiande",
+    "role": "commander",
+    "side": "Xia",
+    "outcome": "captured"
+   },
+   {
+    "key": "wang-shichong",
+    "role": "ruler",
+    "side": "Zheng",
+    "outcome": "surrendered"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tang",
+    "result": "won"
+   },
+   {
+    "name": "Xia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "xuanwu-gate-incident",
+  "type": "event",
+  "title": "Xuanwu Gate incident",
+  "time": "626-07-02",
+  "summary": "Li Shimin ambushed and killed his brothers, the crown prince Li Jiancheng and Li Yuanji, at the Xuanwu Gate; his father abdicated to him two months later.",
+  "importance": 8,
+  "location": "xuanwu-gate",
+  "participants": [
+   {
+    "key": "li-shimin",
+    "role": "leader",
+    "outcome": "won"
+   },
+   {
+    "key": "li-jiancheng",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "li-yuanji",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "yuchi-jingde",
+    "role": "fighter"
+   },
+   {
+    "key": "li-yuan",
+    "role": "father"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-taizong",
+  "type": "event",
+  "title": "Accession of Taizong",
+  "time": "626-09-04",
+  "summary": "Li Yuan abdicated and Li Shimin became emperor (Taizong).",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "li-shimin",
+    "role": "new ruler"
+   },
+   {
+    "key": "li-yuan",
+    "role": "abdicating ruler"
+   }
+  ]
+ },
+ {
+  "key": "tang-conquest-of-the-eastern-turks",
+  "type": "event",
+  "title": "Tang conquest of the Eastern Turks",
+  "time": "629..630",
+  "summary": "Li Jing's surprise attack destroyed the Eastern Turkic khaganate and captured Illig Qaghan; the Turks hailed Taizong as 'Heavenly Khagan'.",
+  "importance": 8,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "li-jing",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   },
+   {
+    "key": "illig-qaghan",
+    "role": "ruler",
+    "side": "Turks",
+    "outcome": "captured"
+   },
+   {
+    "key": "li-shimin",
+    "role": "emperor",
+    "side": "Tang",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tang",
+    "result": "won"
+   },
+   {
+    "name": "Eastern Turks",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "first-turkic-khaganate"
+  ]
+ },
+ {
+  "key": "xuanzang-journey",
+  "type": "event",
+  "title": "Journey of Xuanzang",
+  "time": "629..645",
+  "summary": "The monk Xuanzang travelled secretly through Central Asia to India, studied at Nalanda and returned with 657 Buddhist texts.",
+  "importance": 8,
+  "location": "nalanda",
+  "participants": [
+   {
+    "key": "xuanzang",
+    "role": "traveller"
+   },
+   {
+    "key": "harsha",
+    "role": "host"
+   },
+   {
+    "key": "bhaskaravarman",
+    "role": "host"
+   }
+  ],
+  "places": [
+   {
+    "key": "chang-an",
+    "role": "start and return"
+   },
+   {
+    "key": "kannauj",
+    "role": "visited"
+   }
+  ],
+  "things": [
+   {
+    "key": "record-of-the-western-regions",
+    "role": "result"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-wencheng",
+  "type": "event",
+  "title": "Princess Wencheng's marriage to Songtsen Gampo",
+  "time": "641",
+  "summary": "Taizong sent Princess Wencheng to marry the Tibetan emperor, sealing peace after the Tibetan attack on Songzhou in 638.",
+  "importance": 6,
+  "location": "lhasa",
+  "participants": [
+   {
+    "key": "princess-wencheng",
+    "role": "bride"
+   },
+   {
+    "key": "songtsen-gampo",
+    "role": "groom"
+   },
+   {
+    "key": "gar-tongtsen",
+    "role": "envoy"
+   },
+   {
+    "key": "li-shimin",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "unification-of-tibet",
+  "type": "event",
+  "title": "Unification of Tibet",
+  "time": "c.618..c.650",
+  "summary": "Namri Songtsen and his son Songtsen Gampo united the Tibetan clans and conquered Zhangzhung, founding the Tibetan empire.",
+  "importance": 8,
+  "location": "tibetan-plateau",
+  "participants": [
+   {
+    "key": "songtsen-gampo",
+    "role": "founder",
+    "side": "Yarlung",
+    "outcome": "won"
+   },
+   {
+    "key": "gar-tongtsen",
+    "role": "minister"
+   }
+  ],
+  "starts": [
+   "tibetan-empire"
+  ]
+ },
+ {
+  "key": "tang-campaigns-in-the-western-regions",
+  "type": "event",
+  "title": "Tang campaigns in the Western Regions",
+  "time": "640..648",
+  "summary": "Tang armies took Gaochang (640), Karasahr and Kucha and set up the Protectorate General to Pacify the West.",
+  "importance": 7,
+  "location": "tarim-basin",
+  "participants": [
+   {
+    "key": "li-shimin",
+    "role": "emperor",
+    "side": "Tang",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tang",
+    "result": "won"
+   },
+   {
+    "name": "Oasis kingdoms",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "goguryeo-tang-war-645",
+  "type": "event",
+  "title": "Taizong's invasion of Goguryeo",
+  "time": "645",
+  "summary": "Taizong took many Liaodong forts but failed before Ansi fortress and withdrew.",
+  "importance": 7,
+  "location": "liaodong",
+  "participants": [
+   {
+    "key": "li-shimin",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "lost"
+   },
+   {
+    "key": "yeon-gaesomun",
+    "role": "ruler",
+    "side": "Goguryeo",
+    "outcome": "won"
+   },
+   {
+    "key": "yang-manchun",
+    "role": "defender",
+    "side": "Goguryeo",
+    "outcome": "won"
+   },
+   {
+    "key": "li-shiji",
+    "role": "commander",
+    "side": "Tang"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goguryeo",
+    "result": "held"
+   },
+   {
+    "name": "Tang",
+    "result": "withdrew"
+   }
+  ],
+  "places": [
+   {
+    "key": "ansi-fortress",
+    "role": "siege"
+   },
+   {
+    "key": "liaodong-city",
+    "role": "taken"
+   }
+  ]
+ },
+ {
+  "key": "tang-conquest-of-the-western-turks",
+  "type": "event",
+  "title": "Tang conquest of the Western Turks",
+  "time": "657",
+  "summary": "Su Dingfang defeated Ashina Helu near the Irtysh, and the Western Turkic lands became Tang protectorates.",
+  "importance": 7,
+  "location": "altai",
+  "participants": [
+   {
+    "key": "su-dingfang",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tang",
+    "result": "won"
+   },
+   {
+    "name": "Western Turks",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "western-turkic-khaganate"
+  ]
+ },
+ {
+  "key": "tang-code-issued",
+  "type": "event",
+  "title": "Tang Code promulgated",
+  "time": "624",
+  "summary": "Gaozu issued the Tang legal code; with Zhangsun Wuji's commentary of 653 it became the model for East Asian law.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "li-yuan",
+    "role": "ruler"
+   },
+   {
+    "key": "zhangsun-wuji",
+    "role": "commentator"
+   }
+  ],
+  "things": [
+   {
+    "key": "tang-code",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "wu-zetian-becomes-empress",
+  "type": "event",
+  "title": "Wu Zetian becomes empress",
+  "time": "655",
+  "summary": "Gaozong deposed Empress Wang and made Wu Zhao empress; she soon dominated the court.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "wu-zetian",
+    "role": "empress",
+    "outcome": "won"
+   },
+   {
+    "key": "gaozong-of-tang",
+    "role": "emperor"
+   },
+   {
+    "key": "zhangsun-wuji",
+    "role": "opponent",
+    "outcome": "exiled"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-dafei-river",
+  "type": "event",
+  "title": "Battle of Dafei River",
+  "time": "670",
+  "summary": "The Tibetans under Gar Trinring crushed the Tang army of Xue Rengui near Kokonor and took the Tarim garrisons.",
+  "importance": 6,
+  "location": "tibetan-plateau",
+  "participants": [
+   {
+    "key": "xue-rengui",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tibetan Empire",
+    "result": "won"
+   },
+   {
+    "name": "Tang",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ilterish-revolt",
+  "type": "event",
+  "title": "Revolt of Ilterish Qaghan",
+  "time": "682",
+  "summary": "Ashina Qutlugh (Ilterish) and his adviser Tonyukuk rose against the Tang and restored the Turkic khaganate.",
+  "importance": 7,
+  "location": "otuken",
+  "participants": [
+   {
+    "key": "ilterish-qaghan",
+    "role": "leader",
+    "side": "Turks",
+    "outcome": "won"
+   },
+   {
+    "key": "tonyukuk",
+    "role": "adviser",
+    "side": "Turks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Turks",
+    "result": "won"
+   },
+   {
+    "name": "Tang",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "second-turkic-khaganate"
+  ]
+ },
+ {
+  "key": "wu-zetian-proclaims-the-zhou",
+  "type": "event",
+  "title": "Wu Zetian proclaims the Zhou dynasty",
+  "time": "690-10-16",
+  "summary": "Wu Zetian deposed her son Ruizong and took the throne as emperor of a new Zhou dynasty, the only woman to rule China in her own name.",
+  "importance": 9,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "wu-zetian",
+    "role": "new ruler",
+    "outcome": "won"
+   },
+   {
+    "key": "ruizong-of-tang",
+    "role": "deposed ruler"
+   }
+  ],
+  "starts": [
+   "wu-zhou"
+  ]
+ },
+ {
+  "key": "longmen-vairocana-carved",
+  "type": "event",
+  "title": "Carving of the Longmen Vairocana",
+  "time": "672..675",
+  "summary": "The 17-metre Vairocana Buddha of Fengxian cave at Longmen was carved with funds from Empress Wu.",
+  "importance": 6,
+  "location": "longmen-grottoes",
+  "participants": [
+   {
+    "key": "wu-zetian",
+    "role": "patron"
+   },
+   {
+    "key": "gaozong-of-tang",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-daming-palace",
+  "type": "event",
+  "title": "Building of the Daming Palace",
+  "time": "634..663",
+  "summary": "The great palace north-east of Chang'an, begun by Taizong for his father and enlarged by Gaozong, became the seat of the Tang court.",
+  "importance": 6,
+  "location": "daming-palace",
+  "participants": [
+   {
+    "key": "li-shimin",
+    "role": "patron"
+   },
+   {
+    "key": "gaozong-of-tang",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "big-wild-goose-pagoda-built",
+  "type": "event",
+  "title": "Building of the Big Wild Goose Pagoda",
+  "time": "652",
+  "summary": "Gaozong built a pagoda at the Da Ci'en temple to keep the scriptures Xuanzang brought from India.",
+  "importance": 5,
+  "location": "big-wild-goose-pagoda",
+  "participants": [
+   {
+    "key": "xuanzang",
+    "role": "abbot"
+   },
+   {
+    "key": "gaozong-of-tang",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "goguryeo-coup-642",
+  "type": "event",
+  "title": "Yeon Gaesomun's coup",
+  "time": "642",
+  "summary": "Yeon Gaesomun killed King Yeongnyu and about a hundred officials and ruled Goguryeo as dictator through Bojang.",
+  "importance": 6,
+  "location": "pyongyang",
+  "participants": [
+   {
+    "key": "yeon-gaesomun",
+    "role": "leader",
+    "outcome": "won"
+   },
+   {
+    "key": "yeongnyu-of-goguryeo",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "bojang-of-goguryeo",
+    "role": "puppet"
+   }
+  ]
+ },
+ {
+  "key": "silla-tang-alliance",
+  "type": "event",
+  "title": "Silla–Tang alliance",
+  "time": "648",
+  "summary": "Kim Chunchu (later King Muyeol) went to Chang'an and agreed an alliance with Taizong against Baekje and Goguryeo.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "muyeol-of-silla",
+    "role": "envoy"
+   },
+   {
+    "key": "li-shimin",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-baekje",
+  "type": "event",
+  "title": "Silla and Tang conquer Baekje",
+  "time": "660-07..660-08",
+  "summary": "A Tang fleet under Su Dingfang and the Silla army of Kim Yushin took Sabi; King Uija surrendered.",
+  "importance": 8,
+  "location": "sabi",
+  "participants": [
+   {
+    "key": "kim-yushin",
+    "role": "commander",
+    "side": "Silla",
+    "outcome": "won"
+   },
+   {
+    "key": "su-dingfang",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   },
+   {
+    "key": "uija-of-baekje",
+    "role": "ruler",
+    "side": "Baekje",
+    "outcome": "captured"
+   },
+   {
+    "key": "gyebaek",
+    "role": "commander",
+    "side": "Baekje",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Silla and Tang",
+    "result": "won"
+   },
+   {
+    "name": "Baekje",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "baekje"
+  ]
+ },
+ {
+  "key": "battle-of-hwangsanbeol",
+  "type": "event",
+  "title": "Battle of Hwangsanbeol",
+  "time": "660-07",
+  "summary": "General Gyebaek and 5,000 men died fighting Kim Yushin's 50,000 on the way to Sabi.",
+  "importance": 6,
+  "location": "hwangsanbeol",
+  "parent": "fall-of-baekje",
+  "participants": [
+   {
+    "key": "gyebaek",
+    "role": "commander",
+    "side": "Baekje",
+    "outcome": "killed"
+   },
+   {
+    "key": "kim-yushin",
+    "role": "commander",
+    "side": "Silla",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Silla",
+    "result": "won",
+    "forces": 50000
+   },
+   {
+    "name": "Baekje",
+    "result": "lost",
+    "forces": 5000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-baekgang",
+  "type": "event",
+  "title": "Battle of Baekgang",
+  "time": "663-10",
+  "summary": "The Tang and Silla fleets destroyed the Yamato fleet sent to restore Baekje at the mouth of the Geum river.",
+  "importance": 7,
+  "location": "baekgang",
+  "participants": [
+   {
+    "key": "liu-rengui",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   },
+   {
+    "key": "buyeo-pung",
+    "role": "pretender",
+    "side": "Baekje",
+    "outcome": "fled"
+   },
+   {
+    "key": "tenji",
+    "role": "ruler",
+    "side": "Yamato",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tang and Silla",
+    "result": "won"
+   },
+   {
+    "name": "Yamato and Baekje",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "baekje-restoration"
+  ]
+ },
+ {
+  "key": "fall-of-goguryeo",
+  "type": "event",
+  "title": "Tang and Silla conquer Goguryeo",
+  "time": "666..668-10",
+  "summary": "After Yeon Gaesomun's death his sons quarrelled; Tang and Silla armies took Pyongyang and King Bojang surrendered.",
+  "importance": 8,
+  "location": "pyongyang",
+  "participants": [
+   {
+    "key": "li-shiji",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   },
+   {
+    "key": "kim-yushin",
+    "role": "commander",
+    "side": "Silla",
+    "outcome": "won"
+   },
+   {
+    "key": "bojang-of-goguryeo",
+    "role": "ruler",
+    "side": "Goguryeo",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tang and Silla",
+    "result": "won"
+   },
+   {
+    "name": "Goguryeo",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "goguryeo"
+  ]
+ },
+ {
+  "key": "silla-tang-war",
+  "type": "event",
+  "title": "Silla–Tang War",
+  "time": "670..676",
+  "summary": "Silla drove the Tang out of the peninsula south of the Taedong river, uniting most of Korea.",
+  "importance": 7,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "munmu-of-silla",
+    "role": "ruler",
+    "side": "Silla",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Silla",
+    "result": "won"
+   },
+   {
+    "name": "Tang",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-balhae",
+  "type": "event",
+  "title": "Dae Joyeong establishes Balhae",
+  "time": "698",
+  "summary": "Dae Joyeong, a former Goguryeo general, defeated a Zhou army at Tianmenling and founded the kingdom of Jin, later Balhae.",
+  "importance": 6,
+  "location": "manchuria",
+  "participants": [
+   {
+    "key": "dae-joyeong",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "balhae"
+  ]
+ },
+ {
+  "key": "isshi-incident",
+  "type": "event",
+  "title": "Isshi incident",
+  "time": "645-07-10",
+  "summary": "Prince Naka no Ōe (Tenji) and Nakatomi no Kamatari killed Soga no Iruka at court; his father Emishi killed himself the next day.",
+  "importance": 7,
+  "location": "asuka",
+  "participants": [
+   {
+    "key": "tenji",
+    "role": "leader",
+    "outcome": "won"
+   },
+   {
+    "key": "nakatomi-no-kamatari",
+    "role": "plotter",
+    "outcome": "won"
+   },
+   {
+    "key": "soga-no-iruka",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "soga-no-emishi",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "kogyoku",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "taika-reform-issued",
+  "type": "event",
+  "title": "Taika Reform",
+  "time": "646-01",
+  "summary": "Edicts of Emperor Kōtoku began remodelling Japan on the Tang state: land to the state, provinces and districts, census and taxes.",
+  "importance": 8,
+  "location": "naniwa",
+  "participants": [
+   {
+    "key": "kotoku",
+    "role": "ruler"
+   },
+   {
+    "key": "tenji",
+    "role": "crown prince"
+   },
+   {
+    "key": "nakatomi-no-kamatari",
+    "role": "minister"
+   }
+  ],
+  "things": [
+   {
+    "key": "taika-reform",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "jinshin-war",
+  "type": "event",
+  "title": "Jinshin War",
+  "time": "672-07..672-08",
+  "summary": "Prince Ōama (Tenmu) defeated his nephew Emperor Kōbun in a succession war; Kōbun killed himself.",
+  "importance": 7,
+  "location": "otsu",
+  "participants": [
+   {
+    "key": "tenmu",
+    "role": "rebel",
+    "side": "Oama",
+    "outcome": "won"
+   },
+   {
+    "key": "kobun",
+    "role": "ruler",
+    "side": "Omi court",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Prince Oama",
+    "result": "won"
+   },
+   {
+    "name": "Omi court",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "move-to-fujiwara-kyo",
+  "type": "event",
+  "title": "Move to Fujiwara-kyō",
+  "time": "694-12",
+  "summary": "Empress Jitō moved the court to Fujiwara-kyō, Japan's first capital laid out on a Chinese grid.",
+  "importance": 6,
+  "location": "fujiwara-kyo",
+  "participants": [
+   {
+    "key": "jito",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "horyuji-rebuilt",
+  "type": "event",
+  "title": "Rebuilding of Hōryū-ji",
+  "time": "c.670..c.711",
+  "summary": "After a fire in 670 Hōryū-ji was rebuilt; its golden hall and pagoda are the oldest wooden buildings in the world.",
+  "importance": 6,
+  "location": "horyu-ji"
+ },
+ {
+  "key": "seventeen-article-constitution-issued",
+  "type": "event",
+  "title": "Seventeen-article constitution issued",
+  "time": "604",
+  "summary": "Moral code for officials attributed to Prince Shōtoku, urging harmony, Buddhism and obedience to the ruler.",
+  "importance": 6,
+  "status": "draft",
+  "location": "asuka",
+  "participants": [
+   {
+    "key": "prince-shotoku",
+    "role": "author"
+   },
+   {
+    "key": "suiko",
+    "role": "ruler"
+   }
+  ],
+  "things": [
+   {
+    "key": "seventeen-article-constitution",
+    "role": "issued"
+   }
+  ],
+  "body": "Known from the Nihon Shoki (720); some historians doubt that Shōtoku wrote it."
+ },
+ {
+  "key": "ono-no-imoko-embassy",
+  "type": "event",
+  "title": "Embassy of Ono no Imoko to the Sui",
+  "time": "607",
+  "summary": "Japan's envoy brought a letter from 'the Son of Heaven where the sun rises' to 'the Son of Heaven where the sun sets', angering Emperor Yang.",
+  "importance": 5,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "ono-no-imoko",
+    "role": "envoy"
+   },
+   {
+    "key": "prince-shotoku",
+    "role": "sender"
+   },
+   {
+    "key": "yang-guang",
+    "role": "receiver"
+   }
+  ]
+ },
+ {
+  "key": "harsha-accession",
+  "type": "event",
+  "title": "Accession of Harsha",
+  "time": "606",
+  "summary": "After his brother Rajyavardhana was killed by Shashanka, Harsha became king of Thanesar and soon of Kannauj; his era begins in 606.",
+  "importance": 7,
+  "location": "thanesar",
+  "participants": [
+   {
+    "key": "harsha",
+    "role": "new ruler"
+   },
+   {
+    "key": "rajyavardhana",
+    "role": "murdered predecessor",
+    "outcome": "killed"
+   },
+   {
+    "key": "shashanka",
+    "role": "enemy"
+   },
+   {
+    "key": "rajyashri",
+    "role": "sister"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-narmada",
+  "type": "event",
+  "title": "Battle of the Narmada",
+  "time": "c.618..c.619",
+  "summary": "Pulakeshin II stopped Harsha's advance into the Deccan on the Narmada river.",
+  "importance": 7,
+  "status": "draft",
+  "location": "narmada",
+  "participants": [
+   {
+    "key": "pulakeshin-ii",
+    "role": "commander",
+    "side": "Chalukyas",
+    "outcome": "won"
+   },
+   {
+    "key": "harsha",
+    "role": "commander",
+    "side": "Vardhanas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Chalukyas",
+    "result": "won"
+   },
+   {
+    "name": "Vardhanas",
+    "result": "lost"
+   }
+  ],
+  "body": "The date is uncertain; proposals range from 612 to 637."
+ },
+ {
+  "key": "chalukya-pallava-wars",
+  "type": "event",
+  "title": "Chalukya–Pallava wars",
+  "time": "c.617..c.680",
+  "summary": "Long wars between the Chalukyas of Badami and the Pallavas of Kanchi for the Deccan and Tamil country.",
+  "importance": 7,
+  "location": "deccan",
+  "participants": [
+   {
+    "key": "pulakeshin-ii",
+    "role": "leader",
+    "side": "Chalukyas",
+    "outcome": "killed"
+   },
+   {
+    "key": "narasimhavarman-i",
+    "role": "leader",
+    "side": "Pallavas",
+    "outcome": "won"
+   },
+   {
+    "key": "vikramaditya-i",
+    "role": "leader",
+    "side": "Chalukyas"
+   },
+   {
+    "key": "mahendravarman-i",
+    "role": "leader",
+    "side": "Pallavas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Chalukyas",
+    "result": "drew"
+   },
+   {
+    "name": "Pallavas",
+    "result": "drew"
+   }
+  ]
+ },
+ {
+  "key": "pallava-capture-of-badami",
+  "type": "event",
+  "title": "Pallava capture of Badami",
+  "time": "642",
+  "summary": "Narasimhavarman I defeated and killed Pulakeshin II and took Badami, earning the title Vatapikonda.",
+  "importance": 7,
+  "location": "badami",
+  "parent": "chalukya-pallava-wars",
+  "participants": [
+   {
+    "key": "narasimhavarman-i",
+    "role": "commander",
+    "side": "Pallavas",
+    "outcome": "won"
+   },
+   {
+    "key": "pulakeshin-ii",
+    "role": "defender",
+    "side": "Chalukyas",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Pallavas",
+    "result": "won"
+   },
+   {
+    "name": "Chalukyas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "harsha-assembly-at-kannauj",
+  "type": "event",
+  "title": "Assembly at Kannauj",
+  "time": "643",
+  "summary": "Harsha held a great religious assembly at Kannauj in honour of Xuanzang, followed by the quinquennial alms-giving at Prayaga.",
+  "importance": 6,
+  "location": "kannauj",
+  "participants": [
+   {
+    "key": "harsha",
+    "role": "host"
+   },
+   {
+    "key": "xuanzang",
+    "role": "guest"
+   },
+   {
+    "key": "bhaskaravarman",
+    "role": "guest"
+   }
+  ]
+ },
+ {
+  "key": "death-of-harsha",
+  "type": "event",
+  "title": "Death of Harsha",
+  "time": "647",
+  "summary": "Harsha died without heir and his empire broke up.",
+  "importance": 7,
+  "location": "kannauj",
+  "participants": [
+   {
+    "key": "harsha",
+    "role": "the person",
+    "outcome": "died"
+   }
+  ],
+  "ends": [
+   "vardhana-kingdom"
+  ]
+ },
+ {
+  "key": "brahmagupta-writes",
+  "type": "event",
+  "title": "Brahmagupta writes the Brahmasphutasiddhanta",
+  "time": "628",
+  "summary": "Brahmagupta finished his treatise at Bhillamala, giving rules for zero and negative numbers.",
+  "importance": 7,
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "brahmagupta",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "brahmasphutasiddhanta",
+    "role": "written"
+   }
+  ]
+ },
+ {
+  "key": "shore-temple-and-rathas",
+  "type": "event",
+  "title": "Pallava monuments of Mahabalipuram",
+  "time": "c.630..c.700",
+  "summary": "The rock-cut rathas, the relief of the Descent of the Ganges and later the Shore Temple were made at the Pallava port of Mahabalipuram.",
+  "importance": 6,
+  "location": "mahabalipuram",
+  "participants": [
+   {
+    "key": "narasimhavarman-i",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "srivijaya-founding-expedition",
+  "type": "event",
+  "title": "Jayanasa's expedition",
+  "time": "682-04..682-06",
+  "summary": "The Kedukan Bukit inscription records Dapunta Hyang Jayanasa's sacred journey with 20,000 men that founded the power of Srivijaya.",
+  "importance": 7,
+  "location": "kedukan-bukit",
+  "participants": [
+   {
+    "key": "jayanasa",
+    "role": "founder"
+   }
+  ],
+  "things": [
+   {
+    "key": "kedukan-bukit-inscription",
+    "role": "record"
+   }
+  ]
+ },
+ {
+  "key": "yijing-at-srivijaya",
+  "type": "event",
+  "title": "Yijing's voyage",
+  "time": "671..695",
+  "summary": "The monk Yijing sailed to India, studied at Nalanda and stayed years in Srivijaya, describing it as a centre of Buddhist learning.",
+  "importance": 5,
+  "location": "palembang",
+  "participants": [
+   {
+    "key": "yijing",
+    "role": "traveller"
+   }
+  ],
+  "places": [
+   {
+    "key": "nalanda",
+    "role": "studied"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-chester",
+  "type": "event",
+  "title": "Battle of Chester",
+  "time": "c.615",
+  "summary": "Æthelfrith of Bernicia defeated the Britons at Chester and massacred the monks of Bangor.",
+  "importance": 6,
+  "status": "draft",
+  "location": "mercia-region",
+  "participants": [
+   {
+    "key": "aethelfrith",
+    "role": "commander",
+    "side": "Northumbrians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Northumbrians",
+    "result": "won"
+   },
+   {
+    "name": "Britons",
+    "result": "lost"
+   }
+  ],
+  "body": "Dated between 613 and 616."
+ },
+ {
+  "key": "battle-of-the-river-idle",
+  "type": "event",
+  "title": "Battle of the River Idle",
+  "time": "616",
+  "summary": "Rædwald of East Anglia defeated and killed Æthelfrith, putting Edwin on the Northumbrian throne.",
+  "importance": 6,
+  "location": "northumbria-region",
+  "participants": [
+   {
+    "key": "aethelfrith",
+    "role": "commander",
+    "side": "Northumbrians",
+    "outcome": "killed"
+   },
+   {
+    "key": "edwin-of-northumbria",
+    "role": "exile",
+    "side": "East Angles",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "East Angles",
+    "result": "won"
+   },
+   {
+    "name": "Northumbrians",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "northumbria"
+  ]
+ },
+ {
+  "key": "conversion-of-edwin",
+  "type": "event",
+  "title": "Conversion of Edwin",
+  "time": "627-04-12",
+  "summary": "Paulinus baptised King Edwin at York.",
+  "importance": 6,
+  "location": "eboracum",
+  "participants": [
+   {
+    "key": "edwin-of-northumbria",
+    "role": "convert"
+   },
+   {
+    "key": "paulinus-of-york",
+    "role": "baptiser"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-hatfield-chase",
+  "type": "event",
+  "title": "Battle of Hatfield Chase",
+  "time": "633-10-15",
+  "summary": "Penda of Mercia and Cadwallon of Gwynedd defeated and killed Edwin.",
+  "importance": 6,
+  "location": "hatfield-chase",
+  "participants": [
+   {
+    "key": "penda",
+    "role": "commander",
+    "side": "Mercians and Britons",
+    "outcome": "won"
+   },
+   {
+    "key": "cadwallon",
+    "role": "commander",
+    "side": "Mercians and Britons",
+    "outcome": "won"
+   },
+   {
+    "key": "edwin-of-northumbria",
+    "role": "commander",
+    "side": "Northumbrians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mercia and Gwynedd",
+    "result": "won"
+   },
+   {
+    "name": "Northumbria",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-heavenfield",
+  "type": "event",
+  "title": "Battle of Heavenfield",
+  "time": "634",
+  "summary": "Oswald, after setting up a wooden cross, defeated and killed Cadwallon near Hadrian's Wall.",
+  "importance": 6,
+  "location": "heavenfield",
+  "participants": [
+   {
+    "key": "oswald-of-northumbria",
+    "role": "commander",
+    "side": "Northumbrians",
+    "outcome": "won"
+   },
+   {
+    "key": "cadwallon",
+    "role": "commander",
+    "side": "Britons",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Northumbria",
+    "result": "won"
+   },
+   {
+    "name": "Gwynedd",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-lindisfarne",
+  "type": "event",
+  "title": "Founding of Lindisfarne",
+  "time": "635",
+  "summary": "Aidan, sent from Iona at Oswald's request, founded the monastery of Lindisfarne.",
+  "importance": 6,
+  "location": "lindisfarne",
+  "participants": [
+   {
+    "key": "aidan-of-lindisfarne",
+    "role": "founder"
+   },
+   {
+    "key": "oswald-of-northumbria",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-maserfield",
+  "type": "event",
+  "title": "Battle of Maserfield",
+  "time": "642-08-05",
+  "summary": "Penda defeated and killed Oswald, who was dismembered and venerated as a saint.",
+  "importance": 6,
+  "location": "maserfield",
+  "participants": [
+   {
+    "key": "penda",
+    "role": "commander",
+    "side": "Mercians",
+    "outcome": "won"
+   },
+   {
+    "key": "oswald-of-northumbria",
+    "role": "commander",
+    "side": "Northumbrians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mercia",
+    "result": "won"
+   },
+   {
+    "name": "Northumbria",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-winwaed",
+  "type": "event",
+  "title": "Battle of the Winwaed",
+  "time": "655-11-15",
+  "summary": "Oswiu defeated and killed Penda, ending the last great pagan power in England.",
+  "importance": 7,
+  "location": "winwaed",
+  "participants": [
+   {
+    "key": "oswiu",
+    "role": "commander",
+    "side": "Northumbrians",
+    "outcome": "won"
+   },
+   {
+    "key": "penda",
+    "role": "commander",
+    "side": "Mercians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Northumbria",
+    "result": "won"
+   },
+   {
+    "name": "Mercia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "synod-of-whitby",
+  "type": "event",
+  "title": "Synod of Whitby",
+  "time": "664",
+  "summary": "Oswiu chose the Roman date of Easter over the Irish, after Wilfrid argued that Rome held the keys of Peter.",
+  "importance": 7,
+  "location": "whitby",
+  "participants": [
+   {
+    "key": "oswiu",
+    "role": "judge"
+   },
+   {
+    "key": "wilfrid",
+    "role": "advocate",
+    "side": "Roman party",
+    "outcome": "won"
+   },
+   {
+    "key": "hilda-of-whitby",
+    "role": "host"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Roman party",
+    "result": "won"
+   },
+   {
+    "name": "Irish party",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "mission-of-theodore",
+  "type": "event",
+  "title": "Theodore's mission to England",
+  "time": "669..690",
+  "summary": "Theodore of Tarsus, sent by Pope Vitalian, organised the English church into dioceses and founded the Canterbury school.",
+  "importance": 6,
+  "location": "canterbury",
+  "participants": [
+   {
+    "key": "theodore-of-tarsus",
+    "role": "archbishop"
+   },
+   {
+    "key": "hadrian-of-canterbury",
+    "role": "abbot"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-nechtansmere",
+  "type": "event",
+  "title": "Battle of Nechtansmere",
+  "time": "685-05-20",
+  "summary": "The Pictish king Bridei son of Beli defeated and killed Ecgfrith of Northumbria, ending Northumbrian rule in the north.",
+  "importance": 7,
+  "location": "nechtansmere",
+  "participants": [
+   {
+    "key": "bridei-son-of-beli",
+    "role": "commander",
+    "side": "Picts",
+    "outcome": "won"
+   },
+   {
+    "key": "ecgfrith",
+    "role": "commander",
+    "side": "Northumbrians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Picts",
+    "result": "won"
+   },
+   {
+    "name": "Northumbria",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-jarrow",
+  "type": "event",
+  "title": "Founding of Monkwearmouth–Jarrow",
+  "time": "674..685",
+  "summary": "Benedict Biscop founded the twin monasteries of Wearmouth (674) and Jarrow (681–685), filling them with books from Rome; Bede entered as a boy.",
+  "importance": 6,
+  "location": "jarrow",
+  "participants": [
+   {
+    "key": "benedict-biscop",
+    "role": "founder"
+   },
+   {
+    "key": "bede",
+    "role": "pupil"
+   },
+   {
+    "key": "ecgfrith",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "synod-of-birr",
+  "type": "event",
+  "title": "Synod of Birr",
+  "time": "697",
+  "summary": "Adomnán had the Law of Innocents proclaimed by kings and clergy of Ireland and Scotland.",
+  "importance": 5,
+  "location": "iona",
+  "participants": [
+   {
+    "key": "adomnan",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "law-of-innocents",
+    "role": "proclaimed"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-wogastisburg",
+  "type": "event",
+  "title": "Battle of Wogastisburg",
+  "time": "631",
+  "summary": "Samo's Slavs defeated the Frankish army of Dagobert I.",
+  "importance": 6,
+  "location": "wogastisburg",
+  "participants": [
+   {
+    "key": "samo",
+    "role": "commander",
+    "side": "Slavs",
+    "outcome": "won"
+   },
+   {
+    "key": "dagobert-i",
+    "role": "ruler",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "dervan",
+    "role": "ally",
+    "side": "Slavs"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Slavs",
+    "result": "won"
+   },
+   {
+    "name": "Franks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "samo-elected-king",
+  "type": "event",
+  "title": "Samo becomes king of the Slavs",
+  "time": "623",
+  "summary": "The Frankish merchant Samo led the Slavs in revolt against the Avars and was chosen king.",
+  "importance": 5,
+  "location": "bohemia",
+  "participants": [
+   {
+    "key": "samo",
+    "role": "leader",
+    "outcome": "won"
+   }
+  ],
+  "starts": [
+   "samo-realm"
+  ]
+ },
+ {
+  "key": "edict-of-paris",
+  "type": "event",
+  "title": "Edict of Paris",
+  "time": "614-10-18",
+  "summary": "Chlothar II, sole king of the Franks, confirmed the rights of the church and the nobles.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "chlothar-ii",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-brunhilda",
+  "type": "event",
+  "title": "Execution of Brunhilda",
+  "time": "613",
+  "summary": "Chlothar II captured the aged queen Brunhilda and had her torn apart by horses, uniting the Frankish kingdoms.",
+  "importance": 6,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "brunhilda",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "chlothar-ii",
+    "role": "executioner",
+    "outcome": "won"
+   },
+   {
+    "key": "pepin-of-landen",
+    "role": "ally"
+   },
+   {
+    "key": "arnulf-of-metz",
+    "role": "ally"
+   }
+  ]
+ },
+ {
+  "key": "coup-of-grimoald",
+  "type": "event",
+  "title": "Coup of Grimoald",
+  "time": "c.656..c.662",
+  "summary": "The mayor Grimoald had his son crowned as Childebert the Adopted in Austrasia; both were later killed.",
+  "importance": 5,
+  "status": "draft",
+  "location": "metz",
+  "participants": [
+   {
+    "key": "grimoald-the-elder",
+    "role": "plotter",
+    "outcome": "killed"
+   },
+   {
+    "key": "childebert-the-adopted",
+    "role": "king"
+   }
+  ],
+  "body": "The chronology of the coup is disputed."
+ },
+ {
+  "key": "battle-of-tertry",
+  "type": "event",
+  "title": "Battle of Tertry",
+  "time": "687",
+  "summary": "Pepin of Herstal, mayor of Austrasia, defeated the Neustrians and became master of all the Frankish kingdoms.",
+  "importance": 7,
+  "location": "tertry",
+  "participants": [
+   {
+    "key": "pepin-of-herstal",
+    "role": "commander",
+    "side": "Austrasians",
+    "outcome": "won"
+   },
+   {
+    "key": "theuderic-iii",
+    "role": "king",
+    "side": "Neustrians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Austrasia",
+    "result": "won"
+   },
+   {
+    "name": "Neustria",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-ebroin",
+  "type": "event",
+  "title": "Assassination of Ebroin",
+  "time": "680",
+  "summary": "Ebroin, mayor of the palace of Neustria, was killed by a Frankish lord.",
+  "importance": 5,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "ebroin",
+    "role": "victim",
+    "outcome": "killed"
+   }
+  ]
+ },
+ {
+  "key": "suintila-expels-the-byzantines",
+  "type": "event",
+  "title": "Suintila expels the Byzantines",
+  "time": "c.624",
+  "summary": "King Suintila took the last Byzantine towns in Spain, becoming the first Visigoth to rule the whole peninsula.",
+  "importance": 6,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "suintila",
+    "role": "commander",
+    "side": "Visigoths",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Visigoths",
+    "result": "won"
+   },
+   {
+    "name": "Eastern Roman Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "fourth-council-of-toledo",
+  "type": "event",
+  "title": "Fourth Council of Toledo",
+  "time": "633-12-05",
+  "summary": "Isidore of Seville presided over a council that set rules for the election of kings and for the church.",
+  "importance": 6,
+  "location": "toledo",
+  "participants": [
+   {
+    "key": "isidore-of-seville",
+    "role": "presiding"
+   },
+   {
+    "key": "sisenand",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "liber-iudiciorum-issued",
+  "type": "event",
+  "title": "Liber Iudiciorum issued",
+  "time": "654",
+  "summary": "Recceswinth issued a single law code for Goths and Romans.",
+  "importance": 6,
+  "location": "toledo",
+  "participants": [
+   {
+    "key": "recceswinth",
+    "role": "ruler"
+   }
+  ],
+  "things": [
+   {
+    "key": "liber-iudiciorum",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-paul",
+  "type": "event",
+  "title": "Revolt of Paul",
+  "time": "673",
+  "summary": "The general Paul rebelled in Septimania and was crushed by King Wamba at Nîmes.",
+  "importance": 5,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "wamba",
+    "role": "ruler",
+    "side": "Wamba",
+    "outcome": "won"
+   },
+   {
+    "key": "julian-of-toledo",
+    "role": "chronicler"
+   }
+  ],
+  "things": [
+   {
+    "key": "history-of-wamba",
+    "role": "record"
+   }
+  ]
+ },
+ {
+  "key": "edict-of-rothari-issued",
+  "type": "event",
+  "title": "Edict of Rothari issued",
+  "time": "643-11-22",
+  "summary": "Rothari issued the first written Lombard law.",
+  "importance": 6,
+  "location": "pavia",
+  "participants": [
+   {
+    "key": "rothari",
+    "role": "ruler"
+   }
+  ],
+  "things": [
+   {
+    "key": "edict-of-rothari",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "constans-ii-in-italy",
+  "type": "event",
+  "title": "Constans II's Italian campaign",
+  "time": "663",
+  "summary": "Constans II landed in Italy, failed against Benevento, visited Rome and settled at Syracuse.",
+  "importance": 5,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "constans-ii",
+    "role": "commander",
+    "side": "Romans",
+    "outcome": "lost"
+   },
+   {
+    "key": "grimoald-i",
+    "role": "ruler",
+    "side": "Lombards",
+    "outcome": "won"
+   }
+  ],
+  "places": [
+   {
+    "key": "rome",
+    "role": "visited"
+   },
+   {
+    "key": "syracuse",
+    "role": "settled"
+   }
+  ]
  }
 ]

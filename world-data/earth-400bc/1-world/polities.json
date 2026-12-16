@@ -2085,7 +2085,7 @@
   "key": "sasanian-empire",
   "type": "state",
   "title": "Sasanian Empire",
-  "time": "224-04..",
+  "time": "224-04..651",
   "summary": "The second Persian empire, founded by Ardashir I, rival of Rome for four centuries.",
   "importance": 9,
   "aliases": [
@@ -2613,7 +2613,7 @@
   "key": "goguryeo",
   "type": "state",
   "title": "Goguryeo",
-  "time": "c.-37..",
+  "time": "c.-37..668-10",
   "summary": "Kingdom of Manchuria and northern Korea, the largest of the Three Kingdoms of Korea.",
   "importance": 7,
   "fields": {
@@ -2634,7 +2634,7 @@
   "key": "baekje",
   "type": "state",
   "title": "Baekje",
-  "time": "c.-18..",
+  "time": "c.-18..660-08",
   "summary": "Kingdom of south-west Korea, which passed Buddhism and writing on to Japan.",
   "importance": 5,
   "fields": {
@@ -2674,7 +2674,7 @@
  {
   "key": "yamato-kingdom",
   "type": "state",
-  "title": "Yamato kingdom",
+  "title": "Yamato kingdom (Japan)",
   "time": "c.300..",
   "summary": "Confederation of chiefs in the Nara basin whose great keyhole tombs mark the Kofun period; the dates of its early kings are legendary.",
   "importance": 6,
@@ -2687,7 +2687,37 @@
      "value": {
       "entry": "asuka"
      },
-     "time": "592.."
+     "time": "592..645"
+    },
+    {
+     "value": {
+      "entry": "naniwa"
+     },
+     "time": "645..655"
+    },
+    {
+     "value": {
+      "entry": "asuka"
+     },
+     "time": "655..667"
+    },
+    {
+     "value": {
+      "entry": "otsu"
+     },
+     "time": "667..672"
+    },
+    {
+     "value": {
+      "entry": "asuka"
+     },
+     "time": "672..694"
+    },
+    {
+     "value": {
+      "entry": "fujiwara-kyo"
+     },
+     "time": "694.."
     }
    ]
   }
@@ -3379,7 +3409,13 @@
      "value": {
       "entry": "daxing"
      },
-     "time": "583.."
+     "time": "583..605"
+    },
+    {
+     "value": {
+      "entry": "luoyang"
+     },
+     "time": "605..618"
     }
    ],
    "government_type": {
@@ -3884,7 +3920,7 @@
   "key": "bernicia",
   "type": "state",
   "title": "Bernicia",
-  "time": "547..c.654",
+  "time": "547..616",
   "summary": "Anglian kingdom on the north-east coast of Britain, later the core of Northumbria.",
   "importance": 4,
   "fields": {
@@ -3994,6 +4030,551 @@
    },
    "religion": {
     "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "medina-state",
+  "type": "state",
+  "title": "Community of Medina",
+  "time": "622-09..632-06-11",
+  "summary": "The Muslim community and state led by Muhammad at Medina from the Hijra to his death.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "yathrib"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "prophetic-community"
+   },
+   "religion": {
+    "entry": "islam"
+   }
+  }
+ },
+ {
+  "key": "rashidun-caliphate",
+  "type": "state",
+  "title": "Rashidun Caliphate",
+  "time": "632-06-12..661-07",
+  "summary": "The caliphate of the four 'rightly guided' successors of Muhammad, which conquered Syria, Iraq, Egypt and Persia.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "yathrib"
+     },
+     "time": "632..656"
+    },
+    {
+     "value": {
+      "entry": "kufa"
+     },
+     "time": "656..661"
+    }
+   ],
+   "government_type": {
+    "entry": "caliphate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "umayyad-caliphate",
+  "type": "state",
+  "title": "Umayyad Caliphate",
+  "time": "661-08..750",
+  "summary": "Caliphate of the Umayyad clan from Damascus, which extended Islam from Spain to the Indus.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "damascus"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "caliphate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "zubayrid-caliphate",
+  "type": "state",
+  "title": "Caliphate of Ibn al-Zubayr",
+  "time": "683..692-11-04",
+  "summary": "Rival caliphate of Abdullah ibn al-Zubayr at Mecca during the Second Fitna.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mecca"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "caliphate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "tang-dynasty",
+  "type": "state",
+  "title": "Tang dynasty",
+  "time": "618-06-21..907",
+  "summary": "Dynasty of the Li family, under which China reached a peak of power and culture, with its capital at Chang'an.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chang-an"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "wu-zhou",
+  "type": "state",
+  "title": "Zhou dynasty of Wu Zetian",
+  "time": "690-10-16..705-02-21",
+  "summary": "The dynasty proclaimed by Wu Zetian, interrupting the Tang, with its capital at Luoyang.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "luoyang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "tibetan-empire",
+  "type": "state",
+  "title": "Tibetan Empire",
+  "time": "c.618..842",
+  "summary": "Empire of the Yarlung kings, which united the Tibetan plateau and fought the Tang for the Silk Road.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lhasa"
+     },
+     "time": "c.633.."
+    }
+   ],
+   "government_type": {
+    "entry": "tibetan-imperial-monarchy"
+   },
+   "religion": {
+    "entry": "tibetan-imperial-cult"
+   }
+  }
+ },
+ {
+  "key": "second-turkic-khaganate",
+  "type": "state",
+  "title": "Second Turkic Khaganate",
+  "time": "682..744",
+  "summary": "Turkic empire restored by Ilterish Qaghan, known from the Orkhon inscriptions.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "otuken"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "turkic-tengri-cult"
+   }
+  }
+ },
+ {
+  "key": "old-great-bulgaria",
+  "type": "state",
+  "title": "Old Great Bulgaria",
+  "time": "c.632..c.668",
+  "summary": "Bulgar khanate of Kubrat between the Don and the Kuban, broken up by the Khazars.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "phanagoria"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "tengrism"
+   }
+  }
+ },
+ {
+  "key": "bulgarian-khanate",
+  "type": "state",
+  "title": "Bulgarian Khanate (First Bulgarian Empire)",
+  "time": "681..1018",
+  "summary": "State founded by Asparukh's Bulgars and the Slavs of Moesia, recognised by Constantinople in 681.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pliska"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "tengrism"
+   }
+  }
+ },
+ {
+  "key": "khazar-khaganate",
+  "type": "state",
+  "title": "Khazar Khaganate",
+  "time": "c.650..969",
+  "summary": "Turkic empire of the lower Volga and North Caucasus, a great trading power and ally of Byzantium.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "atil"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "tengrism"
+   }
+  }
+ },
+ {
+  "key": "samo-realm",
+  "type": "state",
+  "title": "Realm of Samo",
+  "time": "623..658",
+  "summary": "Slavic union led by the Frank Samo against the Avars and Franks.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   },
+   "religion": {
+    "entry": "slavic-religion"
+   }
+  }
+ },
+ {
+  "key": "northumbria",
+  "type": "state",
+  "title": "Northumbria",
+  "time": "616..954",
+  "summary": "Anglian kingdom north of the Humber, formed by uniting Bernicia and Deira, centre of the 'golden age' of Bede.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bamburgh"
+     },
+     "time": "616..c.700"
+    },
+    {
+     "value": {
+      "entry": "eboracum"
+     },
+     "time": "c.700.."
+    }
+   ],
+   "government_type": {
+    "entry": "anglo-saxon-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "mercia",
+  "type": "state",
+  "title": "Mercia",
+  "time": "c.600..918",
+  "summary": "Kingdom of the English midlands, strongest of the kingdoms under Penda and in the eighth century.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lichfield"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "anglo-saxon-kingship"
+   },
+   "religion": {
+    "entry": "anglo-saxon-paganism"
+   }
+  }
+ },
+ {
+  "key": "wessex",
+  "type": "state",
+  "title": "Wessex",
+  "time": "519..886",
+  "summary": "Kingdom of the West Saxons, which later united England.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "winchester"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "anglo-saxon-kingship"
+   },
+   "religion": {
+    "entry": "anglo-saxon-paganism"
+   }
+  }
+ },
+ {
+  "key": "gwynedd",
+  "type": "state",
+  "title": "Gwynedd",
+  "time": "c.450..1283",
+  "summary": "British kingdom of north-west Wales.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "pictish-kingdom",
+  "type": "state",
+  "title": "Kingdom of the Picts (Fortriu)",
+  "time": "c.300..c.900",
+  "summary": "Kingdom of the Picts in northern Scotland.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "gauda-kingdom",
+  "type": "state",
+  "title": "Gauda kingdom",
+  "time": "c.590..c.637",
+  "summary": "Kingdom of Shashanka in Bengal.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "srivijaya",
+  "type": "state",
+  "title": "Srivijaya",
+  "time": "c.671..1025",
+  "summary": "Malay maritime empire of Palembang, which controlled the Strait of Malacca and was a great centre of Buddhism.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "palembang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "balhae",
+  "type": "state",
+  "title": "Balhae",
+  "time": "698..926",
+  "summary": "Kingdom founded by Dae Joyeong in Manchuria, heir of Goguryeo.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "baekje-restoration",
+  "type": "state",
+  "title": "Baekje restoration movement",
+  "time": "660-09..663-10",
+  "summary": "Attempt by Baekje loyalists and Yamato allies to restore the kingdom.",
+  "importance": 3,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "dos-pilas-kingdom",
+  "type": "city-state",
+  "title": "Dos Pilas",
+  "time": "629..761",
+  "summary": "Maya kingdom founded by a branch of the Tikal dynasty, ally of Calakmul.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dos-pilas"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "naranjo-kingdom",
+  "type": "city-state",
+  "title": "Naranjo (Saal)",
+  "time": "c.500..c.810",
+  "summary": "Maya kingdom east of Tikal.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "naranjo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "yaxchilan-kingdom",
+  "type": "city-state",
+  "title": "Yaxchilan (Pa' Chan)",
+  "time": "c.359..c.808",
+  "summary": "Maya kingdom on the Usumacinta.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "yaxchilan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "wari-state",
+  "type": "state",
+  "title": "Wari",
+  "time": "c.600..c.1000",
+  "summary": "Andean empire centred on Wari near Ayacucho, with roads and administrative centres across Peru.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "wari"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "andean-religion"
    }
   }
  }

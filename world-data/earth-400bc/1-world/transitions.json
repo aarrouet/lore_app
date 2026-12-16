@@ -1193,5 +1193,164 @@
    "silla"
   ],
   "event": "silla-conquers-daegaya"
+ },
+ {
+  "kind": "succession",
+  "date": "632-06-12",
+  "before": [
+   "medina-state"
+  ],
+  "after": [
+   "rashidun-caliphate"
+  ],
+  "event": "death-of-muhammad"
+ },
+ {
+  "kind": "succession",
+  "date": "661-08",
+  "before": [
+   "rashidun-caliphate"
+  ],
+  "after": [
+   "umayyad-caliphate"
+  ],
+  "event": "first-fitna"
+ },
+ {
+  "kind": "absorption",
+  "date": "651",
+  "before": [
+   "sasanian-empire"
+  ],
+  "after": [
+   "rashidun-caliphate"
+  ],
+  "event": "arab-conquest-of-persia"
+ },
+ {
+  "kind": "absorption",
+  "date": "602",
+  "before": [
+   "lakhmids"
+  ],
+  "after": [
+   "sasanian-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "638",
+  "before": [
+   "ghassanids"
+  ],
+  "after": [
+   "rashidun-caliphate"
+  ],
+  "event": "arab-conquest-of-syria"
+ },
+ {
+  "kind": "absorption",
+  "date": "619",
+  "before": [
+   "sui-dynasty"
+  ],
+  "after": [
+   "tang-dynasty"
+  ],
+  "event": "li-yuan-founds-the-tang"
+ },
+ {
+  "kind": "absorption",
+  "date": "630",
+  "before": [
+   "first-turkic-khaganate"
+  ],
+  "after": [
+   "tang-dynasty"
+  ],
+  "event": "tang-conquest-of-the-eastern-turks"
+ },
+ {
+  "kind": "absorption",
+  "date": "657",
+  "before": [
+   "western-turkic-khaganate"
+  ],
+  "after": [
+   "tang-dynasty"
+  ],
+  "event": "tang-conquest-of-the-western-turks"
+ },
+ {
+  "kind": "absorption",
+  "date": "660-08",
+  "before": [
+   "baekje"
+  ],
+  "after": [
+   "tang-dynasty"
+  ],
+  "event": "fall-of-baekje"
+ },
+ {
+  "kind": "absorption",
+  "date": "668-10",
+  "before": [
+   "goguryeo"
+  ],
+  "after": [
+   "tang-dynasty"
+  ],
+  "event": "fall-of-goguryeo"
+ },
+ {
+  "kind": "absorption",
+  "date": "c.668",
+  "before": [
+   "old-great-bulgaria"
+  ],
+  "after": [
+   "khazar-khaganate"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "616",
+  "before": [
+   "bernicia"
+  ],
+  "after": [
+   "northumbria"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "c.650",
+  "before": [
+   "nobadia"
+  ],
+  "after": [
+   "makuria"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "c.630",
+  "before": [
+   "funan"
+  ],
+  "after": [
+   "chenla"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "606",
+  "before": [
+   "maukhari-kingdom"
+  ],
+  "after": [
+   "vardhana-kingdom"
+  ]
  }
 ]

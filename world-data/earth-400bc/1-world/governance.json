@@ -5366,7 +5366,7 @@
    ],
    "title": "Emperor",
    "how": "inheritance",
-   "time": "582-08-17..602-11-23"
+   "time": "582-08-17..602-11-25"
   },
   {
    "polity": "ostrogothic-kingdom",
@@ -5605,7 +5605,7 @@
    ],
    "title": "Kings of the Franks (divided)",
    "how": "inheritance",
-   "time": "596..612"
+   "time": "596..611"
   },
   {
    "polity": "visigothic-kingdom",
@@ -6038,7 +6038,7 @@
    ],
    "title": "King",
    "how": "inheritance",
-   "time": "c.580..605"
+   "time": "c.580..604"
   },
   {
    "polity": "chalukya-kingdom",
@@ -6065,7 +6065,7 @@
    ],
    "title": "King",
    "how": "inheritance",
-   "time": "597..610"
+   "time": "597..609"
   },
   {
    "polity": "pallava-kingdom",
@@ -6083,7 +6083,7 @@
    ],
    "title": "King",
    "how": "inheritance",
-   "time": "c.600..630"
+   "time": "c.600..629"
   },
   {
    "polity": "anuradhapura-kingdom",
@@ -6695,7 +6695,1401 @@
    ],
    "title": "K'uhul Ajaw of Copan",
    "how": "inheritance",
-   "time": "578..628"
+   "time": "578..627"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "phocas"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "602-11-26..610-10-08"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "heraclius"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "610-10-09..613-01-24"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "heraclius",
+    "constantine-iii"
+   ],
+   "title": "Joint rulers",
+   "how": "inheritance",
+   "time": "613-01-25..638-07-06"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "heraclius",
+    "constantine-iii",
+    "heraklonas"
+   ],
+   "title": "Joint rulers",
+   "how": "inheritance",
+   "time": "638-07-07..641-02-14"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "constantine-iii",
+    "heraklonas"
+   ],
+   "title": "Joint rulers",
+   "how": "inheritance",
+   "time": "641-02-15..641-05-28"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "heraklonas"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "641-05-29..641-08"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "constans-ii"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "641-09..668-07-18"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "constantine-iv"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "668-07-19..685-09"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "justinian-ii"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "685-10..695"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "leontios"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "695..698"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "tiberius-iii"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "698..705-08"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "kavad-ii"
+   ],
+   "title": "King of kings",
+   "how": "usurpation",
+   "time": "628-02-26..628-09"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "ardashir-iii"
+   ],
+   "title": "King of kings",
+   "how": "inheritance",
+   "time": "628-10..630-04-27"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "shahrbaraz"
+   ],
+   "title": "King of kings",
+   "how": "usurpation",
+   "time": "630-04-28..630-06-09"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "boran"
+   ],
+   "title": "King of kings",
+   "how": "inheritance",
+   "time": "630-06-10..631-05"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "azarmidokht"
+   ],
+   "title": "King of kings",
+   "how": "inheritance",
+   "time": "631-06..632-05"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "yazdegerd-iii"
+   ],
+   "title": "King of kings",
+   "how": "inheritance",
+   "time": "632-06..651"
+  },
+  {
+   "polity": "medina-state",
+   "rulers": [
+    "muhammad"
+   ],
+   "title": "Prophet and leader",
+   "how": "election",
+   "time": "622-09..632-06-11"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "rulers": [
+    "abu-bakr"
+   ],
+   "title": "Caliph",
+   "how": "election",
+   "time": "632-06-12..634-08-26"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "rulers": [
+    "umar"
+   ],
+   "title": "Caliph",
+   "how": "appointment",
+   "time": "634-08-27..644-11-10"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "rulers": [
+    "uthman"
+   ],
+   "title": "Caliph",
+   "how": "election",
+   "time": "644-11-11..656-06-20"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "rulers": [
+    "ali"
+   ],
+   "title": "Caliph",
+   "how": "election",
+   "time": "656-06-21..661-01-31"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "rulers": [
+    "hasan-ibn-ali"
+   ],
+   "title": "Caliph",
+   "how": "inheritance",
+   "time": "661-02..661-07"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "rulers": [
+    "muawiya-i"
+   ],
+   "title": "Caliph",
+   "how": "conquest",
+   "time": "661-08..680-05"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "rulers": [
+    "yazid-i"
+   ],
+   "title": "Caliph",
+   "how": "inheritance",
+   "time": "680-06..683-11"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "rulers": [
+    "muawiya-ii"
+   ],
+   "title": "Caliph",
+   "how": "inheritance",
+   "time": "683-12..684-05"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "rulers": [
+    "marwan-i"
+   ],
+   "title": "Caliph",
+   "how": "election",
+   "time": "684-06..685-04"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "rulers": [
+    "abd-al-malik"
+   ],
+   "title": "Caliph",
+   "how": "inheritance",
+   "time": "685-05..705-10-09"
+  },
+  {
+   "polity": "zubayrid-caliphate",
+   "rulers": [
+    "abdullah-ibn-al-zubayr"
+   ],
+   "title": "Caliph",
+   "how": "election",
+   "time": "683..692-11-04"
+  },
+  {
+   "polity": "kingdom-of-aksum",
+   "rulers": [
+    "ashama-ibn-abjar"
+   ],
+   "title": "King of kings",
+   "how": "inheritance",
+   "time": "c.610..630"
+  },
+  {
+   "polity": "makuria",
+   "rulers": [
+    "qalidurut"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.651..c.660"
+  },
+  {
+   "polity": "tang-dynasty",
+   "rulers": [
+    "li-yuan"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "618-06-21..626-09-07"
+  },
+  {
+   "polity": "tang-dynasty",
+   "rulers": [
+    "li-shimin"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "626-09-08..649-07-13"
+  },
+  {
+   "polity": "tang-dynasty",
+   "rulers": [
+    "gaozong-of-tang"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "649-07-14..683-12-30"
+  },
+  {
+   "polity": "tang-dynasty",
+   "rulers": [
+    "zhongzong-of-tang"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "684-01-03..684-02-26"
+  },
+  {
+   "polity": "tang-dynasty",
+   "rulers": [
+    "ruizong-of-tang"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "684-02-27..690-10-15"
+  },
+  {
+   "polity": "wu-zhou",
+   "rulers": [
+    "wu-zetian"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "690-10-16..705-02-21"
+  },
+  {
+   "polity": "tibetan-empire",
+   "rulers": [
+    "songtsen-gampo"
+   ],
+   "title": "Tsenpo",
+   "how": "inheritance",
+   "time": "c.618..649"
+  },
+  {
+   "polity": "tibetan-empire",
+   "rulers": [
+    "mangsong-mangtsen"
+   ],
+   "title": "Tsenpo",
+   "how": "inheritance",
+   "time": "650..676"
+  },
+  {
+   "polity": "tibetan-empire",
+   "rulers": [
+    "tridu-songtsen"
+   ],
+   "title": "Tsenpo",
+   "how": "inheritance",
+   "time": "676..704"
+  },
+  {
+   "polity": "first-turkic-khaganate",
+   "rulers": [
+    "shibi-qaghan"
+   ],
+   "title": "Khagan",
+   "how": "inheritance",
+   "time": "611..619"
+  },
+  {
+   "polity": "first-turkic-khaganate",
+   "rulers": [
+    "illig-qaghan"
+   ],
+   "title": "Khagan",
+   "how": "inheritance",
+   "time": "620..630"
+  },
+  {
+   "polity": "western-turkic-khaganate",
+   "rulers": [
+    "tong-yabghu"
+   ],
+   "title": "Khagan",
+   "how": "inheritance",
+   "time": "c.618..628"
+  },
+  {
+   "polity": "second-turkic-khaganate",
+   "rulers": [
+    "ilterish-qaghan"
+   ],
+   "title": "Khagan",
+   "how": "conquest",
+   "time": "682..691"
+  },
+  {
+   "polity": "second-turkic-khaganate",
+   "rulers": [
+    "qapaghan-qaghan"
+   ],
+   "title": "Khagan",
+   "how": "inheritance",
+   "time": "691..716"
+  },
+  {
+   "polity": "old-great-bulgaria",
+   "rulers": [
+    "kubrat"
+   ],
+   "title": "Khan",
+   "how": "conquest",
+   "time": "c.632..c.665"
+  },
+  {
+   "polity": "old-great-bulgaria",
+   "rulers": [
+    "batbayan"
+   ],
+   "title": "Khan",
+   "how": "inheritance",
+   "time": "c.665..c.668"
+  },
+  {
+   "polity": "bulgarian-khanate",
+   "rulers": [
+    "asparukh"
+   ],
+   "title": "Khan",
+   "how": "conquest",
+   "time": "681..700"
+  },
+  {
+   "polity": "samo-realm",
+   "rulers": [
+    "samo"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "623..658"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "theuderic-ii",
+    "chlothar-ii"
+   ],
+   "title": "Kings of the Franks (divided)",
+   "how": "inheritance",
+   "time": "612..613"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "chlothar-ii"
+   ],
+   "title": "King of the Franks",
+   "how": "inheritance",
+   "time": "613..622"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "chlothar-ii",
+    "dagobert-i"
+   ],
+   "title": "Kings of the Franks (divided)",
+   "how": "inheritance",
+   "time": "623..629"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "dagobert-i",
+    "charibert-ii"
+   ],
+   "title": "Kings of the Franks (divided)",
+   "how": "inheritance",
+   "time": "629..632"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "dagobert-i"
+   ],
+   "title": "King of the Franks",
+   "how": "inheritance",
+   "time": "632..633"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "dagobert-i",
+    "sigebert-iii"
+   ],
+   "title": "Kings of the Franks (divided)",
+   "how": "inheritance",
+   "time": "633..639-01-19"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "sigebert-iii",
+    "clovis-ii"
+   ],
+   "title": "Kings of the Franks (divided)",
+   "how": "inheritance",
+   "time": "639-01-20..656"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "clovis-ii",
+    "childebert-the-adopted"
+   ],
+   "title": "Kings of the Franks (divided)",
+   "how": "inheritance",
+   "time": "656..657"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "chlothar-iii",
+    "childebert-the-adopted"
+   ],
+   "title": "Kings of the Franks (divided)",
+   "how": "inheritance",
+   "time": "657..662"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "chlothar-iii",
+    "childeric-ii"
+   ],
+   "title": "Kings of the Franks (divided)",
+   "how": "inheritance",
+   "time": "662..673"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "childeric-ii"
+   ],
+   "title": "King of the Franks",
+   "how": "inheritance",
+   "time": "673..675"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "theuderic-iii",
+    "dagobert-ii"
+   ],
+   "title": "Kings of the Franks (divided)",
+   "how": "inheritance",
+   "time": "676..679-12-23"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "theuderic-iii"
+   ],
+   "title": "King of the Franks",
+   "how": "inheritance",
+   "time": "679-12-24..691"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "clovis-iv"
+   ],
+   "title": "King of the Franks",
+   "how": "inheritance",
+   "time": "691..695"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "childebert-iii"
+   ],
+   "title": "King of the Franks",
+   "how": "inheritance",
+   "time": "695..711"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "liuva-ii"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "602..603"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "witteric"
+   ],
+   "title": "King",
+   "how": "usurpation",
+   "time": "603..610"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "gundemar"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "610..612"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "sisebut"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "612..621"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "suintila"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "621..631"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "sisenand"
+   ],
+   "title": "King",
+   "how": "usurpation",
+   "time": "631..636"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "chintila"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "636..640"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "tulga"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "640..642"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "chindasuinth"
+   ],
+   "title": "King",
+   "how": "usurpation",
+   "time": "642..649"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "recceswinth"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "653-10..672-09-01"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "wamba"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "672-09..680-10"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "erwig"
+   ],
+   "title": "King",
+   "how": "usurpation",
+   "time": "680-10..687-11"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "chindasuinth",
+    "recceswinth"
+   ],
+   "title": "Joint kings",
+   "how": "inheritance",
+   "time": "649..653-09-30"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "egica"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "687-11..693"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "egica",
+    "witiza"
+   ],
+   "title": "Joint kings",
+   "how": "inheritance",
+   "time": "694..702"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "adaloald"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "616..626"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "arioald"
+   ],
+   "title": "King",
+   "how": "usurpation",
+   "time": "626..636"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "rothari"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "636..652"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "rodoald"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "652..653"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "aripert-i"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "653..661"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "grimoald-i"
+   ],
+   "title": "King",
+   "how": "usurpation",
+   "time": "662..671"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "cunincpert"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "689..700"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "perctarit"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "661..661"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "perctarit"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "671..679"
+  },
+  {
+   "polity": "lombard-kingdom",
+   "rulers": [
+    "perctarit",
+    "cunincpert"
+   ],
+   "title": "Joint kings",
+   "how": "inheritance",
+   "time": "680..688"
+  },
+  {
+   "polity": "kingdom-of-kent",
+   "rulers": [
+    "eadbald"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "616-02-28..640"
+  },
+  {
+   "polity": "kingdom-of-kent",
+   "rulers": [
+    "eorcenberht"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "640..664-07"
+  },
+  {
+   "polity": "kingdom-of-kent",
+   "rulers": [
+    "wihtred"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "690..725"
+  },
+  {
+   "polity": "northumbria",
+   "rulers": [
+    "edwin-of-northumbria"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "616..633-10-15"
+  },
+  {
+   "polity": "northumbria",
+   "rulers": [
+    "oswald-of-northumbria"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "634..642-08-08"
+  },
+  {
+   "polity": "northumbria",
+   "rulers": [
+    "oswiu"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "642-08-09..670-02-18"
+  },
+  {
+   "polity": "northumbria",
+   "rulers": [
+    "ecgfrith"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "670-02-19..685-05-23"
+  },
+  {
+   "polity": "northumbria",
+   "rulers": [
+    "aldfrith"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "685-05-24..705-12"
+  },
+  {
+   "polity": "mercia",
+   "rulers": [
+    "penda"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "c.626..655-11-15"
+  },
+  {
+   "polity": "mercia",
+   "rulers": [
+    "wulfhere-of-mercia"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "658..675"
+  },
+  {
+   "polity": "mercia",
+   "rulers": [
+    "aethelred-of-mercia"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "675..704"
+  },
+  {
+   "polity": "wessex",
+   "rulers": [
+    "cynegils"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "611..643"
+  },
+  {
+   "polity": "wessex",
+   "rulers": [
+    "cenwalh"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "643..672"
+  },
+  {
+   "polity": "wessex",
+   "rulers": [
+    "caedwalla"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "685..688"
+  },
+  {
+   "polity": "wessex",
+   "rulers": [
+    "ine-of-wessex"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "688..726"
+  },
+  {
+   "polity": "gwynedd",
+   "rulers": [
+    "cadwallon"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.625..634"
+  },
+  {
+   "polity": "pictish-kingdom",
+   "rulers": [
+    "bridei-son-of-beli"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "671..693"
+  },
+  {
+   "polity": "dal-riata",
+   "rulers": [
+    "domnall-brecc"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.629..642"
+  },
+  {
+   "polity": "vardhana-kingdom",
+   "rulers": [
+    "rajyavardhana"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "605..606"
+  },
+  {
+   "polity": "vardhana-kingdom",
+   "rulers": [
+    "harsha"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "606..647"
+  },
+  {
+   "polity": "maukhari-kingdom",
+   "rulers": [
+    "grahavarman"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.600..606"
+  },
+  {
+   "polity": "gauda-kingdom",
+   "rulers": [
+    "shashanka"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.600..c.637"
+  },
+  {
+   "polity": "chalukya-kingdom",
+   "rulers": [
+    "pulakeshin-ii"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "610..642"
+  },
+  {
+   "polity": "chalukya-kingdom",
+   "rulers": [
+    "vikramaditya-i"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "655..681"
+  },
+  {
+   "polity": "chalukya-kingdom",
+   "rulers": [
+    "vinayaditya"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "681..696"
+  },
+  {
+   "polity": "pallava-kingdom",
+   "rulers": [
+    "narasimhavarman-i"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "630..668"
+  },
+  {
+   "polity": "pallava-kingdom",
+   "rulers": [
+    "mahendravarman-ii"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "668..672"
+  },
+  {
+   "polity": "pallava-kingdom",
+   "rulers": [
+    "paramesvaravarman-i"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "672..700"
+  },
+  {
+   "polity": "srivijaya",
+   "rulers": [
+    "jayanasa"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.671..c.702"
+  },
+  {
+   "polity": "chenla",
+   "rulers": [
+    "isanavarman-i"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.616..c.637"
+  },
+  {
+   "polity": "goguryeo",
+   "rulers": [
+    "yeongnyu-of-goguryeo"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "618..642"
+  },
+  {
+   "polity": "goguryeo",
+   "rulers": [
+    "bojang-of-goguryeo"
+   ],
+   "title": "King",
+   "how": "appointment",
+   "time": "642..668-10"
+  },
+  {
+   "polity": "baekje",
+   "rulers": [
+    "uija-of-baekje"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "641..660-08"
+  },
+  {
+   "polity": "silla",
+   "rulers": [
+    "seondeok-of-silla"
+   ],
+   "title": "Queen",
+   "how": "inheritance",
+   "time": "632..647"
+  },
+  {
+   "polity": "silla",
+   "rulers": [
+    "jindeok-of-silla"
+   ],
+   "title": "Queen",
+   "how": "inheritance",
+   "time": "647..654"
+  },
+  {
+   "polity": "silla",
+   "rulers": [
+    "muyeol-of-silla"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "654..661"
+  },
+  {
+   "polity": "silla",
+   "rulers": [
+    "munmu-of-silla"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "661..681"
+  },
+  {
+   "polity": "silla",
+   "rulers": [
+    "sinmun-of-silla"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "681..692"
+  },
+  {
+   "polity": "silla",
+   "rulers": [
+    "hyoso-of-silla"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "692..702"
+  },
+  {
+   "polity": "balhae",
+   "rulers": [
+    "dae-joyeong"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "698..719"
+  },
+  {
+   "polity": "baekje-restoration",
+   "rulers": [
+    "buyeo-pung"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "661..663-10"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "jomei"
+   ],
+   "title": "Great king",
+   "how": "election",
+   "time": "629..641"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "kotoku"
+   ],
+   "title": "Great king",
+   "how": "election",
+   "time": "645-08..654"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "kogyoku"
+   ],
+   "title": "Great king",
+   "how": "election",
+   "time": "642..645-07"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "kogyoku"
+   ],
+   "title": "Great king",
+   "how": "election",
+   "time": "655..661"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "tenji"
+   ],
+   "title": "Great king",
+   "how": "inheritance",
+   "time": "661-08..672-01-10"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "kobun"
+   ],
+   "title": "Great king",
+   "how": "inheritance",
+   "time": "672-01-11..672-08"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "tenmu"
+   ],
+   "title": "Great king",
+   "how": "conquest",
+   "time": "673..686-10-04"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "jito"
+   ],
+   "title": "Great king",
+   "how": "inheritance",
+   "time": "686-10-05..697"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "monmu"
+   ],
+   "title": "Great king",
+   "how": "inheritance",
+   "time": "697..707"
+  },
+  {
+   "polity": "palenque-kingdom",
+   "rulers": [
+    "ajen-yohl-mat"
+   ],
+   "title": "K'uhul Baakal Ajaw",
+   "how": "inheritance",
+   "time": "605..612"
+  },
+  {
+   "polity": "palenque-kingdom",
+   "rulers": [
+    "lady-sak-kuk"
+   ],
+   "title": "K'uhul Baakal Ajaw",
+   "how": "inheritance",
+   "time": "612..615-07"
+  },
+  {
+   "polity": "palenque-kingdom",
+   "rulers": [
+    "pakal"
+   ],
+   "title": "K'uhul Baakal Ajaw",
+   "how": "inheritance",
+   "time": "615-07..683-08"
+  },
+  {
+   "polity": "palenque-kingdom",
+   "rulers": [
+    "kan-bahlam-ii"
+   ],
+   "title": "K'uhul Baakal Ajaw",
+   "how": "inheritance",
+   "time": "684-01..702"
+  },
+  {
+   "polity": "kaan-kingdom",
+   "rulers": [
+    "yuknoom-chen-ii"
+   ],
+   "title": "K'uhul Kaanul Ajaw",
+   "how": "inheritance",
+   "time": "636..686"
+  },
+  {
+   "polity": "kaan-kingdom",
+   "rulers": [
+    "yuknoom-yichaak-kahk"
+   ],
+   "title": "K'uhul Kaanul Ajaw",
+   "how": "inheritance",
+   "time": "686..c.695"
+  },
+  {
+   "polity": "tikal-kingdom",
+   "rulers": [
+    "nuun-ujol-chaak"
+   ],
+   "title": "K'uhul Mutul Ajaw",
+   "how": "inheritance",
+   "time": "c.657..c.679"
+  },
+  {
+   "polity": "tikal-kingdom",
+   "rulers": [
+    "jasaw-chan-kawiil-i"
+   ],
+   "title": "K'uhul Mutul Ajaw",
+   "how": "inheritance",
+   "time": "682..734"
+  },
+  {
+   "polity": "dos-pilas-kingdom",
+   "rulers": [
+    "bajlaj-chan-kawiil"
+   ],
+   "title": "K'uhul Mutul Ajaw (Dos Pilas)",
+   "how": "inheritance",
+   "time": "648..c.692"
+  },
+  {
+   "polity": "copan-kingdom",
+   "rulers": [
+    "kahk-uti-witz-kawiil"
+   ],
+   "title": "K'uhul Ajaw of Copan",
+   "how": "inheritance",
+   "time": "628..695"
+  },
+  {
+   "polity": "copan-kingdom",
+   "rulers": [
+    "waxaklajuun-ubaah-kawiil"
+   ],
+   "title": "K'uhul Ajaw of Copan",
+   "how": "inheritance",
+   "time": "695..738"
+  },
+  {
+   "polity": "naranjo-kingdom",
+   "rulers": [
+    "lady-six-sky"
+   ],
+   "title": "Regent queen",
+   "how": "regency",
+   "time": "682..692"
+  },
+  {
+   "polity": "naranjo-kingdom",
+   "rulers": [
+    "lady-six-sky",
+    "kahk-tiliw-chan-chaak"
+   ],
+   "title": "Queen mother and king",
+   "how": "inheritance",
+   "time": "693..c.712"
+  },
+  {
+   "polity": "yaxchilan-kingdom",
+   "rulers": [
+    "itzamnaaj-bahlam-iii"
+   ],
+   "title": "K'uhul Ajaw",
+   "how": "inheritance",
+   "time": "681..742"
   }
  ],
  "members": [
@@ -7788,7 +9182,8 @@
   {
    "polity": "sasanian-empire",
    "member": "zoroastrianism",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..651"
   },
   {
    "polity": "cao-wei",
@@ -8305,22 +9700,26 @@
   {
    "polity": "first-turkic-khaganate",
    "member": "turks",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..630"
   },
   {
    "polity": "first-turkic-khaganate",
    "member": "turkic-tengri-cult",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..630"
   },
   {
    "polity": "western-turkic-khaganate",
    "member": "turks",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..657"
   },
   {
    "polity": "western-turkic-khaganate",
    "member": "turkic-tengri-cult",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..657"
   },
   {
    "polity": "liang-dynasty",
@@ -8395,12 +9794,14 @@
   {
    "polity": "sui-dynasty",
    "member": "huaxia",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..619"
   },
   {
    "polity": "sui-dynasty",
    "member": "mahayana",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..619"
   },
   {
    "polity": "tikal-kingdom",
@@ -8485,22 +9886,26 @@
   {
    "polity": "lakhmids",
    "member": "arabs",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..602"
   },
   {
    "polity": "lakhmids",
    "member": "church-of-the-east",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..602"
   },
   {
    "polity": "ghassanids",
    "member": "arabs",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..638"
   },
   {
    "polity": "ghassanids",
    "member": "miaphysite-church",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..638"
   },
   {
    "polity": "himyar-kingdom",
@@ -8515,12 +9920,14 @@
   {
    "polity": "nobadia",
    "member": "nubians",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..c.650"
   },
   {
    "polity": "nobadia",
    "member": "miaphysite-church",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..c.650"
   },
   {
    "polity": "makuria",
@@ -8560,22 +9967,26 @@
   {
    "polity": "maukhari-kingdom",
    "member": "indo-aryans",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..606"
   },
   {
    "polity": "maukhari-kingdom",
    "member": "shaivism",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..606"
   },
   {
    "polity": "vardhana-kingdom",
    "member": "indo-aryans",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..647"
   },
   {
    "polity": "vardhana-kingdom",
    "member": "shaivism",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..647"
   },
   {
    "polity": "aulikara-kingdom",
@@ -8610,12 +10021,14 @@
   {
    "polity": "bernicia",
    "member": "anglo-saxons",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..616"
   },
   {
    "polity": "bernicia",
    "member": "anglo-saxon-paganism",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..616"
   },
   {
    "polity": "dal-riata",
@@ -8640,7 +10053,8 @@
   {
    "polity": "funan",
    "member": "shaivism",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..c.630"
   },
   {
    "polity": "champa",
@@ -8718,7 +10132,8 @@
   {
    "polity": "sasanian-empire",
    "member": "zoroastrianism",
-   "standing": "state faith"
+   "standing": "state faith",
+   "time": "..651"
   },
   {
    "polity": "kingdom-of-aksum",
@@ -8745,12 +10160,14 @@
   {
    "polity": "baekje",
    "member": "korean-peoples",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..660-08"
   },
   {
    "polity": "goguryeo",
    "member": "korean-peoples",
-   "standing": "primary"
+   "standing": "primary",
+   "time": "..668-10"
   },
   {
    "polity": "yamato-kingdom",
@@ -8976,6 +10393,500 @@
    "member": "theodora",
    "standing": "Blue partisan",
    "time": "c.510..548-06-30"
+  },
+  {
+   "polity": "medina-state",
+   "member": "arabs",
+   "standing": "primary",
+   "time": "..632-06-11"
+  },
+  {
+   "polity": "medina-state",
+   "member": "islam",
+   "standing": "state faith",
+   "time": "..632-06-11"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "member": "arabs",
+   "standing": "primary",
+   "time": "..661-07"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "member": "sunni-islam",
+   "standing": "state faith",
+   "time": "..661-07"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "member": "arabs",
+   "standing": "primary"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "member": "sunni-islam",
+   "standing": "state faith"
+  },
+  {
+   "polity": "zubayrid-caliphate",
+   "member": "arabs",
+   "standing": "primary",
+   "time": "..692-11-04"
+  },
+  {
+   "polity": "zubayrid-caliphate",
+   "member": "sunni-islam",
+   "standing": "state faith",
+   "time": "..692-11-04"
+  },
+  {
+   "polity": "tang-dynasty",
+   "member": "huaxia",
+   "standing": "primary"
+  },
+  {
+   "polity": "tang-dynasty",
+   "member": "mahayana",
+   "standing": "state faith"
+  },
+  {
+   "polity": "wu-zhou",
+   "member": "huaxia",
+   "standing": "primary",
+   "time": "..705-02-21"
+  },
+  {
+   "polity": "wu-zhou",
+   "member": "mahayana",
+   "standing": "state faith",
+   "time": "..705-02-21"
+  },
+  {
+   "polity": "tibetan-empire",
+   "member": "tibetans",
+   "standing": "primary"
+  },
+  {
+   "polity": "tibetan-empire",
+   "member": "tibetan-imperial-cult",
+   "standing": "state faith"
+  },
+  {
+   "polity": "second-turkic-khaganate",
+   "member": "turks",
+   "standing": "primary"
+  },
+  {
+   "polity": "second-turkic-khaganate",
+   "member": "turkic-tengri-cult",
+   "standing": "state faith"
+  },
+  {
+   "polity": "old-great-bulgaria",
+   "member": "bulgars",
+   "standing": "primary",
+   "time": "..c.668"
+  },
+  {
+   "polity": "old-great-bulgaria",
+   "member": "tengrism",
+   "standing": "state faith",
+   "time": "..c.668"
+  },
+  {
+   "polity": "bulgarian-khanate",
+   "member": "bulgars",
+   "standing": "primary"
+  },
+  {
+   "polity": "bulgarian-khanate",
+   "member": "tengrism",
+   "standing": "state faith"
+  },
+  {
+   "polity": "khazar-khaganate",
+   "member": "khazars",
+   "standing": "primary"
+  },
+  {
+   "polity": "khazar-khaganate",
+   "member": "tengrism",
+   "standing": "state faith"
+  },
+  {
+   "polity": "samo-realm",
+   "member": "slavs",
+   "standing": "primary",
+   "time": "..658"
+  },
+  {
+   "polity": "samo-realm",
+   "member": "slavic-religion",
+   "standing": "state faith",
+   "time": "..658"
+  },
+  {
+   "polity": "northumbria",
+   "member": "anglo-saxons",
+   "standing": "primary"
+  },
+  {
+   "polity": "northumbria",
+   "member": "nicene-church",
+   "standing": "state faith"
+  },
+  {
+   "polity": "mercia",
+   "member": "anglo-saxons",
+   "standing": "primary"
+  },
+  {
+   "polity": "mercia",
+   "member": "anglo-saxon-paganism",
+   "standing": "state faith"
+  },
+  {
+   "polity": "wessex",
+   "member": "anglo-saxons",
+   "standing": "primary"
+  },
+  {
+   "polity": "wessex",
+   "member": "anglo-saxon-paganism",
+   "standing": "state faith"
+  },
+  {
+   "polity": "gwynedd",
+   "member": "britons",
+   "standing": "primary"
+  },
+  {
+   "polity": "gwynedd",
+   "member": "nicene-church",
+   "standing": "state faith"
+  },
+  {
+   "polity": "pictish-kingdom",
+   "member": "picts",
+   "standing": "primary"
+  },
+  {
+   "polity": "pictish-kingdom",
+   "member": "nicene-church",
+   "standing": "state faith"
+  },
+  {
+   "polity": "srivijaya",
+   "member": "malays",
+   "standing": "primary"
+  },
+  {
+   "polity": "srivijaya",
+   "member": "mahayana",
+   "standing": "state faith"
+  },
+  {
+   "polity": "balhae",
+   "member": "korean-peoples",
+   "standing": "primary"
+  },
+  {
+   "polity": "balhae",
+   "member": "mahayana",
+   "standing": "state faith"
+  },
+  {
+   "polity": "baekje-restoration",
+   "member": "korean-peoples",
+   "standing": "primary",
+   "time": "..663-10"
+  },
+  {
+   "polity": "baekje-restoration",
+   "member": "mahayana",
+   "standing": "state faith",
+   "time": "..663-10"
+  },
+  {
+   "polity": "dos-pilas-kingdom",
+   "member": "maya-people",
+   "standing": "primary"
+  },
+  {
+   "polity": "dos-pilas-kingdom",
+   "member": "classic-maya-royal-cult",
+   "standing": "state faith"
+  },
+  {
+   "polity": "naranjo-kingdom",
+   "member": "maya-people",
+   "standing": "primary"
+  },
+  {
+   "polity": "naranjo-kingdom",
+   "member": "classic-maya-royal-cult",
+   "standing": "state faith"
+  },
+  {
+   "polity": "yaxchilan-kingdom",
+   "member": "maya-people",
+   "standing": "primary"
+  },
+  {
+   "polity": "yaxchilan-kingdom",
+   "member": "classic-maya-royal-cult",
+   "standing": "state faith"
+  },
+  {
+   "polity": "wari-state",
+   "member": "andean-peoples",
+   "standing": "primary"
+  },
+  {
+   "polity": "wari-state",
+   "member": "andean-religion",
+   "standing": "state faith"
+  },
+  {
+   "polity": "muhajirun",
+   "member": "abu-bakr",
+   "standing": "member",
+   "time": "622..634-08-26"
+  },
+  {
+   "polity": "muhajirun",
+   "member": "umar",
+   "standing": "member",
+   "time": "622..644-11-10"
+  },
+  {
+   "polity": "muhajirun",
+   "member": "ali",
+   "standing": "member",
+   "time": "622..661-01-31"
+  },
+  {
+   "polity": "muhajirun",
+   "member": "uthman",
+   "standing": "member",
+   "time": "622..656-06-20"
+  },
+  {
+   "polity": "muhajirun",
+   "member": "bilal-ibn-rabah",
+   "standing": "member",
+   "time": "622..c.640"
+  },
+  {
+   "polity": "ansar",
+   "member": "zayd-ibn-thabit",
+   "standing": "member",
+   "time": "622..c.665"
+  },
+  {
+   "polity": "ahl-al-bayt",
+   "member": "fatima",
+   "standing": "member",
+   "time": "c.605..632"
+  },
+  {
+   "polity": "ahl-al-bayt",
+   "member": "ali",
+   "standing": "member",
+   "time": "c.600..661-01-31"
+  },
+  {
+   "polity": "ahl-al-bayt",
+   "member": "hasan-ibn-ali",
+   "standing": "member",
+   "time": "c.624..670"
+  },
+  {
+   "polity": "ahl-al-bayt",
+   "member": "husayn",
+   "standing": "member",
+   "time": "626-01..680-10-13"
+  },
+  {
+   "polity": "sahaba",
+   "member": "khalid-ibn-al-walid",
+   "standing": "companion",
+   "time": "629..642"
+  },
+  {
+   "polity": "sahaba",
+   "member": "amr-ibn-al-as",
+   "standing": "companion",
+   "time": "629..664-01"
+  },
+  {
+   "polity": "sahaba",
+   "member": "salman-the-persian",
+   "standing": "companion",
+   "time": "c.627..c.656"
+  },
+  {
+   "polity": "sahaba",
+   "member": "aisha",
+   "standing": "companion",
+   "time": "c.623..678"
+  },
+  {
+   "polity": "sahaba",
+   "member": "sad-ibn-abi-waqqas",
+   "standing": "companion",
+   "time": "c.611..674"
+  },
+  {
+   "polity": "sahaba",
+   "member": "abu-ubayda",
+   "standing": "companion",
+   "time": "c.611..639"
+  },
+  {
+   "polity": "canterbury-school",
+   "member": "theodore-of-tarsus",
+   "standing": "founder",
+   "time": "669..690-09-22"
+  },
+  {
+   "polity": "canterbury-school",
+   "member": "hadrian-of-canterbury",
+   "standing": "teacher",
+   "time": "670..710"
+  },
+  {
+   "polity": "canterbury-school",
+   "member": "aldhelm",
+   "standing": "student",
+   "time": "c.670..c.675"
+  },
+  {
+   "polity": "lindisfarne-community",
+   "member": "aidan-of-lindisfarne",
+   "standing": "founder",
+   "time": "635..651-09-03"
+  },
+  {
+   "polity": "lindisfarne-community",
+   "member": "cuthbert",
+   "standing": "bishop",
+   "time": "c.664..687-03-23"
+  },
+  {
+   "polity": "islam",
+   "member": "muhammad",
+   "standing": "prophet",
+   "time": "610..632-06-11"
+  },
+  {
+   "polity": "shia-islam",
+   "member": "husayn",
+   "standing": "imam",
+   "time": "670..680-10-13"
+  },
+  {
+   "polity": "shia-islam",
+   "member": "mukhtar",
+   "standing": "leader",
+   "time": "685..687"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "theodore-of-tarsus",
+   "standing": "archbishop",
+   "time": "669..690-09-22"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "wilfrid",
+   "standing": "bishop",
+   "time": "664..709"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "pope-martin-i",
+   "standing": "pope",
+   "time": "649..655-09-19"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "maximus-the-confessor",
+   "standing": "monk",
+   "time": "c.614..662-08-16"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "sophronius",
+   "standing": "patriarch",
+   "time": "634..638-03-14"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "sergius-of-constantinople",
+   "standing": "patriarch",
+   "time": "610..638-12-12"
+  },
+  {
+   "polity": "chan-school",
+   "member": "huineng",
+   "standing": "patriarch",
+   "time": "c.676..713"
+  },
+  {
+   "polity": "chan-school",
+   "member": "shenxiu",
+   "standing": "master",
+   "time": "c.650..706"
+  },
+  {
+   "polity": "mahayana",
+   "member": "xuanzang",
+   "standing": "monk",
+   "time": "622..664-03-10"
+  },
+  {
+   "polity": "mahayana",
+   "member": "wonhyo",
+   "standing": "monk",
+   "time": "c.632..686"
+  },
+  {
+   "polity": "mahayana",
+   "member": "uisang",
+   "standing": "monk",
+   "time": "c.650..702"
+  },
+  {
+   "polity": "mahayana",
+   "member": "dharmakirti",
+   "standing": "monk",
+   "time": "c.620..c.660"
+  },
+  {
+   "polity": "shaivism",
+   "member": "appar",
+   "standing": "poet-saint",
+   "time": "c.600..c.650"
+  },
+  {
+   "polity": "shaivism",
+   "member": "sambandar",
+   "standing": "poet-saint",
+   "time": "c.635..c.646"
+  },
+  {
+   "polity": "hwarang",
+   "member": "kim-yushin",
+   "standing": "hwarang leader",
+   "time": "c.610..c.620"
+  },
+  {
+   "polity": "fujiwara-clan",
+   "member": "nakatomi-no-kamatari",
+   "standing": "founder",
+   "time": "669"
   }
  ],
  "offices": [
@@ -10676,6 +12587,222 @@
    "office": "Grand Councillor",
    "holder": "geochilbu",
    "time": "c.576..c.579"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "office": "Regent of Constantinople",
+   "holder": "bonus-patrician",
+   "time": "622..627"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "office": "Regent",
+   "holder": "martina",
+   "time": "641-02-15..641-09"
+  },
+  {
+   "polity": "sasanian-empire",
+   "office": "Regent (spahbed)",
+   "holder": "rostam-farrokhzad",
+   "time": "632..636-11"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "office": "Governor of Egypt",
+   "holder": "amr-ibn-al-as",
+   "time": "661-08..664-01"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "office": "Governor of Iraq",
+   "holder": "ziyad-ibn-abihi",
+   "time": "665..673"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "office": "Governor of Iraq",
+   "holder": "al-hajjaj",
+   "time": "694..714"
+  },
+  {
+   "polity": "umayyad-caliphate",
+   "office": "Governor of Ifriqiya",
+   "holder": "uqba-ibn-nafi",
+   "time": "670..683"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "office": "Governor of Syria",
+   "holder": "muawiya-i",
+   "time": "639..661-07"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "office": "Governor of Egypt",
+   "holder": "amr-ibn-al-as",
+   "time": "641..646"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "office": "Governor of Kufa",
+   "holder": "sad-ibn-abi-waqqas",
+   "time": "638..642"
+  },
+  {
+   "polity": "rashidun-caliphate",
+   "office": "Commander in Syria",
+   "holder": "abu-ubayda",
+   "time": "634..639"
+  },
+  {
+   "polity": "medina-state",
+   "office": "Muezzin",
+   "holder": "bilal-ibn-rabah",
+   "time": "622-09..632-06-11"
+  },
+  {
+   "polity": "medina-state",
+   "office": "Scribe of the revelation",
+   "holder": "zayd-ibn-thabit",
+   "time": "c.625..632-06-11"
+  },
+  {
+   "polity": "tang-dynasty",
+   "office": "Empress (co-ruler)",
+   "holder": "wu-zetian",
+   "time": "660..683-12-30"
+  },
+  {
+   "polity": "tang-dynasty",
+   "office": "Empress dowager regent",
+   "holder": "wu-zetian",
+   "time": "684-01..690-10-15"
+  },
+  {
+   "polity": "tang-dynasty",
+   "office": "Chancellor",
+   "holder": "fang-xuanling",
+   "time": "626..648"
+  },
+  {
+   "polity": "tang-dynasty",
+   "office": "Chancellor",
+   "holder": "du-ruhui",
+   "time": "626..630"
+  },
+  {
+   "polity": "tang-dynasty",
+   "office": "Chancellor",
+   "holder": "wei-zheng",
+   "time": "630..643"
+  },
+  {
+   "polity": "tang-dynasty",
+   "office": "Chancellor",
+   "holder": "zhangsun-wuji",
+   "time": "643..659"
+  },
+  {
+   "polity": "tang-dynasty",
+   "office": "Minister of war",
+   "holder": "li-jing",
+   "time": "630..640"
+  },
+  {
+   "polity": "wu-zhou",
+   "office": "Chancellor",
+   "holder": "di-renjie",
+   "time": "691..692"
+  },
+  {
+   "polity": "tibetan-empire",
+   "office": "Chief minister (lönchen)",
+   "holder": "gar-tongtsen",
+   "time": "652..667"
+  },
+  {
+   "polity": "second-turkic-khaganate",
+   "office": "Chief adviser",
+   "holder": "tonyukuk",
+   "time": "682..716"
+  },
+  {
+   "polity": "franks",
+   "office": "Mayor of the palace (Austrasia)",
+   "holder": "pepin-of-landen",
+   "time": "623..629"
+  },
+  {
+   "polity": "franks",
+   "office": "Mayor of the palace (Austrasia)",
+   "holder": "pepin-of-landen",
+   "time": "639..640"
+  },
+  {
+   "polity": "franks",
+   "office": "Mayor of the palace (Austrasia)",
+   "holder": "grimoald-the-elder",
+   "time": "643..657"
+  },
+  {
+   "polity": "franks",
+   "office": "Mayor of the palace (Neustria)",
+   "holder": "erchinoald",
+   "time": "641..658"
+  },
+  {
+   "polity": "franks",
+   "office": "Mayor of the palace (Neustria)",
+   "holder": "ebroin",
+   "time": "658..673"
+  },
+  {
+   "polity": "franks",
+   "office": "Mayor of the palace (Neustria)",
+   "holder": "ebroin",
+   "time": "675..680"
+  },
+  {
+   "polity": "franks",
+   "office": "Mayor of the palace (Austrasia)",
+   "holder": "pepin-of-herstal",
+   "time": "680..714-12-16"
+  },
+  {
+   "polity": "franks",
+   "office": "Regent",
+   "holder": "balthild",
+   "time": "657..664"
+  },
+  {
+   "polity": "goguryeo",
+   "office": "Dae Mangniji (dictator)",
+   "holder": "yeon-gaesomun",
+   "time": "642..666"
+  },
+  {
+   "polity": "silla",
+   "office": "Great general (Taedaegakgan)",
+   "holder": "kim-yushin",
+   "time": "668..673"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "office": "Ōomi (great minister)",
+   "holder": "soga-no-emishi",
+   "time": "626..645-07"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "office": "Inner minister (naidaijin)",
+   "holder": "nakatomi-no-kamatari",
+   "time": "645..669"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "office": "Crown prince and regent",
+   "holder": "tenji",
+   "time": "645..661"
   }
  ],
  "subjects": [
@@ -11090,6 +13217,70 @@
    "time": "378..c.450",
    "obligation": "low",
    "terms": "Dynasty installed by Sihyaj K'ahk' in 378"
+  },
+  {
+   "subject": "makuria",
+   "overlord": "rashidun-caliphate",
+   "kind": "tributary",
+   "time": "652..661-07",
+   "obligation": "low",
+   "terms": "The baqt: slaves for grain and cloth, a truce rather than submission"
+  },
+  {
+   "subject": "makuria",
+   "overlord": "umayyad-caliphate",
+   "kind": "tributary",
+   "time": "661-08..750",
+   "obligation": "low",
+   "terms": "The baqt treaty continued"
+  },
+  {
+   "subject": "first-turkic-khaganate",
+   "overlord": "sui-dynasty",
+   "kind": "tributary",
+   "time": "c.583..615",
+   "obligation": "low",
+   "terms": "Divided Turks sought Sui support"
+  },
+  {
+   "subject": "silla",
+   "overlord": "tang-dynasty",
+   "kind": "tributary",
+   "time": "650..670",
+   "obligation": "low",
+   "terms": "Silla adopted the Tang calendar and court dress"
+  },
+  {
+   "subject": "dos-pilas-kingdom",
+   "overlord": "kaan-kingdom",
+   "kind": "vassal",
+   "time": "650..c.695",
+   "obligation": "normal",
+   "terms": "Bajlaj Chan K'awiil changed sides after his defeat in 650"
+  },
+  {
+   "subject": "naranjo-kingdom",
+   "overlord": "kaan-kingdom",
+   "kind": "vassal",
+   "time": "c.546..c.695",
+   "obligation": "normal",
+   "terms": "Kaanul overlordship"
+  },
+  {
+   "subject": "tikal-kingdom",
+   "overlord": "kaan-kingdom",
+   "kind": "vassal",
+   "time": "657..c.672",
+   "obligation": "low",
+   "terms": "Nuun Ujol Chaak forced to submit after Yuknoom Ch'een's attack"
+  },
+  {
+   "subject": "baekje-restoration",
+   "overlord": "yamato-kingdom",
+   "kind": "protectorate",
+   "time": "661..663-10",
+   "obligation": "low",
+   "terms": "Yamato sent Prince Pung and an army"
   }
  ]
 }

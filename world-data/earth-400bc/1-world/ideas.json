@@ -2105,5 +2105,310 @@
   "time": "543..",
   "summary": "Dispute over Justinian's condemnation of writings of three theologians to win back the miaphysites.",
   "importance": 4
+ },
+ {
+  "key": "old-tibetan",
+  "type": "language",
+  "title": "Old Tibetan",
+  "time": "c.600..",
+  "summary": "Language of the Tibetan empire, written in a script adapted from Indian letters.",
+  "importance": 5
+ },
+ {
+  "key": "old-malay",
+  "type": "language",
+  "title": "Old Malay",
+  "time": "c.600..",
+  "summary": "Austronesian language of Srivijaya's inscriptions.",
+  "importance": 5
+ },
+ {
+  "key": "old-khmer",
+  "type": "language",
+  "title": "Old Khmer",
+  "time": "c.600..",
+  "summary": "Austroasiatic language of Chenla and Angkor.",
+  "importance": 4
+ },
+ {
+  "key": "bulgar-language",
+  "type": "language",
+  "title": "Bulgar",
+  "time": "c.500..c.1000",
+  "summary": "Oghur Turkic language of the Bulgars.",
+  "importance": 3
+ },
+ {
+  "key": "khazar-language",
+  "type": "language",
+  "title": "Khazar",
+  "time": "c.600..c.1000",
+  "summary": "Turkic language of the Khazars, known only from a few words.",
+  "importance": 3
+ },
+ {
+  "key": "berber-language",
+  "type": "language",
+  "title": "Berber (Tamazight)",
+  "time": "c.-1000..",
+  "summary": "Afroasiatic language of the Berbers of the Maghreb, continuing ancient Libyan.",
+  "importance": 5
+ },
+ {
+  "key": "tibetan-script",
+  "type": "concept",
+  "title": "Tibetan script",
+  "time": "c.640..",
+  "summary": "Abugida created, by tradition, by Thonmi Sambhota from an Indian script under Songtsen Gampo.",
+  "importance": 5,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "arabic-script",
+  "type": "concept",
+  "title": "Arabic script",
+  "time": "c.500..",
+  "summary": "Abjad developed from Nabataean letters, written right to left; standardised for the Qur'an.",
+  "importance": 8,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "old-turkic-script",
+  "type": "concept",
+  "title": "Old Turkic script",
+  "time": "c.700..",
+  "summary": "Runiform alphabet of the Orkhon inscriptions.",
+  "importance": 4,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "caliph",
+  "type": "title",
+  "title": "Caliph",
+  "time": "632..",
+  "summary": "Khalifa, 'successor' of the Prophet as head of the Muslim community; also 'commander of the faithful'.",
+  "importance": 9
+ },
+ {
+  "key": "tsenpo",
+  "type": "title",
+  "title": "Tsenpo",
+  "time": "c.600..",
+  "summary": "Title of the emperors of Tibet.",
+  "importance": 5
+ },
+ {
+  "key": "khan",
+  "type": "title",
+  "title": "Khan",
+  "time": "c.600..",
+  "summary": "Steppe ruler below a khagan; title of the Bulgar rulers.",
+  "importance": 6
+ },
+ {
+  "key": "mayor-of-the-palace",
+  "type": "title",
+  "title": "Mayor of the palace",
+  "time": "c.600..",
+  "summary": "Head of the household of a Frankish king, who became the real ruler of the kingdom.",
+  "importance": 6
+ },
+ {
+  "key": "exarch",
+  "type": "title",
+  "title": "Exarch",
+  "time": "c.584..",
+  "summary": "Governor of Ravenna or of Africa with civil and military powers.",
+  "importance": 5
+ },
+ {
+  "key": "tenno",
+  "type": "title",
+  "title": "Tennō",
+  "time": "c.670..",
+  "summary": "'Heavenly sovereign', title of the Japanese rulers from Tenmu.",
+  "importance": 6
+ },
+ {
+  "key": "caliphate-government",
+  "type": "government",
+  "title": "Caliphate",
+  "time": "632..",
+  "summary": "A caliph, successor of the Prophet, leads the Muslim community as commander of the faithful, ruling through governors (amirs) of garrison provinces and paying the Arab soldiers from the tribute of the conquered.",
+  "importance": 8
+ },
+ {
+  "key": "tang-imperial-state",
+  "type": "government",
+  "title": "Tang imperial state",
+  "time": "618..",
+  "summary": "An emperor rules through the Three Departments and Six Ministries, prefectures and counties, officials chosen by birth and examination, with equal-field land allotments and militia soldiers.",
+  "importance": 7
+ },
+ {
+  "key": "tibetan-imperial-monarchy",
+  "type": "government",
+  "title": "Tibetan imperial monarchy",
+  "time": "c.618..",
+  "summary": "A sacred emperor rules with a council of great ministers from the aristocratic clans, bound to him by oath.",
+  "importance": 5
+ },
+ {
+  "key": "prophetic-community",
+  "type": "government",
+  "title": "Prophetic community (Umma)",
+  "time": "622..632",
+  "summary": "A prophet leads a community bound by faith and a written covenant among clans and tribes.",
+  "importance": 5
+ },
+ {
+  "key": "greek-fire",
+  "type": "technology",
+  "title": "Greek fire",
+  "time": "c.672..",
+  "summary": "Liquid incendiary weapon sprayed from siphons on Byzantine ships, invented by Callinicus; its recipe was a state secret.",
+  "importance": 8
+ },
+ {
+  "key": "imperial-examinations",
+  "type": "concept",
+  "title": "Imperial examinations",
+  "time": "605..",
+  "summary": "Written examinations in the classics for entry to the civil service, begun by the Sui and expanded by the Tang.",
+  "importance": 8
+ },
+ {
+  "key": "hijri-calendar",
+  "type": "concept",
+  "title": "Hijri calendar",
+  "time": "638..",
+  "summary": "Islamic lunar calendar counting years from the Hijra of 622, introduced by Caliph Umar.",
+  "importance": 7
+ },
+ {
+  "key": "monothelitism",
+  "type": "concept",
+  "title": "Monothelitism",
+  "time": "c.630..",
+  "summary": "Doctrine that Christ had two natures but one will, devised to reconcile the miaphysites; condemned in 681.",
+  "importance": 5
+ },
+ {
+  "key": "dhimma",
+  "type": "concept",
+  "title": "Dhimma",
+  "time": "c.640..",
+  "summary": "The status of protected non-Muslims (Jews, Christians, Zoroastrians) under Islamic rule, who paid the jizya tax.",
+  "importance": 6
+ },
+ {
+  "key": "sancai-pottery",
+  "type": "technology",
+  "title": "Sancai glazed pottery",
+  "time": "c.690..",
+  "summary": "Three-colour lead-glazed earthenware of the Tang, used for tomb figures.",
+  "importance": 5
+ },
+ {
+  "key": "constitution-of-medina",
+  "type": "law",
+  "title": "Constitution of Medina",
+  "time": "622..",
+  "summary": "Covenant between Muhammad, the Muslims and the tribes and Jews of Medina, forming one community.",
+  "importance": 7
+ },
+ {
+  "key": "edict-of-rothari",
+  "type": "law",
+  "title": "Edict of Rothari",
+  "time": "643..",
+  "summary": "First written Lombard law code, issued in Latin by King Rothari.",
+  "importance": 6
+ },
+ {
+  "key": "liber-iudiciorum",
+  "type": "law",
+  "title": "Liber Iudiciorum",
+  "time": "654..",
+  "summary": "Visigothic code of Recceswinth, one law for Goths and Romans, the basis of later Spanish law.",
+  "importance": 6
+ },
+ {
+  "key": "tang-code",
+  "type": "law",
+  "title": "Tang Code",
+  "time": "624..",
+  "summary": "Penal code of the Tang with its official commentary (653), model for the laws of Korea, Japan and Vietnam.",
+  "importance": 8
+ },
+ {
+  "key": "taika-reform",
+  "type": "law",
+  "title": "Taika Reform edicts",
+  "time": "646..",
+  "summary": "Edicts of 646 abolishing private clan lands and creating a Chinese-style state with provinces, census and taxes.",
+  "importance": 7
+ },
+ {
+  "key": "baqt",
+  "type": "law",
+  "title": "Baqt",
+  "time": "652..",
+  "summary": "Treaty between the Arabs of Egypt and Makuria: a yearly exchange of slaves for goods and mutual non-aggression.",
+  "importance": 5
+ },
+ {
+  "key": "ekthesis",
+  "type": "law",
+  "title": "Ekthesis",
+  "time": "638..",
+  "summary": "Edict of Heraclius proclaiming one will in Christ.",
+  "importance": 4
+ },
+ {
+  "key": "typos-of-constans",
+  "type": "law",
+  "title": "Typos of Constans II",
+  "time": "648..",
+  "summary": "Edict forbidding all discussion of the wills of Christ.",
+  "importance": 4
+ },
+ {
+  "key": "asuka-kiyomihara-code",
+  "type": "law",
+  "title": "Asuka Kiyomihara Code",
+  "time": "689..",
+  "summary": "Administrative code issued by Jitō, precursor of the Taihō code.",
+  "importance": 5
+ },
+ {
+  "key": "law-of-innocents",
+  "type": "law",
+  "title": "Law of Innocents (Cáin Adomnáin)",
+  "time": "697..",
+  "summary": "Law proclaimed at the Synod of Birr protecting women, children and clergy in war.",
+  "importance": 4
+ },
+ {
+  "key": "laws-of-ine",
+  "type": "law",
+  "title": "Laws of Ine",
+  "time": "c.694..",
+  "summary": "Law code of Ine of Wessex.",
+  "importance": 4
+ },
+ {
+  "key": "theme-system",
+  "type": "concept",
+  "title": "Theme system",
+  "time": "c.640..",
+  "summary": "Byzantine system of military provinces (themes) under generals, with soldiers settled on the land.",
+  "importance": 6
  }
 ]
