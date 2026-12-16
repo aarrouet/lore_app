@@ -13773,5 +13773,1462 @@
   "tags": [
    "birth-estimated"
   ]
+ },
+ {
+  "key": "caligula",
+  "type": "person",
+  "title": "Caligula",
+  "time": "12..41",
+  "summary": "Son of Germanicus, whose short reign became a byword for cruelty and extravagance; murdered by the Praetorian Guard.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "julio-claudian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "37..41"
+    }
+   ]
+  },
+  "aliases": [
+   {
+    "name": "Gaius Caesar Augustus Germanicus"
+   }
+  ]
+ },
+ {
+  "key": "claudius",
+  "type": "person",
+  "title": "Claudius",
+  "time": "-9..54",
+  "summary": "Scholarly emperor, mocked for his limp and stammer, who conquered Britain and was probably poisoned by his wife Agrippina.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "julio-claudian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "41..54"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nero",
+  "type": "person",
+  "title": "Nero",
+  "time": "37..68",
+  "summary": "Emperor who killed his mother, persecuted the Christians after the Great Fire and killed himself when the armies rebelled.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "julio-claudian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "54..68"
+    }
+   ]
+  },
+  "body": "Nero, son of [[agrippina-the-younger]], was adopted by [[claudius]] and became emperor at sixteen in 54. His first years, guided by [[seneca]] and the prefect Burrus, were remembered as good government. He then had his mother murdered (59), divorced and killed his wife Octavia, and gave himself to chariot racing, singing and the theatre.\n\nAfter the [[great-fire-of-rome]] in 64 he blamed the Christians, many of whom were executed, and built his vast Golden House on the burned land. The conspiracy of Piso (65) led to the deaths of Seneca and [[lucan]]. When the governors of Gaul and Spain rose in 68 and the senate declared him a public enemy, he killed himself, saying 'what an artist dies with me'."
+ },
+ {
+  "key": "galba",
+  "type": "person",
+  "title": "Galba",
+  "time": "-2..69",
+  "summary": "Aged governor of Spain who succeeded Nero and was murdered by the Praetorians after seven months.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "68-06..69-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "otho",
+  "type": "person",
+  "title": "Otho",
+  "time": "32..69",
+  "summary": "Former husband of Poppaea who seized power from Galba and killed himself after defeat at Bedriacum.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "69-01..69-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vitellius",
+  "type": "person",
+  "title": "Vitellius",
+  "time": "15..69",
+  "summary": "Commander of the Rhine armies, emperor for eight months, killed in the streets of Rome.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "69-04..69-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vespasian",
+  "type": "person",
+  "title": "Vespasian",
+  "time": "9..79",
+  "summary": "Soldier of modest family who won the civil war of 69, restored the finances and began the Colosseum.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "flavian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "69-12..79"
+    }
+   ]
+  }
+ },
+ {
+  "key": "titus",
+  "type": "person",
+  "title": "Titus",
+  "time": "39..81",
+  "summary": "Vespasian's son, who destroyed Jerusalem in 70 and as emperor faced the eruption of Vesuvius.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "flavian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "79..81"
+    }
+   ]
+  }
+ },
+ {
+  "key": "domitian",
+  "type": "person",
+  "title": "Domitian",
+  "time": "51..96",
+  "summary": "Last Flavian, an efficient but feared autocrat, murdered in a palace plot.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "flavian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "81..96"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nerva",
+  "type": "person",
+  "title": "Nerva",
+  "time": "30..98",
+  "summary": "Elderly senator chosen after Domitian's murder, who adopted Trajan.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nerva-antonine-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "96..98"
+    }
+   ]
+  }
+ },
+ {
+  "key": "trajan",
+  "type": "person",
+  "title": "Trajan",
+  "time": "53..117",
+  "summary": "Soldier-emperor from Spain who conquered Dacia and Mesopotamia; the Roman Empire reached its greatest extent under him.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nerva-antonine-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "98..117"
+    }
+   ]
+  }
+ },
+ {
+  "key": "germanicus",
+  "type": "person",
+  "title": "Germanicus",
+  "time": "-14..19",
+  "summary": "Adopted son of Tiberius, hugely popular general on the Rhine who recovered two of Varus' eagles; died at Antioch, perhaps poisoned.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "julio-claudian-dynasty"
+   },
+   "death_place": {
+    "entry": "antioch"
+   }
+  }
+ },
+ {
+  "key": "agrippina-the-elder",
+  "type": "person",
+  "title": "Agrippina the Elder",
+  "time": "-13..33",
+  "summary": "Granddaughter of Augustus and wife of Germanicus, starved to death in exile by Tiberius.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sejanus",
+  "type": "person",
+  "title": "Lucius Aelius Sejanus",
+  "time": "-19..31",
+  "summary": "Praetorian prefect who ran the empire for Tiberius until his sudden fall and execution.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "messalina",
+  "type": "person",
+  "title": "Valeria Messalina",
+  "time": "c.17..48",
+  "summary": "Third wife of Claudius, executed after publicly marrying her lover.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "agrippina-the-younger",
+  "type": "person",
+  "title": "Agrippina the Younger",
+  "time": "15..59",
+  "summary": "Daughter of Germanicus, wife of Claudius and mother of Nero, who had her killed.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "seneca",
+  "type": "person",
+  "title": "Lucius Annaeus Seneca",
+  "time": "c.-3..65",
+  "summary": "Stoic philosopher, playwright and Nero's tutor and minister, forced to kill himself after the Pisonian conspiracy.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Seneca the Younger"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "poppaea-sabina",
+  "type": "person",
+  "title": "Poppaea Sabina",
+  "time": "30..65",
+  "summary": "Nero's second wife, said to have died after he kicked her.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "corbulo",
+  "type": "person",
+  "title": "Gnaeus Domitius Corbulo",
+  "time": "c.7..67",
+  "summary": "Rome's best general under Nero, who fought Parthia over Armenia and was ordered to kill himself.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "agricola",
+  "type": "person",
+  "title": "Gnaeus Julius Agricola",
+  "time": "40..93",
+  "summary": "Governor of Britain who advanced into Caledonia and won at Mons Graupius; his son-in-law Tacitus wrote his life.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "varus",
+  "type": "person",
+  "title": "Publius Quinctilius Varus",
+  "time": "-45..9",
+  "summary": "Governor of Germania whose three legions were destroyed in the Teutoburg Forest; he fell on his sword.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "frontinus",
+  "type": "person",
+  "title": "Sextus Julius Frontinus",
+  "time": "c.40..103",
+  "summary": "Governor of Britain and curator of Rome's aqueducts, who wrote a book about them.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pliny-the-elder",
+  "type": "person",
+  "title": "Gaius Plinius Secundus",
+  "time": "23..79",
+  "summary": "Admiral and encyclopedist of the Natural History, killed observing the eruption of Vesuvius.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Pliny the Elder"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pliny-the-younger",
+  "type": "person",
+  "title": "Gaius Plinius Caecilius Secundus",
+  "time": "61..c.113",
+  "summary": "Lawyer and governor whose letters describe Vesuvius and the first Roman dealings with Christians.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Pliny the Younger"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tacitus",
+  "type": "person",
+  "title": "Publius Cornelius Tacitus",
+  "time": "c.56..c.120",
+  "summary": "Senator and historian of the early emperors, the sharpest critic of imperial power.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "suetonius",
+  "type": "person",
+  "title": "Gaius Suetonius Tranquillus",
+  "time": "c.69..c.122",
+  "summary": "Imperial secretary and biographer of the Twelve Caesars.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "plutarch",
+  "type": "person",
+  "title": "Plutarch",
+  "time": "c.46..c.120",
+  "summary": "Greek priest of Delphi and author of the Parallel Lives of Greeks and Romans.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lucan",
+  "type": "person",
+  "title": "Marcus Annaeus Lucanus",
+  "time": "39..65",
+  "summary": "Seneca's nephew, poet of the Pharsalia on Caesar's civil war, forced to suicide.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Lucan"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "petronius",
+  "type": "person",
+  "title": "Petronius",
+  "time": "c.27..66",
+  "summary": "Nero's 'arbiter of elegance', probable author of the Satyricon.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "martial",
+  "type": "person",
+  "title": "Marcus Valerius Martialis",
+  "time": "c.40..c.103",
+  "summary": "Spanish-born poet of witty epigrams on Roman life.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "quintilian",
+  "type": "person",
+  "title": "Marcus Fabius Quintilianus",
+  "time": "c.35..c.100",
+  "summary": "Teacher of rhetoric whose Institutio Oratoria became the model of education.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "epictetus",
+  "type": "person",
+  "title": "Epictetus",
+  "time": "c.50..c.135",
+  "summary": "Former slave and Stoic teacher at Nicopolis whose sayings were recorded by Arrian.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hero-of-alexandria",
+  "type": "person",
+  "title": "Hero of Alexandria",
+  "time": "c.10..c.70",
+  "summary": "Engineer who described a steam turbine (the aeolipile), automata and a surveying instrument.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dioscorides",
+  "type": "person",
+  "title": "Pedanius Dioscorides",
+  "time": "c.40..c.90",
+  "summary": "Army doctor whose De Materia Medica was the standard book of medicines for 1,500 years.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "philo",
+  "type": "person",
+  "title": "Philo of Alexandria",
+  "time": "c.-19..c.50",
+  "summary": "Jewish philosopher who read the Torah through Plato.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pontius-pilate",
+  "type": "person",
+  "title": "Pontius Pilate",
+  "time": "c.-10..c.40",
+  "summary": "Prefect of Judaea from 26 to 36 who condemned Jesus to crucifixion.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "caiaphas",
+  "type": "person",
+  "title": "Joseph Caiaphas",
+  "time": "c.-14..c.46",
+  "summary": "High priest from 18 to 36, who handed Jesus over to Pilate.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "herod-agrippa-i",
+  "type": "person",
+  "title": "Herod Agrippa I",
+  "time": "-10..44",
+  "summary": "Grandson of Herod, friend of Caligula and Claudius, king of all Judea from 41 to 44.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "herodians"
+   }
+  }
+ },
+ {
+  "key": "agrippa-ii",
+  "type": "person",
+  "title": "Herod Agrippa II",
+  "time": "27..c.93",
+  "summary": "Last Herodian king, who tried to stop the Jewish revolt and sided with Rome.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "herodians"
+   }
+  }
+ },
+ {
+  "key": "paul-of-tarsus",
+  "type": "person",
+  "title": "Paul of Tarsus",
+  "time": "c.5..c.64",
+  "summary": "Pharisee who persecuted the first Christians, became an apostle after a vision, and founded churches across the Greek East.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Saint Paul"
+   },
+   {
+    "name": "Saul"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "rome"
+   }
+  },
+  "body": "Paul, a Greek-speaking Jew of [[tarsus]] with Roman citizenship, studied in Jerusalem and persecuted the followers of [[jesus]] until, by his own account, the risen Jesus appeared to him on the road to Damascus. From about 46 to 57 he travelled through Cyprus, Asia Minor, Macedonia and Greece founding communities, and argued that gentile converts need not keep the Jewish law.\n\nHis letters, written about 50–60, are the oldest Christian texts. Arrested in Jerusalem about 57, he appealed to the emperor and was sent to [[rome]]; tradition says he was beheaded there under [[nero]] about 64."
+ },
+ {
+  "key": "simon-peter",
+  "type": "person",
+  "title": "Simon Peter",
+  "time": "c.-1..c.64",
+  "summary": "Galilean fisherman, leader of Jesus' disciples and of the Jerusalem community; by tradition crucified in Rome under Nero.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Saint Peter"
+   },
+   {
+    "name": "Cephas"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "james-the-just",
+  "type": "person",
+  "title": "James the Just",
+  "time": "c.1..62",
+  "summary": "Brother of Jesus and leader of the Jerusalem church, stoned on the high priest's orders in 62.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "josephus",
+  "type": "person",
+  "title": "Flavius Josephus",
+  "time": "37..c.100",
+  "summary": "Jewish priest and rebel commander who went over to Vespasian and wrote the Jewish War and the Antiquities.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "johanan-ben-zakkai",
+  "type": "person",
+  "title": "Johanan ben Zakkai",
+  "time": "c.1..c.80",
+  "summary": "Sage who, by tradition, escaped besieged Jerusalem in a coffin and refounded Jewish learning at Yavne.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "simon-bar-giora",
+  "type": "person",
+  "title": "Simon bar Giora",
+  "time": "c.40..71",
+  "summary": "Rebel leader in besieged Jerusalem, executed in Rome after Titus' triumph.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "eleazar-ben-yair",
+  "type": "person",
+  "title": "Eleazar ben Yair",
+  "time": "c.30..74",
+  "summary": "Leader of the Sicarii at Masada, who according to Josephus persuaded the defenders to kill themselves.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "clement-of-rome",
+  "type": "person",
+  "title": "Clement of Rome",
+  "time": "c.35..c.99",
+  "summary": "Early bishop of Rome who wrote a letter to the church of Corinth.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arminius",
+  "type": "person",
+  "title": "Arminius",
+  "time": "c.-17..21",
+  "summary": "Cheruscan prince and Roman officer who destroyed Varus' legions in the Teutoburg Forest; murdered by his own kin.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Hermann"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "maroboduus",
+  "type": "person",
+  "title": "Maroboduus",
+  "time": "c.-30..37",
+  "summary": "King of the Marcomanni who built a realm in Bohemia and ended his life as a Roman pensioner at Ravenna.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cunobelinus",
+  "type": "person",
+  "title": "Cunobelinus",
+  "time": "c.-20..c.40",
+  "summary": "King of the Catuvellauni who dominated south-east Britain from Camulodunum.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "caratacus",
+  "type": "person",
+  "title": "Caratacus",
+  "time": "c.10..c.54",
+  "summary": "Son of Cunobelinus who led British resistance to Claudius' invasion and, captured, was pardoned after a proud speech in Rome.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "boudica",
+  "type": "person",
+  "title": "Boudica",
+  "time": "c.30..61",
+  "summary": "Queen of the Iceni who, flogged by Roman officials, led a revolt that burned Camulodunum, Londinium and Verulamium.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Boadicea"
+   }
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "calgacus",
+  "type": "person",
+  "title": "Calgacus",
+  "time": "c.40..c.84",
+  "summary": "Caledonian leader at Mons Graupius, to whom Tacitus gives the line 'they make a desert and call it peace'.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "decebalus",
+  "type": "person",
+  "title": "Decebalus",
+  "time": "c.50..106",
+  "summary": "King of Dacia who fought Domitian to a favourable peace and Trajan to the death.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "artabanus-ii",
+  "type": "person",
+  "title": "Artabanus II",
+  "time": "c.-20..38",
+  "summary": "Arsacid from the steppe who drove out Rome's candidate Vonones and fought for Armenia with Tiberius.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.12..38"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vardanes-i",
+  "type": "person",
+  "title": "Vardanes I",
+  "time": "c.15..46",
+  "summary": "Parthian king who besieged rebel Seleucia and was killed hunting.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.40..46"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vologases-i",
+  "type": "person",
+  "title": "Vologases I",
+  "time": "c.20..78",
+  "summary": "Parthian king who won Armenia for his brother Tiridates by the compromise of Rhandeia.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "51..78"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pacorus-ii",
+  "type": "person",
+  "title": "Pacorus II",
+  "time": "c.50..c.110",
+  "summary": "Parthian king whose reign was troubled by rival kings.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "78..c.110"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tiridates-i-of-armenia",
+  "type": "person",
+  "title": "Tiridates I of Armenia",
+  "time": "c.30..c.88",
+  "summary": "Brother of Vologases I, crowned king of Armenia by Nero in Rome in 66, founding the Arsacid line of Armenia.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   }
+  }
+ },
+ {
+  "key": "gondophares",
+  "type": "person",
+  "title": "Gondophares",
+  "time": "c.-10..c.46",
+  "summary": "Indo-Parthian king of Taxila; in Christian legend the apostle Thomas came to his court.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kujula-kadphises",
+  "type": "person",
+  "title": "Kujula Kadphises",
+  "time": "c.0..c.80",
+  "summary": "Yuezhi chief who united the five clans and founded the Kushan Empire.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kushan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.30..c.80"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vima-takto",
+  "type": "person",
+  "title": "Vima Takto",
+  "time": "c.30..c.95",
+  "summary": "Kushan king who extended the empire into northern India.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kushan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.80..c.95"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vima-kadphises",
+  "type": "person",
+  "title": "Vima Kadphises",
+  "time": "c.50..c.127",
+  "summary": "Kushan king who struck the first Kushan gold coins and favoured Shiva.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kushan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.95..c.127"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ruzi-ying",
+  "type": "person",
+  "title": "Ruzi Ying",
+  "time": "5..25",
+  "summary": "Infant heir of Han under Wang Mang's regency, deposed when Wang Mang took the throne.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   }
+  }
+ },
+ {
+  "key": "gengshi-emperor",
+  "type": "person",
+  "title": "Gengshi Emperor",
+  "time": "c.-10..25",
+  "summary": "Liu Xuan, chosen emperor by the Lülin rebels, who took Chang'an and was killed by the Red Eyebrows.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   }
+  }
+ },
+ {
+  "key": "emperor-guangwu-of-han",
+  "type": "person",
+  "title": "Emperor Guangwu of Han",
+  "time": "-4..57",
+  "summary": "Liu Xiu, who beat Wang Mang at Kunyang, reunited China and restored the Han dynasty at Luoyang.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "25..57"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-ming-of-han",
+  "type": "person",
+  "title": "Emperor Ming of Han",
+  "time": "28..75",
+  "summary": "Emperor in whose reign, by tradition, Buddhism first came to China.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "57..75"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-zhang-of-han",
+  "type": "person",
+  "title": "Emperor Zhang of Han",
+  "time": "57..88",
+  "summary": "Mild emperor under whom the Han court was at its most prosperous.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "75..88"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-he-of-han",
+  "type": "person",
+  "title": "Emperor He of Han",
+  "time": "79..106",
+  "summary": "Emperor who overthrew the Dou clan with the help of eunuchs, beginning eunuch power at court.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "88..106"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ban-biao",
+  "type": "person",
+  "title": "Ban Biao",
+  "time": "3..54",
+  "summary": "Historian who began the continuation of Sima Qian finished by his children.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ban-gu",
+  "type": "person",
+  "title": "Ban Gu",
+  "time": "32..92",
+  "summary": "Historian of the Book of Han, the model of later dynastic histories; died in prison after the fall of Dou Xian.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ban-chao",
+  "type": "person",
+  "title": "Ban Chao",
+  "time": "32..102",
+  "summary": "General who brought the Western Regions back under Han for thirty years and sent Gan Ying towards Rome.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ban-zhao",
+  "type": "person",
+  "title": "Ban Zhao",
+  "time": "c.45..c.117",
+  "summary": "Ban Gu's sister, who finished the Book of Han and wrote the Lessons for Women; the first known Chinese woman historian.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wang-chong",
+  "type": "person",
+  "title": "Wang Chong",
+  "time": "27..c.97",
+  "summary": "Rationalist philosopher whose Lunheng attacked superstition and omens.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ma-yuan",
+  "type": "person",
+  "title": "Ma Yuan",
+  "time": "-13..49",
+  "summary": "General who crushed the Trung sisters and said a man should die on the battlefield wrapped in horse hide.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dou-xian",
+  "type": "person",
+  "title": "Dou Xian",
+  "time": "c.50..92",
+  "summary": "Brother of the empress dowager who crushed the Northern Xiongnu in 89 and was forced to suicide in 92.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gan-ying",
+  "type": "person",
+  "title": "Gan Ying",
+  "time": "c.50..c.110",
+  "summary": "Envoy sent by Ban Chao to reach Daqin (Rome) in 97; he got as far as the Persian Gulf.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "trung-trac",
+  "type": "person",
+  "title": "Trưng Trắc",
+  "time": "c.12..43",
+  "summary": "Lady of Mê Linh who with her sister led the Vietnamese rising against Han in 40 and ruled as queen until Ma Yuan's victory.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "trung-nhi",
+  "type": "person",
+  "title": "Trưng Nhị",
+  "time": "c.14..43",
+  "summary": "Younger sister and fellow leader of Trưng Trắc.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fan-chong",
+  "type": "person",
+  "title": "Fan Chong",
+  "time": "c.-20..27",
+  "summary": "Leader of the Red Eyebrows peasant army.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
  }
 ]

@@ -2085,5 +2085,115 @@
   "time": "c.-29..",
   "summary": "The school of Shammai's disciples, stricter in interpreting the law.",
   "importance": 4
+ },
+ {
+  "key": "julio-claudian-dynasty",
+  "type": "group",
+  "title": "Julio-Claudian dynasty",
+  "time": "-26..68",
+  "summary": "The first imperial family, from Augustus to Nero.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "augustus"
+   },
+   "seat": {
+    "entry": "rome"
+   }
+  }
+ },
+ {
+  "key": "flavian-dynasty",
+  "type": "group",
+  "title": "Flavian dynasty",
+  "time": "69..96",
+  "summary": "Vespasian and his sons Titus and Domitian.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "vespasian"
+   },
+   "seat": {
+    "entry": "rome"
+   }
+  }
+ },
+ {
+  "key": "nerva-antonine-dynasty",
+  "type": "group",
+  "title": "Nerva–Antonine dynasty",
+  "time": "96..192",
+  "summary": "The emperors from Nerva to Commodus, most chosen by adoption.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "nerva"
+   },
+   "seat": {
+    "entry": "rome"
+   }
+  }
+ },
+ {
+  "key": "kushan-dynasty",
+  "type": "group",
+  "title": "Kushan dynasty",
+  "time": "c.30..c.375",
+  "summary": "The Yuezhi clan of Kujula Kadphises, emperors of the Kushans.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "kujula-kadphises"
+   },
+   "seat": {
+    "entry": "purushapura"
+   }
+  }
+ },
+ {
+  "key": "christianity",
+  "type": "religion",
+  "title": "Christianity",
+  "time": "c.30..",
+  "summary": "The faith of the followers of Jesus of Nazareth, believed by them to be the Messiah and Son of God.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "israelite-religion"
+   }
+  ],
+  "fields": {
+   "adherents": "Christians",
+   "deities": "One God; Jesus as Messiah and Lord",
+   "scriptures": "The Jewish scriptures in Greek; letters of Paul and Gospels in the making"
+  },
+  "body": "Christianity began as a movement within Judaism among the followers of [[jesus]] after his crucifixion in Jerusalem about 30, who proclaimed that God had raised him from the dead. Missionaries such as [[paul-of-tarsus]] carried it to gentiles in the cities of Syria, Asia Minor, Greece and [[rome]], where by the 60s it was distinct enough for [[nero]] to blame the Christians for the Great Fire."
+ },
+ {
+  "key": "early-christianity",
+  "type": "faith",
+  "title": "Early Christian church",
+  "time": "c.30..",
+  "summary": "The scattered communities of the first Christians, led by apostles, elders and bishops.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ]
+ },
+ {
+  "key": "rabbinic-judaism",
+  "type": "faith",
+  "title": "Rabbinic Judaism",
+  "time": "c.70..",
+  "summary": "Judaism without the Temple, led by sages who interpreted the written and oral law.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "judaism"
+   }
+  ],
+  "body": "After the destruction of the Temple in 70, [[johanan-ben-zakkai]] and the sages at [[yavne]] rebuilt Jewish life around prayer, study of the Torah and the oral law, inheriting the traditions of the [[pharisees]]."
  }
 ]

@@ -6301,5 +6301,388 @@
     "key": "armenia"
    }
   ]
+ },
+ {
+  "key": "caledonia",
+  "type": "place",
+  "title": "Caledonia",
+  "time": "-20000..",
+  "summary": "Northern Britain beyond the Forth, never conquered by Rome.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "mauretania-region",
+  "type": "place",
+  "title": "Mauretania",
+  "time": "-20000..",
+  "summary": "North-west Africa west of Numidia, a client kingdom until Caligula annexed it in 40.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "aksum-highlands",
+  "type": "place",
+  "title": "Aksumite highlands",
+  "time": "-20000..",
+  "summary": "The highlands of Tigray and Eritrea, heartland of the kingdom of Aksum.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "jiaozhi",
+  "type": "place",
+  "title": "Jiaozhi",
+  "time": "-20000..",
+  "summary": "The Red River delta in northern Vietnam, a Chinese commandery from 111 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "japan",
+  "type": "place",
+  "title": "Wa (Japan)",
+  "time": "-20000..",
+  "summary": "The islands east of Korea, divided among many small kingdoms that sent envoys to Han.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "mount-vesuvius",
+  "type": "place",
+  "title": "Mount Vesuvius",
+  "time": "-20000..",
+  "summary": "Volcano above the Bay of Naples, which buried Pompeii and Herculaneum in 79.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "campania"
+   }
+  ]
+ },
+ {
+  "key": "camulodunum",
+  "type": "place",
+  "title": "Camulodunum",
+  "time": "c.-20..",
+  "summary": "Capital of Cunobelinus and then the first Roman colony in Britain (Colchester), burned by Boudica in 60/61.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "londinium",
+  "type": "place",
+  "title": "Londinium",
+  "time": "c.47..",
+  "summary": "Trading town founded by the Romans on the Thames about 47, burned by Boudica and rebuilt as the capital of Britain.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "sarmizegetusa",
+  "type": "place",
+  "title": "Sarmizegetusa Regia",
+  "time": "c.-80..106",
+  "summary": "Mountain capital and sanctuary of the Dacian kings.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "dacia"
+   }
+  ]
+ },
+ {
+  "key": "yavne",
+  "type": "place",
+  "title": "Yavne",
+  "time": "c.-1000..",
+  "summary": "Town where Johanan ben Zakkai refounded Jewish learning after 70.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Jamnia"
+   }
+  ],
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "pompeii",
+  "type": "place",
+  "title": "Pompeii",
+  "time": "c.-600..79",
+  "summary": "Town buried by the eruption of Vesuvius in 79 and preserved under the ash.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "campania"
+   }
+  ]
+ },
+ {
+  "key": "herculaneum",
+  "type": "place",
+  "title": "Herculaneum",
+  "time": "c.-500..79",
+  "summary": "Seaside town buried under volcanic flows in 79, with its library of carbonised papyri.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "campania"
+   }
+  ]
+ },
+ {
+  "key": "aksum",
+  "type": "place",
+  "title": "Aksum",
+  "time": "c.-100..",
+  "summary": "Royal city of the Aksumite kings, known for its giant stone stelae.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "aksum-highlands"
+   }
+  ]
+ },
+ {
+  "key": "adulis",
+  "type": "place",
+  "title": "Adulis",
+  "time": "c.-200..",
+  "summary": "Red Sea port of Aksum, described in the Periplus.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "aksum-highlands"
+   }
+  ]
+ },
+ {
+  "key": "purushapura",
+  "type": "place",
+  "title": "Purushapura",
+  "time": "c.-500..",
+  "summary": "City of Gandhara (Peshawar), a capital of the Kushan emperors.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gandhara"
+   }
+  ]
+ },
+ {
+  "key": "me-linh",
+  "type": "place",
+  "title": "Mê Linh",
+  "time": "c.-200..",
+  "summary": "Home of the Trưng sisters and their capital in 40–43.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "jiaozhi"
+   }
+  ]
+ },
+ {
+  "key": "colosseum",
+  "type": "place",
+  "title": "Colosseum",
+  "time": "80..",
+  "summary": "The Flavian Amphitheatre, begun by Vespasian and opened by Titus in 80, seating perhaps 50,000.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "domus-aurea",
+  "type": "place",
+  "title": "Golden House",
+  "time": "64..68",
+  "summary": "Nero's vast palace and park built on land cleared by the Great Fire.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "white-horse-temple",
+  "type": "place",
+  "title": "White Horse Temple",
+  "time": "c.68..",
+  "summary": "By tradition the first Buddhist temple in China, founded under Emperor Ming.",
+  "importance": 6,
+  "status": "draft",
+  "parents": [
+   {
+    "key": "luoyang"
+   }
+  ]
+ },
+ {
+  "key": "arch-of-titus",
+  "type": "place",
+  "title": "Arch of Titus",
+  "time": "c.82..",
+  "summary": "Arch celebrating the capture of Jerusalem, showing the Temple menorah carried in triumph.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "teutoburg-forest",
+  "type": "place",
+  "title": "Teutoburg Forest",
+  "time": "-20000..",
+  "summary": "Wooded hills near Kalkriese where Arminius destroyed three legions in 9.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "medway-field",
+  "type": "place",
+  "title": "River Medway",
+  "time": "-20000..",
+  "summary": "River crossing where the Romans beat the British tribes in 43.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "watling-street-field",
+  "type": "place",
+  "title": "Watling Street",
+  "time": "-20000..",
+  "summary": "Place in the Midlands where Suetonius Paulinus crushed Boudica's army in 60/61.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "mons-graupius",
+  "type": "place",
+  "title": "Mons Graupius",
+  "time": "-20000..",
+  "summary": "Hill in north-east Scotland where Agricola beat the Caledonians in 83 or 84.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "bedriacum",
+  "type": "place",
+  "title": "Bedriacum",
+  "time": "-20000..",
+  "summary": "Village near Cremona where two battles of the civil war of 69 were fought.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "rhandeia",
+  "type": "place",
+  "title": "Rhandeia",
+  "time": "-20000..",
+  "summary": "Place where the Parthians surrounded a Roman army in 62.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "armenia"
+   }
+  ]
+ },
+ {
+  "key": "kunyang",
+  "type": "place",
+  "title": "Kunyang",
+  "time": "-20000..",
+  "summary": "Town where Liu Xiu routed Wang Mang's great army in 23.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "ikh-bayan",
+  "type": "place",
+  "title": "Ikh Bayan",
+  "time": "-20000..",
+  "summary": "Mountain where Dou Xian beat the Northern Xiongnu in 89 and carved a victory inscription.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mongolian-steppe"
+   }
+  ]
+ },
+ {
+  "key": "tapae",
+  "type": "place",
+  "title": "Tapae",
+  "time": "-20000..",
+  "summary": "Pass to Sarmizegetusa where Romans and Dacians fought in 88, 101 and 105.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "dacia"
+   }
+  ]
  }
 ]

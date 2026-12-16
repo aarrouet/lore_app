@@ -655,7 +655,7 @@
   "key": "odrysian-kingdom",
   "type": "state",
   "title": "Odrysian Kingdom",
-  "time": "c.-479..",
+  "time": "c.-479..46",
   "summary": "The kingdom of the Odrysian Thracians, conquered by Philip II and revived under Seuthes III.",
   "importance": 6,
   "fields": {
@@ -1292,7 +1292,7 @@
   "key": "han-dynasty",
   "type": "state",
   "title": "Han dynasty",
-  "time": "-205..",
+  "time": "-205..8",
   "summary": "The dynasty founded by Liu Bang, King of Han from 206 BC and emperor from 202 BC.",
   "importance": 9,
   "fields": {
@@ -1317,7 +1317,7 @@
   "key": "xiongnu",
   "type": "state",
   "title": "Xiongnu",
-  "time": "c.-317..",
+  "time": "c.-317..91",
   "summary": "Confederation of steppe peoples north of China, united into an empire by Modu Chanyu after 209 BC.",
   "importance": 8,
   "fields": {
@@ -1564,7 +1564,7 @@
   "key": "mauretania",
   "type": "state",
   "title": "Mauretania",
-  "time": "c.-299..",
+  "time": "c.-299..40",
   "summary": "Kingdom of the Mauri in the far west of North Africa.",
   "importance": 4,
   "fields": {
@@ -1597,7 +1597,7 @@
   "key": "yuezhi",
   "type": "tribe",
   "title": "Yuezhi",
-  "time": "c.-399..",
+  "time": "c.-399..c.30",
   "summary": "Nomad people of Gansu driven west by the Xiongnu, who settled in Bactria about 130 BC.",
   "importance": 6,
   "fields": {
@@ -1687,7 +1687,7 @@
   "key": "ethnarchy-of-judea",
   "type": "state",
   "title": "Ethnarchy of Judea",
-  "time": "-3..",
+  "time": "-3..6",
   "summary": "Judea, Samaria and Idumaea under Herod's son Archelaus, until Augustus deposed him in AD 6.",
   "importance": 4,
   "fields": {
@@ -1710,7 +1710,7 @@
   "key": "tetrarchy-of-galilee",
   "type": "state",
   "title": "Tetrarchy of Galilee and Peraea",
-  "time": "-3..",
+  "time": "-3..39",
   "summary": "The share of Herod's kingdom left to Herod Antipas.",
   "importance": 4,
   "fields": {
@@ -1793,6 +1793,189 @@
    ],
    "government_type": {
     "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "xin-dynasty",
+  "type": "state",
+  "title": "Xin dynasty",
+  "time": "9..23",
+  "summary": "The dynasty of Wang Mang, who took the throne of Han in 9 and tried to restore the institutions of the Zhou.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chang-an"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  },
+  "body": "[[wang-mang]] proclaimed the Xin ('new') dynasty in January 9. He nationalised land on the model of the ancient well-field system, abolished private slave trading, issued new coins and set up state monopolies and price controls. The reforms failed, the Yellow River changed its course in 11 and flooded the north-east, and famine drove peasants into the Red Eyebrows and Lülin rebellions. In 23 rebels took Chang'an and killed Wang Mang."
+ },
+ {
+  "key": "eastern-han",
+  "type": "state",
+  "title": "Eastern Han",
+  "time": "25..",
+  "summary": "The restored Han dynasty of Emperor Guangwu, ruled from Luoyang.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Later Han"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "luoyang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-agrippa",
+  "type": "state",
+  "title": "Kingdom of Agrippa I",
+  "time": "37..44",
+  "summary": "The lands granted by Caligula and Claudius to Herod Agrippa I, by 41 the whole of Herod's kingdom.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jerusalem"
+     },
+     "time": "41.."
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   },
+   "religion": {
+    "entry": "second-temple-judaism"
+   }
+  }
+ },
+ {
+  "key": "kushan-empire",
+  "type": "state",
+  "title": "Kushan Empire",
+  "time": "c.30..",
+  "summary": "Empire of the Yuezhi Kushans from Bactria to the Ganges, at the crossroads of the Silk Road.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "purushapura"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  },
+  "body": "About 30 [[kujula-kadphises]], chief of the Kushan clan of the [[yuezhi]], united the five clans in [[bactria]] and crossed the Hindu Kush. His successors took [[gandhara]], the [[punjab]] and [[mathura]]. The empire linked Rome, Parthia, India and Han China; its coins show Greek, Iranian and Indian gods, and its art, the Gandhara style, gave the Buddha his first human images."
+ },
+ {
+  "key": "indo-parthian-kingdom",
+  "type": "state",
+  "title": "Indo-Parthian kingdom",
+  "time": "c.19..",
+  "summary": "Kingdom of Gondophares and his successors in Arachosia and Gandhara.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "taxila"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-aksum",
+  "type": "state",
+  "title": "Kingdom of Aksum",
+  "time": "c.50..",
+  "summary": "Trading kingdom of the Ethiopian highlands, rich from the Red Sea trade in ivory.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "aksum"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "trung-sisters-kingdom",
+  "type": "state",
+  "title": "Kingdom of the Trưng sisters",
+  "time": "40..43",
+  "summary": "The short-lived independent realm of Trưng Trắc and Trưng Nhị.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "me-linh"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "southern-xiongnu",
+  "type": "state",
+  "title": "Southern Xiongnu",
+  "time": "48..",
+  "summary": "Xiongnu who split from the northern chanyu in 48 and settled inside the Han frontier.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  }
+ },
+ {
+  "key": "xianbei",
+  "type": "tribe",
+  "title": "Xianbei",
+  "time": "c.-200..",
+  "summary": "Nomad peoples of the eastern steppe who took the Mongolian grasslands after the fall of the Northern Xiongnu.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "steppe-kingship"
    }
   }
  }

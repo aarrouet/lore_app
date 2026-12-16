@@ -5966,5 +5966,794 @@
   "to": "julius-caesar",
   "time": "-45..-44",
   "role": "Astronomer"
+ },
+ {
+  "kind": "created",
+  "from": "pliny-the-elder",
+  "to": "natural-history"
+ },
+ {
+  "kind": "created",
+  "from": "josephus",
+  "to": "jewish-war"
+ },
+ {
+  "kind": "created",
+  "from": "josephus",
+  "to": "antiquities-of-the-jews"
+ },
+ {
+  "kind": "created",
+  "from": "ban-gu",
+  "to": "book-of-han"
+ },
+ {
+  "kind": "created",
+  "from": "wang-chong",
+  "to": "lunheng"
+ },
+ {
+  "kind": "created",
+  "from": "paul-of-tarsus",
+  "to": "letters-of-paul"
+ },
+ {
+  "kind": "created",
+  "from": "plutarch",
+  "to": "parallel-lives"
+ },
+ {
+  "kind": "created",
+  "from": "petronius",
+  "to": "satyricon"
+ },
+ {
+  "kind": "created",
+  "from": "lucan",
+  "to": "pharsalia"
+ },
+ {
+  "kind": "created",
+  "from": "dioscorides",
+  "to": "de-materia-medica"
+ },
+ {
+  "kind": "created",
+  "from": "tacitus",
+  "to": "germania-of-tacitus"
+ },
+ {
+  "kind": "created",
+  "from": "quintilian",
+  "to": "institutio-oratoria"
+ },
+ {
+  "kind": "created",
+  "from": "emperor-guangwu-of-han",
+  "to": "gold-seal-of-na"
+ },
+ {
+  "kind": "parent_of",
+  "from": "livia",
+  "to": "tiberius"
+ },
+ {
+  "kind": "parent_of",
+  "from": "drusus-the-elder",
+  "to": "germanicus"
+ },
+ {
+  "kind": "parent_of",
+  "from": "drusus-the-elder",
+  "to": "claudius"
+ },
+ {
+  "kind": "parent_of",
+  "from": "germanicus",
+  "to": "caligula"
+ },
+ {
+  "kind": "parent_of",
+  "from": "germanicus",
+  "to": "agrippina-the-younger"
+ },
+ {
+  "kind": "parent_of",
+  "from": "agrippina-the-elder",
+  "to": "caligula"
+ },
+ {
+  "kind": "parent_of",
+  "from": "agrippina-the-elder",
+  "to": "agrippina-the-younger"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "germanicus",
+  "to": "agrippina-the-elder",
+  "time": "4..19"
+ },
+ {
+  "kind": "parent_of",
+  "from": "agrippina-the-younger",
+  "to": "nero"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "claudius",
+  "to": "messalina",
+  "time": "c.38..48"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "claudius",
+  "to": "agrippina-the-younger",
+  "time": "49..54"
+ },
+ {
+  "kind": "parent_of",
+  "from": "claudius",
+  "to": "nero",
+  "role": "adoptive father"
+ },
+ {
+  "kind": "spouse_of",
+  "from": "nero",
+  "to": "poppaea-sabina",
+  "time": "62..65"
+ },
+ {
+  "kind": "parent_of",
+  "from": "vespasian",
+  "to": "titus"
+ },
+ {
+  "kind": "parent_of",
+  "from": "vespasian",
+  "to": "domitian"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "titus",
+  "to": "domitian"
+ },
+ {
+  "kind": "parent_of",
+  "from": "nerva",
+  "to": "trajan",
+  "role": "adoptive father"
+ },
+ {
+  "kind": "parent_of",
+  "from": "herod-the-great",
+  "to": "herod-agrippa-i",
+  "role": "grandfather"
+ },
+ {
+  "kind": "parent_of",
+  "from": "herod-agrippa-i",
+  "to": "agrippa-ii"
+ },
+ {
+  "kind": "parent_of",
+  "from": "ban-biao",
+  "to": "ban-gu"
+ },
+ {
+  "kind": "parent_of",
+  "from": "ban-biao",
+  "to": "ban-chao"
+ },
+ {
+  "kind": "parent_of",
+  "from": "ban-biao",
+  "to": "ban-zhao"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "ban-gu",
+  "to": "ban-chao"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "ban-gu",
+  "to": "ban-zhao"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "trung-trac",
+  "to": "trung-nhi"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "james-the-just",
+  "to": "jesus"
+ },
+ {
+  "kind": "parent_of",
+  "from": "emperor-guangwu-of-han",
+  "to": "emperor-ming-of-han"
+ },
+ {
+  "kind": "parent_of",
+  "from": "emperor-ming-of-han",
+  "to": "emperor-zhang-of-han"
+ },
+ {
+  "kind": "parent_of",
+  "from": "emperor-zhang-of-han",
+  "to": "emperor-he-of-han"
+ },
+ {
+  "kind": "parent_of",
+  "from": "vologases-i",
+  "to": "pacorus-ii"
+ },
+ {
+  "kind": "sibling_of",
+  "from": "vologases-i",
+  "to": "tiridates-i-of-armenia"
+ },
+ {
+  "kind": "parent_of",
+  "from": "kujula-kadphises",
+  "to": "vima-takto"
+ },
+ {
+  "kind": "parent_of",
+  "from": "vima-takto",
+  "to": "vima-kadphises"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "arminius",
+  "to": "varus",
+  "time": "9"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "arminius",
+  "to": "germanicus",
+  "time": "14..16"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "caratacus",
+  "to": "claudius",
+  "time": "43..51"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "titus",
+  "to": "simon-bar-giora",
+  "time": "70"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "corbulo",
+  "to": "vologases-i",
+  "time": "58..63"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "decebalus",
+  "to": "domitian",
+  "time": "86..89"
+ },
+ {
+  "kind": "enemy_of",
+  "from": "ma-yuan",
+  "to": "trung-trac",
+  "time": "42..43"
+ },
+ {
+  "kind": "rival_of",
+  "from": "arminius",
+  "to": "maroboduus",
+  "time": "9..19"
+ },
+ {
+  "kind": "rival_of",
+  "from": "agrippina-the-younger",
+  "to": "messalina",
+  "time": "c.40..48"
+ },
+ {
+  "kind": "mentor_of",
+  "from": "seneca",
+  "to": "nero",
+  "time": "49..62"
+ },
+ {
+  "kind": "serves",
+  "from": "sejanus",
+  "to": "tiberius",
+  "time": "14..31",
+  "role": "Praetorian prefect"
+ },
+ {
+  "kind": "serves",
+  "from": "seneca",
+  "to": "nero",
+  "time": "54..62",
+  "role": "Adviser"
+ },
+ {
+  "kind": "serves",
+  "from": "josephus",
+  "to": "vespasian",
+  "time": "67..79",
+  "role": "Interpreter and client"
+ },
+ {
+  "kind": "serves",
+  "from": "agricola",
+  "to": "domitian",
+  "time": "81..84",
+  "role": "Governor of Britain"
+ },
+ {
+  "kind": "serves",
+  "from": "ban-chao",
+  "to": "emperor-zhang-of-han",
+  "time": "75..88",
+  "role": "General"
+ },
+ {
+  "kind": "serves",
+  "from": "ma-yuan",
+  "to": "emperor-guangwu-of-han",
+  "time": "30..49",
+  "role": "General"
+ },
+ {
+  "kind": "serves",
+  "from": "gan-ying",
+  "to": "ban-chao",
+  "time": "97",
+  "role": "Envoy"
+ },
+ {
+  "kind": "serves",
+  "from": "pontius-pilate",
+  "to": "tiberius",
+  "time": "26..36",
+  "role": "Prefect of Judaea"
+ },
+ {
+  "kind": "serves",
+  "from": "corbulo",
+  "to": "nero",
+  "time": "54..67",
+  "role": "General"
+ },
+ {
+  "kind": "lives_in",
+  "from": "galba",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "otho",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "vitellius",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "caligula",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "claudius",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "nero",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "vespasian",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "titus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "domitian",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "nerva",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "trajan",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "germanicus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "germanicus",
+  "to": "germania",
+  "time": "14..16"
+ },
+ {
+  "kind": "lives_in",
+  "from": "germanicus",
+  "to": "antioch",
+  "time": "18..19"
+ },
+ {
+  "kind": "lives_in",
+  "from": "agrippina-the-elder",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "sejanus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "messalina",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "agrippina-the-younger",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "seneca",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "poppaea-sabina",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "agricola",
+  "to": "britannia",
+  "time": "77..84"
+ },
+ {
+  "kind": "lives_in",
+  "from": "agricola",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pliny-the-elder",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pliny-the-elder",
+  "to": "campania",
+  "time": "77..79"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pliny-the-younger",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "tacitus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "suetonius",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "plutarch",
+  "to": "delphi"
+ },
+ {
+  "kind": "lives_in",
+  "from": "lucan",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "petronius",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "martial",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "quintilian",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "epictetus",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "hero-of-alexandria",
+  "to": "alexandria"
+ },
+ {
+  "kind": "lives_in",
+  "from": "dioscorides",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "philo",
+  "to": "alexandria"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pontius-pilate",
+  "to": "caesarea-maritima"
+ },
+ {
+  "kind": "lives_in",
+  "from": "pontius-pilate",
+  "to": "jerusalem"
+ },
+ {
+  "kind": "lives_in",
+  "from": "caiaphas",
+  "to": "jerusalem"
+ },
+ {
+  "kind": "lives_in",
+  "from": "herod-agrippa-i",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "herod-agrippa-i",
+  "to": "jerusalem",
+  "time": "41..44"
+ },
+ {
+  "kind": "lives_in",
+  "from": "agrippa-ii",
+  "to": "jerusalem"
+ },
+ {
+  "kind": "born_in",
+  "from": "paul-of-tarsus",
+  "to": "tarsus"
+ },
+ {
+  "kind": "lives_in",
+  "from": "paul-of-tarsus",
+  "to": "jerusalem"
+ },
+ {
+  "kind": "lives_in",
+  "from": "paul-of-tarsus",
+  "to": "antioch",
+  "time": "c.40..c.50"
+ },
+ {
+  "kind": "lives_in",
+  "from": "paul-of-tarsus",
+  "to": "ephesus",
+  "time": "c.52..c.55"
+ },
+ {
+  "kind": "lives_in",
+  "from": "paul-of-tarsus",
+  "to": "rome",
+  "time": "c.60..c.64"
+ },
+ {
+  "kind": "lives_in",
+  "from": "simon-peter",
+  "to": "galilee"
+ },
+ {
+  "kind": "lives_in",
+  "from": "simon-peter",
+  "to": "jerusalem",
+  "time": "c.30..c.44"
+ },
+ {
+  "kind": "lives_in",
+  "from": "simon-peter",
+  "to": "rome",
+  "time": "c.60..c.64"
+ },
+ {
+  "kind": "lives_in",
+  "from": "james-the-just",
+  "to": "jerusalem"
+ },
+ {
+  "kind": "lives_in",
+  "from": "josephus",
+  "to": "jerusalem"
+ },
+ {
+  "kind": "lives_in",
+  "from": "josephus",
+  "to": "rome",
+  "time": "71..c.100"
+ },
+ {
+  "kind": "lives_in",
+  "from": "johanan-ben-zakkai",
+  "to": "jerusalem"
+ },
+ {
+  "kind": "lives_in",
+  "from": "johanan-ben-zakkai",
+  "to": "yavne",
+  "time": "70..c.80"
+ },
+ {
+  "kind": "lives_in",
+  "from": "simon-bar-giora",
+  "to": "jerusalem"
+ },
+ {
+  "kind": "lives_in",
+  "from": "eleazar-ben-yair",
+  "to": "masada"
+ },
+ {
+  "kind": "lives_in",
+  "from": "clement-of-rome",
+  "to": "rome"
+ },
+ {
+  "kind": "lives_in",
+  "from": "arminius",
+  "to": "germania"
+ },
+ {
+  "kind": "lives_in",
+  "from": "maroboduus",
+  "to": "germania"
+ },
+ {
+  "kind": "lives_in",
+  "from": "cunobelinus",
+  "to": "camulodunum"
+ },
+ {
+  "kind": "lives_in",
+  "from": "caratacus",
+  "to": "britannia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "caratacus",
+  "to": "rome",
+  "time": "51.."
+ },
+ {
+  "kind": "lives_in",
+  "from": "boudica",
+  "to": "britannia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "calgacus",
+  "to": "caledonia"
+ },
+ {
+  "kind": "lives_in",
+  "from": "decebalus",
+  "to": "sarmizegetusa"
+ },
+ {
+  "kind": "lives_in",
+  "from": "tiridates-i-of-armenia",
+  "to": "artaxata"
+ },
+ {
+  "kind": "lives_in",
+  "from": "gondophares",
+  "to": "taxila"
+ },
+ {
+  "kind": "lives_in",
+  "from": "emperor-guangwu-of-han",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "emperor-ming-of-han",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "emperor-zhang-of-han",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "emperor-he-of-han",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ban-biao",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ban-gu",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ban-chao",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ban-chao",
+  "to": "tarim-basin",
+  "time": "73..102"
+ },
+ {
+  "kind": "lives_in",
+  "from": "ban-zhao",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "wang-chong",
+  "to": "luoyang"
+ },
+ {
+  "kind": "lives_in",
+  "from": "trung-trac",
+  "to": "jiaozhi"
+ },
+ {
+  "kind": "lives_in",
+  "from": "trung-nhi",
+  "to": "jiaozhi"
+ },
+ {
+  "kind": "led_to",
+  "from": "roman-parthian-war-of-58",
+  "to": "coronation-of-tiridates"
+ },
+ {
+  "kind": "led_to",
+  "from": "great-fire-of-rome",
+  "to": "neronian-persecution"
+ },
+ {
+  "kind": "led_to",
+  "from": "yellow-river-flood-of-11",
+  "to": "red-eyebrows-rebellion"
  }
 ]

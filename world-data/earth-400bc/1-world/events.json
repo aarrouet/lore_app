@@ -15851,5 +15851,1534 @@
     "role": "heir"
    }
   ]
+ },
+ {
+  "key": "first-century-ad",
+  "type": "era",
+  "title": "The First Century AD",
+  "time": "1..100",
+  "summary": "The century of the early Roman emperors, the first Christians, the Kushans and the restored Han dynasty.",
+  "importance": 10
+ },
+ {
+  "key": "principate-era",
+  "type": "era",
+  "title": "Principate (era)",
+  "time": "-26..284",
+  "summary": "The Roman Empire from Augustus to Diocletian, ruled by emperors behind republican forms.",
+  "importance": 9
+ },
+ {
+  "key": "eastern-han-period",
+  "type": "era",
+  "title": "Eastern Han",
+  "time": "25..220",
+  "summary": "The restored Han dynasty ruled from Luoyang.",
+  "importance": 8
+ },
+ {
+  "key": "pax-romana",
+  "type": "era",
+  "title": "Pax Romana",
+  "time": "-26..180",
+  "summary": "The two centuries of relative peace inside the Roman Empire from Augustus to Marcus Aurelius.",
+  "importance": 8
+ },
+ {
+  "key": "battle-of-the-teutoburg-forest",
+  "type": "event",
+  "title": "Battle of the Teutoburg Forest",
+  "time": "9-09",
+  "summary": "Arminius led Varus' three legions into an ambush in the wooded hills and destroyed them over three days.",
+  "importance": 9,
+  "location": "teutoburg-forest",
+  "participants": [
+   {
+    "key": "arminius",
+    "role": "commander",
+    "side": "Germanic tribes"
+   },
+   {
+    "key": "varus",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Germanic tribes",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 18000
+   }
+  ],
+  "ends": [
+   "varus"
+  ],
+  "body": "Three legions (XVII, XVIII and XIX), six auxiliary cohorts and three cavalry wings, perhaps 15,000–20,000 men, were lost. Augustus is said to have cried 'Quinctilius Varus, give me back my legions!'. Rome gave up the idea of a province east of the [[rhine]]; [[germanicus]]' campaigns of 14–16 recovered two of the eagles. The battlefield was identified at Kalkriese in 1987."
+ },
+ {
+  "key": "death-of-augustus",
+  "type": "event",
+  "title": "Death of Augustus",
+  "time": "14-08",
+  "summary": "Augustus died at Nola after a reign of 41 years; Tiberius succeeded and the senate declared Augustus a god.",
+  "importance": 8,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "the person"
+   },
+   {
+    "key": "tiberius",
+    "role": "heir"
+   },
+   {
+    "key": "livia",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "campaigns-of-germanicus",
+  "type": "event",
+  "title": "Campaigns of Germanicus",
+  "time": "14..16",
+  "summary": "Germanicus led eight legions across the Rhine, buried Varus' dead and beat Arminius at Idistaviso, but Tiberius recalled him.",
+  "importance": 6,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "germanicus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "arminius",
+    "role": "commander",
+    "side": "Germanic tribes"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Germanic tribes",
+    "result": "held out"
+   }
+  ]
+ },
+ {
+  "key": "death-of-germanicus",
+  "type": "event",
+  "title": "Death of Germanicus",
+  "time": "19-10",
+  "summary": "Germanicus died at Antioch, convinced that the governor Piso had poisoned him; Rome mourned him.",
+  "importance": 6,
+  "location": "antioch",
+  "participants": [
+   {
+    "key": "germanicus",
+    "role": "the person"
+   },
+   {
+    "key": "agrippina-the-elder",
+    "role": "mourner"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-sejanus",
+  "type": "event",
+  "title": "Downfall of Sejanus",
+  "time": "31-10",
+  "summary": "Tiberius had a letter read in the senate that turned on his prefect Sejanus, who was strangled the same day.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "sejanus",
+    "role": "victim"
+   },
+   {
+    "key": "tiberius",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "sejanus"
+  ]
+ },
+ {
+  "key": "crucifixion-of-jesus",
+  "type": "event",
+  "title": "Crucifixion of Jesus",
+  "time": "c.30",
+  "summary": "Jesus was arrested in Jerusalem at Passover, handed to Pilate by the high priest's council and crucified; his followers proclaimed that he had risen.",
+  "importance": 10,
+  "status": "draft",
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "jesus",
+    "role": "victim"
+   },
+   {
+    "key": "pontius-pilate",
+    "role": "instigator"
+   },
+   {
+    "key": "caiaphas",
+    "role": "instigator"
+   },
+   {
+    "key": "simon-peter",
+    "role": "witness"
+   }
+  ],
+  "ends": [
+   "jesus"
+  ],
+  "body": "The year is not certain: Passover dates fit 30 and 33, and most historians favour 30. The crucifixion itself is among the best attested facts about Jesus, mentioned by Tacitus and Josephus as well as by Christian writers."
+ },
+ {
+  "key": "conversion-of-paul",
+  "type": "event",
+  "title": "Conversion of Paul",
+  "time": "c.34",
+  "summary": "The persecutor Saul, by his own account, saw the risen Jesus on the road to Damascus and became the apostle to the gentiles.",
+  "importance": 7,
+  "status": "draft",
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "paul-of-tarsus",
+    "role": "convert"
+   }
+  ]
+ },
+ {
+  "key": "missionary-journeys-of-paul",
+  "type": "event",
+  "title": "Missionary journeys of Paul",
+  "time": "c.46..c.57",
+  "summary": "Paul travelled through Cyprus, Asia Minor, Macedonia and Greece, founding churches of mostly gentile believers.",
+  "importance": 7,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "paul-of-tarsus",
+    "role": "leader"
+   }
+  ],
+  "places": [
+   {
+    "key": "ephesus",
+    "role": "destination"
+   },
+   {
+    "key": "corinth",
+    "role": "destination"
+   },
+   {
+    "key": "thessalonica",
+    "role": "destination"
+   },
+   {
+    "key": "antioch",
+    "role": "origin"
+   }
+  ]
+ },
+ {
+  "key": "council-of-jerusalem",
+  "type": "event",
+  "title": "Council of Jerusalem",
+  "time": "c.50",
+  "summary": "The apostles in Jerusalem agreed that gentile converts did not have to be circumcised or keep the whole Jewish law.",
+  "importance": 7,
+  "status": "draft",
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "james-the-just",
+    "role": "leader"
+   },
+   {
+    "key": "simon-peter",
+    "role": "speaker"
+   },
+   {
+    "key": "paul-of-tarsus",
+    "role": "speaker"
+   }
+  ]
+ },
+ {
+  "key": "death-of-tiberius",
+  "type": "event",
+  "title": "Death of Tiberius",
+  "time": "37-03",
+  "summary": "Tiberius died at Misenum aged 77; the people of Rome cheered the accession of Caligula.",
+  "importance": 6,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "tiberius",
+    "role": "the person"
+   },
+   {
+    "key": "caligula",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-caligula",
+  "type": "event",
+  "title": "Assassination of Caligula",
+  "time": "41-01",
+  "summary": "Officers of the Praetorian Guard killed Caligula in a passage of the palace; the guard found Claudius hiding and made him emperor.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "caligula",
+    "role": "victim"
+   },
+   {
+    "key": "claudius",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "caligula"
+  ]
+ },
+ {
+  "key": "annexation-of-mauretania",
+  "type": "event",
+  "title": "Annexation of Mauretania",
+  "time": "40",
+  "summary": "Caligula had his cousin King Ptolemy of Mauretania killed; after a revolt the kingdom became two Roman provinces.",
+  "importance": 5,
+  "location": "mauretania-region",
+  "participants": [
+   {
+    "key": "caligula",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "mauretania"
+  ]
+ },
+ {
+  "key": "roman-conquest-of-britain",
+  "type": "event",
+  "title": "Roman conquest of Britain",
+  "time": "43..84",
+  "summary": "Claudius' invasion of 43 began forty years of war that brought Britain up to the Highlands under Roman rule.",
+  "importance": 8,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "claudius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "vespasian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "caratacus",
+    "role": "commander",
+    "side": "Britons"
+   },
+   {
+    "key": "agricola",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Britons",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-medway",
+  "type": "event",
+  "title": "Battle of the Medway",
+  "time": "43",
+  "summary": "The army of Aulus Plautius forced the crossing of the Medway against Caratacus and his brother.",
+  "importance": 5,
+  "location": "medway-field",
+  "parent": "roman-conquest-of-britain",
+  "participants": [
+   {
+    "key": "vespasian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "caratacus",
+    "role": "commander",
+    "side": "Britons"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Britons",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-caratacus",
+  "type": "event",
+  "title": "Capture of Caratacus",
+  "time": "51",
+  "summary": "Beaten in Wales, Caratacus fled to Queen Cartimandua of the Brigantes, who handed him over in chains; Claudius pardoned him.",
+  "importance": 5,
+  "location": "britannia",
+  "parent": "roman-conquest-of-britain",
+  "participants": [
+   {
+    "key": "caratacus",
+    "role": "victim"
+   },
+   {
+    "key": "claudius",
+    "role": "pardoner"
+   }
+  ]
+ },
+ {
+  "key": "boudican-revolt",
+  "type": "event",
+  "title": "Boudican revolt",
+  "time": "60..61",
+  "summary": "The Iceni and Trinovantes under Boudica burned Camulodunum, Londinium and Verulamium and killed perhaps 70,000 before Suetonius Paulinus crushed them.",
+  "importance": 8,
+  "location": "britannia",
+  "parent": "roman-conquest-of-britain",
+  "participants": [
+   {
+    "key": "boudica",
+    "role": "leader"
+   }
+  ],
+  "places": [
+   {
+    "key": "camulodunum",
+    "role": "destroyed"
+   },
+   {
+    "key": "londinium",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-watling-street",
+  "type": "event",
+  "title": "Battle of Watling Street",
+  "time": "61",
+  "summary": "Suetonius Paulinus' 10,000 men destroyed Boudica's much larger host; Boudica took poison.",
+  "importance": 6,
+  "location": "watling-street-field",
+  "parent": "boudican-revolt",
+  "participants": [
+   {
+    "key": "boudica",
+    "role": "commander",
+    "side": "Britons",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 10000
+   },
+   {
+    "name": "Britons",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "boudica"
+  ]
+ },
+ {
+  "key": "battle-of-mons-graupius",
+  "type": "event",
+  "title": "Battle of Mons Graupius",
+  "time": "83",
+  "summary": "Agricola beat the Caledonians under Calgacus in the far north of Britain.",
+  "importance": 5,
+  "location": "mons-graupius",
+  "parent": "roman-conquest-of-britain",
+  "participants": [
+   {
+    "key": "agricola",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "calgacus",
+    "role": "commander",
+    "side": "Caledonians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Caledonians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "annexation-of-thrace",
+  "type": "event",
+  "title": "Annexation of Thrace",
+  "time": "46",
+  "summary": "After the murder of its last king, Claudius made Thrace a province.",
+  "importance": 5,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "claudius",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "odrysian-kingdom"
+  ]
+ },
+ {
+  "key": "death-of-herod-agrippa-i",
+  "type": "event",
+  "title": "Death of Herod Agrippa I",
+  "time": "44",
+  "summary": "Agrippa died suddenly at games in Caesarea; Judea returned to Roman procurators.",
+  "importance": 5,
+  "location": "caesarea-maritima",
+  "participants": [
+   {
+    "key": "herod-agrippa-i",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "kingdom-of-agrippa"
+  ]
+ },
+ {
+  "key": "deposition-of-archelaus",
+  "type": "event",
+  "title": "Deposition of Archelaus",
+  "time": "6",
+  "summary": "Augustus deposed Herod Archelaus after complaints from his subjects and made Judea a province; the census of Quirinius followed.",
+  "importance": 5,
+  "location": "judea",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "instigator"
+   },
+   {
+    "key": "herod-archelaus",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "ethnarchy-of-judea"
+  ]
+ },
+ {
+  "key": "death-of-claudius",
+  "type": "event",
+  "title": "Death of Claudius",
+  "time": "54-10",
+  "summary": "Claudius died, the ancient writers say of a dish of poisoned mushrooms served by Agrippina.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "claudius",
+    "role": "the person"
+   },
+   {
+    "key": "agrippina-the-younger",
+    "role": "instigator"
+   },
+   {
+    "key": "nero",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-agrippina",
+  "type": "event",
+  "title": "Murder of Agrippina",
+  "time": "59",
+  "summary": "Nero tried to drown his mother in a collapsing boat, then had her killed in her villa.",
+  "importance": 6,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "agrippina-the-younger",
+    "role": "victim"
+   },
+   {
+    "key": "nero",
+    "role": "plotter"
+   }
+  ],
+  "ends": [
+   "agrippina-the-younger"
+  ]
+ },
+ {
+  "key": "roman-parthian-war-of-58",
+  "type": "event",
+  "title": "Roman–Parthian War of 58–63",
+  "time": "58..63",
+  "summary": "Rome and Parthia fought over Armenia; Corbulo took Artaxata, but a Roman army surrendered at Rhandeia.",
+  "importance": 6,
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "corbulo",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "vologases-i",
+    "role": "commander",
+    "side": "Parthia"
+   },
+   {
+    "key": "tiridates-i-of-armenia",
+    "role": "claimant",
+    "side": "Parthia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "compromise"
+   },
+   {
+    "name": "Parthia",
+    "result": "compromise"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-rhandeia",
+  "type": "event",
+  "title": "Battle of Rhandeia",
+  "time": "62",
+  "summary": "Vologases surrounded the army of Caesennius Paetus, who agreed to leave Armenia.",
+  "importance": 5,
+  "location": "rhandeia",
+  "parent": "roman-parthian-war-of-58",
+  "participants": [
+   {
+    "key": "vologases-i",
+    "role": "commander",
+    "side": "Parthia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parthia",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-tiridates",
+  "type": "event",
+  "title": "Coronation of Tiridates in Rome",
+  "time": "66",
+  "summary": "Tiridates travelled to Rome and received the crown of Armenia from Nero, a compromise that kept the peace for fifty years.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "tiridates-i-of-armenia",
+    "role": "crowned"
+   },
+   {
+    "key": "nero",
+    "role": "crowner"
+   }
+  ]
+ },
+ {
+  "key": "great-fire-of-rome",
+  "type": "event",
+  "title": "Great Fire of Rome",
+  "time": "64-07",
+  "summary": "A fire starting near the Circus Maximus burned for six days and destroyed three of Rome's fourteen districts.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "nero",
+    "role": "blamed"
+   }
+  ]
+ },
+ {
+  "key": "neronian-persecution",
+  "type": "event",
+  "title": "Neronian persecution",
+  "time": "64..c.65",
+  "summary": "Nero blamed the Christians for the fire; many were crucified, burned as torches or thrown to beasts. Tradition places the deaths of Peter and Paul here.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "nero",
+    "role": "persecutor"
+   },
+   {
+    "key": "simon-peter",
+    "role": "victim"
+   },
+   {
+    "key": "paul-of-tarsus",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "simon-peter",
+   "paul-of-tarsus"
+  ]
+ },
+ {
+  "key": "pisonian-conspiracy",
+  "type": "event",
+  "title": "Pisonian conspiracy",
+  "time": "65",
+  "summary": "A plot to replace Nero with Gaius Piso was betrayed; Seneca, Lucan and many others were made to kill themselves.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "nero",
+    "role": "opponent"
+   },
+   {
+    "key": "seneca",
+    "role": "victim"
+   },
+   {
+    "key": "lucan",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "seneca",
+   "lucan"
+  ]
+ },
+ {
+  "key": "death-of-james-the-just",
+  "type": "event",
+  "title": "Death of James the Just",
+  "time": "62",
+  "summary": "The high priest Ananus had James, brother of Jesus, stoned while the procurator's post was vacant.",
+  "importance": 5,
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "james-the-just",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "first-jewish-roman-war",
+  "type": "event",
+  "title": "First Jewish–Roman War",
+  "time": "66..74",
+  "summary": "Judea rose against Rome; Vespasian and Titus reconquered it, destroying Jerusalem and the Temple.",
+  "importance": 8,
+  "location": "judea",
+  "participants": [
+   {
+    "key": "vespasian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "titus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "josephus",
+    "role": "commander",
+    "side": "Jewish rebels",
+    "outcome": "captured"
+   },
+   {
+    "key": "simon-bar-giora",
+    "role": "commander",
+    "side": "Jewish rebels"
+   },
+   {
+    "key": "agrippa-ii",
+    "role": "ally",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Jewish rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-jerusalem-70",
+  "type": "event",
+  "title": "Siege of Jerusalem (70)",
+  "time": "70",
+  "summary": "Titus besieged Jerusalem for five months; the city was stormed, the Temple burned and the population killed or enslaved.",
+  "importance": 9,
+  "location": "jerusalem",
+  "parent": "first-jewish-roman-war",
+  "participants": [
+   {
+    "key": "titus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "simon-bar-giora",
+    "role": "commander",
+    "side": "Jewish rebels",
+    "outcome": "captured"
+   },
+   {
+    "key": "josephus",
+    "role": "witness"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 60000
+   },
+   {
+    "name": "Jewish rebels",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "simon-bar-giora"
+  ]
+ },
+ {
+  "key": "destruction-of-the-second-temple",
+  "type": "event",
+  "title": "Destruction of the Second Temple",
+  "time": "70-08",
+  "summary": "The Temple burned when Roman soldiers stormed the sanctuary; Jews mourn it on the ninth of Av.",
+  "importance": 9,
+  "location": "second-temple",
+  "parent": "siege-of-jerusalem-70",
+  "participants": [
+   {
+    "key": "titus",
+    "role": "destroyer"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-academy-at-yavne",
+  "type": "event",
+  "title": "Sages gather at Yavne",
+  "time": "c.70",
+  "summary": "Johanan ben Zakkai obtained Vespasian's leave to found a school at Yavne, where the rabbis rebuilt Judaism without the Temple.",
+  "importance": 6,
+  "location": "yavne",
+  "participants": [
+   {
+    "key": "johanan-ben-zakkai",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-masada",
+  "type": "event",
+  "title": "Siege of Masada",
+  "time": "73..74",
+  "summary": "The Romans built a ramp up to Masada; Josephus says the 960 defenders killed themselves rather than be taken.",
+  "importance": 7,
+  "location": "masada",
+  "parent": "first-jewish-roman-war",
+  "participants": [
+   {
+    "key": "eleazar-ben-yair",
+    "role": "commander",
+    "side": "Sicarii",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Sicarii",
+    "result": "lost",
+    "forces": 960
+   }
+  ],
+  "ends": [
+   "eleazar-ben-yair"
+  ]
+ },
+ {
+  "key": "death-of-nero",
+  "type": "event",
+  "title": "Death of Nero",
+  "time": "68-06",
+  "summary": "Declared a public enemy, Nero fled Rome and had a freedman help him stab himself.",
+  "importance": 7,
+  "location": "latium",
+  "participants": [
+   {
+    "key": "nero",
+    "role": "the person"
+   },
+   {
+    "key": "galba",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "julio-claudian-dynasty"
+  ]
+ },
+ {
+  "key": "year-of-the-four-emperors",
+  "type": "event",
+  "title": "Year of the Four Emperors",
+  "time": "68-06..69-12",
+  "summary": "After Nero's death Galba, Otho and Vitellius were made emperor in turn, until Vespasian's armies took Rome.",
+  "importance": 8,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "galba",
+    "role": "claimant",
+    "side": "Galba",
+    "outcome": "killed"
+   },
+   {
+    "key": "otho",
+    "role": "claimant",
+    "side": "Otho",
+    "outcome": "killed"
+   },
+   {
+    "key": "vitellius",
+    "role": "claimant",
+    "side": "Vitellius",
+    "outcome": "killed"
+   },
+   {
+    "key": "vespasian",
+    "role": "claimant",
+    "side": "Vespasian"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vespasian",
+    "result": "won"
+   },
+   {
+    "name": "Vitellius",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "galba",
+   "otho",
+   "vitellius"
+  ]
+ },
+ {
+  "key": "first-battle-of-bedriacum",
+  "type": "event",
+  "title": "First Battle of Bedriacum",
+  "time": "69-04",
+  "summary": "Vitellius' Rhine legions beat Otho's army; Otho killed himself to end the war.",
+  "importance": 5,
+  "location": "bedriacum",
+  "parent": "year-of-the-four-emperors",
+  "participants": [
+   {
+    "key": "otho",
+    "role": "commander",
+    "side": "Otho"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vitellians",
+    "result": "won"
+   },
+   {
+    "name": "Othonians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "eruption-of-vesuvius",
+  "type": "event",
+  "title": "Eruption of Vesuvius",
+  "time": "79",
+  "summary": "Vesuvius buried Pompeii, Herculaneum and Stabiae; Pliny the Elder died leading a rescue fleet, and his nephew described the eruption.",
+  "importance": 9,
+  "location": "mount-vesuvius",
+  "participants": [
+   {
+    "key": "pliny-the-elder",
+    "role": "victim"
+   },
+   {
+    "key": "pliny-the-younger",
+    "role": "witness"
+   },
+   {
+    "key": "titus",
+    "role": "relief"
+   }
+  ],
+  "places": [
+   {
+    "key": "pompeii",
+    "role": "destroyed"
+   },
+   {
+    "key": "herculaneum",
+    "role": "destroyed"
+   }
+  ],
+  "ends": [
+   "pliny-the-elder",
+   "pompeii",
+   "herculaneum"
+  ],
+  "body": "The traditional date of 24 August comes from manuscripts of Pliny's letter; finds of autumn fruit and an inscription found in 2018 suggest October."
+ },
+ {
+  "key": "opening-of-the-colosseum",
+  "type": "event",
+  "title": "Opening of the Colosseum",
+  "time": "80",
+  "summary": "Titus opened the Flavian Amphitheatre with a hundred days of games in which, it is said, 9,000 animals were killed.",
+  "importance": 7,
+  "location": "colosseum",
+  "participants": [
+   {
+    "key": "titus",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "domitians-dacian-war",
+  "type": "event",
+  "title": "Domitian's Dacian War",
+  "time": "86..88",
+  "summary": "Decebalus' Dacians killed a governor and a praetorian prefect; Rome won at Tapae but made a peace that paid Decebalus subsidies.",
+  "importance": 6,
+  "location": "dacia",
+  "participants": [
+   {
+    "key": "domitian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "decebalus",
+    "role": "commander",
+    "side": "Dacia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won a battle"
+   },
+   {
+    "name": "Dacia",
+    "result": "won subsidies"
+   }
+  ]
+ },
+ {
+  "key": "second-battle-of-tapae",
+  "type": "event",
+  "title": "Battle of Tapae (88)",
+  "time": "88",
+  "summary": "Tettius Julianus beat the Dacians in the pass of Tapae.",
+  "importance": 4,
+  "location": "tapae",
+  "parent": "domitians-dacian-war",
+  "participants": [
+   {
+    "key": "decebalus",
+    "role": "commander",
+    "side": "Dacia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Dacia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-domitian",
+  "type": "event",
+  "title": "Assassination of Domitian",
+  "time": "96-09",
+  "summary": "Court officials, with the knowledge of his wife, had Domitian stabbed; the senate chose the elderly Nerva.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "domitian",
+    "role": "victim"
+   },
+   {
+    "key": "nerva",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "domitian",
+   "flavian-dynasty"
+  ]
+ },
+ {
+  "key": "adoption-of-trajan",
+  "type": "event",
+  "title": "Adoption of Trajan",
+  "time": "97-10",
+  "summary": "Under pressure from the Praetorians, Nerva adopted the governor of Upper Germany, Trajan, beginning the age of adoptive emperors.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "nerva",
+    "role": "adopter"
+   },
+   {
+    "key": "trajan",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "kujula-unites-the-kushans",
+  "type": "event",
+  "title": "Kujula unites the Kushans",
+  "time": "c.30",
+  "summary": "Kujula Kadphises, chief of the Kushan clan, brought the five Yuezhi clans under his rule and crossed the Hindu Kush.",
+  "importance": 7,
+  "location": "bactria",
+  "participants": [
+   {
+    "key": "kujula-kadphises",
+    "role": "leader"
+   }
+  ],
+  "starts": [
+   "kushan-empire"
+  ]
+ },
+ {
+  "key": "wang-mang-takes-the-throne",
+  "type": "event",
+  "title": "Wang Mang takes the throne",
+  "time": "9-01",
+  "summary": "Wang Mang accepted the abdication of the child heir of Han and proclaimed the Xin dynasty.",
+  "importance": 8,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "wang-mang",
+    "role": "leader"
+   },
+   {
+    "key": "ruzi-ying",
+    "role": "victim"
+   }
+  ],
+  "starts": [
+   "xin-dynasty"
+  ],
+  "ends": [
+   "han-dynasty"
+  ]
+ },
+ {
+  "key": "reforms-of-wang-mang",
+  "type": "event",
+  "title": "Reforms of Wang Mang",
+  "time": "9..23",
+  "summary": "Wang Mang nationalised land, banned the sale of slaves, issued new coins and imposed monopolies; most measures failed.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "wang-mang",
+    "role": "leader"
+   }
+  ],
+  "things": [
+   {
+    "key": "well-field-reform",
+    "role": "enacted"
+   }
+  ]
+ },
+ {
+  "key": "yellow-river-flood-of-11",
+  "type": "event",
+  "title": "Yellow River flood of 11",
+  "time": "11",
+  "summary": "The Yellow River burst its dykes and changed course to the south of Shandong, flooding the plain and driving millions into famine.",
+  "importance": 7,
+  "location": "shandong"
+ },
+ {
+  "key": "red-eyebrows-rebellion",
+  "type": "event",
+  "title": "Red Eyebrows rebellion",
+  "time": "17..27",
+  "summary": "Starving peasants of Shandong, their brows painted red, rose against Wang Mang and later sacked Chang'an.",
+  "importance": 7,
+  "location": "shandong",
+  "participants": [
+   {
+    "key": "fan-chong",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-kunyang",
+  "type": "event",
+  "title": "Battle of Kunyang",
+  "time": "23-07",
+  "summary": "Liu Xiu broke out of Kunyang and routed Wang Mang's huge army in a storm.",
+  "importance": 7,
+  "location": "kunyang",
+  "participants": [
+   {
+    "key": "emperor-guangwu-of-han",
+    "role": "commander",
+    "side": "Han rebels"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han rebels",
+    "result": "won",
+    "forces": 10000
+   },
+   {
+    "name": "Xin",
+    "result": "lost",
+    "forces": 420000
+   }
+  ],
+  "body": "The figure of 420,000 men for Wang Mang's army comes from the Book of the Later Han and is surely exaggerated."
+ },
+ {
+  "key": "death-of-wang-mang",
+  "type": "event",
+  "title": "Death of Wang Mang",
+  "time": "23-10",
+  "summary": "Rebels broke into Chang'an and killed Wang Mang in the palace.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "wang-mang",
+    "role": "the person"
+   },
+   {
+    "key": "gengshi-emperor",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "xin-dynasty"
+  ]
+ },
+ {
+  "key": "accession-of-emperor-guangwu",
+  "type": "event",
+  "title": "Accession of Emperor Guangwu",
+  "time": "25-08",
+  "summary": "Liu Xiu proclaimed himself emperor, restoring the Han dynasty, and made Luoyang his capital.",
+  "importance": 8,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-guangwu-of-han",
+    "role": "leader"
+   }
+  ],
+  "starts": [
+   "eastern-han"
+  ]
+ },
+ {
+  "key": "trung-sisters-rebellion",
+  "type": "event",
+  "title": "Trưng sisters' rebellion",
+  "time": "40..43",
+  "summary": "The sisters Trưng Trắc and Trưng Nhị drove the Han governor out of Jiaozhi and ruled until Ma Yuan's army returned.",
+  "importance": 7,
+  "location": "jiaozhi",
+  "participants": [
+   {
+    "key": "trung-trac",
+    "role": "leader"
+   },
+   {
+    "key": "trung-nhi",
+    "role": "leader"
+   },
+   {
+    "key": "ma-yuan",
+    "role": "opponent"
+   }
+  ],
+  "starts": [
+   "trung-sisters-kingdom"
+  ],
+  "ends": [
+   "trung-sisters-kingdom",
+   "trung-trac",
+   "trung-nhi"
+  ]
+ },
+ {
+  "key": "division-of-the-xiongnu",
+  "type": "event",
+  "title": "Division of the Xiongnu",
+  "time": "48",
+  "summary": "A rival chanyu took eight tribes south and submitted to Han, splitting the Xiongnu into northern and southern halves.",
+  "importance": 6,
+  "location": "ordos",
+  "starts": [
+   "southern-xiongnu"
+  ]
+ },
+ {
+  "key": "gold-seal-to-the-king-of-na",
+  "type": "event",
+  "title": "Gold seal to the king of Na",
+  "time": "57",
+  "summary": "Emperor Guangwu received an envoy from Na in Wa and gave its king a gold seal, the first firm date in Japanese history.",
+  "importance": 5,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-guangwu-of-han",
+    "role": "giver"
+   }
+  ],
+  "things": [
+   {
+    "key": "gold-seal-of-na",
+    "role": "given"
+   }
+  ]
+ },
+ {
+  "key": "buddhism-reaches-china",
+  "type": "event",
+  "title": "Buddhism reaches China",
+  "time": "c.65..c.68",
+  "summary": "Buddhism is recorded at the court of Liu Ying in 65; legend says Emperor Ming dreamed of a golden man and sent envoys who brought back monks and sutras on a white horse.",
+  "importance": 7,
+  "status": "draft",
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-ming-of-han",
+    "role": "patron"
+   }
+  ],
+  "places": [
+   {
+    "key": "white-horse-temple",
+    "role": "founded"
+   }
+  ]
+ },
+ {
+  "key": "ban-chaos-campaigns",
+  "type": "event",
+  "title": "Ban Chao's campaigns in the Western Regions",
+  "time": "73..102",
+  "summary": "With small forces and much diplomacy, Ban Chao brought the oasis kingdoms back under Han and beat a Kushan army.",
+  "importance": 7,
+  "location": "tarim-basin",
+  "participants": [
+   {
+    "key": "ban-chao",
+    "role": "commander",
+    "side": "Han"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Northern Xiongnu and Kushans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ikh-bayan",
+  "type": "event",
+  "title": "Battle of Ikh Bayan",
+  "time": "89",
+  "summary": "Dou Xian crushed the Northern Xiongnu and had Ban Gu carve a victory inscription on Mount Yanran.",
+  "importance": 6,
+  "location": "ikh-bayan",
+  "participants": [
+   {
+    "key": "dou-xian",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "ban-gu",
+    "role": "witness",
+    "side": "Han"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han and Southern Xiongnu",
+    "result": "won"
+   },
+   {
+    "name": "Northern Xiongnu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-the-dou-clan",
+  "type": "event",
+  "title": "Purge of the Dou clan",
+  "time": "92",
+  "summary": "Emperor He, with the eunuch Zheng Zhong, arrested Dou Xian and his clan; Ban Gu died in prison in the purge.",
+  "importance": 5,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-he-of-han",
+    "role": "leader"
+   },
+   {
+    "key": "dou-xian",
+    "role": "victim"
+   },
+   {
+    "key": "ban-gu",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "dou-xian",
+   "ban-gu"
+  ]
+ },
+ {
+  "key": "mission-of-gan-ying",
+  "type": "event",
+  "title": "Mission of Gan Ying",
+  "time": "97",
+  "summary": "Sent by Ban Chao to Daqin (Rome), Gan Ying reached the Persian Gulf, where Parthian sailors told him the voyage could take two years.",
+  "importance": 6,
+  "location": "persian-gulf",
+  "participants": [
+   {
+    "key": "gan-ying",
+    "role": "leader"
+   },
+   {
+    "key": "ban-chao",
+    "role": "patron"
+   }
+  ]
  }
 ]

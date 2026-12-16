@@ -1037,5 +1037,181 @@
   "fields": {
    "material": "Silver"
   }
+ },
+ {
+  "key": "natural-history",
+  "type": "thing",
+  "title": "Natural History",
+  "time": "77..",
+  "summary": "Pliny the Elder's encyclopedia of 37 books on everything from stars to gems.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "jewish-war",
+  "type": "thing",
+  "title": "The Jewish War",
+  "time": "c.75..",
+  "summary": "Josephus' history of the Jewish revolt and the fall of Jerusalem.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "antiquities-of-the-jews",
+  "type": "thing",
+  "title": "Antiquities of the Jews",
+  "time": "93..",
+  "summary": "Josephus' history of the Jews from the Creation to the revolt, with a famous passage on Jesus.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "book-of-han",
+  "type": "thing",
+  "title": "Book of Han",
+  "time": "c.92..",
+  "summary": "History of the Western Han by Ban Biao, Ban Gu and Ban Zhao.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "lunheng",
+  "type": "thing",
+  "title": "Lunheng",
+  "time": "c.80..",
+  "summary": "Wang Chong's Balanced Discourses against superstition.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "letters-of-paul",
+  "type": "thing",
+  "title": "Letters of Paul",
+  "time": "c.50..",
+  "summary": "Paul's letters to the churches, the oldest writings of the New Testament.",
+  "importance": 9,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "gospel-of-mark",
+  "type": "thing",
+  "title": "Gospel of Mark",
+  "time": "c.70..",
+  "summary": "The earliest Gospel, written about the time of the destruction of the Temple.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "parallel-lives",
+  "type": "thing",
+  "title": "Parallel Lives",
+  "time": "c.100..",
+  "summary": "Plutarch's paired biographies of famous Greeks and Romans.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "satyricon",
+  "type": "thing",
+  "title": "Satyricon",
+  "time": "c.60..",
+  "summary": "Petronius' comic novel, with the banquet of the freedman Trimalchio.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "pharsalia",
+  "type": "thing",
+  "title": "Pharsalia",
+  "time": "c.65..",
+  "summary": "Lucan's epic of the civil war between Caesar and Pompey.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "de-materia-medica",
+  "type": "thing",
+  "title": "De Materia Medica",
+  "time": "c.70..",
+  "summary": "Dioscorides' guide to some 600 medicinal plants.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "germania-of-tacitus",
+  "type": "thing",
+  "title": "Germania",
+  "time": "98..",
+  "summary": "Tacitus' description of the Germanic peoples.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "periplus-of-the-erythraean-sea",
+  "type": "thing",
+  "title": "Periplus of the Erythraean Sea",
+  "time": "c.60..",
+  "summary": "A Greek merchant's guide to the ports and goods of the Red Sea, Arabia and India.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "institutio-oratoria",
+  "type": "thing",
+  "title": "Institutio Oratoria",
+  "time": "c.95..",
+  "summary": "Quintilian's twelve books on the training of an orator.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "gold-seal-of-na",
+  "type": "artifact",
+  "title": "King of Na gold seal",
+  "time": "57..",
+  "summary": "Gold seal given by Emperor Guangwu to the king of Na in Wa, found in Kyushu in 1784.",
+  "importance": 6,
+  "fields": {
+   "material": "Gold"
+  }
+ },
+ {
+  "key": "gemma-augustea",
+  "type": "artifact",
+  "title": "Gemma Augustea",
+  "time": "c.10..",
+  "summary": "Onyx cameo showing Augustus enthroned as Jupiter and Tiberius returning in triumph.",
+  "importance": 5,
+  "fields": {
+   "material": "Onyx"
+  }
  }
 ]

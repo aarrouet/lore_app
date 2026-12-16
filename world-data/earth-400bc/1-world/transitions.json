@@ -572,5 +572,82 @@
    "kanva-dynasty-state"
   ],
   "event": "murder-of-devabhuti"
+ },
+ {
+  "kind": "succession",
+  "date": "9",
+  "before": [
+   "han-dynasty"
+  ],
+  "after": [
+   "xin-dynasty"
+  ],
+  "event": "wang-mang-takes-the-throne"
+ },
+ {
+  "kind": "absorption",
+  "date": "6",
+  "before": [
+   "ethnarchy-of-judea"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "deposition-of-archelaus"
+ },
+ {
+  "kind": "absorption",
+  "date": "44",
+  "before": [
+   "kingdom-of-agrippa"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "death-of-herod-agrippa-i"
+ },
+ {
+  "kind": "absorption",
+  "date": "40",
+  "before": [
+   "mauretania"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "annexation-of-mauretania"
+ },
+ {
+  "kind": "absorption",
+  "date": "46",
+  "before": [
+   "odrysian-kingdom"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "annexation-of-thrace"
+ },
+ {
+  "kind": "succession",
+  "date": "c.30",
+  "before": [
+   "yuezhi"
+  ],
+  "after": [
+   "kushan-empire"
+  ],
+  "event": "kujula-unites-the-kushans"
+ },
+ {
+  "kind": "breakaway",
+  "date": "48",
+  "before": [
+   "xiongnu"
+  ],
+  "after": [
+   "southern-xiongnu"
+  ],
+  "event": "division-of-the-xiongnu"
  }
 ]
