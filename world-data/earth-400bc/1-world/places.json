@@ -12824,5 +12824,1540 @@
     "key": "andes"
    }
   ]
+ },
+ {
+  "key": "moravia",
+  "type": "place",
+  "title": "Moravia",
+  "time": "-20000..",
+  "summary": "Land of the river Morava, heart of Great Moravia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "baltic-sea",
+  "type": "place",
+  "title": "Baltic Sea",
+  "time": "-20000..",
+  "summary": "Inland sea of northern Europe, route of the Swedes to the rivers of the east.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "dnieper",
+  "type": "place",
+  "title": "Dnieper",
+  "time": "-20000..",
+  "summary": "Great river of the East Slavs, the 'road from the Varangians to the Greeks'.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "volga",
+  "type": "place",
+  "title": "Volga",
+  "time": "-20000..",
+  "summary": "Longest river of Europe, the trade road to the Caspian, the Bulgars and the Khazars.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "irrawaddy",
+  "type": "place",
+  "title": "Irrawaddy",
+  "time": "-20000..",
+  "summary": "River of Burma, on whose banks Pagan stood.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "norway",
+  "type": "place",
+  "title": "Norway",
+  "time": "-20000..",
+  "summary": "The western coast of Scandinavia, its fjords ruled by petty kings until Harald Fairhair.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "svealand",
+  "type": "place",
+  "title": "Svealand",
+  "time": "-20000..",
+  "summary": "Land of the Swedes around Lake Mälaren and Uppsala.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "raska",
+  "type": "place",
+  "title": "Raška (Serbia)",
+  "time": "-20000..",
+  "summary": "The mountain heart of the early Serbian principality.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "chola-nadu",
+  "type": "place",
+  "title": "Chola Nadu (Kaveri delta)",
+  "time": "-20000..",
+  "summary": "The rice-rich delta of the Kaveri, homeland of the Cholas.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "south-india"
+   }
+  ]
+ },
+ {
+  "key": "hajar",
+  "type": "place",
+  "title": "Hajar (al-Ahsa)",
+  "time": "-20000..",
+  "summary": "Oasis region of eastern Arabia called Bahrayn by the Arabs, seat of the Qarmatians.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "arabia"
+   }
+  ]
+ },
+ {
+  "key": "dalmatia",
+  "type": "place",
+  "title": "Dalmatia",
+  "time": "-20000..",
+  "summary": "The eastern Adriatic coast, with Byzantine towns and Croatian princes inland.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "brittany",
+  "type": "place",
+  "title": "Brittany",
+  "time": "-20000..",
+  "summary": "The western peninsula of Gaul settled by Britons, independent under Nominoe and Erispoe.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "lotharingia",
+  "type": "place",
+  "title": "Lotharingia",
+  "time": "-20000..",
+  "summary": "The lands between the Rhine, Meuse and Scheldt given to Lothair II in 855.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "east-anglia-region",
+  "type": "place",
+  "title": "East Anglia",
+  "time": "-20000..",
+  "summary": "The land of the East Angles, conquered by the Danes in 869.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "danelaw",
+  "type": "place",
+  "title": "Danelaw",
+  "time": "-20000..",
+  "summary": "The north and east of England settled and ruled by the Danes after 878.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "iceland",
+  "type": "place",
+  "title": "Iceland",
+  "time": "-20000..",
+  "summary": "Volcanic island in the North Atlantic, settled by Norse and Gaelic people from about 870.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "atlantic-ocean"
+   }
+  ]
+ },
+ {
+  "key": "faroe-islands",
+  "type": "place",
+  "title": "Faroe Islands",
+  "time": "-20000..",
+  "summary": "Islands between Norway and Iceland, settled by the Norse in the ninth century.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "atlantic-ocean"
+   }
+  ]
+ },
+ {
+  "key": "orkney",
+  "type": "place",
+  "title": "Orkney",
+  "time": "-20000..",
+  "summary": "Islands north of Scotland, seat of a Norse earldom from the late ninth century.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "tabaristan",
+  "type": "place",
+  "title": "Tabaristan",
+  "time": "-20000..",
+  "summary": "The forested Caspian coast of Iran, where a Zaydi state was founded in 864.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "sistan",
+  "type": "place",
+  "title": "Sistan",
+  "time": "-20000..",
+  "summary": "Basin of the Helmand, homeland of the Saffarids.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "yenisei",
+  "type": "place",
+  "title": "Upper Yenisei",
+  "time": "-20000..",
+  "summary": "The upper Yenisei basin in Siberia, home of the Kyrgyz.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "irrawaddy-valley",
+  "type": "place",
+  "title": "Irrawaddy valley",
+  "time": "-20000..",
+  "summary": "The dry zone of central Burma, land of the Pyu and later of Pagan.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "pueblo-southwest",
+  "type": "place",
+  "title": "American Southwest",
+  "time": "-20000..",
+  "summary": "The Colorado Plateau and its canyons, home of the Ancestral Puebloans.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "americas"
+   }
+  ]
+ },
+ {
+  "key": "swahili-coast",
+  "type": "place",
+  "title": "Swahili coast",
+  "time": "-20000..",
+  "summary": "The East African coast from Somalia to Mozambique, trading with Arabia, Persia and India.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "samarra",
+  "type": "place",
+  "title": "Samarra",
+  "time": "836..",
+  "summary": "Palace city founded by al-Mu'tasim on the Tigris, capital of the caliphs 836–892.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "great-mosque-of-samarra",
+  "type": "place",
+  "title": "Great Mosque of Samarra",
+  "time": "848..",
+  "summary": "Huge mosque of al-Mutawakkil with the spiral Malwiya minaret.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "samarra"
+   }
+  ]
+ },
+ {
+  "key": "mashhad",
+  "type": "place",
+  "title": "Mashhad (Sanabad)",
+  "time": "818..",
+  "summary": "Village near Tus where the imam Ali al-Rida was buried in 818, growing into a pilgrimage city.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "khorasan"
+   }
+  ]
+ },
+ {
+  "key": "zaranj",
+  "type": "place",
+  "title": "Zaranj",
+  "time": "-20000..",
+  "summary": "Capital of Sistan and of the Saffarids.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sistan"
+   }
+  ]
+ },
+ {
+  "key": "al-mukhtara",
+  "type": "place",
+  "title": "al-Mukhtara",
+  "time": "c.871..883",
+  "summary": "Fortified capital of the Zanj rebels in the marshes near Basra.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "al-qatai",
+  "type": "place",
+  "title": "al-Qata'i",
+  "time": "870..905",
+  "summary": "Palace city founded by Ahmad ibn Tulun next to Fustat.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "mosque-of-ibn-tulun",
+  "type": "place",
+  "title": "Mosque of Ibn Tulun",
+  "time": "879..",
+  "summary": "Great brick mosque in the style of Samarra with a spiral minaret.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "al-qatai"
+   }
+  ]
+ },
+ {
+  "key": "al-qarawiyyin",
+  "type": "place",
+  "title": "al-Qarawiyyin",
+  "time": "859..",
+  "summary": "Mosque and school founded by Fatima al-Fihri, one of the oldest seats of learning in the world.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "fes"
+   }
+  ]
+ },
+ {
+  "key": "great-mosque-of-kairouan",
+  "type": "place",
+  "title": "Great Mosque of Kairouan",
+  "time": "836..",
+  "summary": "Mosque rebuilt by the Aghlabid Ziyadat Allah I, model for mosques of the Maghreb.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "kairouan"
+   }
+  ]
+ },
+ {
+  "key": "ribat-of-sousse",
+  "type": "place",
+  "title": "Ribat of Sousse",
+  "time": "821..",
+  "summary": "Fortified monastery of warriors of the faith on the coast of Ifriqiya.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "ifriqiya"
+   }
+  ]
+ },
+ {
+  "key": "bari",
+  "type": "place",
+  "title": "Bari",
+  "time": "-20000..",
+  "summary": "Apulian port, seat of a Muslim emirate 847–871.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "enna",
+  "type": "place",
+  "title": "Enna",
+  "time": "-20000..",
+  "summary": "Mountain fortress of central Sicily, taken by the Aghlabids in 859.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sicily"
+   }
+  ]
+ },
+ {
+  "key": "mazara",
+  "type": "place",
+  "title": "Mazara",
+  "time": "-20000..",
+  "summary": "Port of western Sicily where the Aghlabid invasion landed in 827.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sicily"
+   }
+  ]
+ },
+ {
+  "key": "caesaraugusta",
+  "type": "place",
+  "title": "Zaragoza",
+  "time": "-20000..",
+  "summary": "City on the Ebro, seat of the Banu Qasi and of the Upper March of al-Andalus.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Caesaraugusta"
+   }
+  ],
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "santiago-de-compostela",
+  "type": "place",
+  "title": "Santiago de Compostela",
+  "time": "c.830..",
+  "summary": "Shrine of the apostle James, whose tomb was 'discovered' about 830, becoming a great pilgrimage centre.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "gallaecia"
+   }
+  ]
+ },
+ {
+  "key": "leon",
+  "type": "place",
+  "title": "León",
+  "time": "-20000..",
+  "summary": "Roman legionary town resettled by the Asturian kings, capital from 910.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Legio"
+   }
+  ],
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "sada",
+  "type": "place",
+  "title": "Sa'da",
+  "time": "-20000..",
+  "summary": "Town of northern Yemen, seat of the Zaydi imams from 897.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "yemen"
+   }
+  ]
+ },
+ {
+  "key": "salamiyya",
+  "type": "place",
+  "title": "Salamiyya",
+  "time": "-20000..",
+  "summary": "Town in Syria from which the Isma'ili mission was secretly directed in the ninth century.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ]
+ },
+ {
+  "key": "tephrike",
+  "type": "place",
+  "title": "Tephrike",
+  "time": "c.843..878",
+  "summary": "Fortress of the Paulician state on the upper Euphrates.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "versinikia",
+  "type": "place",
+  "title": "Versinikia",
+  "time": "-20000..",
+  "summary": "Site in Thrace where Krum defeated Michael I in 813.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "varbitsa-pass",
+  "type": "place",
+  "title": "Varbitsa Pass",
+  "time": "-20000..",
+  "summary": "Pass in the Balkan mountains where Krum destroyed the army of Nikephoros I in 811.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "haemus"
+   }
+  ]
+ },
+ {
+  "key": "anzen",
+  "type": "place",
+  "title": "Anzen (Dazimon)",
+  "time": "-20000..",
+  "summary": "Plain where the caliph's army defeated Theophilos in 838.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "lalakaon",
+  "type": "place",
+  "title": "Lalakaon river",
+  "time": "-20000..",
+  "summary": "River in Paphlagonia where the Byzantines destroyed the army of Umar al-Aqta in 863.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "preslav",
+  "type": "place",
+  "title": "Preslav",
+  "time": "c.893..",
+  "summary": "Capital of Simeon of Bulgaria, centre of Slavonic letters.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "moesia"
+   }
+  ]
+ },
+ {
+  "key": "ohrid",
+  "type": "place",
+  "title": "Ohrid",
+  "time": "-20000..",
+  "summary": "Lakeside town where Clement founded a school of Slavonic letters in 886.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "chersonesus",
+  "type": "place",
+  "title": "Cherson",
+  "time": "-20000..",
+  "summary": "Byzantine city in the Crimea where Constantine-Cyril found the relics of Pope Clement.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Chersonesus"
+   }
+  ],
+  "parents": [
+   {
+    "key": "black-sea"
+   }
+  ]
+ },
+ {
+  "key": "mikulcice",
+  "type": "place",
+  "title": "Mikulčice",
+  "time": "c.800..c.906",
+  "summary": "Fortified princely centre of Great Moravia with a dozen churches.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "moravia"
+   }
+  ]
+ },
+ {
+  "key": "nitra",
+  "type": "place",
+  "title": "Nitra",
+  "time": "-20000..",
+  "summary": "Seat of Pribina, where the first church east of the Frankish empire was consecrated about 828.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "moravia"
+   }
+  ]
+ },
+ {
+  "key": "devin",
+  "type": "place",
+  "title": "Devín",
+  "time": "-20000..",
+  "summary": "Fortress at the meeting of the Morava and the Danube, besieged by Louis the German in 864.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "moravia"
+   }
+  ]
+ },
+ {
+  "key": "velehrad",
+  "type": "place",
+  "title": "Velehrad",
+  "time": "-20000..",
+  "summary": "Traditional seat of Methodius in Moravia.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "moravia"
+   }
+  ]
+ },
+ {
+  "key": "nin",
+  "type": "place",
+  "title": "Nin",
+  "time": "-20000..",
+  "summary": "Seat of the Croatian bishops and princes.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "dalmatia"
+   }
+  ]
+ },
+ {
+  "key": "kiev",
+  "type": "place",
+  "title": "Kiev",
+  "time": "c.800..",
+  "summary": "Town on the Dnieper ruled by Askold and Dir, and from 882 by Oleg, capital of the Rus'.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "novgorod",
+  "type": "place",
+  "title": "Novgorod",
+  "time": "c.859..",
+  "summary": "Town on the Volkhov where by tradition Rurik ruled from 862.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "rurikovo-gorodishche",
+  "type": "place",
+  "title": "Rurikovo Gorodishche",
+  "time": "c.850..",
+  "summary": "Fortified princely seat south of Novgorod.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "novgorod"
+   }
+  ]
+ },
+ {
+  "key": "gnezdovo",
+  "type": "place",
+  "title": "Gnezdovo",
+  "time": "c.870..",
+  "summary": "Trading settlement on the upper Dnieper with large Viking-age burial mounds.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "sarkel",
+  "type": "place",
+  "title": "Sarkel",
+  "time": "c.840..965",
+  "summary": "Brick fortress built for the Khazars by Byzantine engineers on the Don.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "bolghar",
+  "type": "place",
+  "title": "Bolghar",
+  "time": "c.900..",
+  "summary": "Capital of the Volga Bulgars near the meeting of the Volga and Kama.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "lower-volga"
+   }
+  ]
+ },
+ {
+  "key": "etelkoz",
+  "type": "place",
+  "title": "Etelköz",
+  "time": "-20000..",
+  "summary": "The lands between the rivers north of the Black Sea where the Magyars lived before 895.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "fontenoy",
+  "type": "place",
+  "title": "Fontenoy",
+  "time": "-20000..",
+  "summary": "Field near Auxerre where the grandsons of Charlemagne fought in 841.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "verdun",
+  "type": "place",
+  "title": "Verdun",
+  "time": "-20000..",
+  "summary": "City on the Meuse where the Frankish empire was divided in 843.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "worms",
+  "type": "place",
+  "title": "Worms",
+  "time": "-20000..",
+  "summary": "City on the Rhine, frequent seat of Frankish assemblies.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "ingelheim",
+  "type": "place",
+  "title": "Ingelheim",
+  "time": "c.780..",
+  "summary": "Imperial palace on the Rhine.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "corvey",
+  "type": "place",
+  "title": "Corvey",
+  "time": "822..",
+  "summary": "Imperial abbey on the Weser, a centre of the Saxon church.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "hamburg",
+  "type": "place",
+  "title": "Hamburg",
+  "time": "c.810..",
+  "summary": "Fort and see of Ansgar, burned by the Danes in 845.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "andernach",
+  "type": "place",
+  "title": "Andernach",
+  "time": "-20000..",
+  "summary": "Town on the Rhine where Louis the Younger defeated Charles the Bald in 876.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "saucourt",
+  "type": "place",
+  "title": "Saucourt-en-Vimeu",
+  "time": "-20000..",
+  "summary": "Field where Louis III defeated a Viking army in 881.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "repton",
+  "type": "place",
+  "title": "Repton",
+  "time": "-20000..",
+  "summary": "Mercian royal monastery where the Great Heathen Army wintered in 873–874.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "edington",
+  "type": "place",
+  "title": "Edington",
+  "time": "-20000..",
+  "summary": "Site in Wiltshire where Alfred defeated Guthrum in 878.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "athelney",
+  "type": "place",
+  "title": "Athelney",
+  "time": "-20000..",
+  "summary": "Island in the Somerset marshes where Alfred took refuge in 878.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "chippenham",
+  "type": "place",
+  "title": "Chippenham",
+  "time": "-20000..",
+  "summary": "Royal estate taken by Guthrum's surprise attack at Twelfth Night 878.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "dublin",
+  "type": "place",
+  "title": "Dublin",
+  "time": "841..",
+  "summary": "Viking longphort founded in 841, the chief Norse town of Ireland.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Dyflin"
+   }
+  ],
+  "parents": [
+   {
+    "key": "hibernia"
+   }
+  ]
+ },
+ {
+  "key": "scone",
+  "type": "place",
+  "title": "Scone",
+  "time": "-20000..",
+  "summary": "Royal centre of the kingdom of Alba, where kings were inaugurated on the Stone of Destiny.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pictland"
+   }
+  ]
+ },
+ {
+  "key": "dunkeld",
+  "type": "place",
+  "title": "Dunkeld",
+  "time": "-20000..",
+  "summary": "Church to which Kenneth MacAlpin brought relics of Columba.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pictland"
+   }
+  ]
+ },
+ {
+  "key": "kaupang",
+  "type": "place",
+  "title": "Kaupang",
+  "time": "c.800..c.930",
+  "summary": "Norwegian trading town in Vestfold.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "oseberg",
+  "type": "place",
+  "title": "Oseberg",
+  "time": "834..",
+  "summary": "Burial mound of two women with a richly carved ship, dated 834.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "gokstad",
+  "type": "place",
+  "title": "Gokstad",
+  "time": "c.900..",
+  "summary": "Ship burial of a Norwegian chieftain.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "hafrsfjord",
+  "type": "place",
+  "title": "Hafrsfjord",
+  "time": "-20000..",
+  "summary": "Fjord near Stavanger where Harald Fairhair won his great sea battle.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "reykjavik",
+  "type": "place",
+  "title": "Reykjavík",
+  "time": "c.874..",
+  "summary": "Farm of Ingólfr Arnarson, by tradition the first settler of Iceland.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "iceland"
+   }
+  ]
+ },
+ {
+  "key": "thingvellir",
+  "type": "place",
+  "title": "Þingvellir",
+  "time": "930..",
+  "summary": "Plain of the Althing, the Icelandic assembly founded in 930.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iceland"
+   }
+  ]
+ },
+ {
+  "key": "thanjavur",
+  "type": "place",
+  "title": "Thanjavur",
+  "time": "-20000..",
+  "summary": "Capital of the Cholas from Vijayalaya.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "south-india"
+   }
+  ]
+ },
+ {
+  "key": "khajuraho",
+  "type": "place",
+  "title": "Khajuraho",
+  "time": "c.885..",
+  "summary": "Capital of the Chandelas, famous for its later temples.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "prambanan",
+  "type": "place",
+  "title": "Prambanan",
+  "time": "856..",
+  "summary": "Great Hindu temple complex to Shiva, Vishnu and Brahma consecrated in 856.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "central-java"
+   }
+  ]
+ },
+ {
+  "key": "plaosan",
+  "type": "place",
+  "title": "Plaosan",
+  "time": "c.835..",
+  "summary": "Buddhist twin temples built by Rakai Pikatan and his Sailendra queen.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "central-java"
+   }
+  ]
+ },
+ {
+  "key": "ratu-boko",
+  "type": "place",
+  "title": "Ratu Boko",
+  "time": "-20000..",
+  "summary": "Hilltop palace complex of the kings of Mataram.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "central-java"
+   }
+  ]
+ },
+ {
+  "key": "hariharalaya",
+  "type": "place",
+  "title": "Hariharalaya (Roluos)",
+  "time": "c.800..",
+  "summary": "Capital of the early Khmer kings north of the Tonlé Sap.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "cambodia-region"
+   }
+  ]
+ },
+ {
+  "key": "preah-ko",
+  "type": "place",
+  "title": "Preah Ko",
+  "time": "879..",
+  "summary": "Temple of the ancestors of Indravarman I.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hariharalaya"
+   }
+  ]
+ },
+ {
+  "key": "bakong",
+  "type": "place",
+  "title": "Bakong",
+  "time": "881..",
+  "summary": "First great temple-mountain of the Khmer.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hariharalaya"
+   }
+  ]
+ },
+ {
+  "key": "yashodharapura",
+  "type": "place",
+  "title": "Yashodharapura (Angkor)",
+  "time": "c.889..",
+  "summary": "City founded by Yashovarman I around the Phnom Bakheng, the first Angkor.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Angkor"
+   }
+  ],
+  "parents": [
+   {
+    "key": "cambodia-region"
+   }
+  ]
+ },
+ {
+  "key": "phnom-bakheng",
+  "type": "place",
+  "title": "Phnom Bakheng",
+  "time": "c.907..",
+  "summary": "Temple-mountain at the centre of Yashodharapura.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yashodharapura"
+   }
+  ]
+ },
+ {
+  "key": "mount-kulen",
+  "type": "place",
+  "title": "Phnom Kulen",
+  "time": "-20000..",
+  "summary": "Sacred mountain where Jayavarman II was consecrated in 802.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "cambodia-region"
+   }
+  ]
+ },
+ {
+  "key": "indrapura",
+  "type": "place",
+  "title": "Indrapura (Dong Duong)",
+  "time": "875..",
+  "summary": "Capital of Champa with a great Buddhist monastery.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "champa-coast"
+   }
+  ]
+ },
+ {
+  "key": "pagan",
+  "type": "place",
+  "title": "Pagan",
+  "time": "c.849..",
+  "summary": "City on the Irrawaddy traditionally founded in 849, later capital of the first Burmese empire.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Bagan"
+   }
+  ],
+  "parents": [
+   {
+    "key": "irrawaddy-valley"
+   }
+  ]
+ },
+ {
+  "key": "sri-ksetra",
+  "type": "place",
+  "title": "Sri Ksetra",
+  "time": "-20000..",
+  "summary": "Largest of the Pyu cities, abandoned in the ninth century.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "irrawaddy-valley"
+   }
+  ]
+ },
+ {
+  "key": "mount-hiei",
+  "type": "place",
+  "title": "Mount Hiei",
+  "time": "-20000..",
+  "summary": "Mountain north-east of Kyoto where Saichō founded Enryaku-ji, head temple of Tendai.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "enryaku-ji",
+  "type": "place",
+  "title": "Enryaku-ji",
+  "time": "788..",
+  "summary": "Tendai monastery on Mount Hiei.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mount-hiei"
+   }
+  ]
+ },
+ {
+  "key": "mount-koya",
+  "type": "place",
+  "title": "Mount Kōya",
+  "time": "-20000..",
+  "summary": "Mountain where Kūkai founded the Shingon monastery in 816 and where he lies.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "to-ji",
+  "type": "place",
+  "title": "Tō-ji",
+  "time": "796..",
+  "summary": "Temple at the gate of Kyoto given to Kūkai in 823.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "heian-kyo"
+   }
+  ]
+ },
+ {
+  "key": "cheonghaejin",
+  "type": "place",
+  "title": "Cheonghaejin",
+  "time": "828..851",
+  "summary": "Garrison on Wando island from which Jang Bogo controlled the Yellow Sea trade.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "ganzhou",
+  "type": "place",
+  "title": "Ganzhou",
+  "time": "-20000..",
+  "summary": "Oasis city of the Gansu corridor, seat of a Uyghur kingdom from the 890s.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hexi-corridor"
+   }
+  ]
+ },
+ {
+  "key": "qocho",
+  "type": "place",
+  "title": "Qocho",
+  "time": "c.856..",
+  "summary": "Capital of the Uyghur kingdom of Turfan.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Gaochang"
+   }
+  ],
+  "parents": [
+   {
+    "key": "tarim-basin"
+   }
+  ]
+ },
+ {
+  "key": "beshbalik",
+  "type": "place",
+  "title": "Beshbalik",
+  "time": "-20000..",
+  "summary": "City north of the Tian Shan, summer capital of the Qocho Uyghurs.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "tarim-basin"
+   }
+  ]
+ },
+ {
+  "key": "fengxiang",
+  "type": "place",
+  "title": "Fengxiang",
+  "time": "-20000..",
+  "summary": "City west of Chang'an, base of the warlord Li Maozhen.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "bianzhou",
+  "type": "place",
+  "title": "Bianzhou (Kaifeng)",
+  "time": "-20000..",
+  "summary": "City on the Grand Canal, base of Zhu Wen and later capital of the Later Liang.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Daliang"
+   }
+  ],
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "igbo-ukwu",
+  "type": "place",
+  "title": "Igbo-Ukwu",
+  "time": "c.850..",
+  "summary": "Site in Nigeria where elaborate bronzes, beads and a rich burial of the ninth century were found.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "shanga",
+  "type": "place",
+  "title": "Shanga",
+  "time": "c.750..",
+  "summary": "Coastal town in the Lamu archipelago with one of the oldest mosques of East Africa.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "swahili-coast"
+   }
+  ]
+ },
+ {
+  "key": "chaco-canyon",
+  "type": "place",
+  "title": "Chaco Canyon",
+  "time": "-20000..",
+  "summary": "Canyon in New Mexico, centre of Ancestral Puebloan culture from about 850 to 1150.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "pueblo-southwest"
+   }
+  ]
+ },
+ {
+  "key": "pueblo-bonito",
+  "type": "place",
+  "title": "Pueblo Bonito",
+  "time": "c.850..",
+  "summary": "Great house of up to 800 rooms built in stages from about 850.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "chaco-canyon"
+   }
+  ]
+ },
+ {
+  "key": "chan-chan",
+  "type": "place",
+  "title": "Chan Chan",
+  "time": "c.900..",
+  "summary": "Adobe capital of the Chimú kingdom.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "north-coast-peru"
+   }
+  ]
+ },
+ {
+  "key": "batan-grande",
+  "type": "place",
+  "title": "Batán Grande",
+  "time": "c.850..",
+  "summary": "Centre of the Sicán culture with large adobe platforms and gold burials.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "north-coast-peru"
+   }
+  ]
+ },
+ {
+  "key": "ek-balam",
+  "type": "place",
+  "title": "Ek' Balam",
+  "time": "-20000..",
+  "summary": "Maya city of northern Yucatán with a stucco-decorated acropolis.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "tula",
+  "type": "place",
+  "title": "Tula (Tollan)",
+  "time": "c.850..c.1150",
+  "summary": "City of the Toltecs north of the Valley of Mexico.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
  }
 ]

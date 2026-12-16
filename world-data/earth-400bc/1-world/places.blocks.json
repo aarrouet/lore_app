@@ -19637,6 +19637,2440 @@
   "block": "function-holy-site"
  },
  {
+  "entry": "moravia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "moravia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "moravia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "moravia",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "baltic-sea",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "baltic-sea",
+  "block": "water-salt"
+ },
+ {
+  "entry": "baltic-sea",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "baltic-sea",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "baltic-sea",
+  "block": "shape-area"
+ },
+ {
+  "entry": "dnieper",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "dnieper",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "dnieper",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "dnieper",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "dnieper",
+  "block": "shape-line"
+ },
+ {
+  "entry": "volga",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "volga",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "volga",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "volga",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "volga",
+  "block": "shape-line"
+ },
+ {
+  "entry": "irrawaddy",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "irrawaddy",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "irrawaddy",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "irrawaddy",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "irrawaddy",
+  "block": "shape-line"
+ },
+ {
+  "entry": "norway",
+  "block": "form-landform"
+ },
+ {
+  "entry": "norway",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "norway",
+  "block": "shape-area"
+ },
+ {
+  "entry": "norway",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "svealand",
+  "block": "form-landform"
+ },
+ {
+  "entry": "svealand",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "svealand",
+  "block": "shape-area"
+ },
+ {
+  "entry": "svealand",
+  "block": "terrain-forest"
+ },
+ {
+  "entry": "raska",
+  "block": "form-landform"
+ },
+ {
+  "entry": "raska",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "raska",
+  "block": "shape-area"
+ },
+ {
+  "entry": "raska",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "chola-nadu",
+  "block": "form-landform"
+ },
+ {
+  "entry": "chola-nadu",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "chola-nadu",
+  "block": "shape-area"
+ },
+ {
+  "entry": "chola-nadu",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "hajar",
+  "block": "form-landform"
+ },
+ {
+  "entry": "hajar",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "hajar",
+  "block": "shape-area"
+ },
+ {
+  "entry": "hajar",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "dalmatia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "dalmatia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "dalmatia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "dalmatia",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "brittany",
+  "block": "form-landform"
+ },
+ {
+  "entry": "brittany",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "brittany",
+  "block": "shape-area"
+ },
+ {
+  "entry": "brittany",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "lotharingia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "lotharingia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "lotharingia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "lotharingia",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "east-anglia-region",
+  "block": "form-landform"
+ },
+ {
+  "entry": "east-anglia-region",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "east-anglia-region",
+  "block": "shape-area"
+ },
+ {
+  "entry": "east-anglia-region",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "danelaw",
+  "block": "form-landform"
+ },
+ {
+  "entry": "danelaw",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "danelaw",
+  "block": "shape-area"
+ },
+ {
+  "entry": "danelaw",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "iceland",
+  "block": "form-landform"
+ },
+ {
+  "entry": "iceland",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "iceland",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "iceland",
+  "block": "shape-area"
+ },
+ {
+  "entry": "iceland",
+  "block": "terrain-volcanic"
+ },
+ {
+  "entry": "faroe-islands",
+  "block": "form-landform"
+ },
+ {
+  "entry": "faroe-islands",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "faroe-islands",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "faroe-islands",
+  "block": "shape-area"
+ },
+ {
+  "entry": "orkney",
+  "block": "form-landform"
+ },
+ {
+  "entry": "orkney",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "orkney",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "orkney",
+  "block": "shape-area"
+ },
+ {
+  "entry": "tabaristan",
+  "block": "form-landform"
+ },
+ {
+  "entry": "tabaristan",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "tabaristan",
+  "block": "shape-area"
+ },
+ {
+  "entry": "tabaristan",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "sistan",
+  "block": "form-landform"
+ },
+ {
+  "entry": "sistan",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "sistan",
+  "block": "shape-area"
+ },
+ {
+  "entry": "sistan",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "yenisei",
+  "block": "form-landform"
+ },
+ {
+  "entry": "yenisei",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "yenisei",
+  "block": "shape-area"
+ },
+ {
+  "entry": "yenisei",
+  "block": "terrain-forest"
+ },
+ {
+  "entry": "irrawaddy-valley",
+  "block": "form-landform"
+ },
+ {
+  "entry": "irrawaddy-valley",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "irrawaddy-valley",
+  "block": "shape-area"
+ },
+ {
+  "entry": "irrawaddy-valley",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "pueblo-southwest",
+  "block": "form-landform"
+ },
+ {
+  "entry": "pueblo-southwest",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "pueblo-southwest",
+  "block": "shape-area"
+ },
+ {
+  "entry": "pueblo-southwest",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "swahili-coast",
+  "block": "form-landform"
+ },
+ {
+  "entry": "swahili-coast",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "swahili-coast",
+  "block": "shape-area"
+ },
+ {
+  "entry": "swahili-coast",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "samarra",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "samarra",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "samarra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "samarra",
+  "block": "size-metropolis",
+  "time": "836..892"
+ },
+ {
+  "entry": "samarra",
+  "block": "size-town",
+  "time": "892.."
+ },
+ {
+  "entry": "samarra",
+  "block": "marker-city"
+ },
+ {
+  "entry": "samarra",
+  "block": "function-seat"
+ },
+ {
+  "entry": "great-mosque-of-samarra",
+  "block": "form-structure"
+ },
+ {
+  "entry": "great-mosque-of-samarra",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "great-mosque-of-samarra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "great-mosque-of-samarra",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "great-mosque-of-samarra",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "mashhad",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "mashhad",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "mashhad",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mashhad",
+  "block": "size-village"
+ },
+ {
+  "entry": "mashhad",
+  "block": "marker-city"
+ },
+ {
+  "entry": "mashhad",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "zaranj",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "zaranj",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "zaranj",
+  "block": "shape-point"
+ },
+ {
+  "entry": "zaranj",
+  "block": "size-town"
+ },
+ {
+  "entry": "zaranj",
+  "block": "marker-city"
+ },
+ {
+  "entry": "zaranj",
+  "block": "function-seat"
+ },
+ {
+  "entry": "al-mukhtara",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "al-mukhtara",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "al-mukhtara",
+  "block": "shape-point"
+ },
+ {
+  "entry": "al-mukhtara",
+  "block": "size-town"
+ },
+ {
+  "entry": "al-mukhtara",
+  "block": "marker-city"
+ },
+ {
+  "entry": "al-mukhtara",
+  "block": "function-seat"
+ },
+ {
+  "entry": "al-mukhtara",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "al-qatai",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "al-qatai",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "al-qatai",
+  "block": "shape-point"
+ },
+ {
+  "entry": "al-qatai",
+  "block": "size-town"
+ },
+ {
+  "entry": "al-qatai",
+  "block": "marker-city"
+ },
+ {
+  "entry": "al-qatai",
+  "block": "function-seat"
+ },
+ {
+  "entry": "mosque-of-ibn-tulun",
+  "block": "form-structure"
+ },
+ {
+  "entry": "mosque-of-ibn-tulun",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "mosque-of-ibn-tulun",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mosque-of-ibn-tulun",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "mosque-of-ibn-tulun",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "al-qarawiyyin",
+  "block": "form-structure"
+ },
+ {
+  "entry": "al-qarawiyyin",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "al-qarawiyyin",
+  "block": "shape-point"
+ },
+ {
+  "entry": "al-qarawiyyin",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "al-qarawiyyin",
+  "block": "function-learning"
+ },
+ {
+  "entry": "great-mosque-of-kairouan",
+  "block": "form-structure"
+ },
+ {
+  "entry": "great-mosque-of-kairouan",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "great-mosque-of-kairouan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "great-mosque-of-kairouan",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "great-mosque-of-kairouan",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "ribat-of-sousse",
+  "block": "form-structure"
+ },
+ {
+  "entry": "ribat-of-sousse",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "ribat-of-sousse",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ribat-of-sousse",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "ribat-of-sousse",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "bari",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "bari",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "bari",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bari",
+  "block": "size-town"
+ },
+ {
+  "entry": "bari",
+  "block": "marker-city"
+ },
+ {
+  "entry": "bari",
+  "block": "function-port"
+ },
+ {
+  "entry": "bari",
+  "block": "function-seat"
+ },
+ {
+  "entry": "enna",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "enna",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "enna",
+  "block": "shape-point"
+ },
+ {
+  "entry": "enna",
+  "block": "size-town"
+ },
+ {
+  "entry": "enna",
+  "block": "marker-city"
+ },
+ {
+  "entry": "enna",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "mazara",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "mazara",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "mazara",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mazara",
+  "block": "size-town"
+ },
+ {
+  "entry": "mazara",
+  "block": "marker-city"
+ },
+ {
+  "entry": "mazara",
+  "block": "function-port"
+ },
+ {
+  "entry": "caesaraugusta",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "caesaraugusta",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "caesaraugusta",
+  "block": "shape-point"
+ },
+ {
+  "entry": "caesaraugusta",
+  "block": "size-city"
+ },
+ {
+  "entry": "caesaraugusta",
+  "block": "marker-city"
+ },
+ {
+  "entry": "caesaraugusta",
+  "block": "function-seat"
+ },
+ {
+  "entry": "santiago-de-compostela",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "santiago-de-compostela",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "santiago-de-compostela",
+  "block": "shape-point"
+ },
+ {
+  "entry": "santiago-de-compostela",
+  "block": "size-village"
+ },
+ {
+  "entry": "santiago-de-compostela",
+  "block": "marker-city"
+ },
+ {
+  "entry": "santiago-de-compostela",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "leon",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "leon",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "leon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "leon",
+  "block": "size-town"
+ },
+ {
+  "entry": "leon",
+  "block": "marker-city"
+ },
+ {
+  "entry": "leon",
+  "block": "function-seat"
+ },
+ {
+  "entry": "sada",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sada",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sada",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sada",
+  "block": "size-town"
+ },
+ {
+  "entry": "sada",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sada",
+  "block": "function-seat"
+ },
+ {
+  "entry": "sada",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "salamiyya",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "salamiyya",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "salamiyya",
+  "block": "shape-point"
+ },
+ {
+  "entry": "salamiyya",
+  "block": "size-village"
+ },
+ {
+  "entry": "salamiyya",
+  "block": "marker-city"
+ },
+ {
+  "entry": "salamiyya",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tephrike",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tephrike",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tephrike",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tephrike",
+  "block": "size-town"
+ },
+ {
+  "entry": "tephrike",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tephrike",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "tephrike",
+  "block": "function-seat"
+ },
+ {
+  "entry": "versinikia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "versinikia",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "versinikia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "versinikia",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "varbitsa-pass",
+  "block": "form-route"
+ },
+ {
+  "entry": "varbitsa-pass",
+  "block": "route-pass"
+ },
+ {
+  "entry": "varbitsa-pass",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "varbitsa-pass",
+  "block": "shape-point"
+ },
+ {
+  "entry": "anzen",
+  "block": "form-landform"
+ },
+ {
+  "entry": "anzen",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "anzen",
+  "block": "shape-point"
+ },
+ {
+  "entry": "anzen",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "lalakaon",
+  "block": "form-landform"
+ },
+ {
+  "entry": "lalakaon",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "lalakaon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "lalakaon",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "preslav",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "preslav",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "preslav",
+  "block": "shape-point"
+ },
+ {
+  "entry": "preslav",
+  "block": "size-city"
+ },
+ {
+  "entry": "preslav",
+  "block": "marker-city"
+ },
+ {
+  "entry": "preslav",
+  "block": "function-seat"
+ },
+ {
+  "entry": "preslav",
+  "block": "function-learning"
+ },
+ {
+  "entry": "ohrid",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ohrid",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ohrid",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ohrid",
+  "block": "size-town"
+ },
+ {
+  "entry": "ohrid",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ohrid",
+  "block": "function-learning"
+ },
+ {
+  "entry": "ohrid",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "chersonesus",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "chersonesus",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "chersonesus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chersonesus",
+  "block": "size-town"
+ },
+ {
+  "entry": "chersonesus",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chersonesus",
+  "block": "function-port"
+ },
+ {
+  "entry": "mikulcice",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "mikulcice",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "mikulcice",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mikulcice",
+  "block": "size-town"
+ },
+ {
+  "entry": "mikulcice",
+  "block": "marker-city"
+ },
+ {
+  "entry": "mikulcice",
+  "block": "function-seat"
+ },
+ {
+  "entry": "mikulcice",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "nitra",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "nitra",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "nitra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "nitra",
+  "block": "size-town"
+ },
+ {
+  "entry": "nitra",
+  "block": "marker-city"
+ },
+ {
+  "entry": "nitra",
+  "block": "function-seat"
+ },
+ {
+  "entry": "nitra",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "devin",
+  "block": "form-structure"
+ },
+ {
+  "entry": "devin",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "devin",
+  "block": "shape-point"
+ },
+ {
+  "entry": "devin",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "velehrad",
+  "block": "form-structure"
+ },
+ {
+  "entry": "velehrad",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "velehrad",
+  "block": "shape-point"
+ },
+ {
+  "entry": "velehrad",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "nin",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "nin",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "nin",
+  "block": "shape-point"
+ },
+ {
+  "entry": "nin",
+  "block": "size-village"
+ },
+ {
+  "entry": "nin",
+  "block": "marker-city"
+ },
+ {
+  "entry": "nin",
+  "block": "function-seat"
+ },
+ {
+  "entry": "nin",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "kiev",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kiev",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kiev",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kiev",
+  "block": "size-town"
+ },
+ {
+  "entry": "kiev",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kiev",
+  "block": "function-seat"
+ },
+ {
+  "entry": "kiev",
+  "block": "function-market"
+ },
+ {
+  "entry": "novgorod",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "novgorod",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "novgorod",
+  "block": "shape-point"
+ },
+ {
+  "entry": "novgorod",
+  "block": "size-town"
+ },
+ {
+  "entry": "novgorod",
+  "block": "marker-city"
+ },
+ {
+  "entry": "novgorod",
+  "block": "function-market"
+ },
+ {
+  "entry": "novgorod",
+  "block": "function-seat"
+ },
+ {
+  "entry": "rurikovo-gorodishche",
+  "block": "form-structure"
+ },
+ {
+  "entry": "rurikovo-gorodishche",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "rurikovo-gorodishche",
+  "block": "shape-point"
+ },
+ {
+  "entry": "rurikovo-gorodishche",
+  "block": "function-seat"
+ },
+ {
+  "entry": "gnezdovo",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "gnezdovo",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "gnezdovo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "gnezdovo",
+  "block": "size-village"
+ },
+ {
+  "entry": "gnezdovo",
+  "block": "marker-city"
+ },
+ {
+  "entry": "gnezdovo",
+  "block": "function-market"
+ },
+ {
+  "entry": "sarkel",
+  "block": "form-structure"
+ },
+ {
+  "entry": "sarkel",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "sarkel",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sarkel",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "bolghar",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "bolghar",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "bolghar",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bolghar",
+  "block": "size-town"
+ },
+ {
+  "entry": "bolghar",
+  "block": "marker-city"
+ },
+ {
+  "entry": "bolghar",
+  "block": "function-seat"
+ },
+ {
+  "entry": "bolghar",
+  "block": "function-market"
+ },
+ {
+  "entry": "etelkoz",
+  "block": "form-landform"
+ },
+ {
+  "entry": "etelkoz",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "etelkoz",
+  "block": "shape-area"
+ },
+ {
+  "entry": "etelkoz",
+  "block": "terrain-steppe"
+ },
+ {
+  "entry": "fontenoy",
+  "block": "form-landform"
+ },
+ {
+  "entry": "fontenoy",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "fontenoy",
+  "block": "shape-point"
+ },
+ {
+  "entry": "fontenoy",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "verdun",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "verdun",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "verdun",
+  "block": "shape-point"
+ },
+ {
+  "entry": "verdun",
+  "block": "size-town"
+ },
+ {
+  "entry": "verdun",
+  "block": "marker-city"
+ },
+ {
+  "entry": "verdun",
+  "block": "function-seat"
+ },
+ {
+  "entry": "verdun",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "worms",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "worms",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "worms",
+  "block": "shape-point"
+ },
+ {
+  "entry": "worms",
+  "block": "size-town"
+ },
+ {
+  "entry": "worms",
+  "block": "marker-city"
+ },
+ {
+  "entry": "worms",
+  "block": "function-seat"
+ },
+ {
+  "entry": "worms",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "ingelheim",
+  "block": "form-structure"
+ },
+ {
+  "entry": "ingelheim",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "ingelheim",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ingelheim",
+  "block": "structure-palace"
+ },
+ {
+  "entry": "ingelheim",
+  "block": "function-seat"
+ },
+ {
+  "entry": "corvey",
+  "block": "form-structure"
+ },
+ {
+  "entry": "corvey",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "corvey",
+  "block": "shape-point"
+ },
+ {
+  "entry": "corvey",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "corvey",
+  "block": "function-learning"
+ },
+ {
+  "entry": "hamburg",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "hamburg",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "hamburg",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hamburg",
+  "block": "size-village"
+ },
+ {
+  "entry": "hamburg",
+  "block": "marker-city"
+ },
+ {
+  "entry": "hamburg",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "hamburg",
+  "block": "function-market"
+ },
+ {
+  "entry": "andernach",
+  "block": "form-landform"
+ },
+ {
+  "entry": "andernach",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "andernach",
+  "block": "shape-point"
+ },
+ {
+  "entry": "andernach",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "saucourt",
+  "block": "form-landform"
+ },
+ {
+  "entry": "saucourt",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "saucourt",
+  "block": "shape-point"
+ },
+ {
+  "entry": "saucourt",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "repton",
+  "block": "form-structure"
+ },
+ {
+  "entry": "repton",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "repton",
+  "block": "shape-point"
+ },
+ {
+  "entry": "repton",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "repton",
+  "block": "function-burial"
+ },
+ {
+  "entry": "edington",
+  "block": "form-landform"
+ },
+ {
+  "entry": "edington",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "edington",
+  "block": "shape-point"
+ },
+ {
+  "entry": "edington",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "athelney",
+  "block": "form-structure"
+ },
+ {
+  "entry": "athelney",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "athelney",
+  "block": "shape-point"
+ },
+ {
+  "entry": "athelney",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "chippenham",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "chippenham",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "chippenham",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chippenham",
+  "block": "size-village"
+ },
+ {
+  "entry": "chippenham",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chippenham",
+  "block": "function-seat"
+ },
+ {
+  "entry": "dublin",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "dublin",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "dublin",
+  "block": "shape-point"
+ },
+ {
+  "entry": "dublin",
+  "block": "size-town"
+ },
+ {
+  "entry": "dublin",
+  "block": "marker-city"
+ },
+ {
+  "entry": "dublin",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "dublin",
+  "block": "function-port"
+ },
+ {
+  "entry": "dublin",
+  "block": "function-market"
+ },
+ {
+  "entry": "scone",
+  "block": "form-structure"
+ },
+ {
+  "entry": "scone",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "scone",
+  "block": "shape-point"
+ },
+ {
+  "entry": "scone",
+  "block": "function-seat"
+ },
+ {
+  "entry": "dunkeld",
+  "block": "form-structure"
+ },
+ {
+  "entry": "dunkeld",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "dunkeld",
+  "block": "shape-point"
+ },
+ {
+  "entry": "dunkeld",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "kaupang",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kaupang",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kaupang",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kaupang",
+  "block": "size-village"
+ },
+ {
+  "entry": "kaupang",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kaupang",
+  "block": "function-market"
+ },
+ {
+  "entry": "kaupang",
+  "block": "function-port"
+ },
+ {
+  "entry": "oseberg",
+  "block": "form-structure"
+ },
+ {
+  "entry": "oseberg",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "oseberg",
+  "block": "shape-point"
+ },
+ {
+  "entry": "oseberg",
+  "block": "function-burial"
+ },
+ {
+  "entry": "gokstad",
+  "block": "form-structure"
+ },
+ {
+  "entry": "gokstad",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "gokstad",
+  "block": "shape-point"
+ },
+ {
+  "entry": "gokstad",
+  "block": "function-burial"
+ },
+ {
+  "entry": "hafrsfjord",
+  "block": "form-landform"
+ },
+ {
+  "entry": "hafrsfjord",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "hafrsfjord",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hafrsfjord",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "reykjavik",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "reykjavik",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "reykjavik",
+  "block": "shape-point"
+ },
+ {
+  "entry": "reykjavik",
+  "block": "size-village"
+ },
+ {
+  "entry": "reykjavik",
+  "block": "marker-city"
+ },
+ {
+  "entry": "reykjavik",
+  "block": "function-dwelling"
+ },
+ {
+  "entry": "thingvellir",
+  "block": "form-structure"
+ },
+ {
+  "entry": "thingvellir",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "thingvellir",
+  "block": "shape-point"
+ },
+ {
+  "entry": "thingvellir",
+  "block": "function-justice"
+ },
+ {
+  "entry": "thanjavur",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "thanjavur",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "thanjavur",
+  "block": "shape-point"
+ },
+ {
+  "entry": "thanjavur",
+  "block": "size-city"
+ },
+ {
+  "entry": "thanjavur",
+  "block": "marker-city"
+ },
+ {
+  "entry": "thanjavur",
+  "block": "function-seat"
+ },
+ {
+  "entry": "khajuraho",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "khajuraho",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "khajuraho",
+  "block": "shape-point"
+ },
+ {
+  "entry": "khajuraho",
+  "block": "size-town"
+ },
+ {
+  "entry": "khajuraho",
+  "block": "marker-city"
+ },
+ {
+  "entry": "khajuraho",
+  "block": "function-seat"
+ },
+ {
+  "entry": "khajuraho",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "prambanan",
+  "block": "form-structure"
+ },
+ {
+  "entry": "prambanan",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "prambanan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "prambanan",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "prambanan",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "plaosan",
+  "block": "form-structure"
+ },
+ {
+  "entry": "plaosan",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "plaosan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "plaosan",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "plaosan",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "ratu-boko",
+  "block": "form-structure"
+ },
+ {
+  "entry": "ratu-boko",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "ratu-boko",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ratu-boko",
+  "block": "structure-palace"
+ },
+ {
+  "entry": "ratu-boko",
+  "block": "function-seat"
+ },
+ {
+  "entry": "hariharalaya",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "hariharalaya",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "hariharalaya",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hariharalaya",
+  "block": "size-town"
+ },
+ {
+  "entry": "hariharalaya",
+  "block": "marker-city"
+ },
+ {
+  "entry": "hariharalaya",
+  "block": "function-seat"
+ },
+ {
+  "entry": "preah-ko",
+  "block": "form-structure"
+ },
+ {
+  "entry": "preah-ko",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "preah-ko",
+  "block": "shape-point"
+ },
+ {
+  "entry": "preah-ko",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "preah-ko",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "bakong",
+  "block": "form-structure"
+ },
+ {
+  "entry": "bakong",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "bakong",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bakong",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "bakong",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "yashodharapura",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "yashodharapura",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "yashodharapura",
+  "block": "shape-point"
+ },
+ {
+  "entry": "yashodharapura",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "yashodharapura",
+  "block": "marker-city"
+ },
+ {
+  "entry": "yashodharapura",
+  "block": "function-seat"
+ },
+ {
+  "entry": "yashodharapura",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "phnom-bakheng",
+  "block": "form-structure"
+ },
+ {
+  "entry": "phnom-bakheng",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "phnom-bakheng",
+  "block": "shape-point"
+ },
+ {
+  "entry": "phnom-bakheng",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "phnom-bakheng",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "mount-kulen",
+  "block": "form-landform"
+ },
+ {
+  "entry": "mount-kulen",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "mount-kulen",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "mount-kulen",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mount-kulen",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "indrapura",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "indrapura",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "indrapura",
+  "block": "shape-point"
+ },
+ {
+  "entry": "indrapura",
+  "block": "size-town"
+ },
+ {
+  "entry": "indrapura",
+  "block": "marker-city"
+ },
+ {
+  "entry": "indrapura",
+  "block": "function-seat"
+ },
+ {
+  "entry": "indrapura",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "pagan",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pagan",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pagan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pagan",
+  "block": "size-town"
+ },
+ {
+  "entry": "pagan",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pagan",
+  "block": "function-seat"
+ },
+ {
+  "entry": "sri-ksetra",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sri-ksetra",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sri-ksetra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sri-ksetra",
+  "block": "size-town"
+ },
+ {
+  "entry": "sri-ksetra",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sri-ksetra",
+  "block": "function-seat"
+ },
+ {
+  "entry": "mount-hiei",
+  "block": "form-landform"
+ },
+ {
+  "entry": "mount-hiei",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "mount-hiei",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "mount-hiei",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mount-hiei",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "enryaku-ji",
+  "block": "form-structure"
+ },
+ {
+  "entry": "enryaku-ji",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "enryaku-ji",
+  "block": "shape-point"
+ },
+ {
+  "entry": "enryaku-ji",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "enryaku-ji",
+  "block": "function-learning"
+ },
+ {
+  "entry": "mount-koya",
+  "block": "form-landform"
+ },
+ {
+  "entry": "mount-koya",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "mount-koya",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "mount-koya",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mount-koya",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "to-ji",
+  "block": "form-structure"
+ },
+ {
+  "entry": "to-ji",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "to-ji",
+  "block": "shape-point"
+ },
+ {
+  "entry": "to-ji",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "to-ji",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "cheonghaejin",
+  "block": "form-structure"
+ },
+ {
+  "entry": "cheonghaejin",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "cheonghaejin",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cheonghaejin",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "cheonghaejin",
+  "block": "function-port"
+ },
+ {
+  "entry": "ganzhou",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ganzhou",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ganzhou",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ganzhou",
+  "block": "size-town"
+ },
+ {
+  "entry": "ganzhou",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ganzhou",
+  "block": "function-seat"
+ },
+ {
+  "entry": "qocho",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "qocho",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "qocho",
+  "block": "shape-point"
+ },
+ {
+  "entry": "qocho",
+  "block": "size-town"
+ },
+ {
+  "entry": "qocho",
+  "block": "marker-city"
+ },
+ {
+  "entry": "qocho",
+  "block": "function-seat"
+ },
+ {
+  "entry": "qocho",
+  "block": "function-market"
+ },
+ {
+  "entry": "beshbalik",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "beshbalik",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "beshbalik",
+  "block": "shape-point"
+ },
+ {
+  "entry": "beshbalik",
+  "block": "size-town"
+ },
+ {
+  "entry": "beshbalik",
+  "block": "marker-city"
+ },
+ {
+  "entry": "beshbalik",
+  "block": "function-seat"
+ },
+ {
+  "entry": "fengxiang",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "fengxiang",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "fengxiang",
+  "block": "shape-point"
+ },
+ {
+  "entry": "fengxiang",
+  "block": "size-town"
+ },
+ {
+  "entry": "fengxiang",
+  "block": "marker-city"
+ },
+ {
+  "entry": "fengxiang",
+  "block": "function-seat"
+ },
+ {
+  "entry": "bianzhou",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "bianzhou",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "bianzhou",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bianzhou",
+  "block": "size-city"
+ },
+ {
+  "entry": "bianzhou",
+  "block": "marker-city"
+ },
+ {
+  "entry": "bianzhou",
+  "block": "function-seat"
+ },
+ {
+  "entry": "bianzhou",
+  "block": "function-market"
+ },
+ {
+  "entry": "igbo-ukwu",
+  "block": "form-structure"
+ },
+ {
+  "entry": "igbo-ukwu",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "igbo-ukwu",
+  "block": "shape-point"
+ },
+ {
+  "entry": "igbo-ukwu",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "igbo-ukwu",
+  "block": "function-burial"
+ },
+ {
+  "entry": "shanga",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "shanga",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "shanga",
+  "block": "shape-point"
+ },
+ {
+  "entry": "shanga",
+  "block": "size-village"
+ },
+ {
+  "entry": "shanga",
+  "block": "marker-city"
+ },
+ {
+  "entry": "shanga",
+  "block": "function-port"
+ },
+ {
+  "entry": "shanga",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "chaco-canyon",
+  "block": "form-landform"
+ },
+ {
+  "entry": "chaco-canyon",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "chaco-canyon",
+  "block": "shape-area"
+ },
+ {
+  "entry": "chaco-canyon",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "pueblo-bonito",
+  "block": "form-structure"
+ },
+ {
+  "entry": "pueblo-bonito",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "pueblo-bonito",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pueblo-bonito",
+  "block": "structure-house"
+ },
+ {
+  "entry": "pueblo-bonito",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "chan-chan",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "chan-chan",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "chan-chan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chan-chan",
+  "block": "size-city"
+ },
+ {
+  "entry": "chan-chan",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chan-chan",
+  "block": "function-seat"
+ },
+ {
+  "entry": "batan-grande",
+  "block": "form-structure"
+ },
+ {
+  "entry": "batan-grande",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "batan-grande",
+  "block": "shape-point"
+ },
+ {
+  "entry": "batan-grande",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "batan-grande",
+  "block": "function-burial"
+ },
+ {
+  "entry": "ek-balam",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ek-balam",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ek-balam",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ek-balam",
+  "block": "size-town"
+ },
+ {
+  "entry": "ek-balam",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ek-balam",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tula",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tula",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tula",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tula",
+  "block": "size-city"
+ },
+ {
+  "entry": "tula",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tula",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tula",
+  "block": "function-holy-site"
+ },
+ {
   "entry": "seleucia-pieria",
   "block": "terrain-coast"
  },

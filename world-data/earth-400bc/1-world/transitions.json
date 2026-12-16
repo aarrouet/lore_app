@@ -1480,5 +1480,116 @@
    "khmer-empire"
   ],
   "event": "jayavarman-ii-proclaimed-chakravartin"
+ },
+ {
+  "kind": "split",
+  "date": "843-08-15",
+  "before": [
+   "franks"
+  ],
+  "after": [
+   "west-francia",
+   "east-francia",
+   "middle-francia"
+  ],
+  "event": "treaty-of-verdun"
+ },
+ {
+  "kind": "split",
+  "date": "855-09-24",
+  "before": [
+   "middle-francia"
+  ],
+  "after": [
+   "lotharingia-kingdom",
+   "kingdom-of-provence"
+  ]
+ },
+ {
+  "kind": "partition",
+  "date": "869-08-13",
+  "before": [
+   "lotharingia-kingdom"
+  ],
+  "after": [
+   "east-francia",
+   "west-francia"
+  ],
+  "event": "treaty-of-meerssen"
+ },
+ {
+  "kind": "succession",
+  "date": "886",
+  "before": [
+   "wessex"
+  ],
+  "after": [
+   "kingdom-of-the-anglo-saxons"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "882-01",
+  "before": [
+   "askold-kiev"
+  ],
+  "after": [
+   "kievan-rus"
+  ],
+  "event": "oleg-takes-kiev"
+ },
+ {
+  "kind": "absorption",
+  "date": "878",
+  "before": [
+   "paulician-state"
+  ],
+  "after": [
+   "eastern-roman-empire"
+  ],
+  "event": "fall-of-tephrike-campaign"
+ },
+ {
+  "kind": "absorption",
+  "date": "873-08",
+  "before": [
+   "tahirid-state"
+  ],
+  "after": [
+   "saffarid-state"
+  ],
+  "event": "saffarid-capture-of-nishapur"
+ },
+ {
+  "kind": "succession",
+  "date": "840",
+  "before": [
+   "uyghur-khaganate"
+  ],
+  "after": [
+   "kyrgyz-khaganate"
+  ],
+  "event": "kyrgyz-sack-of-ordu-baliq"
+ },
+ {
+  "kind": "absorption",
+  "date": "897",
+  "before": [
+   "pallava-kingdom"
+  ],
+  "after": [
+   "chola-empire"
+  ],
+  "event": "chola-conquest-of-tondaimandalam"
+ },
+ {
+  "kind": "absorption",
+  "date": "855-06",
+  "before": [
+   "karkota-kingdom"
+  ],
+  "after": [
+   "utpala-kingdom"
+  ]
  }
 ]

@@ -2206,7 +2206,7 @@
   "key": "franks",
   "type": "tribe",
   "title": "Franks",
-  "time": "c.257..",
+  "time": "c.257..843-08-14",
   "summary": "Confederation of Germanic peoples of the lower Rhine, first named in the 250s.",
   "importance": 7,
   "fields": {
@@ -5228,6 +5228,985 @@
    ],
    "government_type": {
     "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "west-francia",
+  "type": "state",
+  "title": "West Francia",
+  "time": "843-08-15..987",
+  "summary": "The western Frankish kingdom created at Verdun for Charles the Bald, the ancestor of France.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "carolingian-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "east-francia",
+  "type": "state",
+  "title": "East Francia",
+  "time": "843-08-15..962-02-06",
+  "summary": "The eastern Frankish kingdom of Louis the German, the ancestor of Germany.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "regensburg"
+     },
+     "time": "843..876"
+    },
+    {
+     "value": {
+      "entry": "frankfurt"
+     },
+     "time": "876.."
+    }
+   ],
+   "government_type": {
+    "entry": "carolingian-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "middle-francia",
+  "type": "state",
+  "title": "Middle Francia",
+  "time": "843-08-15..855-09-23",
+  "summary": "The imperial middle kingdom of Lothair I from the North Sea to central Italy.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "aachen"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "carolingian-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "lotharingia-kingdom",
+  "type": "state",
+  "title": "Kingdom of Lotharingia",
+  "time": "855-09-24..869-08-12",
+  "summary": "Kingdom of Lothair II between the Rhine and the Scheldt, divided at Meerssen in 870.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "aachen"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "carolingian-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-provence",
+  "type": "state",
+  "title": "Kingdom of Provence",
+  "time": "855-09-24..863-01-28",
+  "summary": "Short-lived kingdom of Charles, son of Lothair I.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "massalia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "carolingian-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-lower-burgundy",
+  "type": "state",
+  "title": "Kingdom of Provence (Lower Burgundy)",
+  "time": "879-10-19..933",
+  "summary": "Kingdom of Boso and his son Louis the Blind in the Rhône valley.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "massalia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "carolingian-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-upper-burgundy",
+  "type": "state",
+  "title": "Kingdom of Upper Burgundy",
+  "time": "888-01..933",
+  "summary": "Welf kingdom of the western Alps and the Jura founded by Rudolf I.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sapaudia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "carolingian-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-italy",
+  "type": "state",
+  "title": "Kingdom of Italy",
+  "time": "844-06-19..962-02-06",
+  "summary": "The Carolingian kingdom of northern and central Italy, fought over by Carolingians and Italian magnates after 875.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pavia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "carolingian-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-brittany",
+  "type": "state",
+  "title": "Duchy (Kingdom) of Brittany",
+  "time": "845-11-27..952",
+  "summary": "The Breton realm of Nominoe and his successors, independent of the West Franks.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-pamplona",
+  "type": "state",
+  "title": "Kingdom of Pamplona",
+  "time": "c.824..1162",
+  "summary": "Basque kingdom founded by Íñigo Arista, the later Navarre.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pamplona"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "east-anglia",
+  "type": "state",
+  "title": "Kingdom of East Anglia",
+  "time": "c.520..869-11-24",
+  "summary": "Anglo-Saxon kingdom of the East Angles, ended by the Danes.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "anglo-saxon-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-the-anglo-saxons",
+  "type": "state",
+  "title": "Kingdom of the Anglo-Saxons",
+  "time": "886..927-07-17",
+  "summary": "Realm of Alfred and Edward over Wessex and English Mercia, forerunner of England.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "winchester"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "anglo-saxon-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "danish-east-anglia",
+  "type": "state",
+  "title": "Danish East Anglia",
+  "time": "879..918",
+  "summary": "Kingdom of Guthrum and his successors in East Anglia.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "viking-kingship"
+   },
+   "religion": {
+    "entry": "norse-paganism"
+   }
+  }
+ },
+ {
+  "key": "viking-york",
+  "type": "state",
+  "title": "Kingdom of York (Jórvík)",
+  "time": "875..954",
+  "summary": "Viking kingdom of southern Northumbria with its capital at York.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "eboracum"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "viking-kingship"
+   },
+   "religion": {
+    "entry": "norse-paganism"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-dublin",
+  "type": "state",
+  "title": "Kingdom of Dublin",
+  "time": "853..1170",
+  "summary": "Norse kingdom of Dublin, the main Viking power in Ireland.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dublin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "viking-kingship"
+   },
+   "religion": {
+    "entry": "norse-paganism"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-norway",
+  "type": "state",
+  "title": "Kingdom of Norway",
+  "time": "c.872..",
+  "summary": "Kingdom traditionally united by Harald Fairhair.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "norse-paganism"
+   }
+  }
+ },
+ {
+  "key": "kievan-rus",
+  "type": "state",
+  "title": "Kievan Rus'",
+  "time": "c.862..1240",
+  "summary": "State of the Rus' princes of Novgorod and, from 882, of Kiev.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "novgorod"
+     },
+     "time": "c.862..882"
+    },
+    {
+     "value": {
+      "entry": "kiev"
+     },
+     "time": "882.."
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "slavic-paganism"
+   }
+  }
+ },
+ {
+  "key": "askold-kiev",
+  "type": "city-state",
+  "title": "Kiev of Askold and Dir",
+  "time": "c.858..882",
+  "summary": "Rule of the Varangians Askold and Dir at Kiev before Oleg.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kiev"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "slavic-paganism"
+   }
+  }
+ },
+ {
+  "key": "great-moravia",
+  "type": "state",
+  "title": "Great Moravia",
+  "time": "c.833..c.906",
+  "summary": "West Slavic state on the Morava, where Cyril and Methodius began Slavonic letters.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mikulcice"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-croatia",
+  "type": "state",
+  "title": "Duchy of Croatia",
+  "time": "c.800..925",
+  "summary": "Duchy of the Croats of Dalmatia, a kingdom from 925.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "principality-of-serbia",
+  "type": "state",
+  "title": "Principality of Serbia",
+  "time": "c.780..c.960",
+  "summary": "Early Serbian principality of the Vlastimirović princes.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "slavic-paganism"
+   }
+  }
+ },
+ {
+  "key": "magyar-principality",
+  "type": "tribe",
+  "title": "Principality of Hungary (the Magyar tribes)",
+  "time": "c.830..1000-12-25",
+  "summary": "Federation of seven Magyar tribes and the Kabars under the house of Árpád.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   },
+   "religion": {
+    "entry": "tengrism"
+   }
+  }
+ },
+ {
+  "key": "volga-bulgaria",
+  "type": "state",
+  "title": "Volga Bulgaria",
+  "time": "c.900..1236",
+  "summary": "Bulgar state on the middle Volga, a trading hub between the Rus', the Khazars and the Islamic world.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bolghar"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "tengrism"
+   }
+  }
+ },
+ {
+  "key": "paulician-state",
+  "type": "state",
+  "title": "Paulician state",
+  "time": "c.843..878",
+  "summary": "Fortified state of the persecuted Paulicians at Tephrike on the Byzantine–Arab frontier.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tephrike"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
+   },
+   "religion": {
+    "entry": "paulicianism"
+   }
+  }
+ },
+ {
+  "key": "emirate-of-crete",
+  "type": "state",
+  "title": "Emirate of Crete",
+  "time": "c.827..961-03",
+  "summary": "Emirate founded by Andalusian exiles, a base for raids on the Aegean.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "crete"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "emirate-of-bari",
+  "type": "city-state",
+  "title": "Emirate of Bari",
+  "time": "847..871-02",
+  "summary": "Muslim emirate of Apulia, taken by Louis II.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bari"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "tahirid-state",
+  "type": "state",
+  "title": "Tahirid governorate",
+  "time": "821..873",
+  "summary": "Hereditary Tahirid governorship of Khurasan under the Abbasids.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nishapur"
+     },
+     "time": "830.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "saffarid-state",
+  "type": "state",
+  "title": "Saffarid emirate",
+  "time": "861..1003",
+  "summary": "Emirate of Sistan that conquered most of Iran under Ya'qub and Amr.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "zaranj"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "samanid-state",
+  "type": "state",
+  "title": "Samanid emirate",
+  "time": "819..999",
+  "summary": "Persian emirate of Transoxiana and Khurasan, ruling from Bukhara.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "maracanda"
+     },
+     "time": "819..892"
+    },
+    {
+     "value": {
+      "entry": "bukhara"
+     },
+     "time": "892.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "tulunid-state",
+  "type": "state",
+  "title": "Tulunid emirate",
+  "time": "868..905-01",
+  "summary": "Autonomous emirate of Egypt and Syria.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "al-qatai"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "alavid-state",
+  "type": "state",
+  "title": "Zaydi state of Tabaristan",
+  "time": "864..928",
+  "summary": "Zaydi Shi'a state on the Caspian founded by al-Hasan ibn Zayd.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tabaristan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imamate-government"
+   },
+   "religion": {
+    "entry": "zaydism"
+   }
+  }
+ },
+ {
+  "key": "zaydi-imamate",
+  "type": "state",
+  "title": "Zaydi imamate of Yemen",
+  "time": "897..1962",
+  "summary": "Zaydi imamate founded at Sa'da by al-Hadi ila'l-Haqq.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sada"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imamate-government"
+   },
+   "religion": {
+    "entry": "zaydism"
+   }
+  }
+ },
+ {
+  "key": "qarmatian-state",
+  "type": "state",
+  "title": "Qarmatian state of Bahrayn",
+  "time": "c.899..1077",
+  "summary": "Radical Isma'ili republic of eastern Arabia, ruled by a council.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hajar"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imamate-government"
+   },
+   "religion": {
+    "entry": "ismailism"
+   }
+  }
+ },
+ {
+  "key": "qi-of-huang-chao",
+  "type": "state",
+  "title": "Qi (Huang Chao)",
+  "time": "881-01..884-07-17",
+  "summary": "Short-lived regime of the rebel Huang Chao at Chang'an.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chang-an"
+     },
+     "time": "881-01..883-04"
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "taoism"
+   }
+  }
+ },
+ {
+  "key": "guiyi-circuit",
+  "type": "province",
+  "title": "Guiyi Circuit",
+  "time": "848..1036",
+  "summary": "Self-governing Chinese army province of Dunhuang under the Zhang and Cao families.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dunhuang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "kyrgyz-khaganate",
+  "type": "state",
+  "title": "Kyrgyz khaganate",
+  "time": "840..c.924",
+  "summary": "Empire of the Yenisei Kyrgyz after their destruction of the Uyghurs.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "tengrism"
+   }
+  }
+ },
+ {
+  "key": "qocho-kingdom",
+  "type": "state",
+  "title": "Uyghur kingdom of Qocho",
+  "time": "c.856..1335",
+  "summary": "Kingdom of the Uyghurs who fled to Turfan after 840, Manichaean and later Buddhist.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "qocho"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "manichaeism"
+   }
+  }
+ },
+ {
+  "key": "ganzhou-uyghur-kingdom",
+  "type": "state",
+  "title": "Ganzhou Uyghur kingdom",
+  "time": "c.894..1028",
+  "summary": "Kingdom of the Uyghurs of the Gansu corridor.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ganzhou"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-pagan",
+  "type": "state",
+  "title": "Kingdom of Pagan",
+  "time": "c.849..1297",
+  "summary": "Burmese kingdom founded on the Irrawaddy, which later united Burma.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pagan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "chola-empire",
+  "type": "state",
+  "title": "Chola empire",
+  "time": "c.848..1279",
+  "summary": "The imperial Chola state of Thanjavur, later master of south India and the Bay of Bengal.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thanjavur"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "utpala-kingdom",
+  "type": "state",
+  "title": "Utpala Kashmir",
+  "time": "855..1003",
+  "summary": "Kingdom of Kashmir under the Utpala dynasty.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "uxmal-kingdom",
+  "type": "city-state",
+  "title": "Uxmal",
+  "time": "c.850..c.950",
+  "summary": "Puuc Maya kingdom of western Yucatán.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "uxmal"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "chichen-itza-state",
+  "type": "city-state",
+  "title": "Chichén Itzá",
+  "time": "c.750..c.1200",
+  "summary": "Maya city-state of northern Yucatán, later ruled by a council and allied with central Mexico.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chichen-itza"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "ek-balam-kingdom",
+  "type": "city-state",
+  "title": "Ek' Balam (Talol)",
+  "time": "c.770..c.850",
+  "summary": "Maya kingdom of north-eastern Yucatán.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ek-balam"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
    }
   }
  }
