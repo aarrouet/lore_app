@@ -535,7 +535,13 @@
      "value": {
       "entry": "principate"
      },
-     "time": "-26.."
+     "time": "-26..284-11-19"
+    },
+    {
+     "value": {
+      "entry": "dominate"
+     },
+     "time": "284-11-20.."
     }
    ],
    "religion": {
@@ -639,7 +645,7 @@
   "key": "scythian-kingdom",
   "type": "tribe",
   "title": "Kingdom of the Royal Scythians",
-  "time": "c.-699..",
+  "time": "c.-699..c.260",
   "summary": "The nomad kingdom of the Pontic steppe, at its height under Ateas.",
   "importance": 6,
   "fields": {
@@ -1113,7 +1119,7 @@
   "key": "parthian-kingdom",
   "type": "state",
   "title": "Parthian kingdom",
-  "time": "c.-246..",
+  "time": "c.-246..224-04",
   "summary": "Kingdom of the Arsacids, founded when the Parni took Parthia from the Seleucids.",
   "importance": 7,
   "fields": {
@@ -1824,7 +1830,7 @@
   "key": "eastern-han",
   "type": "state",
   "title": "Eastern Han",
-  "time": "25..",
+  "time": "25..220-12-10",
   "summary": "The restored Han dynasty of Emperor Guangwu, ruled from Luoyang.",
   "importance": 9,
   "aliases": [
@@ -2054,6 +2060,309 @@
    ],
    "government_type": {
     "entry": "satrapal-rule"
+   }
+  }
+ },
+ {
+  "key": "sasanian-empire",
+  "type": "state",
+  "title": "Sasanian Empire",
+  "time": "224-04..",
+  "summary": "The second Persian empire, founded by Ardashir I, rival of Rome for four centuries.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Eranshahr"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ctesiphon"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "sasanian-kingship"
+   },
+   "religion": {
+    "entry": "zoroastrianism"
+   }
+  },
+  "body": "[[ardashir-i]], a prince of [[persis]], rebelled against his Parthian overlord, killed [[artabanus-iv]] at [[battle-of-hormozdgan|Hormozdgan]] in 224 and was crowned king of kings at [[ctesiphon]]. The Sasanians claimed the legacy of the Achaemenids, made Zoroastrianism the religion of the state and ruled through a more centralised court than the Parthians. Under [[shapur-i]] they defeated three Roman emperors and took Bactria from the Kushans."
+ },
+ {
+  "key": "gallic-empire",
+  "type": "state",
+  "title": "Gallic Empire",
+  "time": "260-08..274-02",
+  "summary": "The breakaway western empire of Postumus and his successors: Gaul, Britain, and for a time Spain.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "augusta-treverorum"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "principate"
+   }
+  },
+  "body": "When [[valerian]] was captured and the Alamanni and Franks broke through the Rhine, the armies of the west proclaimed their governor [[postumus]] emperor in 260. He and his successors did not march on Rome but defended the Rhine with their own consuls and senate at [[augusta-treverorum]]. [[aurelian]] ended it at the [[battle-of-chalons|Catalaunian Fields]] in 274."
+ },
+ {
+  "key": "palmyrene-empire",
+  "type": "state",
+  "title": "Palmyrene Empire",
+  "time": "260..273",
+  "summary": "The realm of Odaenathus and Zenobia, which defended and then seized the Roman east.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "palmyra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "carausian-empire",
+  "type": "state",
+  "title": "Carausian revolt (Britain)",
+  "time": "286..296-08",
+  "summary": "Britain and the Channel coast under the usurpers Carausius and Allectus.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "Britannic Empire"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "londinium"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "principate"
+   }
+  }
+ },
+ {
+  "key": "goths",
+  "type": "tribe",
+  "title": "Goths",
+  "time": "c.150..",
+  "summary": "East Germanic people who moved from the Vistula to the Black Sea steppe and from 238 raided the Roman Balkans.",
+  "importance": 8,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "alamanni",
+  "type": "tribe",
+  "title": "Alamanni",
+  "time": "213..",
+  "summary": "Confederation of Germanic tribes on the upper Rhine, first named in 213, who took the Agri Decumates about 260.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "franks",
+  "type": "tribe",
+  "title": "Franks",
+  "time": "c.257..",
+  "summary": "Confederation of Germanic peoples of the lower Rhine, first named in the 250s.",
+  "importance": 7,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "cao-wei",
+  "type": "state",
+  "title": "Cao Wei",
+  "time": "220-12-11..266-02-04",
+  "summary": "The northern kingdom of the Three Kingdoms, founded by Cao Pi when the last Han emperor abdicated.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Wei"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "luoyang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "shu-han",
+  "type": "state",
+  "title": "Shu Han",
+  "time": "221-05-15..263-12",
+  "summary": "The south-western kingdom of Liu Bei, who claimed to continue the Han dynasty.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Shu"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chengdu"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "eastern-wu",
+  "type": "state",
+  "title": "Eastern Wu",
+  "time": "222-11..280-05",
+  "summary": "The southern kingdom of Sun Quan on the lower Yangtze.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Wu"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jianye"
+     },
+     "time": "229.."
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "jin-dynasty",
+  "type": "state",
+  "title": "Jin dynasty",
+  "time": "266-02-08..",
+  "summary": "Dynasty of the Sima family, which reunited China in 280 and soon fell into civil war.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Western Jin"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "luoyang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "vakataka-kingdom",
+  "type": "state",
+  "title": "Vakataka kingdom",
+  "time": "c.250..",
+  "summary": "Brahmin dynasty of the northern Deccan, successors of the Satavahanas and later allies of the Guptas.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "deccan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "vedic-religion"
+   }
+  }
+ },
+ {
+  "key": "yamatai",
+  "type": "state",
+  "title": "Yamatai",
+  "time": "c.180..c.266",
+  "summary": "The realm of Queen Himiko in Wa, overlord of some thirty small states according to Chinese records.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "kushano-sasanian-kingdom",
+  "type": "state",
+  "title": "Kushano-Sasanian kingdom",
+  "time": "c.233..c.370",
+  "summary": "Sasanian princes who ruled the former Kushan lands of Bactria as 'Kushanshahs'.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bactra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "sasanian-kingship"
    }
   }
  }

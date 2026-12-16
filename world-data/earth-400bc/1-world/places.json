@@ -4416,7 +4416,7 @@
   "key": "dura-europos",
   "type": "place",
   "title": "Dura-Europos",
-  "time": "c.-299..",
+  "time": "c.-299..256",
   "summary": "Macedonian colony on the Euphrates founded about 300 BC.",
   "importance": 4,
   "parents": [
@@ -6754,7 +6754,7 @@
   "key": "hatra",
   "type": "place",
   "title": "Hatra",
-  "time": "c.-100..",
+  "time": "c.-100..241",
   "summary": "Desert city of the sun god that beat off Trajan in 117 and Severus twice.",
   "importance": 5,
   "parents": [
@@ -6890,6 +6890,359 @@
   "parents": [
    {
     "key": "danube"
+   }
+  ]
+ },
+ {
+  "key": "jiangdong",
+  "type": "place",
+  "title": "Jiangdong",
+  "time": "-20000..",
+  "summary": "The lower Yangtze south of the river, heartland of the kingdom of Wu.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "agri-decumates",
+  "type": "place",
+  "title": "Agri Decumates",
+  "time": "-20000..",
+  "summary": "The angle between the upper Rhine and Danube, held by Rome behind the limes until about 260, then by the Alamanni.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "palmyra",
+  "type": "place",
+  "title": "Palmyra",
+  "time": "c.-1000..",
+  "summary": "Caravan city of the Syrian desert, rich from the trade between Rome and the Persian Gulf, briefly the capital of an empire.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Tadmor"
+   }
+  ],
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ]
+ },
+ {
+  "key": "emesa",
+  "type": "place",
+  "title": "Emesa",
+  "time": "c.-100..",
+  "summary": "City of the sun god Elagabal (Homs), home of Julia Domna's family.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ]
+ },
+ {
+  "key": "naissus",
+  "type": "place",
+  "title": "Naissus",
+  "time": "c.-200..",
+  "summary": "City of the Balkans (Niš), birthplace of Constantine.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "sirmium",
+  "type": "place",
+  "title": "Sirmium",
+  "time": "c.-100..",
+  "summary": "City on the Sava, one of the imperial capitals of the Tetrarchy.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "aquileia",
+  "type": "place",
+  "title": "Aquileia",
+  "time": "-180..",
+  "summary": "Roman colony at the head of the Adriatic, guarding the road into Italy from the east.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "augusta-treverorum",
+  "type": "place",
+  "title": "Augusta Treverorum",
+  "time": "c.-16..",
+  "summary": "City on the Moselle (Trier), capital of the Gallic Empire and of the western Tetrarchs.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "nisibis",
+  "type": "place",
+  "title": "Nisibis",
+  "time": "c.-900..",
+  "summary": "Fortress city of upper Mesopotamia, fought over by Rome and Persia for four centuries.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "xuchang",
+  "type": "place",
+  "title": "Xu",
+  "time": "c.-1000..",
+  "summary": "City where Cao Cao kept the last Han emperor from 196 to 220.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Xuchang"
+   }
+  ],
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "ye",
+  "type": "place",
+  "title": "Ye",
+  "time": "c.-650..",
+  "summary": "Cao Cao's base in the north, with his Bronze Bird Terrace.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "zhao-north"
+   }
+  ]
+ },
+ {
+  "key": "chengdu",
+  "type": "place",
+  "title": "Chengdu",
+  "time": "c.-311..",
+  "summary": "Capital of the Sichuan basin and of the kingdom of Shu Han.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "ba-shu"
+   }
+  ]
+ },
+ {
+  "key": "jianye",
+  "type": "place",
+  "title": "Jianye",
+  "time": "229..",
+  "summary": "Capital of Wu from 229, later Jiankang and Nanjing.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Jiankang (from 313)"
+   }
+  ],
+  "parents": [
+   {
+    "key": "jiangdong"
+   }
+  ]
+ },
+ {
+  "key": "baths-of-caracalla",
+  "type": "place",
+  "title": "Baths of Caracalla",
+  "time": "216..",
+  "summary": "Vast public baths for some 1,600 bathers, opened in 216.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "aurelian-walls",
+  "type": "place",
+  "title": "Aurelian Walls",
+  "time": "271..",
+  "summary": "Brick walls of 19 km that Aurelian built around Rome from 271, the first new walls in five centuries.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "dura-europos-synagogue",
+  "type": "place",
+  "title": "Dura-Europos synagogue",
+  "time": "244..256",
+  "summary": "Synagogue painted with biblical scenes, buried in the defences of 256 and found in 1932.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "dura-europos"
+   }
+  ]
+ },
+ {
+  "key": "naqsh-e-rostam",
+  "type": "place",
+  "title": "Naqsh-e Rostam",
+  "time": "c.-490..",
+  "summary": "Cliff of the Achaemenid royal tombs, where Sasanian kings carved their victories.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "persis"
+   }
+  ]
+ },
+ {
+  "key": "red-cliffs",
+  "type": "place",
+  "title": "Red Cliffs",
+  "time": "-20000..",
+  "summary": "Cliffs on the Yangtze where the allied fleet burned Cao Cao's ships in 208.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "jingchu"
+   }
+  ]
+ },
+ {
+  "key": "yiling",
+  "type": "place",
+  "title": "Yiling",
+  "time": "-20000..",
+  "summary": "Gorge mouth of the Yangtze where Lu Xun burned Liu Bei's camps in 222.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "jingchu"
+   }
+  ]
+ },
+ {
+  "key": "wuzhang-plains",
+  "type": "place",
+  "title": "Wuzhang Plains",
+  "time": "-20000..",
+  "summary": "Plateau where Zhuge Liang faced Sima Yi and died in 234.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "abritus",
+  "type": "place",
+  "title": "Abritus",
+  "time": "-20000..",
+  "summary": "Marshy ground in Moesia where the Goths killed Decius in 251.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "misiche",
+  "type": "place",
+  "title": "Misiche",
+  "time": "-20000..",
+  "summary": "Place on the Euphrates where Shapur beat Gordian III in 244; Shapur renamed it 'Victorious Shapur'.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ]
+ },
+ {
+  "key": "hormozdgan",
+  "type": "place",
+  "title": "Hormozdgan",
+  "time": "-20000..",
+  "summary": "Plain where Ardashir killed the last Parthian king in 224.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "susiana"
+   }
+  ]
+ },
+ {
+  "key": "immae",
+  "type": "place",
+  "title": "Immae",
+  "time": "-20000..",
+  "summary": "Village near Antioch where Aurelian's cavalry beat Zenobia's armoured horsemen in 272.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ]
+ },
+ {
+  "key": "catalaunian-fields",
+  "type": "place",
+  "title": "Catalaunian Fields",
+  "time": "-20000..",
+  "summary": "Plains near Châlons in Champagne, where Aurelian ended the Gallic Empire in 274 and the Huns were stopped in 451.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "margus",
+  "type": "place",
+  "title": "Margus",
+  "time": "-20000..",
+  "summary": "River in Moesia where Diocletian beat Carinus in 285.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "illyria"
    }
   ]
  }

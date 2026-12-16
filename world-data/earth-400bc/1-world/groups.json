@@ -2258,5 +2258,101 @@
     "key": "christianity"
    }
   ]
+ },
+ {
+  "key": "sasanian-dynasty",
+  "type": "group",
+  "title": "Sasanian dynasty",
+  "time": "224..651",
+  "summary": "Persian house descended from Sasan, kings of kings of Iran from 224 to 651.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "ardashir-i"
+   },
+   "seat": {
+    "entry": "ctesiphon"
+   }
+  }
+ },
+ {
+  "key": "cao-clan",
+  "type": "group",
+  "title": "Cao clan",
+  "time": "c.155..266",
+  "summary": "Family of Cao Cao, emperors of Wei.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "cao-cao"
+   },
+   "seat": {
+    "entry": "ye"
+   }
+  }
+ },
+ {
+  "key": "sun-clan",
+  "type": "group",
+  "title": "Sun clan",
+  "time": "c.155..280",
+  "summary": "Family of Sun Jian, emperors of Wu.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "sun-jian"
+   },
+   "seat": {
+    "entry": "jianye"
+   }
+  }
+ },
+ {
+  "key": "sima-clan",
+  "type": "group",
+  "title": "Sima clan",
+  "time": "c.179..420",
+  "summary": "Family of Sima Yi, emperors of Jin.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "sima-yi"
+   },
+   "seat": {
+    "entry": "luoyang"
+   }
+  }
+ },
+ {
+  "key": "manichaeism",
+  "type": "religion",
+  "title": "Manichaeism",
+  "time": "c.240..",
+  "summary": "The religion of Mani: a struggle of Light and Darkness, salvation by knowledge, a church of the elect and hearers.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "iranian-religions"
+   }
+  ],
+  "fields": {
+   "adherents": "Manichaeans",
+   "deities": "The Father of Greatness and the powers of Light against the King of Darkness",
+   "scriptures": "Mani's seven books and his picture book"
+  },
+  "body": "Founded by [[mani]] about 240 in Sasanian Mesopotamia, it spread along the trade routes west to Egypt, Roman Africa and Rome, and east into Central Asia. Persecuted by the Zoroastrian priest [[kartir]] and from 302 by Diocletian."
+ },
+ {
+  "key": "neoplatonism",
+  "type": "faith",
+  "title": "Neoplatonism",
+  "time": "c.245..",
+  "summary": "The philosophy of Plotinus and his successors, in which all reality emanates from the One and the soul returns to it.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "greek-religion"
+   }
+  ]
  }
 ]

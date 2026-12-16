@@ -16582,6 +16582,9 @@
    "gender": "Male",
    "species": {
     "entry": "human"
+   },
+   "house": {
+    "entry": "cao-clan"
    }
   }
  },
@@ -16627,6 +16630,9 @@
    "gender": "Male",
    "species": {
     "entry": "human"
+   },
+   "house": {
+    "entry": "sun-clan"
    }
   }
  },
@@ -16641,6 +16647,9 @@
    "gender": "Male",
    "species": {
     "entry": "human"
+   },
+   "house": {
+    "entry": "sun-clan"
    }
   }
  },
@@ -16653,6 +16662,1947 @@
   "importance": 6,
   "fields": {
    "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "macrinus",
+  "type": "person",
+  "title": "Macrinus",
+  "time": "c.165..218",
+  "summary": "Praetorian prefect who had Caracalla murdered, the first emperor who was not a senator; beaten near Antioch and killed.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "217-04-11..218-06-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "elagabalus",
+  "type": "person",
+  "title": "Elagabalus",
+  "time": "c.204..222",
+  "summary": "Teenage priest of the sun god of Emesa, made emperor by his grandmother; his scandals ended with his murder by the guard.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "218-06-09..222-03-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "severus-alexander",
+  "type": "person",
+  "title": "Severus Alexander",
+  "time": "208..235",
+  "summary": "Cousin of Elagabalus, ruled by his mother Julia Mamaea; killed by soldiers on the Rhine, which began fifty years of crisis.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "222-03-13..235-03-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "maximinus-thrax",
+  "type": "person",
+  "title": "Maximinus Thrax",
+  "time": "c.173..238",
+  "summary": "Giant Thracian soldier, the first emperor to rise from the ranks, who never set foot in Rome; killed by his own troops at Aquileia.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "235-03-20..238-05-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gordian-iii",
+  "type": "person",
+  "title": "Gordian III",
+  "time": "225..244",
+  "summary": "Boy emperor of 13, grandson of Gordian I; died on campaign against Shapur.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "238-07-30..244-02-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "philip-the-arab",
+  "type": "person",
+  "title": "Philip the Arab",
+  "time": "c.204..249",
+  "summary": "Praetorian prefect from Roman Arabia, who made peace with Shapur and held Rome's thousandth-birthday games in 248.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "244-02-12..249-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "decius",
+  "type": "person",
+  "title": "Decius",
+  "time": "c.201..251",
+  "summary": "Senator from Pannonia who ordered every citizen to sacrifice to the gods and died fighting the Goths at Abritus.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "249-09..251-06-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "trebonianus-gallus",
+  "type": "person",
+  "title": "Trebonianus Gallus",
+  "time": "c.206..253",
+  "summary": "Emperor who bought off the Goths and was killed by his troops.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "251-06-10..253-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "claudius-gothicus",
+  "type": "person",
+  "title": "Claudius II Gothicus",
+  "time": "c.214..270",
+  "summary": "Illyrian general who crushed the Goths at Naissus and died of plague.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "268-09..270-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "aurelian",
+  "type": "person",
+  "title": "Aurelian",
+  "time": "214..275",
+  "summary": "Soldier-emperor who beat the Goths, Palmyra and the Gallic Empire, reunited the empire and walled Rome; murdered by his officers.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "270-09..275-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tacitus-emperor",
+  "type": "person",
+  "title": "Tacitus",
+  "time": "c.200..276",
+  "summary": "Elderly senator chosen emperor after Aurelian; died after six months.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "275-10..276-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "probus",
+  "type": "person",
+  "title": "Probus",
+  "time": "232..282",
+  "summary": "Illyrian general who cleared Gaul of invaders and was killed by soldiers he set to draining marshes.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "276-07..282-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "carus",
+  "type": "person",
+  "title": "Carus",
+  "time": "c.222..283",
+  "summary": "Emperor who took Ctesiphon and died in his tent, reportedly struck by lightning.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "282-10..283-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "julia-maesa",
+  "type": "person",
+  "title": "Julia Maesa",
+  "time": "c.165..c.224",
+  "summary": "Sister of Julia Domna who bribed the legions to make her grandsons Elagabalus and Severus Alexander emperors.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "julia-mamaea",
+  "type": "person",
+  "title": "Julia Mamaea",
+  "time": "c.180..235",
+  "summary": "Mother and guardian of Severus Alexander, killed with him by mutinous soldiers.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gordian-i",
+  "type": "person",
+  "title": "Gordian I",
+  "time": "c.159..238",
+  "summary": "Aged governor of Africa proclaimed emperor against Maximinus in 238; hanged himself after three weeks when his son fell in battle.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gordian-ii",
+  "type": "person",
+  "title": "Gordian II",
+  "time": "c.192..238",
+  "summary": "Son and co-emperor of Gordian I, killed in battle outside Carthage.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pupienus",
+  "type": "person",
+  "title": "Pupienus",
+  "time": "c.178..238",
+  "summary": "Senator chosen joint emperor by the senate in 238, murdered by the Praetorians after 99 days.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "238-05-10..238-07-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "balbinus",
+  "type": "person",
+  "title": "Balbinus",
+  "time": "c.178..238",
+  "summary": "Aristocratic senator, joint emperor with Pupienus, murdered with him.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "238-05-10..238-07-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "valerian",
+  "type": "person",
+  "title": "Valerian",
+  "time": "c.199..c.264",
+  "summary": "Elderly senator-emperor who persecuted the Christians and became the only Roman emperor taken prisoner, by Shapur I at Edessa.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "253-10..260-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gallienus",
+  "type": "person",
+  "title": "Gallienus",
+  "time": "218..268",
+  "summary": "Son of Valerian, who lost Gaul and the east, built up a mobile cavalry army and ended his father's persecution.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "253-10..268-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "carinus",
+  "type": "person",
+  "title": "Carinus",
+  "time": "c.250..285",
+  "summary": "Elder son of Carus, ruler of the west, killed by his own officers fighting Diocletian at the Margus.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "283-08..284-11-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "numerian",
+  "type": "person",
+  "title": "Numerian",
+  "time": "c.253..284",
+  "summary": "Younger son of Carus, found dead in his closed litter on the march back from Persia.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "283-08..284-11-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "diocletian",
+  "type": "person",
+  "title": "Diocletian",
+  "time": "c.244..c.312",
+  "summary": "Dalmatian soldier who ended the crisis, split the empire among four rulers, reorganised its provinces, taxes and prices, and persecuted the Christians.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Diocles"
+   },
+   {
+    "name": "Gaius Aurelius Valerius Diocletianus"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "284-11-20..305-05-01"
+    }
+   ]
+  },
+  "body": "Born to a humble family in Dalmatia, Diocles rose to command the bodyguard of [[numerian]]. When Numerian was found dead in 284 the army proclaimed him emperor at [[nicomedia]]; he killed the prefect Aper with his own hand and beat [[carinus]] at the Margus in 285.\n\nHe made his comrade [[maximian]] Augustus of the west in 286 and in 293 added two Caesars, [[constantius-chlorus]] and [[galerius]], creating the Tetrarchy. He doubled the number of provinces, separated civil from military commands, introduced a new tax system based on census, reformed the coinage and in 301 issued an edict fixing maximum prices. Court ritual made the emperor a remote, sacred lord (dominus).\n\nIn 303 he began the Great Persecution of the Christians. In 305 he abdicated, the first emperor to do so willingly, and retired to his palace at Split, where he grew cabbages."
+ },
+ {
+  "key": "maximian",
+  "type": "person",
+  "title": "Maximian",
+  "time": "c.250..310",
+  "summary": "Diocletian's fellow soldier and co-Augustus in the west, who fought the Bagaudae, the Franks and Carausius.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Maximianus Herculius"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "princeps"
+     },
+     "time": "286-04..305-05-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "constantius-chlorus",
+  "type": "person",
+  "title": "Constantius Chlorus",
+  "time": "c.250..306",
+  "summary": "Caesar of the west from 293, who recovered Britain from Allectus; father of Constantine.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "galerius",
+  "type": "person",
+  "title": "Galerius",
+  "time": "c.258..311",
+  "summary": "Caesar of the east from 293, victor over Narseh, fierce enemy of the Christians.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "timesitheus",
+  "type": "person",
+  "title": "Timesitheus",
+  "time": "c.190..243",
+  "summary": "Praetorian prefect and father-in-law of Gordian III, who ran the empire for him.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "postumus",
+  "type": "person",
+  "title": "Postumus",
+  "time": "c.215..269",
+  "summary": "Governor on the Rhine who in 260 made himself emperor of Gaul, Britain and Spain, founding the Gallic Empire.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "victorinus",
+  "type": "person",
+  "title": "Victorinus",
+  "time": "c.230..271",
+  "summary": "Gallic emperor killed by an officer whose wife he had seduced.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tetricus-i",
+  "type": "person",
+  "title": "Tetricus I",
+  "time": "c.230..c.280",
+  "summary": "Last Gallic emperor, who surrendered to Aurelian at Châlons and was made a governor in Italy.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "odaenathus",
+  "type": "person",
+  "title": "Odaenathus",
+  "time": "c.220..267",
+  "summary": "Lord of Palmyra who beat Shapur after Valerian's capture and ruled the Roman east as 'king of kings' until his murder.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zenobia",
+  "type": "person",
+  "title": "Zenobia",
+  "time": "c.240..c.274",
+  "summary": "Queen of Palmyra who, as regent for her son, conquered Egypt and much of Asia Minor and defied Aurelian.",
+  "importance": 8,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Zenobia was the second wife of [[odaenathus]]. After his murder in 267 she ruled in the name of her young son [[vaballathus]]. In 270, while Rome was busy elsewhere, her armies took Egypt, Arabia and much of Asia Minor, and in 271 she had her son proclaimed Augustus and herself Augusta.\n\n[[aurelian]] marched east in 272, beat her armies at [[battle-of-immae|Immae]] and Emesa and besieged [[palmyra]]. She fled on a camel towards Persia but was caught at the Euphrates. Her later life is uncertain: some sources say she died on the way to Rome, others that she walked in Aurelian's triumph in golden chains and lived out her life in a villa at Tibur. She was famous for her learning, and the philosopher [[longinus]] was her adviser."
+ },
+ {
+  "key": "vaballathus",
+  "type": "person",
+  "title": "Vaballathus",
+  "time": "c.259..c.274",
+  "summary": "Son of Odaenathus and Zenobia, proclaimed Augustus in 271.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "carausius",
+  "type": "person",
+  "title": "Carausius",
+  "time": "c.240..293",
+  "summary": "Menapian commander of the Channel fleet who made himself emperor in Britain and northern Gaul.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "allectus",
+  "type": "person",
+  "title": "Allectus",
+  "time": "c.250..296",
+  "summary": "Carausius' finance minister, who murdered him and was killed by Constantius' army.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cniva",
+  "type": "person",
+  "title": "Cniva",
+  "time": "c.200..c.260",
+  "summary": "Gothic king who beat and killed Decius at Abritus in 251.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cassius-dio",
+  "type": "person",
+  "title": "Cassius Dio",
+  "time": "c.155..c.235",
+  "summary": "Senator from Bithynia whose Roman History in 80 books ran from Aeneas to 229.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "herodian",
+  "type": "person",
+  "title": "Herodian",
+  "time": "c.170..c.240",
+  "summary": "Greek historian of the emperors from Marcus Aurelius to Gordian III.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ulpian",
+  "type": "person",
+  "title": "Ulpian",
+  "time": "c.170..228",
+  "summary": "Jurist from Tyre and Praetorian prefect, killed by the guard; a third of Justinian's Digest comes from his writings.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "papinian",
+  "type": "person",
+  "title": "Papinian",
+  "time": "c.142..212",
+  "summary": "Greatest Roman jurist, prefect under Severus, executed by Caracalla for refusing to justify Geta's murder.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "plotinus",
+  "type": "person",
+  "title": "Plotinus",
+  "time": "204..270",
+  "summary": "Philosopher of Egyptian birth who taught in Rome that all things flow from the One, the founder of Neoplatonism.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "porphyry",
+  "type": "person",
+  "title": "Porphyry",
+  "time": "c.234..c.305",
+  "summary": "Phoenician pupil of Plotinus who edited his Enneads and wrote Against the Christians.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "longinus",
+  "type": "person",
+  "title": "Cassius Longinus",
+  "time": "c.213..273",
+  "summary": "Rhetorician and adviser of Zenobia, executed by Aurelian.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "philostratus",
+  "type": "person",
+  "title": "Philostratus",
+  "time": "c.170..c.250",
+  "summary": "Sophist of Julia Domna's circle, author of the Life of Apollonius of Tyana.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "diophantus",
+  "type": "person",
+  "title": "Diophantus",
+  "time": "c.200..c.284",
+  "summary": "Alexandrian mathematician whose Arithmetica studied equations with symbols for unknowns.",
+  "importance": 7,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "His dates are very uncertain: he is usually placed in the middle of the third century, but a date anywhere between 150 BC and AD 350 has been argued."
+ },
+ {
+  "key": "origen",
+  "type": "person",
+  "title": "Origen",
+  "time": "c.185..c.253",
+  "summary": "Alexandrian scholar, the most learned theologian of the early church, who compiled the six-column Hexapla Bible; died after torture under Decius.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hippolytus",
+  "type": "person",
+  "title": "Hippolytus of Rome",
+  "time": "c.170..235",
+  "summary": "Roman theologian and rival bishop, deported to the mines of Sardinia with Pope Pontian.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cyprian",
+  "type": "person",
+  "title": "Cyprian of Carthage",
+  "time": "c.210..258",
+  "summary": "Bishop of Carthage who wrote on church unity and was beheaded under Valerian.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "novatian",
+  "type": "person",
+  "title": "Novatian",
+  "time": "c.200..258",
+  "summary": "Roman priest who refused to readmit Christians who had lapsed in the persecution and founded a rival church.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-fabian",
+  "type": "person",
+  "title": "Fabian",
+  "time": "c.200..250",
+  "summary": "Bishop of Rome martyred in the Decian persecution.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gregory-thaumaturgus",
+  "type": "person",
+  "title": "Gregory Thaumaturgus",
+  "time": "c.213..c.270",
+  "summary": "Pupil of Origen and 'wonder-working' bishop who converted Pontus.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "anthony-the-great",
+  "type": "person",
+  "title": "Anthony the Great",
+  "time": "c.251..356",
+  "summary": "Egyptian peasant who gave away his land about 270 and lived alone in the desert, the father of Christian monks.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "paul-of-samosata",
+  "type": "person",
+  "title": "Paul of Samosata",
+  "time": "c.200..c.275",
+  "summary": "Bishop of Antioch, deposed by a synod for his views on Christ and removed by Aurelian.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "vologases-vi",
+  "type": "person",
+  "title": "Vologases VI",
+  "time": "c.180..c.228",
+  "summary": "Parthian king who fought his brother Artabanus for the throne.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "208..c.213"
+    }
+   ]
+  }
+ },
+ {
+  "key": "artabanus-iv",
+  "type": "person",
+  "title": "Artabanus IV",
+  "time": "c.190..224",
+  "summary": "Last Parthian king of kings, who beat Macrinus at Nisibis but was killed by Ardashir at Hormozdgan.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.214..224-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ardashir-i",
+  "type": "person",
+  "title": "Ardashir I",
+  "time": "c.180..242",
+  "summary": "Prince of Persis who overthrew the Parthians and founded the Sasanian empire.",
+  "importance": 9,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "224-04..240-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shapur-i",
+  "type": "person",
+  "title": "Shapur I",
+  "time": "c.215..270",
+  "summary": "Sasanian king of kings who defeated three Roman emperors and captured Valerian.",
+  "importance": 9,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "240-04..270-04"
+    }
+   ]
+  },
+  "body": "Shapur shared the throne with his father [[ardashir-i]] from about 240. At [[battle-of-misiche|Misiche]] in 244 he beat [[gordian-iii]], who died, and made [[philip-the-arab]] pay 500,000 gold pieces for peace. In 252 or 253 he destroyed a Roman army at Barbalissos and took [[antioch]]; in 256 he took [[dura-europos]]; and in 260 he captured the emperor [[valerian]] at [[battle-of-edessa|Edessa]].\n\nHe recorded his victories in three languages on the 'Ka'ba of Zoroaster' at Naqsh-e Rostam and in rock reliefs that show Roman emperors kneeling before him. He settled Roman prisoners, engineers among them, in new cities such as Gundeshapur. He was tolerant in religion and allowed [[mani]] to preach at his court."
+ },
+ {
+  "key": "hormizd-i",
+  "type": "person",
+  "title": "Hormizd I",
+  "time": "c.240..271",
+  "summary": "Son of Shapur, a friend of Mani, who reigned one year.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "270-05..271-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bahram-i",
+  "type": "person",
+  "title": "Bahram I",
+  "time": "c.240..274",
+  "summary": "Sasanian king who had Mani imprisoned and killed.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "271-06..274-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bahram-ii",
+  "type": "person",
+  "title": "Bahram II",
+  "time": "c.260..293",
+  "summary": "Sasanian king guided by the priest Kartir, who lost Mesopotamia to Carus.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "274-09..293-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bahram-iii",
+  "type": "person",
+  "title": "Bahram III",
+  "time": "c.270..293",
+  "summary": "Boy king deposed after four months by his great-uncle Narseh.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "293-04..293-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "narseh",
+  "type": "person",
+  "title": "Narseh",
+  "time": "c.228..302",
+  "summary": "Son of Shapur who seized the throne, lost to Galerius and gave up five provinces at the Peace of Nisibis.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "293-08..302"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kartir",
+  "type": "person",
+  "title": "Kartir",
+  "time": "c.230..c.300",
+  "summary": "Zoroastrian high priest who served four kings and boasted in rock inscriptions of persecuting Jews, Christians, Buddhists and Manichaeans.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "mani",
+  "type": "person",
+  "title": "Mani",
+  "time": "216..c.274",
+  "summary": "Prophet from Babylonia who taught a religion of two principles, light and darkness, and claimed to complete the work of Zoroaster, the Buddha and Jesus.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Mani grew up among the Elchasaites, a baptist sect in southern Mesopotamia, and said that an angelic 'Twin' revealed his mission to him at 12 and again at 24. About 240 he began to preach, travelled to India, and won the favour of [[shapur-i]], to whom he dedicated a book in Middle Persian.\n\nHe taught that the world is a mixture of Light and Darkness and that the soul is light trapped in matter, freed through knowledge, strict diet and celibacy by the 'elect', served by lay 'hearers'. He wrote his scriptures himself, and illustrated them. Under [[bahram-i]], urged by the priest [[kartir]], he was imprisoned and died in chains about 274 (some say 277). His religion spread from Roman Africa, where Augustine would follow it, to China."
+ },
+ {
+  "key": "vindhyashakti",
+  "type": "person",
+  "title": "Vindhyashakti",
+  "time": "c.220..c.270",
+  "summary": "Brahmin founder of the Vakataka dynasty in the Deccan.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pravarasena-i",
+  "type": "person",
+  "title": "Pravarasena I",
+  "time": "c.250..c.330",
+  "summary": "Vakataka king who took the title of emperor and performed the Vedic horse sacrifice.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "endubis",
+  "type": "person",
+  "title": "Endubis",
+  "time": "c.240..c.300",
+  "summary": "King of Aksum, the first to strike coins, in gold, silver and bronze with Greek legends.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "himiko",
+  "type": "person",
+  "title": "Himiko",
+  "time": "c.170..c.248",
+  "summary": "Shaman queen of Yamatai in Wa, chosen to end a long war, who sent envoys to the Wei court in 239 and was named 'Queen of Wa, friend of Wei'.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Himiko is known only from the Chinese Records of the Three Kingdoms, which say that she never married, lived secluded with a thousand maids and 'occupied herself with magic and sorcery'. Where Yamatai lay, in Kyushu or in the Nara basin, is one of the oldest debates of Japanese history."
+ },
+ {
+  "key": "toyo",
+  "type": "person",
+  "title": "Toyo",
+  "time": "c.235..c.290",
+  "summary": "Girl of 13, a kinswoman of Himiko, made queen of Wa after her death to end renewed fighting.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "Iyo"
+   }
+  ],
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cao-pi",
+  "type": "person",
+  "title": "Cao Pi",
+  "time": "187..226",
+  "summary": "Son of Cao Cao who made the last Han emperor abdicate and founded the Wei dynasty; also a poet and critic.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "220-12-11..226-06-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cao-rui",
+  "type": "person",
+  "title": "Cao Rui",
+  "time": "c.205..239",
+  "summary": "Wei emperor who held off Zhuge Liang and spent lavishly on palaces.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "226-06-29..239-01-21"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cao-fang",
+  "type": "person",
+  "title": "Cao Fang",
+  "time": "232..274",
+  "summary": "Wei boy emperor deposed by Sima Shi.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "239-01-22..254-10-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cao-mao",
+  "type": "person",
+  "title": "Cao Mao",
+  "time": "241..260",
+  "summary": "Wei emperor killed leading a hopeless attack on Sima Zhao.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "254-11-02..260-06-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cao-huan",
+  "type": "person",
+  "title": "Cao Huan",
+  "time": "246..303",
+  "summary": "Last Wei emperor, who abdicated to Sima Yan.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "260-06-27..266-02-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-shan",
+  "type": "person",
+  "title": "Liu Shan",
+  "time": "207..271",
+  "summary": "Son of Liu Bei, who left government to Zhuge Liang and surrendered to Wei in 263.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "223-06-11..263-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sun-quan",
+  "type": "person",
+  "title": "Sun Quan",
+  "time": "182..252",
+  "summary": "Brother of Sun Ce who held the south, allied with Liu Bei at Red Cliffs and founded the kingdom of Wu.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sun-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "222-11..252-05-21"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sun-liang",
+  "type": "person",
+  "title": "Sun Liang",
+  "time": "243..260",
+  "summary": "Wu boy emperor deposed by his regent.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sun-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "252-05-22..258-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sun-xiu",
+  "type": "person",
+  "title": "Sun Xiu",
+  "time": "235..264",
+  "summary": "Wu emperor who destroyed the regent Sun Chen.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sun-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "258-11..264-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sun-hao",
+  "type": "person",
+  "title": "Sun Hao",
+  "time": "242..284",
+  "summary": "Cruel last emperor of Wu, who surrendered to Jin.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sun-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "264-09..280-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-wu-of-jin",
+  "type": "person",
+  "title": "Emperor Wu of Jin",
+  "time": "236..290",
+  "summary": "Sima Yan, grandson of Sima Yi, who took the throne from Wei and reunited China in 280.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "266-02-08..290-05-16"
+    }
+   ]
+  },
+  "aliases": [
+   {
+    "name": "Sima Yan"
+   }
+  ]
+ },
+ {
+  "key": "emperor-hui-of-jin",
+  "type": "person",
+  "title": "Emperor Hui of Jin",
+  "time": "259..307",
+  "summary": "Simple-minded emperor in whose reign the princes tore the empire apart.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "290-05-17..307-01-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zhuge-liang",
+  "type": "person",
+  "title": "Zhuge Liang",
+  "time": "181..234",
+  "summary": "Chancellor of Shu, statesman, strategist and inventor, the model of the wise minister in Chinese tradition.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Kongming"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "guan-yu",
+  "type": "person",
+  "title": "Guan Yu",
+  "time": "c.160..220",
+  "summary": "Liu Bei's sworn brother and greatest general, captured and executed by Wu; later worshipped as a god of war and loyalty.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-fei",
+  "type": "person",
+  "title": "Zhang Fei",
+  "time": "c.165..221",
+  "summary": "Liu Bei's sworn brother, a fierce fighter murdered by his own officers.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhou-yu",
+  "type": "person",
+  "title": "Zhou Yu",
+  "time": "175..210",
+  "summary": "Wu commander who burned Cao Cao's fleet at Red Cliffs.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lu-su",
+  "type": "person",
+  "title": "Lu Su",
+  "time": "172..217",
+  "summary": "Wu strategist who argued for the alliance with Liu Bei.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lu-xun",
+  "type": "person",
+  "title": "Lu Xun",
+  "time": "183..245",
+  "summary": "Wu general who burned Liu Bei's camps at Yiling.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sima-yi",
+  "type": "person",
+  "title": "Sima Yi",
+  "time": "179..251",
+  "summary": "Wei general who held off Zhuge Liang and in 249 seized power in a coup, laying the base of the Jin dynasty.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   }
+  }
+ },
+ {
+  "key": "sima-zhao",
+  "type": "person",
+  "title": "Sima Zhao",
+  "time": "211..265",
+  "summary": "Son of Sima Yi, regent of Wei, conqueror of Shu.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   }
+  }
+ },
+ {
+  "key": "jiang-wei",
+  "type": "person",
+  "title": "Jiang Wei",
+  "time": "202..264",
+  "summary": "Zhuge Liang's successor, who led eleven campaigns against Wei.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "deng-ai",
+  "type": "person",
+  "title": "Deng Ai",
+  "time": "197..264",
+  "summary": "Wei general who crossed the mountains to take Chengdu in 263.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cao-zhi",
+  "type": "person",
+  "title": "Cao Zhi",
+  "time": "192..232",
+  "summary": "Son of Cao Cao, the greatest poet of his age.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cao-clan"
+   }
+  }
+ },
+ {
+  "key": "xi-kang",
+  "type": "person",
+  "title": "Xi Kang",
+  "time": "223..262",
+  "summary": "Poet, musician and Taoist, leader of the Seven Sages of the Bamboo Grove, executed by Sima Zhao.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ruan-ji",
+  "type": "person",
+  "title": "Ruan Ji",
+  "time": "210..263",
+  "summary": "Poet of the Seven Sages, known for his drinking and his 'whistling'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wang-bi",
+  "type": "person",
+  "title": "Wang Bi",
+  "time": "226..249",
+  "summary": "Young philosopher whose commentaries on the Laozi and the Book of Changes founded 'Mysterious Learning'.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "liu-hui",
+  "type": "person",
+  "title": "Liu Hui",
+  "time": "c.225..c.295",
+  "summary": "Mathematician whose commentary on the Nine Chapters (263) computed pi as 3.1416.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pei-xiu",
+  "type": "person",
+  "title": "Pei Xiu",
+  "time": "224..271",
+  "summary": "Jin minister of works who set out six principles of map-making with a grid scale.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chen-shou",
+  "type": "person",
+  "title": "Chen Shou",
+  "time": "233..297",
+  "summary": "Historian of the Records of the Three Kingdoms.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ma-jun",
+  "type": "person",
+  "title": "Ma Jun",
+  "time": "c.200..c.265",
+  "summary": "Wei engineer who built a south-pointing chariot and improved the silk loom.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "empress-jia-nanfeng",
+  "type": "person",
+  "title": "Empress Jia Nanfeng",
+  "time": "257..300",
+  "summary": "Wife of Emperor Hui who ruled through him and was killed by Prince Sima Lun, starting the War of the Eight Princes.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
    "species": {
     "entry": "human"
    }

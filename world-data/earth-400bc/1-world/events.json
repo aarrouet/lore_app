@@ -18903,5 +18903,1996 @@
     "role": "leader"
    }
   ]
+ },
+ {
+  "key": "third-century-ad",
+  "type": "era",
+  "title": "The Third Century AD",
+  "time": "201..300",
+  "summary": "The century of the Roman crisis, the rise of Sasanian Persia, the Three Kingdoms of China and the spread of Christianity.",
+  "importance": 10
+ },
+ {
+  "key": "crisis-of-the-third-century",
+  "type": "era",
+  "title": "Crisis of the Third Century",
+  "time": "235..284",
+  "summary": "Half a century in which some twenty emperors fell to war, plague, invasion and mutiny, and the empire split in three.",
+  "importance": 8
+ },
+ {
+  "key": "three-kingdoms-period",
+  "type": "era",
+  "title": "Three Kingdoms period",
+  "time": "220..280",
+  "summary": "China divided between Wei, Shu and Wu after the fall of Han.",
+  "importance": 8
+ },
+ {
+  "key": "sasanian-period",
+  "type": "era",
+  "title": "Sasanian period",
+  "time": "224..651",
+  "summary": "The four centuries of the second Persian empire.",
+  "importance": 8
+ },
+ {
+  "key": "tetrarchy-era",
+  "type": "era",
+  "title": "Tetrarchy",
+  "time": "293..313",
+  "summary": "Rule of the Roman Empire by two senior and two junior emperors, from Diocletian to Constantine.",
+  "importance": 6
+ },
+ {
+  "key": "constitutio-antoniniana-issued",
+  "type": "event",
+  "title": "Edict of Caracalla",
+  "time": "212",
+  "summary": "Caracalla gave Roman citizenship to all free inhabitants of the empire, perhaps to widen the inheritance tax.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "caracalla",
+    "role": "issuer"
+   }
+  ],
+  "things": [
+   {
+    "key": "constitutio-antoniniana",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-papinian",
+  "type": "event",
+  "title": "Murder of Papinian",
+  "time": "212",
+  "summary": "Caracalla had the jurist Papinian killed for refusing to justify the murder of Geta.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "papinian",
+    "role": "victim"
+   },
+   {
+    "key": "caracalla",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "papinian"
+  ]
+ },
+ {
+  "key": "assassination-of-caracalla",
+  "type": "event",
+  "title": "Assassination of Caracalla",
+  "time": "217-04-08",
+  "summary": "A soldier stabbed Caracalla as he relieved himself on the road near Carrhae; his prefect Macrinus was behind it.",
+  "importance": 6,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "caracalla",
+    "role": "victim"
+   },
+   {
+    "key": "macrinus",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "caracalla"
+  ]
+ },
+ {
+  "key": "battle-of-nisibis-217",
+  "type": "event",
+  "title": "Battle of Nisibis (217)",
+  "time": "217",
+  "summary": "Artabanus IV fought Macrinus to a standstill over three days; Rome paid 200 million sesterces for peace.",
+  "importance": 5,
+  "location": "nisibis",
+  "participants": [
+   {
+    "key": "artabanus-iv",
+    "role": "commander",
+    "side": "Parthia"
+   },
+   {
+    "key": "macrinus",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parthia",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "paid for peace"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-antioch-218",
+  "type": "event",
+  "title": "Battle of Antioch (218)",
+  "time": "218-06-08",
+  "summary": "The legions of Elagabalus, led by the eunuch Gannys, beat Macrinus, who fled and was caught.",
+  "importance": 5,
+  "location": "antioch",
+  "participants": [
+   {
+    "key": "macrinus",
+    "role": "commander",
+    "side": "Macrinus",
+    "outcome": "killed"
+   },
+   {
+    "key": "elagabalus",
+    "role": "claimant",
+    "side": "Elagabalus"
+   },
+   {
+    "key": "julia-maesa",
+    "role": "instigator",
+    "side": "Elagabalus"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Elagabalus",
+    "result": "won"
+   },
+   {
+    "name": "Macrinus",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "macrinus"
+  ]
+ },
+ {
+  "key": "assassination-of-elagabalus",
+  "type": "event",
+  "title": "Assassination of Elagabalus",
+  "time": "222-03-11",
+  "summary": "The Praetorians killed Elagabalus and his mother and threw their bodies in the Tiber.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "elagabalus",
+    "role": "victim"
+   },
+   {
+    "key": "severus-alexander",
+    "role": "heir"
+   },
+   {
+    "key": "julia-maesa",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "elagabalus"
+  ]
+ },
+ {
+  "key": "murder-of-ulpian",
+  "type": "event",
+  "title": "Murder of Ulpian",
+  "time": "228",
+  "summary": "The Praetorian Guard murdered its own prefect, the jurist Ulpian, in front of the young emperor.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "ulpian",
+    "role": "victim"
+   },
+   {
+    "key": "severus-alexander",
+    "role": "witness"
+   }
+  ],
+  "ends": [
+   "ulpian"
+  ]
+ },
+ {
+  "key": "assassination-of-severus-alexander",
+  "type": "event",
+  "title": "Assassination of Severus Alexander",
+  "time": "235-03-19",
+  "summary": "Soldiers on the Rhine, angry at his attempt to buy peace from the Germans, killed Alexander and his mother and hailed Maximinus.",
+  "importance": 7,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "severus-alexander",
+    "role": "victim"
+   },
+   {
+    "key": "julia-mamaea",
+    "role": "victim"
+   },
+   {
+    "key": "maximinus-thrax",
+    "role": "beneficiary"
+   }
+  ],
+  "ends": [
+   "severus-alexander",
+   "julia-mamaea"
+  ]
+ },
+ {
+  "key": "year-of-the-six-emperors",
+  "type": "event",
+  "title": "Year of the Six Emperors",
+  "time": "238-01..238-07",
+  "summary": "Africa rose for the Gordians, the senate chose Pupienus and Balbinus, Maximinus was killed before Aquileia, and the guard ended with the boy Gordian III.",
+  "importance": 6,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "maximinus-thrax",
+    "role": "victim",
+    "side": "Maximinus"
+   },
+   {
+    "key": "gordian-i",
+    "role": "claimant",
+    "side": "Senate"
+   },
+   {
+    "key": "gordian-ii",
+    "role": "claimant",
+    "side": "Senate"
+   },
+   {
+    "key": "pupienus",
+    "role": "claimant",
+    "side": "Senate"
+   },
+   {
+    "key": "balbinus",
+    "role": "claimant",
+    "side": "Senate"
+   },
+   {
+    "key": "gordian-iii",
+    "role": "victor",
+    "side": "Senate"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Senate",
+    "result": "won"
+   },
+   {
+    "name": "Maximinus",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "gordian-i",
+   "gordian-ii",
+   "maximinus-thrax",
+   "pupienus",
+   "balbinus"
+  ]
+ },
+ {
+  "key": "battle-of-carthage-238",
+  "type": "event",
+  "title": "Battle of Carthage (238)",
+  "time": "238-04",
+  "summary": "The governor of Numidia's legion destroyed the militia of the Gordians; Gordian II fell and his father hanged himself.",
+  "importance": 4,
+  "location": "carthage",
+  "parent": "year-of-the-six-emperors",
+  "participants": [
+   {
+    "key": "gordian-ii",
+    "role": "commander",
+    "side": "Gordians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Maximinus' legion",
+    "result": "won"
+   },
+   {
+    "name": "Gordians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-aquileia-238",
+  "type": "event",
+  "title": "Siege of Aquileia (238)",
+  "time": "238-04..238-05",
+  "summary": "Aquileia held out against Maximinus until his starving soldiers killed him and his son.",
+  "importance": 4,
+  "location": "aquileia",
+  "parent": "year-of-the-six-emperors",
+  "participants": [
+   {
+    "key": "maximinus-thrax",
+    "role": "commander",
+    "side": "Maximinus",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aquileia",
+    "result": "won"
+   },
+   {
+    "name": "Maximinus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-hormozdgan",
+  "type": "event",
+  "title": "Battle of Hormozdgan",
+  "time": "224-04-28",
+  "summary": "Ardashir killed the last Parthian king Artabanus IV in battle, ending four and a half centuries of Arsacid rule.",
+  "importance": 8,
+  "location": "hormozdgan",
+  "participants": [
+   {
+    "key": "ardashir-i",
+    "role": "commander",
+    "side": "Persians"
+   },
+   {
+    "key": "artabanus-iv",
+    "role": "commander",
+    "side": "Parthians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Parthians",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "sasanian-empire"
+  ],
+  "ends": [
+   "parthian-kingdom",
+   "artabanus-iv"
+  ]
+ },
+ {
+  "key": "capture-of-hatra",
+  "type": "event",
+  "title": "Capture of Hatra",
+  "time": "240..241",
+  "summary": "Ardashir and Shapur took the desert city that had defied Trajan and Severus; it was abandoned.",
+  "importance": 5,
+  "location": "hatra",
+  "participants": [
+   {
+    "key": "ardashir-i",
+    "role": "commander",
+    "side": "Persians"
+   },
+   {
+    "key": "shapur-i",
+    "role": "commander",
+    "side": "Persians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Hatra",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "hatra",
+    "role": "abandoned"
+   }
+  ]
+ },
+ {
+  "key": "mani-begins-to-preach",
+  "type": "event",
+  "title": "Mani begins to preach",
+  "time": "c.240",
+  "summary": "Mani declared his mission as the last prophet and travelled to India and back to the Sasanian court.",
+  "importance": 7,
+  "status": "draft",
+  "location": "babylonia",
+  "participants": [
+   {
+    "key": "mani",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "manichaeism"
+  ]
+ },
+ {
+  "key": "battle-of-misiche",
+  "type": "event",
+  "title": "Battle of Misiche",
+  "time": "244",
+  "summary": "Shapur beat the army of Gordian III, who died soon after, by battle wounds according to Shapur or murder according to Roman writers.",
+  "importance": 6,
+  "location": "misiche",
+  "participants": [
+   {
+    "key": "shapur-i",
+    "role": "commander",
+    "side": "Persians"
+   },
+   {
+    "key": "gordian-iii",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   },
+   {
+    "key": "philip-the-arab",
+    "role": "officer",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "gordian-iii"
+  ]
+ },
+ {
+  "key": "shapurs-wars-with-rome",
+  "type": "event",
+  "title": "Shapur's wars with Rome",
+  "time": "252..260",
+  "summary": "Shapur destroyed a Roman army at Barbalissos, sacked Antioch, took Dura-Europos and captured the emperor Valerian.",
+  "importance": 7,
+  "location": "syria",
+  "participants": [
+   {
+    "key": "shapur-i",
+    "role": "commander",
+    "side": "Persians"
+   },
+   {
+    "key": "valerian",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "antioch",
+    "role": "sacked"
+   },
+   {
+    "key": "dura-europos",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-dura-europos",
+  "type": "event",
+  "title": "Siege of Dura-Europos",
+  "time": "256",
+  "summary": "Persians mined the walls of the frontier town; its people had buried houses, a church and a synagogue in the ramparts, where they were found in the 1920s and 1930s.",
+  "importance": 5,
+  "location": "dura-europos",
+  "parent": "shapurs-wars-with-rome",
+  "participants": [
+   {
+    "key": "shapur-i",
+    "role": "commander",
+    "side": "Persians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "dura-europos",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-edessa",
+  "type": "event",
+  "title": "Battle of Edessa",
+  "time": "260",
+  "summary": "Shapur defeated Valerian, who was captured with his staff and died a prisoner in Persia, the only Roman emperor ever taken alive.",
+  "importance": 8,
+  "location": "edessa",
+  "parent": "shapurs-wars-with-rome",
+  "participants": [
+   {
+    "key": "shapur-i",
+    "role": "commander",
+    "side": "Persians"
+   },
+   {
+    "key": "valerian",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won",
+    "forces": 40000
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 70000
+   }
+  ]
+ },
+ {
+  "key": "odaenathus-campaigns-against-persia",
+  "type": "event",
+  "title": "Odaenathus' campaigns against Persia",
+  "time": "260..263",
+  "summary": "Odaenathus harried Shapur's army on its way home and twice marched to Ctesiphon.",
+  "importance": 5,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "odaenathus",
+    "role": "commander",
+    "side": "Palmyra"
+   },
+   {
+    "key": "shapur-i",
+    "role": "commander",
+    "side": "Persians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Palmyra",
+    "result": "won"
+   },
+   {
+    "name": "Persians",
+    "result": "withdrew"
+   }
+  ]
+ },
+ {
+  "key": "death-of-mani",
+  "type": "event",
+  "title": "Death of Mani",
+  "time": "c.274",
+  "summary": "Bahram I, urged by Kartir, had Mani imprisoned at Gundeshapur, where he died after 26 days in chains.",
+  "importance": 6,
+  "status": "draft",
+  "location": "persis",
+  "participants": [
+   {
+    "key": "mani",
+    "role": "the person"
+   },
+   {
+    "key": "bahram-i",
+    "role": "instigator"
+   },
+   {
+    "key": "kartir",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "sasanian-conquest-of-bactria",
+  "type": "event",
+  "title": "Sasanian conquest of Bactria",
+  "time": "c.233",
+  "summary": "The Sasanians took the Kushan lands north of the Hindu Kush and set up princes of their house as Kushanshahs.",
+  "importance": 5,
+  "status": "draft",
+  "location": "bactria",
+  "participants": [
+   {
+    "key": "ardashir-i",
+    "role": "commander",
+    "side": "Persians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Kushans",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "kushano-sasanian-kingdom"
+  ]
+ },
+ {
+  "key": "galerius-defeats-narseh",
+  "type": "event",
+  "title": "Galerius defeats Narseh",
+  "time": "298",
+  "summary": "After a defeat in 296 Galerius surprised the Persian camp in Armenia, capturing Narseh's harem and treasure.",
+  "importance": 6,
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "galerius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "narseh",
+    "role": "commander",
+    "side": "Persians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Persians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-nisibis",
+  "type": "event",
+  "title": "Peace of Nisibis",
+  "time": "299",
+  "summary": "Narseh gave Rome five districts beyond the Tigris and recognised Roman control of Armenia and Iberia.",
+  "importance": 6,
+  "location": "nisibis",
+  "participants": [
+   {
+    "key": "narseh",
+    "role": "signatory"
+   },
+   {
+    "key": "diocletian",
+    "role": "signatory"
+   },
+   {
+    "key": "galerius",
+    "role": "negotiator"
+   }
+  ]
+ },
+ {
+  "key": "millennium-of-rome",
+  "type": "event",
+  "title": "Thousandth birthday of Rome",
+  "time": "248-04-21",
+  "summary": "Philip the Arab celebrated the thousandth year of the city with the Secular Games.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "philip-the-arab",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "plague-of-cyprian",
+  "type": "event",
+  "title": "Plague of Cyprian",
+  "time": "249..262",
+  "summary": "A pandemic, perhaps smallpox or a viral fever, swept the empire; at its height 5,000 a day were said to die in Rome.",
+  "importance": 7,
+  "location": "europe",
+  "participants": [
+   {
+    "key": "cyprian",
+    "role": "witness"
+   },
+   {
+    "key": "claudius-gothicus",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "decian-persecution",
+  "type": "event",
+  "title": "Decian persecution",
+  "time": "250..251",
+  "summary": "Decius ordered every inhabitant to sacrifice; Christians who refused were imprisoned or killed, and many lapsed.",
+  "importance": 7,
+  "location": "europe",
+  "participants": [
+   {
+    "key": "decius",
+    "role": "persecutor"
+   },
+   {
+    "key": "pope-fabian",
+    "role": "victim"
+   },
+   {
+    "key": "origen",
+    "role": "victim"
+   }
+  ],
+  "things": [
+   {
+    "key": "edict-of-decius",
+    "role": "enforced"
+   }
+  ]
+ },
+ {
+  "key": "novatianist-schism",
+  "type": "event",
+  "title": "Novatianist schism",
+  "time": "251",
+  "summary": "Novatian was made rival bishop of Rome by those who would not readmit lapsed Christians.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "novatian",
+    "role": "leader"
+   },
+   {
+    "key": "cyprian",
+    "role": "opponent"
+   }
+  ]
+ },
+ {
+  "key": "gothic-invasions",
+  "type": "event",
+  "title": "Gothic invasions of the third century",
+  "time": "238..271",
+  "summary": "Goths and their allies crossed the Danube and sailed the Black Sea, plundering the Balkans, Asia Minor and Greece.",
+  "importance": 7,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "cniva",
+    "role": "commander",
+    "side": "Goths"
+   },
+   {
+    "key": "decius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "claudius-gothicus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "aurelian",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goths",
+    "result": "raided"
+   },
+   {
+    "name": "Rome",
+    "result": "held the Danube"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-abritus",
+  "type": "event",
+  "title": "Battle of Abritus",
+  "time": "251-06",
+  "summary": "Cniva's Goths trapped Decius' army in a marsh; Decius and his son were killed, the first emperors to fall to a foreign enemy.",
+  "importance": 7,
+  "location": "abritus",
+  "parent": "gothic-invasions",
+  "participants": [
+   {
+    "key": "cniva",
+    "role": "commander",
+    "side": "Goths"
+   },
+   {
+    "key": "decius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   },
+   {
+    "key": "trebonianus-gallus",
+    "role": "officer",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goths",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "decius"
+  ]
+ },
+ {
+  "key": "valerianic-persecution",
+  "type": "event",
+  "title": "Valerianic persecution",
+  "time": "257..260",
+  "summary": "Valerian ordered the clergy to sacrifice and had bishops executed, among them Cyprian and Sixtus II.",
+  "importance": 6,
+  "location": "europe",
+  "participants": [
+   {
+    "key": "valerian",
+    "role": "persecutor"
+   },
+   {
+    "key": "cyprian",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "martyrdom-of-cyprian",
+  "type": "event",
+  "title": "Martyrdom of Cyprian",
+  "time": "258-09-14",
+  "summary": "Cyprian was beheaded outside Carthage before his congregation.",
+  "importance": 5,
+  "location": "carthage",
+  "parent": "valerianic-persecution",
+  "participants": [
+   {
+    "key": "cyprian",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-gallic-empire",
+  "type": "event",
+  "title": "Proclamation of Postumus",
+  "time": "260-08",
+  "summary": "After Valerian's capture the Rhine army hailed Postumus emperor; Gaul, Britain and Spain followed him.",
+  "importance": 6,
+  "location": "augusta-treverorum",
+  "participants": [
+   {
+    "key": "postumus",
+    "role": "usurper"
+   },
+   {
+    "key": "gallienus",
+    "role": "opponent"
+   }
+  ],
+  "starts": [
+   "gallic-empire"
+  ]
+ },
+ {
+  "key": "edict-of-gallienus",
+  "type": "event",
+  "title": "Edict of Gallienus",
+  "time": "260",
+  "summary": "Gallienus ended his father's persecution and gave back the churches' property.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "gallienus",
+    "role": "issuer"
+   }
+  ]
+ },
+ {
+  "key": "herulian-sack-of-athens",
+  "type": "event",
+  "title": "Herulian sack of Athens",
+  "time": "267",
+  "summary": "Heruli raiders from the Black Sea plundered Athens; the historian Dexippus rallied 2,000 Athenians against them.",
+  "importance": 6,
+  "location": "athens",
+  "parent": "gothic-invasions",
+  "places": [
+   {
+    "key": "athens",
+    "role": "sacked"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-gallienus",
+  "type": "event",
+  "title": "Assassination of Gallienus",
+  "time": "268-09",
+  "summary": "Officers of Gallienus, among them Claudius and Aurelian, killed him while he besieged a rival at Milan.",
+  "importance": 6,
+  "location": "mediolanum",
+  "participants": [
+   {
+    "key": "gallienus",
+    "role": "victim"
+   },
+   {
+    "key": "claudius-gothicus",
+    "role": "beneficiary"
+   },
+   {
+    "key": "aurelian",
+    "role": "plotter"
+   }
+  ],
+  "ends": [
+   "gallienus"
+  ]
+ },
+ {
+  "key": "battle-of-naissus",
+  "type": "event",
+  "title": "Battle of Naissus",
+  "time": "268..269",
+  "summary": "Claudius II crushed a huge Gothic host in the Balkans, earning the name Gothicus.",
+  "importance": 7,
+  "location": "naissus",
+  "parent": "gothic-invasions",
+  "participants": [
+   {
+    "key": "claudius-gothicus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "aurelian",
+    "role": "officer",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Goths",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "zenobias-conquest-of-the-east",
+  "type": "event",
+  "title": "Zenobia's conquest of the East",
+  "time": "270..271",
+  "summary": "Zenobia's general Zabdas took Egypt and her armies overran Arabia and Asia Minor; she proclaimed her son Augustus.",
+  "importance": 6,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "zenobia",
+    "role": "ruler",
+    "side": "Palmyra"
+   },
+   {
+    "key": "vaballathus",
+    "role": "ruler",
+    "side": "Palmyra"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Palmyra",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-aurelian-walls",
+  "type": "event",
+  "title": "Building of the Aurelian Walls",
+  "time": "271..275",
+  "summary": "After a German raid reached Italy, Aurelian began walls around Rome.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "aurelian",
+    "role": "patron"
+   }
+  ],
+  "places": [
+   {
+    "key": "aurelian-walls",
+    "role": "built"
+   }
+  ]
+ },
+ {
+  "key": "abandonment-of-dacia",
+  "type": "event",
+  "title": "Abandonment of Dacia",
+  "time": "c.271..c.275",
+  "summary": "Aurelian withdrew the army and administration from Dacia north of the Danube and settled them in a new Dacia south of it.",
+  "importance": 6,
+  "status": "draft",
+  "location": "dacia",
+  "participants": [
+   {
+    "key": "aurelian",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "aurelians-war-against-palmyra",
+  "type": "event",
+  "title": "Aurelian's war against Palmyra",
+  "time": "272..273",
+  "summary": "Aurelian beat Zenobia at Immae and Emesa, took Palmyra and captured the queen; when the city rose again in 273 he sacked it.",
+  "importance": 7,
+  "location": "syria",
+  "participants": [
+   {
+    "key": "aurelian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "zenobia",
+    "role": "commander",
+    "side": "Palmyra"
+   },
+   {
+    "key": "longinus",
+    "role": "adviser",
+    "side": "Palmyra"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Palmyra",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "palmyra",
+    "role": "sacked"
+   }
+  ],
+  "ends": [
+   "palmyrene-empire",
+   "longinus"
+  ]
+ },
+ {
+  "key": "battle-of-immae",
+  "type": "event",
+  "title": "Battle of Immae",
+  "time": "272",
+  "summary": "Aurelian's light cavalry feigned flight until Zenobia's heavy horsemen tired, then turned on them.",
+  "importance": 5,
+  "location": "immae",
+  "parent": "aurelians-war-against-palmyra",
+  "participants": [
+   {
+    "key": "aurelian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "zenobia",
+    "role": "commander",
+    "side": "Palmyra"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Palmyra",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-emesa",
+  "type": "event",
+  "title": "Battle of Emesa",
+  "time": "272",
+  "summary": "Aurelian beat the Palmyrene army a second time before Emesa.",
+  "importance": 5,
+  "location": "emesa",
+  "parent": "aurelians-war-against-palmyra",
+  "participants": [
+   {
+    "key": "aurelian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "zenobia",
+    "role": "commander",
+    "side": "Palmyra"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Palmyra",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-palmyra",
+  "type": "event",
+  "title": "Siege of Palmyra",
+  "time": "272",
+  "summary": "Aurelian besieged Palmyra; Zenobia fled east and was caught at the Euphrates, and the city surrendered.",
+  "importance": 5,
+  "location": "palmyra",
+  "parent": "aurelians-war-against-palmyra",
+  "participants": [
+   {
+    "key": "aurelian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "zenobia",
+    "role": "commander",
+    "side": "Palmyra",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Palmyra",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-chalons",
+  "type": "event",
+  "title": "Battle of Châlons (274)",
+  "time": "274-02",
+  "summary": "Aurelian beat the Gallic army on the Catalaunian Fields; Tetricus, who had secretly agreed to surrender, changed sides during the battle.",
+  "importance": 6,
+  "location": "catalaunian-fields",
+  "participants": [
+   {
+    "key": "aurelian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "tetricus-i",
+    "role": "commander",
+    "side": "Gallic Empire"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Gallic Empire",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "gallic-empire"
+  ]
+ },
+ {
+  "key": "assassination-of-aurelian",
+  "type": "event",
+  "title": "Assassination of Aurelian",
+  "time": "275-09",
+  "summary": "Officers who feared punishment after a forged list of names killed Aurelian in Thrace on his way to fight Persia.",
+  "importance": 6,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "aurelian",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "aurelian"
+  ]
+ },
+ {
+  "key": "death-of-carus",
+  "type": "event",
+  "title": "Death of Carus",
+  "time": "283-07",
+  "summary": "Carus died in his tent beyond the Tigris after taking Ctesiphon; the official story blamed lightning.",
+  "importance": 4,
+  "location": "babylonia",
+  "participants": [
+   {
+    "key": "carus",
+    "role": "the person"
+   },
+   {
+    "key": "numerian",
+    "role": "heir"
+   },
+   {
+    "key": "carinus",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-diocletian",
+  "type": "event",
+  "title": "Accession of Diocletian",
+  "time": "284-11-20",
+  "summary": "At Nicomedia the army chose Diocles, who killed the prefect Aper, suspected of murdering Numerian, with his own sword.",
+  "importance": 8,
+  "location": "nicomedia",
+  "participants": [
+   {
+    "key": "diocletian",
+    "role": "ruler"
+   },
+   {
+    "key": "numerian",
+    "role": "predecessor"
+   }
+  ],
+  "ends": [
+   "numerian"
+  ]
+ },
+ {
+  "key": "battle-of-the-margus",
+  "type": "event",
+  "title": "Battle of the Margus",
+  "time": "285-07",
+  "summary": "Carinus was winning when his own officers killed him, leaving Diocletian sole emperor.",
+  "importance": 5,
+  "location": "margus",
+  "participants": [
+   {
+    "key": "diocletian",
+    "role": "commander",
+    "side": "Diocletian"
+   },
+   {
+    "key": "carinus",
+    "role": "commander",
+    "side": "Carinus",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Diocletian",
+    "result": "won"
+   },
+   {
+    "name": "Carinus",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "carinus"
+  ]
+ },
+ {
+  "key": "carausian-revolt",
+  "type": "event",
+  "title": "Carausian revolt",
+  "time": "286..296",
+  "summary": "The admiral Carausius made himself emperor in Britain; his murderer Allectus was overthrown by Constantius in 296.",
+  "importance": 5,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "carausius",
+    "role": "leader"
+   },
+   {
+    "key": "allectus",
+    "role": "leader"
+   },
+   {
+    "key": "maximian",
+    "role": "opponent"
+   },
+   {
+    "key": "constantius-chlorus",
+    "role": "opponent"
+   }
+  ],
+  "starts": [
+   "carausian-empire"
+  ]
+ },
+ {
+  "key": "recovery-of-britain",
+  "type": "event",
+  "title": "Recovery of Britain",
+  "time": "296",
+  "summary": "Constantius' prefect Asclepiodotus landed in fog, killed Allectus in battle, and Constantius entered London.",
+  "importance": 5,
+  "location": "britannia",
+  "parent": "carausian-revolt",
+  "participants": [
+   {
+    "key": "constantius-chlorus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "allectus",
+    "role": "commander",
+    "side": "Allectus",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Allectus",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "carausian-empire",
+   "allectus"
+  ]
+ },
+ {
+  "key": "establishment-of-the-tetrarchy",
+  "type": "event",
+  "title": "Establishment of the Tetrarchy",
+  "time": "293-03-01",
+  "summary": "Diocletian and Maximian each adopted a Caesar, Galerius and Constantius, dividing the defence of the empire four ways.",
+  "importance": 7,
+  "location": "nicomedia",
+  "participants": [
+   {
+    "key": "diocletian",
+    "role": "founder"
+   },
+   {
+    "key": "maximian",
+    "role": "founder"
+   },
+   {
+    "key": "galerius",
+    "role": "appointee"
+   },
+   {
+    "key": "constantius-chlorus",
+    "role": "appointee"
+   }
+  ]
+ },
+ {
+  "key": "anthony-retreats-to-the-desert",
+  "type": "event",
+  "title": "Anthony withdraws to the desert",
+  "time": "c.270",
+  "summary": "Hearing the Gospel 'sell what you have', the young Anthony gave away his land and began the life of a hermit.",
+  "importance": 6,
+  "status": "draft",
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "anthony-the-great",
+    "role": "hermit"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-red-cliffs",
+  "type": "event",
+  "title": "Battle of Red Cliffs",
+  "time": "208-12",
+  "summary": "The allied fleets of Sun Quan and Liu Bei, under Zhou Yu, burned Cao Cao's ships on the Yangtze and stopped his conquest of the south.",
+  "importance": 9,
+  "location": "red-cliffs",
+  "participants": [
+   {
+    "key": "zhou-yu",
+    "role": "commander",
+    "side": "Allies"
+   },
+   {
+    "key": "liu-bei",
+    "role": "commander",
+    "side": "Allies"
+   },
+   {
+    "key": "sun-quan",
+    "role": "ruler",
+    "side": "Allies"
+   },
+   {
+    "key": "cao-cao",
+    "role": "commander",
+    "side": "Cao Cao"
+   },
+   {
+    "key": "lu-su",
+    "role": "officer",
+    "side": "Allies"
+   },
+   {
+    "key": "zhuge-liang",
+    "role": "envoy",
+    "side": "Allies"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Allies",
+    "result": "won",
+    "forces": 50000
+   },
+   {
+    "name": "Cao Cao",
+    "result": "lost",
+    "forces": 220000
+   }
+  ],
+  "body": "The numbers are uncertain: Cao Cao claimed 800,000 men, Zhou Yu estimated a quarter of that. A Wu officer feigned surrender and sailed fire ships into Cao Cao's chained fleet; disease in Cao Cao's army did the rest. The battle fixed the division of China into three for sixty years. The Romance of the Three Kingdoms, written over a thousand years later, added many famous episodes."
+ },
+ {
+  "key": "battle-of-fancheng",
+  "type": "event",
+  "title": "Battle of Fancheng",
+  "time": "219",
+  "summary": "Guan Yu besieged Fancheng and drowned a relief army in a flood, but Wu stabbed him in the back and took Jing province.",
+  "importance": 6,
+  "location": "jingchu",
+  "participants": [
+   {
+    "key": "guan-yu",
+    "role": "commander",
+    "side": "Liu Bei"
+   },
+   {
+    "key": "cao-cao",
+    "role": "commander",
+    "side": "Cao Cao"
+   },
+   {
+    "key": "lu-xun",
+    "role": "officer",
+    "side": "Wu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Cao Cao and Wu",
+    "result": "won"
+   },
+   {
+    "name": "Liu Bei",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-guan-yu",
+  "type": "event",
+  "title": "Execution of Guan Yu",
+  "time": "220-01",
+  "summary": "Caught by Wu troops while retreating, Guan Yu was beheaded on Sun Quan's orders.",
+  "importance": 6,
+  "location": "jingchu",
+  "participants": [
+   {
+    "key": "guan-yu",
+    "role": "the person"
+   },
+   {
+    "key": "sun-quan",
+    "role": "executioner"
+   }
+  ]
+ },
+ {
+  "key": "death-of-cao-cao",
+  "type": "event",
+  "title": "Death of Cao Cao",
+  "time": "220-03-15",
+  "summary": "Cao Cao died at Luoyang, King of Wei but never emperor; his son Cao Pi succeeded him.",
+  "importance": 7,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "cao-cao",
+    "role": "the person"
+   },
+   {
+    "key": "cao-pi",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "abdication-of-emperor-xian",
+  "type": "event",
+  "title": "Abdication of Emperor Xian",
+  "time": "220-12-11",
+  "summary": "The last Han emperor yielded the throne to Cao Pi, ending the Han dynasty after four centuries.",
+  "importance": 9,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "emperor-xian-of-han",
+    "role": "abdicator"
+   },
+   {
+    "key": "cao-pi",
+    "role": "heir"
+   }
+  ],
+  "starts": [
+   "cao-wei"
+  ],
+  "ends": [
+   "eastern-han"
+  ]
+ },
+ {
+  "key": "founding-of-shu-han",
+  "type": "event",
+  "title": "Liu Bei proclaims himself emperor",
+  "time": "221-05-15",
+  "summary": "At Chengdu Liu Bei took the title of emperor of Han, refusing to recognise Wei.",
+  "importance": 6,
+  "location": "chengdu",
+  "participants": [
+   {
+    "key": "liu-bei",
+    "role": "ruler"
+   },
+   {
+    "key": "zhuge-liang",
+    "role": "chancellor"
+   }
+  ],
+  "starts": [
+   "shu-han"
+  ]
+ },
+ {
+  "key": "battle-of-yiling",
+  "type": "event",
+  "title": "Battle of Yiling",
+  "time": "222",
+  "summary": "Liu Bei, seeking revenge for Guan Yu, was beaten when Lu Xun set fire to his line of camps; he died the next year.",
+  "importance": 6,
+  "location": "yiling",
+  "participants": [
+   {
+    "key": "liu-bei",
+    "role": "commander",
+    "side": "Shu"
+   },
+   {
+    "key": "lu-xun",
+    "role": "commander",
+    "side": "Wu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Wu",
+    "result": "won"
+   },
+   {
+    "name": "Shu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "northern-expeditions-of-zhuge-liang",
+  "type": "event",
+  "title": "Northern Expeditions of Zhuge Liang",
+  "time": "228..234",
+  "summary": "Zhuge Liang led five campaigns from Shu against Wei, held off each time by supply problems and Sima Yi.",
+  "importance": 7,
+  "location": "guanzhong",
+  "participants": [
+   {
+    "key": "zhuge-liang",
+    "role": "commander",
+    "side": "Shu"
+   },
+   {
+    "key": "sima-yi",
+    "role": "commander",
+    "side": "Wei"
+   },
+   {
+    "key": "jiang-wei",
+    "role": "officer",
+    "side": "Shu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Wei",
+    "result": "held"
+   },
+   {
+    "name": "Shu",
+    "result": "withdrew"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-wuzhang-plains",
+  "type": "event",
+  "title": "Battle of Wuzhang Plains",
+  "time": "234",
+  "summary": "Sima Yi refused to fight for a hundred days; Zhuge Liang fell ill and died in camp, and the Shu army went home.",
+  "importance": 6,
+  "location": "wuzhang-plains",
+  "parent": "northern-expeditions-of-zhuge-liang",
+  "participants": [
+   {
+    "key": "zhuge-liang",
+    "role": "commander",
+    "side": "Shu",
+    "outcome": "died"
+   },
+   {
+    "key": "sima-yi",
+    "role": "commander",
+    "side": "Wei"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Wei",
+    "result": "held"
+   },
+   {
+    "name": "Shu",
+    "result": "withdrew"
+   }
+  ],
+  "ends": [
+   "zhuge-liang"
+  ]
+ },
+ {
+  "key": "himiko-sends-envoys-to-wei",
+  "type": "event",
+  "title": "Himiko's embassy to Wei",
+  "time": "239",
+  "summary": "Queen Himiko's envoys reached Luoyang; Wei named her 'Queen of Wa, friend of Wei' and sent a gold seal and a hundred bronze mirrors.",
+  "importance": 6,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "himiko",
+    "role": "sender"
+   },
+   {
+    "key": "cao-fang",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "incident-at-the-gaoping-tombs",
+  "type": "event",
+  "title": "Incident at the Gaoping Tombs",
+  "time": "249-02-05",
+  "summary": "While the regent Cao Shuang visited the imperial tombs with the emperor, Sima Yi seized Luoyang; Cao Shuang surrendered and was killed with his clan.",
+  "importance": 7,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "sima-yi",
+    "role": "instigator"
+   },
+   {
+    "key": "cao-fang",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "killing-of-cao-mao",
+  "type": "event",
+  "title": "Killing of Cao Mao",
+  "time": "260-06-02",
+  "summary": "The young Wei emperor led his servants against Sima Zhao and was run through by one of Sima's officers.",
+  "importance": 5,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "cao-mao",
+    "role": "victim"
+   },
+   {
+    "key": "sima-zhao",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "cao-mao"
+  ]
+ },
+ {
+  "key": "execution-of-xi-kang",
+  "type": "event",
+  "title": "Execution of Xi Kang",
+  "time": "262",
+  "summary": "Sima Zhao had the poet Xi Kang executed; he played the zither one last time before his death.",
+  "importance": 5,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "xi-kang",
+    "role": "the person"
+   },
+   {
+    "key": "sima-zhao",
+    "role": "executioner"
+   }
+  ]
+ },
+ {
+  "key": "wei-conquest-of-shu",
+  "type": "event",
+  "title": "Wei conquest of Shu",
+  "time": "263",
+  "summary": "Deng Ai led an army over the mountains to Chengdu and Liu Shan surrendered; Zhong Hui and Jiang Wei rose and were killed the next year.",
+  "importance": 7,
+  "location": "ba-shu",
+  "participants": [
+   {
+    "key": "deng-ai",
+    "role": "commander",
+    "side": "Wei"
+   },
+   {
+    "key": "sima-zhao",
+    "role": "regent",
+    "side": "Wei"
+   },
+   {
+    "key": "jiang-wei",
+    "role": "commander",
+    "side": "Shu"
+   },
+   {
+    "key": "liu-shan",
+    "role": "ruler",
+    "side": "Shu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Wei",
+    "result": "won"
+   },
+   {
+    "name": "Shu",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "shu-han"
+  ]
+ },
+ {
+  "key": "sima-yan-founds-jin",
+  "type": "event",
+  "title": "Sima Yan founds the Jin dynasty",
+  "time": "266-02-08",
+  "summary": "Sima Yan made the last Wei emperor abdicate and proclaimed the Jin dynasty.",
+  "importance": 8,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-wu-of-jin",
+    "role": "ruler"
+   },
+   {
+    "key": "cao-huan",
+    "role": "abdicator"
+   }
+  ],
+  "starts": [
+   "jin-dynasty"
+  ],
+  "ends": [
+   "cao-wei"
+  ]
+ },
+ {
+  "key": "jin-conquest-of-wu",
+  "type": "event",
+  "title": "Jin conquest of Wu",
+  "time": "279..280",
+  "summary": "Jin armies and a fleet from Sichuan converged on Jianye; Sun Hao surrendered and China was one again.",
+  "importance": 7,
+  "location": "jiangdong",
+  "participants": [
+   {
+    "key": "emperor-wu-of-jin",
+    "role": "ruler",
+    "side": "Jin"
+   },
+   {
+    "key": "sun-hao",
+    "role": "ruler",
+    "side": "Wu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jin",
+    "result": "won"
+   },
+   {
+    "name": "Wu",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "eastern-wu"
+  ]
+ },
+ {
+  "key": "war-of-the-eight-princes",
+  "type": "event",
+  "title": "War of the Eight Princes",
+  "time": "291..306",
+  "summary": "Princes of the Sima family fought each other for control of the simple-minded Emperor Hui, wrecking the Jin state.",
+  "importance": 7,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "empress-jia-nanfeng",
+    "role": "instigator"
+   },
+   {
+    "key": "emperor-hui-of-jin",
+    "role": "ruler"
+   }
+  ]
  }
 ]

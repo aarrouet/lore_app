@@ -682,5 +682,115 @@
    "roman-republic"
   ],
   "event": "bar-kokhba-revolt"
+ },
+ {
+  "kind": "succession",
+  "date": "224",
+  "before": [
+   "parthian-kingdom"
+  ],
+  "after": [
+   "sasanian-empire"
+  ],
+  "event": "battle-of-hormozdgan"
+ },
+ {
+  "kind": "succession",
+  "date": "220",
+  "before": [
+   "eastern-han"
+  ],
+  "after": [
+   "cao-wei"
+  ],
+  "event": "abdication-of-emperor-xian"
+ },
+ {
+  "kind": "absorption",
+  "date": "263",
+  "before": [
+   "shu-han"
+  ],
+  "after": [
+   "cao-wei"
+  ],
+  "event": "wei-conquest-of-shu"
+ },
+ {
+  "kind": "succession",
+  "date": "266",
+  "before": [
+   "cao-wei"
+  ],
+  "after": [
+   "jin-dynasty"
+  ],
+  "event": "sima-yan-founds-jin"
+ },
+ {
+  "kind": "absorption",
+  "date": "280",
+  "before": [
+   "eastern-wu"
+  ],
+  "after": [
+   "jin-dynasty"
+  ],
+  "event": "jin-conquest-of-wu"
+ },
+ {
+  "kind": "breakaway",
+  "date": "260",
+  "before": [
+   "roman-republic"
+  ],
+  "after": [
+   "gallic-empire"
+  ],
+  "event": "founding-of-the-gallic-empire"
+ },
+ {
+  "kind": "absorption",
+  "date": "274",
+  "before": [
+   "gallic-empire"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "battle-of-chalons"
+ },
+ {
+  "kind": "absorption",
+  "date": "273",
+  "before": [
+   "palmyrene-empire"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "aurelians-war-against-palmyra"
+ },
+ {
+  "kind": "breakaway",
+  "date": "286",
+  "before": [
+   "roman-republic"
+  ],
+  "after": [
+   "carausian-empire"
+  ],
+  "event": "carausian-revolt"
+ },
+ {
+  "kind": "absorption",
+  "date": "296",
+  "before": [
+   "carausian-empire"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "recovery-of-britain"
  }
 ]
