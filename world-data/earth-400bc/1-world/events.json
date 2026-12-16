@@ -6450,5 +6450,4385 @@
   "fields": {
    "recurs": "Every four years at the second full moon after the summer solstice"
   }
+ },
+ {
+  "key": "third-century-bc",
+  "type": "era",
+  "title": "The Third Century BC",
+  "time": "-299..-200",
+  "summary": "The century of the Successor kingdoms, the Punic Wars, Ashoka and the unification of China.",
+  "importance": 10
+ },
+ {
+  "key": "hellenistic-period",
+  "type": "era",
+  "title": "Hellenistic period",
+  "time": "-322..-30",
+  "summary": "From Alexander's death to the fall of Ptolemaic Egypt, when Greek kings ruled from the Aegean to Bactria.",
+  "importance": 9
+ },
+ {
+  "key": "age-of-the-punic-wars",
+  "type": "era",
+  "title": "Age of the Punic Wars",
+  "time": "-263..-145",
+  "summary": "The three wars in which Rome destroyed the power of Carthage.",
+  "importance": 8
+ },
+ {
+  "key": "qin-dynasty",
+  "type": "era",
+  "title": "Qin dynasty",
+  "time": "-220..-205",
+  "summary": "The fifteen years of the first Chinese empire.",
+  "importance": 8
+ },
+ {
+  "key": "western-han",
+  "type": "era",
+  "title": "Western Han",
+  "time": "-201..-8",
+  "summary": "The first half of the Han dynasty, ruled from Chang'an.",
+  "importance": 8
+ },
+ {
+  "key": "ashokan-age",
+  "type": "era",
+  "title": "Age of Ashoka",
+  "time": "c.-267..-231",
+  "summary": "The reign of Ashoka, when Buddhism spread across India and to Lanka.",
+  "importance": 7
+ },
+ {
+  "key": "death-of-ptolemy-i",
+  "type": "event",
+  "title": "Death of Ptolemy I",
+  "time": "-281",
+  "summary": "Ptolemy I died in his bed at about 84, having already made his son Ptolemy II co-ruler.",
+  "importance": 7,
+  "location": "alexandria",
+  "participants": [
+   {
+    "key": "ptolemy-i",
+    "role": "the person"
+   },
+   {
+    "key": "ptolemy-ii",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "ptolemy-i"
+  ]
+ },
+ {
+  "key": "battle-of-corupedium",
+  "type": "event",
+  "title": "Battle of Corupedium",
+  "time": "-280",
+  "summary": "Seleucus I beat and killed Lysimachus, the last battle between Alexander's companions.",
+  "importance": 8,
+  "location": "corupedium",
+  "parent": "wars-of-the-diadochi",
+  "participants": [
+   {
+    "key": "seleucus-i",
+    "role": "commander",
+    "side": "Seleucus"
+   },
+   {
+    "key": "lysimachus",
+    "role": "commander",
+    "side": "Lysimachus",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucus",
+    "result": "won"
+   },
+   {
+    "name": "Lysimachus",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "lysimachus",
+   "kingdom-of-lysimachus"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "seleucus-i"
+   }
+  }
+ },
+ {
+  "key": "murder-of-seleucus-i",
+  "type": "event",
+  "title": "Murder of Seleucus I",
+  "time": "-280-09",
+  "summary": "As he crossed into Europe to take Macedon, Seleucus was stabbed by Ptolemy Keraunos near Lysimachia.",
+  "importance": 8,
+  "location": "lysimachia",
+  "participants": [
+   {
+    "key": "seleucus-i",
+    "role": "victim"
+   },
+   {
+    "key": "ptolemy-keraunos",
+    "role": "plotter"
+   },
+   {
+    "key": "antiochus-i",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "seleucus-i"
+  ]
+ },
+ {
+  "key": "gallic-invasion-of-greece",
+  "type": "event",
+  "title": "Gallic invasion of the Balkans",
+  "time": "-279..-276",
+  "summary": "Celtic armies overran Macedon and Thrace, killed Ptolemy Keraunos and attacked Delphi.",
+  "importance": 8,
+  "location": "greece",
+  "participants": [
+   {
+    "key": "brennus-of-279",
+    "role": "leader"
+   },
+   {
+    "key": "bolgios",
+    "role": "leader"
+   },
+   {
+    "key": "ptolemy-keraunos",
+    "role": "victim"
+   },
+   {
+    "key": "aetolian-league",
+    "role": "loyalist"
+   },
+   {
+    "key": "antigonus-ii",
+    "role": "loyalist"
+   }
+  ],
+  "places": [
+   {
+    "key": "macedonia",
+    "role": "theatre"
+   },
+   {
+    "key": "thrace",
+    "role": "theatre"
+   },
+   {
+    "key": "delphi",
+    "role": "destination"
+   }
+  ],
+  "body": "In 280 BC several Celtic hosts moved south from the Danube. [[bolgios]] defeated and beheaded [[ptolemy-keraunos]] early in 279 BC and Macedon fell into anarchy. [[brennus-of-279|Brennus]] forced the pass of [[thermopylae]] and in winter attacked [[delphi]]; Greek tradition says that Apollo defended his shrine with thunder, earthquake and snow, while the Aetolians and Phocians harassed the Gauls. Brennus, wounded, killed himself. The survivors founded the [[kingdom-of-tylis]] in Thrace or crossed into Asia as the [[galatians]]. In 277 BC [[antigonus-ii]] destroyed a Gallic army at Lysimachia and won Macedon."
+ },
+ {
+  "key": "death-of-ptolemy-keraunos",
+  "type": "event",
+  "title": "Death of Ptolemy Keraunos",
+  "time": "-278",
+  "summary": "The king of Macedon was captured and beheaded by Bolgios' Gauls.",
+  "importance": 6,
+  "location": "macedonia",
+  "parent": "gallic-invasion-of-greece",
+  "participants": [
+   {
+    "key": "ptolemy-keraunos",
+    "role": "the person"
+   },
+   {
+    "key": "bolgios",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "ptolemy-keraunos"
+  ]
+ },
+ {
+  "key": "gallic-attack-on-delphi",
+  "type": "event",
+  "title": "Gallic attack on Delphi",
+  "time": "-278",
+  "summary": "Brennus' Gauls were thrown back from Delphi in a winter storm; Brennus killed himself.",
+  "importance": 7,
+  "location": "delphi-pass",
+  "parent": "gallic-invasion-of-greece",
+  "participants": [
+   {
+    "key": "brennus-of-279",
+    "role": "commander",
+    "side": "Gauls",
+    "outcome": "killed"
+   },
+   {
+    "key": "aetolian-league",
+    "role": "combatant",
+    "side": "Greeks"
+   },
+   {
+    "key": "phocian-league",
+    "role": "combatant",
+    "side": "Greeks"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Gauls",
+    "result": "lost"
+   },
+   {
+    "name": "Greeks",
+    "result": "won"
+   }
+  ],
+  "ends": [
+   "brennus-of-279"
+  ],
+  "body": "The Delphians founded a festival, the Soteria, to thank Apollo for the deliverance; the story of the god's intervention is told by Pausanias."
+ },
+ {
+  "key": "battle-of-lysimachia",
+  "type": "event",
+  "title": "Battle of Lysimachia",
+  "time": "-276",
+  "summary": "Antigonus Gonatas ambushed and destroyed a Gallic army, which won him the throne of Macedon.",
+  "importance": 6,
+  "location": "lysimachia",
+  "parent": "gallic-invasion-of-greece",
+  "participants": [
+   {
+    "key": "antigonus-ii",
+    "role": "commander",
+    "side": "Antigonus"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Antigonus",
+    "result": "won"
+   },
+   {
+    "name": "Gauls",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "galatians-cross-into-asia",
+  "type": "event",
+  "title": "Galatians cross into Asia",
+  "time": "-277",
+  "summary": "Hired by Nicomedes I, the Celtic bands of Leonnorius and Lutarius crossed into Anatolia and raided it for decades.",
+  "importance": 7,
+  "location": "bithynia",
+  "participants": [
+   {
+    "key": "leonnorius",
+    "role": "leader"
+   },
+   {
+    "key": "nicomedes-i",
+    "role": "host"
+   }
+  ],
+  "places": [
+   {
+    "key": "galatia",
+    "role": "destination"
+   }
+  ],
+  "starts": [
+   "galatians"
+  ]
+ },
+ {
+  "key": "elephant-battle",
+  "type": "event",
+  "title": "Elephant Battle",
+  "time": "c.-274",
+  "summary": "Antiochus I's sixteen war elephants routed the Galatians, earning him the name Soter (date c.275–268 BC).",
+  "importance": 6,
+  "location": "phrygia",
+  "participants": [
+   {
+    "key": "antiochus-i",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "galatians",
+    "role": "combatant",
+    "side": "Galatians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "won"
+   },
+   {
+    "name": "Galatians",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "war-elephants",
+    "role": "found"
+   }
+  ]
+ },
+ {
+  "key": "syrian-wars",
+  "type": "event",
+  "title": "Syrian Wars",
+  "time": "-273..-167",
+  "summary": "Six wars between the Ptolemies and the Seleucids for Coele-Syria and the Aegean coasts.",
+  "importance": 8,
+  "location": "levant",
+  "participants": [
+   {
+    "key": "ptolemaic-kingdom",
+    "role": "combatant",
+    "side": "Ptolemies"
+   },
+   {
+    "key": "seleucid-empire",
+    "role": "combatant",
+    "side": "Seleucids"
+   }
+  ],
+  "body": "Ptolemy I had taken Coele-Syria (southern Syria, Phoenicia and Judea) after [[battle-of-ipsus|Ipsus]], though it had been promised to [[seleucus-i]]. Over a century the two houses fought for it in six wars: the [[first-syrian-war|First]] (274–271 BC) and [[second-syrian-war|Second]] (260–253 BC), the [[third-syrian-war|Third]] or Laodicean War (246–241 BC), when [[ptolemy-iii]] marched to Babylon, the [[fourth-syrian-war|Fourth]] (219–217 BC), decided at [[battle-of-raphia|Raphia]], and the [[fifth-syrian-war|Fifth]] (202–195 BC), when [[antiochus-iii]] won Coele-Syria at [[battle-of-panium|Panium]]. A sixth war (170–168 BC) lies after this world."
+ },
+ {
+  "key": "first-syrian-war",
+  "type": "event",
+  "title": "First Syrian War",
+  "time": "-273..-270",
+  "summary": "Ptolemy II held Coele-Syria and the coasts of Asia Minor against Antiochus I.",
+  "importance": 6,
+  "location": "levant",
+  "parent": "syrian-wars",
+  "participants": [
+   {
+    "key": "ptolemy-ii",
+    "role": "commander",
+    "side": "Ptolemies"
+   },
+   {
+    "key": "antiochus-i",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "magas-of-cyrene",
+    "role": "ally",
+    "side": "Seleucids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ptolemies",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "second-syrian-war",
+  "type": "event",
+  "title": "Second Syrian War",
+  "time": "-259..-252",
+  "summary": "Antiochus II won back coastal Asia Minor; peace was sealed by his marriage to Berenice Phernophorus.",
+  "importance": 5,
+  "location": "ionia",
+  "parent": "syrian-wars",
+  "participants": [
+   {
+    "key": "ptolemy-ii",
+    "role": "commander",
+    "side": "Ptolemies"
+   },
+   {
+    "key": "antiochus-ii",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "antigonus-ii",
+    "role": "ally",
+    "side": "Seleucids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ptolemies",
+    "result": "lost"
+   },
+   {
+    "name": "Seleucids",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "third-syrian-war",
+  "type": "event",
+  "title": "Third Syrian War",
+  "time": "-245..-240",
+  "summary": "After Antiochus II's death his wives' quarrel let Ptolemy III invade Syria and reach Babylon.",
+  "importance": 6,
+  "location": "syria",
+  "parent": "syrian-wars",
+  "participants": [
+   {
+    "key": "ptolemy-iii",
+    "role": "commander",
+    "side": "Ptolemies"
+   },
+   {
+    "key": "seleucus-ii",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "laodice-i",
+    "role": "instigator",
+    "side": "Seleucids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ptolemies",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   }
+  ],
+  "body": "When [[antiochus-ii]] died in 246 BC, his divorced first wife [[laodice-i]] claimed the throne for her son [[seleucus-ii]], and her partisans murdered his second wife Berenice, sister of [[ptolemy-iii]], with her infant son. Ptolemy invaded, marched to [[babylon]] (a Babylonian chronicle describes the fighting) and brought back statues of Egyptian gods taken by the Persians, winning the name Euergetes, 'Benefactor'. Egypt kept Seleucia Pieria until 219 BC."
+ },
+ {
+  "key": "fourth-syrian-war",
+  "type": "event",
+  "title": "Fourth Syrian War",
+  "time": "-218..-216",
+  "summary": "Antiochus III invaded Coele-Syria but was beaten at Raphia.",
+  "importance": 6,
+  "location": "levant",
+  "parent": "syrian-wars",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "ptolemy-iv",
+    "role": "commander",
+    "side": "Ptolemies"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   },
+   {
+    "name": "Ptolemies",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-raphia",
+  "type": "event",
+  "title": "Battle of Raphia",
+  "time": "-216-06",
+  "summary": "Ptolemy IV, with 20,000 newly armed Egyptians in his phalanx, beat Antiochus III in one of the largest battles of the age; African and Indian elephants met in combat.",
+  "importance": 8,
+  "location": "raphia-field",
+  "parent": "fourth-syrian-war",
+  "participants": [
+   {
+    "key": "ptolemy-iv",
+    "role": "commander",
+    "side": "Ptolemies"
+   },
+   {
+    "key": "antiochus-iii",
+    "role": "commander",
+    "side": "Seleucids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ptolemies",
+    "result": "won",
+    "forces": 75000
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost",
+    "forces": 68000
+   }
+  ],
+  "things": [
+   {
+    "key": "war-elephants",
+    "role": "found"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "ptolemy-iv"
+   },
+   "casualties": 12000
+  }
+ },
+ {
+  "key": "fifth-syrian-war",
+  "type": "event",
+  "title": "Fifth Syrian War",
+  "time": "-201..-194",
+  "summary": "Antiochus III took Coele-Syria from the boy king Ptolemy V.",
+  "importance": 6,
+  "location": "levant",
+  "parent": "syrian-wars",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "ptolemy-v",
+    "role": "combatant",
+    "side": "Ptolemies"
+   },
+   {
+    "key": "philip-v",
+    "role": "ally",
+    "side": "Seleucids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "won"
+   },
+   {
+    "name": "Ptolemies",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-panium",
+  "type": "event",
+  "title": "Battle of Panium",
+  "time": "-199",
+  "summary": "Antiochus III's cataphracts and elephants routed the Ptolemaic general Scopas at the springs of the Jordan; Coele-Syria passed to the Seleucids.",
+  "importance": 7,
+  "location": "panium-field",
+  "parent": "fifth-syrian-war",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "ptolemaic-kingdom",
+    "role": "combatant",
+    "side": "Ptolemies"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "won",
+    "forces": 60000
+   },
+   {
+    "name": "Ptolemies",
+    "result": "lost"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "antiochus-iii"
+   }
+  }
+ },
+ {
+  "key": "chremonidean-war",
+  "type": "event",
+  "title": "Chremonidean War",
+  "time": "-266..-260",
+  "summary": "Athens and Sparta, backed by Ptolemy II, fought Antigonus Gonatas; Athens surrendered and received a Macedonian garrison.",
+  "importance": 6,
+  "location": "attica",
+  "participants": [
+   {
+    "key": "chremonides",
+    "role": "instigator",
+    "side": "Allies"
+   },
+   {
+    "key": "athens-state",
+    "role": "combatant",
+    "side": "Allies"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Allies"
+   },
+   {
+    "key": "areus-i",
+    "role": "commander",
+    "side": "Allies",
+    "outcome": "killed"
+   },
+   {
+    "key": "ptolemy-ii",
+    "role": "ally",
+    "side": "Allies"
+   },
+   {
+    "key": "antigonus-ii",
+    "role": "commander",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Allies",
+    "result": "lost"
+   },
+   {
+    "name": "Macedon",
+    "result": "won"
+   }
+  ],
+  "ends": [
+   "areus-i"
+  ]
+ },
+ {
+  "key": "aratus-frees-sicyon",
+  "type": "event",
+  "title": "Aratus frees Sicyon",
+  "time": "-250",
+  "summary": "Aratus, aged twenty, overthrew the tyrant of Sicyon by a night attack and brought the city into the Achaean League.",
+  "importance": 5,
+  "location": "sicyon",
+  "participants": [
+   {
+    "key": "aratus",
+    "role": "leader"
+   },
+   {
+    "key": "achaean-league",
+    "role": "beneficiary"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-acrocorinth",
+  "type": "event",
+  "title": "Capture of Acrocorinth",
+  "time": "-242",
+  "summary": "Aratus seized the citadel of Corinth from its Macedonian garrison by a night climb.",
+  "importance": 6,
+  "location": "corinth",
+  "participants": [
+   {
+    "key": "aratus",
+    "role": "commander",
+    "side": "Achaeans"
+   },
+   {
+    "key": "achaean-league",
+    "role": "combatant",
+    "side": "Achaeans"
+   },
+   {
+    "key": "antigonus-ii",
+    "role": "victim",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Achaeans",
+    "result": "won"
+   },
+   {
+    "name": "Macedon",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "reforms-of-agis-iv",
+  "type": "event",
+  "title": "Reforms of Agis IV",
+  "time": "-242..-240",
+  "summary": "Agis IV proposed cancelling debts and sharing out Spartan land; he was overthrown and strangled with his mother and grandmother.",
+  "importance": 6,
+  "location": "sparta",
+  "participants": [
+   {
+    "key": "agis-iv",
+    "role": "instigator"
+   },
+   {
+    "key": "leonidas-ii",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "agis-iv"
+  ]
+ },
+ {
+  "key": "cleomenean-war",
+  "type": "event",
+  "title": "Cleomenean War",
+  "time": "-228..-221",
+  "summary": "Cleomenes III of Sparta fought the Achaean League until Antigonus Doson crushed him at Sellasia.",
+  "importance": 7,
+  "location": "arcadia",
+  "participants": [
+   {
+    "key": "cleomenes-iii",
+    "role": "commander",
+    "side": "Sparta"
+   },
+   {
+    "key": "sparta-state",
+    "role": "combatant",
+    "side": "Sparta"
+   },
+   {
+    "key": "aratus",
+    "role": "commander",
+    "side": "Achaeans"
+   },
+   {
+    "key": "achaean-league",
+    "role": "combatant",
+    "side": "Achaeans"
+   },
+   {
+    "key": "antigonus-iii",
+    "role": "commander",
+    "side": "Achaeans"
+   },
+   {
+    "key": "ptolemy-iii",
+    "role": "ally",
+    "side": "Sparta"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sparta",
+    "result": "lost"
+   },
+   {
+    "name": "Achaeans",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "cleomenes-coup",
+  "type": "event",
+  "title": "Coup of Cleomenes III",
+  "time": "-226",
+  "summary": "Cleomenes killed the ephors, abolished their office, cancelled debts and redistributed the land.",
+  "importance": 6,
+  "location": "sparta",
+  "parent": "cleomenean-war",
+  "participants": [
+   {
+    "key": "cleomenes-iii",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-sellasia",
+  "type": "event",
+  "title": "Battle of Sellasia",
+  "time": "-221-07",
+  "summary": "Antigonus Doson and the Achaeans destroyed Cleomenes' army; Macedonian troops entered Sparta for the first time.",
+  "importance": 7,
+  "location": "sellasia-field",
+  "parent": "cleomenean-war",
+  "participants": [
+   {
+    "key": "antigonus-iii",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "philopoemen",
+    "role": "combatant",
+    "side": "Macedon"
+   },
+   {
+    "key": "cleomenes-iii",
+    "role": "commander",
+    "side": "Sparta",
+    "outcome": "fled"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "won",
+    "forces": 29000
+   },
+   {
+    "name": "Sparta",
+    "result": "lost",
+    "forces": 20000
+   }
+  ]
+ },
+ {
+  "key": "social-war-220",
+  "type": "event",
+  "title": "Social War of 220 BC",
+  "time": "-219..-216",
+  "summary": "Philip V and the Achaeans fought the Aetolian League; the Peace of Naupactus ended it.",
+  "importance": 5,
+  "location": "greece",
+  "participants": [
+   {
+    "key": "philip-v",
+    "role": "commander",
+    "side": "Hellenic Alliance"
+   },
+   {
+    "key": "achaean-league",
+    "role": "combatant",
+    "side": "Hellenic Alliance"
+   },
+   {
+    "key": "aetolian-league",
+    "role": "combatant",
+    "side": "Aetolians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hellenic Alliance",
+    "result": "won"
+   },
+   {
+    "name": "Aetolians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-macedonian-war",
+  "type": "event",
+  "title": "First Macedonian War",
+  "time": "-213..-204",
+  "summary": "Philip V's alliance with Hannibal brought Rome and the Aetolians into war with Macedon; it ended at Phoenice.",
+  "importance": 6,
+  "location": "illyria",
+  "participants": [
+   {
+    "key": "philip-v",
+    "role": "commander",
+    "side": "Macedon"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "aetolian-league",
+    "role": "ally",
+    "side": "Rome"
+   },
+   {
+    "key": "attalus-i",
+    "role": "ally",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Macedon",
+    "result": "draw"
+   },
+   {
+    "name": "Rome",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "first-illyrian-war",
+  "type": "event",
+  "title": "First Illyrian War",
+  "time": "-228..-227",
+  "summary": "Rome sent its fleet across the Adriatic against Queen Teuta's pirates; Teuta submitted.",
+  "importance": 6,
+  "location": "illyria",
+  "participants": [
+   {
+    "key": "teuta",
+    "role": "commander",
+    "side": "Illyrians"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "ardiaean-kingdom",
+    "role": "combatant",
+    "side": "Illyrians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Illyrians",
+    "result": "lost"
+   },
+   {
+    "name": "Rome",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "earthquake-of-226",
+  "type": "event",
+  "title": "Rhodes earthquake",
+  "time": "-225",
+  "summary": "An earthquake threw down the Colossus of Rhodes, broken at the knees; the Rhodians left it lying on oracular advice.",
+  "importance": 6,
+  "location": "rhodes",
+  "participants": [
+   {
+    "key": "rhodes-state",
+    "role": "victim"
+   }
+  ],
+  "places": [
+   {
+    "key": "colossus-of-rhodes",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "war-of-the-brothers",
+  "type": "event",
+  "title": "War of the Brothers",
+  "time": "c.-238..c.-235",
+  "summary": "Antiochus Hierax fought his brother Seleucus II for Seleucid Anatolia and beat him at Ancyra with Galatian help.",
+  "importance": 5,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "antiochus-hierax",
+    "role": "commander",
+    "side": "Hierax"
+   },
+   {
+    "key": "seleucus-ii",
+    "role": "commander",
+    "side": "Seleucus"
+   },
+   {
+    "key": "galatians",
+    "role": "mercenary",
+    "side": "Hierax"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hierax",
+    "result": "won"
+   },
+   {
+    "name": "Seleucus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "attalus-beats-the-galatians",
+  "type": "event",
+  "title": "Attalus I beats the Galatians",
+  "time": "c.-237",
+  "summary": "Attalus I defeated the Galatians near Pergamon and took the title of king; the 'Dying Gaul' statues celebrated it.",
+  "importance": 6,
+  "location": "mysia",
+  "participants": [
+   {
+    "key": "attalus-i",
+    "role": "commander",
+    "side": "Pergamon"
+   },
+   {
+    "key": "galatians",
+    "role": "combatant",
+    "side": "Galatians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Pergamon",
+    "result": "won"
+   },
+   {
+    "name": "Galatians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "secession-of-bactria",
+  "type": "event",
+  "title": "Secession of Bactria",
+  "time": "c.-249",
+  "summary": "The satrap Diodotus made himself king of Bactria (date between about 256 and 239 BC).",
+  "importance": 6,
+  "location": "bactra",
+  "participants": [
+   {
+    "key": "diodotus-i",
+    "role": "leader"
+   }
+  ],
+  "starts": [
+   "greco-bactrian-kingdom"
+  ]
+ },
+ {
+  "key": "parni-conquest-of-parthia",
+  "type": "event",
+  "title": "Parni conquest of Parthia",
+  "time": "c.-237",
+  "summary": "Arsaces and the Parni nomads killed the rebel satrap Andragoras and took Parthia.",
+  "importance": 7,
+  "location": "parthia",
+  "participants": [
+   {
+    "key": "arsaces-i",
+    "role": "commander",
+    "side": "Parni"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parni",
+    "result": "gained land"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-molon",
+  "type": "event",
+  "title": "Revolt of Molon",
+  "time": "-221..-219",
+  "summary": "Molon, satrap of Media, rebelled against the young Antiochus III and was defeated.",
+  "importance": 5,
+  "location": "media",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "loyalist"
+   }
+  ]
+ },
+ {
+  "key": "anabasis-of-antiochus-iii",
+  "type": "event",
+  "title": "Eastern expedition of Antiochus III",
+  "time": "-211..-204",
+  "summary": "Antiochus III reasserted Seleucid rule over Armenia, Parthia and Bactria and reached India.",
+  "importance": 7,
+  "location": "iranian-plateau",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "arsaces-ii",
+    "role": "commander",
+    "side": "Parthians"
+   },
+   {
+    "key": "euthydemus-i",
+    "role": "commander",
+    "side": "Bactrians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-bactra",
+  "type": "event",
+  "title": "Siege of Bactra",
+  "time": "-207..-205",
+  "summary": "Antiochus III besieged Euthydemus in Bactra for two years, then made peace and recognised him as king.",
+  "importance": 5,
+  "location": "bactra",
+  "parent": "anabasis-of-antiochus-iii",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "euthydemus-i",
+    "role": "commander",
+    "side": "Bactrians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "draw"
+   },
+   {
+    "name": "Bactrians",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "septuagint-translation",
+  "type": "event",
+  "title": "Translation of the Septuagint",
+  "time": "c.-269..c.-249",
+  "summary": "Jewish scholars in Alexandria translated the Torah into Greek; the legend of 72 translators is told in the Letter of Aristeas.",
+  "importance": 6,
+  "location": "alexandria",
+  "participants": [
+   {
+    "key": "ptolemy-ii",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "septuagint",
+    "role": "created"
+   }
+  ]
+ },
+ {
+  "key": "eratosthenes-measures-the-earth",
+  "type": "event",
+  "title": "Eratosthenes measures the Earth",
+  "time": "c.-239",
+  "summary": "From the Sun's angle at Syene and Alexandria, Eratosthenes estimated the Earth's circumference at 252,000 stadia.",
+  "importance": 7,
+  "location": "alexandria",
+  "participants": [
+   {
+    "key": "eratosthenes",
+    "role": "discoverer"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-colossus",
+  "type": "event",
+  "title": "Building of the Colossus of Rhodes",
+  "time": "-291..-279",
+  "summary": "Chares of Lindos cast the bronze Helios with money from Demetrius' abandoned siege engines.",
+  "importance": 6,
+  "location": "rhodes",
+  "participants": [
+   {
+    "key": "rhodes-state",
+    "role": "builder"
+   }
+  ],
+  "starts": [
+   "colossus-of-rhodes"
+  ]
+ },
+ {
+  "key": "death-of-pyrrhus",
+  "type": "event",
+  "title": "Death of Pyrrhus",
+  "time": "-271",
+  "summary": "Fighting in the streets of Argos, Pyrrhus was stunned by a roof-tile thrown by a woman and killed.",
+  "importance": 7,
+  "location": "argos",
+  "participants": [
+   {
+    "key": "pyrrhus",
+    "role": "the person"
+   },
+   {
+    "key": "antigonus-ii",
+    "role": "witness"
+   }
+  ],
+  "ends": [
+   "pyrrhus"
+  ]
+ },
+ {
+  "key": "pyrrhic-war",
+  "type": "event",
+  "title": "Pyrrhic War",
+  "time": "-279..-274",
+  "summary": "Pyrrhus of Epirus came to help Tarentum against Rome, won two costly battles and left after Beneventum.",
+  "importance": 8,
+  "location": "magna-graecia",
+  "participants": [
+   {
+    "key": "pyrrhus",
+    "role": "commander",
+    "side": "Pyrrhus"
+   },
+   {
+    "key": "tarentum-state",
+    "role": "ally",
+    "side": "Pyrrhus"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "carthage-state",
+    "role": "ally",
+    "side": "Rome"
+   },
+   {
+    "key": "fabricius-luscinus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "curius-dentatus",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Pyrrhus",
+    "result": "lost"
+   },
+   {
+    "name": "Rome",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-heraclea",
+  "type": "event",
+  "title": "Battle of Heraclea",
+  "time": "-279",
+  "summary": "Pyrrhus' phalanx and elephants beat the consul Laevinus, the Romans' first sight of elephants.",
+  "importance": 7,
+  "location": "heraclea-field",
+  "parent": "pyrrhic-war",
+  "participants": [
+   {
+    "key": "pyrrhus",
+    "role": "commander",
+    "side": "Pyrrhus"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Pyrrhus",
+    "result": "won",
+    "forces": 30000
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 30000
+   }
+  ],
+  "things": [
+   {
+    "key": "war-elephants",
+    "role": "found"
+   }
+  ]
+ },
+ {
+  "key": "speech-of-appius-claudius",
+  "type": "event",
+  "title": "Speech of Appius Claudius against peace",
+  "time": "-279",
+  "summary": "The old blind censor had himself carried into the Senate to stop peace with Pyrrhus.",
+  "importance": 5,
+  "location": "rome",
+  "parent": "pyrrhic-war",
+  "participants": [
+   {
+    "key": "appius-claudius-caecus",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-asculum",
+  "type": "event",
+  "title": "Battle of Asculum",
+  "time": "-278",
+  "summary": "Pyrrhus beat the Romans again but lost so many men he said another such victory would ruin him.",
+  "importance": 7,
+  "location": "asculum-field",
+  "parent": "pyrrhic-war",
+  "participants": [
+   {
+    "key": "pyrrhus",
+    "role": "commander",
+    "side": "Pyrrhus"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Pyrrhus",
+    "result": "won",
+    "forces": 40000
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 40000
+   }
+  ]
+ },
+ {
+  "key": "pyrrhus-in-sicily",
+  "type": "event",
+  "title": "Pyrrhus in Sicily",
+  "time": "-277..-275",
+  "summary": "Pyrrhus fought Carthage in Sicily, took Eryx but failed at Lilybaeum and alienated the Greek cities.",
+  "importance": 6,
+  "location": "sicily",
+  "parent": "pyrrhic-war",
+  "participants": [
+   {
+    "key": "pyrrhus",
+    "role": "commander",
+    "side": "Pyrrhus"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Pyrrhus",
+    "result": "lost"
+   },
+   {
+    "name": "Carthage",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-beneventum",
+  "type": "event",
+  "title": "Battle of Beneventum",
+  "time": "-274",
+  "summary": "Manius Curius Dentatus beat Pyrrhus, who returned to Epirus; the Romans renamed Maleventum 'Beneventum'.",
+  "importance": 7,
+  "location": "beneventum-field",
+  "parent": "pyrrhic-war",
+  "participants": [
+   {
+    "key": "curius-dentatus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "pyrrhus",
+    "role": "commander",
+    "side": "Pyrrhus"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Pyrrhus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-tarentum",
+  "type": "event",
+  "title": "Surrender of Tarentum",
+  "time": "-271",
+  "summary": "Pyrrhus' garrison handed Tarentum to Rome, completing the Roman conquest of southern Italy.",
+  "importance": 6,
+  "location": "tarentum",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "beneficiary"
+   },
+   {
+    "key": "tarentum-state",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "roman-embassy-to-ptolemy",
+  "type": "event",
+  "title": "Embassies of Rome and Ptolemy II",
+  "time": "-272",
+  "summary": "Ptolemy II and Rome exchanged embassies, the first contact between Rome and a Hellenistic great power.",
+  "importance": 4,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "ptolemy-ii",
+    "role": "signatory"
+   },
+   {
+    "key": "roman-republic",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "first-punic-war",
+  "type": "event",
+  "title": "First Punic War",
+  "time": "-263..-240",
+  "summary": "Rome and Carthage fought 23 years for Sicily; Rome built its first great fleets and won.",
+  "importance": 9,
+  "location": "sicily",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   },
+   {
+    "key": "hiero-ii",
+    "role": "ally",
+    "side": "Rome"
+   },
+   {
+    "key": "gaius-duilius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "regulus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "lutatius-catulus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "hamilcar-barca",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "xanthippus",
+    "role": "mercenary",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost"
+   }
+  ],
+  "body": "The war began in 264 BC when the Mamertines of [[messana]], a band of Campanian mercenaries, asked both Carthage and Rome for help against [[hiero-ii]]. Rome sent an army across the strait; Hiero soon changed sides.\n\nRome, a land power, built a fleet of 100 quinqueremes in 60 days in 260 BC, copying a wrecked Carthaginian ship, and with the corvus boarding bridge won at [[battle-of-mylae|Mylae]] and [[battle-of-ecnomus|Ecnomus]]. [[regulus]] invaded Africa but was destroyed by [[xanthippus]] at the [[battle-of-the-bagradas|Bagradas]] in 255 BC, and storms sank whole Roman fleets.\n\nThe war then settled into sieges of Lilybaeum and Drepana and the guerrilla of [[hamilcar-barca]] in western Sicily. With a fleet paid for by private loans, [[lutatius-catulus]] destroyed the Carthaginian relief convoy off the [[battle-of-the-aegates-islands|Aegates Islands]] in 241 BC. Carthage gave up Sicily and paid 3,200 talents; Sicily became Rome's first overseas possession."
+ },
+ {
+  "key": "siege-of-agrigentum",
+  "type": "event",
+  "title": "Siege of Agrigentum",
+  "time": "-261..-260",
+  "summary": "Rome besieged and sacked Agrigentum, selling 25,000 inhabitants.",
+  "importance": 5,
+  "location": "agrigentum",
+  "parent": "first-punic-war",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mylae",
+  "type": "event",
+  "title": "Battle of Mylae",
+  "time": "-259",
+  "summary": "Gaius Duilius used the corvus to turn a sea fight into a land battle and won Rome's first naval victory.",
+  "importance": 7,
+  "location": "mylae",
+  "parent": "first-punic-war",
+  "participants": [
+   {
+    "key": "gaius-duilius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "corvus",
+    "role": "created"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "gaius-duilius"
+   }
+  }
+ },
+ {
+  "key": "battle-of-ecnomus",
+  "type": "event",
+  "title": "Battle of Ecnomus",
+  "time": "-255",
+  "summary": "Some 680 warships and perhaps 290,000 men met off Sicily; Rome won and sailed for Africa.",
+  "importance": 6,
+  "location": "ecnomus",
+  "parent": "first-punic-war",
+  "participants": [
+   {
+    "key": "regulus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 140000
+   },
+   {
+    "name": "Carthage",
+    "result": "lost",
+    "forces": 150000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-bagradas",
+  "type": "event",
+  "title": "Battle of the Bagradas",
+  "time": "-254",
+  "summary": "Xanthippus' elephants and cavalry destroyed Regulus' army; Regulus was captured.",
+  "importance": 6,
+  "location": "bagradas-field",
+  "parent": "first-punic-war",
+  "participants": [
+   {
+    "key": "xanthippus",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "regulus",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Carthage",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 15000
+   }
+  ],
+  "things": [
+   {
+    "key": "war-elephants",
+    "role": "found"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-drepana",
+  "type": "event",
+  "title": "Battle of Drepana",
+  "time": "-248",
+  "summary": "Publius Claudius Pulcher, who had thrown the sacred chickens overboard, lost most of his fleet.",
+  "importance": 5,
+  "location": "drepana",
+  "parent": "first-punic-war",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "lost"
+   },
+   {
+    "name": "Carthage",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-aegates-islands",
+  "type": "event",
+  "title": "Battle of the Aegates Islands",
+  "time": "-240-03",
+  "summary": "Lutatius Catulus caught the heavily laden Carthaginian fleet and ended the First Punic War.",
+  "importance": 7,
+  "location": "aegates",
+  "parent": "first-punic-war",
+  "participants": [
+   {
+    "key": "lutatius-catulus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 200
+   },
+   {
+    "name": "Carthage",
+    "result": "lost",
+    "forces": 250
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "lutatius-catulus"
+   }
+  }
+ },
+ {
+  "key": "treaty-of-lutatius",
+  "type": "event",
+  "title": "Treaty of Lutatius",
+  "time": "-240",
+  "summary": "Carthage evacuated Sicily and agreed to pay 3,200 talents over ten years.",
+  "importance": 7,
+  "location": "western-sicily",
+  "participants": [
+   {
+    "key": "lutatius-catulus",
+    "role": "signatory",
+    "side": "Rome"
+   },
+   {
+    "key": "hamilcar-barca",
+    "role": "signatory",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "gained land"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost land"
+   }
+  ]
+ },
+ {
+  "key": "first-latin-play",
+  "type": "event",
+  "title": "First Latin play",
+  "time": "-239",
+  "summary": "At the Roman Games Livius Andronicus staged a Latin version of a Greek play, the beginning of Latin literature.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "livius-andronicus",
+    "role": "creator"
+   }
+  ]
+ },
+ {
+  "key": "mercenary-war",
+  "type": "event",
+  "title": "Mercenary War",
+  "time": "-240..-236",
+  "summary": "Carthage's unpaid mercenaries and the Libyan towns rose against it; Hamilcar crushed them with great cruelty.",
+  "importance": 7,
+  "location": "carthaginian-africa",
+  "participants": [
+   {
+    "key": "hamilcar-barca",
+    "role": "loyalist"
+   },
+   {
+    "key": "hanno-ii-the-great",
+    "role": "loyalist"
+   },
+   {
+    "key": "carthage-state",
+    "role": "loyalist"
+   }
+  ]
+ },
+ {
+  "key": "roman-seizure-of-sardinia",
+  "type": "event",
+  "title": "Roman seizure of Sardinia",
+  "time": "-237",
+  "summary": "Rome took Sardinia and Corsica from a weakened Carthage and raised the indemnity by 1,200 talents.",
+  "importance": 6,
+  "location": "sardinia",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "beneficiary"
+   },
+   {
+    "key": "carthage-state",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "barcid-conquest-of-spain",
+  "type": "event",
+  "title": "Barcid conquest of Spain",
+  "time": "-236..-218",
+  "summary": "Hamilcar, Hasdrubal and Hannibal built a Carthaginian empire in southern and eastern Iberia, rich in silver and soldiers.",
+  "importance": 7,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "hamilcar-barca",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "hasdrubal-the-fair",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "hannibal",
+    "role": "commander",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Carthage",
+    "result": "gained land"
+   }
+  ]
+ },
+ {
+  "key": "death-of-hamilcar-barca",
+  "type": "event",
+  "title": "Death of Hamilcar Barca",
+  "time": "-227",
+  "summary": "Hamilcar drowned crossing a river while fleeing the Oretani.",
+  "importance": 5,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "hamilcar-barca",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "hamilcar-barca"
+  ]
+ },
+ {
+  "key": "hasdrubal-founds-carthago-nova",
+  "type": "event",
+  "title": "Hasdrubal builds Carthago Nova",
+  "time": "c.-226",
+  "summary": "Hasdrubal the Fair founded New Carthage on a fine harbour as the capital of Carthaginian Spain.",
+  "importance": 6,
+  "location": "carthago-nova",
+  "participants": [
+   {
+    "key": "hasdrubal-the-fair",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "carthago-nova"
+  ]
+ },
+ {
+  "key": "ebro-treaty",
+  "type": "event",
+  "title": "Ebro Treaty",
+  "time": "-225",
+  "summary": "Hasdrubal agreed with Rome not to cross the Ebro in arms; whether Saguntum was covered became the cause of war.",
+  "importance": 6,
+  "location": "ebro",
+  "participants": [
+   {
+    "key": "hasdrubal-the-fair",
+    "role": "signatory",
+    "side": "Carthage"
+   },
+   {
+    "key": "roman-republic",
+    "role": "signatory",
+    "side": "Rome"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-telamon",
+  "type": "event",
+  "title": "Battle of Telamon",
+  "time": "-224",
+  "summary": "A Gallic host of Boii, Insubres and Gaesatae was caught between two consular armies and destroyed.",
+  "importance": 6,
+  "location": "telamon-field",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "boii",
+    "role": "combatant",
+    "side": "Gauls"
+   },
+   {
+    "key": "insubres",
+    "role": "combatant",
+    "side": "Gauls"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Gauls",
+    "result": "lost",
+    "forces": 50000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-clastidium",
+  "type": "event",
+  "title": "Battle of Clastidium",
+  "time": "-221",
+  "summary": "Marcellus killed the Gallic king Viridomarus in single combat and won the spolia opima.",
+  "importance": 5,
+  "location": "cisalpine-gaul",
+  "participants": [
+   {
+    "key": "claudius-marcellus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "insubres",
+    "role": "combatant",
+    "side": "Gauls"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Gauls",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-hasdrubal-the-fair",
+  "type": "event",
+  "title": "Murder of Hasdrubal the Fair",
+  "time": "-220",
+  "summary": "Hasdrubal was killed by a Celtic slave; the army chose Hannibal, aged 26, as general.",
+  "importance": 5,
+  "location": "carthago-nova",
+  "participants": [
+   {
+    "key": "hasdrubal-the-fair",
+    "role": "victim"
+   },
+   {
+    "key": "hannibal",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "hasdrubal-the-fair"
+  ]
+ },
+ {
+  "key": "siege-of-saguntum",
+  "type": "event",
+  "title": "Siege of Saguntum",
+  "time": "-218",
+  "summary": "Hannibal took Rome's ally Saguntum after eight months; Rome declared war.",
+  "importance": 7,
+  "location": "saguntum",
+  "participants": [
+   {
+    "key": "hannibal",
+    "role": "commander",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Carthage",
+    "result": "won"
+   },
+   {
+    "name": "Saguntum",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "second-punic-war",
+  "type": "event",
+  "title": "Second Punic War",
+  "time": "-217..-200",
+  "summary": "Hannibal invaded Italy over the Alps and destroyed Roman armies, but Rome held on, took Spain and beat him at Zama.",
+  "importance": 10,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "hannibal",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "fabius-maximus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "scipio-africanus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "claudius-marcellus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "hasdrubal-barca",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "massinissa",
+    "role": "ally",
+    "side": "Rome"
+   },
+   {
+    "key": "syphax",
+    "role": "ally",
+    "side": "Carthage"
+   },
+   {
+    "key": "philip-v",
+    "role": "ally",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "roman-republic"
+   }
+  },
+  "body": "In 218 BC [[hannibal]] marched from Spain across the Pyrenees and the [[alps]] into the Po valley, where the Gauls joined him. He won at the [[battle-of-the-trebia|Trebia]] (218 BC), [[battle-of-lake-trasimene|Lake Trasimene]] (217 BC) and [[battle-of-cannae|Cannae]] (216 BC), killing perhaps a fifth of Rome's men of military age. Capua, Tarentum, Syracuse and much of the south went over to him, and [[philip-v]] of Macedon allied with him.\n\nRome refused to make peace. Following [[fabius-maximus]] it avoided pitched battles in Italy, kept armies in the field everywhere, and recovered [[siege-of-syracuse|Syracuse]] (212 BC), Capua (211 BC) and Tarentum (209 BC). In Spain the Scipio brothers held the Carthaginians until they were killed in 211 BC; [[scipio-africanus]] then took [[carthago-nova]] and won at [[battle-of-ilipa|Ilipa]]. Hannibal's brother [[hasdrubal-barca]], bringing a second army over the Alps, was destroyed at the [[battle-of-the-metaurus|Metaurus]] in 207 BC.\n\nScipio invaded Africa in 204 BC with [[massinissa]] as ally. Hannibal was recalled and beaten at [[battle-of-zama|Zama]] in 202 BC. The [[treaty-of-201|peace of 201 BC]] left Carthage only Africa, ten ships, an indemnity of 10,000 talents over fifty years, and no right to make war without Rome's leave. Rome was now the leading power of the western Mediterranean."
+ },
+ {
+  "key": "hannibal-crosses-the-alps",
+  "type": "event",
+  "title": "Hannibal crosses the Alps",
+  "time": "-217-10..-217-11",
+  "summary": "Hannibal led his army and elephants over the Alps in fifteen days of snow and ambushes, losing perhaps half his men on the march from Spain.",
+  "importance": 9,
+  "location": "alps",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "hannibal",
+    "role": "leader"
+   },
+   {
+    "key": "mago-barca",
+    "role": "leader"
+   }
+  ],
+  "places": [
+   {
+    "key": "carthago-nova",
+    "role": "origin"
+   },
+   {
+    "key": "rhone",
+    "role": "route"
+   },
+   {
+    "key": "cisalpine-gaul",
+    "role": "destination"
+   }
+  ],
+  "body": "Which pass Hannibal used is still argued: the Col de Clapier, the Traversette, the Mont Cenis and the Little St Bernard all have defenders. Polybius says he arrived in Italy with 20,000 foot and 6,000 horse."
+ },
+ {
+  "key": "battle-of-the-trebia",
+  "type": "event",
+  "title": "Battle of the Trebia",
+  "time": "-217-12",
+  "summary": "On a snowy morning Hannibal lured the Roman army across the freezing Trebia and ambushed it with troops hidden under Mago.",
+  "importance": 8,
+  "location": "trebia",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "hannibal",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "mago-barca",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "publius-scipio",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "wounded"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Carthage",
+    "result": "won",
+    "forces": 40000
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 42000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lake-trasimene",
+  "type": "event",
+  "title": "Battle of Lake Trasimene",
+  "time": "-216-06",
+  "summary": "Hannibal ambushed the consul Flaminius' army in the morning mist on the shore of the lake; Flaminius and 15,000 men died.",
+  "importance": 8,
+  "location": "lake-trasimene",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "hannibal",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "gaius-flaminius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Carthage",
+    "result": "won",
+    "forces": 50000
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 25000
+   }
+  ],
+  "ends": [
+   "gaius-flaminius"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "hannibal"
+   },
+   "casualties": 17500
+  }
+ },
+ {
+  "key": "dictatorship-of-fabius",
+  "type": "event",
+  "title": "Dictatorship of Fabius Maximus",
+  "time": "-216",
+  "summary": "After Trasimene the Romans made Fabius dictator; he shadowed Hannibal and refused battle.",
+  "importance": 6,
+  "location": "rome",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "fabius-maximus",
+    "role": "ruler crowned"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-cannae",
+  "type": "event",
+  "title": "Battle of Cannae",
+  "time": "-215-08",
+  "summary": "Hannibal's thin centre gave way while his African infantry and cavalry closed round the Roman army; some 50,000 Romans died in an afternoon.",
+  "importance": 10,
+  "location": "cannae",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "hannibal",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "mago-barca",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "aemilius-paullus-216",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   },
+   {
+    "key": "terentius-varro",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "fled"
+   },
+   {
+    "key": "scipio-africanus",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "carthage-state",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Carthage",
+    "result": "won",
+    "forces": 50000
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 86000
+   }
+  ],
+  "ends": [
+   "aemilius-paullus-216"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "hannibal"
+   },
+   "casualties": 56000
+  },
+  "body": "On 2 August 216 BC by the Roman calendar (probably early summer by the seasons) the consuls [[aemilius-paullus-216|Lucius Aemilius Paullus]] and [[terentius-varro|Gaius Terentius Varro]] led the largest army Rome had ever fielded, about 80,000 infantry, against [[hannibal]] on the plain of the Aufidus near [[cannae]].\n\nHannibal placed his Gauls and Spaniards in a forward-bulging crescent in the centre and his African veterans on either wing. As the Roman legions pushed the crescent back, the Africans turned inwards on their flanks, while Hasdrubal's heavy cavalry, having routed the Roman horse, struck the Roman rear. The Romans were surrounded and cut down: Livy gives 48,200 dead, Polybius about 70,000. Paullus, some 80 senators and many former magistrates died.\n\nCannae is the classic example of a double envelopment. Yet Hannibal did not march on Rome; when his cavalry commander Maharbal urged him, he is said to have replied that Hannibal knew how to win a victory, but not how to use one."
+ },
+ {
+  "key": "defection-of-capua",
+  "type": "event",
+  "title": "Defection of Capua",
+  "time": "-215",
+  "summary": "Capua, the second city of Italy, went over to Hannibal after Cannae.",
+  "importance": 6,
+  "location": "capua",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "hannibal",
+    "role": "beneficiary"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-syracuse",
+  "type": "event",
+  "title": "Siege of Syracuse",
+  "time": "-213..-211",
+  "summary": "Marcellus besieged Syracuse for two years against the war machines of Archimedes and took it by treachery during a festival; Archimedes was killed.",
+  "importance": 8,
+  "location": "syracuse",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "claudius-marcellus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "archimedes",
+    "role": "combatant",
+    "side": "Syracuse",
+    "outcome": "killed"
+   },
+   {
+    "key": "syracuse-state",
+    "role": "combatant",
+    "side": "Syracuse"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Syracuse",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "archimedes",
+   "syracuse-state"
+  ]
+ },
+ {
+  "key": "murder-of-hieronymus",
+  "type": "event",
+  "title": "Murder of Hieronymus",
+  "time": "-213",
+  "summary": "The boy king of Syracuse was assassinated by conspirators, and the city fell into civil strife.",
+  "importance": 5,
+  "location": "eastern-sicily",
+  "participants": [
+   {
+    "key": "hieronymus-of-syracuse",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "hieronymus-of-syracuse"
+  ]
+ },
+ {
+  "key": "deaths-of-the-scipio-brothers",
+  "type": "event",
+  "title": "Battle of the Upper Baetis",
+  "time": "-210",
+  "summary": "Publius and Gnaeus Scipio were defeated and killed separately by Hasdrubal Barca, Mago and Hasdrubal Gisco.",
+  "importance": 6,
+  "location": "iberia",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "publius-scipio",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   },
+   {
+    "key": "gnaeus-scipio",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   },
+   {
+    "key": "hasdrubal-barca",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "hasdrubal-gisco",
+    "role": "commander",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "lost"
+   },
+   {
+    "name": "Carthage",
+    "result": "won"
+   }
+  ],
+  "ends": [
+   "publius-scipio",
+   "gnaeus-scipio"
+  ]
+ },
+ {
+  "key": "capture-of-carthago-nova",
+  "type": "event",
+  "title": "Capture of Carthago Nova",
+  "time": "-208",
+  "summary": "Scipio stormed New Carthage across its lagoon at low tide, seizing its arsenal, silver and hostages.",
+  "importance": 7,
+  "location": "carthago-nova",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "scipio-africanus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "gaius-laelius",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-marcellus",
+  "type": "event",
+  "title": "Death of Marcellus",
+  "time": "-207",
+  "summary": "Marcellus was ambushed and killed while scouting near Venusia.",
+  "importance": 5,
+  "location": "apulia",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "claudius-marcellus",
+    "role": "the person"
+   },
+   {
+    "key": "hannibal",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "claudius-marcellus"
+  ]
+ },
+ {
+  "key": "battle-of-the-metaurus",
+  "type": "event",
+  "title": "Battle of the Metaurus",
+  "time": "-206",
+  "summary": "Claudius Nero marched north in secret and with Livius Salinator destroyed Hasdrubal Barca's army; Hasdrubal's head was thrown into Hannibal's camp.",
+  "importance": 8,
+  "location": "metaurus",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "claudius-nero",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "hasdrubal-barca",
+    "role": "commander",
+    "side": "Carthage",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 40000
+   },
+   {
+    "name": "Carthage",
+    "result": "lost",
+    "forces": 30000
+   }
+  ],
+  "ends": [
+   "hasdrubal-barca"
+  ]
+ },
+ {
+  "key": "battle-of-ilipa",
+  "type": "event",
+  "title": "Battle of Ilipa",
+  "time": "-205",
+  "summary": "Scipio reversed his usual order of battle and routed Hasdrubal Gisco and Mago, ending Carthaginian rule in Spain.",
+  "importance": 7,
+  "location": "ilipa-field",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "scipio-africanus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "hasdrubal-gisco",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "mago-barca",
+    "role": "commander",
+    "side": "Carthage"
+   },
+   {
+    "key": "massinissa",
+    "role": "combatant",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 48000
+   },
+   {
+    "name": "Carthage",
+    "result": "lost",
+    "forces": 54000
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "scipio-africanus"
+   }
+  }
+ },
+ {
+  "key": "scipio-invades-africa",
+  "type": "event",
+  "title": "Scipio's invasion of Africa",
+  "time": "-203..-201",
+  "summary": "Scipio landed near Utica, burned the camps of Syphax and Hasdrubal Gisco and won the Great Plains, forcing Carthage to recall Hannibal.",
+  "importance": 7,
+  "location": "carthaginian-africa",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "scipio-africanus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "massinissa",
+    "role": "ally",
+    "side": "Rome"
+   },
+   {
+    "key": "syphax",
+    "role": "commander",
+    "side": "Carthage",
+    "outcome": "captured"
+   },
+   {
+    "key": "hasdrubal-gisco",
+    "role": "commander",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-sophonisba",
+  "type": "event",
+  "title": "Death of Sophonisba",
+  "time": "-202",
+  "summary": "Massinissa sent poison to his new wife Sophonisba when Scipio demanded her as a captive; she drank it.",
+  "importance": 5,
+  "location": "cirta",
+  "participants": [
+   {
+    "key": "sophonisba",
+    "role": "the person"
+   },
+   {
+    "key": "massinissa",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "sophonisba"
+  ]
+ },
+ {
+  "key": "battle-of-zama",
+  "type": "event",
+  "title": "Battle of Zama",
+  "time": "-201",
+  "summary": "Scipio and Massinissa beat Hannibal in the last battle of the Second Punic War.",
+  "importance": 9,
+  "location": "zama-field",
+  "parent": "second-punic-war",
+  "participants": [
+   {
+    "key": "scipio-africanus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "massinissa",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "gaius-laelius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "hannibal",
+    "role": "commander",
+    "side": "Carthage",
+    "outcome": "fled"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 35000
+   },
+   {
+    "name": "Carthage",
+    "result": "lost",
+    "forces": 40000
+   }
+  ],
+  "things": [
+   {
+    "key": "war-elephants",
+    "role": "found"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "scipio-africanus"
+   },
+   "casualties": 22000
+  },
+  "body": "Hannibal opened with 80 elephants, but the Romans had left lanes between their maniples and drove the beasts through with trumpets. [[gaius-laelius|Laelius]] and [[massinissa]] routed the Carthaginian cavalry, and while Hannibal's veterans held the Roman line, the returning horsemen fell on their rear. Polybius gives 20,000 Carthaginian dead and as many captured. Hannibal escaped to Hadrumetum and advised Carthage to accept peace."
+ },
+ {
+  "key": "treaty-of-201",
+  "type": "event",
+  "title": "Peace of 201 BC",
+  "time": "-200",
+  "summary": "Carthage gave up Spain and its fleet, paid 10,000 talents over fifty years and promised not to make war without Rome's consent.",
+  "importance": 8,
+  "location": "carthage",
+  "participants": [
+   {
+    "key": "scipio-africanus",
+    "role": "signatory",
+    "side": "Rome"
+   },
+   {
+    "key": "carthage-state",
+    "role": "signatory",
+    "side": "Carthage"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "gained land"
+   },
+   {
+    "name": "Carthage",
+    "result": "lost land"
+   }
+  ]
+ },
+ {
+  "key": "death-of-hiero-ii",
+  "type": "event",
+  "title": "Death of Hiero II",
+  "time": "-214",
+  "summary": "Hiero died at about ninety after 55 years of rule.",
+  "importance": 5,
+  "location": "syracuse",
+  "participants": [
+   {
+    "key": "hiero-ii",
+    "role": "the person"
+   },
+   {
+    "key": "hieronymus-of-syracuse",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "hiero-ii"
+  ]
+ },
+ {
+  "key": "kalinga-war",
+  "type": "event",
+  "title": "Kalinga War",
+  "time": "c.-260",
+  "summary": "Ashoka conquered Kalinga; his own edict counts 100,000 killed and 150,000 deported, and his remorse turned him to the dharma.",
+  "importance": 8,
+  "location": "kalinga",
+  "participants": [
+   {
+    "key": "ashoka",
+    "role": "commander",
+    "side": "Mauryas"
+   },
+   {
+    "key": "maurya-empire",
+    "role": "combatant",
+    "side": "Mauryas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mauryas",
+    "result": "gained land"
+   },
+   {
+    "name": "Kalinga",
+    "result": "lost land"
+   }
+  ],
+  "fields": {
+   "casualties": 100000
+  },
+  "body": "The only source is [[ashoka]]'s own Thirteenth Rock Edict, carved about four years later: 'When he had been consecrated eight years the Beloved of the Gods, King Piyadasi, conquered Kalinga. A hundred and fifty thousand people were deported, a hundred thousand were killed and many times that number perished... After that, now that Kalinga was annexed, the Beloved of the Gods very earnestly practised dhamma.' Tellingly, the edict was not carved in Kalinga itself."
+ },
+ {
+  "key": "ashokas-edicts",
+  "type": "event",
+  "title": "Edicts of Ashoka",
+  "time": "c.-259..c.-231",
+  "summary": "Ashoka had his teachings on dhamma carved on rocks and pillars across his empire, in Prakrit, Greek and Aramaic.",
+  "importance": 8,
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "ashoka",
+    "role": "creator"
+   }
+  ],
+  "things": [
+   {
+    "key": "edicts-of-ashoka",
+    "role": "created"
+   }
+  ]
+ },
+ {
+  "key": "third-buddhist-council",
+  "type": "event",
+  "title": "Third Buddhist Council",
+  "time": "c.-249",
+  "summary": "By Theravada tradition, Moggaliputta Tissa held a council at Pataliputra under Ashoka to expel false monks; the date and event are known only from Sri Lankan chronicles.",
+  "importance": 6,
+  "location": "pataliputra",
+  "participants": [
+   {
+    "key": "moggaliputta-tissa",
+    "role": "leader"
+   },
+   {
+    "key": "ashoka",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "mission-of-mahinda",
+  "type": "event",
+  "title": "Mission of Mahinda to Lanka",
+  "time": "c.-246",
+  "summary": "Mahinda met King Devanampiya Tissa hunting on Mihintale and converted him; the Mahavihara monastery was founded at Anuradhapura.",
+  "importance": 7,
+  "location": "anuradhapura",
+  "participants": [
+   {
+    "key": "mahinda",
+    "role": "leader"
+   },
+   {
+    "key": "devanampiya-tissa",
+    "role": "convert"
+   },
+   {
+    "key": "sanghamitta",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "death-of-ashoka",
+  "type": "event",
+  "title": "Death of Ashoka",
+  "time": "c.-231",
+  "summary": "Ashoka died after a reign of about 37 years; the empire was divided among his heirs soon after.",
+  "importance": 7,
+  "location": "pataliputra",
+  "participants": [
+   {
+    "key": "ashoka",
+    "role": "the person"
+   },
+   {
+    "key": "dasharatha-maurya",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "ashoka"
+  ]
+ },
+ {
+  "key": "battle-of-yique",
+  "type": "event",
+  "title": "Battle of Yique",
+  "time": "-292",
+  "summary": "Bai Qi destroyed the armies of Han and Wei, reportedly killing 240,000.",
+  "importance": 6,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "bai-qi",
+    "role": "commander",
+    "side": "Qin"
+   },
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "han-state",
+    "role": "combatant",
+    "side": "Han and Wei"
+   },
+   {
+    "key": "wei-state",
+    "role": "combatant",
+    "side": "Han and Wei"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "won"
+   },
+   {
+    "name": "Han and Wei",
+    "result": "lost",
+    "forces": 240000
+   }
+  ]
+ },
+ {
+  "key": "yan-invasion-of-qi",
+  "type": "event",
+  "title": "Yan invasion of Qi",
+  "time": "-283..-278",
+  "summary": "Yue Yi led an alliance of five states into Qi, took Linzi and seventy cities; only Ju and Jimo held out.",
+  "importance": 7,
+  "location": "shandong",
+  "participants": [
+   {
+    "key": "yue-yi",
+    "role": "commander",
+    "side": "Yan"
+   },
+   {
+    "key": "yan",
+    "role": "combatant",
+    "side": "Yan"
+   },
+   {
+    "key": "qi",
+    "role": "combatant",
+    "side": "Qi"
+   },
+   {
+    "key": "king-min-of-qi",
+    "role": "victim",
+    "side": "Qi",
+    "outcome": "killed"
+   },
+   {
+    "key": "tian-dan",
+    "role": "commander",
+    "side": "Qi"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yan",
+    "result": "lost"
+   },
+   {
+    "name": "Qi",
+    "result": "won"
+   }
+  ],
+  "ends": [
+   "king-min-of-qi"
+  ]
+ },
+ {
+  "key": "fire-oxen-of-jimo",
+  "type": "event",
+  "title": "Fire oxen of Jimo",
+  "time": "-278",
+  "summary": "Tian Dan sent a thousand oxen with burning tails against the Yan besiegers of Jimo and won back Qi.",
+  "importance": 5,
+  "location": "shandong",
+  "parent": "yan-invasion-of-qi",
+  "participants": [
+   {
+    "key": "tian-dan",
+    "role": "commander",
+    "side": "Qi"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qi",
+    "result": "won"
+   },
+   {
+    "name": "Yan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "qin-takes-ying",
+  "type": "event",
+  "title": "Qin takes Ying",
+  "time": "-277",
+  "summary": "Bai Qi captured Ying, the old capital of Chu, and burned the royal tombs.",
+  "importance": 6,
+  "location": "ying",
+  "participants": [
+   {
+    "key": "bai-qi",
+    "role": "commander",
+    "side": "Qin"
+   },
+   {
+    "key": "chu",
+    "role": "combatant",
+    "side": "Chu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "won"
+   },
+   {
+    "name": "Chu",
+    "result": "lost land"
+   }
+  ]
+ },
+ {
+  "key": "death-of-qu-yuan",
+  "type": "event",
+  "title": "Death of Qu Yuan",
+  "time": "-277",
+  "summary": "In despair at the fall of Ying, the poet Qu Yuan drowned himself in the Miluo river; the Dragon Boat Festival is said to remember him.",
+  "importance": 6,
+  "location": "jingchu",
+  "participants": [
+   {
+    "key": "qu-yuan",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "qu-yuan"
+  ]
+ },
+ {
+  "key": "lin-xiangru-and-the-jade",
+  "type": "event",
+  "title": "Lin Xiangru returns the jade",
+  "time": "-282",
+  "summary": "Lin Xiangru, sent to trade the He Shi jade for fifteen Qin cities, saw through the trick and smuggled the jade home intact.",
+  "importance": 4,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "lin-xiangru",
+    "role": "instigator"
+   },
+   {
+    "key": "king-zhaoxiang-of-qin",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-changping",
+  "type": "event",
+  "title": "Battle of Changping",
+  "time": "-259",
+  "summary": "Bai Qi surrounded the Zhao army under Zhao Kuo; after 46 days it surrendered and the prisoners were massacred.",
+  "importance": 9,
+  "location": "changping",
+  "participants": [
+   {
+    "key": "bai-qi",
+    "role": "commander",
+    "side": "Qin"
+   },
+   {
+    "key": "zhao-kuo",
+    "role": "commander",
+    "side": "Zhao",
+    "outcome": "killed"
+   },
+   {
+    "key": "lian-po",
+    "role": "commander",
+    "side": "Zhao"
+   },
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "zhao",
+    "role": "combatant",
+    "side": "Zhao"
+   },
+   {
+    "key": "king-xiaocheng-of-zhao",
+    "role": "instigator",
+    "side": "Zhao"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "won"
+   },
+   {
+    "name": "Zhao",
+    "result": "lost",
+    "forces": 400000
+   }
+  ],
+  "ends": [
+   "zhao-kuo"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "bai-qi"
+   }
+  },
+  "body": "For three years [[lian-po]] held fortified lines at [[changping]] against Qin. Qin agents spread the rumour that Qin feared only [[zhao-kuo]], son of a famous general and a brilliant talker on strategy, and [[king-xiaocheng-of-zhao]] replaced Lian Po with him. Zhao Kuo attacked; [[bai-qi]] feigned retreat, cut his army in two and blockaded it. After 46 days without food, the Zhao soldiers ate one another; Zhao Kuo was killed trying to break out and the army surrendered. Sima Qian says 400,000 prisoners were buried alive. Mass graves found at the site since 1995 confirm a great slaughter, though the number is surely exaggerated."
+ },
+ {
+  "key": "siege-of-handan-259",
+  "type": "event",
+  "title": "Siege of Handan",
+  "time": "-258..-256",
+  "summary": "Qin besieged the Zhao capital until Lord Xinling of Wei and the Chu army relieved it.",
+  "importance": 6,
+  "location": "handan",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "zhao",
+    "role": "combatant",
+    "side": "Zhao"
+   },
+   {
+    "key": "lord-xinling",
+    "role": "commander",
+    "side": "Zhao"
+   },
+   {
+    "key": "lord-chunshen",
+    "role": "ally",
+    "side": "Zhao"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "lost"
+   },
+   {
+    "name": "Zhao",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "death-of-bai-qi",
+  "type": "event",
+  "title": "Death of Bai Qi",
+  "time": "-256",
+  "summary": "Out of favour, Bai Qi was ordered by the king to kill himself.",
+  "importance": 5,
+  "location": "guanzhong",
+  "participants": [
+   {
+    "key": "bai-qi",
+    "role": "the person"
+   }
+  ],
+  "ends": [
+   "bai-qi"
+  ]
+ },
+ {
+  "key": "end-of-the-zhou-dynasty",
+  "type": "event",
+  "title": "Qin ends the Zhou dynasty",
+  "time": "-255",
+  "summary": "Qin took the royal domain and the nine sacred tripods; the 800-year Zhou dynasty came to an end.",
+  "importance": 8,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "instigator"
+   },
+   {
+    "key": "king-nan-of-zhou",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "zhou",
+   "king-nan-of-zhou"
+  ]
+ },
+ {
+  "key": "building-of-dujiangyan",
+  "type": "event",
+  "title": "Building of Dujiangyan",
+  "time": "c.-255",
+  "summary": "Li Bing split the Min river with an artificial island and channels, ending floods and irrigating the Chengdu plain.",
+  "importance": 6,
+  "location": "ba-shu",
+  "participants": [
+   {
+    "key": "li-bing",
+    "role": "builder"
+   }
+  ],
+  "starts": [
+   "dujiangyan"
+  ]
+ },
+ {
+  "key": "building-of-the-zhengguo-canal",
+  "type": "event",
+  "title": "Building of the Zhengguo canal",
+  "time": "-245",
+  "summary": "Han sent the engineer Zheng Guo to exhaust Qin with a canal; it made Guanzhong rich instead.",
+  "importance": 5,
+  "location": "guanzhong",
+  "participants": [
+   {
+    "key": "zheng-guo",
+    "role": "builder"
+   },
+   {
+    "key": "king-huanhui-of-han",
+    "role": "instigator"
+   }
+  ],
+  "starts": [
+   "zhengguo-canal"
+  ]
+ },
+ {
+  "key": "revolt-of-lao-ai",
+  "type": "event",
+  "title": "Revolt of Lao Ai",
+  "time": "-237",
+  "summary": "The queen dowager's lover tried to seize power; the young King Zheng crushed him and then removed Lü Buwei.",
+  "importance": 6,
+  "location": "yong",
+  "participants": [
+   {
+    "key": "lao-ai",
+    "role": "leader"
+   },
+   {
+    "key": "qin-shi-huang",
+    "role": "loyalist"
+   },
+   {
+    "key": "lu-buwei",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "lao-ai"
+  ]
+ },
+ {
+  "key": "death-of-han-fei",
+  "type": "event",
+  "title": "Death of Han Fei",
+  "time": "-232",
+  "summary": "Han Fei, sent as envoy to Qin, was jailed on Li Si's advice and given poison.",
+  "importance": 5,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "han-fei",
+    "role": "the person"
+   },
+   {
+    "key": "li-si",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "han-fei"
+  ]
+ },
+ {
+  "key": "qin-wars-of-unification",
+  "type": "event",
+  "title": "Qin wars of unification",
+  "time": "-229..-220",
+  "summary": "In nine years Qin conquered Han, Zhao, Wei, Chu, Yan and Qi and united China.",
+  "importance": 10,
+  "location": "china-region",
+  "participants": [
+   {
+    "key": "qin-shi-huang",
+    "role": "commander",
+    "side": "Qin"
+   },
+   {
+    "key": "wang-jian",
+    "role": "commander",
+    "side": "Qin"
+   },
+   {
+    "key": "li-si",
+    "role": "instigator",
+    "side": "Qin"
+   },
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   }
+  ]
+ },
+ {
+  "key": "qin-conquest-of-han",
+  "type": "event",
+  "title": "Qin conquest of Han",
+  "time": "-229",
+  "summary": "Qin took the weakest state, Han, and captured King An.",
+  "importance": 6,
+  "location": "xinzheng",
+  "parent": "qin-wars-of-unification",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "han-state",
+    "role": "combatant",
+    "side": "Defenders"
+   },
+   {
+    "key": "king-an-of-han",
+    "role": "victim",
+    "side": "Defenders"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   },
+   {
+    "name": "Defenders",
+    "result": "lost land"
+   }
+  ],
+  "ends": [
+   "han-state"
+  ]
+ },
+ {
+  "key": "qin-conquest-of-zhao",
+  "type": "event",
+  "title": "Qin conquest of Zhao",
+  "time": "-227",
+  "summary": "Wang Jian took Handan after Zhao executed its best general, Li Mu.",
+  "importance": 6,
+  "location": "handan",
+  "parent": "qin-wars-of-unification",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "zhao",
+    "role": "combatant",
+    "side": "Defenders"
+   },
+   {
+    "key": "king-youmiu-of-zhao",
+    "role": "victim",
+    "side": "Defenders"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   },
+   {
+    "name": "Defenders",
+    "result": "lost land"
+   }
+  ],
+  "ends": [
+   "zhao"
+  ]
+ },
+ {
+  "key": "qin-conquest-of-wei",
+  "type": "event",
+  "title": "Qin conquest of Wei",
+  "time": "-224",
+  "summary": "Qin flooded Daliang by diverting the Yellow River and King Jia surrendered.",
+  "importance": 6,
+  "location": "daliang",
+  "parent": "qin-wars-of-unification",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "wei-state",
+    "role": "combatant",
+    "side": "Defenders"
+   },
+   {
+    "key": "king-jia-of-wei",
+    "role": "victim",
+    "side": "Defenders"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   },
+   {
+    "name": "Defenders",
+    "result": "lost land"
+   }
+  ],
+  "ends": [
+   "wei-state"
+  ]
+ },
+ {
+  "key": "qin-conquest-of-chu",
+  "type": "event",
+  "title": "Qin conquest of Chu",
+  "time": "-223..-222",
+  "summary": "Wang Jian with 600,000 men destroyed Chu and captured King Fuchu.",
+  "importance": 6,
+  "location": "jingchu",
+  "parent": "qin-wars-of-unification",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "chu",
+    "role": "combatant",
+    "side": "Defenders"
+   },
+   {
+    "key": "fuchu",
+    "role": "victim",
+    "side": "Defenders"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   },
+   {
+    "name": "Defenders",
+    "result": "lost land"
+   }
+  ],
+  "ends": [
+   "chu"
+  ]
+ },
+ {
+  "key": "qin-conquest-of-yan",
+  "type": "event",
+  "title": "Qin conquest of Yan",
+  "time": "-221",
+  "summary": "Qin took Liaodong and captured King Xi of Yan.",
+  "importance": 6,
+  "location": "yan-land",
+  "parent": "qin-wars-of-unification",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "yan",
+    "role": "combatant",
+    "side": "Defenders"
+   },
+   {
+    "key": "king-xi-of-yan",
+    "role": "victim",
+    "side": "Defenders"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   },
+   {
+    "name": "Defenders",
+    "result": "lost land"
+   }
+  ],
+  "ends": [
+   "yan"
+  ]
+ },
+ {
+  "key": "qin-conquest-of-qi",
+  "type": "event",
+  "title": "Qin conquest of Qi",
+  "time": "-220",
+  "summary": "Qi surrendered without fighting; King Jian was exiled and left to starve.",
+  "importance": 6,
+  "location": "linzi",
+  "parent": "qin-wars-of-unification",
+  "participants": [
+   {
+    "key": "qin",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "qi",
+    "role": "combatant",
+    "side": "Defenders"
+   },
+   {
+    "key": "tian-jian",
+    "role": "victim",
+    "side": "Defenders"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   },
+   {
+    "name": "Defenders",
+    "result": "lost land"
+   }
+  ],
+  "ends": [
+   "qi"
+  ]
+ },
+ {
+  "key": "jing-kes-attempt",
+  "type": "event",
+  "title": "Jing Ke's attempt on the King of Qin",
+  "time": "-226",
+  "summary": "Jing Ke drew a poisoned dagger hidden in a map scroll at the Qin court; the king ran round a pillar, drew his sword and killed him.",
+  "importance": 8,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "jing-ke",
+    "role": "plotter"
+   },
+   {
+    "key": "qin-shi-huang",
+    "role": "target"
+   },
+   {
+    "key": "prince-dan-of-yan",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "jing-ke"
+  ]
+ },
+ {
+  "key": "proclamation-of-the-first-emperor",
+  "type": "event",
+  "title": "Proclamation of the First Emperor",
+  "time": "-220",
+  "summary": "Ying Zheng took the new title huangdi, Emperor, and divided the realm into 36 commanderies.",
+  "importance": 10,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "qin-shi-huang",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "li-si",
+    "role": "instigator"
+   }
+  ],
+  "starts": [
+   "qin-empire"
+  ]
+ },
+ {
+  "key": "qin-standardisation",
+  "type": "event",
+  "title": "Qin standardisation",
+  "time": "-220..c.-209",
+  "summary": "Qin imposed one script, coinage, weights and measures, axle width and law on all China.",
+  "importance": 8,
+  "location": "china-region",
+  "participants": [
+   {
+    "key": "qin-shi-huang",
+    "role": "instigator"
+   },
+   {
+    "key": "li-si",
+    "role": "instigator"
+   }
+  ],
+  "things": [
+   {
+    "key": "small-seal-script",
+    "role": "created"
+   },
+   {
+    "key": "ban-liang-coin",
+    "role": "created"
+   }
+  ]
+ },
+ {
+  "key": "qin-conquest-of-lingnan",
+  "type": "event",
+  "title": "Qin conquest of Lingnan",
+  "time": "-217..-213",
+  "summary": "Qin armies conquered the Yue lands of the far south and dug the Lingqu canal to supply them.",
+  "importance": 6,
+  "location": "lingnan",
+  "participants": [
+   {
+    "key": "qin-empire",
+    "role": "combatant",
+    "side": "Qin"
+   },
+   {
+    "key": "zhao-tuo",
+    "role": "commander",
+    "side": "Qin"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   }
+  ]
+ },
+ {
+  "key": "meng-tians-campaign",
+  "type": "event",
+  "title": "Meng Tian's campaign against the Xiongnu",
+  "time": "-214..-213",
+  "summary": "Meng Tian with 300,000 men drove the Xiongnu from the Ordos and began joining the northern walls.",
+  "importance": 6,
+  "location": "ordos",
+  "participants": [
+   {
+    "key": "meng-tian",
+    "role": "commander",
+    "side": "Qin"
+   },
+   {
+    "key": "touman",
+    "role": "commander",
+    "side": "Xiongnu"
+   },
+   {
+    "key": "xiongnu",
+    "role": "combatant",
+    "side": "Xiongnu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qin",
+    "result": "gained land"
+   },
+   {
+    "name": "Xiongnu",
+    "result": "lost land"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-great-wall",
+  "type": "event",
+  "title": "Building of the Qin Great Wall",
+  "time": "-213..-209",
+  "summary": "Hundreds of thousands of conscripts and convicts linked the walls of Qin, Zhao and Yan into one line against the Xiongnu.",
+  "importance": 8,
+  "location": "china-region",
+  "participants": [
+   {
+    "key": "meng-tian",
+    "role": "builder"
+   },
+   {
+    "key": "qin-shi-huang",
+    "role": "instigator"
+   }
+  ],
+  "starts": [
+   "great-wall-of-qin"
+  ]
+ },
+ {
+  "key": "building-of-the-lingqu",
+  "type": "event",
+  "title": "Building of the Lingqu canal",
+  "time": "-213",
+  "summary": "The engineer Shi Lu joined the Xiang and Li rivers so that boats could carry supplies to the southern armies.",
+  "importance": 5,
+  "location": "lingnan",
+  "parent": "qin-conquest-of-lingnan",
+  "participants": [
+   {
+    "key": "qin-empire",
+    "role": "builder"
+   }
+  ],
+  "starts": [
+   "lingqu-canal"
+  ]
+ },
+ {
+  "key": "burning-of-the-books",
+  "type": "event",
+  "title": "Burning of the books",
+  "time": "-212",
+  "summary": "On Li Si's advice the emperor ordered the burning of histories other than Qin's and of private copies of the Odes and Documents.",
+  "importance": 8,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "li-si",
+    "role": "instigator"
+   },
+   {
+    "key": "qin-shi-huang",
+    "role": "instigator"
+   }
+  ],
+  "body": "Books on medicine, divination and agriculture were spared, and the imperial academy kept copies of the classics; much of the later loss came from the burning of [[xianyang]] in 206 BC. The story that 460 scholars were buried alive in 212 BC first appears in Sima Qian and may be exaggerated or partly legendary."
+ },
+ {
+  "key": "death-of-the-first-emperor",
+  "type": "event",
+  "title": "Death of the First Emperor",
+  "time": "-209-09",
+  "summary": "The First Emperor died on tour at Shaqiu; Zhao Gao and Li Si hid his death and forged a will for Huhai.",
+  "importance": 9,
+  "location": "zhao-north",
+  "participants": [
+   {
+    "key": "qin-shi-huang",
+    "role": "the person"
+   },
+   {
+    "key": "zhao-gao",
+    "role": "plotter"
+   },
+   {
+    "key": "li-si",
+    "role": "plotter"
+   },
+   {
+    "key": "qin-er-shi",
+    "role": "heir"
+   },
+   {
+    "key": "fusu",
+    "role": "victim"
+   },
+   {
+    "key": "meng-tian",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "qin-shi-huang",
+   "fusu",
+   "meng-tian"
+  ],
+  "body": "To hide the smell of the body in the summer heat, carts of salted fish were driven next to the imperial carriage. The forged edict ordered the heir [[fusu]] and the general [[meng-tian]] to kill themselves. Whether the emperor's death was caused by mercury in his elixirs is a modern guess."
+ },
+ {
+  "key": "dazexiang-uprising",
+  "type": "event",
+  "title": "Dazexiang uprising",
+  "time": "-208-08",
+  "summary": "Delayed by rain and facing death for lateness, the conscripts of Chen Sheng and Wu Guang killed their officers and began the rising that destroyed Qin.",
+  "importance": 8,
+  "location": "dazexiang",
+  "participants": [
+   {
+    "key": "chen-sheng",
+    "role": "leader"
+   },
+   {
+    "key": "wu-guang",
+    "role": "leader"
+   },
+   {
+    "key": "qin-er-shi",
+    "role": "loyalist"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-touman",
+  "type": "event",
+  "title": "Murder of Touman",
+  "time": "-208",
+  "summary": "Modu shot his father Touman with a whistling arrow, and his men loosed with him; Modu became chanyu.",
+  "importance": 7,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "touman",
+    "role": "victim"
+   },
+   {
+    "key": "modu-chanyu",
+    "role": "plotter"
+   }
+  ],
+  "ends": [
+   "touman"
+  ]
+ },
+ {
+  "key": "battle-of-julu",
+  "type": "event",
+  "title": "Battle of Julu",
+  "time": "-206",
+  "summary": "Xiang Yu sank his boats and broke the Qin siege of Julu; Zhang Han's army later surrendered.",
+  "importance": 8,
+  "location": "julu",
+  "participants": [
+   {
+    "key": "xiang-yu",
+    "role": "commander",
+    "side": "Rebels"
+   },
+   {
+    "key": "zhang-han",
+    "role": "commander",
+    "side": "Qin"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rebels",
+    "result": "won"
+   },
+   {
+    "name": "Qin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "deer-and-horse",
+  "type": "event",
+  "title": "Calling a deer a horse",
+  "time": "-206",
+  "summary": "Zhao Gao presented a deer to Qin Er Shi as a horse, to see which ministers dared contradict him, and then forced the emperor to kill himself.",
+  "importance": 5,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "zhao-gao",
+    "role": "plotter"
+   },
+   {
+    "key": "qin-er-shi",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "qin-er-shi"
+  ]
+ },
+ {
+  "key": "murder-of-zhao-gao",
+  "type": "event",
+  "title": "Death of Zhao Gao",
+  "time": "-206",
+  "summary": "Ziying killed Zhao Gao soon after being made king.",
+  "importance": 4,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "zhao-gao",
+    "role": "the person"
+   },
+   {
+    "key": "ziying",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "zhao-gao"
+  ]
+ },
+ {
+  "key": "execution-of-li-si",
+  "type": "event",
+  "title": "Execution of Li Si",
+  "time": "-207",
+  "summary": "Accused of treason by Zhao Gao, Li Si was cut in two in the marketplace of Xianyang.",
+  "importance": 5,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "li-si",
+    "role": "the person"
+   },
+   {
+    "key": "zhao-gao",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "li-si"
+  ]
+ },
+ {
+  "key": "surrender-of-ziying",
+  "type": "event",
+  "title": "Surrender of Ziying",
+  "time": "-206",
+  "summary": "With a cord round his neck, Ziying surrendered the imperial seals to Liu Bang at Zhidao.",
+  "importance": 7,
+  "location": "guanzhong",
+  "participants": [
+   {
+    "key": "ziying",
+    "role": "victim"
+   },
+   {
+    "key": "liu-bang",
+    "role": "beneficiary"
+   }
+  ]
+ },
+ {
+  "key": "feast-at-hong-gate",
+  "type": "event",
+  "title": "Feast at Hong Gate",
+  "time": "-205",
+  "summary": "Xiang Yu's adviser Fan Zeng had a sword dance staged to kill Liu Bang at a banquet; Fan Kuai burst in and Liu Bang slipped away.",
+  "importance": 7,
+  "location": "hongmen",
+  "participants": [
+   {
+    "key": "xiang-yu",
+    "role": "host"
+   },
+   {
+    "key": "liu-bang",
+    "role": "target"
+   },
+   {
+    "key": "fan-kuai",
+    "role": "witness"
+   },
+   {
+    "key": "zhang-liang",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-xianyang",
+  "type": "event",
+  "title": "Burning of Xianyang",
+  "time": "-205",
+  "summary": "Xiang Yu killed Ziying, sacked Xianyang and burned the Qin palaces; the fire is said to have lasted three months.",
+  "importance": 7,
+  "location": "xianyang",
+  "participants": [
+   {
+    "key": "xiang-yu",
+    "role": "instigator"
+   },
+   {
+    "key": "ziying",
+    "role": "victim"
+   }
+  ],
+  "places": [
+   {
+    "key": "epang-palace",
+    "role": "destroyed"
+   }
+  ],
+  "ends": [
+   "ziying",
+   "qin-empire"
+  ]
+ },
+ {
+  "key": "chu-han-contention",
+  "type": "event",
+  "title": "Chu–Han Contention",
+  "time": "-205..-201",
+  "summary": "Liu Bang, King of Han, fought Xiang Yu of Western Chu for the rule of China and won.",
+  "importance": 9,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "liu-bang",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "han-xin",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "zhang-liang",
+    "role": "instigator",
+    "side": "Han"
+   },
+   {
+    "key": "xiao-he",
+    "role": "ally",
+    "side": "Han"
+   },
+   {
+    "key": "xiang-yu",
+    "role": "commander",
+    "side": "Chu"
+   },
+   {
+    "key": "han-dynasty",
+    "role": "combatant",
+    "side": "Han"
+   },
+   {
+    "key": "western-chu",
+    "role": "combatant",
+    "side": "Chu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Chu",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "western-chu"
+  ]
+ },
+ {
+  "key": "murder-of-emperor-yi",
+  "type": "event",
+  "title": "Murder of Emperor Yi of Chu",
+  "time": "-204",
+  "summary": "Xiang Yu had the figurehead Emperor Yi killed on the Yangtze, giving Liu Bang a cause to rally the lords.",
+  "importance": 5,
+  "location": "jingchu",
+  "participants": [
+   {
+    "key": "emperor-yi-of-chu",
+    "role": "victim"
+   },
+   {
+    "key": "xiang-yu",
+    "role": "plotter"
+   }
+  ],
+  "ends": [
+   "emperor-yi-of-chu"
+  ]
+ },
+ {
+  "key": "battle-of-pengcheng",
+  "type": "event",
+  "title": "Battle of Pengcheng",
+  "time": "-204",
+  "summary": "Xiang Yu with 30,000 horsemen routed Liu Bang's 560,000-strong coalition at Pengcheng.",
+  "importance": 6,
+  "location": "pengcheng",
+  "parent": "chu-han-contention",
+  "participants": [
+   {
+    "key": "xiang-yu",
+    "role": "commander",
+    "side": "Chu"
+   },
+   {
+    "key": "liu-bang",
+    "role": "commander",
+    "side": "Han"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Chu",
+    "result": "won",
+    "forces": 30000
+   },
+   {
+    "name": "Han",
+    "result": "lost",
+    "forces": 560000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-jingxing",
+  "type": "event",
+  "title": "Battle of Jingxing",
+  "time": "-203",
+  "summary": "Han Xin drew up with his back to a river so his men could not flee, and took Zhao.",
+  "importance": 6,
+  "location": "zhao-north",
+  "parent": "chu-han-contention",
+  "participants": [
+   {
+    "key": "han-xin",
+    "role": "commander",
+    "side": "Han"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Zhao",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-nanyue",
+  "type": "event",
+  "title": "Zhao Tuo proclaims Nanyue",
+  "time": "-203",
+  "summary": "The Qin commander of the south sealed the passes and proclaimed himself King of Nanyue.",
+  "importance": 5,
+  "location": "panyu",
+  "participants": [
+   {
+    "key": "zhao-tuo",
+    "role": "leader"
+   }
+  ],
+  "starts": [
+   "nanyue"
+  ]
+ },
+ {
+  "key": "battle-of-gaixia",
+  "type": "event",
+  "title": "Battle of Gaixia",
+  "time": "-201",
+  "summary": "Surrounded by Han Xin's armies and hearing Chu songs from the enemy camp, Xiang Yu broke out with a few riders and killed himself at the Wu river.",
+  "importance": 8,
+  "location": "gaixia",
+  "parent": "chu-han-contention",
+  "participants": [
+   {
+    "key": "han-xin",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "liu-bang",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "xiang-yu",
+    "role": "commander",
+    "side": "Chu",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won",
+    "forces": 300000
+   },
+   {
+    "name": "Chu",
+    "result": "lost",
+    "forces": 100000
+   }
+  ],
+  "ends": [
+   "xiang-yu"
+  ]
+ },
+ {
+  "key": "liu-bang-becomes-emperor",
+  "type": "event",
+  "title": "Liu Bang proclaimed emperor",
+  "time": "-201",
+  "summary": "Liu Bang took the title of emperor on the banks of the Si river; the Han dynasty ruled all China.",
+  "importance": 8,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "liu-bang",
+    "role": "ruler crowned"
+   },
+   {
+    "key": "empress-lu",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-baideng",
+  "type": "event",
+  "title": "Battle of Baideng",
+  "time": "-199",
+  "summary": "Modu Chanyu surrounded the Han emperor for seven days at Baideng; the peace that followed made Han pay the Xiongnu tribute.",
+  "importance": 7,
+  "location": "baideng",
+  "participants": [
+   {
+    "key": "modu-chanyu",
+    "role": "commander",
+    "side": "Xiongnu"
+   },
+   {
+    "key": "liu-bang",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "xiongnu",
+    "role": "combatant",
+    "side": "Xiongnu"
+   },
+   {
+    "key": "han-dynasty",
+    "role": "combatant",
+    "side": "Han"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Xiongnu",
+    "result": "won"
+   },
+   {
+    "name": "Han",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "lex-hortensia-passed",
+  "type": "event",
+  "title": "Passing of the Lex Hortensia",
+  "time": "-286",
+  "summary": "After the last secession of the plebs, the dictator Quintus Hortensius made plebeian decisions binding on all Romans.",
+  "importance": 6,
+  "location": "rome",
+  "parent": "conflict-of-the-orders",
+  "participants": [
+   {
+    "key": "plebeians",
+    "role": "instigator"
+   },
+   {
+    "key": "patricians",
+    "role": "victim"
+   }
+  ],
+  "things": [
+   {
+    "key": "lex-hortensia",
+    "role": "enacted"
+   }
+  ],
+  "fields": {
+   "law_enacted": {
+    "entry": "lex-hortensia"
+   }
+  }
  }
 ]

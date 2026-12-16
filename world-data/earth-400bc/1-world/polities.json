@@ -221,7 +221,7 @@
   "key": "kingdom-of-lysimachus",
   "type": "state",
   "title": "Kingdom of Lysimachus",
-  "time": "-322-06..",
+  "time": "-322-06..-280",
   "summary": "Thrace under Lysimachus, satrap from 323 and king from 305 BC; after Ipsus also western Asia Minor.",
   "importance": 6,
   "fields": {
@@ -444,7 +444,7 @@
   "key": "syracuse-state",
   "type": "city-state",
   "title": "Syracuse (city-state)",
-  "time": "-732..",
+  "time": "-732..-211",
   "summary": "Syracuse and its Sicilian dominion, ruled by tyrants for most of the century.",
   "importance": 8,
   "fields": {
@@ -553,7 +553,7 @@
   "key": "samnite-league",
   "type": "tribe",
   "title": "Samnite League",
-  "time": "c.-499..",
+  "time": "c.-499..-289",
   "summary": "The league of the four Samnite tribes, Rome's great rival for Italy.",
   "importance": 7,
   "fields": {
@@ -569,7 +569,7 @@
   "key": "senones",
   "type": "tribe",
   "title": "Senones",
-  "time": "c.-399..",
+  "time": "c.-399..-282",
   "summary": "Celtic tribe settled on the Adriatic coast of Italy, which sacked Rome.",
   "importance": 6,
   "fields": {
@@ -654,7 +654,7 @@
   "key": "epirus-kingdom",
   "type": "state",
   "title": "Kingdom of the Molossians",
-  "time": "c.-499..",
+  "time": "c.-499..-231",
   "summary": "The Aeacid kingdom of Epirus, homeland of Olympias.",
   "importance": 5,
   "fields": {
@@ -788,7 +788,7 @@
   "key": "qin",
   "type": "state",
   "title": "Qin",
-  "time": "c.-899..",
+  "time": "c.-899..-220",
   "summary": "The western state of the Wei valley, made the strongest of the Warring States by Shang Yang's reforms.",
   "importance": 9,
   "fields": {
@@ -825,7 +825,7 @@
   "key": "qi",
   "type": "state",
   "title": "Qi",
-  "time": "c.-1045..",
+  "time": "c.-1045..-220",
   "summary": "The rich eastern state of Shandong, ruled by the Tian clan from 386 BC.",
   "importance": 8,
   "fields": {
@@ -848,7 +848,7 @@
   "key": "chu",
   "type": "state",
   "title": "Chu",
-  "time": "c.-1029..",
+  "time": "c.-1029..-222",
   "summary": "The great southern state of the Yangtze, the largest of the Warring States.",
   "importance": 8,
   "fields": {
@@ -871,7 +871,7 @@
   "key": "wei-state",
   "type": "state",
   "title": "Wei",
-  "time": "-452..",
+  "time": "-452..-224",
   "summary": "One of the three successor states of Jin (independent in practice from 453 BC, recognised by Zhou in 403 BC), the leading power of the early fourth century.",
   "importance": 8,
   "aliases": [
@@ -906,7 +906,7 @@
   "key": "zhao",
   "type": "state",
   "title": "Zhao",
-  "time": "-452..",
+  "time": "-452..-227",
   "summary": "Northern successor state of Jin (independent in practice from 453 BC, recognised in 403 BC), which adopted nomad cavalry under King Wuling.",
   "importance": 7,
   "fields": {
@@ -936,7 +936,7 @@
   "key": "han-state",
   "type": "state",
   "title": "Han",
-  "time": "-452..",
+  "time": "-452..-229",
   "summary": "The smallest successor state of Jin (independent in practice from 453 BC, recognised in 403 BC), squeezed between Qin, Wei and Chu.",
   "importance": 6,
   "fields": {
@@ -966,7 +966,7 @@
   "key": "yan",
   "type": "state",
   "title": "Yan",
-  "time": "c.-1045..",
+  "time": "c.-1045..-221",
   "summary": "The north-eastern state around Ji, occupied by Qi in 314 BC.",
   "importance": 6,
   "fields": {
@@ -1002,7 +1002,7 @@
   "key": "salamis-kingdom",
   "type": "city-state",
   "title": "Kingdom of Salamis",
-  "time": "c.-1099..",
+  "time": "c.-1099..-309",
   "summary": "Greek city-kingdom of Cyprus, under Evagoras I the strongest power on the island.",
   "importance": 4,
   "fields": {
@@ -1015,6 +1015,431 @@
    ],
    "government_type": {
     "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-pergamon",
+  "type": "state",
+  "title": "Kingdom of Pergamon",
+  "time": "-281..",
+  "summary": "The Attalid kingdom built on Lysimachus' treasure, a centre of art and learning and Rome's ally.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pergamon"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-bithynia",
+  "type": "state",
+  "title": "Kingdom of Bithynia",
+  "time": "-296..",
+  "summary": "Thracian kingdom on the Asian shore of the Bosporus.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nicomedia"
+     },
+     "time": "-263.."
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-pontus",
+  "type": "state",
+  "title": "Kingdom of Pontus",
+  "time": "-280..",
+  "summary": "Kingdom of the Mithridatids on the south shore of the Black Sea.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "amaseia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   }
+  }
+ },
+ {
+  "key": "galatians",
+  "type": "tribe",
+  "title": "Galatians",
+  "time": "-277..",
+  "summary": "The Celtic Tolistobogii, Tectosages and Trocmi, settled in central Anatolia after 278 BC.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "parthian-kingdom",
+  "type": "state",
+  "title": "Parthian kingdom",
+  "time": "c.-246..",
+  "summary": "Kingdom of the Arsacids, founded when the Parni took Parthia from the Seleucids.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nisa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  },
+  "body": "The Parni, a nomad people of the Dahae confederation, under [[arsaces-i]] invaded [[parthia]] about 238 BC, after its satrap Andragoras had himself broken from the Seleucids. Arsacid tradition dated its era from 247 BC. [[seleucus-ii]] failed to drive them out; [[antiochus-iii]] made [[arsaces-ii]] submit as a subject king in 209 BC. The kingdom grew into the Parthian Empire in the second century BC."
+ },
+ {
+  "key": "greco-bactrian-kingdom",
+  "type": "state",
+  "title": "Greco-Bactrian kingdom",
+  "time": "c.-249..",
+  "summary": "Greek kingdom of Bactria that broke away from the Seleucids under Diodotus.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bactra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   }
+  }
+ },
+ {
+  "key": "ardiaean-kingdom",
+  "type": "state",
+  "title": "Illyrian kingdom of the Ardiaei",
+  "time": "c.-249..",
+  "summary": "Illyrian kingdom of Agron and Teuta on the Adriatic.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "scodra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "massylian-kingdom",
+  "type": "state",
+  "title": "Kingdom of the Massylii",
+  "time": "c.-299..",
+  "summary": "Kingdom of the eastern Numidians, united Numidia under Massinissa.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cirta"
+     },
+     "time": "-202.."
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "masaesylian-kingdom",
+  "type": "state",
+  "title": "Kingdom of the Masaesyli",
+  "time": "c.-219..-202",
+  "summary": "Kingdom of the western Numidians under Syphax.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cirta"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "anuradhapura-kingdom",
+  "type": "state",
+  "title": "Kingdom of Anuradhapura",
+  "time": "c.-436..",
+  "summary": "The kingdom of Lanka ruled from Anuradhapura.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "anuradhapura"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "qin-empire",
+  "type": "state",
+  "title": "Qin Empire",
+  "time": "-220..-205",
+  "summary": "The first unified Chinese empire, created by the First Emperor in 221 BC and overthrown in 206 BC.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "xianyang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  },
+  "body": "In 221 BC [[qin-shi-huang|Ying Zheng]] completed the conquest of the six other Warring States and proclaimed the Qin Empire. Its territory was divided into 36 (later more than 40) commanderies, each with a civil governor, a military commander and an inspector, all appointed and paid by the throne. Qin law, coinage, weights, measures and the small seal script were imposed everywhere.\n\nThe empire mobilised hundreds of thousands of labourers for the [[great-wall-of-qin|Great Wall]], roads, the [[lingqu-canal]], palaces and the emperor's tomb, and conquered [[lingnan]] and the [[ordos]]. The harshness of these levies, and the murderous intrigues after the First Emperor's death in 210 BC, led to the [[dazexiang-uprising]] of 209 BC and the empire's collapse. [[ziying]] surrendered to [[liu-bang]] at the end of 207 BC, and in 206 BC [[xiang-yu]] burned [[xianyang]]."
+ },
+ {
+  "key": "chu-revived",
+  "type": "state",
+  "title": "Restored Chu",
+  "time": "-207..-205",
+  "summary": "The kingdom of Chu restored by the rebels under King Huai II as figurehead.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   }
+  }
+ },
+ {
+  "key": "western-chu",
+  "type": "state",
+  "title": "Western Chu",
+  "time": "-205..-201",
+  "summary": "The realm of Xiang Yu, Hegemon-King of the eighteen kingdoms.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pengcheng"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   }
+  }
+ },
+ {
+  "key": "han-dynasty",
+  "type": "state",
+  "title": "Han dynasty",
+  "time": "-205..",
+  "summary": "The dynasty founded by Liu Bang, King of Han from 206 BC and emperor from 202 BC.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chang-an"
+     },
+     "time": "-199.."
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  },
+  "body": "Liu Bang was made King of Han, a remote kingdom in Hanzhong and [[ba-shu]], by [[xiang-yu]] in 206 BC; the dynasty took its name from it. After winning the [[chu-han-contention]] he proclaimed himself emperor in 202 BC. The early Han kept the Qin commanderies in the west but gave the east to vassal kings, at first his generals, soon replaced by his own sons. Its capital was [[chang-an]] from 200 BC."
+ },
+ {
+  "key": "xiongnu",
+  "type": "state",
+  "title": "Xiongnu",
+  "time": "c.-317..",
+  "summary": "Confederation of steppe peoples north of China, united into an empire by Modu Chanyu after 209 BC.",
+  "importance": 8,
+  "fields": {
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  },
+  "body": "The Xiongnu first appear in Chinese records in 318 BC as allies of the northern states. Driven from the [[ordos]] by [[meng-tian]] in 215 BC, they were united after 209 BC by [[modu-chanyu]], who conquered the Donghu and the Yuezhi and built an empire from Manchuria to the Altai. Their language is unknown."
+ },
+ {
+  "key": "nanyue",
+  "type": "state",
+  "title": "Nanyue",
+  "time": "-203..",
+  "summary": "Kingdom of the far south founded by the Qin general Zhao Tuo.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "panyu"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   }
+  }
+ },
+ {
+  "key": "achaean-league",
+  "type": "state",
+  "title": "Achaean League",
+  "time": "-279..",
+  "summary": "Federal state of the Achaean cities, which under Aratus and Philopoemen came to include most of the Peloponnese.",
+  "importance": 7,
+  "fields": {
+   "government_type": {
+    "entry": "hegemonic-league"
+   }
+  },
+  "body": "The old league of the Achaean cities was refounded by four towns in 280 BC. Under [[aratus]], who brought in [[sicyon]] in 251 BC and seized Acrocorinth from Macedon in 243 BC, it grew to include [[corinth]], [[megalopolis]] and [[argos]]. Threatened by [[cleomenes-iii]], Aratus called in [[antigonus-iii]], giving back Acrocorinth; the league fought in Macedon's Hellenic Alliance at [[battle-of-sellasia|Sellasia]]. [[philopoemen]] reformed its army at the end of the century."
+ },
+ {
+  "key": "rhodes-state",
+  "type": "city-state",
+  "title": "Rhodes",
+  "time": "-407..",
+  "summary": "The island republic of Rhodes, the leading naval and trading power of the Aegean in the third century.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "rhodes"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "greek-democracy"
+   }
+  }
+ },
+ {
+  "key": "cyrene-kingdom",
+  "type": "state",
+  "title": "Kingdom of Cyrene",
+  "time": "c.-275..c.-249",
+  "summary": "Cyrenaica under Magas, who broke away from his half-brother Ptolemy II.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cyrene"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   }
+  }
+ },
+ {
+  "key": "epirote-league",
+  "type": "state",
+  "title": "Epirote League",
+  "time": "-231..",
+  "summary": "Federal republic of Epirus after the end of the Aeacid monarchy.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "hegemonic-league"
+   }
+  }
+ },
+ {
+  "key": "insubres",
+  "type": "tribe",
+  "title": "Insubres",
+  "time": "c.-399..",
+  "summary": "Celtic people of the upper Po plain around Mediolanum.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mediolanum"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "boii",
+  "type": "tribe",
+  "title": "Boii",
+  "time": "c.-399..",
+  "summary": "Celtic people of the Po plain south of the river.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-tylis",
+  "type": "state",
+  "title": "Kingdom of Tylis",
+  "time": "-276..c.-211",
+  "summary": "Celtic kingdom in Thrace founded by survivors of the invasion of 279 BC.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
    }
   }
  }

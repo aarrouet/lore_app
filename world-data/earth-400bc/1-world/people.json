@@ -5738,5 +5738,3301 @@
     "entry": "human"
    }
   }
+ },
+ {
+  "key": "ptolemy-ii",
+  "type": "person",
+  "title": "Ptolemy II Philadelphus",
+  "time": "-308..-245",
+  "summary": "Son of Ptolemy I, who made Alexandria the capital of learning and fought the first two Syrian Wars.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-284..-245"
+    }
+   ]
+  },
+  "body": "Ptolemy II, son of [[ptolemy-i]] and Berenice I, was made co-ruler in 285/284 BC and reigned alone from 282 BC. He married his full sister [[arsinoe-ii]], a Pharaonic custom shocking to Greeks, which gave him the name Philadelphus, 'sister-loving'.\n\nUnder him [[alexandria]] became the capital of Greek learning: the [[library-of-alexandria|Library]] and [[mouseion-of-alexandria|Mouseion]] grew, the [[lighthouse-of-alexandria|Pharos]] was finished, and scholars such as [[callimachus]], [[theocritus]] and [[herophilus]] worked at his court. Tradition credits him with commissioning the Greek translation of the Jewish law, the [[septuagint]].\n\nHe fought the [[first-syrian-war]] and [[second-syrian-war]] against the Seleucids, backed Athens in the [[chremonidean-war]], and in 273 BC exchanged embassies with Rome. His grand procession at Alexandria about 275 BC was the most lavish display of wealth recorded in the ancient world."
+ },
+ {
+  "key": "ptolemy-iii",
+  "type": "person",
+  "title": "Ptolemy III Euergetes",
+  "time": "c.-283..-221",
+  "summary": "Ptolemy who marched to Babylon in the Third Syrian War and brought back the gods carried off by the Persians.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-245..-221"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ptolemy-iv",
+  "type": "person",
+  "title": "Ptolemy IV Philopator",
+  "time": "c.-243..-203",
+  "summary": "Ptolemy who won at Raphia but left government to his ministers.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-221..-203"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ptolemy-v",
+  "type": "person",
+  "title": "Ptolemy V Epiphanes",
+  "time": "-209..-179",
+  "summary": "Child king under whom Egypt lost Coele-Syria; his decree is the text of the Rosetta Stone.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-203..-179"
+    }
+   ]
+  }
+ },
+ {
+  "key": "antiochus-i",
+  "type": "person",
+  "title": "Antiochus I Soter",
+  "time": "c.-323..-260",
+  "summary": "Son of Seleucus I and the Bactrian Apama, 'Saviour' for beating the Galatians in the Elephant Battle.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-280..-260"
+    }
+   ]
+  }
+ },
+ {
+  "key": "antiochus-ii",
+  "type": "person",
+  "title": "Antiochus II Theos",
+  "time": "c.-285..-245",
+  "summary": "Seleucid king who won back the Ionian coast and married Ptolemy II's daughter Berenice.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-260..-245"
+    }
+   ]
+  }
+ },
+ {
+  "key": "seleucus-ii",
+  "type": "person",
+  "title": "Seleucus II Callinicus",
+  "time": "c.-264..-224",
+  "summary": "Seleucid king who lost the east to Parthia and Bactria while fighting Egypt and his own brother.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-245..-224"
+    }
+   ]
+  }
+ },
+ {
+  "key": "seleucus-iii",
+  "type": "person",
+  "title": "Seleucus III Ceraunus",
+  "time": "c.-242..-222",
+  "summary": "Short-reigning Seleucid king murdered on campaign against Pergamon.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-224..-222"
+    }
+   ]
+  }
+ },
+ {
+  "key": "antiochus-iii",
+  "type": "person",
+  "title": "Antiochus III the Great",
+  "time": "c.-240..-186",
+  "summary": "Seleucid king who restored his empire from Anatolia to Bactria and took Coele-Syria at Panium.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-222..-186"
+    }
+   ]
+  },
+  "body": "Antiochus III came to the throne at about eighteen when his brother [[seleucus-iii]] was murdered in 223 BC. He put down the revolt of Molon in the east, but his first attempt on Coele-Syria ended in defeat by [[ptolemy-iv]] at [[battle-of-raphia|Raphia]] in 217 BC.\n\nHe then besieged the usurper Achaeus in [[sardis]] and, in his eastern expedition of 212–205 BC, made [[arsaces-ii|Parthia]] and [[euthydemus-i|Bactria]] acknowledge him and crossed the Hindu Kush, receiving elephants from an Indian king, Sophagasenus. Returning as 'the Great King', he beat the Egyptian army at [[battle-of-panium|Panium]] in 200 BC and won Coele-Syria and Judea. His later war with Rome lies beyond this world's end (Magnesia, 190 BC)."
+ },
+ {
+  "key": "antigonus-ii",
+  "type": "person",
+  "title": "Antigonus II Gonatas",
+  "time": "c.-318..-238",
+  "summary": "Son of Demetrius Poliorcetes, who beat the Gauls at Lysimachia and made the Antigonids kings of Macedon.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "antigonids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-276..-238"
+    }
+   ]
+  }
+ },
+ {
+  "key": "demetrius-ii",
+  "type": "person",
+  "title": "Demetrius II Aetolicus",
+  "time": "c.-274..-228",
+  "summary": "Antigonid king who fought the Aetolian and Achaean Leagues.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "antigonids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-238..-228"
+    }
+   ]
+  }
+ },
+ {
+  "key": "antigonus-iii",
+  "type": "person",
+  "title": "Antigonus III Doson",
+  "time": "c.-262..-220",
+  "summary": "Regent and then king of Macedon who restored Antigonid power in Greece and beat Cleomenes at Sellasia.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "antigonids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-228..-220"
+    }
+   ]
+  }
+ },
+ {
+  "key": "philip-v",
+  "type": "person",
+  "title": "Philip V",
+  "time": "-237..-178",
+  "summary": "Antigonid king who allied with Hannibal and fought Rome in the First Macedonian War.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "antigonids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-220..-178"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pyrrhus",
+  "type": "person",
+  "title": "Pyrrhus",
+  "time": "-318..-271",
+  "summary": "King of Epirus and the most famous general of his day, whose costly victories over Rome gave the world the 'Pyrrhic victory'.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "aeacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-epirus"
+     },
+     "time": "-296..-271"
+    }
+   ]
+  },
+  "body": "Pyrrhus, of the Aeacid house that claimed descent from Achilles, was a second cousin of [[alexander-the-great]]. Driven from [[epirus]] as a child, he fought for [[demetrius-i]] at [[battle-of-ipsus|Ipsus]], was a hostage in Egypt and, with [[ptolemy-i]]'s help, regained his throne in 297 BC. He shared [[macedon]] with [[lysimachus]] from 288 to 285 BC.\n\nIn 280 BC he crossed to Italy at the call of [[tarentum]] with about 25,000 men and 20 war elephants. He beat the Romans at [[battle-of-heraclea|Heraclea]] and [[battle-of-asculum|Asculum]], but lost so many veterans that he reportedly said: 'one more such victory and we are undone.' After three years in Sicily fighting Carthage, he was beaten at [[battle-of-beneventum|Beneventum]] in 275 BC and went home.\n\nHe took Macedon again in 274 BC, then invaded the Peloponnese. In a street fight at [[argos]] in 272 BC an old woman threw a roof-tile on his head and he was killed. Hannibal is said to have ranked him the greatest general after Alexander."
+ },
+ {
+  "key": "alexander-ii-of-epirus",
+  "type": "person",
+  "title": "Alexander II of Epirus",
+  "time": "c.-294..c.-241",
+  "summary": "Son of Pyrrhus who briefly seized Macedon from Antigonus Gonatas.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "aeacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-epirus"
+     },
+     "time": "-271..c.-241"
+    }
+   ]
+  }
+ },
+ {
+  "key": "philetaerus",
+  "type": "person",
+  "title": "Philetaerus",
+  "time": "c.-342..-262",
+  "summary": "Eunuch officer of Lysimachus who kept Pergamon's treasure of 9,000 talents and founded the Attalid state.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "attalids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-281..-262"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eumenes-i",
+  "type": "person",
+  "title": "Eumenes I",
+  "time": "c.-299..-240",
+  "summary": "Nephew of Philetaerus who beat Antiochus I near Sardis and made Pergamon independent.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "attalids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-262..-240"
+    }
+   ]
+  }
+ },
+ {
+  "key": "attalus-i",
+  "type": "person",
+  "title": "Attalus I Soter",
+  "time": "-268..-196",
+  "summary": "Ruler of Pergamon who beat the Galatians, took the title of king and allied with Rome.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "attalids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-240..-196"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zipoetes-i",
+  "type": "person",
+  "title": "Zipoetes I",
+  "time": "c.-353..-277",
+  "summary": "Thracian dynast who beat Lysimachus' generals and took the royal title in 297 BC.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-296..-277"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nicomedes-i",
+  "type": "person",
+  "title": "Nicomedes I",
+  "time": "c.-299..c.-254",
+  "summary": "King of Bithynia who brought the Gauls into Asia as mercenaries and founded Nicomedia.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-277..c.-254"
+    }
+   ]
+  }
+ },
+ {
+  "key": "prusias-i",
+  "type": "person",
+  "title": "Prusias I",
+  "time": "c.-242..c.-181",
+  "summary": "King of Bithynia, later the host of Hannibal.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "c.-227..c.-181"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mithridates-i-of-pontus",
+  "type": "person",
+  "title": "Mithridates I Ctistes",
+  "time": "c.-336..-265",
+  "summary": "Persian noble who fled Antigonus and founded the kingdom of Pontus.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mithridatids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-280..-265"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mithridates-ii-of-pontus",
+  "type": "person",
+  "title": "Mithridates II of Pontus",
+  "time": "c.-269..c.-219",
+  "summary": "King of Pontus who married a Seleucid princess.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mithridatids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "c.-249..c.-219"
+    }
+   ]
+  }
+ },
+ {
+  "key": "arsaces-i",
+  "type": "person",
+  "title": "Arsaces I",
+  "time": "c.-279..c.-216",
+  "summary": "Chief of the Parni nomads who took Parthia from the Seleucids and founded the Arsacid dynasty.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "c.-246..c.-216"
+    }
+   ]
+  }
+ },
+ {
+  "key": "arsaces-ii",
+  "type": "person",
+  "title": "Arsaces II",
+  "time": "c.-239..c.-190",
+  "summary": "Parthian king who submitted to Antiochus III in 209 BC.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "c.-216..c.-190"
+    }
+   ]
+  }
+ },
+ {
+  "key": "diodotus-i",
+  "type": "person",
+  "title": "Diodotus I",
+  "time": "c.-284..c.-234",
+  "summary": "Seleucid satrap of Bactria who made himself king about 250 BC.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "c.-249..c.-234"
+    }
+   ]
+  }
+ },
+ {
+  "key": "diodotus-ii",
+  "type": "person",
+  "title": "Diodotus II",
+  "time": "c.-259..c.-224",
+  "summary": "Bactrian king who allied with Parthia and was overthrown by Euthydemus.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "c.-234..c.-224"
+    }
+   ]
+  }
+ },
+ {
+  "key": "euthydemus-i",
+  "type": "person",
+  "title": "Euthydemus I",
+  "time": "c.-259..c.-194",
+  "summary": "Greek of Magnesia who seized Bactria and held Antiochus III to a two-year siege at Bactra.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "c.-224..c.-194"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hiero-ii",
+  "type": "person",
+  "title": "Hiero II",
+  "time": "c.-307..-214",
+  "summary": "Tyrant then king of Syracuse for 55 years, Rome's loyal ally and patron of Archimedes.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tyrant-of-syracuse"
+     },
+     "time": "-269..-214"
+    }
+   ]
+  },
+  "body": "A former officer of [[pyrrhus]], Hiero was chosen general by the Syracusan army about 275 BC and hailed king after beating the Mamertines. At first allied with Carthage at [[messana]] in 264 BC, he changed sides the next year and stayed Rome's faithful ally for half a century, supplying grain throughout the Punic Wars. His kinsman [[archimedes]] built engines for his city and, by tradition, a giant ship, the Syracusia, sent as a gift to Egypt."
+ },
+ {
+  "key": "hieronymus-of-syracuse",
+  "type": "person",
+  "title": "Hieronymus",
+  "time": "-230..-213",
+  "summary": "Boy king who broke with Rome for Carthage and was murdered after thirteen months.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tyrant-of-syracuse"
+     },
+     "time": "-214..-213"
+    }
+   ]
+  }
+ },
+ {
+  "key": "agron",
+  "type": "person",
+  "title": "Agron",
+  "time": "c.-269..-230",
+  "summary": "Illyrian king who built a pirate fleet and died, it was said, of drinking after a victory.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "c.-249..-230"
+    }
+   ]
+  }
+ },
+ {
+  "key": "teuta",
+  "type": "person",
+  "title": "Teuta",
+  "time": "c.-259..c.-226",
+  "summary": "Widow of Agron, regent of the Illyrians, whose raids brought the first Roman war across the Adriatic.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-230..-227"
+    }
+   ]
+  }
+ },
+ {
+  "key": "leonidas-ii",
+  "type": "person",
+  "title": "Leonidas II",
+  "time": "c.-314..c.-234",
+  "summary": "Agiad king of Sparta, opponent of Agis IV's reforms.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "agiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "key": "agis-iv",
+  "type": "person",
+  "title": "Agis IV",
+  "time": "c.-264..-240",
+  "summary": "Eurypontid king who tried to cancel debts and redistribute land in Sparta and was executed.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "eurypontids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "key": "cleomenes-iii",
+  "type": "person",
+  "title": "Cleomenes III",
+  "time": "c.-259..-218",
+  "summary": "Agiad king who abolished the ephorate, carried out Agis' reforms and fought the Achaean League until Sellasia.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "agiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     }
+    }
+   ]
+  },
+  "body": "Married to [[agis-iv]]'s widow Agiatis, Cleomenes took up Agis' programme. In 227 BC he killed four of the five ephors, cancelled debts, redivided the land among 4,000 citizens and restored the old Spartan training. His victories over [[aratus]] and the [[achaean-league]] drove the Achaeans to call in Macedon, and [[antigonus-iii]] destroyed his army at [[battle-of-sellasia|Sellasia]] in 222 BC. He fled to [[ptolemy-iii]] in Alexandria and died there in a failed rising in 219 BC."
+ },
+ {
+  "key": "nabis",
+  "type": "person",
+  "title": "Nabis",
+  "time": "c.-244..-191",
+  "summary": "Last king of independent Sparta, who freed helots and fought the Achaeans and Rome.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "eurypontids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-sparta"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "key": "arsinoe-ii",
+  "type": "person",
+  "title": "Arsinoe II",
+  "time": "c.-315..c.-269",
+  "summary": "Ptolemaic princess, queen of Lysimachus, briefly of Ptolemy Keraunos, then of her brother Ptolemy II, worshipped as a goddess.",
+  "importance": 7,
+  "tags": [
+   "death-date-disputed"
+  ],
+  "status": "canon",
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "c.-274..c.-269"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ptolemy-keraunos",
+  "type": "person",
+  "title": "Ptolemy Keraunos",
+  "time": "c.-318..-278",
+  "summary": "Disinherited son of Ptolemy I who murdered Seleucus I, made himself king of Macedon and was killed by the Gauls.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "the Thunderbolt"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-macedon"
+     },
+     "time": "-280..-278"
+    }
+   ]
+  }
+ },
+ {
+  "key": "berenice-ii",
+  "type": "person",
+  "title": "Berenice II",
+  "time": "c.-266..-220",
+  "summary": "Queen of Cyrene and wife of Ptolemy III, whose dedicated lock of hair became the constellation Coma Berenices.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   }
+  }
+ },
+ {
+  "key": "magas-of-cyrene",
+  "type": "person",
+  "title": "Magas of Cyrene",
+  "time": "c.-316..c.-249",
+  "summary": "Stepson of Ptolemy I who ruled Cyrene as a rebel king for 25 years.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "laodice-i",
+  "type": "person",
+  "title": "Laodice I",
+  "time": "c.-284..c.-235",
+  "summary": "Wife of Antiochus II, accused of poisoning him and having her rival Berenice murdered, starting the Third Syrian War.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   }
+  }
+ },
+ {
+  "key": "antiochus-hierax",
+  "type": "person",
+  "title": "Antiochus Hierax",
+  "time": "c.-262..-225",
+  "summary": "Brother of Seleucus II who ruled Seleucid Anatolia as a rival king, 'the Hawk'.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   }
+  }
+ },
+ {
+  "key": "aratus",
+  "type": "person",
+  "title": "Aratus of Sicyon",
+  "time": "-270..-212",
+  "summary": "General of the Achaean League who freed Sicyon and Corinth from Macedon, then called Macedon back against Sparta.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "philopoemen",
+  "type": "person",
+  "title": "Philopoemen",
+  "time": "-252..-182",
+  "summary": "General of the Achaean League, called 'the last of the Greeks'.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chremonides",
+  "type": "person",
+  "title": "Chremonides",
+  "time": "c.-299..c.-239",
+  "summary": "Athenian statesman who moved the decree for the war against Antigonus Gonatas.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "brennus-of-279",
+  "type": "person",
+  "title": "Brennus",
+  "time": "c.-319..-278",
+  "summary": "Celtic chief who led the great invasion of Greece in 279 BC and died after the repulse from Delphi.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bolgios",
+  "type": "person",
+  "title": "Bolgios",
+  "time": "c.-319..c.-278",
+  "summary": "Celtic leader who killed Ptolemy Keraunos in 279 BC.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "leonnorius",
+  "type": "person",
+  "title": "Leonnorius",
+  "time": "c.-309..c.-259",
+  "summary": "Galatian chief who crossed into Asia with Lutarius in 278 BC.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hamilcar-barca",
+  "type": "person",
+  "title": "Hamilcar Barca",
+  "time": "c.-274..-227",
+  "summary": "Carthaginian general who fought on in Sicily until 241 BC, crushed the Mercenary Revolt and built a Carthaginian empire in Spain.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Barca ('Lightning')"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "barcids"
+   }
+  },
+  "body": "Given the command in Sicily in 247 BC, Hamilcar held out for years on Mount Eryx and Heircte against the Romans, undefeated when Carthage made peace after the [[battle-of-the-aegates-islands|Aegates Islands]]. He then crushed the [[mercenary-war|Mercenary Revolt]] in Africa and in 237 BC took an army to Spain, where he conquered the south and its silver mines. Legend says he made his nine-year-old son [[hannibal]] swear at an altar never to be a friend of Rome. He drowned crossing a river while retreating from the Oretani in 228 BC."
+ },
+ {
+  "key": "hasdrubal-the-fair",
+  "type": "person",
+  "title": "Hasdrubal the Fair",
+  "time": "c.-269..-220",
+  "summary": "Son-in-law of Hamilcar who ruled Carthaginian Spain by diplomacy, founded Carthago Nova and agreed the Ebro treaty.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "barcids"
+   }
+  }
+ },
+ {
+  "key": "hannibal",
+  "type": "person",
+  "title": "Hannibal",
+  "time": "-246..-182",
+  "summary": "Carthaginian general who crossed the Alps and destroyed Roman armies at Trebia, Trasimene and Cannae, but lost at Zama.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Hannibal Barca"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "barcids"
+   },
+   "languages": [
+    {
+     "value": {
+      "entry": "phoenician-language"
+     }
+    },
+    {
+     "value": {
+      "entry": "ancient-greek"
+     }
+    }
+   ]
+  },
+  "body": "Hannibal was taken to Spain by his father [[hamilcar-barca]] at nine and grew up in the camps. Chosen general by the army in 221 BC after the murder of [[hasdrubal-the-fair]], he besieged Rome's ally [[saguntum]] in 219 BC, and when Rome declared war he marched from [[carthago-nova]] across the Pyrenees, the Rhone and, in autumn 218 BC, the [[alps]], arriving in the Po valley with some 26,000 men and a few elephants.\n\nHe beat the Romans at the [[battle-of-the-trebia|Trebia]] (218 BC), ambushed them at [[battle-of-lake-trasimene|Lake Trasimene]] (217 BC), where he lost the sight of one eye to infection on the march, and at [[battle-of-cannae|Cannae]] (216 BC) surrounded and destroyed an army of about 80,000 in a single afternoon. Capua and many southern Italians came over to him, but Rome refused to negotiate, and [[fabius-maximus]]' strategy of avoiding battle wore him down.\n\nAfter his brother [[hasdrubal-barca]] was killed at the [[battle-of-the-metaurus|Metaurus]] in 207 BC, he held out in Bruttium until recalled to Africa in 203 BC, where [[scipio-africanus]] beat him at [[battle-of-zama|Zama]] in 202 BC. He later reformed Carthage as suffete and died in exile in Bithynia (183 BC). His double envelopment at Cannae is still studied by soldiers."
+ },
+ {
+  "key": "hasdrubal-barca",
+  "type": "person",
+  "title": "Hasdrubal Barca",
+  "time": "c.-244..-206",
+  "summary": "Hannibal's brother, who held Spain and was killed bringing reinforcements to Italy at the Metaurus.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "barcids"
+   }
+  }
+ },
+ {
+  "key": "mago-barca",
+  "type": "person",
+  "title": "Mago Barca",
+  "time": "c.-242..-202",
+  "summary": "Youngest son of Hamilcar, who fought at Cannae and led a last campaign in Liguria.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "barcids"
+   }
+  }
+ },
+ {
+  "key": "hanno-ii-the-great",
+  "type": "person",
+  "title": "Hanno II the Great",
+  "time": "c.-289..c.-199",
+  "summary": "Leader of Carthage's landed aristocracy, who opposed the Barcids and their wars.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hasdrubal-gisco",
+  "type": "person",
+  "title": "Hasdrubal son of Gisco",
+  "time": "c.-249..-201",
+  "summary": "Carthaginian general in Spain, beaten by Scipio at Ilipa; father of Sophonisba.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sophonisba",
+  "type": "person",
+  "title": "Sophonisba",
+  "time": "c.-234..-202",
+  "summary": "Carthaginian noblewoman married to Syphax and then Massinissa, who took poison rather than be led in a Roman triumph.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "xanthippus",
+  "type": "person",
+  "title": "Xanthippus",
+  "time": "c.-289..c.-239",
+  "summary": "Spartan mercenary who retrained the Carthaginian army and destroyed Regulus at the Bagradas.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "syphax",
+  "type": "person",
+  "title": "Syphax",
+  "time": "c.-249..c.-200",
+  "summary": "King of the western Numidians (Masaesyli), ally first of Rome, then of Carthage.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "massinissa",
+  "type": "person",
+  "title": "Massinissa",
+  "time": "c.-237..-147",
+  "summary": "Numidian prince who fought for Carthage in Spain, changed sides, and as Rome's ally united Numidia and won at Zama.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "curius-dentatus",
+  "type": "person",
+  "title": "Manius Curius Dentatus",
+  "time": "c.-329..-269",
+  "summary": "Plebeian consul who ended the Samnite war, conquered the Sabines and beat Pyrrhus at Beneventum.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fabricius-luscinus",
+  "type": "person",
+  "title": "Gaius Fabricius Luscinus",
+  "time": "c.-319..c.-249",
+  "summary": "Roman consul remembered for refusing Pyrrhus' bribes.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gaius-duilius",
+  "type": "person",
+  "title": "Gaius Duilius",
+  "time": "c.-299..c.-230",
+  "summary": "Consul who won Rome's first sea victory at Mylae in 260 BC using the corvus.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "regulus",
+  "type": "person",
+  "title": "Marcus Atilius Regulus",
+  "time": "c.-306..c.-249",
+  "summary": "Consul who invaded Africa, was captured at the Bagradas and, in legend, returned to Carthage to die rather than urge peace.",
+  "importance": 6,
+  "tags": [
+   "legend-of-death"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lutatius-catulus",
+  "type": "person",
+  "title": "Gaius Lutatius Catulus",
+  "time": "c.-289..c.-219",
+  "summary": "Consul whose fleet won at the Aegates Islands and ended the First Punic War.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fabius-maximus",
+  "type": "person",
+  "title": "Quintus Fabius Maximus Verrucosus",
+  "time": "c.-279..-202",
+  "summary": "Roman dictator whose strategy of shadowing Hannibal without battle earned him the name Cunctator, 'the Delayer'.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Cunctator"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Fabius was named dictator after [[battle-of-lake-trasimene|Trasimene]] in 217 BC. Rather than meet [[hannibal]] in battle, he followed him through the hills, cutting off foragers and protecting allied towns, a policy mocked at first as cowardice. After the disaster at [[battle-of-cannae|Cannae]] it became Rome's strategy. Consul five times, he retook [[tarentum]] in 209 BC and opposed [[scipio-africanus]]' invasion of Africa. Ennius wrote of him: 'one man, by delaying, restored the state to us.'"
+ },
+ {
+  "key": "gaius-flaminius",
+  "type": "person",
+  "title": "Gaius Flaminius",
+  "time": "c.-274..-216",
+  "summary": "Popular consul who built the Via Flaminia and the Circus Flaminius and died at Trasimene.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aemilius-paullus-216",
+  "type": "person",
+  "title": "Lucius Aemilius Paullus",
+  "time": "c.-259..-215",
+  "summary": "Consul killed at Cannae.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "terentius-varro",
+  "type": "person",
+  "title": "Gaius Terentius Varro",
+  "time": "c.-259..c.-199",
+  "summary": "Consul who commanded at Cannae and survived; the Senate thanked him for not despairing of the Republic.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "claudius-marcellus",
+  "type": "person",
+  "title": "Marcus Claudius Marcellus",
+  "time": "c.-267..-207",
+  "summary": "Five-time consul, 'the sword of Rome', who won the spolia opima, took Syracuse and was killed in an ambush.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "scipio-africanus",
+  "type": "person",
+  "title": "Publius Cornelius Scipio Africanus",
+  "time": "-235..-182",
+  "summary": "Roman general who conquered Carthaginian Spain, invaded Africa and beat Hannibal at Zama.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cornelii-scipiones"
+   }
+  },
+  "body": "Scipio, son of the consul [[publius-scipio]], is said to have saved his father at the [[battle-of-the-trebia|Ticinus]] and survived [[battle-of-cannae|Cannae]] as a young officer. In 210 BC, though only about 25 and without having held high office, he was given command in Spain after his father and uncle had been killed there.\n\nHe took [[carthago-nova]] by a surprise assault across its lagoon in 209 BC and broke Carthaginian power at [[battle-of-ilipa|Ilipa]] in 206 BC. Consul in 205 BC, he crossed to Africa in 204 BC, won [[massinissa]] to his side and destroyed the camps of [[syphax]] and [[hasdrubal-gisco]]. At [[battle-of-zama|Zama]] in 202 BC he beat [[hannibal]], earning the name Africanus."
+ },
+ {
+  "key": "publius-scipio",
+  "type": "person",
+  "title": "Publius Cornelius Scipio",
+  "time": "c.-259..-210",
+  "summary": "Consul of 218 BC who fought Hannibal at the Ticinus and then campaigned in Spain until killed.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cornelii-scipiones"
+   }
+  }
+ },
+ {
+  "key": "gnaeus-scipio",
+  "type": "person",
+  "title": "Gnaeus Cornelius Scipio Calvus",
+  "time": "c.-264..-210",
+  "summary": "Brother of Publius, who fought in Spain from 218 BC until killed at the upper Baetis.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cornelii-scipiones"
+   }
+  }
+ },
+ {
+  "key": "claudius-nero",
+  "type": "person",
+  "title": "Gaius Claudius Nero",
+  "time": "c.-249..c.-189",
+  "summary": "Consul who made a forced march north to destroy Hasdrubal at the Metaurus.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gaius-laelius",
+  "type": "person",
+  "title": "Gaius Laelius",
+  "time": "c.-234..c.-159",
+  "summary": "Scipio's friend and lieutenant, commander of the cavalry at Zama.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "livius-andronicus",
+  "type": "person",
+  "title": "Livius Andronicus",
+  "time": "c.-283..c.-203",
+  "summary": "Greek of Tarentum, brought to Rome as a slave, who staged the first Latin play in 240 BC and translated the Odyssey.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gnaeus-naevius",
+  "type": "person",
+  "title": "Gnaeus Naevius",
+  "time": "c.-269..c.-200",
+  "summary": "Roman poet who wrote an epic on the First Punic War and was jailed for mocking the Metelli.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "plautus",
+  "type": "person",
+  "title": "Plautus",
+  "time": "c.-253..-183",
+  "summary": "Roman comic playwright whose adaptations of Greek comedy are the oldest complete Latin works.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ennius",
+  "type": "person",
+  "title": "Quintus Ennius",
+  "time": "-238..-168",
+  "summary": "Poet from Calabria, 'father of Roman poetry', brought to Rome by Cato in 204 BC.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "euclid",
+  "type": "person",
+  "title": "Euclid",
+  "time": "c.-324..c.-264",
+  "summary": "Mathematician of Alexandria whose Elements was the standard textbook of geometry for two thousand years.",
+  "importance": 9,
+  "tags": [
+   "dates-uncertain"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Almost nothing is known of Euclid's life: Proclus, writing seven centuries later, places him under [[ptolemy-i]]. His [[elements]], in thirteen books, built plane and solid geometry and number theory from definitions and axioms, and remained in use into the twentieth century."
+ },
+ {
+  "key": "archimedes",
+  "type": "person",
+  "title": "Archimedes",
+  "time": "c.-286..-211",
+  "summary": "Syracusan mathematician and engineer, the greatest of antiquity, killed when the Romans took Syracuse.",
+  "importance": 10,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "syracuse"
+   }
+  },
+  "body": "Archimedes, son of the astronomer Phidias and a kinsman of [[hiero-ii]], may have studied at [[alexandria]], where he corresponded with [[eratosthenes]]. He found the area of the circle and the parabola, the volume and surface of the sphere (he asked for a sphere in a cylinder on his tomb), approximated π between 3 10/71 and 3 1/7, and founded statics and hydrostatics.\n\nStories of the gold crown and 'Eureka', of moving a ship single-handed with pulleys ('give me a place to stand and I will move the earth') come from later writers. His war engines, cranes that lifted ships out of the water and catapults, held off [[claudius-marcellus]] at the [[siege-of-syracuse|siege of Syracuse]] for two years. When the city fell in 212 BC he was killed by a Roman soldier, against Marcellus' orders, while working on a geometry problem, by the most famous account."
+ },
+ {
+  "key": "eratosthenes",
+  "type": "person",
+  "title": "Eratosthenes",
+  "time": "c.-275..c.-193",
+  "summary": "Head of the Library of Alexandria who measured the circumference of the Earth.",
+  "importance": 8,
+  "tags": [
+   "dates-uncertain"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aristarchus",
+  "type": "person",
+  "title": "Aristarchus of Samos",
+  "time": "c.-309..c.-229",
+  "summary": "Astronomer who proposed that the Earth goes round the Sun.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "callimachus",
+  "type": "person",
+  "title": "Callimachus",
+  "time": "c.-309..c.-239",
+  "summary": "Poet and scholar of Cyrene who catalogued the Library of Alexandria in the Pinakes.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theocritus",
+  "type": "person",
+  "title": "Theocritus",
+  "time": "c.-299..c.-259",
+  "summary": "Syracusan poet who invented the pastoral idyll.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "apollonius-of-rhodes",
+  "type": "person",
+  "title": "Apollonius of Rhodes",
+  "time": "c.-294..c.-214",
+  "summary": "Poet of the Argonautica and head of the Library of Alexandria.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "herophilus",
+  "type": "person",
+  "title": "Herophilus",
+  "time": "c.-334..c.-279",
+  "summary": "Physician of Alexandria who dissected human bodies and founded scientific anatomy.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "erasistratus",
+  "type": "person",
+  "title": "Erasistratus",
+  "time": "c.-303..c.-249",
+  "summary": "Physician who studied the heart, veins and nerves at Antioch and Alexandria.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ctesibius",
+  "type": "person",
+  "title": "Ctesibius",
+  "time": "c.-284..c.-221",
+  "summary": "Alexandrian inventor of the water clock, the force pump and the water organ.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "manetho",
+  "type": "person",
+  "title": "Manetho",
+  "time": "c.-329..c.-259",
+  "summary": "Egyptian priest of Sebennytos who wrote the history of Egypt in Greek and divided its kings into thirty dynasties.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "berossus",
+  "type": "person",
+  "title": "Berossus",
+  "time": "c.-339..c.-269",
+  "summary": "Babylonian priest of Bel who wrote the Babyloniaca for Antiochus I.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cleanthes",
+  "type": "person",
+  "title": "Cleanthes",
+  "time": "c.-329..c.-229",
+  "summary": "Former boxer and water-carrier who succeeded Zeno as head of the Stoa and wrote the Hymn to Zeus.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chrysippus",
+  "type": "person",
+  "title": "Chrysippus",
+  "time": "c.-278..c.-205",
+  "summary": "Third head of the Stoa, who systematised Stoic logic; 'without Chrysippus there would be no Stoa'.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arcesilaus",
+  "type": "person",
+  "title": "Arcesilaus",
+  "time": "c.-315..-240",
+  "summary": "Head of the Academy who turned it towards scepticism.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ashoka",
+  "type": "person",
+  "title": "Ashoka",
+  "time": "c.-303..-231",
+  "summary": "Maurya emperor who conquered Kalinga, turned to Buddhism and spread the dharma by edicts carved across India.",
+  "importance": 10,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "maurya-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-271..-231"
+    }
+   ]
+  },
+  "body": "Ashoka, son of [[bindusara]], served as viceroy at [[taxila]] and Ujjain and won the throne about 272 BC after a struggle with his brothers; Buddhist chronicles date his consecration four years later and tell of 99 brothers killed, which is not believed literally.\n\nAbout eight years after his consecration he conquered [[kalinga]]. In his Thirteenth Rock Edict he says that 150,000 people were deported, 100,000 killed and many more died, and that 'the Beloved of the Gods' felt deep remorse. He became a lay follower of the Buddha and governed by dhamma: tolerance of all sects, kindness to animals, wells and rest-houses on the roads, and officials (dhamma-mahamattas) to see to it.\n\nHis edicts, in Prakrit in [[brahmi]] and [[kharosthi]] script and in Greek and Aramaic in the north-west, were carved on rocks and polished pillars from Afghanistan to Karnataka; they are the oldest deciphered Indian texts. He sent envoys to five Greek kings, among them [[antiochus-ii]] and [[ptolemy-ii]], and his son [[mahinda]] carried Buddhism to [[lanka]]. Tradition places the [[third-buddhist-council]] at [[pataliputra]] in his reign."
+ },
+ {
+  "key": "dasharatha-maurya",
+  "type": "person",
+  "title": "Dasharatha",
+  "time": "c.-251..c.-223",
+  "summary": "Grandson of Ashoka, who dedicated caves in the Barabar hills to the Ajivikas.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "maurya-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-231..c.-223"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mahinda",
+  "type": "person",
+  "title": "Mahinda",
+  "time": "c.-284..c.-204",
+  "summary": "Son of Ashoka and Buddhist monk who brought Buddhism to Lanka.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Mahendra"
+   }
+  ],
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "maurya-dynasty"
+   }
+  }
+ },
+ {
+  "key": "sanghamitta",
+  "type": "person",
+  "title": "Sanghamitta",
+  "time": "c.-281..c.-202",
+  "summary": "Daughter of Ashoka, nun who founded the order of nuns in Lanka and brought a cutting of the Bodhi tree.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "maurya-dynasty"
+   }
+  }
+ },
+ {
+  "key": "moggaliputta-tissa",
+  "type": "person",
+  "title": "Moggaliputta Tissa",
+  "time": "c.-326..c.-246",
+  "summary": "Elder who by Theravada tradition presided over the Third Buddhist Council and wrote the Kathavatthu.",
+  "importance": 5,
+  "tags": [
+   "traditional-account"
+  ],
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "devanampiya-tissa",
+  "type": "person",
+  "title": "Devanampiya Tissa",
+  "time": "c.-279..c.-206",
+  "summary": "King of Lanka who received Mahinda and made Buddhism the religion of the island.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-246..c.-206"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xiaowen-of-qin",
+  "type": "person",
+  "title": "King Xiaowen of Qin",
+  "time": "-301..-249",
+  "summary": "Son of King Zhaoxiang, who died three days after his formal accession.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-249..-249"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-zhuangxiang-of-qin",
+  "type": "person",
+  "title": "King Zhuangxiang of Qin",
+  "time": "-280..-246",
+  "summary": "Qin prince who, as a hostage in Zhao, was taken up by the merchant Lü Buwei and became king.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-248..-246"
+    }
+   ]
+  }
+ },
+ {
+  "key": "qin-shi-huang",
+  "type": "person",
+  "title": "Ying Zheng (Qin Shi Huang)",
+  "time": "-258..-209",
+  "summary": "King of Qin who conquered the six other states and in 221 BC made himself the First Emperor of China.",
+  "importance": 10,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-245..-220"
+    },
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "-220..-209"
+    }
+   ]
+  },
+  "body": "Ying Zheng was born in [[handan]], capital of Zhao, where his father [[king-zhuangxiang-of-qin|Zichu]] was a hostage, in 259 BC. Gossip later made him the son of [[lu-buwei]]. He became king of [[qin]] at thirteen in 246 BC; Lü Buwei governed as chancellor until 237 BC, when the king took power after crushing the revolt of [[lao-ai]].\n\nWith the advice of [[li-si]] and the generals Wang Jian and [[meng-tian]], he conquered [[han-state|Han]] (230 BC), [[zhao]] (228), [[wei-state|Wei]] (225), [[chu]] (223), [[yan]] (222) and [[qi]] (221). He survived the assassin [[jing-ke]] in 227 BC.\n\nIn 221 BC he took the new title huangdi, 'august emperor', and called himself Shi Huangdi, First Emperor. He divided the empire into 36 commanderies under appointed officials, standardised the script, weights, measures, coinage and axle widths, built roads and the [[great-wall-of-qin|Great Wall]], and sent armies against the [[xiongnu]] and into [[lingnan]]. In 213 BC, on Li Si's advice, he ordered the [[burning-of-the-books]]; the story that 460 scholars were buried alive the following year comes from Han historians and may be exaggerated.\n\nHe made five great tours of inspection and sought the elixir of immortality. He died on tour in 210 BC; his tomb at Mount Li was guarded by the [[terracotta-army]].",
+  "aliases": [
+   {
+    "name": "Zhao Zheng"
+   },
+   {
+    "name": "Shi Huangdi"
+   },
+   {
+    "name": "First Emperor"
+   }
+  ]
+ },
+ {
+  "key": "qin-er-shi",
+  "type": "person",
+  "title": "Huhai (Qin Er Shi)",
+  "time": "-229..-206",
+  "summary": "Younger son of the First Emperor, put on the throne by Zhao Gao and Li Si and driven to suicide by Zhao Gao.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "-209..-206"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ziying",
+  "type": "person",
+  "title": "Ziying",
+  "time": "c.-239..-205",
+  "summary": "Last ruler of Qin, who killed Zhao Gao and surrendered to Liu Bang; Xiang Yu had him executed.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "-206..-205"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xiang-of-qi",
+  "type": "person",
+  "title": "King Xiang of Qi",
+  "time": "c.-299..-264",
+  "summary": "King of Qi restored after Yue Yi's invasion, thanks to Tian Dan.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tian-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-282..-264"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tian-jian",
+  "type": "person",
+  "title": "Tian Jian, King of Qi",
+  "time": "c.-279..-220",
+  "summary": "Last king of Qi, who surrendered to Qin without a fight and was left to starve.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tian-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-263..-220"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-kaolie-of-chu",
+  "type": "person",
+  "title": "King Kaolie of Chu",
+  "time": "c.-289..-237",
+  "summary": "King of Chu whose chancellor Lord Chunshen moved the capital to Shouchun.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-261..-237"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-you-of-chu",
+  "type": "person",
+  "title": "King You of Chu",
+  "time": "c.-259..-227",
+  "summary": "King of Chu.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-236..-227"
+    }
+   ]
+  }
+ },
+ {
+  "key": "fuchu",
+  "type": "person",
+  "title": "Fuchu, King of Chu",
+  "time": "c.-259..-222",
+  "summary": "Last king of Chu, captured by Wang Jian.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-226..-222"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-zhao-of-wei",
+  "type": "person",
+  "title": "King Zhao of Wei",
+  "time": "c.-314..-276",
+  "summary": "King of Wei.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wei-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-294..-276"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-anli-of-wei",
+  "type": "person",
+  "title": "King Anli of Wei",
+  "time": "c.-299..-242",
+  "summary": "King of Wei, half-brother of Lord Xinling.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wei-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-275..-242"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-jingmin-of-wei",
+  "type": "person",
+  "title": "King Jingmin of Wei",
+  "time": "c.-269..-227",
+  "summary": "King of Wei.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wei-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-241..-227"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-jia-of-wei",
+  "type": "person",
+  "title": "Jia, King of Wei",
+  "time": "c.-249..-224",
+  "summary": "Last king of Wei, whose capital Daliang was flooded by Qin.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wei-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-226..-224"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xiaocheng-of-zhao",
+  "type": "person",
+  "title": "King Xiaocheng of Zhao",
+  "time": "c.-284..-244",
+  "summary": "King of Zhao who replaced Lian Po with Zhao Kuo before Changping.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-264..-244"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-daoxiang-of-zhao",
+  "type": "person",
+  "title": "King Daoxiang of Zhao",
+  "time": "c.-269..-235",
+  "summary": "King of Zhao.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-243..-235"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-youmiu-of-zhao",
+  "type": "person",
+  "title": "Zhao Qian, King of Zhao",
+  "time": "c.-254..c.-227",
+  "summary": "Last king of Zhao, who executed his general Li Mu on Qin's slanders.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-234..-227"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xi-of-han",
+  "type": "person",
+  "title": "King Xi of Han",
+  "time": "c.-314..-272",
+  "summary": "King of Han.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-294..-272"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-huanhui-of-han",
+  "type": "person",
+  "title": "King Huanhui of Han",
+  "time": "c.-289..-238",
+  "summary": "King of Han who sent Zheng Guo to exhaust Qin with canal-building.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-271..-238"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-an-of-han",
+  "type": "person",
+  "title": "An, King of Han",
+  "time": "c.-269..-225",
+  "summary": "Last king of Han, the first state taken by Qin.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "han-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-237..-229"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-hui-of-yan",
+  "type": "person",
+  "title": "King Hui of Yan",
+  "time": "c.-299..-271",
+  "summary": "King of Yan who dismissed Yue Yi.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-277..-271"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-wucheng-of-yan",
+  "type": "person",
+  "title": "King Wucheng of Yan",
+  "time": "c.-289..-257",
+  "summary": "King of Yan.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-270..-257"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xiao-of-yan",
+  "type": "person",
+  "title": "King Xiao of Yan",
+  "time": "c.-279..-254",
+  "summary": "King of Yan.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-256..-254"
+    }
+   ]
+  }
+ },
+ {
+  "key": "king-xi-of-yan",
+  "type": "person",
+  "title": "Xi, King of Yan",
+  "time": "c.-269..c.-221",
+  "summary": "Last king of Yan, who killed his own son Dan to placate Qin.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "-253..-221"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bai-qi",
+  "type": "person",
+  "title": "Bai Qi",
+  "time": "c.-331..-256",
+  "summary": "Qin general who won at Yique and Changping and is said to have killed a million enemy soldiers; ordered to kill himself.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Bai Qi beat Han and Wei at Yique in 293 BC, took the Chu capital Ying in 278 BC and in 260 BC surrounded the Zhao army at [[changping]]. After 46 days without food it surrendered, and Bai Qi had the prisoners, said to number 400,000, buried alive or killed, sparing 240 boys. Disputes with the chancellor Fan Ju led to his disgrace, and in 257 BC [[king-zhaoxiang-of-qin]] ordered him to kill himself."
+ },
+ {
+  "key": "lian-po",
+  "type": "person",
+  "title": "Lian Po",
+  "time": "c.-326..c.-242",
+  "summary": "Veteran general of Zhao, removed before Changping, famed for his reconciliation with Lin Xiangru.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lin-xiangru",
+  "type": "person",
+  "title": "Lin Xiangru",
+  "time": "c.-319..c.-259",
+  "summary": "Zhao minister who brought the He Shi jade back from Qin intact.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhao-kuo",
+  "type": "person",
+  "title": "Zhao Kuo",
+  "time": "c.-289..-259",
+  "summary": "Zhao general who knew military books by heart and lost the army at Changping.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lord-xinling",
+  "type": "person",
+  "title": "Lord Xinling",
+  "time": "c.-289..-242",
+  "summary": "Wei prince who stole the tiger tally to save Zhao from Qin in 257 BC.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Wei Wuji"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lord-chunshen",
+  "type": "person",
+  "title": "Lord Chunshen",
+  "time": "c.-313..-237",
+  "summary": "Chancellor of Chu for 25 years, murdered in a palace plot.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Huang Xie"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yue-yi",
+  "type": "person",
+  "title": "Yue Yi",
+  "time": "c.-309..c.-249",
+  "summary": "Yan general who took seventy cities of Qi in 284 BC.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tian-dan",
+  "type": "person",
+  "title": "Tian Dan",
+  "time": "c.-309..c.-249",
+  "summary": "Qi commander who saved Jimo with a herd of burning oxen and restored the kingdom.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fan-ju",
+  "type": "person",
+  "title": "Fan Ju",
+  "time": "c.-309..-254",
+  "summary": "Qin chancellor who devised the policy of 'befriending the distant and attacking the near'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lu-buwei",
+  "type": "person",
+  "title": "Lü Buwei",
+  "time": "c.-290..-234",
+  "summary": "Merchant who made Zichu king of Qin, became chancellor and sponsored the encyclopedia Lüshi Chunqiu.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lao-ai",
+  "type": "person",
+  "title": "Lao Ai",
+  "time": "c.-269..-237",
+  "summary": "Favourite of the Queen Dowager Zhao, made Marquis of Changxin, executed after a failed coup.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-si",
+  "type": "person",
+  "title": "Li Si",
+  "time": "c.-279..-207",
+  "summary": "Legalist chancellor of Qin, pupil of Xunzi, who shaped the empire's laws and script and was executed by Zhao Gao.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "han-fei",
+  "type": "person",
+  "title": "Han Fei",
+  "time": "c.-279..-232",
+  "summary": "Prince of Han and the greatest Legalist writer, who died in a Qin prison.",
+  "importance": 7,
+  "fields": {
+   "works": "Han Feizi",
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "xunzi",
+  "type": "person",
+  "title": "Xunzi",
+  "time": "c.-309..c.-234",
+  "summary": "Confucian thinker who taught that human nature is bad and must be reformed by ritual; teacher of Han Fei and Li Si.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Xun Kuang"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zou-yan",
+  "type": "person",
+  "title": "Zou Yan",
+  "time": "c.-304..c.-239",
+  "summary": "Qi thinker of the Jixia academy who systematised yin and yang and the Five Phases.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-bing",
+  "type": "person",
+  "title": "Li Bing",
+  "time": "c.-299..c.-229",
+  "summary": "Qin governor of Shu who built the Dujiangyan irrigation system.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zheng-guo",
+  "type": "person",
+  "title": "Zheng Guo",
+  "time": "c.-289..c.-219",
+  "summary": "Han engineer sent to tire Qin with a great canal, which instead enriched it.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jing-ke",
+  "type": "person",
+  "title": "Jing Ke",
+  "time": "c.-259..-226",
+  "summary": "Swordsman sent by Prince Dan of Yan to assassinate the King of Qin; he failed and was killed.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "prince-dan-of-yan",
+  "type": "person",
+  "title": "Dan, Crown Prince of Yan",
+  "time": "c.-259..-225",
+  "summary": "Former hostage in Qin who sent Jing Ke to kill its king.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ji-yan"
+   }
+  }
+ },
+ {
+  "key": "wang-jian",
+  "type": "person",
+  "title": "Wang Jian",
+  "time": "c.-289..c.-219",
+  "summary": "Qin general who conquered Zhao and Chu.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "meng-tian",
+  "type": "person",
+  "title": "Meng Tian",
+  "time": "c.-259..-209",
+  "summary": "Qin general who drove the Xiongnu from the Ordos and built the Great Wall; forced to kill himself after the emperor's death.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fusu",
+  "type": "person",
+  "title": "Fusu",
+  "time": "c.-241..-209",
+  "summary": "Eldest son of the First Emperor, forced to suicide by a forged edict.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ying-clan"
+   }
+  }
+ },
+ {
+  "key": "zhao-gao",
+  "type": "person",
+  "title": "Zhao Gao",
+  "time": "c.-257..-206",
+  "summary": "Eunuch who forged the First Emperor's will, destroyed Li Si and drove Qin Er Shi to suicide; 'calling a deer a horse'.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chen-sheng",
+  "type": "person",
+  "title": "Chen Sheng",
+  "time": "c.-239..-207",
+  "summary": "Conscript leader who began the first great rising against Qin at Dazexiang in 209 BC, proclaiming 'Are kings and nobles a breed apart?'",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wu-guang",
+  "type": "person",
+  "title": "Wu Guang",
+  "time": "c.-239..-207",
+  "summary": "Chen Sheng's fellow rebel leader, murdered by his officers.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "xiang-liang",
+  "type": "person",
+  "title": "Xiang Liang",
+  "time": "c.-259..-207",
+  "summary": "Chu noble who raised rebellion in Kuaiji and was killed by Zhang Han.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "xiang-yu",
+  "type": "person",
+  "title": "Xiang Yu",
+  "time": "-231..-201",
+  "summary": "Chu aristocrat and giant warrior who destroyed the Qin army at Julu, ruled as Hegemon-King of Western Chu and lost to Liu Bang.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Xiang Yu, grandson of a Chu general killed by Qin, rose with his uncle [[xiang-liang]] in 209 BC. In 207 BC he broke the siege of [[julu]], sinking his boats so that his men could not retreat, and the main Qin army under Zhang Han surrendered; he later had 200,000 of its men killed.\n\nEntering Guanzhong after [[liu-bang]], he let him go at the [[feast-at-hong-gate]], burned [[xianyang]] and executed [[ziying]]. In 206 BC he divided China into eighteen kingdoms and took for himself the title Hegemon-King of Western Chu, with his capital at [[pengcheng]].\n\nIn the [[chu-han-contention]] he won most of the battles, but Liu Bang's generals and supply lines wore him down. Surrounded at [[battle-of-gaixia|Gaixia]] in 202 BC, he heard Chu songs from the enemy camp, sang his farewell to his consort Yu, broke out with a few horsemen and killed himself on the bank of the Wu river."
+ },
+ {
+  "key": "emperor-yi-of-chu",
+  "type": "person",
+  "title": "Emperor Yi of Chu",
+  "time": "c.-239..-204",
+  "summary": "Chu prince found as a shepherd and made King Huai II as figurehead of the rebellion, murdered on Xiang Yu's orders.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "King Huai II of Chu"
+   },
+   {
+    "name": "Xiong Xin"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "xiong-clan"
+   }
+  }
+ },
+ {
+  "key": "liu-bang",
+  "type": "person",
+  "title": "Liu Bang (Emperor Gaozu of Han)",
+  "time": "c.-255..-194",
+  "summary": "Village official from Pei who rose against Qin, beat Xiang Yu and founded the Han dynasty in 202 BC.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Gaozu"
+   },
+   {
+    "name": "Han Gaozu"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "-201..-194"
+    }
+   ]
+  },
+  "body": "Liu Bang was a commoner from Pei who served Qin as a village head. Sent to escort conscripts to Mount Li, he lost so many that he freed the rest and became an outlaw, joining the rising of 209 BC.\n\nIn 206 BC he reached Guanzhong first and accepted [[ziying]]'s surrender, forbidding plunder and reducing the Qin laws to three articles. Xiang Yu nearly had him killed at the [[feast-at-hong-gate]] and gave him the remote kingdom of Han in Hanzhong and Ba-Shu.\n\nFrom there he fought the [[chu-han-contention]], relying on [[xiao-he]] for supplies, [[zhang-liang]] for strategy and [[han-xin]] in the field. After [[battle-of-gaixia|Gaixia]] he proclaimed himself emperor in 202 BC and built a new capital at [[chang-an]]. In 200 BC he was surrounded by [[modu-chanyu]] at [[baideng]] and afterwards bought peace with the [[xiongnu]] by marriage and gifts. The dynasty he founded lasted, with one break, for four centuries."
+ },
+ {
+  "key": "empress-lu",
+  "type": "person",
+  "title": "Lü Zhi (Empress Lü)",
+  "time": "-240..-179",
+  "summary": "Wife of Liu Bang and the first woman to rule China, as empress dowager after 195 BC.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   }
+  }
+ },
+ {
+  "key": "han-xin",
+  "type": "person",
+  "title": "Han Xin",
+  "time": "c.-230..-195",
+  "summary": "Liu Bang's greatest general, who conquered Wei, Zhao, Yan and Qi; executed for treason by Empress Lü.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "xiao-he",
+  "type": "person",
+  "title": "Xiao He",
+  "time": "c.-256..-192",
+  "summary": "Liu Bang's chancellor, who kept the Qin archives and supplied the armies.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-liang",
+  "type": "person",
+  "title": "Zhang Liang",
+  "time": "c.-249..-185",
+  "summary": "Han strategist, of a ministerial family of Han, who once tried to kill the First Emperor with a hammer.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fan-kuai",
+  "type": "person",
+  "title": "Fan Kuai",
+  "time": "c.-241..-188",
+  "summary": "Dog butcher from Pei who burst into the Hong Gate feast to save Liu Bang.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-han",
+  "type": "person",
+  "title": "Zhang Han",
+  "time": "c.-249..-204",
+  "summary": "Qin general who crushed Chen Sheng and Xiang Liang, then surrendered to Xiang Yu.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "modu-chanyu",
+  "type": "person",
+  "title": "Modu Chanyu",
+  "time": "c.-233..-173",
+  "summary": "Xiongnu prince who killed his father Touman, united the steppe peoples and made the Han pay tribute.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Maodun"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "luanti-clan"
+   }
+  },
+  "body": "Modu, eldest son of the chanyu [[touman]], was sent as hostage to the Yuezhi, who were then to be attacked so that they would kill him; he escaped on a stolen horse. He trained his horsemen with whistling arrows to shoot whatever he shot, testing them on his own horse and wife, and in 209 BC shot his father. He then destroyed the Donghu, drove the Yuezhi west and retook the Ordos, building the first steppe empire. In 200 BC he trapped the Han emperor at [[baideng]]; the peace that followed (heqin) gave the Xiongnu silk, grain and a Han princess."
+ },
+ {
+  "key": "touman",
+  "type": "person",
+  "title": "Touman",
+  "time": "c.-269..-208",
+  "summary": "First recorded chanyu of the Xiongnu, driven from the Ordos by Meng Tian and killed by his son Modu.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "luanti-clan"
+   }
+  }
+ },
+ {
+  "key": "zhao-tuo",
+  "type": "person",
+  "title": "Zhao Tuo",
+  "time": "c.-239..-136",
+  "summary": "Qin general who founded the kingdom of Nanyue in the far south and reigned, by tradition, for 67 years.",
+  "importance": 6,
+  "tags": [
+   "dates-uncertain"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
  }
 ]

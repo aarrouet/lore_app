@@ -1,0 +1,20 @@
+[
+ {
+  "key": "roman-capture-of-volsinii",
+  "type": "event",
+  "title": "Roman capture of Volsinii",
+  "time": "-263",
+  "summary": "Rome took Volsinii after a slave revolt there, razed it and moved its people to a new site, carrying off 2,000 statues.",
+  "importance": 5,
+  "location": "volsinii",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "destroyer"
+   }
+  ],
+  "ends": [
+   "volsinii-state"
+  ]
+ }
+]

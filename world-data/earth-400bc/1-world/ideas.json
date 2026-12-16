@@ -292,7 +292,7 @@
   "type": "concept",
   "title": "Kharosthi",
   "time": "c.-400..",
-  "summary": "A right-to-left script of Gandhara derived from Aramaic; its earliest securely dated use is from the third century BC.",
+  "summary": "A right-to-left script of Gandhara derived from Aramaic, used in Ashoka's north-western edicts in the third century BC.",
   "importance": 5,
   "tags": [
    "script"
@@ -989,5 +989,123 @@
   "time": "-385..",
   "summary": "The rescript of Artaxerxes II giving Asia and Cyprus to Persia and autonomy to all other Greek cities.",
   "importance": 6
+ },
+ {
+  "key": "huangdi",
+  "type": "title",
+  "title": "Huangdi (Emperor)",
+  "time": "-220..",
+  "summary": "'August Emperor', the title invented by Ying Zheng in 221 BC from the names of the legendary sage-rulers.",
+  "importance": 8
+ },
+ {
+  "key": "chanyu",
+  "type": "title",
+  "title": "Chanyu",
+  "time": "c.-219..",
+  "summary": "Supreme ruler of the Xiongnu, 'son of Heaven' of the steppe.",
+  "importance": 7
+ },
+ {
+  "key": "imperial-commandery-state",
+  "type": "government",
+  "title": "Imperial commandery state",
+  "time": "-220..",
+  "summary": "An emperor rules through commanderies and counties under appointed, salaried officials and a uniform law.",
+  "importance": 7
+ },
+ {
+  "key": "brahmi",
+  "type": "concept",
+  "title": "Brahmi",
+  "time": "c.-260..",
+  "summary": "The script of Ashoka's edicts, ancestor of most scripts of South and South-East Asia; whether it existed before the Mauryas is debated.",
+  "importance": 7,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "small-seal-script",
+  "type": "concept",
+  "title": "Small seal script",
+  "time": "-220..",
+  "summary": "The standard form of Chinese characters imposed by Qin in 221 BC, credited to Li Si.",
+  "importance": 6,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "corvus",
+  "type": "technology",
+  "title": "Corvus",
+  "time": "-259..c.-249",
+  "summary": "Hinged boarding bridge with an iron spike, used by Roman ships in the First Punic War to grapple and board.",
+  "importance": 6
+ },
+ {
+  "key": "archimedes-screw",
+  "type": "technology",
+  "title": "Archimedes' screw",
+  "time": "c.-249..",
+  "summary": "A screw turned inside a tube to lift water, credited to Archimedes.",
+  "importance": 6
+ },
+ {
+  "key": "force-pump",
+  "type": "technology",
+  "title": "Force pump",
+  "time": "c.-249..",
+  "summary": "Ctesibius' double-cylinder pump with valves and pistons.",
+  "importance": 5
+ },
+ {
+  "key": "cataphracts",
+  "type": "technology",
+  "title": "Cataphract cavalry",
+  "time": "c.-249..",
+  "summary": "Fully armoured horsemen on armoured horses, used by the Parthians and by Antiochus III.",
+  "importance": 5
+ },
+ {
+  "key": "heliocentrism",
+  "type": "concept",
+  "title": "Heliocentrism of Aristarchus",
+  "time": "c.-269..",
+  "summary": "Aristarchus' proposal that the Earth and planets move around the Sun; it found almost no followers.",
+  "importance": 6
+ },
+ {
+  "key": "dhamma",
+  "type": "concept",
+  "title": "Ashoka's dhamma",
+  "time": "c.-259..",
+  "summary": "Ashoka's moral teaching: non-violence, respect for parents, teachers and all sects, and kindness to animals.",
+  "importance": 7
+ },
+ {
+  "key": "lex-hortensia",
+  "type": "law",
+  "title": "Lex Hortensia",
+  "time": "-286..",
+  "summary": "Roman law of 287 BC that made decisions of the plebeian assembly binding on all citizens, ending the Conflict of the Orders.",
+  "importance": 7
+ },
+ {
+  "key": "lex-claudia",
+  "type": "law",
+  "title": "Lex Claudia",
+  "time": "-217..",
+  "summary": "Roman law forbidding senators to own large sea-going ships.",
+  "importance": 5
+ },
+ {
+  "key": "qin-unification-edicts",
+  "type": "law",
+  "title": "Qin unification edicts",
+  "time": "-220..",
+  "summary": "Edicts of the First Emperor standardising script, weights, measures, coinage and axle widths.",
+  "importance": 7
  }
 ]

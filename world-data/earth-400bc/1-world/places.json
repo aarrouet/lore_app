@@ -4,9 +4,9 @@
   "type": "place",
   "title": "Earth",
   "time": "-20000..",
-  "summary": "The whole world between 401 and 301 BC, from the Atlantic to the Yellow Sea.",
+  "summary": "The whole world between 401 and 201 BC, from the Atlantic to the Yellow Sea.",
   "importance": 10,
-  "body": "This world covers [[earth|Earth]] in the fourth century BC, astronomical years -400 to -300 (401 to 301 BC). It is the century in which Greek city-states fought each other to exhaustion, [[macedon|Macedon]] rose under [[philip-ii]] and [[alexander-the-great]] destroyed the [[achaemenid-empire]], the [[roman-republic]] conquered central Italy, the [[maurya-empire]] replaced the [[nanda-empire]] on the Ganges, and the [[qin]] reforms of [[shang-yang]] prepared the unification of China.\n\nThe places are arranged as a zoom: Earth, then the three continents the Greeks knew ([[europe]], [[asia]] and [[libya-africa|Libya]]), then regions such as [[greece]] or [[mesopotamia]], then cities, then single buildings like the [[parthenon]].\n\nDates follow the astronomical convention: year -400 is 401 BC, year -322 is 323 BC. Ancient day dates are given only where sources fix them; otherwise only the year or month is written, and uncertain dates carry c."
+  "body": "This world covers [[earth|Earth]] in the fourth and third centuries BC, astronomical years -400 to -200 (401 to 201 BC).\n\nIn the fourth century Greek city-states fought each other to exhaustion, [[macedon|Macedon]] rose under [[philip-ii]] and [[alexander-the-great]] destroyed the [[achaemenid-empire]], the [[roman-republic]] conquered central Italy, the [[maurya-empire]] replaced the [[nanda-empire]] on the Ganges, and the reforms of [[shang-yang]] made [[qin]] the strongest of the Warring States.\n\nIn the third century Alexander's successors fought the [[syrian-wars]] while Celts invaded Greece and Anatolia; Rome beat [[pyrrhus]] and then Carthage in the [[first-punic-war|First]] and [[second-punic-war|Second Punic Wars]]; [[ashoka]] turned the Maurya Empire towards the dharma; and [[qin-shi-huang|Ying Zheng]] united China in 221 BC, whose empire fell to the [[han-dynasty]].\n\nThe places are arranged as a zoom: Earth, then the three continents the Greeks knew ([[europe]], [[asia]] and [[libya-africa|Libya]]), then regions, then cities, then single buildings. Dates follow the astronomical convention: year -400 is 401 BC, year -200 is 201 BC. Ancient day dates are given only where sources fix them; uncertain dates carry c."
  },
  {
   "key": "europe",
@@ -4047,6 +4047,1094 @@
   "parents": [
    {
     "key": "jingchu"
+   }
+  ]
+ },
+ {
+  "key": "mysia",
+  "type": "place",
+  "title": "Mysia",
+  "time": "-20000..",
+  "summary": "North-western Anatolia, around Pergamon.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "bithynia",
+  "type": "place",
+  "title": "Bithynia",
+  "time": "-20000..",
+  "summary": "Land on the Asian shore of the Propontis and Bosporus, a Thracian kingdom from 297 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "pontus",
+  "type": "place",
+  "title": "Pontus",
+  "time": "-20000..",
+  "summary": "The south coast of the Black Sea east of the Halys, a kingdom from 281 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "galatia",
+  "type": "place",
+  "title": "Galatia",
+  "time": "-20000..",
+  "summary": "Central Anatolian upland settled by the Celtic Galatians after 278 BC.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Northern Phrygia",
+    "time": "..-278"
+   }
+  ],
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "apulia",
+  "type": "place",
+  "title": "Apulia",
+  "time": "-20000..",
+  "summary": "The plain of south-eastern Italy, where Cannae was fought.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "lucania",
+  "type": "place",
+  "title": "Lucania",
+  "time": "-20000..",
+  "summary": "The hill country of south-western Italy.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "umbria",
+  "type": "place",
+  "title": "Umbria",
+  "time": "-20000..",
+  "summary": "Land of the Umbrians and of the Senones' former territory on the Adriatic.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "corsica",
+  "type": "place",
+  "title": "Corsica",
+  "time": "-20000..",
+  "summary": "Mountainous island north of Sardinia, taken by Rome in 238 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "kalinga",
+  "type": "place",
+  "title": "Kalinga",
+  "time": "-20000..",
+  "summary": "Land on the Bay of Bengal conquered by Ashoka in a bloody war about 261 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "lanka",
+  "type": "place",
+  "title": "Lanka",
+  "time": "-20000..",
+  "summary": "The island south of India (Sri Lanka), converted to Buddhism under Devanampiya Tissa.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Tambapanni"
+   },
+   {
+    "name": "Taprobane"
+   }
+  ],
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "deccan",
+  "type": "place",
+  "title": "Deccan",
+  "time": "-20000..",
+  "summary": "The plateau of southern India, largely under Maurya rule by Ashoka's time.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "lingnan",
+  "type": "place",
+  "title": "Lingnan",
+  "time": "-20000..",
+  "summary": "The far south of China beyond the Nanling mountains, the kingdom of Nanyue from 204 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "mongolian-steppe",
+  "type": "place",
+  "title": "Mongolian steppe",
+  "time": "-20000..",
+  "summary": "The grasslands north of the Gobi, home of the Xiongnu.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "ordos",
+  "type": "place",
+  "title": "Ordos",
+  "time": "-20000..",
+  "summary": "Steppe inside the great bend of the Yellow River, fought over by Qin and the Xiongnu.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "ebro",
+  "type": "place",
+  "title": "Ebro",
+  "time": "-20000..",
+  "summary": "River of north-eastern Iberia, the limit of Carthaginian expansion agreed in 226 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "baetis",
+  "type": "place",
+  "title": "Baetis",
+  "time": "-20000..",
+  "summary": "River of southern Iberia (Guadalquivir), heart of Carthaginian Spain.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "trebia",
+  "type": "place",
+  "title": "Trebia",
+  "time": "-20000..",
+  "summary": "Tributary of the Po where Hannibal won his first great victory in 218 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "metaurus",
+  "type": "place",
+  "title": "Metaurus",
+  "time": "-20000..",
+  "summary": "River where Hasdrubal Barca was defeated and killed in 207 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "umbria"
+   }
+  ]
+ },
+ {
+  "key": "lake-trasimene",
+  "type": "place",
+  "title": "Lake Trasimene",
+  "time": "-20000..",
+  "summary": "Lake in Etruria where Hannibal ambushed a Roman army in 217 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "etruria"
+   }
+  ]
+ },
+ {
+  "key": "pergamon",
+  "type": "place",
+  "title": "Pergamon",
+  "time": "c.-599..",
+  "summary": "Hill fortress where Philetaerus kept Lysimachus' treasure and founded the Attalid kingdom.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Pergamum"
+   }
+  ],
+  "parents": [
+   {
+    "key": "mysia"
+   }
+  ]
+ },
+ {
+  "key": "nicomedia",
+  "type": "place",
+  "title": "Nicomedia",
+  "time": "-263..",
+  "summary": "Capital founded by Nicomedes I of Bithynia in 264 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "bithynia"
+   }
+  ]
+ },
+ {
+  "key": "amaseia",
+  "type": "place",
+  "title": "Amaseia",
+  "time": "c.-599..",
+  "summary": "Mountain stronghold, first capital of the kings of Pontus.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pontus"
+   }
+  ]
+ },
+ {
+  "key": "ancyra",
+  "type": "place",
+  "title": "Ancyra",
+  "time": "c.-999..",
+  "summary": "Phrygian town that became the centre of the Galatian Tectosages.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "galatia"
+   }
+  ]
+ },
+ {
+  "key": "antioch",
+  "type": "place",
+  "title": "Antioch on the Orontes",
+  "time": "-299..",
+  "summary": "Capital founded by Seleucus I in 300 BC, which became the Seleucid royal city.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ],
+  "fields": {
+   "founders": {
+    "entry": "seleucus-i"
+   }
+  }
+ },
+ {
+  "key": "seleucia-pieria",
+  "type": "place",
+  "title": "Seleucia Pieria",
+  "time": "-299..",
+  "summary": "Port of Antioch, founded by Seleucus I in 300 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ]
+ },
+ {
+  "key": "apamea",
+  "type": "place",
+  "title": "Apamea",
+  "time": "-299..",
+  "summary": "Seleucid military base with the royal stud and war elephants.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ]
+ },
+ {
+  "key": "dura-europos",
+  "type": "place",
+  "title": "Dura-Europos",
+  "time": "c.-299..",
+  "summary": "Macedonian colony on the Euphrates founded about 300 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "ai-khanoum",
+  "type": "place",
+  "title": "Ai-Khanoum",
+  "time": "c.-299..",
+  "summary": "Greek city on the Oxus with a theatre and gymnasium, perhaps Alexandria on the Oxus.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "bactria"
+   }
+  ]
+ },
+ {
+  "key": "nisa",
+  "type": "place",
+  "title": "Nisa",
+  "time": "c.-249..",
+  "summary": "Early royal seat of the Arsacids of Parthia.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "parthia"
+   }
+  ]
+ },
+ {
+  "key": "ambracia",
+  "type": "place",
+  "title": "Ambracia",
+  "time": "c.-624..",
+  "summary": "Corinthian colony that Pyrrhus made his capital.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "epirus"
+   }
+  ]
+ },
+ {
+  "key": "messana",
+  "type": "place",
+  "title": "Messana",
+  "time": "c.-729..",
+  "summary": "City on the strait facing Italy, seized by the Mamertines; the spark of the First Punic War.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "eastern-sicily"
+   }
+  ]
+ },
+ {
+  "key": "agrigentum",
+  "type": "place",
+  "title": "Agrigentum",
+  "time": "-579..",
+  "summary": "Great Greek city of southern Sicily, sacked by Rome in 261 BC.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Akragas"
+   }
+  ],
+  "parents": [
+   {
+    "key": "western-sicily"
+   }
+  ]
+ },
+ {
+  "key": "panormus",
+  "type": "place",
+  "title": "Panormus",
+  "time": "c.-733..",
+  "summary": "Phoenician port of north-western Sicily (Palermo).",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "western-sicily"
+   }
+  ]
+ },
+ {
+  "key": "drepana",
+  "type": "place",
+  "title": "Drepana",
+  "time": "c.-259..",
+  "summary": "Carthaginian naval base founded in 260 BC near Eryx.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "western-sicily"
+   }
+  ]
+ },
+ {
+  "key": "carthago-nova",
+  "type": "place",
+  "title": "Carthago Nova",
+  "time": "-227..",
+  "summary": "New Carthage, founded by Hasdrubal the Fair in 228/227 BC as the Barcid capital in Spain.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Qart-Hadasht"
+   }
+  ],
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "saguntum",
+  "type": "place",
+  "title": "Saguntum",
+  "time": "c.-499..",
+  "summary": "Iberian city allied to Rome whose capture by Hannibal in 219 BC began the Second Punic War.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "gades",
+  "type": "place",
+  "title": "Gades",
+  "time": "c.-1099..",
+  "summary": "Ancient Phoenician port beyond the Pillars of Heracles, with a temple of Melqart.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "utica",
+  "type": "place",
+  "title": "Utica",
+  "time": "c.-1099..",
+  "summary": "Oldest Phoenician city in Africa, Carthage's neighbour.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "carthaginian-africa"
+   }
+  ]
+ },
+ {
+  "key": "cirta",
+  "type": "place",
+  "title": "Cirta",
+  "time": "c.-399..",
+  "summary": "Capital of the Numidian kings Syphax and Massinissa.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "numidia"
+   }
+  ]
+ },
+ {
+  "key": "mediolanum",
+  "type": "place",
+  "title": "Mediolanum",
+  "time": "c.-599..",
+  "summary": "Chief town of the Insubrian Gauls, taken by Rome in 222 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "scodra",
+  "type": "place",
+  "title": "Scodra",
+  "time": "c.-399..",
+  "summary": "Capital of the Illyrian kingdom of Agron and Teuta.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "anuradhapura",
+  "type": "place",
+  "title": "Anuradhapura",
+  "time": "c.-436..",
+  "summary": "Royal city of Lanka, where Mahinda brought Buddhism.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lanka"
+   }
+  ]
+ },
+ {
+  "key": "chang-an",
+  "type": "place",
+  "title": "Chang'an",
+  "time": "-201..",
+  "summary": "Capital of the Han dynasty, built south of ruined Xianyang from 202 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "pengcheng",
+  "type": "place",
+  "title": "Pengcheng",
+  "time": "c.-999..",
+  "summary": "Capital of Xiang Yu's Western Chu.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "panyu",
+  "type": "place",
+  "title": "Panyu",
+  "time": "c.-213..",
+  "summary": "Capital of Nanyue (Guangzhou), founded as a Qin command seat.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "lingnan"
+   }
+  ]
+ },
+ {
+  "key": "shouchun",
+  "type": "place",
+  "title": "Shouchun",
+  "time": "c.-599..",
+  "summary": "Last capital of Chu, from 241 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "jingchu"
+   }
+  ]
+ },
+ {
+  "key": "delos",
+  "type": "place",
+  "title": "Delos",
+  "time": "c.-1999..",
+  "summary": "Sacred island of Apollo, a free trading city from 314 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "aegean-sea"
+   }
+  ]
+ },
+ {
+  "key": "library-of-alexandria",
+  "type": "place",
+  "title": "Library of Alexandria",
+  "time": "c.-294..",
+  "summary": "The great library founded under Ptolemy I and Ptolemy II, aiming to hold every Greek book.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "alexandria"
+   }
+  ],
+  "body": "The Library was part of the [[mouseion-of-alexandria|Mouseion]], founded at the suggestion of [[demetrius-of-phalerum]] under [[ptolemy-i]] and built up by [[ptolemy-ii]]. Ships calling at [[alexandria]] had their books copied. Its heads included Zenodotus, [[apollonius-of-rhodes]] and [[eratosthenes]]; [[callimachus]] compiled its catalogue, the Pinakes. Estimates of its size, 400,000 to 700,000 scrolls, come from much later writers and are uncertain."
+ },
+ {
+  "key": "mouseion-of-alexandria",
+  "type": "place",
+  "title": "Mouseion of Alexandria",
+  "time": "c.-289..",
+  "summary": "The royal research institute of the Ptolemies, where scholars lived at the king's expense.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "alexandria"
+   }
+  ]
+ },
+ {
+  "key": "lighthouse-of-alexandria",
+  "type": "place",
+  "title": "Lighthouse of Alexandria",
+  "time": "c.-279..",
+  "summary": "The Pharos, a tower over 100 m high built by Sostratus of Cnidus about 297–280 BC, one of the Seven Wonders.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "alexandria"
+   }
+  ]
+ },
+ {
+  "key": "colossus-of-rhodes",
+  "type": "place",
+  "title": "Colossus of Rhodes",
+  "time": "-279..-226",
+  "summary": "Bronze statue of Helios by Chares of Lindos, built 292–280 BC from the spoils of Demetrius' siege and thrown down by an earthquake in 226 BC.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "rhodes"
+   }
+  ]
+ },
+ {
+  "key": "great-stupa-sanchi",
+  "type": "place",
+  "title": "Great Stupa of Sanchi",
+  "time": "c.-249..",
+  "summary": "Brick stupa built by Ashoka over relics of the Buddha.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "madhyadesha"
+   }
+  ]
+ },
+ {
+  "key": "lumbini-pillar",
+  "type": "place",
+  "title": "Lumbini pillar",
+  "time": "-248..",
+  "summary": "Pillar Ashoka set up in 249 BC at the Buddha's birthplace.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "magadha"
+   }
+  ]
+ },
+ {
+  "key": "great-wall-of-qin",
+  "type": "place",
+  "title": "Great Wall of Qin",
+  "time": "-213..",
+  "summary": "Meng Tian's line of rammed-earth walls joining older state walls against the Xiongnu, from about 214 BC.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "mausoleum-of-qin-shi-huang",
+  "type": "place",
+  "title": "Mausoleum of the First Emperor",
+  "time": "-245..",
+  "summary": "Vast tomb mound at Mount Li, begun in 246 BC, guarded by the Terracotta Army.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "epang-palace",
+  "type": "place",
+  "title": "Epang Palace",
+  "time": "-211..-206",
+  "summary": "The First Emperor's enormous unfinished palace, said to have been burned by Xiang Yu.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "dujiangyan",
+  "type": "place",
+  "title": "Dujiangyan",
+  "time": "c.-255..",
+  "summary": "Irrigation works on the Min river built by Li Bing about 256 BC, still in use.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "ba-shu"
+   }
+  ]
+ },
+ {
+  "key": "zhengguo-canal",
+  "type": "place",
+  "title": "Zhengguo Canal",
+  "time": "-245..",
+  "summary": "Irrigation canal of 150 km in Guanzhong, begun in 246 BC by the Han engineer Zheng Guo.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "lingqu-canal",
+  "type": "place",
+  "title": "Lingqu Canal",
+  "time": "-213..",
+  "summary": "Canal joining the Yangtze and Pearl river systems, built to supply the Qin conquest of the south about 214 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lingnan"
+   }
+  ]
+ },
+ {
+  "key": "corupedium",
+  "type": "place",
+  "title": "Corupedium",
+  "time": "-20000..",
+  "summary": "Plain near Sardis where Seleucus beat and killed Lysimachus in 281 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lydia"
+   }
+  ]
+ },
+ {
+  "key": "heraclea-field",
+  "type": "place",
+  "title": "Heraclea",
+  "time": "-20000..",
+  "summary": "Field by the Siris river where Pyrrhus first beat the Romans in 280 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lucania"
+   }
+  ]
+ },
+ {
+  "key": "asculum-field",
+  "type": "place",
+  "title": "Asculum",
+  "time": "-20000..",
+  "summary": "Place where Pyrrhus won his costly second victory in 279 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "apulia"
+   }
+  ]
+ },
+ {
+  "key": "beneventum-field",
+  "type": "place",
+  "title": "Beneventum",
+  "time": "-20000..",
+  "summary": "Field near Maleventum where Curius Dentatus beat Pyrrhus in 275 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "samnium"
+   }
+  ]
+ },
+ {
+  "key": "mylae",
+  "type": "place",
+  "title": "Sea off Mylae",
+  "time": "-20000..",
+  "summary": "Waters off north-eastern Sicily where Duilius won Rome's first naval victory in 260 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "tyrrhenian-sea"
+   }
+  ]
+ },
+ {
+  "key": "ecnomus",
+  "type": "place",
+  "title": "Sea off Ecnomus",
+  "time": "-20000..",
+  "summary": "Waters off southern Sicily, scene of perhaps the largest naval battle of antiquity in 256 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mediterranean-sea"
+   }
+  ]
+ },
+ {
+  "key": "aegates",
+  "type": "place",
+  "title": "Aegates Islands",
+  "time": "-20000..",
+  "summary": "Islands off western Sicily where Rome's fleet ended the First Punic War in 241 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mediterranean-sea"
+   }
+  ]
+ },
+ {
+  "key": "bagradas-field",
+  "type": "place",
+  "title": "Bagradas plain",
+  "time": "-20000..",
+  "summary": "Plain near Tunes where Xanthippus destroyed Regulus' army in 255 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "carthaginian-africa"
+   }
+  ]
+ },
+ {
+  "key": "telamon-field",
+  "type": "place",
+  "title": "Telamon",
+  "time": "-20000..",
+  "summary": "Coastal plain where two Roman armies trapped a Gallic host in 225 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "etruria"
+   }
+  ]
+ },
+ {
+  "key": "cannae",
+  "type": "place",
+  "title": "Cannae",
+  "time": "-20000..",
+  "summary": "Village on the Aufidus where Hannibal destroyed the Roman army on 2 August 216 BC.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "apulia"
+   }
+  ]
+ },
+ {
+  "key": "zama-field",
+  "type": "place",
+  "title": "Zama",
+  "time": "-20000..",
+  "summary": "Plain south-west of Carthage where Scipio beat Hannibal in 202 BC.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "carthaginian-africa"
+   }
+  ]
+ },
+ {
+  "key": "ilipa-field",
+  "type": "place",
+  "title": "Ilipa",
+  "time": "-20000..",
+  "summary": "Field near the Baetis where Scipio broke Carthaginian power in Spain in 206 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "sellasia-field",
+  "type": "place",
+  "title": "Sellasia",
+  "time": "-20000..",
+  "summary": "Pass north of Sparta where Antigonus Doson beat Cleomenes III in 222 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "laconia"
+   }
+  ]
+ },
+ {
+  "key": "raphia-field",
+  "type": "place",
+  "title": "Raphia",
+  "time": "-20000..",
+  "summary": "Plain south of Gaza where Ptolemy IV beat Antiochus III in 217 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "panium-field",
+  "type": "place",
+  "title": "Panium",
+  "time": "-20000..",
+  "summary": "Springs of the Jordan where Antiochus III beat the Ptolemaic army in 200 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "changping",
+  "type": "place",
+  "title": "Changping",
+  "time": "-20000..",
+  "summary": "Highland valley where Qin destroyed the army of Zhao in 260 BC.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "hedong"
+   }
+  ]
+ },
+ {
+  "key": "julu",
+  "type": "place",
+  "title": "Julu",
+  "time": "-20000..",
+  "summary": "Place where Xiang Yu broke the Qin army in 207 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "zhao-north"
+   }
+  ]
+ },
+ {
+  "key": "gaixia",
+  "type": "place",
+  "title": "Gaixia",
+  "time": "-20000..",
+  "summary": "Place where Liu Bang's allies surrounded Xiang Yu in 202 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "jingchu"
+   }
+  ]
+ },
+ {
+  "key": "baideng",
+  "type": "place",
+  "title": "Baideng",
+  "time": "-20000..",
+  "summary": "Hill near Pingcheng where Modu Chanyu surrounded the Han emperor Gaozu in 200 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "zhao-north"
+   }
+  ]
+ },
+ {
+  "key": "hongmen",
+  "type": "place",
+  "title": "Hongmen",
+  "time": "-20000..",
+  "summary": "Camp near Xianyang, scene of the Feast at Hong Gate in 206 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "dazexiang",
+  "type": "place",
+  "title": "Dazexiang",
+  "time": "-20000..",
+  "summary": "Village where Chen Sheng and Wu Guang rose against Qin in 209 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "delphi-pass",
+  "type": "place",
+  "title": "Delphi approaches",
+  "time": "-20000..",
+  "summary": "Slopes of Parnassus where the Gauls were thrown back from Delphi in 279 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "phocis"
    }
   ]
  }

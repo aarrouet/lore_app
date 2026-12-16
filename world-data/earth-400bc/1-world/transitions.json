@@ -133,5 +133,182 @@
   ],
   "after": [],
   "event": "lamian-war"
+ },
+ {
+  "kind": "absorption",
+  "date": "-229",
+  "before": [
+   "han-state"
+  ],
+  "after": [
+   "qin"
+  ],
+  "event": "qin-conquest-of-han"
+ },
+ {
+  "kind": "absorption",
+  "date": "-227",
+  "before": [
+   "zhao"
+  ],
+  "after": [
+   "qin"
+  ],
+  "event": "qin-conquest-of-zhao"
+ },
+ {
+  "kind": "absorption",
+  "date": "-224",
+  "before": [
+   "wei-state"
+  ],
+  "after": [
+   "qin"
+  ],
+  "event": "qin-conquest-of-wei"
+ },
+ {
+  "kind": "absorption",
+  "date": "-222",
+  "before": [
+   "chu"
+  ],
+  "after": [
+   "qin"
+  ],
+  "event": "qin-conquest-of-chu"
+ },
+ {
+  "kind": "absorption",
+  "date": "-221",
+  "before": [
+   "yan"
+  ],
+  "after": [
+   "qin"
+  ],
+  "event": "qin-conquest-of-yan"
+ },
+ {
+  "kind": "absorption",
+  "date": "-220",
+  "before": [
+   "qi"
+  ],
+  "after": [
+   "qin"
+  ],
+  "event": "qin-conquest-of-qi"
+ },
+ {
+  "kind": "absorption",
+  "date": "-280",
+  "before": [
+   "kingdom-of-lysimachus"
+  ],
+  "after": [
+   "seleucid-empire"
+  ],
+  "event": "battle-of-corupedium"
+ },
+ {
+  "kind": "absorption",
+  "date": "-211",
+  "before": [
+   "syracuse-state"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "siege-of-syracuse"
+ },
+ {
+  "kind": "absorption",
+  "date": "-289",
+  "before": [
+   "samnite-league"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "third-samnite-war"
+ },
+ {
+  "kind": "absorption",
+  "date": "-202",
+  "before": [
+   "masaesylian-kingdom"
+  ],
+  "after": [
+   "massylian-kingdom"
+  ],
+  "event": "scipio-invades-africa"
+ },
+ {
+  "kind": "absorption",
+  "date": "c.-249",
+  "before": [
+   "cyrene-kingdom"
+  ],
+  "after": [
+   "ptolemaic-kingdom"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "-220",
+  "before": [
+   "qin"
+  ],
+  "after": [
+   "qin-empire"
+  ],
+  "event": "proclamation-of-the-first-emperor"
+ },
+ {
+  "kind": "succession",
+  "date": "-231",
+  "before": [
+   "epirus-kingdom"
+  ],
+  "after": [
+   "epirote-league"
+  ],
+  "note": "The last Aeacid, Deidamia, was murdered and Epirus became a federal republic"
+ },
+ {
+  "kind": "split",
+  "date": "-205",
+  "before": [
+   "qin-empire"
+  ],
+  "after": [
+   "western-chu",
+   "han-dynasty"
+  ],
+  "event": "burning-of-xianyang",
+  "note": "Xiang Yu divided the empire into eighteen kingdoms"
+ },
+ {
+  "kind": "absorption",
+  "date": "-201",
+  "before": [
+   "western-chu"
+  ],
+  "after": [
+   "han-dynasty"
+  ],
+  "event": "battle-of-gaixia"
+ },
+ {
+  "kind": "breakaway",
+  "date": "c.-249",
+  "before": [
+   "seleucid-empire"
+  ],
+  "after": [
+   "greco-bactrian-kingdom"
+  ],
+  "event": "secession-of-bactria"
  }
 ]

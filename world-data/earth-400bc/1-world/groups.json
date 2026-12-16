@@ -1711,5 +1711,175 @@
     "entry": "rome"
    }
   }
+ },
+ {
+  "key": "attalids",
+  "type": "group",
+  "title": "Attalids",
+  "time": "-281..",
+  "summary": "Dynasty of Pergamon descended from Attalus, father of Philetaerus.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "philetaerus"
+   },
+   "seat": {
+    "entry": "pergamon"
+   }
+  }
+ },
+ {
+  "key": "arsacids",
+  "type": "group",
+  "title": "Arsacids",
+  "time": "c.-246..",
+  "summary": "Dynasty of the Parni chief Arsaces, kings of Parthia.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "arsaces-i"
+   },
+   "seat": {
+    "entry": "nisa"
+   }
+  }
+ },
+ {
+  "key": "barcids",
+  "type": "group",
+  "title": "Barcids",
+  "time": "c.-274..",
+  "summary": "Carthaginian family of Hamilcar Barca and his sons, rulers of Carthaginian Spain.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "hamilcar-barca"
+   },
+   "seat": {
+    "entry": "carthago-nova"
+   }
+  }
+ },
+ {
+  "key": "cornelii-scipiones",
+  "type": "group",
+  "title": "Cornelii Scipiones",
+  "time": "c.-399..",
+  "summary": "Patrician Roman family of the Scipios.",
+  "importance": 6,
+  "fields": {
+   "seat": {
+    "entry": "rome"
+   }
+  }
+ },
+ {
+  "key": "liu-clan",
+  "type": "group",
+  "title": "House of Liu",
+  "time": "c.-255..",
+  "summary": "Family of Liu Bang, the imperial house of Han.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "liu-bang"
+   },
+   "seat": {
+    "entry": "chang-an"
+   }
+  }
+ },
+ {
+  "key": "luanti-clan",
+  "type": "group",
+  "title": "Luanti clan",
+  "time": "c.-219..",
+  "summary": "Royal clan of the Xiongnu chanyus.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "touman"
+   }
+  }
+ },
+ {
+  "key": "mithridatids",
+  "type": "group",
+  "title": "Mithridatids",
+  "time": "-280..",
+  "summary": "Persian dynasty of the kings of Pontus.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "mithridates-i-of-pontus"
+   },
+   "seat": {
+    "entry": "amaseia"
+   }
+  }
+ },
+ {
+  "key": "stoic-school",
+  "type": "group",
+  "title": "Stoa",
+  "time": "c.-300..",
+  "summary": "Zeno's school, named after the Painted Stoa, which taught that virtue alone is good and that the cosmos is ruled by reason.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Stoics"
+   }
+  ],
+  "fields": {
+   "founder": {
+    "entry": "zeno-of-citium"
+   },
+   "seat": {
+    "entry": "athens"
+   }
+  },
+  "body": "[[zeno-of-citium]] began teaching in the Painted Stoa in the Agora of [[athens]] about 301 BC. His successors [[cleanthes]] and [[chrysippus]] built a complete system of logic, physics and ethics: the world is a living whole ordered by divine reason (logos), and the wise man lives in agreement with nature, indifferent to pain, wealth and fame. Stoicism became the most widespread philosophy of the Hellenistic and Roman world."
+ },
+ {
+  "key": "epicurean-school",
+  "type": "group",
+  "title": "Garden",
+  "time": "-305..",
+  "summary": "Epicurus' community in Athens, which taught that pleasure, understood as freedom from pain and fear, is the goal of life.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Epicureans"
+   }
+  ],
+  "fields": {
+   "founder": {
+    "entry": "epicurus"
+   },
+   "seat": {
+    "entry": "athens"
+   }
+  }
+ },
+ {
+  "key": "mamertines",
+  "type": "group",
+  "title": "Mamertines",
+  "time": "c.-287..",
+  "summary": "Campanian mercenaries of Agathocles who seized Messana and called on Rome and Carthage, starting the First Punic War.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Sons of Mars"
+   }
+  ]
+ },
+ {
+  "key": "gaesatae",
+  "type": "group",
+  "title": "Gaesatae",
+  "time": "c.-239..-221",
+  "summary": "Celtic spearmen from beyond the Alps who fought naked at Telamon.",
+  "importance": 4
  }
 ]
