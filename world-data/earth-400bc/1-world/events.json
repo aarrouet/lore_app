@@ -20894,5 +20894,1545 @@
     "role": "ruler"
    }
   ]
+ },
+ {
+  "key": "fourth-century-ad",
+  "type": "era",
+  "title": "The Fourth Century AD",
+  "time": "301..400",
+  "summary": "The century of Constantine and the Christian empire, the Gupta golden age, the Sixteen Kingdoms of China and the coming of the Huns.",
+  "importance": 10
+ },
+ {
+  "key": "constantinian-era",
+  "type": "era",
+  "title": "Age of Constantine",
+  "time": "306..363",
+  "summary": "From Constantine's proclamation to the death of Julian, the last pagan emperor.",
+  "importance": 7
+ },
+ {
+  "key": "sixteen-kingdoms-period",
+  "type": "era",
+  "title": "Sixteen Kingdoms",
+  "time": "304..439",
+  "summary": "Northern China divided among short-lived states of Xiongnu, Jie, Xianbei, Di and Qiang rulers while Jin held the south.",
+  "importance": 7
+ },
+ {
+  "key": "gupta-period",
+  "type": "era",
+  "title": "Gupta period",
+  "time": "c.319..c.550",
+  "summary": "The 'classical age' of India under the Gupta emperors.",
+  "importance": 8
+ },
+ {
+  "key": "late-antiquity",
+  "type": "era",
+  "title": "Late Antiquity",
+  "time": "284..600",
+  "summary": "The transformation of the Roman world from Diocletian to the age of Justinian and Muhammad.",
+  "importance": 8
+ },
+ {
+  "key": "great-persecution",
+  "type": "event",
+  "title": "Great Persecution",
+  "time": "303-02-24..311-04-30",
+  "summary": "Diocletian and Galerius ordered churches destroyed, scriptures burned and Christians forced to sacrifice; it was fiercest in the east and ended with Galerius' edict of 311.",
+  "importance": 8,
+  "location": "nicomedia",
+  "participants": [
+   {
+    "key": "diocletian",
+    "role": "persecutor"
+   },
+   {
+    "key": "galerius",
+    "role": "persecutor"
+   },
+   {
+    "key": "maximinus-daza",
+    "role": "persecutor"
+   },
+   {
+    "key": "lactantius",
+    "role": "witness"
+   },
+   {
+    "key": "eusebius-of-caesarea",
+    "role": "witness"
+   }
+  ],
+  "things": [
+   {
+    "key": "edict-of-serdica",
+    "role": "ended"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-armenia",
+  "type": "event",
+  "title": "Conversion of Armenia",
+  "time": "301",
+  "summary": "Gregory the Illuminator baptised King Tiridates III, making Armenia the first state to adopt Christianity; the traditional date is 301, many scholars prefer about 314.",
+  "importance": 8,
+  "status": "draft",
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "tiridates-iii-of-armenia",
+    "role": "convert"
+   },
+   {
+    "key": "gregory-the-illuminator",
+    "role": "missionary"
+   }
+  ],
+  "starts": [
+   "armenian-church"
+  ]
+ },
+ {
+  "key": "abdication-of-diocletian",
+  "type": "event",
+  "title": "Abdication of Diocletian",
+  "time": "305-05-02",
+  "summary": "Diocletian and Maximian laid down power on the same day; Galerius and Constantius became Augusti.",
+  "importance": 7,
+  "location": "nicomedia",
+  "participants": [
+   {
+    "key": "diocletian",
+    "role": "abdicator"
+   },
+   {
+    "key": "maximian",
+    "role": "abdicator"
+   },
+   {
+    "key": "galerius",
+    "role": "heir"
+   },
+   {
+    "key": "constantius-chlorus",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "proclamation-of-constantine",
+  "type": "event",
+  "title": "Proclamation of Constantine",
+  "time": "306-07-26",
+  "summary": "When Constantius died at Eboracum his army proclaimed his son Constantine emperor.",
+  "importance": 8,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "constantine-the-great",
+    "role": "claimant"
+   },
+   {
+    "key": "constantius-chlorus",
+    "role": "predecessor"
+   }
+  ],
+  "ends": [
+   "constantius-chlorus"
+  ]
+ },
+ {
+  "key": "battle-of-the-milvian-bridge",
+  "type": "event",
+  "title": "Battle of the Milvian Bridge",
+  "time": "312-10-29",
+  "summary": "Constantine, his soldiers marked with a Christian sign, beat Maxentius, who drowned in the Tiber.",
+  "importance": 9,
+  "location": "milvian-bridge",
+  "participants": [
+   {
+    "key": "constantine-the-great",
+    "role": "commander",
+    "side": "Constantine"
+   },
+   {
+    "key": "maxentius",
+    "role": "commander",
+    "side": "Maxentius",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Constantine",
+    "result": "won"
+   },
+   {
+    "name": "Maxentius",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "maxentius"
+  ],
+  "body": "Lactantius says that Constantine was told in a dream to mark the heavenly sign of God on his soldiers' shields; Eusebius, writing later from Constantine's own account, describes a cross of light in the sky with the words 'In this sign conquer'. Whatever happened, Constantine credited the Christian God with his victory."
+ },
+ {
+  "key": "edict-of-milan-agreed",
+  "type": "event",
+  "title": "Agreement of Milan",
+  "time": "313-02",
+  "summary": "Constantine and Licinius met at Milan and agreed on freedom of worship for Christians and all others.",
+  "importance": 8,
+  "location": "mediolanum",
+  "participants": [
+   {
+    "key": "constantine-the-great",
+    "role": "issuer"
+   },
+   {
+    "key": "licinius",
+    "role": "issuer"
+   }
+  ],
+  "things": [
+   {
+    "key": "edict-of-milan",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "donatist-schism",
+  "type": "event",
+  "title": "Donatist schism",
+  "time": "311..411",
+  "summary": "African Christians refused a bishop of Carthage ordained by a man who had handed over scriptures, and formed a rival church that lasted a century.",
+  "importance": 6,
+  "location": "carthaginian-africa",
+  "participants": [
+   {
+    "key": "donatus-magnus",
+    "role": "leader"
+   },
+   {
+    "key": "augustine",
+    "role": "opponent"
+   },
+   {
+    "key": "constantine-the-great",
+    "role": "arbiter"
+   }
+  ],
+  "starts": [
+   "donatism"
+  ]
+ },
+ {
+  "key": "arian-controversy",
+  "type": "event",
+  "title": "Arian controversy",
+  "time": "c.318..381",
+  "summary": "Arius' teaching that the Son was a creature split the church for sixty years, until Theodosius' councils settled it for the Nicene side.",
+  "importance": 8,
+  "location": "alexandria",
+  "participants": [
+   {
+    "key": "arius",
+    "role": "instigator"
+   },
+   {
+    "key": "alexander-of-alexandria",
+    "role": "opponent"
+   },
+   {
+    "key": "athanasius",
+    "role": "opponent"
+   },
+   {
+    "key": "eusebius-of-nicomedia",
+    "role": "supporter"
+   },
+   {
+    "key": "constantius-ii",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "council-of-nicaea",
+  "type": "event",
+  "title": "Council of Nicaea",
+  "time": "325-05-20..325-07-25",
+  "summary": "Some 250–300 bishops called by Constantine condemned Arius, agreed the Nicene Creed and fixed a common date for Easter.",
+  "importance": 9,
+  "location": "nicaea",
+  "parent": "arian-controversy",
+  "participants": [
+   {
+    "key": "constantine-the-great",
+    "role": "convener"
+   },
+   {
+    "key": "hosius-of-cordoba",
+    "role": "president"
+   },
+   {
+    "key": "alexander-of-alexandria",
+    "role": "participant"
+   },
+   {
+    "key": "athanasius",
+    "role": "participant"
+   },
+   {
+    "key": "arius",
+    "role": "condemned"
+   },
+   {
+    "key": "eusebius-of-caesarea",
+    "role": "participant"
+   },
+   {
+    "key": "eusebius-of-nicomedia",
+    "role": "participant"
+   }
+  ],
+  "things": [
+   {
+    "key": "nicene-creed",
+    "role": "agreed"
+   }
+  ],
+  "starts": [
+   "nicene-church",
+   "arianism"
+  ],
+  "ends": [
+   "early-christianity"
+  ]
+ },
+ {
+  "key": "battle-of-chrysopolis",
+  "type": "event",
+  "title": "Battle of Chrysopolis",
+  "time": "324-09-18",
+  "summary": "Constantine crushed Licinius on the Asian shore of the Bosporus and became sole emperor.",
+  "importance": 7,
+  "location": "chrysopolis",
+  "participants": [
+   {
+    "key": "constantine-the-great",
+    "role": "commander",
+    "side": "Constantine"
+   },
+   {
+    "key": "licinius",
+    "role": "commander",
+    "side": "Licinius"
+   },
+   {
+    "key": "crispus",
+    "role": "admiral",
+    "side": "Constantine"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Constantine",
+    "result": "won",
+    "forces": 120000
+   },
+   {
+    "name": "Licinius",
+    "result": "lost",
+    "forces": 150000
+   }
+  ]
+ },
+ {
+  "key": "execution-of-crispus",
+  "type": "event",
+  "title": "Execution of Crispus and Fausta",
+  "time": "326",
+  "summary": "Constantine had his son Crispus put to death at Pola and soon after his wife Fausta killed in a bath; the reasons were never made public.",
+  "importance": 6,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "crispus",
+    "role": "the person"
+   },
+   {
+    "key": "fausta",
+    "role": "victim"
+   },
+   {
+    "key": "constantine-the-great",
+    "role": "executioner"
+   }
+  ],
+  "ends": [
+   "fausta"
+  ]
+ },
+ {
+  "key": "helenas-pilgrimage",
+  "type": "event",
+  "title": "Helena's pilgrimage",
+  "time": "c.326..c.328",
+  "summary": "Constantine's mother toured Palestine and founded churches at Bethlehem and the Mount of Olives.",
+  "importance": 6,
+  "location": "judea",
+  "participants": [
+   {
+    "key": "helena",
+    "role": "pilgrim"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-constantinople",
+  "type": "event",
+  "title": "Dedication of Constantinople",
+  "time": "330-05-12",
+  "summary": "Constantine dedicated the rebuilt Byzantium as his new capital, Nova Roma, called Constantinople.",
+  "importance": 9,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "constantine-the-great",
+    "role": "founder"
+   }
+  ],
+  "places": [
+   {
+    "key": "byzantium",
+    "role": "refounded"
+   }
+  ]
+ },
+ {
+  "key": "death-of-constantine",
+  "type": "event",
+  "title": "Death of Constantine",
+  "time": "337-05-23",
+  "summary": "Constantine was baptised by Eusebius of Nicomedia and died near Nicomedia while preparing war on Persia; most of his male relatives were then massacred.",
+  "importance": 8,
+  "location": "nicomedia",
+  "participants": [
+   {
+    "key": "constantine-the-great",
+    "role": "the person"
+   },
+   {
+    "key": "eusebius-of-nicomedia",
+    "role": "baptiser"
+   },
+   {
+    "key": "constantius-ii",
+    "role": "heir"
+   },
+   {
+    "key": "constantine-ii",
+    "role": "heir"
+   },
+   {
+    "key": "constans",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-aksum",
+  "type": "event",
+  "title": "Conversion of Aksum",
+  "time": "c.340",
+  "summary": "King Ezana, taught by Frumentius, became a Christian; his coins replaced the crescent moon with the cross.",
+  "importance": 7,
+  "status": "draft",
+  "location": "aksum",
+  "participants": [
+   {
+    "key": "ezana",
+    "role": "convert"
+   },
+   {
+    "key": "frumentius",
+    "role": "missionary"
+   },
+   {
+    "key": "athanasius",
+    "role": "ordained Frumentius"
+   }
+  ]
+ },
+ {
+  "key": "ezanas-campaign-against-the-noba",
+  "type": "event",
+  "title": "Ezana's campaign on the Nile",
+  "time": "c.350",
+  "summary": "Ezana's inscription records a campaign against the Noba and Kasu along the Nile near the old Kushite lands.",
+  "importance": 5,
+  "status": "draft",
+  "location": "kush",
+  "participants": [
+   {
+    "key": "ezana",
+    "role": "commander",
+    "side": "Aksum"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aksum",
+    "result": "won"
+   },
+   {
+    "name": "Noba",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "shapur-iis-persecution-of-christians",
+  "type": "event",
+  "title": "Shapur II's persecution of Christians",
+  "time": "c.340..379",
+  "summary": "Shapur II, at war with a Christian Rome, taxed and then killed Christians of his empire, among them the bishop Simeon bar Sabbae.",
+  "importance": 6,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "shapur-ii",
+    "role": "persecutor"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mursa-major",
+  "type": "event",
+  "title": "Battle of Mursa Major",
+  "time": "351-09-28",
+  "summary": "Constantius II beat the usurper Magnentius in a battle that cost perhaps 50,000 lives.",
+  "importance": 6,
+  "location": "mursa",
+  "participants": [
+   {
+    "key": "constantius-ii",
+    "role": "commander",
+    "side": "Constantius"
+   },
+   {
+    "key": "magnentius",
+    "role": "commander",
+    "side": "Magnentius"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Constantius",
+    "result": "won"
+   },
+   {
+    "name": "Magnentius",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-strasbourg",
+  "type": "event",
+  "title": "Battle of Strasbourg",
+  "time": "357-08",
+  "summary": "The Caesar Julian, with 13,000 men, beat some 30,000 Alamanni under Chnodomar and captured him.",
+  "importance": 7,
+  "location": "argentoratum",
+  "participants": [
+   {
+    "key": "julian",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "chnodomar",
+    "role": "commander",
+    "side": "Alamanni",
+    "outcome": "captured"
+   },
+   {
+    "key": "ammianus-marcellinus",
+    "role": "witness",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 13000
+   },
+   {
+    "name": "Alamanni",
+    "result": "lost",
+    "forces": 30000
+   }
+  ]
+ },
+ {
+  "key": "siege-of-amida",
+  "type": "event",
+  "title": "Siege of Amida",
+  "time": "359",
+  "summary": "Shapur II besieged Amida for 73 days and took it; Ammianus, inside the walls, escaped and described the siege.",
+  "importance": 6,
+  "location": "amida",
+  "participants": [
+   {
+    "key": "shapur-ii",
+    "role": "commander",
+    "side": "Persians"
+   },
+   {
+    "key": "ammianus-marcellinus",
+    "role": "defender",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "julian-proclaimed-augustus",
+  "type": "event",
+  "title": "Julian proclaimed Augustus",
+  "time": "360-02",
+  "summary": "Ordered to send troops east, Julian's army at Lutetia raised him on a shield as Augustus; Constantius died before they fought.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "julian",
+    "role": "claimant"
+   },
+   {
+    "key": "constantius-ii",
+    "role": "opponent"
+   }
+  ]
+ },
+ {
+  "key": "julians-pagan-restoration",
+  "type": "event",
+  "title": "Julian's pagan restoration",
+  "time": "361..363",
+  "summary": "Julian reopened temples, restored sacrifices, barred Christians from teaching the classics and planned to rebuild the Temple in Jerusalem.",
+  "importance": 7,
+  "location": "antioch",
+  "participants": [
+   {
+    "key": "julian",
+    "role": "reformer"
+   },
+   {
+    "key": "libanius",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "julians-persian-campaign",
+  "type": "event",
+  "title": "Julian's Persian campaign",
+  "time": "363-03..363-07",
+  "summary": "Julian marched down the Euphrates to Ctesiphon, burned his fleet, was harried on the retreat and died of a spear wound.",
+  "importance": 7,
+  "location": "babylonia",
+  "participants": [
+   {
+    "key": "julian",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   },
+   {
+    "key": "shapur-ii",
+    "role": "commander",
+    "side": "Persians"
+   },
+   {
+    "key": "jovian",
+    "role": "officer",
+    "side": "Rome"
+   },
+   {
+    "key": "ammianus-marcellinus",
+    "role": "witness",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "julian"
+  ]
+ },
+ {
+  "key": "treaty-of-jovian",
+  "type": "event",
+  "title": "Treaty of Jovian",
+  "time": "363-07",
+  "summary": "To save his trapped army Jovian gave Persia Nisibis, five provinces beyond the Tigris and Rome's protection of Armenia, for thirty years' peace.",
+  "importance": 6,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "jovian",
+    "role": "signatory"
+   },
+   {
+    "key": "shapur-ii",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "great-conspiracy",
+  "type": "event",
+  "title": "Great Conspiracy",
+  "time": "367..368",
+  "summary": "Picts, Scots, Attacotti and Saxons attacked Britain together; Count Theodosius, father of the emperor, restored order.",
+  "importance": 5,
+  "location": "britannia"
+ },
+ {
+  "key": "hunnic-invasion",
+  "type": "event",
+  "title": "Coming of the Huns",
+  "time": "c.370..376",
+  "summary": "Huns crossed the Volga, beat the Alans and the Greuthungi of Ermanaric and drove the Tervingi to the Danube.",
+  "importance": 8,
+  "location": "scythia",
+  "participants": [
+   {
+    "key": "ermanaric",
+    "role": "victim"
+   },
+   {
+    "key": "athanaric",
+    "role": "victim"
+   }
+  ],
+  "starts": [
+   "huns"
+  ],
+  "ends": [
+   "ermanaric"
+  ]
+ },
+ {
+  "key": "gothic-crossing-of-the-danube",
+  "type": "event",
+  "title": "Gothic crossing of the Danube",
+  "time": "376",
+  "summary": "Valens let tens of thousands of Tervingi under Fritigern cross into Thrace; ill-treated by Roman officials, they rose in revolt.",
+  "importance": 7,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "fritigern",
+    "role": "leader"
+   },
+   {
+    "key": "valens",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "gothic-war-376",
+  "type": "event",
+  "title": "Gothic War (376–382)",
+  "time": "376..382-10",
+  "summary": "The Goths beat the eastern army at Adrianople and ravaged the Balkans until Theodosius made peace and settled them as allies.",
+  "importance": 8,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "fritigern",
+    "role": "commander",
+    "side": "Goths"
+   },
+   {
+    "key": "valens",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "theodosius-i",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goths",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "made peace"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-adrianople",
+  "type": "event",
+  "title": "Battle of Adrianople",
+  "time": "378-08-10",
+  "summary": "The Goths, joined by their cavalry, surrounded and destroyed Valens' army; the emperor and two-thirds of his men died.",
+  "importance": 9,
+  "location": "adrianople",
+  "parent": "gothic-war-376",
+  "participants": [
+   {
+    "key": "fritigern",
+    "role": "commander",
+    "side": "Goths"
+   },
+   {
+    "key": "valens",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goths",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 20000
+   }
+  ],
+  "ends": [
+   "valens"
+  ]
+ },
+ {
+  "key": "edict-of-thessalonica-issued",
+  "type": "event",
+  "title": "Edict of Thessalonica",
+  "time": "380-02-28",
+  "summary": "Theodosius ordered all peoples of the empire to hold the Nicene faith, making it the religion of the state.",
+  "importance": 8,
+  "location": "thessalonica",
+  "participants": [
+   {
+    "key": "theodosius-i",
+    "role": "issuer"
+   },
+   {
+    "key": "gratian",
+    "role": "co-issuer"
+   },
+   {
+    "key": "valentinian-ii",
+    "role": "co-issuer"
+   }
+  ],
+  "things": [
+   {
+    "key": "edict-of-thessalonica",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "first-council-of-constantinople",
+  "type": "event",
+  "title": "First Council of Constantinople",
+  "time": "381-05..381-07",
+  "summary": "Some 150 eastern bishops reaffirmed Nicaea, completed the creed on the Holy Spirit and ranked Constantinople second after Rome.",
+  "importance": 8,
+  "location": "byzantium",
+  "parent": "arian-controversy",
+  "participants": [
+   {
+    "key": "theodosius-i",
+    "role": "convener"
+   },
+   {
+    "key": "gregory-of-nazianzus",
+    "role": "president"
+   },
+   {
+    "key": "gregory-of-nyssa",
+    "role": "participant"
+   }
+  ],
+  "things": [
+   {
+    "key": "nicene-creed",
+    "role": "expanded"
+   }
+  ]
+ },
+ {
+  "key": "altar-of-victory-dispute",
+  "type": "event",
+  "title": "Altar of Victory dispute",
+  "time": "384",
+  "summary": "Symmachus asked Valentinian II to restore the Altar of Victory to the senate house; Ambrose persuaded the emperor to refuse.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "symmachus",
+    "role": "petitioner"
+   },
+   {
+    "key": "ambrose",
+    "role": "opponent"
+   },
+   {
+    "key": "valentinian-ii",
+    "role": "judge"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-augustine",
+  "type": "event",
+  "title": "Conversion of Augustine",
+  "time": "386-08",
+  "summary": "In a Milan garden Augustine heard a child's voice say 'take up and read', opened Paul's letters and resolved to become a Christian; Ambrose baptised him at Easter 387.",
+  "importance": 8,
+  "location": "mediolanum",
+  "participants": [
+   {
+    "key": "augustine",
+    "role": "convert"
+   },
+   {
+    "key": "ambrose",
+    "role": "baptiser"
+   },
+   {
+    "key": "monica",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "partition-of-armenia",
+  "type": "event",
+  "title": "Partition of Armenia",
+  "time": "387",
+  "summary": "Rome and Persia divided Armenia, Persia taking about four-fifths.",
+  "importance": 6,
+  "status": "draft",
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "theodosius-i",
+    "role": "signatory"
+   },
+   {
+    "key": "shapur-iii",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "massacre-of-thessalonica",
+  "type": "event",
+  "title": "Massacre of Thessalonica",
+  "time": "390",
+  "summary": "After a riot killed a general, Theodosius' troops massacred some 7,000 people in the circus; Ambrose made him do penance.",
+  "importance": 6,
+  "location": "thessalonica",
+  "participants": [
+   {
+    "key": "theodosius-i",
+    "role": "instigator"
+   },
+   {
+    "key": "ambrose",
+    "role": "critic"
+   }
+  ]
+ },
+ {
+  "key": "destruction-of-the-serapeum",
+  "type": "event",
+  "title": "Demolition of the Serapeum",
+  "time": "391",
+  "summary": "Bishop Theophilus led Christians, with soldiers, to tear down the great temple of Serapis at Alexandria.",
+  "importance": 7,
+  "location": "serapeum",
+  "participants": [
+   {
+    "key": "theophilus-of-alexandria",
+    "role": "instigator"
+   },
+   {
+    "key": "theodosius-i",
+    "role": "ruler"
+   }
+  ],
+  "places": [
+   {
+    "key": "serapeum",
+    "role": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "ban-on-pagan-sacrifice",
+  "type": "event",
+  "title": "Ban on pagan sacrifice",
+  "time": "391..392",
+  "summary": "Theodosius' laws forbade sacrifice and the worship of images, public or private.",
+  "importance": 7,
+  "location": "mediolanum",
+  "participants": [
+   {
+    "key": "theodosius-i",
+    "role": "issuer"
+   }
+  ],
+  "things": [
+   {
+    "key": "theodosian-decrees",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-frigidus",
+  "type": "event",
+  "title": "Battle of the Frigidus",
+  "time": "394-09-06..394-09-07",
+  "summary": "Theodosius beat Arbogast and Eugenius in the Alps in a two-day battle, helped by a violent wind; Gothic allies under Alaric took heavy losses.",
+  "importance": 7,
+  "location": "frigidus",
+  "participants": [
+   {
+    "key": "theodosius-i",
+    "role": "commander",
+    "side": "Theodosius"
+   },
+   {
+    "key": "stilicho",
+    "role": "officer",
+    "side": "Theodosius"
+   },
+   {
+    "key": "alaric-i",
+    "role": "officer",
+    "side": "Theodosius"
+   },
+   {
+    "key": "arbogast",
+    "role": "commander",
+    "side": "Eugenius"
+   },
+   {
+    "key": "eugenius",
+    "role": "claimant",
+    "side": "Eugenius"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Theodosius",
+    "result": "won"
+   },
+   {
+    "name": "Eugenius",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "eugenius",
+   "arbogast"
+  ]
+ },
+ {
+  "key": "division-of-the-roman-empire",
+  "type": "event",
+  "title": "Division of the Roman Empire",
+  "time": "395-01-18",
+  "summary": "On Theodosius' death the empire passed to his sons, Arcadius in the east and Honorius in the west; it was never united again.",
+  "importance": 9,
+  "location": "mediolanum",
+  "participants": [
+   {
+    "key": "arcadius",
+    "role": "heir"
+   },
+   {
+    "key": "honorius",
+    "role": "heir"
+   },
+   {
+    "key": "stilicho",
+    "role": "guardian"
+   }
+  ],
+  "starts": [
+   "western-roman-empire",
+   "eastern-roman-empire"
+  ],
+  "ends": [
+   "roman-republic"
+  ]
+ },
+ {
+  "key": "revolt-of-alaric",
+  "type": "event",
+  "title": "Revolt of Alaric",
+  "time": "395..397",
+  "summary": "Alaric, chosen king by the Goths, ravaged Thrace and Greece; Stilicho cornered him twice but let him go.",
+  "importance": 6,
+  "location": "greece",
+  "participants": [
+   {
+    "key": "alaric-i",
+    "role": "leader"
+   },
+   {
+    "key": "stilicho",
+    "role": "opponent"
+   }
+  ]
+ },
+ {
+  "key": "shapur-ii-takes-nisibis",
+  "type": "event",
+  "title": "Persia takes Nisibis",
+  "time": "363-08",
+  "summary": "Under the treaty the Christians of Nisibis, Ephrem among them, left the city for Roman Edessa.",
+  "importance": 5,
+  "location": "nisibis",
+  "participants": [
+   {
+    "key": "ephrem-the-syrian",
+    "role": "refugee"
+   },
+   {
+    "key": "shapur-ii",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-gupta-era",
+  "type": "event",
+  "title": "Start of the Gupta era",
+  "time": "c.319",
+  "summary": "Chandragupta I took the title of great king of kings; the Gupta era counted years from 319–320.",
+  "importance": 6,
+  "status": "draft",
+  "location": "magadha",
+  "participants": [
+   {
+    "key": "chandragupta-i",
+    "role": "ruler"
+   },
+   {
+    "key": "kumaradevi",
+    "role": "consort"
+   }
+  ],
+  "starts": [
+   "gupta-empire"
+  ]
+ },
+ {
+  "key": "conquests-of-samudragupta",
+  "type": "event",
+  "title": "Conquests of Samudragupta",
+  "time": "c.335..c.375",
+  "summary": "Samudragupta 'uprooted' nine kings of the north and humbled twelve of the south, taking tribute from the frontier peoples.",
+  "importance": 7,
+  "status": "draft",
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "samudragupta",
+    "role": "commander",
+    "side": "Guptas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Guptas",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "disaster-of-yongjia",
+  "type": "event",
+  "title": "Disaster of Yongjia",
+  "time": "311-07",
+  "summary": "Han-Zhao armies took Luoyang, burned it, killed some 30,000 and captured Emperor Huai; northern elites fled south.",
+  "importance": 8,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "liu-cong",
+    "role": "ruler",
+    "side": "Han-Zhao"
+   },
+   {
+    "key": "emperor-huai-of-jin",
+    "role": "ruler",
+    "side": "Jin",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han-Zhao",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "luoyang",
+    "role": "sacked"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-changan-316",
+  "type": "event",
+  "title": "Surrender of Chang'an",
+  "time": "316-12",
+  "summary": "Emperor Min surrendered Chang'an to Liu Yao, ending Western Jin.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "emperor-min-of-jin",
+    "role": "ruler",
+    "side": "Jin",
+    "outcome": "captured"
+   },
+   {
+    "key": "liu-yao",
+    "role": "commander",
+    "side": "Han-Zhao"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han-Zhao",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-eastern-jin",
+  "type": "event",
+  "title": "Sima Rui proclaimed emperor",
+  "time": "318-04-26",
+  "summary": "Sima Rui took the imperial title at Jiankang, continuing the Jin dynasty in the south.",
+  "importance": 7,
+  "location": "jianye",
+  "participants": [
+   {
+    "key": "emperor-yuan-of-jin",
+    "role": "ruler"
+   },
+   {
+    "key": "wang-dao",
+    "role": "adviser"
+   }
+  ]
+ },
+ {
+  "key": "goguryeo-takes-lelang",
+  "type": "event",
+  "title": "Goguryeo takes Lelang",
+  "time": "313",
+  "summary": "King Micheon of Goguryeo conquered the Chinese commandery of Lelang, ending four centuries of Chinese rule in Korea.",
+  "importance": 6,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "micheon-of-goguryeo",
+    "role": "commander",
+    "side": "Goguryeo"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goguryeo",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "huan-wen-conquers-shu",
+  "type": "event",
+  "title": "Huan Wen conquers Shu",
+  "time": "347",
+  "summary": "Huan Wen marched up the Yangtze and destroyed Cheng-Han.",
+  "importance": 5,
+  "location": "ba-shu",
+  "participants": [
+   {
+    "key": "huan-wen",
+    "role": "commander",
+    "side": "Jin"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jin",
+    "result": "won"
+   },
+   {
+    "name": "Cheng-Han",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "cheng-han"
+  ]
+ },
+ {
+  "key": "orchid-pavilion-gathering",
+  "type": "event",
+  "title": "Orchid Pavilion Gathering",
+  "time": "353-04",
+  "summary": "Forty-two literati met by a stream at Kuaiji to drink and write poems; Wang Xizhi wrote the preface.",
+  "importance": 6,
+  "location": "jiangdong",
+  "participants": [
+   {
+    "key": "wang-xizhi",
+    "role": "host"
+   },
+   {
+    "key": "xie-an",
+    "role": "guest"
+   }
+  ],
+  "things": [
+   {
+    "key": "lantingji-xu",
+    "role": "created"
+   }
+  ]
+ },
+ {
+  "key": "buddhism-reaches-goguryeo",
+  "type": "event",
+  "title": "Buddhism reaches Goguryeo",
+  "time": "372",
+  "summary": "Former Qin sent the monk Sundo with images and sutras to King Sosurim.",
+  "importance": 6,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "sosurim-of-goguryeo",
+    "role": "convert"
+   },
+   {
+    "key": "fu-jian",
+    "role": "sender"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-fei-river",
+  "type": "event",
+  "title": "Battle of Fei River",
+  "time": "383-11",
+  "summary": "Fu Jian's vast army, perhaps 300,000 strong, fell into panic when it drew back to let the Jin army cross the river, and was routed by Xie Xuan's 80,000.",
+  "importance": 9,
+  "location": "fei-river",
+  "participants": [
+   {
+    "key": "fu-jian",
+    "role": "commander",
+    "side": "Former Qin"
+   },
+   {
+    "key": "xie-xuan",
+    "role": "commander",
+    "side": "Jin"
+   },
+   {
+    "key": "xie-an",
+    "role": "chancellor",
+    "side": "Jin"
+   },
+   {
+    "key": "murong-chui",
+    "role": "officer",
+    "side": "Former Qin"
+   },
+   {
+    "key": "yao-chang",
+    "role": "officer",
+    "side": "Former Qin"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jin",
+    "result": "won",
+    "forces": 80000
+   },
+   {
+    "name": "Former Qin",
+    "result": "lost",
+    "forces": 300000
+   }
+  ],
+  "body": "The figures in the histories, up to 870,000 for Fu Jian, are surely inflated. The defeat broke Former Qin: Murong Chui, Yao Chang and others set up their own states, and Fu Jian was killed by Yao Chang in 385. The south stayed independent for two more centuries."
+ },
+ {
+  "key": "founding-of-northern-wei",
+  "type": "event",
+  "title": "Founding of Northern Wei",
+  "time": "386",
+  "summary": "Tuoba Gui restored the state of Dai and renamed it Wei.",
+  "importance": 7,
+  "location": "ordos",
+  "participants": [
+   {
+    "key": "emperor-daowu-of-northern-wei",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "northern-wei"
+  ]
+ },
+ {
+  "key": "northern-wei-conquers-later-yan",
+  "type": "event",
+  "title": "Northern Wei conquers Later Yan",
+  "time": "395..398",
+  "summary": "Tuoba Gui destroyed a Yan army at Canhe Slope in 395, took Ye and moved his capital to Pingcheng.",
+  "importance": 6,
+  "location": "zhao-north",
+  "participants": [
+   {
+    "key": "emperor-daowu-of-northern-wei",
+    "role": "commander",
+    "side": "Northern Wei"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Northern Wei",
+    "result": "won"
+   },
+   {
+    "name": "Later Yan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-mogao-caves",
+  "type": "event",
+  "title": "Founding of the Mogao Caves",
+  "time": "366",
+  "summary": "The monk Lezun, seeing a vision of a thousand Buddhas, dug the first cave shrine near Dunhuang.",
+  "importance": 6,
+  "location": "mogao-caves",
+  "places": [
+   {
+    "key": "mogao-caves",
+    "role": "founded"
+   }
+  ]
+ },
+ {
+  "key": "faxians-journey",
+  "type": "event",
+  "title": "Faxian's journey",
+  "time": "399..412",
+  "summary": "Faxian left Chang'an aged about 60, crossed the Taklamakan and the Pamirs, studied in India and Sri Lanka and sailed home with Buddhist texts.",
+  "importance": 7,
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "faxian",
+    "role": "traveller"
+   }
+  ],
+  "places": [
+   {
+    "key": "chang-an",
+    "role": "origin"
+   },
+   {
+    "key": "pataliputra",
+    "role": "destination"
+   }
+  ]
+ },
+ {
+  "key": "kumarajiva-arrives-in-changan",
+  "type": "event",
+  "title": "Kumarajiva arrives in Chang'an",
+  "time": "402-01",
+  "summary": "Later Qin brought Kumarajiva to Chang'an, where Yao Xing gave him a translation bureau of hundreds of monks.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "kumarajiva",
+    "role": "translator"
+   },
+   {
+    "key": "yao-xing",
+    "role": "patron"
+   }
+  ]
  }
 ]

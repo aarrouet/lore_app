@@ -2173,7 +2173,7 @@
   "key": "early-christianity",
   "type": "faith",
   "title": "Early Christian church",
-  "time": "c.30..",
+  "time": "c.30..325",
   "summary": "The scattered communities of the first Christians, led by apostles, elders and bishops.",
   "importance": 8,
   "parents": [
@@ -2352,6 +2352,139 @@
   "parents": [
    {
     "key": "greek-religion"
+   }
+  ]
+ },
+ {
+  "key": "constantinian-dynasty",
+  "type": "group",
+  "title": "Constantinian dynasty",
+  "time": "293..363",
+  "summary": "Constantius Chlorus, Constantine and his descendants down to Julian.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "constantius-chlorus"
+   },
+   "seat": {
+    "entry": "byzantium"
+   }
+  }
+ },
+ {
+  "key": "valentinianic-dynasty",
+  "type": "group",
+  "title": "Valentinianic dynasty",
+  "time": "364..392",
+  "summary": "Valentinian I, Valens and their sons.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "valentinian-i"
+   },
+   "seat": {
+    "entry": "mediolanum"
+   }
+  }
+ },
+ {
+  "key": "theodosian-dynasty",
+  "type": "group",
+  "title": "Theodosian dynasty",
+  "time": "379..457",
+  "summary": "Theodosius I and his descendants, rulers of east and west.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "theodosius-i"
+   },
+   "seat": {
+    "entry": "byzantium"
+   }
+  }
+ },
+ {
+  "key": "gupta-dynasty",
+  "type": "group",
+  "title": "Gupta dynasty",
+  "time": "c.240..c.550",
+  "summary": "The family of Sri Gupta, emperors of northern India.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "chandragupta-i"
+   },
+   "seat": {
+    "entry": "pataliputra"
+   }
+  }
+ },
+ {
+  "key": "tuoba-clan",
+  "type": "group",
+  "title": "Tuoba clan",
+  "time": "c.250..557",
+  "summary": "Xianbei clan of the Tuoba, rulers of Dai and then of Northern Wei.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "emperor-daowu-of-northern-wei"
+   },
+   "seat": {
+    "entry": "pingcheng"
+   }
+  }
+ },
+ {
+  "key": "nicene-church",
+  "type": "faith",
+  "title": "Nicene (Catholic) Church",
+  "time": "325..",
+  "summary": "The church that held to the creed of Nicaea, that the Son is 'of one substance' with the Father; the state church of the empire from 380.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ],
+  "body": "After the [[council-of-nicaea|Council of Nicaea]] in 325 the bishops who accepted its creed formed the mainstream church. Emperors such as [[constantius-ii]] and [[valens]] favoured compromise or Arian bishops, but [[theodosius-i]] made Nicene Christianity the religion of the state in 380, and the [[first-council-of-constantinople|Council of Constantinople]] in 381 completed the creed."
+ },
+ {
+  "key": "arianism",
+  "type": "faith",
+  "title": "Arianism",
+  "time": "325..",
+  "summary": "The teaching of Arius and his successors that the Son was created by the Father; condemned at Nicaea, favoured by some emperors and taken by Ulfilas to the Goths.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ]
+ },
+ {
+  "key": "donatism",
+  "type": "faith",
+  "title": "Donatist church",
+  "time": "311..",
+  "summary": "North African church that refused the ministry of clergy who had handed over scriptures in the persecution; for a century the majority church of Africa.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ]
+ },
+ {
+  "key": "armenian-church",
+  "type": "faith",
+  "title": "Armenian Church",
+  "time": "301..",
+  "summary": "The church of Armenia, founded by Gregory the Illuminator when Tiridates III was baptised; by tradition in 301.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "christianity"
    }
   ]
  }

@@ -513,7 +513,7 @@
   "key": "roman-republic",
   "type": "state",
   "title": "Roman Republic",
-  "time": "-508..",
+  "time": "-508..395-01-17",
   "summary": "The Roman state, which recovered from the Gallic sack to dominate central Italy.",
   "importance": 9,
   "fields": {
@@ -521,7 +521,14 @@
     {
      "value": {
       "entry": "rome"
-     }
+     },
+     "time": "..330-05-11"
+    },
+    {
+     "value": {
+      "entry": "byzantium"
+     },
+     "time": "330-05-12.."
     }
    ],
    "government_type": [
@@ -544,9 +551,20 @@
      "time": "284-11-20.."
     }
    ],
-   "religion": {
-    "entry": "roman-state-cult"
-   }
+   "religion": [
+    {
+     "value": {
+      "entry": "roman-state-cult"
+     },
+     "time": "..380-02-27"
+    },
+    {
+     "value": {
+      "entry": "nicene-church"
+     },
+     "time": "380-02-28.."
+    }
+   ]
   },
   "body": "In 400 BC the Roman Republic was a regional power fighting [[veii]]. It took Veii in 396 BC, survived the [[gallic-sack-of-rome]] and rebuilt with the [[servian-wall]].\n\nAt home the [[conflict-of-the-orders]] between patricians and plebeians led to the [[licinian-sextian-laws]] of 367 BC and the opening of all offices to plebeians. Abroad Rome won the [[latin-war]] (340–338 BC), dissolved the [[latin-league]] and created a system of citizens, half-citizens and allies, then fought the [[samnite-wars]]. Roads like the [[via-appia]] and colonies held the conquests together.",
   "aliases": [
@@ -1745,7 +1763,7 @@
   "key": "kush-kingdom",
   "type": "state",
   "title": "Kingdom of Kush",
-  "time": "c.-799..",
+  "time": "c.-799..c.350",
   "summary": "Nubian kingdom of the middle Nile, ruled from Meroë, with its own script and queens called Kandake.",
   "importance": 6,
   "fields": {
@@ -1882,7 +1900,7 @@
   "key": "kushan-empire",
   "type": "state",
   "title": "Kushan Empire",
-  "time": "c.30..",
+  "time": "c.30..c.375",
   "summary": "Empire of the Yuezhi Kushans from Bactria to the Ganges, at the crossroads of the Silk Road.",
   "importance": 8,
   "fields": {
@@ -2365,5 +2383,349 @@
     "entry": "sasanian-kingship"
    }
   }
+ },
+ {
+  "key": "gupta-empire",
+  "type": "state",
+  "title": "Gupta Empire",
+  "time": "c.319..",
+  "summary": "Empire of the Guptas in northern India, an age of Sanskrit literature, science and Hindu temple art.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pataliputra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "vedic-religion"
+   }
+  },
+  "body": "[[chandragupta-i]] took the title of great king of kings about 319–320, the start of the Gupta era, after his marriage to the Licchavi princess [[kumaradevi]]. His son [[samudragupta]] conquered the Ganges plain and led a campaign deep into the south, recorded on the [[allahabad-pillar|Allahabad pillar]], and [[chandragupta-ii]] took western India from the [[western-satraps]]."
+ },
+ {
+  "key": "han-zhao",
+  "type": "state",
+  "title": "Han-Zhao",
+  "time": "304..329",
+  "summary": "Xiongnu state of Liu Yuan and his sons, which sacked Luoyang and Chang'an and ended Western Jin.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Former Zhao"
+   }
+  ],
+  "fields": {
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "cheng-han",
+  "type": "state",
+  "title": "Cheng-Han",
+  "time": "304..347-03",
+  "summary": "State of the Di leader Li Xiong in Sichuan.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chengdu"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "later-zhao",
+  "type": "state",
+  "title": "Later Zhao",
+  "time": "319..351-04",
+  "summary": "State of the Jie general Shi Le, which ruled most of northern China.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ye"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "former-liang",
+  "type": "state",
+  "title": "Former Liang",
+  "time": "320..376-08",
+  "summary": "Han Chinese state of the Zhang family in the Gansu corridor, loyal in name to Jin.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dunhuang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "former-yan",
+  "type": "state",
+  "title": "Former Yan",
+  "time": "337..370",
+  "summary": "Xianbei state of the Murong clan in the north-east.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ye"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "former-qin",
+  "type": "state",
+  "title": "Former Qin",
+  "time": "351..394",
+  "summary": "Di state that under Fu Jian united northern China and broke apart after the Fei River.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chang-an"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "later-yan",
+  "type": "state",
+  "title": "Later Yan",
+  "time": "384..407",
+  "summary": "Murong state refounded by Murong Chui after the Fei River.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "later-qin",
+  "type": "state",
+  "title": "Later Qin",
+  "time": "384..417",
+  "summary": "Qiang state of the Yao family in Chang'an, a centre of Buddhist translation.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chang-an"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "northern-wei",
+  "type": "state",
+  "title": "Northern Wei",
+  "time": "386..",
+  "summary": "Xianbei state of the Tuoba clan that would reunite northern China.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Tuoba Wei"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pingcheng"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "goguryeo",
+  "type": "state",
+  "title": "Goguryeo",
+  "time": "c.-37..",
+  "summary": "Kingdom of Manchuria and northern Korea, the largest of the Three Kingdoms of Korea.",
+  "importance": 7,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "baekje",
+  "type": "state",
+  "title": "Baekje",
+  "time": "c.-18..",
+  "summary": "Kingdom of south-west Korea, which passed Buddhism and writing on to Japan.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "silla",
+  "type": "state",
+  "title": "Silla",
+  "time": "c.-57..",
+  "summary": "Kingdom of south-east Korea, ruled from Gyeongju.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "yamato-kingdom",
+  "type": "state",
+  "title": "Yamato kingdom",
+  "time": "c.300..",
+  "summary": "Confederation of chiefs in the Nara basin whose great keyhole tombs mark the Kofun period; the dates of its early kings are legendary.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "huns",
+  "type": "tribe",
+  "title": "Huns",
+  "time": "c.370..",
+  "summary": "Nomad horsemen from the east who crossed the Volga about 370 and drove the Goths into the Roman Empire.",
+  "importance": 8,
+  "fields": {
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  }
+ },
+ {
+  "key": "kidarite-kingdom",
+  "type": "state",
+  "title": "Kidarites",
+  "time": "c.350..",
+  "summary": "Hunnic rulers of Bactria and Gandhara who took over the last Kushan lands.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Kidarite Huns"
+   }
+  ],
+  "fields": {
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  }
+ },
+ {
+  "key": "western-roman-empire",
+  "type": "state",
+  "title": "Western Roman Empire",
+  "time": "395-01-18..",
+  "summary": "The western half of the empire, ruled by Honorius from Milan and then Ravenna.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Roman Empire (West)"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mediolanum"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "dominate"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  },
+  "body": "From 395 the west was ruled by the boy [[honorius]] under the guardianship of [[stilicho]], with its court at [[mediolanum]]. It lost Britain, Spain, Africa and Gaul to invaders in the fifth century and ended in 476."
+ },
+ {
+  "key": "eastern-roman-empire",
+  "type": "state",
+  "title": "Eastern Roman Empire",
+  "time": "395-01-18..",
+  "summary": "The eastern half of the empire, ruled from Constantinople; later called the Byzantine Empire.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Roman Empire (East)"
+   },
+   {
+    "name": "Byzantine Empire"
+   }
+  ],
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "byzantium"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "dominate"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  },
+  "body": "When [[theodosius-i]] died in January 395 the empire passed to his two sons, [[arcadius]] in the east and [[honorius]] in the west. Such divisions had happened before, but this one proved final. The east, richer and more urban, survived the fall of the west by a thousand years."
  }
 ]

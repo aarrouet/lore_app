@@ -792,5 +792,80 @@
    "roman-republic"
   ],
   "event": "recovery-of-britain"
+ },
+ {
+  "kind": "split",
+  "date": "325",
+  "before": [
+   "early-christianity"
+  ],
+  "after": [
+   "nicene-church",
+   "arianism"
+  ],
+  "event": "council-of-nicaea"
+ },
+ {
+  "kind": "split",
+  "date": "395",
+  "before": [
+   "roman-republic"
+  ],
+  "after": [
+   "western-roman-empire",
+   "eastern-roman-empire"
+  ],
+  "event": "division-of-the-roman-empire"
+ },
+ {
+  "kind": "absorption",
+  "date": "329",
+  "before": [
+   "han-zhao"
+  ],
+  "after": [
+   "later-zhao"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "347",
+  "before": [
+   "cheng-han"
+  ],
+  "after": [
+   "jin-dynasty"
+  ],
+  "event": "huan-wen-conquers-shu"
+ },
+ {
+  "kind": "absorption",
+  "date": "370",
+  "before": [
+   "former-yan"
+  ],
+  "after": [
+   "former-qin"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "376",
+  "before": [
+   "former-liang"
+  ],
+  "after": [
+   "former-qin"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "c.375",
+  "before": [
+   "kushan-empire"
+  ],
+  "after": [
+   "kidarite-kingdom"
+  ]
  }
 ]

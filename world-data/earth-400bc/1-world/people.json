@@ -17237,6 +17237,9 @@
    "gender": "Male",
    "species": {
     "entry": "human"
+   },
+   "house": {
+    "entry": "constantinian-dynasty"
    }
   }
  },
@@ -18603,6 +18606,2232 @@
   "importance": 5,
   "fields": {
    "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "constantine-the-great",
+  "type": "person",
+  "title": "Constantine the Great",
+  "time": "272-02-28..337-05-23",
+  "summary": "Son of Constantius who won the empire in civil wars, made Christianity the favoured religion and founded Constantinople.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Constantine I"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "306-07-26..337-05-23"
+    }
+   ],
+   "death_place": {
+    "entry": "nicomedia"
+   },
+   "house": {
+    "entry": "constantinian-dynasty"
+   }
+  },
+  "body": "Constantine was the son of [[constantius-chlorus]] and [[helena]]. When his father died at Eboracum in 306 the army proclaimed him emperor. He fought his way to sole rule: against [[maxentius]] at the [[battle-of-the-milvian-bridge|Milvian Bridge]] in 312, after a vision of a sign in the sky that he took for the Christian God, and against [[licinius]] at Adrianople and Chrysopolis in 324.\n\nWith Licinius he issued the [[edict-of-milan|Edict of Milan]] in 313, giving Christians freedom of worship and their property back. He built great churches in Rome, Jerusalem and Constantinople, gave bishops legal powers, and called the [[council-of-nicaea|Council of Nicaea]] in 325 to settle the quarrel over [[arius]]. In 330 he dedicated a new capital at [[byzantium]], Constantinople.\n\nHe reformed the army and the gold coinage (the solidus, which stayed stable for seven centuries). In 326 he had his eldest son [[crispus]] and his wife [[fausta]] killed, for reasons never explained. He was baptised on his deathbed in 337 by [[eusebius-of-nicomedia]]."
+ },
+ {
+  "key": "licinius",
+  "type": "person",
+  "title": "Licinius",
+  "time": "c.265..325",
+  "summary": "Galerius' comrade, emperor of the east, co-author of the Edict of Milan, beaten by Constantine and executed.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "308-11-11..324-09-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "maximinus-daza",
+  "type": "person",
+  "title": "Maximinus Daza",
+  "time": "c.270..313",
+  "summary": "Nephew of Galerius, Caesar and then Augustus in the east, a fierce persecutor; beaten by Licinius.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "310..313-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "constantine-ii",
+  "type": "person",
+  "title": "Constantine II",
+  "time": "316..340",
+  "summary": "Eldest son of Constantine, ruler of the west, killed invading Constans' Italy.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "337-09-09..340-03"
+    }
+   ],
+   "house": {
+    "entry": "constantinian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "constantius-ii",
+  "type": "person",
+  "title": "Constantius II",
+  "time": "317..361",
+  "summary": "Son of Constantine who ruled the east and then the whole empire, fought Persia and favoured the Arian bishops.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "337-09-09..361-11-03"
+    }
+   ],
+   "house": {
+    "entry": "constantinian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "constans",
+  "type": "person",
+  "title": "Constans",
+  "time": "323..350",
+  "summary": "Youngest son of Constantine, ruler of the west, killed by the usurper Magnentius.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "337-09-09..350-01-18"
+    }
+   ],
+   "house": {
+    "entry": "constantinian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "julian",
+  "type": "person",
+  "title": "Julian",
+  "time": "331..363-06-27",
+  "summary": "Philosopher-emperor who renounced Christianity, tried to restore the old gods and died fighting in Persia.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Julian the Apostate"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "361-11-04..363-06-27"
+    }
+   ],
+   "house": {
+    "entry": "constantinian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "jovian",
+  "type": "person",
+  "title": "Jovian",
+  "time": "331..364-02-17",
+  "summary": "Officer chosen emperor in Persia after Julian's death, who bought a retreat by giving up Nisibis.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "363-06-28..364-02-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "valentinian-i",
+  "type": "person",
+  "title": "Valentinian I",
+  "time": "321..375-11-17",
+  "summary": "Pannonian officer, emperor of the west, who fought Alamanni on the Rhine and died of a stroke shouting at Quadi envoys.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "364-02-26..375-11-17"
+    }
+   ],
+   "house": {
+    "entry": "valentinianic-dynasty"
+   }
+  }
+ },
+ {
+  "key": "valens",
+  "type": "person",
+  "title": "Valens",
+  "time": "328..378-08-10",
+  "summary": "Brother of Valentinian, emperor of the east, Arian, killed by the Goths at Adrianople.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "364-03-29..378-08-10"
+    }
+   ],
+   "house": {
+    "entry": "valentinianic-dynasty"
+   }
+  }
+ },
+ {
+  "key": "gratian",
+  "type": "person",
+  "title": "Gratian",
+  "time": "359..383-08-25",
+  "summary": "Son of Valentinian who gave up the title of pontifex maximus and removed the Altar of Victory from the senate.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "367-08-25..383-08-25"
+    }
+   ],
+   "house": {
+    "entry": "valentinianic-dynasty"
+   }
+  }
+ },
+ {
+  "key": "valentinian-ii",
+  "type": "person",
+  "title": "Valentinian II",
+  "time": "371..392-05-15",
+  "summary": "Boy emperor of the west, dominated by his mother and by the general Arbogast; found hanged at Vienne.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "375-11-18..392-05-15"
+    }
+   ],
+   "house": {
+    "entry": "valentinianic-dynasty"
+   }
+  }
+ },
+ {
+  "key": "theodosius-i",
+  "type": "person",
+  "title": "Theodosius I",
+  "time": "347-01-11..395-01-17",
+  "summary": "Spanish general who settled the Goths, made Nicene Christianity the religion of the state, banned pagan sacrifice, and was the last emperor to rule east and west.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Theodosius the Great"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "379-01-20..395-01-17"
+    }
+   ],
+   "house": {
+    "entry": "theodosian-dynasty"
+   }
+  },
+  "body": "Son of a general executed in 376, Theodosius was called from retirement in Spain after the disaster of [[battle-of-adrianople|Adrianople]] and made emperor of the east in 379. Unable to destroy the [[goths]], he settled them inside the empire in 382 as allies under their own leaders.\n\nA baptised Nicene Christian, he issued the [[edict-of-thessalonica|Edict of Thessalonica]] in 380, called the [[first-council-of-constantinople|Council of Constantinople]] in 381 and in 391–392 banned pagan sacrifice. After the massacre of Thessalonica in 390 [[ambrose]] made him do public penance. He beat the usurpers [[magnus-maximus]] in 388 and [[eugenius]] at the [[battle-of-the-frigidus|Frigidus]] in 394, ruled the whole empire for four months, and died at Milan in January 395, leaving the east to [[arcadius]] and the west to [[honorius]] under [[stilicho]]."
+ },
+ {
+  "key": "arcadius",
+  "type": "person",
+  "title": "Arcadius",
+  "time": "377..408-05-01",
+  "summary": "Elder son of Theodosius, emperor of the east from 395, ruled by his ministers and his wife Eudoxia.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "383-01-16..395-01-17"
+    }
+   ],
+   "house": {
+    "entry": "theodosian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "honorius",
+  "type": "person",
+  "title": "Honorius",
+  "time": "384-09-09..423-08-15",
+  "summary": "Younger son of Theodosius, emperor of the west from 395 under the guardianship of Stilicho.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "393-01-23..395-01-17"
+    }
+   ],
+   "house": {
+    "entry": "theodosian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "helena",
+  "type": "person",
+  "title": "Helena",
+  "time": "c.248..c.329",
+  "summary": "Mother of Constantine, who travelled to Palestine and built churches at Bethlehem and the Mount of Olives; later legend says she found the True Cross.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "constantinian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "fausta",
+  "type": "person",
+  "title": "Fausta",
+  "time": "c.289..326",
+  "summary": "Daughter of Maximian and wife of Constantine, killed in an overheated bath in 326.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "crispus",
+  "type": "person",
+  "title": "Crispus",
+  "time": "c.300..326",
+  "summary": "Constantine's eldest son and Caesar, victor of the naval battle of the Hellespont, executed by his father.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "constantinian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "maxentius",
+  "type": "person",
+  "title": "Maxentius",
+  "time": "c.278..312-10-29",
+  "summary": "Son of Maximian who seized Rome in 306 and drowned in the Tiber when Constantine beat him at the Milvian Bridge.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "magnentius",
+  "type": "person",
+  "title": "Magnentius",
+  "time": "303..353",
+  "summary": "General who murdered Constans and ruled the west from 350 until beaten at Mursa.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "magnus-maximus",
+  "type": "person",
+  "title": "Magnus Maximus",
+  "time": "c.335..388",
+  "summary": "Commander in Britain who overthrew Gratian in 383 and ruled Gaul, Britain and Spain until Theodosius beat him; remembered in Welsh legend as Macsen Wledig.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "eugenius",
+  "type": "person",
+  "title": "Eugenius",
+  "time": "c.345..394",
+  "summary": "Teacher of rhetoric made western emperor by Arbogast in 392, killed after the Frigidus.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arbogast",
+  "type": "person",
+  "title": "Arbogast",
+  "time": "c.340..394",
+  "summary": "Frankish general who dominated Valentinian II and raised Eugenius; killed himself after the Frigidus.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "stilicho",
+  "type": "person",
+  "title": "Stilicho",
+  "time": "c.359..408",
+  "summary": "Half-Vandal general, guardian of Honorius and real ruler of the west from 395.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ammianus-marcellinus",
+  "type": "person",
+  "title": "Ammianus Marcellinus",
+  "time": "c.330..c.395",
+  "summary": "Greek officer from Antioch whose Latin history is the main account of the fourth century.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "libanius",
+  "type": "person",
+  "title": "Libanius",
+  "time": "c.314..c.393",
+  "summary": "Pagan orator of Antioch, teacher of Christians and friend of Julian.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "symmachus",
+  "type": "person",
+  "title": "Quintus Aurelius Symmachus",
+  "time": "c.345..402",
+  "summary": "Pagan senator and orator who pleaded for the Altar of Victory in 384.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ausonius",
+  "type": "person",
+  "title": "Ausonius",
+  "time": "c.310..c.395",
+  "summary": "Poet of Bordeaux and tutor of Gratian, author of a poem on the Moselle.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lactantius",
+  "type": "person",
+  "title": "Lactantius",
+  "time": "c.250..c.325",
+  "summary": "African rhetorician, tutor of Crispus, author of On the Deaths of the Persecutors.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "iamblichus",
+  "type": "person",
+  "title": "Iamblichus",
+  "time": "c.245..c.325",
+  "summary": "Syrian Neoplatonist who joined philosophy to ritual magic (theurgy).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pappus-of-alexandria",
+  "type": "person",
+  "title": "Pappus of Alexandria",
+  "time": "c.290..c.350",
+  "summary": "Last great geometer of antiquity, author of the Collection.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theon-of-alexandria",
+  "type": "person",
+  "title": "Theon of Alexandria",
+  "time": "c.335..c.405",
+  "summary": "Mathematician and astronomer, editor of Euclid, father of Hypatia.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hypatia",
+  "type": "person",
+  "title": "Hypatia",
+  "time": "c.360..415",
+  "summary": "Alexandrian mathematician and Neoplatonist teacher, murdered by a Christian mob in 415.",
+  "importance": 8,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arius",
+  "type": "person",
+  "title": "Arius",
+  "time": "c.256..336",
+  "summary": "Alexandrian priest who taught that the Son was created by the Father, condemned at Nicaea.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "athanasius",
+  "type": "person",
+  "title": "Athanasius of Alexandria",
+  "time": "c.296..373",
+  "summary": "Bishop of Alexandria, champion of Nicaea against the Arians, exiled five times; wrote the Life of Anthony.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alexander-of-alexandria",
+  "type": "person",
+  "title": "Alexander of Alexandria",
+  "time": "c.250..328",
+  "summary": "Bishop of Alexandria who excommunicated Arius.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "eusebius-of-caesarea",
+  "type": "person",
+  "title": "Eusebius of Caesarea",
+  "time": "c.263..339",
+  "summary": "Bishop and scholar, father of church history and biographer of Constantine.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "eusebius-of-nicomedia",
+  "type": "person",
+  "title": "Eusebius of Nicomedia",
+  "time": "c.280..341",
+  "summary": "Arian-leaning bishop who baptised Constantine and became bishop of Constantinople.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hosius-of-cordoba",
+  "type": "person",
+  "title": "Hosius of Córdoba",
+  "time": "c.256..c.359",
+  "summary": "Spanish bishop and adviser of Constantine who presided at Nicaea.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-sylvester-i",
+  "type": "person",
+  "title": "Sylvester I",
+  "time": "c.285..335",
+  "summary": "Bishop of Rome under Constantine.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-damasus-i",
+  "type": "person",
+  "title": "Damasus I",
+  "time": "c.305..384",
+  "summary": "Bishop of Rome who won a bloody election, honoured the martyrs and asked Jerome to revise the Latin Bible.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "donatus-magnus",
+  "type": "person",
+  "title": "Donatus Magnus",
+  "time": "c.270..355",
+  "summary": "Bishop of Carthage who led the church that refused bishops who had handed over scriptures in the persecution.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pachomius",
+  "type": "person",
+  "title": "Pachomius",
+  "time": "c.292..348",
+  "summary": "Former soldier who founded the first communal monasteries in Upper Egypt.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "basil-of-caesarea",
+  "type": "person",
+  "title": "Basil of Caesarea",
+  "time": "c.330..379",
+  "summary": "Bishop of Caesarea in Cappadocia, author of a monastic rule and builder of a hospital city.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gregory-of-nazianzus",
+  "type": "person",
+  "title": "Gregory of Nazianzus",
+  "time": "c.329..390",
+  "summary": "Cappadocian theologian and orator, briefly bishop of Constantinople in 381.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gregory-of-nyssa",
+  "type": "person",
+  "title": "Gregory of Nyssa",
+  "time": "c.335..c.395",
+  "summary": "Basil's younger brother, philosopher of the Trinity.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ephrem-the-syrian",
+  "type": "person",
+  "title": "Ephrem the Syrian",
+  "time": "c.306..373",
+  "summary": "Deacon of Nisibis and Edessa, greatest poet of Syriac Christianity.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ambrose",
+  "type": "person",
+  "title": "Ambrose of Milan",
+  "time": "c.339..397",
+  "summary": "Governor elected bishop of Milan while still unbaptised, who stood up to emperors and baptised Augustine.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jerome",
+  "type": "person",
+  "title": "Jerome",
+  "time": "c.347..420",
+  "summary": "Scholar and hermit who translated the Bible into Latin (the Vulgate) at Bethlehem.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "augustine",
+  "type": "person",
+  "title": "Augustine of Hippo",
+  "time": "354-11-14..430-08-28",
+  "summary": "African rhetor who after years as a Manichaean and sceptic became a Christian in 386, bishop of Hippo and the most influential theologian of the Latin church.",
+  "importance": 10,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "monica",
+  "type": "person",
+  "title": "Monica",
+  "time": "c.331..387",
+  "summary": "Augustine's Christian mother, who followed him to Milan.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "martin-of-tours",
+  "type": "person",
+  "title": "Martin of Tours",
+  "time": "c.316..397",
+  "summary": "Roman soldier who cut his cloak in half for a beggar, then became a monk and bishop of Tours.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-chrysostom",
+  "type": "person",
+  "title": "John Chrysostom",
+  "time": "c.347..407",
+  "summary": "'Golden-mouthed' preacher of Antioch, bishop of Constantinople from 398.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theophilus-of-alexandria",
+  "type": "person",
+  "title": "Theophilus of Alexandria",
+  "time": "c.345..412",
+  "summary": "Bishop of Alexandria who led the destruction of the Serapeum in 391.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ulfilas",
+  "type": "person",
+  "title": "Ulfilas",
+  "time": "c.311..383",
+  "summary": "Goth of Cappadocian descent, Arian bishop who invented the Gothic alphabet and translated the Bible.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Wulfila"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gregory-the-illuminator",
+  "type": "person",
+  "title": "Gregory the Illuminator",
+  "time": "c.257..c.331",
+  "summary": "Apostle of Armenia who converted King Tiridates III.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "frumentius",
+  "type": "person",
+  "title": "Frumentius",
+  "time": "c.300..c.383",
+  "summary": "Syrian Greek shipwrecked as a boy in Aksum who became its first bishop and converted King Ezana.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tiridates-iii-of-armenia",
+  "type": "person",
+  "title": "Tiridates III of Armenia",
+  "time": "c.250..c.330",
+  "summary": "King of Armenia restored by Rome, who made Armenia the first Christian kingdom.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ezana",
+  "type": "person",
+  "title": "Ezana",
+  "time": "c.310..c.365",
+  "summary": "King of Aksum who became a Christian and recorded his campaigns against Kush and the Noba on stone.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "athanaric",
+  "type": "person",
+  "title": "Athanaric",
+  "time": "c.320..381",
+  "summary": "Judge of the Tervingi Goths who persecuted Christians, fought Valens and fled from the Huns.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fritigern",
+  "type": "person",
+  "title": "Fritigern",
+  "time": "c.330..c.380",
+  "summary": "Gothic leader who led the Tervingi over the Danube in 376 and destroyed Valens' army at Adrianople.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ermanaric",
+  "type": "person",
+  "title": "Ermanaric",
+  "time": "c.300..c.376",
+  "summary": "King of the Greuthungi Goths on the Black Sea steppe, who killed himself when the Huns came.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alaric-i",
+  "type": "person",
+  "title": "Alaric I",
+  "time": "c.370..410",
+  "summary": "Gothic leader who fought for Theodosius at the Frigidus and in 395 led his people in revolt.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chnodomar",
+  "type": "person",
+  "title": "Chnodomar",
+  "time": "c.315..c.360",
+  "summary": "Alamannic king beaten and captured by Julian at Strasbourg.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hormizd-ii",
+  "type": "person",
+  "title": "Hormizd II",
+  "time": "c.270..309",
+  "summary": "Son of Narseh, killed by nobles.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "302..309"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shapur-ii",
+  "type": "person",
+  "title": "Shapur II",
+  "time": "309..379",
+  "summary": "Sasanian king crowned before birth, who reigned seventy years, persecuted Christians and won back Nisibis and Armenia from Rome.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "309..379"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ardashir-ii",
+  "type": "person",
+  "title": "Ardashir II",
+  "time": "c.320..383",
+  "summary": "Brother of Shapur II, deposed by the nobles.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "379..383"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shapur-iii",
+  "type": "person",
+  "title": "Shapur III",
+  "time": "c.350..388",
+  "summary": "Sasanian king who agreed the partition of Armenia with Rome in 387.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "383..388"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bahram-iv",
+  "type": "person",
+  "title": "Bahram IV",
+  "time": "c.360..399",
+  "summary": "Sasanian king killed in a mutiny.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "388..399"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yazdegerd-i",
+  "type": "person",
+  "title": "Yazdegerd I",
+  "time": "c.375..420",
+  "summary": "Sasanian king tolerant of Christians and Jews, called 'the sinner' by Zoroastrian priests.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "399..420"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chandragupta-i",
+  "type": "person",
+  "title": "Chandragupta I",
+  "time": "c.290..c.335",
+  "summary": "Founder of the Gupta empire, who married the Licchavi princess Kumaradevi and started the Gupta era in 319–320.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gupta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.319..c.335"
+    }
+   ]
+  }
+ },
+ {
+  "key": "samudragupta",
+  "type": "person",
+  "title": "Samudragupta",
+  "time": "c.318..c.375",
+  "summary": "Gupta conqueror whose Allahabad pillar lists kings uprooted in the north and humbled in the south; a poet and lute player.",
+  "importance": 9,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gupta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.335..c.375"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chandragupta-ii",
+  "type": "person",
+  "title": "Chandragupta II",
+  "time": "c.355..c.415",
+  "summary": "Gupta emperor who conquered the Western Satraps, 'Vikramaditya' of legend, under whom Faxian found India peaceful.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gupta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.375..c.415"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kumaradevi",
+  "type": "person",
+  "title": "Kumaradevi",
+  "time": "c.300..c.350",
+  "summary": "Licchavi princess, queen of Chandragupta I, named with him on his coins.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "harishena",
+  "type": "person",
+  "title": "Harishena",
+  "time": "c.320..c.380",
+  "summary": "Court poet who composed Samudragupta's Allahabad pillar inscription.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "prabhavatigupta",
+  "type": "person",
+  "title": "Prabhavatigupta",
+  "time": "c.365..c.445",
+  "summary": "Daughter of Chandragupta II, queen and regent of the Vakatakas.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rudrasena-ii",
+  "type": "person",
+  "title": "Rudrasena II",
+  "time": "c.360..c.390",
+  "summary": "Vakataka king, husband of Prabhavatigupta.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "emperor-huai-of-jin",
+  "type": "person",
+  "title": "Emperor Huai of Jin",
+  "time": "284..313-03-14",
+  "summary": "Jin emperor captured when the Xiongnu sacked Luoyang in 311 and put to death two years later.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "307-01-08..313-03-14"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-min-of-jin",
+  "type": "person",
+  "title": "Emperor Min of Jin",
+  "time": "300..318-02-07",
+  "summary": "Last emperor of Western Jin, who surrendered Chang'an in 316.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "313-05..316-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-yuan-of-jin",
+  "type": "person",
+  "title": "Emperor Yuan of Jin",
+  "time": "276..323-01-03",
+  "summary": "Sima Rui, prince at Jiankang who refounded the dynasty in the south (Eastern Jin).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "318-04-26..323-01-03"
+    }
+   ]
+  },
+  "aliases": [
+   {
+    "name": "Sima Rui"
+   }
+  ]
+ },
+ {
+  "key": "emperor-ming-of-jin",
+  "type": "person",
+  "title": "Emperor Ming of Jin",
+  "time": "299..325-10-18",
+  "summary": "Eastern Jin emperor who crushed the rebel Wang Dun.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "323-01-04..325-10-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-cheng-of-jin",
+  "type": "person",
+  "title": "Emperor Cheng of Jin",
+  "time": "321..342",
+  "summary": "Boy emperor of Eastern Jin under regents.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "325-10-19..342-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-mu-of-jin",
+  "type": "person",
+  "title": "Emperor Mu of Jin",
+  "time": "343..361",
+  "summary": "Eastern Jin emperor in whose reign Huan Wen reconquered Sichuan and Luoyang.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "344-10..361-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-xiaowu-of-jin",
+  "type": "person",
+  "title": "Emperor Xiaowu of Jin",
+  "time": "362..396-11",
+  "summary": "Eastern Jin emperor in whose reign Fu Jian was beaten at the Fei River; killed by a concubine he had insulted.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "372-09..396-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-an-of-jin",
+  "type": "person",
+  "title": "Emperor An of Jin",
+  "time": "382..419",
+  "summary": "Mentally disabled Eastern Jin emperor, a puppet of the generals.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sima-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "396-12..419"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-yuan",
+  "type": "person",
+  "title": "Liu Yuan",
+  "time": "c.251..310",
+  "summary": "Xiongnu noble educated in the classics, who proclaimed a new Han dynasty in 304 and began the Sixteen Kingdoms.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "304..310"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-cong",
+  "type": "person",
+  "title": "Liu Cong",
+  "time": "c.270..318",
+  "summary": "Han-Zhao emperor whose generals sacked Luoyang and Chang'an and captured two Jin emperors.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "310..318"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-yao",
+  "type": "person",
+  "title": "Liu Yao",
+  "time": "c.280..329",
+  "summary": "Han-Zhao emperor beaten and killed by Shi Le.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "318..329"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shi-le",
+  "type": "person",
+  "title": "Shi Le",
+  "time": "274..333",
+  "summary": "Jie slave turned general who founded Later Zhao and ruled all northern China.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "319..333"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shi-hu",
+  "type": "person",
+  "title": "Shi Hu",
+  "time": "295..349",
+  "summary": "Cruel Later Zhao ruler, patron of the monk Fotudeng.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "334..349"
+    }
+   ]
+  }
+ },
+ {
+  "key": "murong-huang",
+  "type": "person",
+  "title": "Murong Huang",
+  "time": "297..348",
+  "summary": "Xianbei founder of Former Yan in the north-east.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "337..348"
+    }
+   ]
+  }
+ },
+ {
+  "key": "murong-jun",
+  "type": "person",
+  "title": "Murong Jun",
+  "time": "319..360",
+  "summary": "Former Yan ruler who conquered the north-east plain and took the imperial title.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "348..360"
+    }
+   ]
+  }
+ },
+ {
+  "key": "murong-wei",
+  "type": "person",
+  "title": "Murong Wei",
+  "time": "350..385",
+  "summary": "Last Former Yan emperor, captured by Former Qin.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "360..370"
+    }
+   ]
+  }
+ },
+ {
+  "key": "fu-jian",
+  "type": "person",
+  "title": "Fu Jian",
+  "time": "338..385",
+  "summary": "Di ruler of Former Qin who united northern China, with the Han minister Wang Meng, and lost everything at the Fei River.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "357..385"
+    }
+   ]
+  }
+ },
+ {
+  "key": "murong-chui",
+  "type": "person",
+  "title": "Murong Chui",
+  "time": "326..396",
+  "summary": "Xianbei general who broke from Fu Jian after the Fei River and refounded Yan.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "384..396"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yao-chang",
+  "type": "person",
+  "title": "Yao Chang",
+  "time": "331..393",
+  "summary": "Qiang general who killed Fu Jian and founded Later Qin.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "384..393"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yao-xing",
+  "type": "person",
+  "title": "Yao Xing",
+  "time": "366..416",
+  "summary": "Later Qin emperor, patron of Kumarajiva.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "394..416"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-daowu-of-northern-wei",
+  "type": "person",
+  "title": "Emperor Daowu of Northern Wei",
+  "time": "371..409",
+  "summary": "Tuoba Gui, Xianbei chief who founded Northern Wei, beat Later Yan and built a capital at Pingcheng.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "386..409"
+    }
+   ]
+  },
+  "aliases": [
+   {
+    "name": "Tuoba Gui"
+   }
+  ]
+ },
+ {
+  "key": "micheon-of-goguryeo",
+  "type": "person",
+  "title": "Micheon of Goguryeo",
+  "time": "c.270..331",
+  "summary": "King of Goguryeo who took the Chinese commandery of Lelang in 313.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "300..331"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sosurim-of-goguryeo",
+  "type": "person",
+  "title": "Sosurim of Goguryeo",
+  "time": "c.330..384",
+  "summary": "King of Goguryeo who received Buddhism in 372 and founded a national academy.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "371..384"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gwanggaeto-the-great",
+  "type": "person",
+  "title": "Gwanggaeto the Great",
+  "time": "374..413",
+  "summary": "King of Goguryeo who conquered Manchuria and northern Korea; his deeds are carved on a great stele.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "391..413"
+    }
+   ]
+  }
+ },
+ {
+  "key": "geunchogo-of-baekje",
+  "type": "person",
+  "title": "Geunchogo of Baekje",
+  "time": "c.320..375",
+  "summary": "King under whom Baekje reached its height and killed a Goguryeo king in battle.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "346..375"
+    }
+   ]
+  }
+ },
+ {
+  "key": "naemul-of-silla",
+  "type": "person",
+  "title": "Naemul of Silla",
+  "time": "c.330..402",
+  "summary": "King of Silla, first of the Kim line to rule continuously.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "356..402"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wang-dao",
+  "type": "person",
+  "title": "Wang Dao",
+  "time": "276..339",
+  "summary": "Statesman who helped Sima Rui found Eastern Jin, 'Guan Zhong south of the river'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "huan-wen",
+  "type": "person",
+  "title": "Huan Wen",
+  "time": "312..373",
+  "summary": "Eastern Jin general who reconquered Sichuan and briefly Luoyang, and aimed at the throne.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "xie-an",
+  "type": "person",
+  "title": "Xie An",
+  "time": "320..385",
+  "summary": "Eastern Jin chancellor who calmly played go while his nephew won the Fei River.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "xie-xuan",
+  "type": "person",
+  "title": "Xie Xuan",
+  "time": "343..388",
+  "summary": "General of the Beifu army who routed Fu Jian at the Fei River.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wang-meng",
+  "type": "person",
+  "title": "Wang Meng",
+  "time": "325..375",
+  "summary": "Han Chinese chancellor of Fu Jian, who warned him never to attack Jin.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wang-xizhi",
+  "type": "person",
+  "title": "Wang Xizhi",
+  "time": "303..361",
+  "summary": "The 'sage of calligraphy', author of the Preface to the Orchid Pavilion poems.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gu-kaizhi",
+  "type": "person",
+  "title": "Gu Kaizhi",
+  "time": "c.344..406",
+  "summary": "Painter of the Admonitions of the Instructress scroll and the Nymph of the Luo River.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ge-hong",
+  "type": "person",
+  "title": "Ge Hong",
+  "time": "283..343",
+  "summary": "Taoist alchemist, author of the Baopuzi.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tao-yuanming",
+  "type": "person",
+  "title": "Tao Yuanming",
+  "time": "365..427",
+  "summary": "Poet who left office to farm and drink and wrote of chrysanthemums and the Peach Blossom Spring.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fotudeng",
+  "type": "person",
+  "title": "Fotudeng",
+  "time": "232..348",
+  "summary": "Central Asian monk and wonder-worker at the court of Later Zhao, who spread Buddhism in the north.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dao-an",
+  "type": "person",
+  "title": "Dao'an",
+  "time": "312..385",
+  "summary": "Chinese monk who catalogued the Buddhist scriptures and gave monks the surname Shi.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "huiyuan",
+  "type": "person",
+  "title": "Huiyuan",
+  "time": "334..416",
+  "summary": "Monk of Mount Lu, founder of a society devoted to the Pure Land of Amitabha.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kumarajiva",
+  "type": "person",
+  "title": "Kumarajiva",
+  "time": "344..413",
+  "summary": "Monk from Kucha, captive in Liang for sixteen years, who translated some 35 Buddhist works at Chang'an.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "faxian",
+  "type": "person",
+  "title": "Faxian",
+  "time": "337..c.422",
+  "summary": "Chinese monk who walked to India in 399 to find the monastic rules and came home by sea in 412.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
    "species": {
     "entry": "human"
    }

@@ -3071,7 +3071,18 @@
    {
     "key": "thrace"
    }
-  ]
+  ],
+  "aliases": [
+   {
+    "name": "Constantinople",
+    "time": "330-05-12.."
+   },
+   {
+    "name": "Nova Roma",
+    "time": "330-05-12.."
+   }
+  ],
+  "body": "\n\nOn 11 May 330 (Julian) [[constantine-the-great]] dedicated the enlarged city as his new capital, Constantinople, with a senate, a hippodrome and a free grain dole like Rome's. It became the capital of the [[eastern-roman-empire]]."
  },
  {
   "key": "eurotas",
@@ -7243,6 +7254,302 @@
   "parents": [
    {
     "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "baekje-region",
+  "type": "place",
+  "title": "Mahan (south-west Korea)",
+  "time": "-20000..",
+  "summary": "The south-west of the Korean peninsula, land of the kingdom of Baekje.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "silla-region",
+  "type": "place",
+  "title": "Jinhan (south-east Korea)",
+  "time": "-20000..",
+  "summary": "The south-east of the Korean peninsula, land of the kingdom of Silla.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "adrianople",
+  "type": "place",
+  "title": "Adrianople",
+  "time": "c.125..",
+  "summary": "City of Thrace founded by Hadrian (Edirne), near which the Goths destroyed Valens' army in 378.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Hadrianopolis"
+   }
+  ],
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "amida",
+  "type": "place",
+  "title": "Amida",
+  "time": "c.-1000..",
+  "summary": "Black-walled fortress on the Tigris (Diyarbakır), taken by Shapur II in 359 after a siege described by Ammianus.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "nicaea",
+  "type": "place",
+  "title": "Nicaea",
+  "time": "c.-300..",
+  "summary": "City of Bithynia (İznik), where the first ecumenical council met in 325.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "bithynia"
+   }
+  ]
+ },
+ {
+  "key": "hippo-regius",
+  "type": "place",
+  "title": "Hippo Regius",
+  "time": "c.-1000..",
+  "summary": "Port of Numidia (Annaba) whose bishop from 395 was Augustine.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "numidia"
+   }
+  ]
+ },
+ {
+  "key": "lutetia",
+  "type": "place",
+  "title": "Lutetia",
+  "time": "c.-250..",
+  "summary": "Town of the Parisii (Paris), where Julian was proclaimed emperor in 360.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Paris"
+   }
+  ],
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "pingcheng",
+  "type": "place",
+  "title": "Pingcheng",
+  "time": "398..",
+  "summary": "Capital of Northern Wei from 398 (Datong).",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hedong"
+   }
+  ]
+ },
+ {
+  "key": "prayaga",
+  "type": "place",
+  "title": "Prayaga",
+  "time": "c.-600..",
+  "summary": "Sacred city at the meeting of the Ganges and Yamuna (Allahabad).",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "madhyadesha"
+   }
+  ]
+ },
+ {
+  "key": "old-st-peters",
+  "type": "place",
+  "title": "Old St Peter's Basilica",
+  "time": "c.326..",
+  "summary": "Basilica built by Constantine over the shrine of St Peter on the Vatican hill.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "church-of-the-holy-sepulchre",
+  "type": "place",
+  "title": "Church of the Holy Sepulchre",
+  "time": "335..",
+  "summary": "Church built by Constantine over the places of Jesus' crucifixion and burial.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "jerusalem"
+   }
+  ]
+ },
+ {
+  "key": "hagia-sophia",
+  "type": "place",
+  "title": "Hagia Sophia",
+  "time": "360..",
+  "summary": "The 'Great Church' of Constantinople, first dedicated in 360 (the present building is Justinian's).",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "byzantium"
+   }
+  ]
+ },
+ {
+  "key": "serapeum",
+  "type": "place",
+  "title": "Serapeum of Alexandria",
+  "time": "c.-280..391",
+  "summary": "Temple of Serapis with a daughter library of the Museum, destroyed by Christians in 391.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "alexandria"
+   }
+  ]
+ },
+ {
+  "key": "arch-of-constantine",
+  "type": "place",
+  "title": "Arch of Constantine",
+  "time": "315..",
+  "summary": "Triumphal arch for the victory over Maxentius, decorated partly with reliefs taken from older monuments.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "basilica-of-maxentius",
+  "type": "place",
+  "title": "Basilica of Maxentius",
+  "time": "c.312..",
+  "summary": "The largest building of the Roman Forum, begun by Maxentius and finished by Constantine.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "mogao-caves",
+  "type": "place",
+  "title": "Mogao Caves",
+  "time": "366..",
+  "summary": "Buddhist cave temples near Dunhuang, begun by the monk Lezun in 366.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "dunhuang"
+   }
+  ]
+ },
+ {
+  "key": "milvian-bridge",
+  "type": "place",
+  "title": "Milvian Bridge",
+  "time": "-20000..",
+  "summary": "Bridge over the Tiber north of Rome where Constantine beat Maxentius in 312.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "latium"
+   }
+  ]
+ },
+ {
+  "key": "chrysopolis",
+  "type": "place",
+  "title": "Chrysopolis",
+  "time": "-20000..",
+  "summary": "Town on the Bosporus opposite Byzantium where Constantine beat Licinius in 324.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "bithynia"
+   }
+  ]
+ },
+ {
+  "key": "mursa",
+  "type": "place",
+  "title": "Mursa",
+  "time": "-20000..",
+  "summary": "Town on the Drava where Constantius II beat Magnentius in 351 in one of the bloodiest Roman battles.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "argentoratum",
+  "type": "place",
+  "title": "Argentoratum",
+  "time": "-20000..",
+  "summary": "Fort on the Rhine (Strasbourg) where Julian beat the Alamanni in 357.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "frigidus",
+  "type": "place",
+  "title": "River Frigidus",
+  "time": "-20000..",
+  "summary": "Valley in the Julian Alps (Vipava) where Theodosius beat Eugenius in 394.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "fei-river",
+  "type": "place",
+  "title": "Fei River",
+  "time": "-20000..",
+  "summary": "River near Shouchun where the Eastern Jin army routed Fu Jian's host in 383.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "central-plain"
    }
   ]
  }

@@ -10761,6 +10761,462 @@
   "block": "marker-battlefield"
  },
  {
+  "entry": "baekje-region",
+  "block": "form-landform"
+ },
+ {
+  "entry": "baekje-region",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "baekje-region",
+  "block": "shape-area"
+ },
+ {
+  "entry": "silla-region",
+  "block": "form-landform"
+ },
+ {
+  "entry": "silla-region",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "silla-region",
+  "block": "shape-area"
+ },
+ {
+  "entry": "adrianople",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "adrianople",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "adrianople",
+  "block": "shape-point"
+ },
+ {
+  "entry": "adrianople",
+  "block": "size-city"
+ },
+ {
+  "entry": "adrianople",
+  "block": "marker-city"
+ },
+ {
+  "entry": "adrianople",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "adrianople",
+  "block": "function-market"
+ },
+ {
+  "entry": "amida",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "amida",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "amida",
+  "block": "shape-point"
+ },
+ {
+  "entry": "amida",
+  "block": "size-town"
+ },
+ {
+  "entry": "amida",
+  "block": "marker-city"
+ },
+ {
+  "entry": "amida",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "nicaea",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "nicaea",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "nicaea",
+  "block": "shape-point"
+ },
+ {
+  "entry": "nicaea",
+  "block": "size-town"
+ },
+ {
+  "entry": "nicaea",
+  "block": "marker-city"
+ },
+ {
+  "entry": "nicaea",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "hippo-regius",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "hippo-regius",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "hippo-regius",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hippo-regius",
+  "block": "size-town"
+ },
+ {
+  "entry": "hippo-regius",
+  "block": "marker-city"
+ },
+ {
+  "entry": "hippo-regius",
+  "block": "function-port"
+ },
+ {
+  "entry": "hippo-regius",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "hippo-regius",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "lutetia",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "lutetia",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "lutetia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "lutetia",
+  "block": "size-town"
+ },
+ {
+  "entry": "lutetia",
+  "block": "marker-city"
+ },
+ {
+  "entry": "lutetia",
+  "block": "function-seat"
+ },
+ {
+  "entry": "pingcheng",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pingcheng",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pingcheng",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pingcheng",
+  "block": "size-city"
+ },
+ {
+  "entry": "pingcheng",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pingcheng",
+  "block": "function-seat"
+ },
+ {
+  "entry": "prayaga",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "prayaga",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "prayaga",
+  "block": "shape-point"
+ },
+ {
+  "entry": "prayaga",
+  "block": "size-town"
+ },
+ {
+  "entry": "prayaga",
+  "block": "marker-city"
+ },
+ {
+  "entry": "prayaga",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "old-st-peters",
+  "block": "form-structure"
+ },
+ {
+  "entry": "old-st-peters",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "old-st-peters",
+  "block": "shape-point"
+ },
+ {
+  "entry": "old-st-peters",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "old-st-peters",
+  "block": "built-stone"
+ },
+ {
+  "entry": "old-st-peters",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "church-of-the-holy-sepulchre",
+  "block": "form-structure"
+ },
+ {
+  "entry": "church-of-the-holy-sepulchre",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "church-of-the-holy-sepulchre",
+  "block": "shape-point"
+ },
+ {
+  "entry": "church-of-the-holy-sepulchre",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "church-of-the-holy-sepulchre",
+  "block": "built-stone"
+ },
+ {
+  "entry": "church-of-the-holy-sepulchre",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "hagia-sophia",
+  "block": "form-structure"
+ },
+ {
+  "entry": "hagia-sophia",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "hagia-sophia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hagia-sophia",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "hagia-sophia",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "serapeum",
+  "block": "form-structure"
+ },
+ {
+  "entry": "serapeum",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "serapeum",
+  "block": "shape-point"
+ },
+ {
+  "entry": "serapeum",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "serapeum",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "serapeum",
+  "block": "function-learning"
+ },
+ {
+  "entry": "arch-of-constantine",
+  "block": "form-structure"
+ },
+ {
+  "entry": "arch-of-constantine",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "arch-of-constantine",
+  "block": "shape-point"
+ },
+ {
+  "entry": "arch-of-constantine",
+  "block": "structure-monument"
+ },
+ {
+  "entry": "arch-of-constantine",
+  "block": "built-marble"
+ },
+ {
+  "entry": "basilica-of-maxentius",
+  "block": "form-structure"
+ },
+ {
+  "entry": "basilica-of-maxentius",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "basilica-of-maxentius",
+  "block": "shape-point"
+ },
+ {
+  "entry": "basilica-of-maxentius",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "basilica-of-maxentius",
+  "block": "built-stone"
+ },
+ {
+  "entry": "basilica-of-maxentius",
+  "block": "function-seat"
+ },
+ {
+  "entry": "mogao-caves",
+  "block": "form-structure"
+ },
+ {
+  "entry": "mogao-caves",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "mogao-caves",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mogao-caves",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "mogao-caves",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "milvian-bridge",
+  "block": "form-landform"
+ },
+ {
+  "entry": "milvian-bridge",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "milvian-bridge",
+  "block": "shape-point"
+ },
+ {
+  "entry": "milvian-bridge",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "chrysopolis",
+  "block": "form-landform"
+ },
+ {
+  "entry": "chrysopolis",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "chrysopolis",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chrysopolis",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "mursa",
+  "block": "form-landform"
+ },
+ {
+  "entry": "mursa",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "mursa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mursa",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "argentoratum",
+  "block": "form-landform"
+ },
+ {
+  "entry": "argentoratum",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "argentoratum",
+  "block": "shape-point"
+ },
+ {
+  "entry": "argentoratum",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "frigidus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "frigidus",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "frigidus",
+  "block": "shape-point"
+ },
+ {
+  "entry": "frigidus",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "fei-river",
+  "block": "form-landform"
+ },
+ {
+  "entry": "fei-river",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "fei-river",
+  "block": "shape-point"
+ },
+ {
+  "entry": "fei-river",
+  "block": "marker-battlefield"
+ },
+ {
   "entry": "seleucia-pieria",
   "block": "terrain-coast"
  },
