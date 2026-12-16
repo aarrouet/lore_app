@@ -2655,7 +2655,7 @@
   "key": "silla",
   "type": "state",
   "title": "Silla",
-  "time": "c.-57..",
+  "time": "c.-57..935-11",
   "summary": "Kingdom of south-east Korea, ruled from Gyeongju.",
   "importance": 5,
   "fields": {
@@ -4136,7 +4136,7 @@
   "key": "tang-dynasty",
   "type": "state",
   "title": "Tang dynasty",
-  "time": "618-06-21..907",
+  "time": "618-06-21..907-06-05",
   "summary": "Dynasty of the Li family, under which China reached a peak of power and culture, with its capital at Chang'an.",
   "importance": 10,
   "fields": {
@@ -4458,7 +4458,7 @@
   "key": "balhae",
   "type": "state",
   "title": "Balhae",
-  "time": "698..926",
+  "time": "698..926-02",
   "summary": "Kingdom founded by Dae Joyeong in Manchuria, heir of Goguryeo.",
   "importance": 6,
   "fields": {
@@ -4624,7 +4624,7 @@
   "key": "emirate-of-cordoba",
   "type": "state",
   "title": "Emirate of Córdoba",
-  "time": "756-05-19..929",
+  "time": "756-05-19..929-01-20",
   "summary": "Independent Umayyad emirate of al-Andalus founded by Abd al-Rahman I.",
   "importance": 8,
   "fields": {
@@ -4670,7 +4670,7 @@
   "key": "rustamid-imamate",
   "type": "state",
   "title": "Rustamid imamate",
-  "time": "777..909",
+  "time": "777..909-07",
   "summary": "Ibadi imamate of Tahert in central Algeria.",
   "importance": 4,
   "fields": {
@@ -4693,7 +4693,7 @@
   "key": "aghlabid-emirate",
   "type": "state",
   "title": "Aghlabid emirate",
-  "time": "800-07..909",
+  "time": "800-07..909-03-29",
   "summary": "Hereditary emirate of Ifriqiya under Abbasid suzerainty, later conqueror of Sicily.",
   "importance": 6,
   "fields": {
@@ -4716,7 +4716,7 @@
   "key": "kingdom-of-asturias",
   "type": "state",
   "title": "Kingdom of Asturias",
-  "time": "c.718..924",
+  "time": "c.718..924-06",
   "summary": "Christian kingdom of the Cantabrian mountains founded by Pelagius, ancestor of León and Castile.",
   "importance": 6,
   "fields": {
@@ -4919,7 +4919,7 @@
   "key": "rashtrakuta-empire",
   "type": "state",
   "title": "Rashtrakuta empire",
-  "time": "c.753..982",
+  "time": "c.753..973",
   "summary": "Deccan empire that overthrew the Chalukyas and raided as far as the Ganges.",
   "importance": 8,
   "fields": {
@@ -5235,7 +5235,7 @@
   "key": "west-francia",
   "type": "state",
   "title": "West Francia",
-  "time": "843-08-15..987",
+  "time": "843-08-15..987-07-07",
   "summary": "The western Frankish kingdom created at Verdun for Charles the Bald, the ancestor of France.",
   "importance": 8,
   "fields": {
@@ -5481,7 +5481,7 @@
   "key": "kingdom-of-the-anglo-saxons",
   "type": "state",
   "title": "Kingdom of the Anglo-Saxons",
-  "time": "886..927-07-17",
+  "time": "886..927-07-16",
   "summary": "Realm of Alfred and Edward over Wessex and English Mercia, forerunner of England.",
   "importance": 7,
   "fields": {
@@ -5658,7 +5658,7 @@
   "key": "duchy-of-croatia",
   "type": "state",
   "title": "Duchy of Croatia",
-  "time": "c.800..925",
+  "time": "c.800..924",
   "summary": "Duchy of the Croats of Dalmatia, a kingdom from 925.",
   "importance": 5,
   "fields": {
@@ -5697,7 +5697,7 @@
   "key": "magyar-principality",
   "type": "tribe",
   "title": "Principality of Hungary (the Magyar tribes)",
-  "time": "c.830..1000-12-25",
+  "time": "c.830..1000-12-24",
   "summary": "Federation of seven Magyar tribes and the Kabars under the house of Árpád.",
   "importance": 6,
   "fields": {
@@ -5852,7 +5852,7 @@
   "key": "samanid-state",
   "type": "state",
   "title": "Samanid emirate",
-  "time": "819..999",
+  "time": "819..999-10",
   "summary": "Persian emirate of Transoxiana and Khurasan, ruling from Bukhara.",
   "importance": 7,
   "fields": {
@@ -6207,6 +6207,1326 @@
    },
    "religion": {
     "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "holy-roman-empire",
+  "type": "state",
+  "title": "Holy Roman Empire",
+  "time": "962-02-07..1806-08-06",
+  "summary": "The empire of Otto I and his successors, joining the kingdoms of Germany and Italy under an emperor crowned by the pope.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "magdeburg"
+     },
+     "time": "962..973"
+    },
+    {
+     "value": {
+      "entry": "aachen"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-france",
+  "type": "state",
+  "title": "Kingdom of France",
+  "time": "987-07-08..",
+  "summary": "The western Frankish kingdom under the Capetian kings, from 987.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-normandy",
+  "type": "state",
+  "title": "Duchy of Normandy",
+  "time": "911..1204",
+  "summary": "Land on the lower Seine granted to Rollo's Vikings in 911, which became a strong duchy under the French crown.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "rouen"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-arles",
+  "type": "state",
+  "title": "Kingdom of Burgundy (Arles)",
+  "time": "933..1032",
+  "summary": "Kingdom formed when Rudolph II of Upper Burgundy received Provence, under Ottonian protection.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sapaudia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-hungary",
+  "type": "state",
+  "title": "Kingdom of Hungary",
+  "time": "1000-12-25..1946",
+  "summary": "Christian kingdom of the Magyars from the coronation of Stephen I.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "esztergom"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-bohemia",
+  "type": "state",
+  "title": "Duchy of Bohemia",
+  "time": "c.870..1198",
+  "summary": "Czech duchy of the Přemyslids around Prague, within the Ottonian sphere.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "prague"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-poland",
+  "type": "state",
+  "title": "Duchy of Poland (Civitas Schinesghe)",
+  "time": "c.960..1025",
+  "summary": "Realm of the Piasts around Gniezno and Poznań, baptised in 966.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "gniezno"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-england",
+  "type": "state",
+  "title": "Kingdom of England",
+  "time": "927-07-17..1707",
+  "summary": "The kingdom of the English formed when Æthelstan took York in 927.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "winchester"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "anglo-saxon-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-alba",
+  "type": "state",
+  "title": "Kingdom of Alba",
+  "time": "c.900..",
+  "summary": "The Gaelic kingdom north of the Forth that grew out of the Pictish kingdom; later Scotland.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "scone"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-strathclyde",
+  "type": "state",
+  "title": "Kingdom of Strathclyde",
+  "time": "c.870..c.1030",
+  "summary": "British kingdom of the Clyde, successor of Alt Clut.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dumbarton"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-munster",
+  "type": "state",
+  "title": "Kingdom of Munster",
+  "time": "c.400..1118",
+  "summary": "The southern Irish kingdom of Cashel, seized in the 960s by the Dál Cais.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cashel"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-croatia",
+  "type": "state",
+  "title": "Kingdom of Croatia",
+  "time": "925..1102",
+  "summary": "Croatian kingdom from the crowning of Tomislav.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "caliphate-of-cordoba",
+  "type": "state",
+  "title": "Caliphate of Córdoba",
+  "time": "929-01-21..1031",
+  "summary": "The Umayyad caliphate proclaimed by Abd al-Rahman III, the richest state in western Europe.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cordoba"
+     },
+     "time": "929..936"
+    },
+    {
+     "value": {
+      "entry": "madinat-al-zahra"
+     },
+     "time": "936..1010"
+    }
+   ],
+   "government_type": {
+    "entry": "caliphate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-leon",
+  "type": "state",
+  "title": "Kingdom of León",
+  "time": "910-07..1230",
+  "summary": "The Christian kingdom of the north-west, successor of Asturias, with its seat at León.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "leon"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "county-of-castile",
+  "type": "state",
+  "title": "County of Castile",
+  "time": "c.931..1065",
+  "summary": "Frontier county of León, of castles, made hereditary and nearly independent by Fernán González.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "burgos"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "fatimid-caliphate",
+  "type": "state",
+  "title": "Fatimid Caliphate",
+  "time": "909-03-30..1171",
+  "summary": "The Isma'ili Shia caliphate of the Fatimids, in Ifriqiya from 909 and in Egypt from 969.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "raqqada"
+     },
+     "time": "910..921"
+    },
+    {
+     "value": {
+      "entry": "mahdia"
+     },
+     "time": "921..973"
+    },
+    {
+     "value": {
+      "entry": "cairo"
+     },
+     "time": "973.."
+    }
+   ],
+   "government_type": {
+    "entry": "imamate-government"
+   },
+   "religion": {
+    "entry": "ismailism"
+   }
+  }
+ },
+ {
+  "key": "emirate-of-sicily",
+  "type": "state",
+  "title": "Emirate of Sicily",
+  "time": "948..1091",
+  "summary": "Sicily under the Kalbid emirs, subjects of the Fatimids.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "panormus"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "zirid-emirate",
+  "type": "state",
+  "title": "Zirid emirate",
+  "time": "973..1148",
+  "summary": "Ifriqiya under the Zirid governors of the Fatimids.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kairouan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "buyid-emirate",
+  "type": "state",
+  "title": "Buyid confederation",
+  "time": "934..1062",
+  "summary": "The Daylamite amirates of the Buyid brothers in Fars, Jibal and Iraq, masters of the caliph from 945.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "shiraz"
+     },
+     "time": "934..978"
+    },
+    {
+     "value": {
+      "entry": "baghdad"
+     },
+     "time": "978.."
+    }
+   ],
+   "government_type": {
+    "entry": "buyid-amirate"
+   },
+   "religion": {
+    "entry": "twelver-shiism"
+   }
+  }
+ },
+ {
+  "key": "hamdanid-emirate-of-aleppo",
+  "type": "state",
+  "title": "Hamdanid emirate of Aleppo",
+  "time": "944-10..1004",
+  "summary": "The emirate of Sayf al-Dawla in northern Syria.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "aleppo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "twelver-shiism"
+   }
+  }
+ },
+ {
+  "key": "hamdanid-emirate-of-mosul",
+  "type": "state",
+  "title": "Hamdanid emirate of Mosul",
+  "time": "c.905..979",
+  "summary": "The Hamdanid emirate of the Jazira.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mosul"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "twelver-shiism"
+   }
+  }
+ },
+ {
+  "key": "ikhshidid-state",
+  "type": "state",
+  "title": "Ikhshidid Egypt",
+  "time": "935-08..969-07",
+  "summary": "Egypt and southern Syria under the Ikhshidids and Kafur.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "fustat"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "ghaznavid-state",
+  "type": "state",
+  "title": "Ghaznavid state",
+  "time": "977-04..1186",
+  "summary": "The emirate of Sabuktigin and Mahmud at Ghazni.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ghazni"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "kara-khanid-khanate",
+  "type": "state",
+  "title": "Kara-Khanid khanate",
+  "time": "c.940..1212",
+  "summary": "Turkic Muslim khanate of Kashgar and Balasagun, which took Transoxiana in 999.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "balasagun"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "steppe-kingship"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "hindu-shahi",
+  "type": "state",
+  "title": "Hindu Shahi kingdom",
+  "time": "c.822..1026",
+  "summary": "Brahmin dynasty of Kabul and the Punjab, ruling from Udabhandapura.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "udabhandapura"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "later-liang",
+  "type": "state",
+  "title": "Later Liang",
+  "time": "907-06-06..923-11-23",
+  "summary": "First of the Five Dynasties, founded by Zhu Wen at Kaifeng.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bianzhou"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "jin-state-shatuo",
+  "type": "state",
+  "title": "Jin (Shatuo state)",
+  "time": "907..923-05-17",
+  "summary": "The state of Li Keyong and Li Cunxu at Taiyuan, which refused to recognise Later Liang.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "taiyuan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "later-tang",
+  "type": "state",
+  "title": "Later Tang",
+  "time": "923-05-18..937-01-16",
+  "summary": "Shatuo dynasty that claimed to restore the Tang, at Luoyang.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "luoyang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "later-jin",
+  "type": "state",
+  "title": "Later Jin",
+  "time": "936-12-03..947-03-14",
+  "summary": "Dynasty of Shi Jingtang, client of the Khitans.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bianzhou"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "later-han",
+  "type": "state",
+  "title": "Later Han",
+  "time": "947-03-15..951-02-17",
+  "summary": "Short-lived Shatuo dynasty of Liu Zhiyuan.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bianzhou"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "later-zhou",
+  "type": "state",
+  "title": "Later Zhou",
+  "time": "951-02-18..960-02-08",
+  "summary": "Last of the Five Dynasties, which began the reunification of China.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bianzhou"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "northern-han",
+  "type": "state",
+  "title": "Northern Han",
+  "time": "951-02..979-06",
+  "summary": "Shatuo kingdom at Taiyuan, a Liao client, the last of the Ten Kingdoms to fall to the Song.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "taiyuan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "song-dynasty",
+  "type": "state",
+  "title": "Song dynasty",
+  "time": "960-02-09..1279-03-19",
+  "summary": "The dynasty founded by Zhao Kuangyin, which reunited China proper and ruled through an examined civil bureaucracy.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bianzhou"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "song-civil-bureaucracy"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "wu-kingdom",
+  "type": "state",
+  "title": "Wu (Yang Wu)",
+  "time": "902..937-11",
+  "summary": "Kingdom of Yang Xingmi on the lower Yangzi.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jinling"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "southern-tang",
+  "type": "state",
+  "title": "Southern Tang",
+  "time": "937-11..976-01",
+  "summary": "Rich and cultured kingdom of the lower Yangzi at Jinling (Nanjing).",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jinling"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "wuyue",
+  "type": "state",
+  "title": "Wuyue",
+  "time": "907-05..978-05",
+  "summary": "Kingdom of the Qian family at Hangzhou, a centre of Buddhism and trade.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hangzhou"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "former-shu",
+  "type": "state",
+  "title": "Former Shu",
+  "time": "907-10..925-12",
+  "summary": "Kingdom of Wang Jian in Sichuan.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chengdu"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "later-shu",
+  "type": "state",
+  "title": "Later Shu",
+  "time": "934-02..965-02",
+  "summary": "Kingdom of the Meng family in Sichuan.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chengdu"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "southern-han",
+  "type": "state",
+  "title": "Southern Han",
+  "time": "917-09..971-03",
+  "summary": "Kingdom of the Liu family at Guangzhou.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "guangzhou"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "min-kingdom",
+  "type": "state",
+  "title": "Min",
+  "time": "909..945",
+  "summary": "Kingdom of the Wang family in Fujian.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "fuzhou"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "chu-kingdom",
+  "type": "state",
+  "title": "Chu (Ma Chu)",
+  "time": "907-05..951-11",
+  "summary": "Kingdom of Ma Yin in Hunan.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "changsha"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "confucianism"
+   }
+  }
+ },
+ {
+  "key": "liao-dynasty",
+  "type": "state",
+  "title": "Liao dynasty (Khitan empire)",
+  "time": "916-03-22..1125",
+  "summary": "Empire of the Khitans founded by Abaoji, ruling the steppe, Manchuria and the Sixteen Prefectures.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "shangjing"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "liao-dual-administration"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "goryeo",
+  "type": "state",
+  "title": "Goryeo",
+  "time": "918-07-30..1392",
+  "summary": "Korean kingdom founded by Wang Geon, which reunited the peninsula in 936 and gave Korea its name.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "gaeseong"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "bone-rank-monarchy"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "later-baekje",
+  "type": "state",
+  "title": "Later Baekje",
+  "time": "900..936-09",
+  "summary": "Kingdom of Gyeon Hwon in the south-west of Korea.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "bone-rank-monarchy"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "taebong",
+  "type": "state",
+  "title": "Taebong (Later Goguryeo)",
+  "time": "901..918-07",
+  "summary": "Kingdom of the one-eyed monk-king Gung Ye in central Korea.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "bone-rank-monarchy"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "ngo-dynasty",
+  "type": "state",
+  "title": "Ngô kingdom",
+  "time": "939..965",
+  "summary": "First independent Vietnamese kingdom after the Battle of Bạch Đằng.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hoa-lu"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "dai-co-viet",
+  "type": "state",
+  "title": "Đại Cồ Việt",
+  "time": "968..1054",
+  "summary": "Vietnamese empire of the Đinh and Early Lê dynasties at Hoa Lư.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hoa-lu"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "western-chalukya-empire",
+  "type": "state",
+  "title": "Western Chalukya empire",
+  "time": "973..1189",
+  "summary": "Empire of the Chalukyas of Kalyani in the Deccan, successor of the Rashtrakutas.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "manyakheta"
+     },
+     "time": "973..c.1050"
+    },
+    {
+     "value": {
+      "entry": "kalyani"
+     },
+     "time": "c.1050.."
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "chandela-kingdom",
+  "type": "state",
+  "title": "Chandela kingdom",
+  "time": "c.831..1315",
+  "summary": "Rajput kingdom of Bundelkhand, independent from the mid-tenth century.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "khajuraho"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "paramara-kingdom",
+  "type": "state",
+  "title": "Paramara kingdom",
+  "time": "c.950..1305",
+  "summary": "Rajput kingdom of Malwa.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ujjain"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "guge-kingdom",
+  "type": "state",
+  "title": "Kingdom of Ngari (Guge)",
+  "time": "c.930..1630",
+  "summary": "Kingdom of western Tibet founded by a descendant of the old emperors.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tholing"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tibetan-imperial-monarchy"
+   },
+   "religion": {
+    "entry": "vajrayana"
+   }
+  }
+ },
+ {
+  "key": "kanem-empire",
+  "type": "state",
+  "title": "Kanem",
+  "time": "c.700..1387",
+  "summary": "Kingdom of the Zaghawa and later the Sayfawa north-east of Lake Chad.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "njimi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "icelandic-commonwealth",
+  "type": "state",
+  "title": "Icelandic Commonwealth",
+  "time": "930..1262",
+  "summary": "The kingless commonwealth of Iceland, governed by its chieftains in the Althing.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "commonwealth-of-chieftains"
+   },
+   "religion": {
+    "entry": "norse-paganism"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-deheubarth",
+  "type": "state",
+  "title": "Kingdom of Deheubarth",
+  "time": "c.920..1197",
+  "summary": "Kingdom of south-west Wales formed by Hywel Dda.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-the-swedes",
+  "type": "state",
+  "title": "Kingdom of the Swedes",
+  "time": "c.970..",
+  "summary": "Kingdom of the Svear around Uppsala, united with the Götar under Olof Skötkonung.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "uppsala"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "viking-kingship"
+   },
+   "religion": {
+    "entry": "norse-paganism"
+   }
+  }
+ },
+ {
+  "key": "tula-state",
+  "type": "state",
+  "title": "Tula (Tollan)",
+  "time": "c.900..c.1150",
+  "summary": "The Toltec city-state of Tula in central Mexico.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tula"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "toltec-feathered-serpent-cult"
+   }
+  }
+ },
+ {
+  "key": "chimu-state",
+  "type": "state",
+  "title": "Chimor",
+  "time": "c.900..1470",
+  "summary": "Kingdom of the north coast of Peru, centred on Chan Chan.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chan-chan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "andean-religion"
    }
   }
  }

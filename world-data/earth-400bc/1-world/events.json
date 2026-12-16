@@ -42172,5 +42172,5027 @@
     "role": "builder"
    }
   ]
+ },
+ {
+  "key": "tenth-century-ad",
+  "type": "era",
+  "title": "The Tenth Century AD",
+  "time": "901..1000",
+  "summary": "The century of the Ottonian empire and the end of the Magyar raids, Cluny, the Normans in France, the unification of England, the Viking settlement of Iceland and Greenland, the conversion of Poland, Bohemia, Hungary, Denmark and the Rus', the Macedonian high point of Byzantium, the Fatimid, Córdoban and Buyid challenges to Baghdad, the Persian revival under the Samanids, the Five Dynasties and the founding of the Song and Liao, Goryeo, Vietnamese independence, Fujiwara Japan, the Cholas and Angkor.",
+  "importance": 10
+ },
+ {
+  "key": "ottonian-renaissance",
+  "type": "era",
+  "title": "Ottonian Renaissance",
+  "time": "c.936..1024",
+  "summary": "Revival of learning and art at the courts and abbeys of the Ottonian emperors: Gandersheim, Reichenau, Trier and Magdeburg.",
+  "importance": 6
+ },
+ {
+  "key": "saeculum-obscurum",
+  "type": "era",
+  "title": "Saeculum obscurum (the 'pornocracy')",
+  "time": "904..964",
+  "summary": "Sixty years in which the Roman nobility of Theophylact, Marozia and Alberic controlled the papacy.",
+  "importance": 5
+ },
+ {
+  "key": "five-dynasties-and-ten-kingdoms",
+  "type": "era",
+  "title": "Five Dynasties and Ten Kingdoms",
+  "time": "907-06-06..979-06",
+  "summary": "Period of division between the fall of the Tang and the Song reunification: five short dynasties in the north and about ten kingdoms in the south.",
+  "importance": 8
+ },
+ {
+  "key": "buyid-period",
+  "type": "era",
+  "title": "Buyid period",
+  "time": "945..1055",
+  "summary": "The Buyid 'Iranian intermezzo', when Shia Daylamite amirs ruled Baghdad in the caliph's name.",
+  "importance": 6
+ },
+ {
+  "key": "samanid-renaissance",
+  "type": "era",
+  "title": "Samanid renaissance",
+  "time": "c.900..999",
+  "summary": "Flowering of New Persian poetry and Islamic learning at Bukhara.",
+  "importance": 6
+ },
+ {
+  "key": "election-of-conrad-i",
+  "type": "event",
+  "title": "Election of Conrad I",
+  "time": "911-11-15",
+  "summary": "After the death of Louis the Child, the last eastern Carolingian, the East Frankish nobles elected Conrad of Franconia king at Forchheim.",
+  "importance": 5,
+  "location": "bavaria",
+  "participants": [
+   {
+    "key": "conrad-i-of-germany",
+    "role": "elected king"
+   }
+  ]
+ },
+ {
+  "key": "election-of-henry-the-fowler",
+  "type": "event",
+  "title": "Election of Henry the Fowler",
+  "time": "919-05",
+  "summary": "The Franks and Saxons elected Henry of Saxony king at Fritzlar, as Conrad had wished; the first king of the Saxon line.",
+  "importance": 6,
+  "location": "saxony",
+  "participants": [
+   {
+    "key": "henry-the-fowler",
+    "role": "elected king"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-riade",
+  "type": "event",
+  "title": "Battle of Riade",
+  "time": "933-03-20",
+  "summary": "Henry I, having used a nine-year truce to build fortified towns and train cavalry, routed a Magyar army in Thuringia.",
+  "importance": 6,
+  "location": "saxony",
+  "participants": [
+   {
+    "key": "henry-the-fowler",
+    "role": "commander",
+    "side": "East Franks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "East Franks",
+    "result": "won"
+   },
+   {
+    "name": "Magyars",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-otto-i-at-aachen",
+  "type": "event",
+  "title": "Coronation of Otto I at Aachen",
+  "time": "936-08-12",
+  "summary": "Otto was crowned and anointed king in Charlemagne's chapel at Aachen, with the dukes serving at his table.",
+  "importance": 7,
+  "location": "aachen",
+  "participants": [
+   {
+    "key": "otto-i",
+    "role": "crowned"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-liudolf",
+  "type": "event",
+  "title": "Revolt of Liudolf",
+  "time": "953..954",
+  "summary": "Otto's son Liudolf and son-in-law Conrad the Red rebelled; the Magyars took advantage, which turned opinion against the rebels.",
+  "importance": 5,
+  "location": "bavaria",
+  "participants": [
+   {
+    "key": "liudolf",
+    "role": "rebel",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "otto-i",
+    "role": "king",
+    "side": "Royal army",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royal army",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-otto-i-and-adelaide",
+  "type": "event",
+  "title": "Marriage of Otto I and Adelaide",
+  "time": "951-10",
+  "summary": "Otto crossed into Italy, freed the widowed queen Adelaide from Berengar II and married her at Pavia, taking the Lombard crown.",
+  "importance": 5,
+  "location": "pavia",
+  "participants": [
+   {
+    "key": "otto-i",
+    "role": "groom"
+   },
+   {
+    "key": "adelaide-of-italy",
+    "role": "bride"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lechfeld",
+  "type": "event",
+  "title": "Battle of Lechfeld",
+  "time": "955-08-15",
+  "summary": "Otto I destroyed the main Magyar army besieging Augsburg; its leaders were hanged and the Magyar raids on the West ended.",
+  "importance": 9,
+  "location": "lechfeld",
+  "participants": [
+   {
+    "key": "otto-i",
+    "role": "commander",
+    "side": "East Franks and Bohemians",
+    "outcome": "won"
+   },
+   {
+    "key": "ulrich-of-augsburg",
+    "role": "defender of Augsburg",
+    "side": "East Franks and Bohemians",
+    "outcome": "won"
+   },
+   {
+    "key": "boleslaus-i",
+    "role": "ally",
+    "side": "East Franks and Bohemians",
+    "outcome": "won"
+   },
+   {
+    "key": "bulcsu",
+    "role": "commander",
+    "side": "Magyars",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "East Franks and Bohemians",
+    "result": "won",
+    "forces": 8000
+   },
+   {
+    "name": "Magyars",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "augsburg",
+    "role": "besieged city"
+   }
+  ],
+  "causes": [
+   "magyar-raids-on-europe"
+  ],
+  "body": "In the summer of 955 a large Magyar army invaded Bavaria and besieged [[augsburg]], defended by Bishop [[ulrich-of-augsburg]]. [[otto-i]] gathered about eight legions of Saxons, Franconians, Bavarians, Swabians and Bohemians and marched to relieve the city.\n\nOn 10 August, the feast of St Lawrence, the armies met on the Lech plain south of Augsburg. A Magyar force got round behind the German army and plundered its baggage, but Conrad the Red drove it off, dying from an arrow. Otto, carrying the Holy Lance, then charged the main Magyar army, which broke.\n\nIn the following days the fleeing Magyars were hunted down at the river crossings; their leaders [[bulcsu]] and Lehel were captured and hanged at Regensburg. Otto's army hailed him as emperor on the field.\n\nThe battle ended half a century of Magyar raids on western Europe. Within two generations the Magyars had settled and their prince [[stephen-i-of-hungary]] was crowned a Christian king."
+ },
+ {
+  "key": "magyar-raids-on-europe",
+  "type": "event",
+  "title": "Magyar raids on Europe",
+  "time": "899..955",
+  "summary": "From their new home in the Carpathian basin the Magyars raided Italy, Germany, France and even Spain almost every year.",
+  "importance": 7,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "bulcsu",
+    "role": "raider"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-pressburg",
+  "type": "event",
+  "title": "Battle of Pressburg",
+  "time": "907-07-09",
+  "summary": "The Magyars destroyed a Bavarian army near Pressburg (Bratislava), killing the margrave Luitpold and the archbishop of Salzburg, and kept the Carpathian basin.",
+  "importance": 6,
+  "location": "pannonian-basin",
+  "parent": "magyar-raids-on-europe",
+  "sides": [
+   {
+    "name": "Magyars",
+    "result": "won"
+   },
+   {
+    "name": "Bavarians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-recknitz",
+  "type": "event",
+  "title": "Battle of the Recknitz",
+  "time": "955-10-21",
+  "summary": "Otto I defeated the Obodrite Slavs, securing the north-eastern frontier.",
+  "importance": 5,
+  "location": "saxony",
+  "participants": [
+   {
+    "key": "otto-i",
+    "role": "commander",
+    "side": "Saxons",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Saxons",
+    "result": "won"
+   },
+   {
+    "name": "Obodrites",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "imperial-coronation-of-otto-i",
+  "type": "event",
+  "title": "Imperial coronation of Otto I",
+  "time": "962-02-07",
+  "summary": "Pope John XII crowned Otto emperor in St Peter's, renewing the western empire as what was later called the Holy Roman Empire.",
+  "importance": 9,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "otto-i",
+    "role": "crowned"
+   },
+   {
+    "key": "adelaide-of-italy",
+    "role": "crowned empress"
+   },
+   {
+    "key": "pope-john-xii",
+    "role": "crowning pope"
+   }
+  ],
+  "starts": [
+   "holy-roman-empire"
+  ],
+  "ends": [
+   "east-francia"
+  ],
+  "causes": [
+   "battle-of-lechfeld"
+  ]
+ },
+ {
+  "key": "synod-of-rome-963",
+  "type": "event",
+  "title": "Synod of Rome deposes John XII",
+  "time": "963-11..963-12",
+  "summary": "Otto I held a synod in St Peter's that deposed Pope John XII for immorality and treason; Leo VIII was elected.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "otto-i",
+    "role": "convener"
+   },
+   {
+    "key": "pope-john-xii",
+    "role": "deposed"
+   },
+   {
+    "key": "liutprand-of-cremona",
+    "role": "interpreter"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-archbishopric-of-magdeburg",
+  "type": "event",
+  "title": "Founding of the archbishopric of Magdeburg",
+  "time": "968",
+  "summary": "Otto I's favourite city became an archbishopric for the mission to the Slavs.",
+  "importance": 6,
+  "location": "magdeburg",
+  "participants": [
+   {
+    "key": "otto-i",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-otto-ii-and-theophanu",
+  "type": "event",
+  "title": "Marriage of Otto II and Theophanu",
+  "time": "972-04-19",
+  "summary": "Pope John XIII married Otto II to the Byzantine princess Theophanu in Rome, sealing peace between the two empires.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "otto-ii",
+    "role": "groom"
+   },
+   {
+    "key": "theophanu",
+    "role": "bride"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-stilo",
+  "type": "event",
+  "title": "Battle of Stilo",
+  "time": "982-07-18",
+  "summary": "The Kalbid emir of Sicily routed Otto II in Calabria; the emperor escaped by swimming to a Byzantine ship.",
+  "importance": 6,
+  "location": "magna-graecia",
+  "participants": [
+   {
+    "key": "otto-ii",
+    "role": "commander",
+    "side": "Imperial army",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Imperial army",
+    "result": "lost"
+   },
+   {
+    "name": "Kalbids",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "great-slav-rising",
+  "type": "event",
+  "title": "Great Slav Rising",
+  "time": "983",
+  "summary": "The Lutici and Obodrites rose against German rule, burned Havelberg and Brandenburg and stayed pagan and free for 150 years.",
+  "importance": 6,
+  "location": "saxony",
+  "sides": [
+   {
+    "name": "Slavs",
+    "result": "won"
+   },
+   {
+    "name": "Saxons",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "regency-of-theophanu",
+  "type": "event",
+  "title": "Regency of Theophanu",
+  "time": "984..991-06-20",
+  "summary": "The empress Theophanu held the kingdom for her infant son Otto III against Henry the Quarrelsome.",
+  "importance": 5,
+  "location": "saxony",
+  "participants": [
+   {
+    "key": "theophanu",
+    "role": "regent"
+   },
+   {
+    "key": "otto-iii",
+    "role": "child king"
+   }
+  ]
+ },
+ {
+  "key": "canonisation-of-ulrich",
+  "type": "event",
+  "title": "Canonisation of Ulrich of Augsburg",
+  "time": "993-02-05",
+  "summary": "Pope John XV declared Ulrich a saint, the first canonisation by a pope.",
+  "importance": 4,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-john-xv",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "martyrdom-of-adalbert-of-prague",
+  "type": "event",
+  "title": "Martyrdom of Adalbert of Prague",
+  "time": "997-04-28",
+  "summary": "Adalbert, preaching to the pagan Prussians, was killed; Bolesław I bought his body for its weight in gold.",
+  "importance": 6,
+  "location": "baltic-sea",
+  "participants": [
+   {
+    "key": "adalbert-of-prague",
+    "role": "martyr"
+   },
+   {
+    "key": "boleslaw-i-the-brave",
+    "role": "buyer of the relics"
+   }
+  ]
+ },
+ {
+  "key": "election-of-sylvester-ii",
+  "type": "event",
+  "title": "Election of Pope Sylvester II",
+  "time": "999-04-07",
+  "summary": "Otto III made his tutor Gerbert pope, the first French pope.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "gerbert-of-aurillac",
+    "role": "elected pope"
+   },
+   {
+    "key": "otto-iii",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "congress-of-gniezno",
+  "type": "event",
+  "title": "Congress of Gniezno",
+  "time": "1000-03-11",
+  "summary": "Otto III went on pilgrimage to Adalbert's tomb at Gniezno, made it an archbishopric and honoured Bolesław as a 'brother and partner of the empire'.",
+  "importance": 7,
+  "location": "gniezno",
+  "participants": [
+   {
+    "key": "otto-iii",
+    "role": "emperor"
+   },
+   {
+    "key": "boleslaw-i-the-brave",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-garigliano",
+  "type": "event",
+  "title": "Battle of the Garigliano",
+  "time": "915-08",
+  "summary": "A league of Pope John X, the south Italian princes and Byzantium destroyed the Arab colony on the Garigliano.",
+  "importance": 6,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "pope-john-x",
+    "role": "leader",
+    "side": "Christian league",
+    "outcome": "won"
+   },
+   {
+    "key": "berengar-i-of-italy",
+    "role": "ally",
+    "side": "Christian league",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Christian league",
+    "result": "won"
+   },
+   {
+    "name": "Arabs of the Garigliano",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "imperial-coronation-of-berengar-i",
+  "type": "event",
+  "title": "Imperial coronation of Berengar I",
+  "time": "915-12",
+  "summary": "Pope John X crowned Berengar of Friuli emperor, the last emperor before Otto I.",
+  "importance": 4,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "berengar-i-of-italy",
+    "role": "crowned"
+   },
+   {
+    "key": "pope-john-x",
+    "role": "crowning pope"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-pope-john-x",
+  "type": "event",
+  "title": "Murder of Pope John X",
+  "time": "928",
+  "summary": "Marozia had John X deposed and killed in prison.",
+  "importance": 4,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "marozia",
+    "role": "instigator"
+   },
+   {
+    "key": "pope-john-x",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "alberics-rising-in-rome",
+  "type": "event",
+  "title": "Alberic's rising in Rome",
+  "time": "932-12",
+  "summary": "At the wedding of his mother Marozia to King Hugh, Alberic roused the Romans, drove Hugh out and imprisoned his mother.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "alberic-ii-of-spoleto",
+    "role": "leader",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "marozia",
+    "role": "deposed",
+    "side": "Hugh",
+    "outcome": "lost"
+   },
+   {
+    "key": "hugh-of-arles",
+    "role": "expelled",
+    "side": "Hugh",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Romans",
+    "result": "won"
+   },
+   {
+    "name": "Hugh",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-majolus",
+  "type": "event",
+  "title": "Capture of Abbot Majolus",
+  "time": "972-07",
+  "summary": "Saracens of Fraxinetum captured the abbot of Cluny in the Alps; the outrage led to their expulsion from Provence (973).",
+  "importance": 4,
+  "location": "sapaudia",
+  "participants": [
+   {
+    "key": "majolus-of-cluny",
+    "role": "captive"
+   }
+  ]
+ },
+ {
+  "key": "foundation-of-cluny",
+  "type": "event",
+  "title": "Foundation of Cluny",
+  "time": "910-09-16",
+  "summary": "William of Aquitaine gave his villa of Cluny for a monastery under the pope alone, free of all lay and episcopal power, with Berno as abbot.",
+  "importance": 8,
+  "location": "cluny",
+  "participants": [
+   {
+    "key": "william-i-of-aquitaine",
+    "role": "founder"
+   },
+   {
+    "key": "berno-of-cluny",
+    "role": "first abbot"
+   }
+  ],
+  "things": [
+   {
+    "key": "charter-of-cluny",
+    "role": "charter"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-chartres-911",
+  "type": "event",
+  "title": "Siege of Chartres",
+  "time": "911-07-25",
+  "summary": "Rollo's Vikings were beaten before Chartres, which led to the negotiations with Charles the Simple.",
+  "importance": 5,
+  "location": "chartres",
+  "participants": [
+   {
+    "key": "rollo",
+    "role": "besieger",
+    "side": "Vikings",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vikings",
+    "result": "lost"
+   },
+   {
+    "name": "Franks",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-saint-clair-sur-epte",
+  "type": "event",
+  "title": "Treaty of Saint-Clair-sur-Epte",
+  "time": "911",
+  "summary": "Charles the Simple granted Rollo the lands around Rouen in return for baptism and the defence of the Seine; the beginning of Normandy. The treaty is known only from Dudo of Saint-Quentin a century later.",
+  "importance": 8,
+  "location": "saint-clair-sur-epte",
+  "participants": [
+   {
+    "key": "charles-the-simple",
+    "role": "king"
+   },
+   {
+    "key": "rollo",
+    "role": "Viking leader"
+   }
+  ],
+  "starts": [
+   "duchy-of-normandy"
+  ],
+  "causes": [
+   "siege-of-chartres-911"
+  ]
+ },
+ {
+  "key": "battle-of-soissons-923",
+  "type": "event",
+  "title": "Battle of Soissons",
+  "time": "923-06-20",
+  "summary": "Charles the Simple's army killed King Robert I but lost the battle; Charles was captured by treachery and held prisoner until his death.",
+  "importance": 5,
+  "location": "northern-gaul",
+  "participants": [
+   {
+    "key": "robert-i-of-france",
+    "role": "commander",
+    "side": "Robertians",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-the-simple",
+    "role": "commander",
+    "side": "Carolingians",
+    "outcome": "lost"
+   },
+   {
+    "key": "hugh-the-great",
+    "role": "commander",
+    "side": "Robertians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Robertians",
+    "result": "won"
+   },
+   {
+    "name": "Carolingians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "return-of-louis-iv",
+  "type": "event",
+  "title": "Return of Louis d'Outremer",
+  "time": "936-06-24",
+  "summary": "Hugh the Great recalled the young Louis IV from England and had him crowned at Laon.",
+  "importance": 4,
+  "location": "laon",
+  "participants": [
+   {
+    "key": "louis-iv-of-france",
+    "role": "crowned"
+   },
+   {
+    "key": "hugh-the-great",
+    "role": "kingmaker"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-william-longsword",
+  "type": "event",
+  "title": "Murder of William Longsword",
+  "time": "942-12-22",
+  "summary": "The count of Rouen was killed at a parley on an island in the Somme by men of Arnulf of Flanders.",
+  "importance": 4,
+  "location": "northern-gaul",
+  "participants": [
+   {
+    "key": "william-longsword",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "lothairs-raid-on-aachen",
+  "type": "event",
+  "title": "Lothair's raid on Aachen",
+  "time": "978-08",
+  "summary": "Lothair of France surprised Otto II at Aachen and turned the bronze eagle on the palace to face east; Otto replied by marching on Paris.",
+  "importance": 4,
+  "location": "aachen",
+  "participants": [
+   {
+    "key": "lothair-of-france",
+    "role": "raider"
+   },
+   {
+    "key": "otto-ii",
+    "role": "target"
+   }
+  ]
+ },
+ {
+  "key": "election-of-hugh-capet",
+  "type": "event",
+  "title": "Election of Hugh Capet",
+  "time": "987-07-08",
+  "summary": "After the death of Louis V the magnates, led by Archbishop Adalberon, elected Hugh Capet king; he was crowned at Noyon or Reims, beginning the Capetian dynasty.",
+  "importance": 9,
+  "location": "reims",
+  "participants": [
+   {
+    "key": "hugh-capet",
+    "role": "elected king"
+   },
+   {
+    "key": "adalberon-of-reims",
+    "role": "kingmaker"
+   },
+   {
+    "key": "gerbert-of-aurillac",
+    "role": "adviser"
+   }
+  ],
+  "starts": [
+   "kingdom-of-france"
+  ],
+  "ends": [
+   "west-francia"
+  ]
+ },
+ {
+  "key": "peace-assembly-of-charroux",
+  "type": "event",
+  "title": "Synod of Charroux",
+  "time": "989-06-06",
+  "summary": "Bishops of Aquitaine proclaimed the Peace of God, cursing anyone who attacked churches, clergy or poor peasants.",
+  "importance": 6,
+  "location": "aquitaine",
+  "things": [
+   {
+    "key": "peace-of-god",
+    "role": "decree"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-ludmila",
+  "type": "event",
+  "title": "Murder of Ludmila",
+  "time": "921-09-20",
+  "summary": "Ludmila was strangled at Tetín, by tradition on the orders of Drahomíra.",
+  "importance": 4,
+  "location": "bohemia",
+  "participants": [
+   {
+    "key": "ludmila-of-bohemia",
+    "role": "victim"
+   },
+   {
+    "key": "drahomira",
+    "role": "accused instigator"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-wenceslaus",
+  "type": "event",
+  "title": "Murder of Wenceslaus",
+  "time": "935-10-03",
+  "summary": "Duke Wenceslaus was killed on his way to Mass at Stará Boleslav by his brother Boleslaus; he became the patron saint of Bohemia.",
+  "importance": 7,
+  "location": "stara-boleslav",
+  "participants": [
+   {
+    "key": "wenceslaus-i",
+    "role": "victim"
+   },
+   {
+    "key": "boleslaus-i",
+    "role": "murderer"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-bishopric-of-prague",
+  "type": "event",
+  "title": "Founding of the bishopric of Prague",
+  "time": "973",
+  "summary": "Prague received its own bishopric under Mainz.",
+  "importance": 5,
+  "location": "prague",
+  "participants": [
+   {
+    "key": "boleslaus-ii",
+    "role": "duke"
+   }
+  ]
+ },
+ {
+  "key": "baptism-of-mieszko-i",
+  "type": "event",
+  "title": "Baptism of Mieszko I",
+  "time": "966-04-19",
+  "summary": "Mieszko was baptised, probably on Easter Saturday 966, a year after marrying Dobrawa; the conventional beginning of Christian Poland.",
+  "importance": 8,
+  "location": "greater-poland",
+  "participants": [
+   {
+    "key": "mieszko-i",
+    "role": "baptised"
+   },
+   {
+    "key": "dobrawa",
+    "role": "wife"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-cedynia",
+  "type": "event",
+  "title": "Battle of Cedynia",
+  "time": "972-06-29",
+  "summary": "Mieszko I beat the margrave Odo on the Oder.",
+  "importance": 5,
+  "location": "greater-poland",
+  "participants": [
+   {
+    "key": "mieszko-i",
+    "role": "commander",
+    "side": "Poles",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Poles",
+    "result": "won"
+   },
+   {
+    "name": "Saxon margrave",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "arrival-of-the-magyars",
+  "type": "event",
+  "title": "Hungarian conquest of the Carpathian basin",
+  "time": "895..c.902",
+  "summary": "Driven from the steppe by the Pechenegs and Bulgarians, the Magyars under Árpád crossed the Carpathians and took the basin of the Danube.",
+  "importance": 8,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "arpad",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-great-moravia-campaign",
+  "type": "event",
+  "title": "Magyar destruction of Great Moravia",
+  "time": "c.902..c.906",
+  "summary": "Great Moravia disappeared under Magyar attack.",
+  "importance": 6,
+  "location": "moravia",
+  "ends": [
+   "great-moravia"
+  ]
+ },
+ {
+  "key": "baptism-of-geza",
+  "type": "event",
+  "title": "Baptism of Géza",
+  "time": "c.972",
+  "summary": "Géza and his son Vajk (Stephen) were baptised as German missionaries arrived.",
+  "importance": 5,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "geza-of-hungary",
+    "role": "baptised"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-koppany",
+  "type": "event",
+  "title": "Revolt of Koppány",
+  "time": "997..998",
+  "summary": "The pagan Koppány claimed Géza's widow and the throne; Stephen defeated him near Veszprém with German knights.",
+  "importance": 5,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "koppany",
+    "role": "rebel",
+    "side": "Pagans",
+    "outcome": "lost"
+   },
+   {
+    "key": "stephen-i-of-hungary",
+    "role": "prince",
+    "side": "Stephen",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Stephen",
+    "result": "won"
+   },
+   {
+    "name": "Pagans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-stephen-i",
+  "type": "event",
+  "title": "Coronation of Stephen I of Hungary",
+  "time": "1000-12-25",
+  "summary": "Stephen was crowned king of Hungary with a crown sent by Pope Sylvester II (the date may be 1 January 1001).",
+  "importance": 8,
+  "location": "esztergom",
+  "participants": [
+   {
+    "key": "stephen-i-of-hungary",
+    "role": "crowned"
+   },
+   {
+    "key": "gerbert-of-aurillac",
+    "role": "pope who sent the crown"
+   }
+  ],
+  "starts": [
+   "kingdom-of-hungary"
+  ],
+  "ends": [
+   "magyar-principality"
+  ],
+  "causes": [
+   "revolt-of-koppany"
+  ]
+ },
+ {
+  "key": "coronation-of-tomislav",
+  "type": "event",
+  "title": "Coronation of Tomislav",
+  "time": "925",
+  "summary": "Tomislav took the title king of the Croats, recognised in a letter of Pope John X; the date and coronation are uncertain.",
+  "importance": 5,
+  "status": "draft",
+  "location": "dalmatia",
+  "participants": [
+   {
+    "key": "tomislav",
+    "role": "crowned"
+   },
+   {
+    "key": "pope-john-x",
+    "role": "pope"
+   }
+  ],
+  "starts": [
+   "kingdom-of-croatia"
+  ]
+ },
+ {
+  "key": "battle-of-tettenhall",
+  "type": "event",
+  "title": "Battle of Tettenhall",
+  "time": "910-08-10",
+  "summary": "A Mercian and West Saxon army destroyed the Northumbrian Danes returning from a raid.",
+  "importance": 5,
+  "location": "mercia-region",
+  "participants": [
+   {
+    "key": "edward-the-elder",
+    "role": "king",
+    "side": "English",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English",
+    "result": "won"
+   },
+   {
+    "name": "Danes of York",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "reconquest-of-the-danelaw",
+  "type": "event",
+  "title": "Reconquest of the southern Danelaw",
+  "time": "911..920",
+  "summary": "Edward the Elder and his sister Æthelflæd built burhs and took the Danish towns of the Midlands and East Anglia.",
+  "importance": 7,
+  "location": "mercia-region",
+  "participants": [
+   {
+    "key": "edward-the-elder",
+    "role": "king"
+   },
+   {
+    "key": "aethelflaed",
+    "role": "Lady of the Mercians"
+   }
+  ],
+  "ends": [
+   "danish-east-anglia"
+  ]
+ },
+ {
+  "key": "death-of-aethelflaed",
+  "type": "event",
+  "title": "Death of Æthelflæd",
+  "time": "918-06-17",
+  "summary": "The Lady of the Mercians died at Tamworth; Edward took direct control of Mercia.",
+  "importance": 5,
+  "location": "tamworth",
+  "participants": [
+   {
+    "key": "aethelflaed",
+    "role": "died"
+   }
+  ],
+  "ends": [
+   "mercia"
+  ]
+ },
+ {
+  "key": "aethelstan-takes-york",
+  "type": "event",
+  "title": "Æthelstan takes York",
+  "time": "927-07-17",
+  "summary": "Æthelstan took York and received the submission of the northern kings at Eamont, becoming the first king of all England.",
+  "importance": 8,
+  "location": "eboracum",
+  "participants": [
+   {
+    "key": "aethelstan",
+    "role": "king"
+   },
+   {
+    "key": "constantine-ii-of-scotland",
+    "role": "submitting king"
+   },
+   {
+    "key": "hywel-dda",
+    "role": "submitting king"
+   }
+  ],
+  "starts": [
+   "kingdom-of-england"
+  ]
+ },
+ {
+  "key": "battle-of-brunanburh",
+  "type": "event",
+  "title": "Battle of Brunanburh",
+  "time": "937",
+  "summary": "Æthelstan and Edmund destroyed the allied armies of Olaf Guthfrithson of Dublin, Constantine II of Alba and Owain of Strathclyde; the site is uncertain.",
+  "importance": 8,
+  "location": "brunanburh",
+  "participants": [
+   {
+    "key": "aethelstan",
+    "role": "commander",
+    "side": "English",
+    "outcome": "won"
+   },
+   {
+    "key": "edmund-i",
+    "role": "commander",
+    "side": "English",
+    "outcome": "won"
+   },
+   {
+    "key": "olaf-guthfrithson",
+    "role": "commander",
+    "side": "Allies",
+    "outcome": "lost"
+   },
+   {
+    "key": "constantine-ii-of-scotland",
+    "role": "commander",
+    "side": "Allies",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English",
+    "result": "won"
+   },
+   {
+    "name": "Allies",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "battle-of-brunanburh-poem",
+    "role": "commemorated in"
+   }
+  ],
+  "body": "In 937 [[olaf-guthfrithson]], king of Dublin, joined [[constantine-ii-of-scotland]] and Owain of Strathclyde to overthrow the new English hegemony of [[aethelstan]]. Their armies met Æthelstan and his half-brother [[edmund-i]] at a place called Brunanburh, probably on the Wirral, though the site has never been proven.\n\nThe battle lasted all day. The English won a crushing victory: five kings and seven of Olaf's earls fell, and Constantine lost his son. Olaf escaped by sea to Dublin.\n\nThe battle was celebrated in an Old English poem entered in the [[anglo-saxon-chronicle]], and later remembered as 'the great battle'. It secured the unity of England in Æthelstan's lifetime, though York was lost again soon after his death."
+ },
+ {
+  "key": "edmund-recovers-the-five-boroughs",
+  "type": "event",
+  "title": "Edmund recovers the Five Boroughs",
+  "time": "942",
+  "summary": "Edmund I took back the Danish towns of the east Midlands from Olaf of York.",
+  "importance": 5,
+  "location": "mercia-region",
+  "participants": [
+   {
+    "key": "edmund-i",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-edmund-i",
+  "type": "event",
+  "title": "Murder of Edmund I",
+  "time": "946-05-31",
+  "summary": "Edmund was stabbed by an outlaw at a feast at Pucklechurch.",
+  "importance": 4,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "edmund-i",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "death-of-erik-bloodaxe",
+  "type": "event",
+  "title": "Death of Erik Bloodaxe",
+  "time": "954",
+  "summary": "Expelled from York, Erik was killed at Stainmore; Northumbria passed to the English kings.",
+  "importance": 6,
+  "location": "northumbria-region",
+  "participants": [
+   {
+    "key": "erik-bloodaxe",
+    "role": "died"
+   },
+   {
+    "key": "eadred",
+    "role": "English king"
+   }
+  ],
+  "ends": [
+   "viking-york"
+  ]
+ },
+ {
+  "key": "english-benedictine-reform",
+  "type": "event",
+  "title": "English Benedictine reform",
+  "time": "c.940..c.990",
+  "summary": "Dunstan, Æthelwold and Oswald refounded monasteries under the Benedictine rule with the backing of King Edgar.",
+  "importance": 6,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "dunstan",
+    "role": "leader"
+   },
+   {
+    "key": "aethelwold-of-winchester",
+    "role": "leader"
+   },
+   {
+    "key": "oswald-of-worcester",
+    "role": "leader"
+   },
+   {
+    "key": "edgar-the-peaceful",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "regularis-concordia",
+    "role": "rule"
+   }
+  ]
+ },
+ {
+  "key": "synod-of-winchester-973",
+  "type": "event",
+  "title": "Synod of Winchester",
+  "time": "c.973",
+  "summary": "An assembly of bishops, abbots and abbesses agreed the Regularis Concordia, a common rule for English monasteries.",
+  "importance": 5,
+  "location": "winchester",
+  "participants": [
+   {
+    "key": "aethelwold-of-winchester",
+    "role": "author"
+   },
+   {
+    "key": "edgar-the-peaceful",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "regularis-concordia",
+    "role": "rule"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-edgar-at-bath",
+  "type": "event",
+  "title": "Coronation of Edgar at Bath",
+  "time": "973-05-16",
+  "summary": "Edgar was crowned at Bath with a new rite, the basis of all later English coronations; afterwards six or eight kings rowed him on the Dee at Chester.",
+  "importance": 6,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "edgar-the-peaceful",
+    "role": "crowned"
+   },
+   {
+    "key": "dunstan",
+    "role": "crowning archbishop"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-edward-the-martyr",
+  "type": "event",
+  "title": "Murder of Edward the Martyr",
+  "time": "978-03-23",
+  "summary": "King Edward was killed at Corfe by men of his half-brother Æthelred's household.",
+  "importance": 5,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "edward-the-martyr",
+    "role": "victim"
+   },
+   {
+    "key": "aethelred-the-unready",
+    "role": "beneficiary"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-maldon",
+  "type": "event",
+  "title": "Battle of Maldon",
+  "time": "991-08-15",
+  "summary": "Ealdorman Byrhtnoth let a Viking army cross the causeway from Northey Island and was killed; the defeat led to the first great payment of Danegeld.",
+  "importance": 7,
+  "location": "maldon",
+  "participants": [
+   {
+    "key": "byrhtnoth",
+    "role": "commander",
+    "side": "English",
+    "outcome": "lost"
+   },
+   {
+    "key": "olaf-tryggvason",
+    "role": "commander",
+    "side": "Vikings",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English",
+    "result": "lost"
+   },
+   {
+    "name": "Vikings",
+    "result": "won"
+   }
+  ],
+  "things": [
+   {
+    "key": "battle-of-maldon-poem",
+    "role": "commemorated in"
+   }
+  ]
+ },
+ {
+  "key": "first-danegeld-of-aethelred",
+  "type": "event",
+  "title": "First Danegeld of Æthelred",
+  "time": "991",
+  "summary": "On Archbishop Sigeric's advice Æthelred paid the Vikings 10,000 pounds of silver.",
+  "importance": 5,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "aethelred-the-unready",
+    "role": "payer"
+   }
+  ],
+  "things": [
+   {
+    "key": "danegeld-payments",
+    "role": "tribute"
+   }
+  ],
+  "causes": [
+   "battle-of-maldon"
+  ]
+ },
+ {
+  "key": "siege-of-london-994",
+  "type": "event",
+  "title": "Siege of London",
+  "time": "994-09-13",
+  "summary": "Olaf Tryggvason and Sweyn Forkbeard attacked London with 94 ships and were beaten off.",
+  "importance": 5,
+  "location": "londinium",
+  "participants": [
+   {
+    "key": "olaf-tryggvason",
+    "role": "commander",
+    "side": "Vikings",
+    "outcome": "lost"
+   },
+   {
+    "key": "sweyn-forkbeard",
+    "role": "commander",
+    "side": "Vikings",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vikings",
+    "result": "lost"
+   },
+   {
+    "name": "Londoners",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "hywels-pilgrimage-to-rome",
+  "type": "event",
+  "title": "Hywel Dda's pilgrimage to Rome",
+  "time": "928",
+  "summary": "Hywel went on pilgrimage to Rome, the first Welsh king known to do so.",
+  "importance": 4,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "hywel-dda",
+    "role": "pilgrim"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-belach-mugna",
+  "type": "event",
+  "title": "Battle of Belach Mugna",
+  "time": "908-09-18",
+  "summary": "The bishop-king Cormac mac Cuilennáin of Munster was killed by the king of Leinster and the high king.",
+  "importance": 5,
+  "location": "cashel",
+  "participants": [
+   {
+    "key": "cormac-mac-cuilennain",
+    "role": "commander",
+    "side": "Munster",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Munster",
+    "result": "lost"
+   },
+   {
+    "name": "Leinster and Uí Néill",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-islandbridge",
+  "type": "event",
+  "title": "Battle of Islandbridge",
+  "time": "919-09-19",
+  "summary": "The Norse of Dublin killed the high king Niall Glúndub and many Irish kings.",
+  "importance": 5,
+  "location": "islandbridge",
+  "participants": [
+   {
+    "key": "niall-glundub",
+    "role": "commander",
+    "side": "Irish",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Irish",
+    "result": "lost"
+   },
+   {
+    "name": "Norse of Dublin",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tara-980",
+  "type": "event",
+  "title": "Battle of Tara",
+  "time": "980",
+  "summary": "Máel Sechnaill defeated Olaf Cuarán's Dublin Norse; Olaf retired to Iona and Dublin became tributary.",
+  "importance": 6,
+  "location": "tara",
+  "participants": [
+   {
+    "key": "mael-sechnaill-mac-domnaill",
+    "role": "commander",
+    "side": "Uí Néill",
+    "outcome": "won"
+   },
+   {
+    "key": "olaf-sihtricson",
+    "role": "king",
+    "side": "Dublin",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Uí Néill",
+    "result": "won"
+   },
+   {
+    "name": "Dublin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "rise-of-brian-boru",
+  "type": "event",
+  "title": "Rise of Brian Boru",
+  "time": "976..1002",
+  "summary": "Brian of the Dál Cais avenged his brother, took Munster and forced Máel Sechnaill to share and then cede the high kingship.",
+  "importance": 6,
+  "location": "cashel",
+  "participants": [
+   {
+    "key": "brian-boru",
+    "role": "king"
+   },
+   {
+    "key": "mael-sechnaill-mac-domnaill",
+    "role": "rival"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-glenmama",
+  "type": "event",
+  "title": "Battle of Glenmama",
+  "time": "1000-01-04",
+  "summary": "Brian Boru and Máel Sechnaill crushed the Leinstermen and Sigtrygg of Dublin, then took Dublin.",
+  "importance": 5,
+  "location": "hibernia",
+  "participants": [
+   {
+    "key": "brian-boru",
+    "role": "commander",
+    "side": "Munster",
+    "outcome": "won"
+   },
+   {
+    "key": "mael-sechnaill-mac-domnaill",
+    "role": "commander",
+    "side": "Munster",
+    "outcome": "won"
+   },
+   {
+    "key": "sigtrygg-silkbeard",
+    "role": "king",
+    "side": "Dublin and Leinster",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Munster",
+    "result": "won"
+   },
+   {
+    "name": "Dublin and Leinster",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "constantine-ii-retires",
+  "type": "event",
+  "title": "Constantine II retires to St Andrews",
+  "time": "943",
+  "summary": "After 43 years the king of Alba became a monk.",
+  "importance": 4,
+  "location": "pictland",
+  "participants": [
+   {
+    "key": "constantine-ii-of-scotland",
+    "role": "abdicated"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-althing",
+  "type": "event",
+  "title": "Founding of the Althing",
+  "time": "930",
+  "summary": "The free men of Iceland founded a general assembly at Þingvellir under laws brought by Úlfljótr.",
+  "importance": 8,
+  "location": "iceland",
+  "participants": [
+   {
+    "key": "ulfljotr",
+    "role": "lawgiver"
+   }
+  ],
+  "starts": [
+   "icelandic-commonwealth"
+  ]
+ },
+ {
+  "key": "conversion-of-iceland",
+  "type": "event",
+  "title": "Conversion of Iceland",
+  "time": "c.1000",
+  "summary": "At the Althing of 999 or 1000 the pagan lawspeaker Þorgeir decided that all Icelanders should be baptised, while private pagan worship was tolerated.",
+  "importance": 7,
+  "location": "iceland",
+  "participants": [
+   {
+    "key": "thorgeir-ljosvetningagodi",
+    "role": "lawspeaker"
+   },
+   {
+    "key": "olaf-tryggvason",
+    "role": "pressing king"
+   }
+  ]
+ },
+ {
+  "key": "settlement-of-greenland",
+  "type": "event",
+  "title": "Settlement of Greenland",
+  "time": "985..986",
+  "summary": "Erik the Red led some 25 ships from Iceland, of which 14 arrived, and founded the Eastern and Western Settlements.",
+  "importance": 7,
+  "location": "greenland",
+  "participants": [
+   {
+    "key": "erik-the-red",
+    "role": "leader"
+   }
+  ],
+  "places": [
+   {
+    "key": "brattahlid",
+    "role": "farm"
+   }
+  ]
+ },
+ {
+  "key": "bjarnis-voyage",
+  "type": "event",
+  "title": "Bjarni Herjólfsson sights America",
+  "time": "986",
+  "summary": "According to the Greenland saga Bjarni, blown off course, saw a wooded coast to the west but did not land.",
+  "importance": 5,
+  "status": "draft",
+  "location": "vinland",
+  "participants": [
+   {
+    "key": "bjarni-herjolfsson",
+    "role": "sailor"
+   }
+  ]
+ },
+ {
+  "key": "leifs-voyage-to-vinland",
+  "type": "event",
+  "title": "Leif Erikson's voyage to Vinland",
+  "time": "c.1000",
+  "summary": "Leif sailed west from Greenland and wintered in a land he called Vinland; the Norse site at L'Anse aux Meadows confirms Norse presence in Newfoundland about this time.",
+  "importance": 8,
+  "status": "draft",
+  "location": "vinland",
+  "participants": [
+   {
+    "key": "leif-erikson",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "baptism-of-harald-bluetooth",
+  "type": "event",
+  "title": "Baptism of Harald Bluetooth",
+  "time": "c.965",
+  "summary": "Harald was baptised after the priest Poppo carried red-hot iron unharmed, according to Widukind; he raised the great Jelling stone.",
+  "importance": 7,
+  "location": "jelling",
+  "participants": [
+   {
+    "key": "harald-bluetooth",
+    "role": "baptised"
+   },
+   {
+    "key": "widukind-of-corvey",
+    "role": "source"
+   }
+  ],
+  "things": [
+   {
+    "key": "jelling-stones",
+    "role": "monument"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-trelleborg-forts",
+  "type": "event",
+  "title": "Building of the Trelleborg ring forts",
+  "time": "c.980..c.981",
+  "summary": "Harald Bluetooth built geometrically exact ring fortresses across Denmark; tree rings date Trelleborg to 980–981.",
+  "importance": 5,
+  "location": "trelleborg",
+  "participants": [
+   {
+    "key": "harald-bluetooth",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "sweyn-overthrows-harald",
+  "type": "event",
+  "title": "Sweyn Forkbeard overthrows Harald Bluetooth",
+  "time": "c.986",
+  "summary": "Sweyn rebelled against his father, who fled wounded to the Wends and died.",
+  "importance": 5,
+  "location": "jelling",
+  "participants": [
+   {
+    "key": "sweyn-forkbeard",
+    "role": "usurper"
+   },
+   {
+    "key": "harald-bluetooth",
+    "role": "deposed"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-fyrisvellir",
+  "type": "event",
+  "title": "Battle of Fýrisvellir",
+  "time": "c.985",
+  "summary": "Eric the Victorious beat his nephew Styrbjörn the Strong near Uppsala.",
+  "importance": 4,
+  "status": "draft",
+  "location": "uppsala",
+  "participants": [
+   {
+    "key": "eric-the-victorious",
+    "role": "commander",
+    "side": "Swedes",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Swedes",
+    "result": "won"
+   },
+   {
+    "name": "Styrbjörn",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "olaf-tryggvasons-conversion-of-norway",
+  "type": "event",
+  "title": "Olaf Tryggvason's conversion of Norway",
+  "time": "995..1000",
+  "summary": "Olaf forced the coastal districts of Norway to accept baptism, by persuasion and torture.",
+  "importance": 6,
+  "location": "norway",
+  "participants": [
+   {
+    "key": "olaf-tryggvason",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-svolder",
+  "type": "event",
+  "title": "Battle of Svolder",
+  "time": "1000-09-09",
+  "summary": "Olaf Tryggvason was ambushed by the Danes, Swedes and Earl Eric of Lade; he leapt from his ship the Long Serpent and drowned.",
+  "importance": 6,
+  "location": "svolder",
+  "participants": [
+   {
+    "key": "olaf-tryggvason",
+    "role": "commander",
+    "side": "Norway",
+    "outcome": "lost"
+   },
+   {
+    "key": "sweyn-forkbeard",
+    "role": "commander",
+    "side": "Allies",
+    "outcome": "won"
+   },
+   {
+    "key": "olof-skotkonung",
+    "role": "commander",
+    "side": "Allies",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Norway",
+    "result": "lost"
+   },
+   {
+    "name": "Allies",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "olegs-campaign-against-constantinople",
+  "type": "event",
+  "title": "Oleg's campaign against Constantinople",
+  "time": "907",
+  "summary": "According to the Primary Chronicle Oleg brought 2,000 ships to Constantinople and nailed his shield to its gates; Byzantine sources do not mention it.",
+  "importance": 5,
+  "status": "draft",
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "oleg-of-novgorod",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "rus-byzantine-treaty-of-911",
+  "type": "event",
+  "title": "Rus'–Byzantine treaty of 911",
+  "time": "911-09-07",
+  "summary": "Oleg's envoys made a treaty with Leo VI regulating trade and the treatment of the Rus' in Constantinople.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "oleg-of-novgorod",
+    "role": "prince"
+   },
+   {
+    "key": "leo-vi-the-wise",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "rus-attack-on-constantinople-941",
+  "type": "event",
+  "title": "Rus' attack on Constantinople",
+  "time": "941-06..941-09",
+  "summary": "Igor's fleet ravaged Bithynia but was burned with Greek fire by Theophanes.",
+  "importance": 6,
+  "location": "bithynia",
+  "participants": [
+   {
+    "key": "igor-of-kiev",
+    "role": "commander",
+    "side": "Rus'",
+    "outcome": "lost"
+   },
+   {
+    "key": "romanos-i-lekapenos",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "won"
+   },
+   {
+    "key": "john-kourkouas",
+    "role": "general",
+    "side": "Byzantines",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rus'",
+    "result": "lost"
+   },
+   {
+    "name": "Byzantines",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "rus-byzantine-treaty-of-944",
+  "type": "event",
+  "title": "Rus'–Byzantine treaty of 944",
+  "time": "944",
+  "summary": "After a second expedition Igor made a new trade treaty with Romanos I.",
+  "importance": 5,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "igor-of-kiev",
+    "role": "prince"
+   },
+   {
+    "key": "romanos-i-lekapenos",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-igor",
+  "type": "event",
+  "title": "Murder of Igor",
+  "time": "945",
+  "summary": "The Drevlians killed Prince Igor for taking tribute twice, tying him, the chronicle says, between two bent birch trees.",
+  "importance": 6,
+  "location": "iskorosten",
+  "participants": [
+   {
+    "key": "igor-of-kiev",
+    "role": "victim"
+   },
+   {
+    "key": "mal-of-the-drevlians",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "olgas-revenge",
+  "type": "event",
+  "title": "Olga's revenge on the Drevlians",
+  "time": "945..946",
+  "summary": "Olga buried, burned and massacred the Drevlian envoys and set fire to Iskorosten with burning birds, as the Primary Chronicle tells.",
+  "importance": 6,
+  "status": "draft",
+  "location": "iskorosten",
+  "participants": [
+   {
+    "key": "olga-of-kiev",
+    "role": "avenger"
+   },
+   {
+    "key": "mal-of-the-drevlians",
+    "role": "enemy"
+   }
+  ],
+  "causes": [
+   "murder-of-igor"
+  ]
+ },
+ {
+  "key": "baptism-of-olga",
+  "type": "event",
+  "title": "Baptism of Olga",
+  "time": "c.957",
+  "summary": "Olga was baptised in Constantinople as Helena and received by Constantine VII, who describes her visit.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "olga-of-kiev",
+    "role": "baptised"
+   },
+   {
+    "key": "constantine-vii",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "sviatoslavs-khazar-campaign",
+  "type": "event",
+  "title": "Sviatoslav's campaign against the Khazars",
+  "time": "965..969",
+  "summary": "Sviatoslav took Sarkel, sacked Itil and destroyed the Khazar khaganate.",
+  "importance": 8,
+  "location": "lower-volga",
+  "participants": [
+   {
+    "key": "sviatoslav-i",
+    "role": "commander"
+   }
+  ],
+  "places": [
+   {
+    "key": "sarkel",
+    "role": "captured"
+   },
+   {
+    "key": "itil",
+    "role": "sacked"
+   }
+  ],
+  "ends": [
+   "khazar-khaganate"
+  ]
+ },
+ {
+  "key": "sviatoslavs-balkan-war",
+  "type": "event",
+  "title": "Sviatoslav's Balkan war",
+  "time": "968..971",
+  "summary": "Invited by Byzantium to attack Bulgaria, Sviatoslav conquered it and moved to Pereyaslavets on the Danube, then fought John Tzimiskes.",
+  "importance": 7,
+  "location": "moesia",
+  "participants": [
+   {
+    "key": "sviatoslav-i",
+    "role": "commander",
+    "side": "Rus'",
+    "outcome": "lost"
+   },
+   {
+    "key": "john-i-tzimiskes",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "won"
+   },
+   {
+    "key": "boris-ii-of-bulgaria",
+    "role": "captive tsar"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rus'",
+    "result": "lost"
+   },
+   {
+    "name": "Byzantines",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-arcadiopolis",
+  "type": "event",
+  "title": "Battle of Arcadiopolis",
+  "time": "970",
+  "summary": "Bardas Skleros defeated a Rus', Bulgarian and Pecheneg army in Thrace.",
+  "importance": 5,
+  "location": "thrace",
+  "parent": "sviatoslavs-balkan-war",
+  "participants": [
+   {
+    "key": "bardas-skleros",
+    "role": "commander",
+    "side": "Byzantines",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Rus' and allies",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-dorostolon",
+  "type": "event",
+  "title": "Siege of Dorostolon",
+  "time": "971-04..971-07",
+  "summary": "John Tzimiskes besieged Sviatoslav for three months; the Rus' left Bulgaria under a treaty.",
+  "importance": 7,
+  "location": "dorostolon",
+  "parent": "sviatoslavs-balkan-war",
+  "participants": [
+   {
+    "key": "john-i-tzimiskes",
+    "role": "besieger",
+    "side": "Byzantines",
+    "outcome": "won"
+   },
+   {
+    "key": "sviatoslav-i",
+    "role": "defender",
+    "side": "Rus'",
+    "outcome": "lost"
+   },
+   {
+    "key": "leo-the-deacon",
+    "role": "historian"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Rus'",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-sviatoslav",
+  "type": "event",
+  "title": "Death of Sviatoslav",
+  "time": "972-03",
+  "summary": "On his way home Sviatoslav was killed by the Pecheneg khan Kurya at the Dnieper rapids, who made a cup of his skull.",
+  "importance": 6,
+  "location": "dnieper-rapids",
+  "participants": [
+   {
+    "key": "sviatoslav-i",
+    "role": "killed"
+   }
+  ]
+ },
+ {
+  "key": "vladimir-takes-kiev",
+  "type": "event",
+  "title": "Vladimir takes Kiev",
+  "time": "978-06-16",
+  "summary": "Vladimir returned with Varangians, took Polotsk and Kiev and had Yaropolk killed.",
+  "importance": 6,
+  "location": "kiev",
+  "participants": [
+   {
+    "key": "vladimir-the-great",
+    "role": "usurper"
+   },
+   {
+    "key": "yaropolk-i",
+    "role": "victim"
+   },
+   {
+    "key": "rogneda",
+    "role": "captive bride"
+   }
+  ]
+ },
+ {
+  "key": "baptism-of-vladimir",
+  "type": "event",
+  "title": "Baptism of Vladimir and the Rus'",
+  "time": "988",
+  "summary": "After sending troops to save Basil II and taking Cherson, Vladimir was baptised, married Anna and had the people of Kiev baptised in the Dnieper.",
+  "importance": 9,
+  "location": "chersonesus",
+  "participants": [
+   {
+    "key": "vladimir-the-great",
+    "role": "baptised"
+   },
+   {
+    "key": "anna-porphyrogenita",
+    "role": "bride"
+   },
+   {
+    "key": "basil-ii",
+    "role": "emperor"
+   }
+  ],
+  "places": [
+   {
+    "key": "kiev",
+    "role": "mass baptism"
+   }
+  ],
+  "causes": [
+   "revolt-of-bardas-phokas"
+  ]
+ },
+ {
+  "key": "simeon-at-constantinople",
+  "type": "event",
+  "title": "Simeon at the walls of Constantinople",
+  "time": "913-08",
+  "summary": "Simeon of Bulgaria marched on Constantinople; the regent Nicholas Mystikos crowned him with a patriarchal veil in a disputed ceremony.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "simeon-i",
+    "role": "claimant"
+   },
+   {
+    "key": "nicholas-mystikos",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-achelous-917",
+  "type": "event",
+  "title": "Battle of Achelous",
+  "time": "917-08-25",
+  "summary": "Simeon's Bulgarians routed the Byzantine army of Leo Phokas near Anchialus, one of the bloodiest battles of the Middle Ages.",
+  "importance": 7,
+  "location": "anchialus",
+  "participants": [
+   {
+    "key": "simeon-i",
+    "role": "commander",
+    "side": "Bulgarians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Bulgarians",
+    "result": "won"
+   },
+   {
+    "name": "Byzantines",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "romanos-lekapenos-seizes-power",
+  "type": "event",
+  "title": "Romanos Lekapenos seizes power",
+  "time": "919-03..920-12-22",
+  "summary": "The admiral Romanos married his daughter to Constantine VII and was crowned senior emperor.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "romanos-i-lekapenos",
+    "role": "usurper"
+   },
+   {
+    "key": "constantine-vii",
+    "role": "young emperor"
+   },
+   {
+    "key": "zoe-karbonopsina",
+    "role": "deposed regent"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-927",
+  "type": "event",
+  "title": "Byzantine–Bulgarian peace of 927",
+  "time": "927-10",
+  "summary": "Peter of Bulgaria married Maria Lekapene; Byzantium recognised his title of tsar and paid an annual subsidy.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "peter-i-of-bulgaria",
+    "role": "tsar"
+   },
+   {
+    "key": "maria-lekapene",
+    "role": "bride"
+   },
+   {
+    "key": "romanos-i-lekapenos",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-melitene",
+  "type": "event",
+  "title": "Byzantine capture of Melitene",
+  "time": "934-05-24",
+  "summary": "John Kourkouas took Melitene, the first great Muslim city on the frontier to fall.",
+  "importance": 5,
+  "location": "melitene",
+  "participants": [
+   {
+    "key": "john-kourkouas",
+    "role": "commander",
+    "side": "Byzantines",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Emirate of Melitene",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "translation-of-the-mandylion",
+  "type": "event",
+  "title": "Transfer of the Mandylion to Constantinople",
+  "time": "944-08-20",
+  "summary": "Edessa surrendered the Mandylion to John Kourkouas in return for peace; it was received with great ceremony.",
+  "importance": 5,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "john-kourkouas",
+    "role": "general"
+   },
+   {
+    "key": "romanos-i-lekapenos",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "mandylion-of-edessa",
+    "role": "relic"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-the-lekapenoi",
+  "type": "event",
+  "title": "Overthrow of the Lekapenoi",
+  "time": "944-12..945-01",
+  "summary": "Romanos I was deposed by his sons, who were themselves deposed by Constantine VII.",
+  "importance": 5,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "romanos-i-lekapenos",
+    "role": "deposed"
+   },
+   {
+    "key": "constantine-vii",
+    "role": "sole emperor"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-chandax",
+  "type": "event",
+  "title": "Reconquest of Crete",
+  "time": "960-07..961-03-12",
+  "summary": "Nikephoros Phokas besieged Chandax through the winter and took it, ending the Arab emirate of Crete.",
+  "importance": 8,
+  "location": "crete",
+  "participants": [
+   {
+    "key": "nikephoros-ii-phokas",
+    "role": "commander",
+    "side": "Byzantines",
+    "outcome": "won"
+   },
+   {
+    "key": "romanos-ii",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Emirate of Crete",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "emirate-of-crete"
+  ]
+ },
+ {
+  "key": "byzantine-capture-of-aleppo",
+  "type": "event",
+  "title": "Byzantine capture of Aleppo",
+  "time": "962-12",
+  "summary": "Nikephoros Phokas took the lower city of Aleppo and sacked Sayf al-Dawla's palace.",
+  "importance": 6,
+  "location": "aleppo",
+  "participants": [
+   {
+    "key": "nikephoros-ii-phokas",
+    "role": "commander"
+   },
+   {
+    "key": "sayf-al-dawla",
+    "role": "emir"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-nikephoros-ii",
+  "type": "event",
+  "title": "Accession of Nikephoros II Phokas",
+  "time": "963-08-21",
+  "summary": "The army proclaimed Nikephoros emperor; he entered Constantinople and married the widowed empress Theophano.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "nikephoros-ii-phokas",
+    "role": "emperor"
+   },
+   {
+    "key": "theophano-empress",
+    "role": "empress"
+   },
+   {
+    "key": "basil-lekapenos",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-great-lavra",
+  "type": "event",
+  "title": "Founding of the Great Lavra",
+  "time": "963",
+  "summary": "Athanasius founded the first great monastery on Mount Athos with Nikephoros' support.",
+  "importance": 6,
+  "location": "great-lavra",
+  "participants": [
+   {
+    "key": "athanasius-the-athonite",
+    "role": "founder"
+   },
+   {
+    "key": "nikephoros-ii-phokas",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "byzantine-conquest-of-cilicia",
+  "type": "event",
+  "title": "Byzantine conquest of Cilicia",
+  "time": "964..965",
+  "summary": "Nikephoros II took Mopsuestia and Tarsus.",
+  "importance": 6,
+  "location": "cilicia",
+  "participants": [
+   {
+    "key": "nikephoros-ii-phokas",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "byzantine-capture-of-antioch",
+  "type": "event",
+  "title": "Byzantine capture of Antioch",
+  "time": "969-11-02",
+  "summary": "Byzantine troops took Antioch by night, 332 years after its loss to the Arabs.",
+  "importance": 7,
+  "location": "antioch",
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Hamdanids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-nikephoros-ii",
+  "type": "event",
+  "title": "Murder of Nikephoros II",
+  "time": "969-12-16",
+  "summary": "John Tzimiskes and his companions, let into the palace by Theophano, murdered the emperor in his bedchamber.",
+  "importance": 7,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "nikephoros-ii-phokas",
+    "role": "victim"
+   },
+   {
+    "key": "john-i-tzimiskes",
+    "role": "murderer"
+   },
+   {
+    "key": "theophano-empress",
+    "role": "conspirator"
+   }
+  ]
+ },
+ {
+  "key": "tzimiskes-syrian-campaign",
+  "type": "event",
+  "title": "John Tzimiskes' Syrian campaign",
+  "time": "975",
+  "summary": "John I took Damascus' tribute and marched to the edge of Palestine.",
+  "importance": 5,
+  "location": "syria",
+  "participants": [
+   {
+    "key": "john-i-tzimiskes",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-bardas-skleros",
+  "type": "event",
+  "title": "Revolt of Bardas Skleros",
+  "time": "976..979",
+  "summary": "The general Skleros claimed the throne and held Asia Minor until Bardas Phokas beat him.",
+  "importance": 6,
+  "location": "cappadocia",
+  "participants": [
+   {
+    "key": "bardas-skleros",
+    "role": "rebel",
+    "side": "Skleros",
+    "outcome": "lost"
+   },
+   {
+    "key": "bardas-phokas",
+    "role": "loyal general",
+    "side": "Basil II",
+    "outcome": "won"
+   },
+   {
+    "key": "basil-ii",
+    "role": "emperor",
+    "side": "Basil II",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Basil II",
+    "result": "won"
+   },
+   {
+    "name": "Skleros",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-gates-of-trajan",
+  "type": "event",
+  "title": "Battle of the Gates of Trajan",
+  "time": "986-08-22",
+  "summary": "Samuel's Bulgarians ambushed Basil II's army in a pass; the emperor barely escaped.",
+  "importance": 6,
+  "location": "moesia",
+  "participants": [
+   {
+    "key": "samuel-of-bulgaria",
+    "role": "commander",
+    "side": "Bulgarians",
+    "outcome": "won"
+   },
+   {
+    "key": "basil-ii",
+    "role": "commander",
+    "side": "Byzantines",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Bulgarians",
+    "result": "won"
+   },
+   {
+    "name": "Byzantines",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-bardas-phokas",
+  "type": "event",
+  "title": "Revolt of Bardas Phokas",
+  "time": "987..989",
+  "summary": "Bardas Phokas and Skleros rose together; Basil II won with Vladimir's 6,000 Varangians.",
+  "importance": 7,
+  "location": "bithynia",
+  "participants": [
+   {
+    "key": "bardas-phokas",
+    "role": "rebel",
+    "side": "Phokas",
+    "outcome": "lost"
+   },
+   {
+    "key": "basil-ii",
+    "role": "emperor",
+    "side": "Basil II",
+    "outcome": "won"
+   },
+   {
+    "key": "vladimir-the-great",
+    "role": "ally",
+    "side": "Basil II",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Basil II",
+    "result": "won"
+   },
+   {
+    "name": "Phokas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-abydos-989",
+  "type": "event",
+  "title": "Battle of Abydos",
+  "time": "989-04-18",
+  "summary": "Bardas Phokas charged Basil II and fell dead from his horse, ending the rebellion.",
+  "importance": 5,
+  "location": "hellespontine-phrygia",
+  "parent": "revolt-of-bardas-phokas",
+  "participants": [
+   {
+    "key": "basil-ii",
+    "role": "commander",
+    "side": "Basil II",
+    "outcome": "won"
+   },
+   {
+    "key": "bardas-phokas",
+    "role": "commander",
+    "side": "Phokas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Basil II",
+    "result": "won"
+   },
+   {
+    "name": "Phokas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "basils-bulgarian-war",
+  "type": "event",
+  "title": "Basil II's war against Bulgaria",
+  "time": "976..1018",
+  "summary": "Forty years of war between Basil II and the Cometopuli ended with the conquest of Bulgaria.",
+  "importance": 8,
+  "location": "macedonia",
+  "participants": [
+   {
+    "key": "basil-ii",
+    "role": "commander",
+    "side": "Byzantines",
+    "outcome": "won"
+   },
+   {
+    "key": "samuel-of-bulgaria",
+    "role": "commander",
+    "side": "Bulgarians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Bulgarians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-spercheios",
+  "type": "event",
+  "title": "Battle of Spercheios",
+  "time": "997",
+  "summary": "Nikephoros Ouranos surprised Samuel's army at the Spercheios river in Greece; Samuel escaped wounded.",
+  "importance": 5,
+  "location": "thessaly",
+  "parent": "basils-bulgarian-war",
+  "participants": [
+   {
+    "key": "samuel-of-bulgaria",
+    "role": "commander",
+    "side": "Bulgarians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Bulgarians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "rise-of-bogomilism",
+  "type": "event",
+  "title": "Rise of Bogomilism",
+  "time": "c.950",
+  "summary": "The priest Bogomil preached a dualist faith rejecting the Church, the sacraments and the state.",
+  "importance": 6,
+  "status": "draft",
+  "location": "macedonia",
+  "participants": [
+   {
+    "key": "bogomil",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "conquest-of-eastern-bulgaria",
+  "type": "event",
+  "title": "Byzantine annexation of eastern Bulgaria",
+  "time": "971",
+  "summary": "John Tzimiskes took Preslav, carried Tsar Boris II to Constantinople and annexed the eastern Bulgarian lands.",
+  "importance": 6,
+  "location": "preslav",
+  "participants": [
+   {
+    "key": "john-i-tzimiskes",
+    "role": "emperor"
+   },
+   {
+    "key": "boris-ii-of-bulgaria",
+    "role": "deposed tsar"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-raqqada",
+  "type": "event",
+  "title": "Capture of Raqqada",
+  "time": "909-03-30",
+  "summary": "Abu Abd Allah al-Shi'i's Kutama Berbers took Raqqada; the last Aghlabid fled to the east.",
+  "importance": 7,
+  "location": "raqqada",
+  "participants": [
+   {
+    "key": "abu-abd-allah-al-shii",
+    "role": "commander"
+   }
+  ],
+  "ends": [
+   "aghlabid-emirate"
+  ]
+ },
+ {
+  "key": "proclamation-of-al-mahdi",
+  "type": "event",
+  "title": "Proclamation of al-Mahdi",
+  "time": "910-01-20",
+  "summary": "Released from prison at Sijilmasa, Abd Allah al-Mahdi entered Raqqada and was proclaimed caliph and imam; the Fatimid caliphate began.",
+  "importance": 8,
+  "location": "raqqada",
+  "participants": [
+   {
+    "key": "abd-allah-al-mahdi",
+    "role": "proclaimed caliph"
+   },
+   {
+    "key": "abu-abd-allah-al-shii",
+    "role": "missionary"
+   }
+  ],
+  "starts": [
+   "fatimid-caliphate"
+  ],
+  "causes": [
+   "capture-of-raqqada"
+  ]
+ },
+ {
+  "key": "founding-of-mahdia",
+  "type": "event",
+  "title": "Founding of Mahdia",
+  "time": "916..921",
+  "summary": "Al-Mahdi built a fortified capital on a peninsula of the Tunisian coast.",
+  "importance": 6,
+  "location": "mahdia",
+  "participants": [
+   {
+    "key": "abd-allah-al-mahdi",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "fatimid-invasions-of-egypt",
+  "type": "event",
+  "title": "Fatimid invasions of Egypt",
+  "time": "914..921",
+  "summary": "Al-Qa'im twice took Alexandria but was driven back by Mu'nis.",
+  "importance": 5,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "al-qaim-bi-amr-allah",
+    "role": "commander",
+    "side": "Fatimids",
+    "outcome": "lost"
+   },
+   {
+    "key": "munis-al-muzaffar",
+    "role": "commander",
+    "side": "Abbasids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Fatimids",
+    "result": "lost"
+   },
+   {
+    "name": "Abbasids",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-abu-yazid",
+  "type": "event",
+  "title": "Revolt of Abu Yazid",
+  "time": "943..947-08-24",
+  "summary": "The Kharijite Abu Yazid overran Ifriqiya and besieged Mahdia before al-Mansur defeated him.",
+  "importance": 7,
+  "location": "ifriqiya",
+  "participants": [
+   {
+    "key": "abu-yazid",
+    "role": "rebel",
+    "side": "Kharijites",
+    "outcome": "lost"
+   },
+   {
+    "key": "al-qaim-bi-amr-allah",
+    "role": "caliph",
+    "side": "Fatimids",
+    "outcome": "won"
+   },
+   {
+    "key": "al-mansur-bi-nasr-allah",
+    "role": "caliph",
+    "side": "Fatimids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Fatimids",
+    "result": "won"
+   },
+   {
+    "name": "Kharijites",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "fatimid-conquest-of-egypt",
+  "type": "event",
+  "title": "Fatimid conquest of Egypt",
+  "time": "969-02..969-07-11",
+  "summary": "Jawhar led 100,000 men into Egypt, weakened by famine and Kafur's death; Fustat surrendered and he founded Cairo beside it.",
+  "importance": 9,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "jawhar-al-siqilli",
+    "role": "commander",
+    "side": "Fatimids",
+    "outcome": "won"
+   },
+   {
+    "key": "al-muizz-li-din-allah",
+    "role": "caliph",
+    "side": "Fatimids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Fatimids",
+    "result": "won",
+    "forces": 100000
+   },
+   {
+    "name": "Ikhshidids",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "ikhshidid-state"
+  ]
+ },
+ {
+  "key": "founding-of-cairo",
+  "type": "event",
+  "title": "Founding of Cairo",
+  "time": "969-07-11",
+  "summary": "Jawhar laid out al-Qahira, the 'Victorious', as a palace city for the Fatimid caliph.",
+  "importance": 9,
+  "location": "cairo",
+  "participants": [
+   {
+    "key": "jawhar-al-siqilli",
+    "role": "founder"
+   }
+  ],
+  "causes": [
+   "fatimid-conquest-of-egypt"
+  ]
+ },
+ {
+  "key": "founding-of-al-azhar",
+  "type": "event",
+  "title": "Founding of al-Azhar",
+  "time": "970-04-09",
+  "summary": "Jawhar began the great mosque of al-Azhar, finished in 972, which became a centre of learning.",
+  "importance": 7,
+  "location": "al-azhar",
+  "participants": [
+   {
+    "key": "jawhar-al-siqilli",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "al-muizz-enters-cairo",
+  "type": "event",
+  "title": "Al-Mu'izz moves to Cairo",
+  "time": "973-06",
+  "summary": "The Fatimid caliph left Ifriqiya to Buluggin ibn Ziri and settled in Cairo.",
+  "importance": 6,
+  "location": "cairo",
+  "participants": [
+   {
+    "key": "al-muizz-li-din-allah",
+    "role": "caliph"
+   },
+   {
+    "key": "buluggin-ibn-ziri",
+    "role": "governor left behind"
+   }
+  ],
+  "starts": [
+   "zirid-emirate"
+  ]
+ },
+ {
+  "key": "execution-of-al-hallaj",
+  "type": "event",
+  "title": "Execution of al-Hallaj",
+  "time": "922-03-31",
+  "summary": "After years of imprisonment the mystic al-Hallaj was flogged, mutilated and executed in Baghdad.",
+  "importance": 7,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "al-hallaj",
+    "role": "executed"
+   },
+   {
+    "key": "al-muqtadir",
+    "role": "caliph"
+   },
+   {
+    "key": "ali-ibn-isa",
+    "role": "vizier"
+   }
+  ]
+ },
+ {
+  "key": "embassy-of-ibn-fadlan",
+  "type": "event",
+  "title": "Embassy of Ibn Fadlan to the Volga Bulgars",
+  "time": "921-06..922-05",
+  "summary": "The caliph sent Ibn Fadlan to instruct the newly converted Volga Bulgars; on the Volga he described a Rus' chieftain's ship funeral.",
+  "importance": 7,
+  "location": "bolghar",
+  "participants": [
+   {
+    "key": "ibn-fadlan",
+    "role": "envoy"
+   },
+   {
+    "key": "al-muqtadir",
+    "role": "sender"
+   }
+  ],
+  "things": [
+   {
+    "key": "risala-of-ibn-fadlan",
+    "role": "account"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-the-volga-bulgars",
+  "type": "event",
+  "title": "Conversion of the Volga Bulgars",
+  "time": "922-05",
+  "summary": "Almish, king of the Volga Bulgars, accepted Islam as the Abbasid embassy arrived.",
+  "importance": 6,
+  "location": "bolghar",
+  "participants": [
+   {
+    "key": "ibn-fadlan",
+    "role": "envoy"
+   }
+  ]
+ },
+ {
+  "key": "qarmatian-attack-on-mecca",
+  "type": "event",
+  "title": "Qarmatian attack on Mecca",
+  "time": "930-01",
+  "summary": "Abu Tahir's Qarmatians massacred pilgrims during the Hajj, threw bodies into the well of Zamzam and carried off the Black Stone, which was returned only in 951.",
+  "importance": 8,
+  "location": "mecca",
+  "participants": [
+   {
+    "key": "abu-tahir-al-jannabi",
+    "role": "commander"
+   }
+  ],
+  "things": [
+   {
+    "key": "black-stone",
+    "role": "stolen"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-al-muqtadir",
+  "type": "event",
+  "title": "Death of al-Muqtadir",
+  "time": "932-11-05",
+  "summary": "The caliph was killed in battle against his own general Mu'nis outside Baghdad.",
+  "importance": 5,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "al-muqtadir",
+    "role": "killed"
+   },
+   {
+    "key": "munis-al-muzaffar",
+    "role": "enemy"
+   }
+  ]
+ },
+ {
+  "key": "creation-of-the-amir-al-umara",
+  "type": "event",
+  "title": "Creation of the office of amir al-umara",
+  "time": "936",
+  "summary": "Al-Radi handed military and civil power to Ibn Ra'iq as 'commander of commanders', ending the caliph's real authority.",
+  "importance": 6,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "al-radi",
+    "role": "caliph"
+   },
+   {
+    "key": "ibn-raiq",
+    "role": "first amir al-umara"
+   }
+  ]
+ },
+ {
+  "key": "buyid-entry-into-baghdad",
+  "type": "event",
+  "title": "Buyid entry into Baghdad",
+  "time": "945-12",
+  "summary": "Ahmad ibn Buya entered Baghdad, was named Mu'izz al-Dawla and soon blinded the caliph al-Mustakfi; the Buyids ruled Iraq for 110 years.",
+  "importance": 8,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "muizz-al-dawla",
+    "role": "conqueror"
+   },
+   {
+    "key": "al-mustakfi",
+    "role": "caliph"
+   }
+  ],
+  "causes": [
+   "creation-of-the-amir-al-umara"
+  ]
+ },
+ {
+  "key": "buyid-conquest-of-fars",
+  "type": "event",
+  "title": "Buyid conquest of Fars",
+  "time": "934",
+  "summary": "Ali ibn Buya took Shiraz and became Imad al-Dawla.",
+  "importance": 6,
+  "location": "shiraz",
+  "participants": [
+   {
+    "key": "imad-al-dawla",
+    "role": "conqueror"
+   }
+  ],
+  "starts": [
+   "buyid-emirate"
+  ]
+ },
+ {
+  "key": "adud-al-dawla-takes-baghdad",
+  "type": "event",
+  "title": "Adud al-Dawla takes Baghdad",
+  "time": "978",
+  "summary": "Adud al-Dawla defeated his cousin Bakhtiyar and united the Buyid lands.",
+  "importance": 6,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "adud-al-dawla",
+    "role": "conqueror"
+   },
+   {
+    "key": "izz-al-dawla",
+    "role": "defeated"
+   }
+  ]
+ },
+ {
+  "key": "wars-of-sayf-al-dawla",
+  "type": "event",
+  "title": "Wars of Sayf al-Dawla against Byzantium",
+  "time": "938..965",
+  "summary": "The Hamdanid emir raided Byzantine Anatolia almost every year, celebrated by al-Mutanabbi.",
+  "importance": 7,
+  "location": "cilicia",
+  "participants": [
+   {
+    "key": "sayf-al-dawla",
+    "role": "commander",
+    "side": "Hamdanids",
+    "outcome": "lost"
+   },
+   {
+    "key": "nikephoros-ii-phokas",
+    "role": "commander",
+    "side": "Byzantines",
+    "outcome": "won"
+   },
+   {
+    "key": "al-mutanabbi",
+    "role": "poet"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hamdanids",
+    "result": "lost"
+   },
+   {
+    "name": "Byzantines",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "proclamation-of-the-caliphate-of-cordoba",
+  "type": "event",
+  "title": "Proclamation of the Caliphate of Córdoba",
+  "time": "929-01-21",
+  "summary": "Abd al-Rahman III took the title of caliph and 'Commander of the Faithful'.",
+  "importance": 8,
+  "location": "cordoba",
+  "participants": [
+   {
+    "key": "abd-al-rahman-iii",
+    "role": "caliph"
+   }
+  ],
+  "starts": [
+   "caliphate-of-cordoba"
+  ],
+  "ends": [
+   "emirate-of-cordoba"
+  ],
+  "causes": [
+   "proclamation-of-al-mahdi"
+  ]
+ },
+ {
+  "key": "building-of-madinat-al-zahra",
+  "type": "event",
+  "title": "Building of Madinat al-Zahra",
+  "time": "936..976",
+  "summary": "Abd al-Rahman III and al-Hakam II built a palace city outside Córdoba.",
+  "importance": 7,
+  "location": "madinat-al-zahra",
+  "participants": [
+   {
+    "key": "abd-al-rahman-iii",
+    "role": "builder"
+   },
+   {
+    "key": "al-hakam-ii",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-bobastro",
+  "type": "event",
+  "title": "Capture of Bobastro",
+  "time": "928-01",
+  "summary": "Abd al-Rahman III took the rebel fortress of the sons of Umar ibn Hafsun.",
+  "importance": 5,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "abd-al-rahman-iii",
+    "role": "besieger"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-valdejunquera",
+  "type": "event",
+  "title": "Battle of Valdejunquera",
+  "time": "920-07-31",
+  "summary": "Abd al-Rahman III defeated Ordoño II of León and Sancho I of Pamplona.",
+  "importance": 5,
+  "location": "pamplona",
+  "participants": [
+   {
+    "key": "abd-al-rahman-iii",
+    "role": "commander",
+    "side": "Córdoba",
+    "outcome": "won"
+   },
+   {
+    "key": "ordono-ii-of-leon",
+    "role": "commander",
+    "side": "Christians",
+    "outcome": "lost"
+   },
+   {
+    "key": "sancho-i-of-pamplona",
+    "role": "commander",
+    "side": "Christians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Córdoba",
+    "result": "won"
+   },
+   {
+    "name": "Christians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-simancas",
+  "type": "event",
+  "title": "Battle of Simancas",
+  "time": "939-08-11",
+  "summary": "Ramiro II of León and his allies routed Abd al-Rahman III, who nearly died and never again led an army in person.",
+  "importance": 7,
+  "location": "simancas",
+  "participants": [
+   {
+    "key": "ramiro-ii-of-leon",
+    "role": "commander",
+    "side": "Christians",
+    "outcome": "won"
+   },
+   {
+    "key": "fernan-gonzalez",
+    "role": "commander",
+    "side": "Christians",
+    "outcome": "won"
+   },
+   {
+    "key": "abd-al-rahman-iii",
+    "role": "commander",
+    "side": "Córdoba",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Christians",
+    "result": "won"
+   },
+   {
+    "name": "Córdoba",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "toda-at-cordoba",
+  "type": "event",
+  "title": "Toda's visit to Córdoba",
+  "time": "958",
+  "summary": "Queen Toda brought her grandson Sancho the Fat to Córdoba, where Hasdai ibn Shaprut cured him and the caliph helped restore him.",
+  "importance": 4,
+  "location": "cordoba",
+  "participants": [
+   {
+    "key": "toda-of-pamplona",
+    "role": "queen"
+   },
+   {
+    "key": "sancho-i-of-leon",
+    "role": "patient"
+   },
+   {
+    "key": "hasdai-ibn-shaprut",
+    "role": "physician"
+   },
+   {
+    "key": "abd-al-rahman-iii",
+    "role": "caliph"
+   }
+  ]
+ },
+ {
+  "key": "almanzor-takes-power",
+  "type": "event",
+  "title": "Almanzor takes power",
+  "time": "978..981",
+  "summary": "Almanzor became hajib, set aside the child caliph and his rival Ghalib, and ruled al-Andalus.",
+  "importance": 6,
+  "location": "cordoba",
+  "participants": [
+   {
+    "key": "almanzor",
+    "role": "usurper"
+   },
+   {
+    "key": "hisham-ii",
+    "role": "caliph"
+   },
+   {
+    "key": "subh",
+    "role": "ally"
+   }
+  ]
+ },
+ {
+  "key": "almanzors-capture-of-barcelona",
+  "type": "event",
+  "title": "Almanzor's capture of Barcelona",
+  "time": "985-07-11",
+  "summary": "Almanzor took and burned Barcelona; Borrell II received no help from the Frankish king.",
+  "importance": 6,
+  "location": "barcelona",
+  "participants": [
+   {
+    "key": "almanzor",
+    "role": "commander"
+   },
+   {
+    "key": "borrell-ii",
+    "role": "count"
+   }
+  ]
+ },
+ {
+  "key": "almanzors-raid-on-santiago",
+  "type": "event",
+  "title": "Almanzor's raid on Santiago de Compostela",
+  "time": "997-08-16",
+  "summary": "Almanzor burned the shrine town of Santiago, sparing only the apostle's tomb, and carried its bells to Córdoba.",
+  "importance": 7,
+  "location": "santiago-de-compostela",
+  "participants": [
+   {
+    "key": "almanzor",
+    "role": "commander"
+   },
+   {
+    "key": "bermudo-ii-of-leon",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-satuq-bughra-khan",
+  "type": "event",
+  "title": "Conversion of Satuq Bughra Khan",
+  "time": "c.934",
+  "summary": "The Kara-Khanid prince of Kashgar accepted Islam, followed by many of his Turks.",
+  "importance": 6,
+  "location": "kashgar",
+  "participants": [
+   {
+    "key": "satuq-bughra-khan",
+    "role": "convert"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-200000-tents",
+  "type": "event",
+  "title": "Conversion of the Turks of 960",
+  "time": "960",
+  "summary": "Ibn Miskawayh reports that '200,000 tents' of Turks accepted Islam, probably the Kara-Khanids.",
+  "importance": 5,
+  "status": "draft",
+  "location": "balasagun"
+ },
+ {
+  "key": "alp-tigin-seizes-ghazni",
+  "type": "event",
+  "title": "Alp Tigin seizes Ghazni",
+  "time": "962",
+  "summary": "The Turkish general Alp Tigin took Ghazni, where his slave Sabuktigin later founded a dynasty.",
+  "importance": 5,
+  "location": "ghazni",
+  "participants": [
+   {
+    "key": "alp-tigin",
+    "role": "conqueror"
+   }
+  ]
+ },
+ {
+  "key": "sabuktigin-defeats-jayapala",
+  "type": "event",
+  "title": "Sabuktigin defeats Jayapala",
+  "time": "c.988",
+  "summary": "Sabuktigin beat the Hindu Shahi king near Laghman and took the land up to the Indus valley.",
+  "importance": 5,
+  "location": "kabul",
+  "participants": [
+   {
+    "key": "sabuktigin",
+    "role": "commander",
+    "side": "Ghaznavids",
+    "outcome": "won"
+   },
+   {
+    "key": "jayapala",
+    "role": "commander",
+    "side": "Hindu Shahis",
+    "outcome": "lost"
+   },
+   {
+    "key": "mahmud-of-ghazni",
+    "role": "young warrior",
+    "side": "Ghaznavids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghaznavids",
+    "result": "won"
+   },
+   {
+    "name": "Hindu Shahis",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "kara-khanid-capture-of-bukhara",
+  "type": "event",
+  "title": "Kara-Khanid capture of Bukhara",
+  "time": "999-10-28",
+  "summary": "Nasr ibn Ali took Bukhara, ending the Samanid state; Mahmud of Ghazni took Khurasan.",
+  "importance": 7,
+  "location": "bukhara",
+  "participants": [
+   {
+    "key": "nasr-ibn-ali",
+    "role": "conqueror"
+   },
+   {
+    "key": "abd-al-malik-ii-samanid",
+    "role": "captive amir"
+   },
+   {
+    "key": "mahmud-of-ghazni",
+    "role": "taker of Khurasan"
+   }
+  ],
+  "ends": [
+   "samanid-state"
+  ]
+ },
+ {
+  "key": "shahnameh-begun",
+  "type": "event",
+  "title": "Ferdowsi begins the Shahnameh",
+  "time": "c.977",
+  "summary": "Ferdowsi took up Daqiqi's unfinished epic of the Iranian kings, finishing it in 1010.",
+  "importance": 6,
+  "location": "khorasan",
+  "participants": [
+   {
+    "key": "ferdowsi",
+    "role": "poet"
+   },
+   {
+    "key": "daqiqi",
+    "role": "predecessor"
+   }
+  ],
+  "things": [
+   {
+    "key": "shahnameh",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "death-of-al-mutanabbi",
+  "type": "event",
+  "title": "Death of al-Mutanabbi",
+  "time": "965-09-28",
+  "summary": "The poet was killed by bandits near Baghdad; legend says a servant shamed him into fighting by quoting his own verse.",
+  "importance": 5,
+  "location": "kufa",
+  "participants": [
+   {
+    "key": "al-mutanabbi",
+    "role": "killed"
+   }
+  ]
+ },
+ {
+  "key": "al-sufi-describes-andromeda",
+  "type": "event",
+  "title": "Al-Sufi's Book of Fixed Stars",
+  "time": "964",
+  "summary": "Al-Sufi completed his star catalogue, recording the 'little cloud' of the Andromeda galaxy.",
+  "importance": 6,
+  "location": "isfahan",
+  "participants": [
+   {
+    "key": "al-sufi",
+    "role": "author"
+   },
+   {
+    "key": "adud-al-dawla",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "book-of-fixed-stars",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "gudits-attack-on-aksum",
+  "type": "event",
+  "title": "Gudit's attack on Aksum",
+  "time": "c.960",
+  "summary": "Ethiopian tradition and an Arabic report tell of a queen who ravaged the Christian kingdom of Aksum about 960.",
+  "importance": 4,
+  "status": "draft",
+  "location": "aksum-highlands",
+  "participants": [
+   {
+    "key": "gudit",
+    "role": "queen"
+   }
+  ]
+ },
+ {
+  "key": "end-of-the-tang",
+  "type": "event",
+  "title": "End of the Tang dynasty",
+  "time": "907-06-06",
+  "summary": "Zhu Wen forced the last Tang emperor to abdicate and founded Later Liang at Kaifeng.",
+  "importance": 9,
+  "location": "bianzhou",
+  "participants": [
+   {
+    "key": "zhu-wen",
+    "role": "usurper"
+   }
+  ],
+  "starts": [
+   "later-liang"
+  ],
+  "ends": [
+   "tang-dynasty"
+  ]
+ },
+ {
+  "key": "abaoji-becomes-emperor",
+  "type": "event",
+  "title": "Abaoji proclaims himself emperor",
+  "time": "916-03-22",
+  "summary": "Yelü Abaoji, khagan of the Khitans since 907, took the title of emperor on the Chinese model, founding the Liao state.",
+  "importance": 7,
+  "location": "shangjing",
+  "participants": [
+   {
+    "key": "yelu-abaoji",
+    "role": "emperor"
+   },
+   {
+    "key": "shulu-ping",
+    "role": "empress"
+   }
+  ],
+  "starts": [
+   "liao-dynasty"
+  ]
+ },
+ {
+  "key": "creation-of-the-khitan-scripts",
+  "type": "event",
+  "title": "Creation of the Khitan scripts",
+  "time": "920..925",
+  "summary": "Abaoji had a large script made (920) and his brother Yelü Diela a small script based on Uyghur.",
+  "importance": 5,
+  "location": "shangjing",
+  "participants": [
+   {
+    "key": "yelu-abaoji",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "khitan-large-script",
+    "role": "script"
+   },
+   {
+    "key": "khitan-small-script",
+    "role": "script"
+   }
+  ]
+ },
+ {
+  "key": "khitan-conquest-of-balhae",
+  "type": "event",
+  "title": "Khitan conquest of Balhae",
+  "time": "925-12..926-02",
+  "summary": "Abaoji took Balhae's capital in a lightning campaign and made it the kingdom of Dongdan under his son Bei.",
+  "importance": 7,
+  "location": "manchuria",
+  "participants": [
+   {
+    "key": "yelu-abaoji",
+    "role": "conqueror",
+    "side": "Khitans",
+    "outcome": "won"
+   },
+   {
+    "key": "yelu-bei",
+    "role": "commander",
+    "side": "Khitans",
+    "outcome": "won"
+   },
+   {
+    "key": "dae-inseon",
+    "role": "king",
+    "side": "Balhae",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khitans",
+    "result": "won"
+   },
+   {
+    "name": "Balhae",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "balhae"
+  ]
+ },
+ {
+  "key": "later-tang-conquest-of-later-liang",
+  "type": "event",
+  "title": "Later Tang conquest of Later Liang",
+  "time": "923-11-23",
+  "summary": "Li Cunxu took Kaifeng in a surprise march; the Liang emperor killed himself.",
+  "importance": 7,
+  "location": "bianzhou",
+  "participants": [
+   {
+    "key": "li-cunxu",
+    "role": "conqueror"
+   },
+   {
+    "key": "zhu-zhen",
+    "role": "last emperor"
+   }
+  ],
+  "starts": [
+   "later-tang"
+  ],
+  "ends": [
+   "later-liang"
+  ]
+ },
+ {
+  "key": "printing-of-the-confucian-classics",
+  "type": "event",
+  "title": "Printing of the Confucian classics",
+  "time": "932..953",
+  "summary": "On Feng Dao's proposal the Directorate of Education printed the classics from woodblocks, the first large official printing.",
+  "importance": 7,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "feng-dao",
+    "role": "promoter"
+   },
+   {
+    "key": "li-siyuan",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "nine-classics-printed",
+    "role": "edition"
+   }
+  ]
+ },
+ {
+  "key": "cession-of-the-sixteen-prefectures",
+  "type": "event",
+  "title": "Cession of the Sixteen Prefectures",
+  "time": "936-11..938",
+  "summary": "Shi Jingtang gave the Khitans the frontier prefectures around Youzhou (Beijing) in return for help in founding Later Jin.",
+  "importance": 7,
+  "location": "sixteen-prefectures",
+  "participants": [
+   {
+    "key": "shi-jingtang",
+    "role": "ceding emperor"
+   },
+   {
+    "key": "yelu-deguang",
+    "role": "Khitan emperor"
+   }
+  ],
+  "starts": [
+   "later-jin"
+  ]
+ },
+ {
+  "key": "fall-of-later-tang",
+  "type": "event",
+  "title": "Shi Jingtang overthrows Later Tang",
+  "time": "936-11..937-01-16",
+  "summary": "With Khitan cavalry Shi Jingtang marched on Luoyang; Li Congke burned himself in his palace.",
+  "importance": 6,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "shi-jingtang",
+    "role": "victor"
+   },
+   {
+    "key": "li-congke",
+    "role": "last emperor"
+   },
+   {
+    "key": "yelu-deguang",
+    "role": "ally"
+   }
+  ],
+  "ends": [
+   "later-tang"
+  ]
+ },
+ {
+  "key": "liao-conquest-of-kaifeng",
+  "type": "event",
+  "title": "Liao conquest of Kaifeng",
+  "time": "947-01",
+  "summary": "Yelü Deguang took Kaifeng, deposed Later Jin and proclaimed the Great Liao, but withdrew in the face of revolts and died on the way.",
+  "importance": 7,
+  "location": "bianzhou",
+  "participants": [
+   {
+    "key": "yelu-deguang",
+    "role": "conqueror"
+   },
+   {
+    "key": "shi-chonggui",
+    "role": "captive emperor"
+   }
+  ],
+  "ends": [
+   "later-jin"
+  ]
+ },
+ {
+  "key": "battle-of-gaoping",
+  "type": "event",
+  "title": "Battle of Gaoping",
+  "time": "954-04",
+  "summary": "Chai Rong of Later Zhou routed the Northern Han and Liao army, rallying his troops in person; Zhao Kuangyin distinguished himself.",
+  "importance": 6,
+  "location": "hedong",
+  "participants": [
+   {
+    "key": "chai-rong",
+    "role": "commander",
+    "side": "Later Zhou",
+    "outcome": "won"
+   },
+   {
+    "key": "zhao-kuangyin",
+    "role": "officer",
+    "side": "Later Zhou",
+    "outcome": "won"
+   },
+   {
+    "key": "liu-chong",
+    "role": "commander",
+    "side": "Northern Han",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Later Zhou",
+    "result": "won"
+   },
+   {
+    "name": "Northern Han and Liao",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "chenqiao-mutiny",
+  "type": "event",
+  "title": "Chenqiao mutiny",
+  "time": "960-02-08",
+  "summary": "The army at Chenqiao wrapped Zhao Kuangyin in the yellow robe; he returned to Kaifeng and founded the Song.",
+  "importance": 9,
+  "location": "bianzhou",
+  "participants": [
+   {
+    "key": "zhao-kuangyin",
+    "role": "proclaimed emperor"
+   },
+   {
+    "key": "zhao-guangyi",
+    "role": "brother"
+   },
+   {
+    "key": "zhao-pu",
+    "role": "adviser"
+   },
+   {
+    "key": "guo-zongxun",
+    "role": "deposed child emperor"
+   }
+  ],
+  "starts": [
+   "song-dynasty"
+  ],
+  "ends": [
+   "later-zhou"
+  ]
+ },
+ {
+  "key": "dissolving-military-power-over-a-cup-of-wine",
+  "type": "event",
+  "title": "Dissolving military power over a cup of wine",
+  "time": "961",
+  "summary": "Song Taizu persuaded his generals to give up their commands for rich retirement at a banquet.",
+  "importance": 6,
+  "location": "bianzhou",
+  "participants": [
+   {
+    "key": "zhao-kuangyin",
+    "role": "emperor"
+   },
+   {
+    "key": "zhao-pu",
+    "role": "adviser"
+   }
+  ]
+ },
+ {
+  "key": "song-reunification-wars",
+  "type": "event",
+  "title": "Song wars of reunification",
+  "time": "963..979",
+  "summary": "The Song conquered Jingnan, Chu, Later Shu, Southern Han, Southern Tang, Wuyue and Northern Han.",
+  "importance": 8,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "zhao-kuangyin",
+    "role": "emperor"
+   },
+   {
+    "key": "zhao-guangyi",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "song-conquest-of-later-shu",
+  "type": "event",
+  "title": "Song conquest of Later Shu",
+  "time": "964-12..965-02",
+  "summary": "Song armies took Chengdu in 66 days; Meng Chang surrendered.",
+  "importance": 6,
+  "location": "chengdu",
+  "parent": "song-reunification-wars",
+  "participants": [
+   {
+    "key": "meng-chang",
+    "role": "surrendered"
+   },
+   {
+    "key": "zhao-kuangyin",
+    "role": "emperor"
+   }
+  ],
+  "ends": [
+   "later-shu"
+  ]
+ },
+ {
+  "key": "song-conquest-of-southern-han",
+  "type": "event",
+  "title": "Song conquest of Southern Han",
+  "time": "970..971-03",
+  "summary": "Song troops took Guangzhou; Liu Chang surrendered.",
+  "importance": 5,
+  "location": "guangzhou",
+  "parent": "song-reunification-wars",
+  "participants": [
+   {
+    "key": "liu-chang-southern-han",
+    "role": "surrendered"
+   }
+  ],
+  "ends": [
+   "southern-han"
+  ]
+ },
+ {
+  "key": "song-conquest-of-southern-tang",
+  "type": "event",
+  "title": "Song conquest of Southern Tang",
+  "time": "974..975-12",
+  "summary": "After a year-long campaign with a pontoon bridge across the Yangzi, the Song took Jinling and captured Li Yu.",
+  "importance": 7,
+  "location": "jinling",
+  "parent": "song-reunification-wars",
+  "participants": [
+   {
+    "key": "li-yu",
+    "role": "captured king"
+   },
+   {
+    "key": "zhao-kuangyin",
+    "role": "emperor"
+   }
+  ],
+  "ends": [
+   "southern-tang"
+  ]
+ },
+ {
+  "key": "song-conquest-of-northern-han",
+  "type": "event",
+  "title": "Song conquest of Northern Han",
+  "time": "979-02..979-06",
+  "summary": "Song Taizong besieged Taiyuan, beat a Liao relief army and took the last of the Ten Kingdoms.",
+  "importance": 6,
+  "location": "taiyuan",
+  "parent": "song-reunification-wars",
+  "participants": [
+   {
+    "key": "zhao-guangyi",
+    "role": "emperor"
+   }
+  ],
+  "ends": [
+   "northern-han"
+  ]
+ },
+ {
+  "key": "battle-of-gaoliang-river",
+  "type": "event",
+  "title": "Battle of Gaoliang River",
+  "time": "979-08",
+  "summary": "Song Taizong's attempt to take Youzhou ended in a rout by Yelü Xiuge; the emperor fled in a donkey cart.",
+  "importance": 6,
+  "location": "youzhou",
+  "participants": [
+   {
+    "key": "zhao-guangyi",
+    "role": "commander",
+    "side": "Song",
+    "outcome": "lost"
+   },
+   {
+    "key": "yelu-xiuge",
+    "role": "commander",
+    "side": "Liao",
+    "outcome": "won"
+   },
+   {
+    "key": "liao-jingzong",
+    "role": "emperor",
+    "side": "Liao",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Song",
+    "result": "lost"
+   },
+   {
+    "name": "Liao",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "yongxi-campaign",
+  "type": "event",
+  "title": "Yongxi northern campaign",
+  "time": "986",
+  "summary": "A threefold Song invasion of the Sixteen Prefectures was defeated by the Liao under Xiao Chuo and Yelü Xiuge.",
+  "importance": 5,
+  "location": "sixteen-prefectures",
+  "participants": [
+   {
+    "key": "zhao-guangyi",
+    "role": "emperor",
+    "side": "Song",
+    "outcome": "lost"
+   },
+   {
+    "key": "xiao-chuo",
+    "role": "regent",
+    "side": "Liao",
+    "outcome": "won"
+   },
+   {
+    "key": "yelu-xiuge",
+    "role": "commander",
+    "side": "Liao",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Song",
+    "result": "lost"
+   },
+   {
+    "name": "Liao",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "compilation-of-the-taiping-yulan",
+  "type": "event",
+  "title": "Compilation of the Taiping Yulan",
+  "time": "977..983",
+  "summary": "Li Fang and other scholars compiled an encyclopedia of 1,000 chapters for Song Taizong.",
+  "importance": 5,
+  "location": "bianzhou",
+  "participants": [
+   {
+    "key": "zhao-guangyi",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "taiping-yulan",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-wang-xiaobo-and-li-shun",
+  "type": "event",
+  "title": "Revolt of Wang Xiaobo and Li Shun",
+  "time": "993..995",
+  "summary": "Tea farmers of Sichuan rose with the slogan 'equalise rich and poor' and briefly took Chengdu.",
+  "importance": 5,
+  "location": "chengdu",
+  "sides": [
+   {
+    "name": "Rebels",
+    "result": "lost"
+   },
+   {
+    "name": "Song",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "palace-examination-instituted",
+  "type": "event",
+  "title": "Song palace examination",
+  "time": "973",
+  "summary": "Taizu began examining the top candidates himself, making the emperor the final examiner.",
+  "importance": 5,
+  "location": "bianzhou",
+  "participants": [
+   {
+    "key": "zhao-kuangyin",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "song-examination-reform",
+    "role": "reform"
+   }
+  ]
+ },
+ {
+  "key": "wang-geon-overthrows-gung-ye",
+  "type": "event",
+  "title": "Wang Geon overthrows Gung Ye",
+  "time": "918-07-30",
+  "summary": "The generals of Taebong deposed the tyrannical Gung Ye and made Wang Geon king of Goryeo.",
+  "importance": 7,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "wang-geon",
+    "role": "new king"
+   },
+   {
+    "key": "gung-ye",
+    "role": "deposed"
+   }
+  ],
+  "starts": [
+   "goryeo"
+  ],
+  "ends": [
+   "taebong"
+  ]
+ },
+ {
+  "key": "later-baekje-raid-on-gyeongju",
+  "type": "event",
+  "title": "Later Baekje raid on Gyeongju",
+  "time": "927-11",
+  "summary": "Gyeon Hwon surprised the Silla capital, forced King Gyeongae to kill himself and set up Gyeongsun.",
+  "importance": 5,
+  "location": "gyeongju",
+  "participants": [
+   {
+    "key": "gyeon-hwon",
+    "role": "raider"
+   },
+   {
+    "key": "gyeongae-of-silla",
+    "role": "victim"
+   },
+   {
+    "key": "gyeongsun-of-silla",
+    "role": "new king"
+   }
+  ]
+ },
+ {
+  "key": "surrender-of-silla",
+  "type": "event",
+  "title": "Surrender of Silla",
+  "time": "935-11",
+  "summary": "King Gyeongsun gave Silla to Wang Geon after almost a thousand years.",
+  "importance": 7,
+  "location": "gyeongju",
+  "participants": [
+   {
+    "key": "gyeongsun-of-silla",
+    "role": "surrendering king"
+   },
+   {
+    "key": "wang-geon",
+    "role": "receiving king"
+   }
+  ],
+  "ends": [
+   "silla"
+  ]
+ },
+ {
+  "key": "battle-of-illicheon",
+  "type": "event",
+  "title": "Battle of Illicheon",
+  "time": "936-09",
+  "summary": "Wang Geon, guided by the deposed Gyeon Hwon, destroyed Singeom's army and reunited Korea.",
+  "importance": 6,
+  "location": "baekje-region",
+  "participants": [
+   {
+    "key": "wang-geon",
+    "role": "commander",
+    "side": "Goryeo",
+    "outcome": "won"
+   },
+   {
+    "key": "gyeon-hwon",
+    "role": "adviser",
+    "side": "Goryeo",
+    "outcome": "won"
+   },
+   {
+    "key": "singeom",
+    "role": "commander",
+    "side": "Later Baekje",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goryeo",
+    "result": "won"
+   },
+   {
+    "name": "Later Baekje",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "later-baekje"
+  ]
+ },
+ {
+  "key": "goryeo-examinations-begun",
+  "type": "event",
+  "title": "First Goryeo civil service examination",
+  "time": "958",
+  "summary": "Gwangjong held the first examination on Shuang Ji's advice.",
+  "importance": 6,
+  "location": "gaeseong",
+  "participants": [
+   {
+    "key": "gwangjong-of-goryeo",
+    "role": "king"
+   },
+   {
+    "key": "shuang-ji",
+    "role": "adviser"
+   }
+  ],
+  "things": [
+   {
+    "key": "gwageo",
+    "role": "institution"
+   }
+  ]
+ },
+ {
+  "key": "first-khitan-invasion-of-goryeo",
+  "type": "event",
+  "title": "First Khitan invasion of Goryeo",
+  "time": "993",
+  "summary": "A Liao army invaded; Seo Hui negotiated its withdrawal and Goryeo's control of the lands south of the Yalu.",
+  "importance": 6,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "seo-hui",
+    "role": "negotiator",
+    "side": "Goryeo",
+    "outcome": "won"
+   },
+   {
+    "key": "seongjong-of-goryeo",
+    "role": "king",
+    "side": "Goryeo",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goryeo",
+    "result": "won"
+   },
+   {
+    "name": "Liao",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "compilation-of-the-kokinshu",
+  "type": "event",
+  "title": "Compilation of the Kokinshū",
+  "time": "c.905",
+  "summary": "Emperor Daigo ordered Ki no Tsurayuki and others to compile the first imperial anthology of waka.",
+  "importance": 7,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "ki-no-tsurayuki",
+    "role": "compiler"
+   },
+   {
+    "key": "daigo",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "kokinshu",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "rebellion-of-taira-no-masakado",
+  "type": "event",
+  "title": "Rebellion of Taira no Masakado",
+  "time": "939..940-03-30",
+  "summary": "Masakado seized the Kantō provinces and called himself 'new emperor' before being killed by Sadamori and Hidesato.",
+  "importance": 7,
+  "location": "kanto",
+  "participants": [
+   {
+    "key": "taira-no-masakado",
+    "role": "rebel",
+    "side": "Masakado",
+    "outcome": "lost"
+   },
+   {
+    "key": "taira-no-sadamori",
+    "role": "loyal warrior",
+    "side": "Court",
+    "outcome": "won"
+   },
+   {
+    "key": "emperor-suzaku",
+    "role": "emperor",
+    "side": "Court",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Court",
+    "result": "won"
+   },
+   {
+    "name": "Masakado",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "rebellion-of-fujiwara-no-sumitomo",
+  "type": "event",
+  "title": "Rebellion of Fujiwara no Sumitomo",
+  "time": "939..941-07",
+  "summary": "Sumitomo's pirates raided the Inland Sea and burned Dazaifu before he was caught.",
+  "importance": 5,
+  "location": "dazaifu",
+  "participants": [
+   {
+    "key": "fujiwara-no-sumitomo",
+    "role": "rebel",
+    "side": "Pirates",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Court",
+    "result": "won"
+   },
+   {
+    "name": "Pirates",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "kanna-incident",
+  "type": "event",
+  "title": "Abdication of Emperor Kazan",
+  "time": "986-08-05",
+  "summary": "Fujiwara no Kaneie's son led the grieving emperor to a temple to become a monk; Kaneie's grandson Ichijō took the throne.",
+  "importance": 5,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "emperor-kazan",
+    "role": "abdicated"
+   },
+   {
+    "key": "fujiwara-no-kaneie",
+    "role": "schemer"
+   },
+   {
+    "key": "emperor-ichijo",
+    "role": "new emperor"
+   }
+  ]
+ },
+ {
+  "key": "kitano-shrine-founded",
+  "type": "event",
+  "title": "Founding of the Kitano shrine",
+  "time": "947",
+  "summary": "A shrine was built in Kyoto to appease the angry spirit of Sugawara no Michizane, later worshipped as Tenjin.",
+  "importance": 5,
+  "location": "heian-kyo"
+ },
+ {
+  "key": "genshin-writes-the-ojoyoshu",
+  "type": "event",
+  "title": "Genshin writes the Ōjōyōshū",
+  "time": "985",
+  "summary": "Genshin completed his guide to rebirth in the Pure Land.",
+  "importance": 6,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "genshin",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "ojoyoshu",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-bach-dang-938",
+  "type": "event",
+  "title": "Battle of Bạch Đằng",
+  "time": "938",
+  "summary": "Ngô Quyền planted iron-tipped stakes in the river bed and destroyed the Southern Han fleet at low tide, ending a thousand years of Chinese rule.",
+  "importance": 9,
+  "location": "bach-dang",
+  "participants": [
+   {
+    "key": "ngo-quyen",
+    "role": "commander",
+    "side": "Vietnamese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vietnamese",
+    "result": "won"
+   },
+   {
+    "name": "Southern Han",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "ngo-dynasty"
+  ]
+ },
+ {
+  "key": "anarchy-of-the-twelve-warlords",
+  "type": "event",
+  "title": "Anarchy of the Twelve Warlords",
+  "time": "944..968",
+  "summary": "After Ngô Quyền's death Vietnam split among twelve lords until Đinh Bộ Lĩnh beat them.",
+  "importance": 5,
+  "location": "dai-viet-region",
+  "participants": [
+   {
+    "key": "dinh-bo-linh",
+    "role": "victor"
+   }
+  ]
+ },
+ {
+  "key": "dinh-bo-linh-proclaims-dai-co-viet",
+  "type": "event",
+  "title": "Đinh Bộ Lĩnh proclaims Đại Cồ Việt",
+  "time": "968",
+  "summary": "Đinh Bộ Lĩnh took the title of emperor and named his state Đại Cồ Việt, with its capital at Hoa Lư.",
+  "importance": 7,
+  "location": "hoa-lu",
+  "participants": [
+   {
+    "key": "dinh-bo-linh",
+    "role": "emperor"
+   }
+  ],
+  "starts": [
+   "dai-co-viet"
+  ]
+ },
+ {
+  "key": "song-invasion-of-dai-co-viet",
+  "type": "event",
+  "title": "Song invasion of Đại Cồ Việt",
+  "time": "980..981",
+  "summary": "Lê Hoàn took the throne and repulsed the Song at the Bạch Đằng and Chi Lăng.",
+  "importance": 6,
+  "location": "bach-dang",
+  "participants": [
+   {
+    "key": "le-hoan",
+    "role": "commander",
+    "side": "Vietnamese",
+    "outcome": "won"
+   },
+   {
+    "key": "duong-van-nga",
+    "role": "empress",
+    "side": "Vietnamese",
+    "outcome": "won"
+   },
+   {
+    "key": "zhao-guangyi",
+    "role": "emperor",
+    "side": "Song",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vietnamese",
+    "result": "won"
+   },
+   {
+    "name": "Song",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "le-hoan-sacks-indrapura",
+  "type": "event",
+  "title": "Lê Hoàn sacks the Cham capital",
+  "time": "982",
+  "summary": "Lê Hoàn took and razed Indrapura, killing the Cham king.",
+  "importance": 5,
+  "location": "indrapura",
+  "participants": [
+   {
+    "key": "le-hoan",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "rashtrakuta-capture-of-kannauj",
+  "type": "event",
+  "title": "Rashtrakuta capture of Kannauj",
+  "time": "916",
+  "summary": "Indra III crossed the Yamuna and sacked the Pratihara capital Kannauj.",
+  "importance": 6,
+  "location": "kannauj",
+  "participants": [
+   {
+    "key": "indra-iii",
+    "role": "commander"
+   },
+   {
+    "key": "mahipala-i",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "chola-capture-of-madurai",
+  "type": "event",
+  "title": "Chola capture of Madurai",
+  "time": "c.910",
+  "summary": "Parantaka I defeated the Pandyas and took the title 'taker of Madurai'.",
+  "importance": 5,
+  "location": "madurai",
+  "participants": [
+   {
+    "key": "parantaka-i",
+    "role": "conqueror"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-takkolam",
+  "type": "event",
+  "title": "Battle of Takkolam",
+  "time": "949",
+  "summary": "Krishna III's Rashtrakutas killed the Chola crown prince Rajaditya on his elephant and overran the Chola north.",
+  "importance": 7,
+  "location": "takkolam",
+  "participants": [
+   {
+    "key": "krishna-iii",
+    "role": "commander",
+    "side": "Rashtrakutas",
+    "outcome": "won"
+   },
+   {
+    "key": "parantaka-i",
+    "role": "king",
+    "side": "Cholas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rashtrakutas",
+    "result": "won"
+   },
+   {
+    "name": "Cholas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "paramara-sack-of-manyakheta",
+  "type": "event",
+  "title": "Paramara attack on Manyakheta",
+  "time": "972",
+  "summary": "Siyaka of Malwa sacked the Rashtrakuta capital.",
+  "importance": 5,
+  "location": "manyakheta",
+  "participants": [
+   {
+    "key": "khottiga",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "tailapa-overthrows-the-rashtrakutas",
+  "type": "event",
+  "title": "Tailapa overthrows the Rashtrakutas",
+  "time": "973..974",
+  "summary": "Tailapa II deposed Karka II and founded the Western Chalukya empire.",
+  "importance": 6,
+  "location": "manyakheta",
+  "participants": [
+   {
+    "key": "tailapa-ii",
+    "role": "usurper"
+   },
+   {
+    "key": "karka-ii",
+    "role": "deposed"
+   }
+  ],
+  "starts": [
+   "western-chalukya-empire"
+  ],
+  "ends": [
+   "rashtrakuta-empire"
+  ]
+ },
+ {
+  "key": "execution-of-munja",
+  "type": "event",
+  "title": "Execution of Munja",
+  "time": "c.994",
+  "summary": "Tailapa II captured and executed the Paramara king Munja.",
+  "importance": 4,
+  "location": "kalyani",
+  "participants": [
+   {
+    "key": "munja",
+    "role": "executed"
+   },
+   {
+    "key": "tailapa-ii",
+    "role": "captor"
+   }
+  ]
+ },
+ {
+  "key": "dedication-of-the-lakshmana-temple",
+  "type": "event",
+  "title": "Dedication of the Lakshmana temple",
+  "time": "954",
+  "summary": "Yashovarman's son Dhanga dedicated the Lakshmana temple at Khajuraho.",
+  "importance": 6,
+  "location": "lakshmana-temple",
+  "participants": [
+   {
+    "key": "dhanga",
+    "role": "dedicator"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-rajaraja-i",
+  "type": "event",
+  "title": "Accession of Rajaraja I",
+  "time": "985",
+  "summary": "Arumolivarman took the throne as Rajaraja, beginning the Chola imperial age.",
+  "importance": 7,
+  "location": "thanjavur",
+  "participants": [
+   {
+    "key": "rajaraja-i",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "chola-conquest-of-anuradhapura",
+  "type": "event",
+  "title": "Chola conquest of Anuradhapura",
+  "time": "993",
+  "summary": "Rajaraja's army sacked Anuradhapura and annexed northern Lanka; the capital moved to Polonnaruwa.",
+  "importance": 6,
+  "location": "anuradhapura",
+  "participants": [
+   {
+    "key": "rajaraja-i",
+    "role": "conqueror"
+   }
+  ],
+  "places": [
+   {
+    "key": "polonnaruwa",
+    "role": "new capital"
+   }
+  ]
+ },
+ {
+  "key": "didda-takes-the-throne",
+  "type": "event",
+  "title": "Didda takes the throne of Kashmir",
+  "time": "980",
+  "summary": "After having her grandsons killed, Didda ruled Kashmir in her own name.",
+  "importance": 5,
+  "location": "kashmir",
+  "participants": [
+   {
+    "key": "didda",
+    "role": "queen"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-koh-ker",
+  "type": "event",
+  "title": "Founding of Koh Ker",
+  "time": "928",
+  "summary": "Jayavarman IV ruled from Koh Ker, where he built the seven-tiered Prasat Thom.",
+  "importance": 6,
+  "location": "koh-ker",
+  "participants": [
+   {
+    "key": "jayavarman-iv",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "dedication-of-pre-rup",
+  "type": "event",
+  "title": "Dedication of Pre Rup",
+  "time": "961",
+  "summary": "Rajendravarman II dedicated his state temple at Angkor.",
+  "importance": 5,
+  "location": "pre-rup",
+  "participants": [
+   {
+    "key": "rajendravarman-ii",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "dedication-of-banteay-srei",
+  "type": "event",
+  "title": "Dedication of Banteay Srei",
+  "time": "967-04-27",
+  "summary": "Yajnavaraha consecrated the small pink sandstone temple to Shiva north-east of Angkor.",
+  "importance": 6,
+  "location": "banteay-srei",
+  "participants": [
+   {
+    "key": "yajnavaraha",
+    "role": "founder"
+   },
+   {
+    "key": "jayavarman-v",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "banteay-srei-carvings",
+    "role": "carvings"
+   }
+  ]
+ },
+ {
+  "key": "move-of-the-javanese-court-east",
+  "type": "event",
+  "title": "Mpu Sindok moves the court to East Java",
+  "time": "929",
+  "summary": "The Mataram court left Central Java for the Brantas valley in East Java, perhaps after an eruption of Merapi.",
+  "importance": 6,
+  "status": "draft",
+  "location": "east-java",
+  "participants": [
+   {
+    "key": "mpu-sindok",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "javanese-attack-on-srivijaya",
+  "type": "event",
+  "title": "Javanese attack on Srivijaya",
+  "time": "990..992",
+  "summary": "Dharmawangsa of East Java attacked Srivijaya; Srivijaya asked the Song for help.",
+  "importance": 5,
+  "location": "palembang",
+  "participants": [
+   {
+    "key": "dharmawangsa",
+    "role": "commander",
+    "side": "Java",
+    "outcome": "lost"
+   },
+   {
+    "key": "sri-cudamani-warmadewa",
+    "role": "king",
+    "side": "Srivijaya",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Java",
+    "result": "lost"
+   },
+   {
+    "name": "Srivijaya",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "rinchen-zangpo-sent-to-kashmir",
+  "type": "event",
+  "title": "Rinchen Zangpo's mission to Kashmir",
+  "time": "c.975..c.988",
+  "summary": "Yeshe-Ö sent young Tibetans to study in Kashmir; Rinchen Zangpo returned to translate and build temples.",
+  "importance": 6,
+  "location": "kashmir",
+  "participants": [
+   {
+    "key": "rinchen-zangpo",
+    "role": "translator"
+   },
+   {
+    "key": "yeshe-o",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-tholing",
+  "type": "event",
+  "title": "Founding of Tholing monastery",
+  "time": "997",
+  "summary": "Yeshe-Ö founded Tholing in Guge, centre of the second diffusion of Buddhism.",
+  "importance": 5,
+  "location": "tholing",
+  "participants": [
+   {
+    "key": "yeshe-o",
+    "role": "founder"
+   },
+   {
+    "key": "rinchen-zangpo",
+    "role": "translator"
+   }
+  ]
+ },
+ {
+  "key": "exile-of-topiltzin",
+  "type": "event",
+  "title": "Exile of Topiltzin Quetzalcoatl",
+  "time": "c.947",
+  "summary": "In later Aztec tradition the priest-king of Tula was tricked by Tezcatlipoca and left for the east; the story is legendary.",
+  "importance": 4,
+  "status": "draft",
+  "location": "tula",
+  "participants": [
+   {
+    "key": "topiltzin-quetzalcoatl",
+    "role": "exiled"
+   }
+  ]
+ },
+ {
+  "key": "toltec-style-at-chichen-itza",
+  "type": "event",
+  "title": "Toltec style at Chichen Itza",
+  "time": "c.950..c.1050",
+  "summary": "Chichen Itza built the Castillo, the Temple of the Warriors and feathered-serpent columns in a style shared with Tula; how the two cities were linked is debated.",
+  "importance": 5,
+  "status": "draft",
+  "location": "chichen-itza",
+  "places": [
+   {
+    "key": "el-castillo",
+    "role": "pyramid"
+   }
+  ]
+ },
+ {
+  "key": "rise-of-chimor",
+  "type": "event",
+  "title": "Rise of Chimor",
+  "time": "c.900..c.1000",
+  "summary": "The kingdom of Chimor grew around Chan Chan in the Moche valley; its founder Tacaynamo is known only from legend.",
+  "importance": 4,
+  "status": "draft",
+  "location": "chan-chan"
  }
 ]

@@ -1591,5 +1591,380 @@
   "after": [
    "utpala-kingdom"
   ]
+ },
+ {
+  "kind": "merger",
+  "date": "962-02-07",
+  "before": [
+   "east-francia",
+   "kingdom-of-italy"
+  ],
+  "after": [
+   "holy-roman-empire"
+  ],
+  "event": "imperial-coronation-of-otto-i"
+ },
+ {
+  "kind": "succession",
+  "date": "987-07-08",
+  "before": [
+   "west-francia"
+  ],
+  "after": [
+   "kingdom-of-france"
+  ],
+  "event": "election-of-hugh-capet"
+ },
+ {
+  "kind": "succession",
+  "date": "1000-12-25",
+  "before": [
+   "magyar-principality"
+  ],
+  "after": [
+   "kingdom-of-hungary"
+  ],
+  "event": "coronation-of-stephen-i"
+ },
+ {
+  "kind": "succession",
+  "date": "927-07-17",
+  "before": [
+   "kingdom-of-the-anglo-saxons"
+  ],
+  "after": [
+   "kingdom-of-england"
+  ],
+  "event": "aethelstan-takes-york"
+ },
+ {
+  "kind": "absorption",
+  "date": "918",
+  "before": [
+   "mercia"
+  ],
+  "after": [
+   "kingdom-of-the-anglo-saxons"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "954",
+  "before": [
+   "viking-york"
+  ],
+  "after": [
+   "kingdom-of-england"
+  ],
+  "event": "death-of-erik-bloodaxe"
+ },
+ {
+  "kind": "succession",
+  "date": "c.900",
+  "before": [
+   "pictish-kingdom"
+  ],
+  "after": [
+   "kingdom-of-alba"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "925",
+  "before": [
+   "duchy-of-croatia"
+  ],
+  "after": [
+   "kingdom-of-croatia"
+  ]
+ },
+ {
+  "kind": "merger",
+  "date": "933",
+  "before": [
+   "kingdom-of-lower-burgundy",
+   "kingdom-of-upper-burgundy"
+  ],
+  "after": [
+   "kingdom-of-arles"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "929-01-21",
+  "before": [
+   "emirate-of-cordoba"
+  ],
+  "after": [
+   "caliphate-of-cordoba"
+  ],
+  "event": "proclamation-of-the-caliphate-of-cordoba"
+ },
+ {
+  "kind": "absorption",
+  "date": "924-07",
+  "before": [
+   "kingdom-of-asturias"
+  ],
+  "after": [
+   "kingdom-of-leon"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "909-03-30",
+  "before": [
+   "aghlabid-emirate"
+  ],
+  "after": [
+   "fatimid-caliphate"
+  ],
+  "event": "capture-of-raqqada"
+ },
+ {
+  "kind": "absorption",
+  "date": "909-08",
+  "before": [
+   "rustamid-imamate"
+  ],
+  "after": [
+   "fatimid-caliphate"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "969-07",
+  "before": [
+   "ikhshidid-state"
+  ],
+  "after": [
+   "fatimid-caliphate"
+  ],
+  "event": "fatimid-conquest-of-egypt"
+ },
+ {
+  "kind": "absorption",
+  "date": "961-03",
+  "before": [
+   "emirate-of-crete"
+  ],
+  "after": [
+   "eastern-roman-empire"
+  ],
+  "event": "siege-of-chandax"
+ },
+ {
+  "kind": "dissolution",
+  "date": "969",
+  "before": [
+   "khazar-khaganate"
+  ],
+  "after": [],
+  "event": "sviatoslavs-khazar-campaign"
+ },
+ {
+  "kind": "partition",
+  "date": "999-10",
+  "before": [
+   "samanid-state"
+  ],
+  "after": [
+   "kara-khanid-khanate",
+   "ghaznavid-state"
+  ],
+  "event": "kara-khanid-capture-of-bukhara"
+ },
+ {
+  "kind": "succession",
+  "date": "907-06-06",
+  "before": [
+   "tang-dynasty"
+  ],
+  "after": [
+   "later-liang"
+  ],
+  "event": "end-of-the-tang"
+ },
+ {
+  "kind": "absorption",
+  "date": "923-11-24",
+  "before": [
+   "later-liang"
+  ],
+  "after": [
+   "later-tang"
+  ],
+  "event": "later-tang-conquest-of-later-liang"
+ },
+ {
+  "kind": "succession",
+  "date": "923-05-18",
+  "before": [
+   "jin-state-shatuo"
+  ],
+  "after": [
+   "later-tang"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "937-01-17",
+  "before": [
+   "later-tang"
+  ],
+  "after": [
+   "later-jin"
+  ],
+  "event": "fall-of-later-tang"
+ },
+ {
+  "kind": "succession",
+  "date": "947-03-15",
+  "before": [
+   "later-jin"
+  ],
+  "after": [
+   "later-han"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "951-02-18",
+  "before": [
+   "later-han"
+  ],
+  "after": [
+   "later-zhou"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "960-02-09",
+  "before": [
+   "later-zhou"
+  ],
+  "after": [
+   "song-dynasty"
+  ],
+  "event": "chenqiao-mutiny"
+ },
+ {
+  "kind": "succession",
+  "date": "937-11",
+  "before": [
+   "wu-kingdom"
+  ],
+  "after": [
+   "southern-tang"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "965-02",
+  "before": [
+   "later-shu"
+  ],
+  "after": [
+   "song-dynasty"
+  ],
+  "event": "song-conquest-of-later-shu"
+ },
+ {
+  "kind": "absorption",
+  "date": "971-03",
+  "before": [
+   "southern-han"
+  ],
+  "after": [
+   "song-dynasty"
+  ],
+  "event": "song-conquest-of-southern-han"
+ },
+ {
+  "kind": "absorption",
+  "date": "976-01",
+  "before": [
+   "southern-tang"
+  ],
+  "after": [
+   "song-dynasty"
+  ],
+  "event": "song-conquest-of-southern-tang"
+ },
+ {
+  "kind": "absorption",
+  "date": "978-05",
+  "before": [
+   "wuyue"
+  ],
+  "after": [
+   "song-dynasty"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "979-06",
+  "before": [
+   "northern-han"
+  ],
+  "after": [
+   "song-dynasty"
+  ],
+  "event": "song-conquest-of-northern-han"
+ },
+ {
+  "kind": "absorption",
+  "date": "926-02",
+  "before": [
+   "balhae"
+  ],
+  "after": [
+   "liao-dynasty"
+  ],
+  "event": "khitan-conquest-of-balhae"
+ },
+ {
+  "kind": "succession",
+  "date": "918-07-30",
+  "before": [
+   "taebong"
+  ],
+  "after": [
+   "goryeo"
+  ],
+  "event": "wang-geon-overthrows-gung-ye"
+ },
+ {
+  "kind": "absorption",
+  "date": "935-11",
+  "before": [
+   "silla"
+  ],
+  "after": [
+   "goryeo"
+  ],
+  "event": "surrender-of-silla"
+ },
+ {
+  "kind": "absorption",
+  "date": "936-09",
+  "before": [
+   "later-baekje"
+  ],
+  "after": [
+   "goryeo"
+  ],
+  "event": "battle-of-illicheon"
+ },
+ {
+  "kind": "succession",
+  "date": "973",
+  "before": [
+   "rashtrakuta-empire"
+  ],
+  "after": [
+   "western-chalukya-empire"
+  ],
+  "event": "tailapa-overthrows-the-rashtrakutas"
  }
 ]

@@ -47526,5 +47526,8361 @@
     "entry": "human"
    }
   }
+ },
+ {
+  "key": "conrad-i-of-germany",
+  "type": "person",
+  "title": "Conrad I",
+  "time": "c.881..918-12-28",
+  "summary": "Duke of Franconia elected king of the East Franks when the Carolingian line died out; on his deathbed he named his rival Henry of Saxony.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "conradines"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "911-11-15..918-12-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "henry-the-fowler",
+  "type": "person",
+  "title": "Henry I the Fowler",
+  "time": "c.876..936-07-07",
+  "summary": "Duke of Saxony elected king in 919, who built fortified towns, beat the Magyars at Riade (933) and founded the Ottonian dynasty.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ottonians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "919-05..936-07-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "otto-i",
+  "type": "person",
+  "title": "Otto I the Great",
+  "time": "912-11-28..973-05-12",
+  "summary": "Son of Henry I, who crushed rebellious dukes, destroyed the Magyars on the Lechfeld, took the Italian crown and was crowned emperor in 962.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ottonians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "936-07-08..973-05-12"
+    },
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "962-02-07..973-05-12"
+    }
+   ]
+  },
+  "body": "Otto was born in 912, the son of [[henry-the-fowler]] and [[matilda-of-ringelheim]]. Crowned at Aachen in 936 on Charlemagne's throne, he spent his first years subduing revolts by his brothers and the dukes of Franconia, Lotharingia and Bavaria, and then the rising of his own son [[liudolf]] in 953–954.\n\nHe relied on the Church: his brother [[bruno-the-great]] was archbishop of Cologne and duke of Lotharingia, and bishops and abbots, given lands and counties, became pillars of royal government, the so-called 'imperial church system'.\n\nIn 951 he crossed the Alps, married the widowed Queen [[adelaide-of-italy]] and took the Lombard crown. On 10 August 955 he destroyed the Magyar army on the [[battle-of-lechfeld|Lechfeld]] near Augsburg, ending their raids, and the same year beat the Slavs on the Recknitz. His army hailed him as emperor.\n\nOn 2 February 962 [[pope-john-xii]] crowned him emperor in Rome, beginning the line of the Holy Roman emperors that lasted until 1806. He founded the archbishopric of [[magdeburg]] for the conversion of the Slavs (968), deposed John XII, and married his son [[otto-ii]] to the Byzantine princess [[theophanu]]. He died at Memleben in 973."
+ },
+ {
+  "key": "otto-ii",
+  "type": "person",
+  "title": "Otto II",
+  "time": "955..983-12-12",
+  "summary": "Son of Otto I, crowned co-emperor in 967, married to the Byzantine princess Theophanu; routed by the Arabs at Stilo in 982.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ottonians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "973-05-13..983-12-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "otto-iii",
+  "type": "person",
+  "title": "Otto III",
+  "time": "980-07..1002-01-23",
+  "summary": "Son of Otto II and Theophanu, king at three, who dreamed of renewing the Roman empire from Rome with his tutor Gerbert as pope.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ottonians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "983-12-30..1002-01-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "matilda-of-ringelheim",
+  "type": "person",
+  "title": "Matilda of Ringelheim",
+  "time": "c.892..968-03-19",
+  "summary": "Wife of Henry I and mother of Otto I, founder of convents, venerated as a saint.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ottonians"
+   }
+  }
+ },
+ {
+  "key": "adelaide-of-italy",
+  "type": "person",
+  "title": "Adelaide of Italy",
+  "time": "931..999-12-21",
+  "summary": "Burgundian princess, widow of Lothair of Italy, who escaped Berengar's prison, married Otto I and later governed for her grandson Otto III.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ottonians"
+   }
+  }
+ },
+ {
+  "key": "theophanu",
+  "type": "person",
+  "title": "Theophanu",
+  "time": "c.955..991-06-20",
+  "summary": "Byzantine princess, niece of John Tzimiskes, married to Otto II in 972 and regent for Otto III, who brought Byzantine art and manners to the West.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ottonians"
+   }
+  }
+ },
+ {
+  "key": "liudolf",
+  "type": "person",
+  "title": "Liudolf",
+  "time": "930..957-09-11",
+  "summary": "Son of Otto I and duke of Swabia, who rebelled against his father in 953.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ottonians"
+   }
+  }
+ },
+ {
+  "key": "bruno-the-great",
+  "type": "person",
+  "title": "Bruno the Great",
+  "time": "925..965-10-16",
+  "summary": "Youngest brother of Otto I, archbishop of Cologne and duke of Lotharingia, scholar and statesman.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ottonians"
+   }
+  }
+ },
+ {
+  "key": "hrotsvitha",
+  "type": "person",
+  "title": "Hrotsvitha of Gandersheim",
+  "time": "c.935..c.1002",
+  "summary": "Canoness of Gandersheim, the first known poet and dramatist of Germany, author of six Latin plays.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "widukind-of-corvey",
+  "type": "person",
+  "title": "Widukind of Corvey",
+  "time": "c.925..c.973",
+  "summary": "Monk of Corvey who wrote the Deeds of the Saxons.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ulrich-of-augsburg",
+  "type": "person",
+  "title": "Ulrich of Augsburg",
+  "time": "890..973-07-09",
+  "summary": "Bishop who held Augsburg against the Magyars in 955; the first saint canonised by a pope (993).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gerbert-of-aurillac",
+  "type": "person",
+  "title": "Gerbert of Aurillac (Pope Sylvester II)",
+  "time": "c.946..1003-05-12",
+  "summary": "Scholar of Reims who studied in Catalonia, taught the abacus and Arabic numerals, tutored Otto III and became pope in 999.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Sylvester II"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "adalbert-of-prague",
+  "type": "person",
+  "title": "Adalbert of Prague",
+  "time": "c.956..997-04-28",
+  "summary": "Czech bishop of Prague who left his see, preached to the Hungarians and was martyred by the pagan Prussians.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arpad",
+  "type": "person",
+  "title": "Árpád",
+  "time": "c.845..c.907",
+  "summary": "Grand prince of the Magyars who led them into the Carpathian basin in 895; founder of the Árpád dynasty.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   }
+  }
+ },
+ {
+  "key": "bulcsu",
+  "type": "person",
+  "title": "Bulcsú",
+  "time": "c.910..955",
+  "summary": "Magyar chieftain who led raids into the West, captured after the Lechfeld and hanged at Regensburg.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "geza-of-hungary",
+  "type": "person",
+  "title": "Géza",
+  "time": "c.940..997-02-06",
+  "summary": "Grand prince of the Hungarians who made peace with the Ottonians, was baptised and invited missionaries.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   }
+  }
+ },
+ {
+  "key": "stephen-i-of-hungary",
+  "type": "person",
+  "title": "Stephen I of Hungary",
+  "time": "c.975..1038-08-15",
+  "summary": "Son of Géza, baptised Vajk, who crushed the pagan Koppány and was crowned the first Christian king of Hungary at Christmas 1000.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   }
+  }
+ },
+ {
+  "key": "koppany",
+  "type": "person",
+  "title": "Koppány",
+  "time": "c.950..998",
+  "summary": "Pagan kinsman of Géza who claimed the succession by Magyar custom and was defeated and quartered by Stephen.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   }
+  }
+ },
+ {
+  "key": "borivoj-i",
+  "type": "person",
+  "title": "Bořivoj I",
+  "time": "c.852..c.889",
+  "summary": "First historical duke of the Czechs, baptised, by tradition, by Methodius.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "c.870..c.889"
+    }
+   ]
+  }
+ },
+ {
+  "key": "spytihnev-i",
+  "type": "person",
+  "title": "Spytihněv I",
+  "time": "c.875..915",
+  "summary": "Son of Bořivoj, who broke with Moravia and submitted to the East Franks in 895.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "c.894..915"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vratislaus-i",
+  "type": "person",
+  "title": "Vratislaus I",
+  "time": "c.888..921-02-18",
+  "summary": "Brother of Spytihněv, father of Wenceslaus.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "915..921-02-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wenceslaus-i",
+  "type": "person",
+  "title": "Wenceslaus I (Saint Wenceslas)",
+  "time": "c.907..935-10-03",
+  "summary": "Pious duke of Bohemia, murdered by his brother Boleslaus at Stará Boleslav; patron saint of the Czechs and the 'good king' of the carol.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "c.921..935-10-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "boleslaus-i",
+  "type": "person",
+  "title": "Boleslaus I the Cruel",
+  "time": "c.915..972-07-20",
+  "summary": "Brother and murderer of Wenceslaus, who built Bohemia into a strong duchy and fought at the Lechfeld on Otto's side.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "935-10-03..972-07-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "boleslaus-ii",
+  "type": "person",
+  "title": "Boleslaus II the Pious",
+  "time": "c.932..999-02-12",
+  "summary": "Duke under whom the bishopric of Prague was founded (973) and the rival Slavník family destroyed (995).",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "972-07..999-02-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ludmila-of-bohemia",
+  "type": "person",
+  "title": "Ludmila of Bohemia",
+  "time": "c.860..921-09-20",
+  "summary": "Wife of Bořivoj, grandmother and teacher of Wenceslaus, strangled on the orders of her daughter-in-law Drahomíra.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   }
+  }
+ },
+ {
+  "key": "drahomira",
+  "type": "person",
+  "title": "Drahomíra",
+  "time": "c.877..c.935",
+  "summary": "Wife of Vratislaus I and regent for Wenceslaus, accused of Ludmila's murder.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   }
+  }
+ },
+ {
+  "key": "mieszko-i",
+  "type": "person",
+  "title": "Mieszko I",
+  "time": "c.930..992-05-30",
+  "summary": "First historical ruler of Poland, baptised in 966 after marrying the Czech princess Dobrawa; he placed his land under papal protection in the Dagome iudex.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "piasts"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "c.960..992-05-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "boleslaw-i-the-brave",
+  "type": "person",
+  "title": "Bolesław I the Brave",
+  "time": "967..1025-06-17",
+  "summary": "Son of Mieszko, who bought the body of Adalbert, received Otto III at Gniezno in 1000 and was crowned king in 1025.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "piasts"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "992-05-31..1025-04-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dobrawa",
+  "type": "person",
+  "title": "Dobrawa of Bohemia",
+  "time": "c.940..977",
+  "summary": "Daughter of Boleslaus I, whose marriage to Mieszko I in 965 led to the baptism of Poland.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   }
+  }
+ },
+ {
+  "key": "oda-of-haldensleben",
+  "type": "person",
+  "title": "Oda of Haldensleben",
+  "time": "c.955..1023",
+  "summary": "Saxon nun who left her convent to marry Mieszko I.",
+  "importance": 3,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "robert-i-of-france",
+  "type": "person",
+  "title": "Robert I",
+  "time": "c.866..923-06-20",
+  "summary": "Brother of Odo, elected by the nobles against Charles the Simple and killed at Soissons in his hour of victory.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "robertians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "922-07-05..923-06-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rudolph-of-france",
+  "type": "person",
+  "title": "Rudolph",
+  "time": "c.890..936-01-19",
+  "summary": "Duke of Burgundy, son-in-law of Robert I, elected king; he held Charles the Simple prisoner until his death.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "bosonids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "923-07-18..936-01-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "louis-iv-of-france",
+  "type": "person",
+  "title": "Louis IV d'Outremer",
+  "time": "920-09-15..954-09-15",
+  "summary": "Son of Charles the Simple, brought up in England ('from overseas'), restored by Hugh the Great in 936.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "936-06-24..954-09-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "lothair-of-france",
+  "type": "person",
+  "title": "Lothair",
+  "time": "941..986-03-07",
+  "summary": "Son of Louis IV, who tried to win back Lotharingia and raided Aachen in 978.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "954-11-17..986-03-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "louis-v-of-france",
+  "type": "person",
+  "title": "Louis V the Do-Nothing",
+  "time": "c.967..987-05-26",
+  "summary": "Last Carolingian king, killed in a hunting accident.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "986-03-08..987-05-26"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hugh-capet",
+  "type": "person",
+  "title": "Hugh Capet",
+  "time": "c.940..996-10-29",
+  "summary": "Duke of the Franks elected king at Senlis in 987; founder of the Capetian dynasty, which ruled France until 1328 and its branches until 1848.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "capetians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "987-07-08..996-10-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "robert-ii-of-france",
+  "type": "person",
+  "title": "Robert II the Pious",
+  "time": "972-04-01..1031-07-20",
+  "summary": "Son of Hugh Capet, crowned co-king in 987, excommunicated for marrying his cousin Bertha.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "capetians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "996-10-30..1031-07-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hugh-the-great",
+  "type": "person",
+  "title": "Hugh the Great",
+  "time": "c.898..956-06-21",
+  "summary": "Son of Robert I, duke of the Franks and the most powerful man in West Francia, who made and unmade kings.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "robertians"
+   }
+  }
+ },
+ {
+  "key": "rollo",
+  "type": "person",
+  "title": "Rollo",
+  "time": "c.860..c.930",
+  "summary": "Viking leader who received Rouen and the lower Seine from Charles the Simple in 911, was baptised Robert and founded Normandy.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Robert"
+   },
+   {
+    "name": "Hrólfr"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-normandy"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "jarl"
+     },
+     "time": "911..c.927"
+    }
+   ]
+  }
+ },
+ {
+  "key": "william-longsword",
+  "type": "person",
+  "title": "William Longsword",
+  "time": "c.893..942-12-22",
+  "summary": "Son of Rollo, count of Rouen, who added the Cotentin and was murdered by the count of Flanders' men on an island in the Somme.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-normandy"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "c.927..942-12-22"
+    }
+   ]
+  }
+ },
+ {
+  "key": "richard-i-of-normandy",
+  "type": "person",
+  "title": "Richard I the Fearless",
+  "time": "933..996-11-25",
+  "summary": "Son of William Longsword, who held Normandy through a long minority and made it a strong duchy.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-normandy"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "942-12-23..996-11-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "richard-ii-of-normandy",
+  "type": "person",
+  "title": "Richard II the Good",
+  "time": "c.963..1026-08-28",
+  "summary": "Son of Richard I, first to be called duke of Normandy.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-normandy"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "996-11-26..1026-08-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "william-i-of-aquitaine",
+  "type": "person",
+  "title": "William the Pious",
+  "time": "875..918-07-11",
+  "summary": "Duke of Aquitaine who founded the abbey of Cluny in 910, freeing it from all lay and episcopal control.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "berno-of-cluny",
+  "type": "person",
+  "title": "Berno of Cluny",
+  "time": "c.850..927-01-18",
+  "summary": "First abbot of Cluny.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "odo-of-cluny",
+  "type": "person",
+  "title": "Odo of Cluny",
+  "time": "c.878..942-11-23",
+  "summary": "Second abbot of Cluny, who spread its reform to monasteries in France and Italy.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "majolus-of-cluny",
+  "type": "person",
+  "title": "Majolus of Cluny",
+  "time": "c.906..994-05-16",
+  "summary": "Abbot of Cluny, captured and ransomed by Saracens of Fraxinetum in 972.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "odilo-of-cluny",
+  "type": "person",
+  "title": "Odilo of Cluny",
+  "time": "c.962..1049-01-01",
+  "summary": "Abbot of Cluny who promoted the Truce of God and All Souls' Day.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abbo-of-fleury",
+  "type": "person",
+  "title": "Abbo of Fleury",
+  "time": "c.945..1004-11-13",
+  "summary": "Abbot and scholar of Fleury who taught at Ramsey in England.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "richer-of-reims",
+  "type": "person",
+  "title": "Richer of Reims",
+  "time": "c.940..c.998",
+  "summary": "Monk who wrote a history of West Francia from 888 to 995 and described Gerbert's teaching.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "adalberon-of-reims",
+  "type": "person",
+  "title": "Adalberon of Reims",
+  "time": "c.925..989-01-28",
+  "summary": "Archbishop of Reims who crowned Hugh Capet.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hugh-of-arles",
+  "type": "person",
+  "title": "Hugh of Arles",
+  "time": "c.880..947-04-15",
+  "summary": "Count of Arles, king of Italy 926–947, who married Marozia and was driven from Rome by her son Alberic.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "926..947-04-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "lothair-ii-of-italy",
+  "type": "person",
+  "title": "Lothair II of Italy",
+  "time": "c.926..950-11-27",
+  "summary": "Son of Hugh, king of Italy and first husband of Adelaide; perhaps poisoned by Berengar.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "947-04-16..950-11-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "berengar-ii-of-ivrea",
+  "type": "person",
+  "title": "Berengar II of Ivrea",
+  "time": "c.900..966-08-09",
+  "summary": "Margrave of Ivrea, king of Italy 950–961, who imprisoned Adelaide and was deposed by Otto I.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "950-12-20..961-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marozia",
+  "type": "person",
+  "title": "Marozia",
+  "time": "c.890..c.937",
+  "summary": "Roman noblewoman who dominated the papacy, mother of Pope John XI and of Alberic II; the age of her family was later called the 'pornocracy'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alberic-ii-of-spoleto",
+  "type": "person",
+  "title": "Alberic II",
+  "time": "912..954-09-05",
+  "summary": "Son of Marozia, who overthrew his mother and stepfather Hugh in 932 and ruled Rome as 'prince and senator of all the Romans' for 22 years.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theophylact-of-tusculum",
+  "type": "person",
+  "title": "Theophylact I",
+  "time": "c.864..c.925",
+  "summary": "Roman official and father of Marozia, master of Rome in the early tenth century.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "liutprand-of-cremona",
+  "type": "person",
+  "title": "Liutprand of Cremona",
+  "time": "c.920..972",
+  "summary": "Bishop and envoy of Otto I to Constantinople, whose witty and venomous writings describe Italy and Byzantium.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "crescentius-ii",
+  "type": "person",
+  "title": "Crescentius II",
+  "time": "c.950..998-05-04",
+  "summary": "Roman noble who expelled Pope Gregory V and set up an antipope; beheaded by Otto III.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-sergius-iii",
+  "type": "person",
+  "title": "Pope Sergius III",
+  "time": "c.860..911-04-19",
+  "summary": "Pope of the Theophylact faction, who confirmed the condemnation of Formosus.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-john-x",
+  "type": "person",
+  "title": "Pope John X",
+  "time": "c.860..928",
+  "summary": "Pope who led the league that beat the Arabs at the Garigliano (915); deposed and killed in prison by Marozia.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-john-xi",
+  "type": "person",
+  "title": "Pope John XI",
+  "time": "c.910..935-12",
+  "summary": "Son of Marozia, made pope at about twenty and controlled by his brother Alberic.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-john-xii",
+  "type": "person",
+  "title": "Pope John XII",
+  "time": "c.937..964-05-19",
+  "summary": "Son of Alberic, pope at eighteen, who crowned Otto I emperor and was deposed by him; notorious for his debauchery.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-benedict-vii",
+  "type": "person",
+  "title": "Pope Benedict VII",
+  "time": "c.930..983-07-15",
+  "summary": "Pope who supported the Cluniac reform.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-john-xv",
+  "type": "person",
+  "title": "Pope John XV",
+  "time": "c.940..996-03",
+  "summary": "Pope who canonised Ulrich of Augsburg, the first papal canonisation.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-gregory-v",
+  "type": "person",
+  "title": "Pope Gregory V",
+  "time": "972..999-02-23",
+  "summary": "Bruno of Carinthia, cousin of Otto III, the first German pope.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aethelstan",
+  "type": "person",
+  "title": "Æthelstan",
+  "time": "c.894..939-11-01",
+  "summary": "Son of Edward the Elder, who took York in 927 and became the first king of all England; victor of Brunanburh, lawgiver and collector of relics.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-wessex"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "924-08-07..939-11-01"
+    }
+   ]
+  },
+  "body": "Æthelstan was the eldest son of [[edward-the-elder]] and was brought up, it was said, at the Mercian court of his aunt [[aethelflaed]]. He became king of Mercia on his father's death in 924 and of Wessex soon after.\n\nIn 927 he took York from the Norse and received the submission of the kings of Scotland, Strathclyde and Bamburgh at Eamont, making him the first king to rule all the English. His charters called him 'king of the English' and even 'ruler of the whole of Britain'.\n\nIn 937 an alliance of [[constantine-ii-of-scotland]], Owain of Strathclyde and [[olaf-guthfrithson]] of Dublin invaded England; Æthelstan and his half-brother [[edmund-i]] destroyed them at [[battle-of-brunanburh|Brunanburh]], celebrated in an Old English poem.\n\nHe issued several law codes, reformed the coinage, collected relics and books, and his court received embassies from across Europe; his half-sisters married Charles the Simple, Hugh the Great and Otto I. He died unmarried in 939 and was buried at Malmesbury."
+ },
+ {
+  "key": "edmund-i",
+  "type": "person",
+  "title": "Edmund I the Magnificent",
+  "time": "c.921..946-05-31",
+  "summary": "Half-brother of Æthelstan, who won back the Five Boroughs and was stabbed by an outlaw at a feast.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-wessex"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "939-11-02..946-05-31"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eadred",
+  "type": "person",
+  "title": "Eadred",
+  "time": "c.923..955-11-28",
+  "summary": "Brother of Edmund, who expelled Erik Bloodaxe and ended the kingdom of York in 954.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-wessex"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "946-06-01..955-11-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eadwig",
+  "type": "person",
+  "title": "Eadwig All-Fair",
+  "time": "c.940..959-10-06",
+  "summary": "Son of Edmund, who quarrelled with Dunstan on his coronation day.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-wessex"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "955-11-29..959-10-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "edgar-the-peaceful",
+  "type": "person",
+  "title": "Edgar the Peaceful",
+  "time": "c.943..975-07-13",
+  "summary": "King of a united and peaceful England, patron of the monastic reform, crowned with a new rite at Bath in 973 and rowed on the Dee by eight kings.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-wessex"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "959-10-07..975-07-13"
+    }
+   ]
+  }
+ },
+ {
+  "key": "edward-the-martyr",
+  "type": "person",
+  "title": "Edward the Martyr",
+  "time": "c.962..978-03-23",
+  "summary": "Son of Edgar, murdered at Corfe, venerated as a saint.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-wessex"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "975-07-14..978-03-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "aethelred-the-unready",
+  "type": "person",
+  "title": "Æthelred II the Unready",
+  "time": "c.966..1016-04-23",
+  "summary": "Son of Edgar, whose long reign saw renewed Viking attacks and the paying of Danegeld; 'unready' means 'badly advised'.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-wessex"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "978-03-24..1013-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dunstan",
+  "type": "person",
+  "title": "Dunstan",
+  "time": "c.909..988-05-24",
+  "summary": "Abbot of Glastonbury and archbishop of Canterbury, leader of the English monastic reform and adviser of kings; skilled smith and musician.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aethelwold-of-winchester",
+  "type": "person",
+  "title": "Æthelwold of Winchester",
+  "time": "c.904..984-08-06",
+  "summary": "Bishop of Winchester who drove the secular canons from his cathedral and wrote the Regularis Concordia.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "oswald-of-worcester",
+  "type": "person",
+  "title": "Oswald of Worcester",
+  "time": "c.925..992-03-05",
+  "summary": "Bishop of Worcester and archbishop of York, founder of Ramsey Abbey.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aelfric-of-eynsham",
+  "type": "person",
+  "title": "Ælfric of Eynsham",
+  "time": "c.955..c.1010",
+  "summary": "Monk and writer, the greatest prose author in Old English, of sermons, saints' lives and a Latin grammar.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "byrhtnoth",
+  "type": "person",
+  "title": "Byrhtnoth",
+  "time": "c.931..991-08-15",
+  "summary": "Ealdorman of Essex who let a Viking army cross the causeway at Maldon and died fighting.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "erik-bloodaxe",
+  "type": "person",
+  "title": "Erik Bloodaxe",
+  "time": "c.885..954",
+  "summary": "Son of Harald Fairhair, briefly king of Norway, then twice king of York, killed at Stainmore.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "947..954"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gunnhild",
+  "type": "person",
+  "title": "Gunnhild, Mother of Kings",
+  "time": "c.910..c.980",
+  "summary": "Wife of Erik Bloodaxe and mother of the Norwegian kings after Haakon, a witch-queen in the sagas.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "olaf-guthfrithson",
+  "type": "person",
+  "title": "Olaf Guthfrithson",
+  "time": "c.910..941",
+  "summary": "King of Dublin and York, beaten at Brunanburh, who won back York in 939.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "934..941"
+    }
+   ]
+  }
+ },
+ {
+  "key": "olaf-sihtricson",
+  "type": "person",
+  "title": "Olaf Cuarán (Amlaíb Sihtricson)",
+  "time": "c.926..981",
+  "summary": "King of York and of Dublin, beaten at Tara in 980, who died a monk at Iona.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "945..980"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sigtrygg-silkbeard",
+  "type": "person",
+  "title": "Sigtrygg Silkbeard",
+  "time": "c.970..1042",
+  "summary": "King of Dublin who first struck coins there.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.989..1036"
+    }
+   ]
+  }
+ },
+ {
+  "key": "constantine-ii-of-scotland",
+  "type": "person",
+  "title": "Constantine II (Causantín mac Áeda)",
+  "time": "c.879..952",
+  "summary": "King of Alba for 43 years, who fought Æthelstan at Brunanburh and retired as a monk at St Andrews.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "alpin-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "900..943"
+    }
+   ]
+  }
+ },
+ {
+  "key": "malcolm-i-of-scotland",
+  "type": "person",
+  "title": "Malcolm I (Máel Coluim mac Domnaill)",
+  "time": "c.900..954",
+  "summary": "Son of Domnall II, who took Moray and was killed there.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "alpin-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "943..954"
+    }
+   ]
+  }
+ },
+ {
+  "key": "indulf",
+  "type": "person",
+  "title": "Indulf (Ildulb mac Causantín)",
+  "time": "c.910..962",
+  "summary": "Son of Constantine II, under whom Edinburgh was taken from the English.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "alpin-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "954..962"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dub-of-scotland",
+  "type": "person",
+  "title": "Dub (Dub mac Maíl Coluim)",
+  "time": "c.930..967",
+  "summary": "Son of Malcolm I, killed in a dynastic war.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "alpin-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "962..967"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cuilen",
+  "type": "person",
+  "title": "Cuilén",
+  "time": "c.930..971",
+  "summary": "Son of Indulf, killed by the Britons of Strathclyde.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "alpin-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "967..971"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kenneth-ii-of-scotland",
+  "type": "person",
+  "title": "Kenneth II (Cináed mac Maíl Coluim)",
+  "time": "c.932..995",
+  "summary": "Son of Malcolm I, killed by treachery at Fettercairn.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "alpin-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "971..995"
+    }
+   ]
+  }
+ },
+ {
+  "key": "constantine-iii-of-scotland",
+  "type": "person",
+  "title": "Constantine III",
+  "time": "c.950..997",
+  "summary": "Son of Cuilén, killed in battle.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "alpin-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "995..997"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kenneth-iii-of-scotland",
+  "type": "person",
+  "title": "Kenneth III (Cináed mac Duib)",
+  "time": "c.966..1005-03-25",
+  "summary": "Son of Dub, killed at Monzievaird by Malcolm II.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "alpin-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "997..1005-03-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hywel-dda",
+  "type": "person",
+  "title": "Hywel Dda (Hywel the Good)",
+  "time": "c.880..950",
+  "summary": "Grandson of Rhodri the Great, king of most of Wales, who went on pilgrimage to Rome in 928; Welsh law was later named after him.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-dinefwr"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.920..950"
+    }
+   ]
+  }
+ },
+ {
+  "key": "maredudd-ab-owain",
+  "type": "person",
+  "title": "Maredudd ab Owain",
+  "time": "c.940..999",
+  "summary": "Grandson of Hywel, king of Deheubarth and Gwynedd, who paid ransoms for captives taken by Vikings.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-dinefwr"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "986..999"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cormac-mac-cuilennain",
+  "type": "person",
+  "title": "Cormac mac Cuilennáin",
+  "time": "c.860..908-09-18",
+  "summary": "Bishop-king of Munster and scholar, author of a glossary of Irish words, killed at Belach Mugna.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "902..908-09-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mathgamain-mac-cennetig",
+  "type": "person",
+  "title": "Mathgamain mac Cennétig",
+  "time": "c.930..976",
+  "summary": "Dál Cais king of Cashel, elder brother of Brian, murdered by rivals.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.970..976"
+    }
+   ]
+  }
+ },
+ {
+  "key": "brian-boru",
+  "type": "person",
+  "title": "Brian Boru",
+  "time": "c.941..1014-04-23",
+  "summary": "Dál Cais king of Munster who made himself high king of Ireland in 1002 and fell at Clontarf.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "978..1014-04-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "niall-glundub",
+  "type": "person",
+  "title": "Niall Glúndub",
+  "time": "c.870..919-09-19",
+  "summary": "Uí Néill high king killed fighting the Norse of Dublin at Islandbridge.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "ard-ri"
+     },
+     "time": "916..919-09-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mael-sechnaill-mac-domnaill",
+  "type": "person",
+  "title": "Máel Sechnaill mac Domnaill",
+  "time": "948..1022-09-02",
+  "summary": "Uí Néill high king who beat the Norse at Tara in 980, yielded the high kingship to Brian in 1002 and regained it in 1014.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "ard-ri"
+     },
+     "time": "980..1002"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gorm-the-old",
+  "type": "person",
+  "title": "Gorm the Old",
+  "time": "c.880..c.958",
+  "summary": "First king of the Jelling dynasty, who raised a runestone for his wife Thyra.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-gorm"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.936..c.958"
+    }
+   ]
+  }
+ },
+ {
+  "key": "harald-bluetooth",
+  "type": "person",
+  "title": "Harald Bluetooth",
+  "time": "c.910..c.986",
+  "summary": "Son of Gorm, who 'won all Denmark and Norway and made the Danes Christian', as his Jelling stone says.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-gorm"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.958..c.986"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sweyn-forkbeard",
+  "type": "person",
+  "title": "Sweyn Forkbeard",
+  "time": "c.963..1014-02-03",
+  "summary": "Son of Harald, whom he drove out; he raided England for twenty years and was briefly its king in 1013.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-gorm"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.986..1014-02-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "thyra",
+  "type": "person",
+  "title": "Thyra",
+  "time": "c.890..c.940",
+  "summary": "Wife of Gorm, 'Denmark's adornment' on his runestone.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-gorm"
+   }
+  }
+ },
+ {
+  "key": "haakon-the-good",
+  "type": "person",
+  "title": "Haakon the Good",
+  "time": "c.920..961",
+  "summary": "Youngest son of Harald Fairhair, raised by Æthelstan in England, who tried to bring Christianity to Norway and died fighting the sons of Erik.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fairhair-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.934..961"
+    }
+   ]
+  }
+ },
+ {
+  "key": "harald-greycloak",
+  "type": "person",
+  "title": "Harald Greycloak",
+  "time": "c.935..c.970",
+  "summary": "Son of Erik Bloodaxe and Gunnhild, killed in Denmark.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fairhair-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "961..c.970"
+    }
+   ]
+  }
+ },
+ {
+  "key": "olaf-tryggvason",
+  "type": "person",
+  "title": "Olaf Tryggvason",
+  "time": "c.963..1000-09-09",
+  "summary": "Great-grandson of Harald Fairhair, Viking in England and the Baltic, who forced Christianity on Norway and fell at Svolder.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fairhair-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "995..1000-09-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "haakon-sigurdsson",
+  "type": "person",
+  "title": "Haakon Sigurdsson",
+  "time": "c.937..995",
+  "summary": "Jarl of Lade who ruled Norway under Danish overlordship and championed the old gods; killed by his own slave.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "jarl"
+     },
+     "time": "c.975..995"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eric-the-victorious",
+  "type": "person",
+  "title": "Eric the Victorious",
+  "time": "c.945..995",
+  "summary": "King of the Swedes who beat his nephew Styrbjörn at Fýrisvellir.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.970..995"
+    }
+   ]
+  }
+ },
+ {
+  "key": "olof-skotkonung",
+  "type": "person",
+  "title": "Olof Skötkonung",
+  "time": "c.980..1022",
+  "summary": "Son of Eric, first Christian king of Sweden and first to mint coins, at Sigtuna.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "995..1022"
+    }
+   ]
+  }
+ },
+ {
+  "key": "egill-skallagrimsson",
+  "type": "person",
+  "title": "Egill Skallagrímsson",
+  "time": "c.910..c.990",
+  "summary": "Icelandic warrior-poet, hero of Egil's Saga, who composed 'Sonatorrek' on the death of his sons.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ulfljotr",
+  "type": "person",
+  "title": "Úlfljótr",
+  "time": "c.880..c.940",
+  "summary": "Icelander who by tradition brought the law from Norway for the founding of the Althing in 930.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "thorgeir-ljosvetningagodi",
+  "type": "person",
+  "title": "Þorgeir Ljósvetningagoði",
+  "time": "c.940..c.1005",
+  "summary": "Pagan lawspeaker of Iceland who, after a day and night under his cloak, decided that Iceland should become Christian in 999 or 1000.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "erik-the-red",
+  "type": "person",
+  "title": "Erik the Red",
+  "time": "c.950..c.1003",
+  "summary": "Norwegian outlaw in Iceland who explored Greenland and led settlers there about 985.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "leif-erikson",
+  "type": "person",
+  "title": "Leif Erikson",
+  "time": "c.970..c.1020",
+  "summary": "Son of Erik the Red who, according to the sagas, reached Vinland in North America about 1000.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bjarni-herjolfsson",
+  "type": "person",
+  "title": "Bjarni Herjólfsson",
+  "time": "c.960..c.1020",
+  "summary": "Icelandic merchant who, in the Greenland saga, was blown off course in 986 and first sighted the coast of North America.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alexander-byzantine",
+  "type": "person",
+  "title": "Alexander",
+  "time": "870..913-06-11",
+  "summary": "Brother of Leo VI, emperor for a year, who refused Simeon's tribute.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "macedonian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "912-05-17..913-06-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "constantine-vii",
+  "type": "person",
+  "title": "Constantine VII Porphyrogennetos",
+  "time": "905-05-22..959-11-14",
+  "summary": "Son of Leo VI, emperor for 46 years though long overshadowed by Romanos Lekapenos; scholar who wrote On the Administration of the Empire and the Book of Ceremonies.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "macedonian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "913-06-12..959-11-14"
+    }
+   ]
+  }
+ },
+ {
+  "key": "romanos-ii",
+  "type": "person",
+  "title": "Romanos II",
+  "time": "938..963-03-20",
+  "summary": "Son of Constantine VII, under whom Nikephoros Phokas won back Crete.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "macedonian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "959-11-15..963-03-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "basil-ii",
+  "type": "person",
+  "title": "Basil II the Bulgar-Slayer",
+  "time": "958..1025-12-15",
+  "summary": "Son of Romanos II, who crushed the great rebellions of Skleros and Phokas with Rus' help and, after decades of war, conquered Bulgaria.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "macedonian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "976-01-16..1025-12-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nikephoros-ii-phokas",
+  "type": "person",
+  "title": "Nikephoros II Phokas",
+  "time": "c.912..969-12-16",
+  "summary": "General who took Crete (961), Cilicia and Antioch, married the widowed empress Theophano and was murdered by her lover John Tzimiskes.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "963-08-21..969-12-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "john-i-tzimiskes",
+  "type": "person",
+  "title": "John I Tzimiskes",
+  "time": "c.925..976-01-15",
+  "summary": "Armenian general who murdered his uncle Nikephoros, beat Sviatoslav at Dorostolon and campaigned into Palestine.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "969-12-16..976-01-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "romanos-i-lekapenos",
+  "type": "person",
+  "title": "Romanos I Lekapenos",
+  "time": "c.870..948-06-20",
+  "summary": "Armenian admiral who married his daughter to Constantine VII and ruled as senior emperor 920–944; deposed by his sons and exiled as a monk.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "920-12-22..944-12-21"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zoe-karbonopsina",
+  "type": "person",
+  "title": "Zoe Karbonopsina",
+  "time": "c.890..c.920",
+  "summary": "Fourth wife of Leo VI, mother of Constantine VII and regent 914–919.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "macedonian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "helena-lekapene",
+  "type": "person",
+  "title": "Helena Lekapene",
+  "time": "c.910..961-09-24",
+  "summary": "Daughter of Romanos I and wife of Constantine VII.",
+  "importance": 3,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theophano-empress",
+  "type": "person",
+  "title": "Theophano",
+  "time": "c.941..c.978",
+  "summary": "Innkeeper's daughter who married Romanos II, then Nikephoros Phokas, and conspired in his murder with John Tzimiskes, who exiled her.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "anna-porphyrogenita",
+  "type": "person",
+  "title": "Anna Porphyrogenita",
+  "time": "963-03-18..1011",
+  "summary": "Sister of Basil II, married to Vladimir of Kiev in 988 as the price of his baptism.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "macedonian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "nicholas-mystikos",
+  "type": "person",
+  "title": "Nicholas Mystikos",
+  "time": "852..925-05-20",
+  "summary": "Patriarch who opposed Leo VI's fourth marriage and was regent for Constantine VII in 913–914.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-kourkouas",
+  "type": "person",
+  "title": "John Kourkouas",
+  "time": "c.900..c.946",
+  "summary": "Domestic of the Schools who took Melitene and carried the Mandylion of Edessa to Constantinople.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bardas-skleros",
+  "type": "person",
+  "title": "Bardas Skleros",
+  "time": "c.920..991-03-11",
+  "summary": "General who rebelled against Basil II in 976–979 and 987–989.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bardas-phokas",
+  "type": "person",
+  "title": "Bardas Phokas the Younger",
+  "time": "c.940..989-04-18",
+  "summary": "Nephew of Nikephoros II, rebel who died of a stroke charging Basil II at Abydos.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "basil-lekapenos",
+  "type": "person",
+  "title": "Basil Lekapenos",
+  "time": "c.925..c.985",
+  "summary": "Eunuch son of Romanos I, chief minister (parakoimomenos) for forty years until Basil II exiled him.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "athanasius-the-athonite",
+  "type": "person",
+  "title": "Athanasius the Athonite",
+  "time": "c.920..c.1003",
+  "summary": "Monk who founded the Great Lavra on Mount Athos with Nikephoros Phokas's support.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "leo-the-deacon",
+  "type": "person",
+  "title": "Leo the Deacon",
+  "time": "c.950..c.992",
+  "summary": "Historian of the reigns of Nikephoros II and John Tzimiskes.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "symeon-the-new-theologian",
+  "type": "person",
+  "title": "Symeon the New Theologian",
+  "time": "949..1022",
+  "summary": "Monk and mystic poet of Constantinople.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "peter-i-of-bulgaria",
+  "type": "person",
+  "title": "Peter I",
+  "time": "c.912..970-02-04",
+  "summary": "Son of Simeon, who made peace with Byzantium, married Maria Lekapene and was recognised as tsar; Bogomilism arose in his reign.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "krumids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "927-06-02..969-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "boris-ii-of-bulgaria",
+  "type": "person",
+  "title": "Boris II",
+  "time": "c.931..977",
+  "summary": "Son of Peter, captured by Sviatoslav and then by John Tzimiskes, who took him to Constantinople and stripped him of the regalia.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "krumids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "969-02..971"
+    }
+   ]
+  }
+ },
+ {
+  "key": "roman-of-bulgaria",
+  "type": "person",
+  "title": "Roman",
+  "time": "c.930..997",
+  "summary": "Son of Peter, nominal tsar of the western Bulgarian state under Samuel; captured by Basil II.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cometopuli"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "977..991"
+    }
+   ]
+  }
+ },
+ {
+  "key": "samuel-of-bulgaria",
+  "type": "person",
+  "title": "Samuel",
+  "time": "c.958..1014-10-06",
+  "summary": "Youngest of the Cometopuli brothers, who led the Bulgarian resistance to Basil II from Prespa and Ohrid, beat him at Trajan's Gate and was crowned tsar.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cometopuli"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "997..1014-10-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "maria-lekapene",
+  "type": "person",
+  "title": "Maria Lekapene",
+  "time": "c.911..c.965",
+  "summary": "Granddaughter of Romanos I, married to Peter of Bulgaria in 927.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bogomil",
+  "type": "person",
+  "title": "Bogomil",
+  "time": "c.900..c.970",
+  "summary": "Bulgarian village priest who founded the dualist Bogomil movement in the reign of Tsar Peter.",
+  "importance": 6,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cosmas-the-priest",
+  "type": "person",
+  "title": "Cosmas the Priest",
+  "time": "c.920..c.980",
+  "summary": "Bulgarian priest who wrote a sermon against the Bogomils about 970.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-of-rila",
+  "type": "person",
+  "title": "John of Rila",
+  "time": "c.876..946-08-23",
+  "summary": "Hermit of the Rila mountains, patron saint of the Bulgarians.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "david-cometopulus",
+  "type": "person",
+  "title": "David",
+  "time": "c.950..976",
+  "summary": "Eldest of the Cometopuli, killed by Vlach travellers.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cometopuli"
+   }
+  }
+ },
+ {
+  "key": "aaron-cometopulus",
+  "type": "person",
+  "title": "Aaron",
+  "time": "c.950..987-06-19",
+  "summary": "Brother of Samuel, killed by him for plotting with Byzantium.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "cometopuli"
+   }
+  }
+ },
+ {
+  "key": "tomislav",
+  "type": "person",
+  "title": "Tomislav",
+  "time": "c.880..c.928",
+  "summary": "Duke and then first king of Croatia, who beat the Magyars and the Bulgarians.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "trpimirovic-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "925..c.928"
+    }
+   ]
+  }
+ },
+ {
+  "key": "stephen-drzislav",
+  "type": "person",
+  "title": "Stephen Držislav",
+  "time": "c.940..997",
+  "summary": "King of Croatia who received regalia from Byzantium.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "trpimirovic-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "969..997"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sviatoslav-i",
+  "type": "person",
+  "title": "Sviatoslav I",
+  "time": "c.942..972-03",
+  "summary": "Son of Igor and Olga, warrior prince who destroyed the Khazar khaganate, conquered Bulgaria and was beaten by John Tzimiskes; killed by the Pechenegs at the Dnieper rapids.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rurikids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "knyaz"
+     },
+     "time": "945..972-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yaropolk-i",
+  "type": "person",
+  "title": "Yaropolk I",
+  "time": "c.958..978-06-16",
+  "summary": "Eldest son of Sviatoslav, killed by his brother Vladimir's men.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rurikids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "knyaz"
+     },
+     "time": "972-04..978-06-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vladimir-the-great",
+  "type": "person",
+  "title": "Vladimir the Great",
+  "time": "c.958..1015-07-15",
+  "summary": "Son of Sviatoslav and the housekeeper Malusha, who took Kiev, set up pagan idols, then was baptised in 988, married Anna and converted the Rus'.",
+  "importance": 9,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rurikids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "knyaz"
+     },
+     "time": "978-06-17..1015-07-15"
+    }
+   ]
+  },
+  "body": "Vladimir was the son of [[sviatoslav-i]] by Malusha, a housekeeper of his grandmother [[olga-of-kiev]]. His father made him prince of [[novgorod]] in 970. After his half-brother [[yaropolk-i]] killed their brother Oleg, Vladimir fled to Scandinavia, returned with Varangian mercenaries, took Polotsk and its princess Rogneda by force, and in 978 had Yaropolk murdered and took Kiev.\n\nHe first tried to unite his realm around a pantheon of pagan gods, setting up idols of Perun and others on a hill at Kiev. According to the Primary Chronicle he then sent envoys to examine Islam, Judaism, Latin Christianity and the Greek church; those who saw the liturgy in Hagia Sophia 'knew not whether they were in heaven or on earth'.\n\nIn 987–988 [[basil-ii]], threatened by the rebellion of [[bardas-phokas]], asked for his help. Vladimir sent 6,000 warriors, the core of the later Varangian Guard, took Cherson and demanded the emperor's sister [[anna-porphyrogenita]]. He was baptised and married her, threw the idols into the Dnieper and had the people of Kiev baptised in the river.\n\nHe built the Church of the Tithes, founded schools and fortified the steppe frontier against the Pechenegs. He is venerated as a saint, 'equal to the apostles'."
+ },
+ {
+  "key": "olga-of-kiev",
+  "type": "person",
+  "title": "Olga of Kiev",
+  "time": "c.890..969-07-16",
+  "summary": "Wife of Igor, who took terrible revenge on the Drevlians for his murder, reformed the collection of tribute, was baptised at Constantinople and governed for her son.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Helena"
+   }
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rurikids"
+   }
+  }
+ },
+ {
+  "key": "mal-of-the-drevlians",
+  "type": "person",
+  "title": "Mal",
+  "time": "c.900..c.946",
+  "summary": "Prince of the Drevlians who killed Igor and sought to marry his widow Olga.",
+  "importance": 3,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sveneld",
+  "type": "person",
+  "title": "Sveneld",
+  "time": "c.900..c.980",
+  "summary": "Varangian commander of Igor, Sviatoslav and Yaropolk.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "malusha",
+  "type": "person",
+  "title": "Malusha",
+  "time": "c.935..c.1000",
+  "summary": "Housekeeper of Olga and mother of Vladimir.",
+  "importance": 3,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rogneda",
+  "type": "person",
+  "title": "Rogneda of Polotsk",
+  "time": "c.962..1000",
+  "summary": "Princess of Polotsk taken by force by Vladimir after he killed her family.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dobrynya",
+  "type": "person",
+  "title": "Dobrynya",
+  "time": "c.940..c.1000",
+  "summary": "Uncle of Vladimir, governor of Novgorod, who helped baptise it.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "oleg-of-the-drevlians",
+  "type": "person",
+  "title": "Oleg Sviatoslavich",
+  "time": "c.955..977",
+  "summary": "Son of Sviatoslav, prince of the Drevlians, killed fighting Yaropolk.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rurikids"
+   }
+  }
+ },
+ {
+  "key": "al-muktafi",
+  "type": "person",
+  "title": "al-Muktafi",
+  "time": "877..908-08-18",
+  "summary": "Son of al-Mutadid, who won back Egypt from the Tulunids (905) and beat the Qarmatians in Syria.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "902-04-11..908-08-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-muqtadir",
+  "type": "person",
+  "title": "al-Muqtadir",
+  "time": "895-11-18..932-11-05",
+  "summary": "Caliph at thirteen, whose long reign of court intrigue, mutinies and empty treasuries ruined the caliphate; killed fighting his own general Mu'nis.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "908-08-19..932-11-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-qahir",
+  "type": "person",
+  "title": "al-Qahir",
+  "time": "899..950-10",
+  "summary": "Brother of al-Muqtadir, blinded and deposed for his cruelty, who ended his days begging at the mosque.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "932-11..934-04-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-radi",
+  "type": "person",
+  "title": "al-Radi",
+  "time": "909-12..940-12-28",
+  "summary": "Caliph who in 936 handed all power to the amir al-umara Ibn Ra'iq; the last caliph to preach the Friday sermon.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "934-04-29..940-12-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-muttaqi",
+  "type": "person",
+  "title": "al-Muttaqi",
+  "time": "908..968-07",
+  "summary": "Caliph blinded and deposed by the Turkish commander Tuzun.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "940-12-29..944-10-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-mustakfi",
+  "type": "person",
+  "title": "al-Mustakfi",
+  "time": "905..949-09",
+  "summary": "Caliph under whom the Buyids entered Baghdad (945); blinded and deposed by Mu'izz al-Dawla.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "944-10-17..946-02-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-muti",
+  "type": "person",
+  "title": "al-Muti",
+  "time": "913..974-10",
+  "summary": "Caliph made by the Buyids, a figurehead for 28 years.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "946-02-03..974-08-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-tai",
+  "type": "person",
+  "title": "al-Ta'i",
+  "time": "932..1003-08",
+  "summary": "Buyid puppet caliph deposed by Baha al-Dawla.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "974-08-10..991-11-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-qadir",
+  "type": "person",
+  "title": "al-Qadir",
+  "time": "947..1031-11-29",
+  "summary": "Caliph who outlived the Buyid zenith and backed Sunni orthodoxy against the Shia and the Fatimids.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "991-11-27..1031-11-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "munis-al-muzaffar",
+  "type": "person",
+  "title": "Mu'nis al-Muzaffar",
+  "time": "845..933",
+  "summary": "Eunuch commander-in-chief of the Abbasid army for 25 years, who beat the Fatimids in Egypt and killed al-Muqtadir.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-muqla",
+  "type": "person",
+  "title": "Ibn Muqla",
+  "time": "886..940-07",
+  "summary": "Vizier and calligrapher who codified the proportioned scripts of Arabic writing; his right hand was cut off by order of al-Radi.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ali-ibn-isa",
+  "type": "person",
+  "title": "Ali ibn Isa ibn al-Jarrah",
+  "time": "859..946-08",
+  "summary": "Honest vizier of al-Muqtadir who tried to balance the budget.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-raiq",
+  "type": "person",
+  "title": "Muhammad ibn Ra'iq",
+  "time": "c.890..942-02",
+  "summary": "Governor made the first amir al-umara in 936, holding the real power in Baghdad.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "amir-al-umara"
+     },
+     "time": "936..938"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-hallaj",
+  "type": "person",
+  "title": "al-Hallaj",
+  "time": "858..922-03-31",
+  "summary": "Persian Sufi who cried 'I am the Truth' (ana al-haqq), and was flogged and executed in Baghdad.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-ashari",
+  "type": "person",
+  "title": "Abu al-Hasan al-Ash'ari",
+  "time": "874..936",
+  "summary": "Former Mu'tazili theologian of Basra and Baghdad who founded the Ash'ari school of Sunni theology.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-maturidi",
+  "type": "person",
+  "title": "Abu Mansur al-Maturidi",
+  "time": "c.853..944",
+  "summary": "Hanafi theologian of Samarkand who founded the Maturidi school.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abu-bakr-al-razi",
+  "type": "person",
+  "title": "Abu Bakr al-Razi (Rhazes)",
+  "time": "865..925",
+  "summary": "Physician and alchemist of Rayy and Baghdad, who first described smallpox and measles and wrote the medical encyclopedia al-Hawi.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Rhazes"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-farabi",
+  "type": "person",
+  "title": "al-Farabi",
+  "time": "c.872..950-12",
+  "summary": "Philosopher called the 'Second Teacher' after Aristotle, who wrote on logic, music and the virtuous city, and died in Damascus.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-masudi",
+  "type": "person",
+  "title": "al-Mas'udi",
+  "time": "c.896..956",
+  "summary": "Traveller and historian, 'the Herodotus of the Arabs', author of the Meadows of Gold.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-fadlan",
+  "type": "person",
+  "title": "Ahmad ibn Fadlan",
+  "time": "c.877..c.960",
+  "summary": "Envoy of al-Muqtadir to the Volga Bulgars in 921–922, whose report describes the Rus' and a ship burial.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abu-al-faraj-al-isfahani",
+  "type": "person",
+  "title": "Abu al-Faraj al-Isfahani",
+  "time": "897..967",
+  "summary": "Writer of the Book of Songs (Kitab al-Aghani), the great collection of Arabic poetry and lore.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-sufi",
+  "type": "person",
+  "title": "Abd al-Rahman al-Sufi",
+  "time": "903-12-12..986-05-30",
+  "summary": "Astronomer of the Buyid court at Isfahan and Shiraz, whose Book of Fixed Stars records the Andromeda galaxy.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-mutanabbi",
+  "type": "person",
+  "title": "al-Mutanabbi",
+  "time": "915..965-09-28",
+  "summary": "Proud and boastful poet, the most celebrated in the Arabic language, panegyrist of Sayf al-Dawla, killed by bandits.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abu-firas",
+  "type": "person",
+  "title": "Abu Firas al-Hamdani",
+  "time": "932..968-04-09",
+  "summary": "Hamdanid prince and poet, whose 'Byzantine poems' were written as a captive in Constantinople.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-al-haytham",
+  "type": "person",
+  "title": "Ibn al-Haytham (Alhazen)",
+  "time": "c.965..c.1040",
+  "summary": "Basra-born scholar who worked in Cairo and founded the experimental science of optics.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Alhazen"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-biruni",
+  "type": "person",
+  "title": "al-Biruni",
+  "time": "973-09-09..c.1050",
+  "summary": "Scholar of Khwarazm who measured the earth's radius, wrote on astronomy, chronology and India.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-sina",
+  "type": "person",
+  "title": "Ibn Sina (Avicenna)",
+  "time": "c.980..1037-06",
+  "summary": "Physician and philosopher of Bukhara whose Canon of Medicine was taught for six centuries.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Avicenna"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-muqaddasi",
+  "type": "person",
+  "title": "al-Muqaddasi",
+  "time": "c.945..991",
+  "summary": "Geographer from Jerusalem who wrote the Best Divisions for Knowledge of the Regions.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-hawqal",
+  "type": "person",
+  "title": "Ibn Hawqal",
+  "time": "c.920..c.980",
+  "summary": "Merchant-geographer of Nisibis who travelled from Spain to Persia and drew maps of the Islamic world.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "saadia-gaon",
+  "type": "person",
+  "title": "Saadia Gaon",
+  "time": "882..942",
+  "summary": "Egyptian-born head of the academy of Sura, who translated the Bible into Arabic, fought the Karaites and wrote the Book of Beliefs and Opinions.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "imad-al-dawla",
+  "type": "person",
+  "title": "Imad al-Dawla",
+  "time": "c.891..949-12",
+  "summary": "Eldest of the three Daylamite brothers, sons of the fisherman Buya, who took Fars (934) and founded the Buyid state.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "buyids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "934..949-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rukn-al-dawla",
+  "type": "person",
+  "title": "Rukn al-Dawla",
+  "time": "c.898..976-09",
+  "summary": "Second Buyid brother, ruler of Rayy and Isfahan, senior amir after Imad.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "buyids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "950-01..976-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "adud-al-dawla",
+  "type": "person",
+  "title": "Adud al-Dawla",
+  "time": "936-09-29..983-03-31",
+  "summary": "Son of Rukn, who reunited the Buyid lands, ruled Baghdad from 978 as the first 'King of Kings' of Islam, and built hospitals and dams.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "buyids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "976-10..983-03-31"
+    }
+   ]
+  }
+ },
+ {
+  "key": "samsam-al-dawla",
+  "type": "person",
+  "title": "Samsam al-Dawla",
+  "time": "c.963..998",
+  "summary": "Son of Adud, deposed and blinded by his brother.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "buyids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "983-04..987"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sharaf-al-dawla",
+  "type": "person",
+  "title": "Sharaf al-Dawla",
+  "time": "c.960..989-09",
+  "summary": "Son of Adud, who took Baghdad from his brother.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "buyids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "988-01..989-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "baha-al-dawla",
+  "type": "person",
+  "title": "Baha al-Dawla",
+  "time": "971..1012-12",
+  "summary": "Son of Adud, who deposed the caliph al-Ta'i.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "buyids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "989-09..1012-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "muizz-al-dawla",
+  "type": "person",
+  "title": "Mu'izz al-Dawla",
+  "time": "915..967-04",
+  "summary": "Youngest Buyid brother, who entered Baghdad in December 945, took the title amir al-umara and reduced the caliph to a figurehead.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "buyids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "amir-al-umara"
+     },
+     "time": "945-12..967-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "izz-al-dawla",
+  "type": "person",
+  "title": "Izz al-Dawla Bakhtiyar",
+  "time": "943..978-05",
+  "summary": "Son of Mu'izz, amir of Iraq, overthrown and killed by his cousin Adud al-Dawla.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "buyids"
+   }
+  }
+ },
+ {
+  "key": "sayf-al-dawla",
+  "type": "person",
+  "title": "Sayf al-Dawla",
+  "time": "916-06-27..967-02-14",
+  "summary": "Hamdanid emir of Aleppo, the champion of Islam against Byzantium in forty campaigns, patron of al-Mutanabbi and al-Farabi.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hamdanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "945-10..967-02-14"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sad-al-dawla",
+  "type": "person",
+  "title": "Sa'd al-Dawla",
+  "time": "952..991-12",
+  "summary": "Son of Sayf al-Dawla, who became a tributary of Byzantium in 969.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hamdanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "967-02..991-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nasir-al-dawla",
+  "type": "person",
+  "title": "Nasir al-Dawla",
+  "time": "c.890..969",
+  "summary": "Elder Hamdanid brother, emir of Mosul, briefly amir al-umara in Baghdad (942–943), deposed by his sons.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hamdanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "935..967"
+    }
+   ]
+  }
+ },
+ {
+  "key": "muhammad-ibn-tughj",
+  "type": "person",
+  "title": "Muhammad ibn Tughj al-Ikhshid",
+  "time": "882-02-12..946-07-29",
+  "summary": "Turkish governor of Egypt, granted the old Sogdian title al-Ikhshid, who founded an autonomous dynasty in Egypt and Syria.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ikhshidids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "935-08..946-07-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kafur",
+  "type": "person",
+  "title": "Abu al-Misk Kafur",
+  "time": "905..968-04",
+  "summary": "Nubian former slave who governed Egypt for the Ikhshidids from 946 and ruled in his own name from 966; mocked by al-Mutanabbi.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ikhshidids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "966-01..968-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-qaim-bi-amr-allah",
+  "type": "person",
+  "title": "al-Qa'im bi-Amr Allah",
+  "time": "893..946-05-22",
+  "summary": "Son of al-Mahdi, twice repulsed from Egypt, who died during the rising of Abu Yazid.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fatimids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "934-03-09..946-05-22"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-mansur-bi-nasr-allah",
+  "type": "person",
+  "title": "al-Mansur bi-Nasr Allah",
+  "time": "914-01..953-03-23",
+  "summary": "Fatimid caliph who crushed Abu Yazid's Kharijite revolt and built al-Mansuriyya.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fatimids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "946-05-22..953-03-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-muizz-li-din-allah",
+  "type": "person",
+  "title": "al-Mu'izz li-Din Allah",
+  "time": "932-10-01..975-12-26",
+  "summary": "Fatimid caliph whose general Jawhar conquered Egypt in 969; he moved to his new city of Cairo in 973.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fatimids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "953-03-24..975-12-26"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-aziz-billah",
+  "type": "person",
+  "title": "al-Aziz Billah",
+  "time": "955-05-15..996-10-19",
+  "summary": "Fatimid caliph who extended rule into Syria and employed Christians and Jews in high office.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fatimids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "975-12-27..996-10-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-hakim-bi-amr-allah",
+  "type": "person",
+  "title": "al-Hakim bi-Amr Allah",
+  "time": "985-08-18..1021-02-13",
+  "summary": "Eccentric Fatimid caliph, eleven at his accession, who later destroyed the Church of the Holy Sepulchre and vanished mysteriously; the Druze revere him.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fatimids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "996-10-20..1021-02-13"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jawhar-al-siqilli",
+  "type": "person",
+  "title": "Jawhar al-Siqilli",
+  "time": "c.928..992-02-02",
+  "summary": "Slave-born general of al-Mu'izz who conquered the Maghreb to the Atlantic, took Egypt in 969 and founded Cairo and al-Azhar.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abu-yazid",
+  "type": "person",
+  "title": "Abu Yazid",
+  "time": "c.883..947-08-24",
+  "summary": "Berber Kharijite preacher, the 'man on the donkey', who led a vast revolt against the Fatimids and besieged Mahdia.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yaqub-ibn-killis",
+  "type": "person",
+  "title": "Ya'qub ibn Killis",
+  "time": "930..991-02",
+  "summary": "Baghdadi Jewish convert to Islam, first Fatimid vizier of Egypt, who organised its finances.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-qadi-al-numan",
+  "type": "person",
+  "title": "al-Qadi al-Nu'man",
+  "time": "c.903..974-03",
+  "summary": "Chief judge of the Fatimids who wrote the Pillars of Islam, the code of Ismaili law.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "buluggin-ibn-ziri",
+  "type": "person",
+  "title": "Buluggin ibn Ziri",
+  "time": "c.935..984-05",
+  "summary": "Sanhaja Berber made Fatimid governor of Ifriqiya in 972, founder of the Zirid dynasty.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zirids"
+   }
+  }
+ },
+ {
+  "key": "abu-tahir-al-jannabi",
+  "type": "person",
+  "title": "Abu Tahir al-Jannabi",
+  "time": "906..944",
+  "summary": "Qarmatian ruler of Bahrayn who sacked Basra and Kufa, massacred pilgrims at Mecca in 930 and carried off the Black Stone.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "qarmatians"
+   }
+  }
+ },
+ {
+  "key": "abu-al-qasim-said",
+  "type": "person",
+  "title": "Abu al-Qasim Sa'id al-Jannabi",
+  "time": "c.890..c.950",
+  "summary": "Son of Abu Sa'id, nominal Qarmatian ruler before his brother Abu Tahir.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "qarmatians"
+   }
+  }
+ },
+ {
+  "key": "ahmad-ii-samanid",
+  "type": "person",
+  "title": "Ahmad ibn Ismail",
+  "time": "c.880..914-01-29",
+  "summary": "Son of Ismail, who won Sistan and was murdered by his slaves.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "samanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "907-11-30..914-01-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nasr-ii-samanid",
+  "type": "person",
+  "title": "Nasr II",
+  "time": "906..943-04-11",
+  "summary": "Amir crowned at eight, whose thirty-year reign was the height of Samanid culture; patron of Rudaki and Bal'ami; he flirted with Ismailism and abdicated.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "samanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "914-01-30..943-04-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nuh-i-samanid",
+  "type": "person",
+  "title": "Nuh I",
+  "time": "c.920..954-08",
+  "summary": "Son of Nasr II, who fought rebellious generals.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "samanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "943-04-12..954-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "abd-al-malik-i-samanid",
+  "type": "person",
+  "title": "Abd al-Malik I",
+  "time": "c.940..961-11",
+  "summary": "Amir killed in a fall from his horse.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "samanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "954-08..961-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mansur-i-samanid",
+  "type": "person",
+  "title": "Mansur I",
+  "time": "c.945..976-06",
+  "summary": "Amir who had al-Tabari's history translated into Persian.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "samanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "961-11..976-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nuh-ii-samanid",
+  "type": "person",
+  "title": "Nuh II",
+  "time": "c.963..997-07-27",
+  "summary": "Amir under whom the Kara-Khanids took Bukhara and Sabuktigin gained power in the south.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "samanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "976-06..997-07-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mansur-ii-samanid",
+  "type": "person",
+  "title": "Mansur II",
+  "time": "c.980..999",
+  "summary": "Amir blinded by his generals.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "samanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "997-07..999-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "abd-al-malik-ii-samanid",
+  "type": "person",
+  "title": "Abd al-Malik II",
+  "time": "c.982..1000",
+  "summary": "Last Samanid amir, captured when the Kara-Khanids took Bukhara.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "samanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "999-02..999-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rudaki",
+  "type": "person",
+  "title": "Rudaki",
+  "time": "c.858..941",
+  "summary": "Blind poet of the Samanid court, the father of New Persian poetry.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "balami",
+  "type": "person",
+  "title": "Abu Ali Bal'ami",
+  "time": "c.920..974",
+  "summary": "Samanid vizier who made the Persian version of al-Tabari's history.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "daqiqi",
+  "type": "person",
+  "title": "Daqiqi",
+  "time": "c.935..c.977",
+  "summary": "Samanid poet who began a Persian epic of the kings and was murdered by a slave; Ferdowsi took over his work.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ferdowsi",
+  "type": "person",
+  "title": "Ferdowsi",
+  "time": "c.940..c.1020",
+  "summary": "Poet of Tus who spent some thirty years writing the Shahnameh, the Persian national epic of 50,000 couplets.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alp-tigin",
+  "type": "person",
+  "title": "Alp Tigin",
+  "time": "c.900..963",
+  "summary": "Turkish slave-general of the Samanids who seized Ghazni in 962.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "satuq-bughra-khan",
+  "type": "person",
+  "title": "Satuq Bughra Khan",
+  "time": "c.900..955",
+  "summary": "Kara-Khanid khan of Kashgar, the first Turkic ruler to convert to Islam (c.934).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kara-khanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "c.940..955"
+    }
+   ]
+  }
+ },
+ {
+  "key": "harun-bughra-khan",
+  "type": "person",
+  "title": "Harun Bughra Khan",
+  "time": "c.930..992",
+  "summary": "Kara-Khanid khan who took Bukhara from the Samanids in 992 and died on the way home.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kara-khanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "c.970..992"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nasr-ibn-ali",
+  "type": "person",
+  "title": "Nasr ibn Ali",
+  "time": "c.960..1012",
+  "summary": "Kara-Khanid khan who took Bukhara in 999 and ended the Samanid state.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kara-khanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "c.996..1012"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jayapala",
+  "type": "person",
+  "title": "Jayapala",
+  "time": "c.930..1002",
+  "summary": "Hindu Shahi king of Kabul and the Punjab, beaten by Sabuktigin and by Mahmud of Ghazni, who burned himself on a pyre.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.964..1001"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sabuktigin",
+  "type": "person",
+  "title": "Sabuktigin",
+  "time": "c.942..997-08",
+  "summary": "Turkish slave of Alp Tigin who became amir of Ghazni, beat Jayapala and founded the Ghaznavid dynasty.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ghaznavids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "977-04..997-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ismail-of-ghazni",
+  "type": "person",
+  "title": "Isma'il of Ghazni",
+  "time": "c.970..c.1000",
+  "summary": "Son of Sabuktigin, overthrown by his brother Mahmud.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ghaznavids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "997-08..998"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mahmud-of-ghazni",
+  "type": "person",
+  "title": "Mahmud of Ghazni",
+  "time": "971-11-07..1030-04-30",
+  "summary": "Son of Sabuktigin, the first ruler called sultan, who raided India seventeen times and made Ghazni a centre of Persian culture.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ghaznavids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "998..1030-04-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "abd-al-rahman-iii",
+  "type": "person",
+  "title": "Abd al-Rahman III",
+  "time": "889-01-11..961-10-20",
+  "summary": "Grandson of Abdallah, who restored order in al-Andalus, proclaimed himself caliph in 929 and built Madinat al-Zahra.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "912-10-21..929-01-20"
+    },
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "929-01-21..961-10-20"
+    }
+   ]
+  },
+  "body": "Abd al-Rahman was the grandson of the emir [[abdallah-of-cordoba]], who chose him as heir after having the boy's father killed. When he succeeded in October 912 the emirate was in pieces: the rebel [[umar-ibn-hafsun]] held the mountains around Bobastro, and Seville, Toledo and the frontier marches obeyed no one.\n\nIn twenty years of campaigns he restored the emirate's authority: Bobastro fell in 928 and Toledo in 932. On 16 January 929 he proclaimed himself caliph and 'Commander of the Faithful', answering the Fatimid caliphate proclaimed in Ifriqiya twenty years before, and took the title al-Nasir li-Din Allah.\n\nHe fought the kings of León and Pamplona, suffering a great defeat at [[battle-of-simancas|Simancas]] in 939, and occupied Ceuta and Melilla to contest North Africa with the Fatimids. Later Christian rulers sought his arbitration: Queen [[toda-of-pamplona]] brought her grandson [[sancho-i-of-leon]] to Córdoba to be cured of his obesity by [[hasdai-ibn-shaprut]].\n\nFrom 936 he built the palace-city of [[madinat-al-zahra]] west of Córdoba, where he received embassies from Constantinople and from Otto I. Córdoba became the largest and richest city of western Europe. He died in 961 after a reign of almost fifty years."
+ },
+ {
+  "key": "al-hakam-ii",
+  "type": "person",
+  "title": "al-Hakam II",
+  "time": "915-01-18..976-10-06",
+  "summary": "Scholar caliph whose library at Córdoba held, it was said, 400,000 books; he enlarged the Great Mosque.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "961-10-21..976-10-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hisham-ii",
+  "type": "person",
+  "title": "Hisham II",
+  "time": "965-06..1013",
+  "summary": "Child caliph kept as a figurehead by Almanzor.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "976-10-07..1009-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "almanzor",
+  "type": "person",
+  "title": "Almanzor (al-Mansur ibn Abi Amir)",
+  "time": "c.938..1002-08-09",
+  "summary": "Hajib who seized power in the name of Hisham II, led some fifty campaigns against the Christians and sacked Barcelona (985) and Santiago de Compostela (997).",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "al-Mansur"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "subh",
+  "type": "person",
+  "title": "Subh",
+  "time": "c.940..c.999",
+  "summary": "Basque concubine of al-Hakam II and mother of Hisham II, regent with Almanzor until he pushed her aside.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hasdai-ibn-shaprut",
+  "type": "person",
+  "title": "Hasdai ibn Shaprut",
+  "time": "c.915..c.970",
+  "summary": "Jewish physician, diplomat and patron of Abd al-Rahman III, who translated Dioscorides and wrote to the king of the Khazars.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-zahrawi",
+  "type": "person",
+  "title": "al-Zahrawi (Abulcasis)",
+  "time": "936..1013",
+  "summary": "Court physician of Córdoba, whose surgical encyclopedia al-Tasrif describes some 200 instruments.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Abulcasis"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fruela-ii-of-leon",
+  "type": "person",
+  "title": "Fruela II",
+  "time": "c.875..925",
+  "summary": "Son of Alfonso III, king of Asturias and in 924–925 of León.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "910-06..924-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "garcia-i-of-leon",
+  "type": "person",
+  "title": "García I",
+  "time": "c.871..914-01",
+  "summary": "Eldest son of Alfonso III, who deposed his father and moved the court to León.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "910-07..914-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ordono-ii-of-leon",
+  "type": "person",
+  "title": "Ordoño II",
+  "time": "c.873..924-06",
+  "summary": "Son of Alfonso III, who raided al-Andalus and was beaten at Valdejunquera (920).",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "914-02..924-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "alfonso-iv-of-leon",
+  "type": "person",
+  "title": "Alfonso IV the Monk",
+  "time": "c.899..933",
+  "summary": "Son of Ordoño II, who abdicated to become a monk and was blinded by his brother.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "926..931"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ramiro-ii-of-leon",
+  "type": "person",
+  "title": "Ramiro II",
+  "time": "c.900..951-01-10",
+  "summary": "Son of Ordoño II, who beat Abd al-Rahman III at Simancas in 939.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "931..951-01-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ordono-iii-of-leon",
+  "type": "person",
+  "title": "Ordoño III",
+  "time": "c.926..956",
+  "summary": "Son of Ramiro II.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "951-01..956"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sancho-i-of-leon",
+  "type": "person",
+  "title": "Sancho I the Fat",
+  "time": "c.935..966-12",
+  "summary": "Son of Ramiro II, deposed for his obesity, cured at Córdoba and restored with Muslim help.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "956..958"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ordono-iv-of-leon",
+  "type": "person",
+  "title": "Ordoño IV the Bad",
+  "time": "c.925..962",
+  "summary": "Son of Alfonso IV, king for two years during Sancho's exile.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "958..960"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ramiro-iii-of-leon",
+  "type": "person",
+  "title": "Ramiro III",
+  "time": "961..985",
+  "summary": "Son of Sancho I, king at five under his aunt Elvira's regency.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "967..984"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bermudo-ii-of-leon",
+  "type": "person",
+  "title": "Bermudo II the Gouty",
+  "time": "c.953..999-09",
+  "summary": "Son of Ordoño III, under whom Almanzor sacked León and Santiago.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "984..999-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "alfonso-v-of-leon",
+  "type": "person",
+  "title": "Alfonso V",
+  "time": "994..1028-08-07",
+  "summary": "Son of Bermudo II, king at five.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "999-10..1028-08-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sancho-i-of-pamplona",
+  "type": "person",
+  "title": "Sancho I Garcés",
+  "time": "c.860..925-12-15",
+  "summary": "Founder of the Jiménez dynasty of Pamplona, who took the Rioja and fought at Valdejunquera.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "jimenez-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "905..925-12-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jimeno-garces",
+  "type": "person",
+  "title": "Jimeno Garcés",
+  "time": "c.865..931-06-03",
+  "summary": "Brother of Sancho I, king during his nephew's minority.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "jimenez-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "925-12..931-06-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "garcia-sanchez-i",
+  "type": "person",
+  "title": "García Sánchez I",
+  "time": "919..970-02-27",
+  "summary": "Son of Sancho I and Toda, king under his mother's guidance.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "jimenez-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "931-05..970-02-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sancho-ii-of-pamplona",
+  "type": "person",
+  "title": "Sancho II Garcés Abarca",
+  "time": "c.938..994-12",
+  "summary": "King who sent his daughter to Almanzor's harem.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "jimenez-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "970-02..994-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "garcia-sanchez-ii",
+  "type": "person",
+  "title": "García Sánchez II the Tremulous",
+  "time": "c.964..c.1000",
+  "summary": "King of Pamplona during Almanzor's campaigns.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "jimenez-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "994-12..c.1000"
+    }
+   ]
+  }
+ },
+ {
+  "key": "toda-of-pamplona",
+  "type": "person",
+  "title": "Toda Aznárez",
+  "time": "c.885..958",
+  "summary": "Queen of Pamplona, wife of Sancho I, regent for her son and power broker who married her daughters into the royal houses of León and Castile.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "jimenez-dynasty"
+   }
+  }
+ },
+ {
+  "key": "fernan-gonzalez",
+  "type": "person",
+  "title": "Fernán González",
+  "time": "c.910..970",
+  "summary": "Count of Castile who made his county hereditary and almost independent of León; hero of a later epic.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lara-family"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "c.931..970"
+    }
+   ]
+  }
+ },
+ {
+  "key": "garcia-fernandez-of-castile",
+  "type": "person",
+  "title": "García Fernández",
+  "time": "c.938..995",
+  "summary": "Son of Fernán González, captured and killed fighting Almanzor.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lara-family"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "970..995"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sancho-garcia-of-castile",
+  "type": "person",
+  "title": "Sancho García",
+  "time": "c.965..1017-02-05",
+  "summary": "Son of García Fernández, count of Castile.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lara-family"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "995..1017-02-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "borrell-ii",
+  "type": "person",
+  "title": "Borrell II of Barcelona",
+  "time": "c.927..992-10-05",
+  "summary": "Count of Barcelona, Girona and Urgell, whose city was sacked by Almanzor in 985; he then stopped recognising the Frankish king.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gudit",
+  "type": "person",
+  "title": "Gudit (Yodit)",
+  "time": "c.930..c.990",
+  "summary": "Queen remembered in Ethiopian tradition as a destroyer of Aksum's churches about 960; her identity and religion are uncertain.",
+  "importance": 4,
+  "status": "draft",
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "georgios-ii-of-makuria",
+  "type": "person",
+  "title": "Georgios II",
+  "time": "c.930..c.990",
+  "summary": "King of Makuria about 969, recorded in an Arabic source and a Faras inscription.",
+  "importance": 3,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhu-yougui",
+  "type": "person",
+  "title": "Zhu Yougui",
+  "time": "c.888..913-04-01",
+  "summary": "Son of Zhu Wen, who murdered his father and was killed in turn.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "912-07-24..913-04-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zhu-zhen",
+  "type": "person",
+  "title": "Zhu Zhen (Modi)",
+  "time": "888..923-11-23",
+  "summary": "Last emperor of Later Liang, who had himself killed as Li Cunxu took Kaifeng.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zhu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "913-04-01..923-11-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-cunxu",
+  "type": "person",
+  "title": "Li Cunxu (Zhuangzong)",
+  "time": "885-12-06..926-05-20",
+  "summary": "Shatuo son of Li Keyong, who destroyed Later Liang, then lost his throne by devoting himself to the theatre; killed in a mutiny.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-shatuo"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "923-05-18..926-05-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-siyuan",
+  "type": "person",
+  "title": "Li Siyuan (Mingzong)",
+  "time": "867-10-14..933-12-20",
+  "summary": "Adopted son of Li Keyong, an illiterate but fair ruler, under whom the Confucian classics were first printed (from 932).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-shatuo"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "926-05-31..933-12-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-conghou",
+  "type": "person",
+  "title": "Li Conghou (Mindi)",
+  "time": "914..934-05",
+  "summary": "Son of Li Siyuan, overthrown by his adoptive brother.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-shatuo"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "933-12-26..934-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-congke",
+  "type": "person",
+  "title": "Li Congke (Modi)",
+  "time": "885..937-01-16",
+  "summary": "Adopted son of Li Siyuan, who burned himself in his palace when Shi Jingtang took Luoyang with Khitan help.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-shatuo"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "934-05..937-01-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shi-jingtang",
+  "type": "person",
+  "title": "Shi Jingtang (Gaozu)",
+  "time": "892-04-03..942-08-02",
+  "summary": "Shatuo general who founded Later Jin with Khitan help, ceding the Sixteen Prefectures and calling himself the Liao emperor's 'son'.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "shi-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "936-12-03..942-08-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shi-chonggui",
+  "type": "person",
+  "title": "Shi Chonggui (Chudi)",
+  "time": "914..974",
+  "summary": "Nephew of Shi Jingtang, who defied the Khitans and was carried off by them.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "shi-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "942-08-02..947-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-zhiyuan",
+  "type": "person",
+  "title": "Liu Zhiyuan (Gaozu)",
+  "time": "895-03-08..948-03-15",
+  "summary": "Shatuo general who founded Later Han after the Khitans left Kaifeng.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan-shatuo"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "947-03-15..948-03-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-chengyou",
+  "type": "person",
+  "title": "Liu Chengyou (Yindi)",
+  "time": "931..951-01-06",
+  "summary": "Son of Liu Zhiyuan, killed after murdering his ministers.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan-shatuo"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "948-03-18..951-01-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-chong",
+  "type": "person",
+  "title": "Liu Chong",
+  "time": "895..954-12",
+  "summary": "Brother of Liu Zhiyuan, founder of Northern Han at Taiyuan with Khitan backing.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan-shatuo"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "951-02..954-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "guo-wei",
+  "type": "person",
+  "title": "Guo Wei (Taizu)",
+  "time": "904-08-15..954-02-27",
+  "summary": "Han general who founded Later Zhou after Liu Chengyou killed his family.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "guo-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "951-02-18..954-02-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chai-rong",
+  "type": "person",
+  "title": "Chai Rong (Shizong)",
+  "time": "921-11-01..959-08-01",
+  "summary": "Adopted son of Guo Wei, an able emperor who beat Northern Han, took land from Southern Tang and began reunifying China.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "guo-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "954-03-03..959-08-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "guo-zongxun",
+  "type": "person",
+  "title": "Guo Zongxun (Gongdi)",
+  "time": "953..973",
+  "summary": "Child emperor deposed by Zhao Kuangyin.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "guo-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "959-08-01..960-02-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zhao-kuangyin",
+  "type": "person",
+  "title": "Zhao Kuangyin (Emperor Taizu of Song)",
+  "time": "927-03-26..976-11-19",
+  "summary": "Palace commander proclaimed emperor by his troops at Chenqiao in 960, who founded the Song, conquered the southern kingdoms and 'dissolved military power over a cup of wine'.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-song"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "960-02-09..976-11-19"
+    }
+   ]
+  },
+  "body": "Zhao Kuangyin was born in Luoyang in 927, the son of an officer, and rose under the Later Zhou emperor [[chai-rong]] to command the palace army. When Chai Rong died in 959 leaving a six-year-old heir, the army, gathered at Chenqiao for a campaign against the Khitans and the Northern Han, wrapped Zhao in a yellow robe and proclaimed him emperor. He returned to Kaifeng and took the throne without bloodshed in February 960, naming his dynasty Song.\n\nDetermined that his dynasty should not fall like the five before it to a general's coup, he invited his leading commanders to a banquet in 961 and persuaded them to retire on rich pensions, an episode remembered as 'dissolving military power over a cup of wine'. Civil officials chosen by examination took over government, and the regional governors (jiedushi) lost their armies and revenues.\n\nHe then conquered the southern kingdoms one by one: Jingnan and Chu (963), [[later-shu]] (965), [[southern-han]] (971) and [[southern-tang]] (975), whose poet-king [[li-yu]] was brought captive to Kaifeng.\n\nHe died suddenly in November 976, and his brother [[zhao-guangyi]] succeeded instead of his sons, which gave rise to rumours of murder ('candle shadows and the sound of an axe')."
+ },
+ {
+  "key": "zhao-guangyi",
+  "type": "person",
+  "title": "Zhao Guangyi (Emperor Taizong of Song)",
+  "time": "939-11-25..997-05-13",
+  "summary": "Brother of Taizu, who took Wuyue and Northern Han, completing reunification (979), but failed to take the Sixteen Prefectures from the Liao.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-song"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "976-11-20..997-05-13"
+    }
+   ]
+  }
+ },
+ {
+  "key": "song-zhenzong",
+  "type": "person",
+  "title": "Zhao Heng (Emperor Zhenzong of Song)",
+  "time": "968-12-28..1022-03-23",
+  "summary": "Son of Taizong, who made the Treaty of Chanyuan with the Liao in 1005.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-song"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "997-05-13..1022-03-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zhao-pu",
+  "type": "person",
+  "title": "Zhao Pu",
+  "time": "922..992-08-19",
+  "summary": "Chief minister of Song Taizu and Taizong, said to have governed with 'half the Analects'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "feng-dao",
+  "type": "person",
+  "title": "Feng Dao",
+  "time": "882..954-05-26",
+  "summary": "Minister who served ten emperors of five dynasties and directed the first printing of the Confucian classics (932–953).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-yu",
+  "type": "person",
+  "title": "Li Yu",
+  "time": "937-08-13..978-08-18",
+  "summary": "Last ruler of Southern Tang, a great ci poet and painter, captured by the Song in 975 and poisoned in captivity.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "961-08..975-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-jing-southern-tang",
+  "type": "person",
+  "title": "Li Jing",
+  "time": "916..961-08-17",
+  "summary": "Ruler of Southern Tang who lost the lands north of the Yangzi to Later Zhou.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "943-04..958"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-bian",
+  "type": "person",
+  "title": "Li Bian",
+  "time": "889..943-04-14",
+  "summary": "Adopted son of Xu Wen who seized the throne of Wu and founded Southern Tang (937).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "937-11..943-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "qian-chu",
+  "type": "person",
+  "title": "Qian Chu",
+  "time": "929-10-04..988-09-12",
+  "summary": "Last king of Wuyue, who surrendered his realm peacefully to the Song in 978.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "948..978"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wang-yan-of-shu",
+  "type": "person",
+  "title": "Wang Yan",
+  "time": "899..926",
+  "summary": "Son of Wang Jian and last ruler of Former Shu, conquered by Later Tang.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "918-07..925-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "meng-chang",
+  "type": "person",
+  "title": "Meng Chang",
+  "time": "919-12-31..965-07-17",
+  "summary": "Ruler of Later Shu at Chengdu for thirty years, under whom the first paper money appeared; surrendered to the Song.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "934-09..965-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-yan-southern-han",
+  "type": "person",
+  "title": "Liu Yan",
+  "time": "889..942-06-15",
+  "summary": "Founder of Southern Han at Guangzhou.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "917-09..942-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-chang-southern-han",
+  "type": "person",
+  "title": "Liu Chang",
+  "time": "942..980",
+  "summary": "Last ruler of Southern Han, who surrendered to the Song in 971.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "958-09..971-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wang-shenzhi",
+  "type": "person",
+  "title": "Wang Shenzhi",
+  "time": "862..925-12-29",
+  "summary": "Founder of the Min kingdom in Fujian.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "909..925-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ma-yin",
+  "type": "person",
+  "title": "Ma Yin",
+  "time": "852..930-12-15",
+  "summary": "Carpenter turned general who founded Chu at Changsha.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "907-05..930-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "xu-wen",
+  "type": "person",
+  "title": "Xu Wen",
+  "time": "862..927-12-04",
+  "summary": "Regent of the Wu kingdom and adoptive father of Li Bian.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dong-yuan",
+  "type": "person",
+  "title": "Dong Yuan",
+  "time": "c.934..c.962",
+  "summary": "Southern Tang painter of soft, misty landscapes, a founder of southern landscape painting.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-cheng",
+  "type": "person",
+  "title": "Li Cheng",
+  "time": "919..967",
+  "summary": "Landscape painter of Northern Song, master of wintry forests.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jing-hao",
+  "type": "person",
+  "title": "Jing Hao",
+  "time": "c.855..c.915",
+  "summary": "Landscape painter who wrote Notes on the Art of the Brush.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yelu-abaoji",
+  "type": "person",
+  "title": "Yelü Abaoji (Taizu of Liao)",
+  "time": "872..926-09-11",
+  "summary": "Khitan chieftain who made himself khagan (907) and emperor (916), had scripts made for the Khitan language and destroyed Balhae (926).",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yelu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "916-03-22..926-09-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yelu-deguang",
+  "type": "person",
+  "title": "Yelü Deguang (Taizong of Liao)",
+  "time": "902-11-30..947-05-23",
+  "summary": "Son of Abaoji, who gained the Sixteen Prefectures from Later Jin, took Kaifeng in 947 and named his state Liao.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yelu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "927-12-16..947-05-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liao-shizong",
+  "type": "person",
+  "title": "Yelü Ruan (Shizong of Liao)",
+  "time": "919..951-10-12",
+  "summary": "Son of Yelü Bei, murdered in a revolt.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yelu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "947-05..951-10-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liao-muzong",
+  "type": "person",
+  "title": "Yelü Jing (Muzong of Liao)",
+  "time": "931-09-24..969-03-17",
+  "summary": "Son of Deguang, a drunkard killed by his servants.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yelu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "951-10..969-03-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liao-jingzong",
+  "type": "person",
+  "title": "Yelü Xian (Jingzong of Liao)",
+  "time": "948-09-06..982-10-18",
+  "summary": "Son of Shizong, sickly emperor who beat the Song at the Gaoliang River (979).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yelu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "969-03..982-10-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liao-shengzong",
+  "type": "person",
+  "title": "Yelü Longxu (Shengzong of Liao)",
+  "time": "972-01-21..1031-06-25",
+  "summary": "Son of Jingzong, under whom the Liao reached its height and made the Treaty of Chanyuan (1005).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yelu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "982-10..1031-06-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shulu-ping",
+  "type": "person",
+  "title": "Shulü Ping",
+  "time": "879..953",
+  "summary": "Uyghur-descended wife of Abaoji, a warrior empress who, it is said, cut off her own hand to be buried with him instead of following him in death.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yelu-clan"
+   }
+  }
+ },
+ {
+  "key": "yelu-bei",
+  "type": "person",
+  "title": "Yelü Bei",
+  "time": "899..937-01",
+  "summary": "Eldest son of Abaoji, king of Dongdan (former Balhae), passed over for the throne, who fled to Later Tang; a painter and book collector.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yelu-clan"
+   }
+  }
+ },
+ {
+  "key": "xiao-chuo",
+  "type": "person",
+  "title": "Xiao Chuo (Empress Dowager Chengtian)",
+  "time": "953..1009-12-16",
+  "summary": "Wife of Jingzong and regent for Shengzong for 27 years, who led armies against the Song in person.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "han-yanhui",
+  "type": "person",
+  "title": "Han Yanhui",
+  "time": "882..959",
+  "summary": "Chinese adviser of Abaoji who organised the dual administration of the Liao.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yelu-xiuge",
+  "type": "person",
+  "title": "Yelü Xiuge",
+  "time": "c.940..998",
+  "summary": "Liao general who beat the Song in 979 and 986.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yelu-clan"
+   }
+  }
+ },
+ {
+  "key": "sindeok-of-silla",
+  "type": "person",
+  "title": "Sindeok",
+  "time": "c.860..917",
+  "summary": "King of the Park clan in Silla's last decades.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "912..917"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gyeongmyeong-of-silla",
+  "type": "person",
+  "title": "Gyeongmyeong",
+  "time": "c.890..924",
+  "summary": "Son of Sindeok, who sought help from Wang Geon.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "917..924"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gyeongae-of-silla",
+  "type": "person",
+  "title": "Gyeongae",
+  "time": "c.890..927",
+  "summary": "King killed when Gyeon Hwon sacked Gyeongju during a banquet at Poseokjeong.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "924..927"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gyeongsun-of-silla",
+  "type": "person",
+  "title": "Gyeongsun",
+  "time": "c.896..979",
+  "summary": "Last king of Silla, put on the throne by Gyeon Hwon, who surrendered his kingdom to Goryeo in 935.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "927..935-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "singeom",
+  "type": "person",
+  "title": "Singeom",
+  "time": "c.900..936",
+  "summary": "Son of Gyeon Hwon, who imprisoned his father and was destroyed by Goryeo.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeon-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "935-03..936-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hyejong-of-goryeo",
+  "type": "person",
+  "title": "Hyejong",
+  "time": "912..945-10",
+  "summary": "Son of Wang Geon, threatened by plots of the great clans.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "943-07..945-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jeongjong-of-goryeo",
+  "type": "person",
+  "title": "Jeongjong",
+  "time": "923..949-04",
+  "summary": "Son of Wang Geon, who raised an army of 300,000 against the Khitans.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "945-10..949-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gwangjong-of-goryeo",
+  "type": "person",
+  "title": "Gwangjong",
+  "time": "925..975-07",
+  "summary": "Son of Wang Geon, who freed unjustly enslaved commoners (956), introduced civil service examinations (958) and purged the great clans.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "949-04..975-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gyeongjong-of-goryeo",
+  "type": "person",
+  "title": "Gyeongjong",
+  "time": "955..981-08",
+  "summary": "Son of Gwangjong, who set up the land-stipend system.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "975-07..981-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "seongjong-of-goryeo",
+  "type": "person",
+  "title": "Seongjong",
+  "time": "961..997-12",
+  "summary": "Grandson of Wang Geon, who built a Confucian state on the Tang model and repulsed the Khitans in 993.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "981-08..997-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mokjong-of-goryeo",
+  "type": "person",
+  "title": "Mokjong",
+  "time": "980..1009",
+  "summary": "Son of Gyeongjong, deposed by the general Gang Jo.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "997-12..1009"
+    }
+   ]
+  }
+ },
+ {
+  "key": "seo-hui",
+  "type": "person",
+  "title": "Seo Hui",
+  "time": "942..998",
+  "summary": "Goryeo diplomat who in 993 talked a Khitan invasion army into withdrawing and gave Goryeo land up to the Yalu.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "shuang-ji",
+  "type": "person",
+  "title": "Shuang Ji",
+  "time": "c.920..c.990",
+  "summary": "Later Zhou official who came to Goryeo in 956 and advised Gwangjong to set up civil service examinations.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dae-inseon",
+  "type": "person",
+  "title": "Dae Inseon",
+  "time": "c.870..c.940",
+  "summary": "Last king of Balhae, who surrendered to Abaoji in 926.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "dae-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "906..926-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dae-gwanghyeon",
+  "type": "person",
+  "title": "Dae Gwanghyeon",
+  "time": "c.900..c.960",
+  "summary": "Crown prince of Balhae who fled to Goryeo with tens of thousands of refugees (934).",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "dae-clan"
+   }
+  }
+ },
+ {
+  "key": "emperor-suzaku",
+  "type": "person",
+  "title": "Suzaku",
+  "time": "923-09-12..952-09-11",
+  "summary": "Son of Daigo, whose reign saw the risings of Masakado and Sumitomo.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "930-10-21..946-05-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-murakami",
+  "type": "person",
+  "title": "Murakami",
+  "time": "926-07-07..967-07-10",
+  "summary": "Son of Daigo, who ruled in person for a time; his reign was later looked back on as a golden age.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "946-05-28..967-07-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-reizei",
+  "type": "person",
+  "title": "Reizei",
+  "time": "950-06-17..1011-11-21",
+  "summary": "Son of Murakami, mentally unstable, who abdicated after two years.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "967-07-10..969-10-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-enyu",
+  "type": "person",
+  "title": "En'yū",
+  "time": "959-04-17..991-03-06",
+  "summary": "Son of Murakami.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "969-10-02..984-09-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-kazan",
+  "type": "person",
+  "title": "Kazan",
+  "time": "968-12-04..1008-03-17",
+  "summary": "Son of Reizei, tricked by Fujiwara no Kaneie into becoming a monk.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "984-09-29..986-08-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-ichijo",
+  "type": "person",
+  "title": "Ichijō",
+  "time": "980-07-20..1011-07-25",
+  "summary": "Son of En'yū and grandson of Kaneie, at whose court Sei Shōnagon and Murasaki Shikibu served his empresses.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "986-08-05..1011-07-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "fujiwara-no-tadahira",
+  "type": "person",
+  "title": "Fujiwara no Tadahira",
+  "time": "880..949-09-14",
+  "summary": "Brother of Tokihira, regent (sesshō, then kampaku) for Suzaku and Murakami.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fujiwara-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sessho"
+     },
+     "time": "930..941"
+    },
+    {
+     "value": {
+      "entry": "kampaku"
+     },
+     "time": "941..949-09-14"
+    }
+   ]
+  }
+ },
+ {
+  "key": "fujiwara-no-kaneie",
+  "type": "person",
+  "title": "Fujiwara no Kaneie",
+  "time": "929..990-07-31",
+  "summary": "Grandfather of Ichijō, who tricked Kazan into abdicating and became regent.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fujiwara-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sessho"
+     },
+     "time": "986..990"
+    }
+   ]
+  }
+ },
+ {
+  "key": "fujiwara-no-michinaga",
+  "type": "person",
+  "title": "Fujiwara no Michinaga",
+  "time": "966..1028-01-03",
+  "summary": "Son of Kaneie, who married four daughters to emperors and ruled the court for thirty years: 'this world is my world'.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fujiwara-clan"
+   }
+  }
+ },
+ {
+  "key": "taira-no-masakado",
+  "type": "person",
+  "title": "Taira no Masakado",
+  "time": "c.903..940-03-30",
+  "summary": "Warrior of the Kantō who seized the eastern provinces and proclaimed himself 'new emperor' (939); killed and his head displayed in Kyoto.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fujiwara-no-sumitomo",
+  "type": "person",
+  "title": "Fujiwara no Sumitomo",
+  "time": "c.893..941-07",
+  "summary": "Court official turned pirate leader in the Inland Sea, who burned Dazaifu.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "taira-no-sadamori",
+  "type": "person",
+  "title": "Taira no Sadamori",
+  "time": "c.920..989",
+  "summary": "Cousin of Masakado, who killed him with Fujiwara no Hidesato.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ki-no-tsurayuki",
+  "type": "person",
+  "title": "Ki no Tsurayuki",
+  "time": "c.872..945",
+  "summary": "Poet and chief compiler of the Kokinshū, whose kana preface founded Japanese literary criticism; author of the Tosa Diary.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sei-shonagon",
+  "type": "person",
+  "title": "Sei Shōnagon",
+  "time": "c.966..c.1025",
+  "summary": "Lady-in-waiting of Empress Teishi, author of The Pillow Book.",
+  "importance": 8,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "murasaki-shikibu",
+  "type": "person",
+  "title": "Murasaki Shikibu",
+  "time": "c.973..c.1014",
+  "summary": "Lady-in-waiting of Empress Shōshi, author of The Tale of Genji, begun about 1000, and of a diary.",
+  "importance": 9,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "michitsuna-no-haha",
+  "type": "person",
+  "title": "Michitsuna's Mother",
+  "time": "c.935..995",
+  "summary": "Wife of Kaneie and author of the Kagerō Diary.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kuya",
+  "type": "person",
+  "title": "Kūya",
+  "time": "903..972",
+  "summary": "Wandering monk who spread the chanting of Amida's name (nembutsu) among the common people.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "genshin",
+  "type": "person",
+  "title": "Genshin",
+  "time": "942..1017-07-06",
+  "summary": "Tendai monk of Mount Hiei whose Essentials of Rebirth (Ōjōyōshū, 985) described hell and the Pure Land.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abe-no-seimei",
+  "type": "person",
+  "title": "Abe no Seimei",
+  "time": "921..1005-10-31",
+  "summary": "Court diviner (onmyōji), later a legendary sorcerer.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "khuc-thua-du",
+  "type": "person",
+  "title": "Khúc Thừa Dụ",
+  "time": "c.860..907",
+  "summary": "Local magnate who took control of Annam in 905, the first step to Vietnamese independence.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "duong-dinh-nghe",
+  "type": "person",
+  "title": "Dương Đình Nghệ",
+  "time": "c.874..937",
+  "summary": "General who drove the Southern Han from Annam in 931 and was murdered by his officer Kiều Công Tiễn.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ngo-quyen",
+  "type": "person",
+  "title": "Ngô Quyền",
+  "time": "897-04-16..944",
+  "summary": "Son-in-law of Dương Đình Nghệ, who destroyed the Southern Han fleet with iron-tipped stakes at the Bạch Đằng River (938) and became king.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "939..944"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dinh-bo-linh",
+  "type": "person",
+  "title": "Đinh Bộ Lĩnh",
+  "time": "924-03-27..979-10",
+  "summary": "Warlord who ended the Anarchy of the Twelve Lords and proclaimed himself emperor of Đại Cồ Việt (968) at Hoa Lư; murdered with his eldest son.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "968..979-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "le-hoan",
+  "type": "person",
+  "title": "Lê Hoàn",
+  "time": "941-08-15..1005-04-18",
+  "summary": "General who married Đinh's widow, took the throne (980), beat a Song invasion at Bạch Đằng (981) and sacked the Cham capital (982).",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "980..1005-04-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "duong-van-nga",
+  "type": "person",
+  "title": "Dương Vân Nga",
+  "time": "952..1000",
+  "summary": "Wife of Đinh Bộ Lĩnh and then of Lê Hoàn, queen of two dynasties.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "harshavarman-i",
+  "type": "person",
+  "title": "Harshavarman I",
+  "time": "c.890..c.923",
+  "summary": "Son of Yasovarman I.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khmer-royal-house"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.910..c.923"
+    }
+   ]
+  }
+ },
+ {
+  "key": "isanavarman-ii",
+  "type": "person",
+  "title": "Isanavarman II",
+  "time": "c.895..c.928",
+  "summary": "Brother of Harshavarman I.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khmer-royal-house"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.923..c.928"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jayavarman-iv",
+  "type": "person",
+  "title": "Jayavarman IV",
+  "time": "c.880..941",
+  "summary": "Uncle of the previous kings who ruled from his own capital at Koh Ker, where he built a seven-tiered pyramid.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khmer-royal-house"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.928..941"
+    }
+   ]
+  }
+ },
+ {
+  "key": "harshavarman-ii",
+  "type": "person",
+  "title": "Harshavarman II",
+  "time": "c.920..944",
+  "summary": "Son of Jayavarman IV.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khmer-royal-house"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "941..944"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rajendravarman-ii",
+  "type": "person",
+  "title": "Rajendravarman II",
+  "time": "c.910..968",
+  "summary": "King who moved the capital back to Angkor and built Pre Rup and the East Mebon.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khmer-royal-house"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "944..968"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jayavarman-v",
+  "type": "person",
+  "title": "Jayavarman V",
+  "time": "c.958..1001",
+  "summary": "Son of Rajendravarman, who reigned peacefully and began the temple of Ta Keo.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khmer-royal-house"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "968..1001"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yajnavaraha",
+  "type": "person",
+  "title": "Yajnavaraha",
+  "time": "c.920..c.990",
+  "summary": "Brahmin scholar and royal guru who founded the exquisite temple of Banteay Srei in 967.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "daksa",
+  "type": "person",
+  "title": "Daksa",
+  "time": "c.870..c.919",
+  "summary": "King of Mataram who introduced the Sanjaya era.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sanjaya-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.910..c.919"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tulodong",
+  "type": "person",
+  "title": "Tulodong",
+  "time": "c.880..c.924",
+  "summary": "King of Mataram.",
+  "importance": 1,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sanjaya-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.919..c.924"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wawa",
+  "type": "person",
+  "title": "Wawa",
+  "time": "c.890..929",
+  "summary": "Last king of Mataram in Central Java.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sanjaya-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.924..929"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mpu-sindok",
+  "type": "person",
+  "title": "Mpu Sindok",
+  "time": "c.890..947",
+  "summary": "King who moved the capital from Central to East Java, perhaps after an eruption of Merapi; founder of the Isyana dynasty.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sanjaya-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "929..947"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dharmawangsa",
+  "type": "person",
+  "title": "Dharmawangsa",
+  "time": "c.950..1016",
+  "summary": "King of East Java who attacked Srivijaya (990) and was killed in the 'Pralaya' of 1016.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sanjaya-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.990..1016"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sri-cudamani-warmadewa",
+  "type": "person",
+  "title": "Sri Cudamani Warmadewa",
+  "time": "c.950..c.1008",
+  "summary": "King of Srivijaya who sent embassies to the Song and built a Buddhist shrine at Nagapattinam with Chola permission.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.988..c.1008"
+    }
+   ]
+  }
+ },
+ {
+  "key": "parantaka-i",
+  "type": "person",
+  "title": "Parantaka I",
+  "time": "c.880..955",
+  "summary": "Son of Aditya I, who took Madurai and invaded Lanka, but was routed by the Rashtrakutas at Takkolam (949); he covered the Nataraja shrine of Chidambaram with gold.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chola-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.907..955"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gandaraditya",
+  "type": "person",
+  "title": "Gandaraditya",
+  "time": "c.900..957",
+  "summary": "Son of Parantaka, poet and devotee of Shiva.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chola-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "955..956"
+    }
+   ]
+  }
+ },
+ {
+  "key": "arinjaya-chola",
+  "type": "person",
+  "title": "Arinjaya",
+  "time": "c.905..957",
+  "summary": "Brother of Gandaraditya, king for a few months.",
+  "importance": 1,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chola-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "957"
+    }
+   ]
+  }
+ },
+ {
+  "key": "parantaka-ii",
+  "type": "person",
+  "title": "Parantaka II (Sundara Chola)",
+  "time": "c.925..970",
+  "summary": "Son of Arinjaya, who won back territory from the Rashtrakutas.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chola-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "958..970"
+    }
+   ]
+  }
+ },
+ {
+  "key": "uttama-chola",
+  "type": "person",
+  "title": "Uttama Chola",
+  "time": "c.930..985",
+  "summary": "Son of Gandaraditya, perhaps involved in the murder of Aditya Karikala.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chola-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "970..985"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rajaraja-i",
+  "type": "person",
+  "title": "Rajaraja I",
+  "time": "c.947..1014",
+  "summary": "Son of Sundara Chola, who conquered Kerala, Lanka and the Maldives, surveyed his lands and built the Brihadisvara temple at Thanjavur.",
+  "importance": 9,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chola-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "985..1014"
+    }
+   ]
+  }
+ },
+ {
+  "key": "aditya-karikala",
+  "type": "person",
+  "title": "Aditya II Karikala",
+  "time": "c.942..969",
+  "summary": "Crown prince of the Cholas, who killed the Pandya king and was murdered.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chola-dynasty"
+   }
+  }
+ },
+ {
+  "key": "indra-iii",
+  "type": "person",
+  "title": "Indra III",
+  "time": "c.880..929",
+  "summary": "Rashtrakuta emperor who sacked Kannauj, the Pratihara capital, in 916.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rashtrakuta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "914..929"
+    }
+   ]
+  }
+ },
+ {
+  "key": "govinda-iv",
+  "type": "person",
+  "title": "Govinda IV",
+  "time": "c.905..936",
+  "summary": "Son of Indra III, deposed for his vices.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rashtrakuta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "930..936"
+    }
+   ]
+  }
+ },
+ {
+  "key": "krishna-iii",
+  "type": "person",
+  "title": "Krishna III",
+  "time": "c.910..967",
+  "summary": "Last great Rashtrakuta emperor, who beat the Cholas at Takkolam (949) and set up a pillar of victory at Rameswaram.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rashtrakuta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "939..967"
+    }
+   ]
+  }
+ },
+ {
+  "key": "khottiga",
+  "type": "person",
+  "title": "Khottiga Amoghavarsha",
+  "time": "c.915..972",
+  "summary": "Brother of Krishna III, under whom the Paramaras sacked Manyakheta (972).",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rashtrakuta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "967..972"
+    }
+   ]
+  }
+ },
+ {
+  "key": "karka-ii",
+  "type": "person",
+  "title": "Karka II",
+  "time": "c.940..c.991",
+  "summary": "Last Rashtrakuta emperor, overthrown by his vassal Tailapa.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rashtrakuta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "972..973"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tailapa-ii",
+  "type": "person",
+  "title": "Tailapa II",
+  "time": "c.940..997",
+  "summary": "Rashtrakuta feudatory who overthrew Karka II and founded the Western Chalukya empire; he captured and executed the Paramara king Munja.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chalukyas-of-kalyani"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "973..997"
+    }
+   ]
+  }
+ },
+ {
+  "key": "satyashraya",
+  "type": "person",
+  "title": "Satyashraya",
+  "time": "c.960..1008",
+  "summary": "Son of Tailapa II, who fought Rajaraja Chola.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chalukyas-of-kalyani"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "997..1008"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mahipala-i",
+  "type": "person",
+  "title": "Mahipala I",
+  "time": "c.890..c.944",
+  "summary": "Pratihara emperor whose capital Kannauj was sacked by Indra III (916); he recovered it; patron of the poet Rajashekhara.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pratihara-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.912..c.944"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rajyapala",
+  "type": "person",
+  "title": "Rajyapala",
+  "time": "c.960..1019",
+  "summary": "Pratihara king of a shrunken realm who fled Kannauj before Mahmud of Ghazni.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pratihara-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.990..1019"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yashovarman-chandela",
+  "type": "person",
+  "title": "Yashovarman",
+  "time": "c.900..c.950",
+  "summary": "Chandela king who took Kalinjar and began the Lakshmana temple at Khajuraho.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chandela-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.925..c.950"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dhanga",
+  "type": "person",
+  "title": "Dhanga",
+  "time": "c.920..999",
+  "summary": "Chandela king who made his dynasty independent of the Pratiharas and built the Vishvanatha temple at Khajuraho.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chandela-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.950..999"
+    }
+   ]
+  }
+ },
+ {
+  "key": "munja",
+  "type": "person",
+  "title": "Vakpati Munja",
+  "time": "c.940..c.994",
+  "summary": "Paramara king of Malwa and poet, who sacked Manyakheta, was captured by Tailapa II and executed.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.972..c.994"
+    }
+   ]
+  }
+ },
+ {
+  "key": "didda",
+  "type": "person",
+  "title": "Didda",
+  "time": "c.924..1003",
+  "summary": "Queen of Kashmir, regent for her son and grandsons from 958 and sole ruler from 980, ruthless in removing rivals.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "980..1003"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mahipala-i-pala",
+  "type": "person",
+  "title": "Mahipala I (Pala)",
+  "time": "c.960..c.1038",
+  "summary": "Pala king who restored the dynasty's power in Bengal.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pala-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.988..c.1038"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kshemagupta",
+  "type": "person",
+  "title": "Kshemagupta",
+  "time": "c.920..958",
+  "summary": "King of Kashmir, husband of Didda.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "950..958"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rinchen-zangpo",
+  "type": "person",
+  "title": "Rinchen Zangpo",
+  "time": "958..1055",
+  "summary": "Tibetan translator sent to Kashmir by Yeshe-Ö, who translated many Buddhist texts and founded temples in western Tibet.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yeshe-o",
+  "type": "person",
+  "title": "Yeshe-Ö",
+  "time": "c.959..1040",
+  "summary": "King of Guge who became a monk, invited Indian teachers and began the second diffusion of Buddhism in Tibet; by legend he died a captive of the Qarluqs.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsenpo"
+     },
+     "time": "c.975..c.990"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nyima-gon",
+  "type": "person",
+  "title": "Kyide Nyima Gön",
+  "time": "c.900..c.960",
+  "summary": "Descendant of the old Tibetan emperors who founded the kingdom of Ngari in western Tibet.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsenpo"
+     },
+     "time": "c.930..c.960"
+    }
+   ]
+  }
+ },
+ {
+  "key": "lachen-gongpa-rabsal",
+  "type": "person",
+  "title": "Lachen Gongpa Rabsal",
+  "time": "c.892..c.975",
+  "summary": "Monk of Amdo who preserved the monastic ordination lineage in eastern Tibet.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "topiltzin-quetzalcoatl",
+  "type": "person",
+  "title": "Topiltzin Ce Acatl Quetzalcoatl",
+  "time": "c.923..c.947",
+  "summary": "Priest-king of Tula in later Aztec tradition, driven out by followers of Tezcatlipoca; his historical existence and dates are uncertain.",
+  "importance": 6,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fan-kuan",
+  "type": "person",
+  "title": "Fan Kuan",
+  "time": "c.950..c.1032",
+  "summary": "Northern Song landscape painter who lived as a hermit in the Zhongnan mountains.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
  }
 ]

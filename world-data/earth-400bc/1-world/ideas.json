@@ -2996,5 +2996,275 @@
   "time": "c.850..",
   "summary": "Code-breaking by counting how often letters appear, described by al-Kindi.",
   "importance": 6
+ },
+ {
+  "key": "khitan-language",
+  "type": "language",
+  "title": "Khitan",
+  "time": "c.400..",
+  "summary": "Para-Mongolic language of the Khitans.",
+  "importance": 4
+ },
+ {
+  "key": "old-french",
+  "type": "language",
+  "title": "Old French",
+  "time": "c.850..",
+  "summary": "Romance language of northern France, first written in the Oaths of Strasbourg (842) and the Sequence of Saint Eulalia.",
+  "importance": 6
+ },
+ {
+  "key": "old-high-german",
+  "type": "language",
+  "title": "Old High German",
+  "time": "c.750..",
+  "summary": "German of the Franks, Alemans and Bavarians before 1050.",
+  "importance": 5
+ },
+ {
+  "key": "old-polish",
+  "type": "language",
+  "title": "Old Polish",
+  "time": "c.950..",
+  "summary": "West Slavic speech of the Polans, recorded only in names before 1200.",
+  "importance": 3
+ },
+ {
+  "key": "old-czech",
+  "type": "language",
+  "title": "Old Czech",
+  "time": "c.950..",
+  "summary": "West Slavic speech of the Czechs.",
+  "importance": 3
+ },
+ {
+  "key": "nahuatl",
+  "type": "language",
+  "title": "Nahuatl",
+  "time": "c.600..",
+  "summary": "Uto-Aztecan language spread through central Mexico from about the seventh century, probably spoken at Tula and later by the Aztecs.",
+  "importance": 6
+ },
+ {
+  "key": "mochica-language",
+  "type": "language",
+  "title": "Mochica (Muchik)",
+  "time": "c.100..",
+  "summary": "Language of the north coast of Peru, spoken by the Moche and Chimú and extinct by the twentieth century.",
+  "importance": 3
+ },
+ {
+  "key": "old-vietnamese",
+  "type": "language",
+  "title": "Old Vietnamese",
+  "time": "c.900..",
+  "summary": "Austroasiatic language of the Red River delta, written in Chinese characters.",
+  "importance": 4
+ },
+ {
+  "key": "khitan-large-script",
+  "type": "concept",
+  "title": "Khitan large script",
+  "time": "920..",
+  "summary": "Logographic script created for Abaoji in 920.",
+  "importance": 4,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "khitan-small-script",
+  "type": "concept",
+  "title": "Khitan small script",
+  "time": "c.925..",
+  "summary": "Partly phonetic script devised by Abaoji's brother Diela.",
+  "importance": 4,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "sultan",
+  "type": "title",
+  "title": "Sultan",
+  "time": "c.1000..",
+  "summary": "Arabic for 'power', taken as a title by rulers who held real power under the caliph, first by the Ghaznavids.",
+  "importance": 6
+ },
+ {
+  "key": "ard-ri",
+  "type": "title",
+  "title": "High King of Ireland (Ard Rí)",
+  "time": "c.800..",
+  "summary": "Supremacy claimed by the strongest of the Irish kings.",
+  "importance": 5
+ },
+ {
+  "key": "amir-al-umara",
+  "type": "title",
+  "title": "Amir al-umara",
+  "time": "936..",
+  "summary": "'Commander of commanders', the military regent of the Abbasid caliph.",
+  "importance": 5
+ },
+ {
+  "key": "feudal-kingship",
+  "type": "government",
+  "title": "Feudal kingship",
+  "time": "c.900..",
+  "summary": "A crowned king rules through dukes, counts and bishops who hold land and office from him in return for loyalty and military service, but often act as near-independent princes.",
+  "importance": 5
+ },
+ {
+  "key": "buyid-amirate",
+  "type": "government",
+  "title": "Amirate under a caliph",
+  "time": "936..",
+  "summary": "A military dynasty holds real power as amir al-umara or king, while a caliph is kept as the religious figurehead who legitimates it.",
+  "importance": 4
+ },
+ {
+  "key": "song-civil-bureaucracy",
+  "type": "government",
+  "title": "Song civil bureaucracy",
+  "time": "960..",
+  "summary": "An emperor rules through officials chosen by written examinations, with the army kept under civilian control.",
+  "importance": 5
+ },
+ {
+  "key": "liao-dual-administration",
+  "type": "government",
+  "title": "Liao dual administration",
+  "time": "c.920..",
+  "summary": "A steppe dynasty rules its own nomads by tribal law through a northern chancellery and its settled Chinese subjects by Tang-style law through a southern one.",
+  "importance": 4
+ },
+ {
+  "key": "commonwealth-of-chieftains",
+  "type": "government",
+  "title": "Commonwealth of chieftains",
+  "time": "930..",
+  "summary": "Free farmers attach themselves to chieftains (goðar), who meet each year in an assembly that makes law and judges cases; there is no king or executive.",
+  "importance": 4
+ },
+ {
+  "key": "laws-of-hywel-dda",
+  "type": "law",
+  "title": "Laws of Hywel Dda",
+  "time": "c.945..",
+  "summary": "Welsh law code ascribed to Hywel the Good, preserved in thirteenth-century manuscripts.",
+  "importance": 6
+ },
+ {
+  "key": "grately-code",
+  "type": "law",
+  "title": "Grately code",
+  "time": "c.930..",
+  "summary": "Æthelstan's law code on theft, coinage and the burh.",
+  "importance": 5
+ },
+ {
+  "key": "privilegium-ottonianum",
+  "type": "law",
+  "title": "Privilegium Ottonianum",
+  "time": "962-02-18..",
+  "summary": "Otto I's confirmation of the papal lands, requiring imperial approval of papal elections.",
+  "importance": 6
+ },
+ {
+  "key": "charter-of-cluny",
+  "type": "law",
+  "title": "Foundation charter of Cluny",
+  "time": "910-09-16..",
+  "summary": "William of Aquitaine's charter placing Cluny under the pope alone.",
+  "importance": 6
+ },
+ {
+  "key": "peace-of-god",
+  "type": "law",
+  "title": "Peace of God",
+  "time": "989-06-06..",
+  "summary": "Movement begun at the Council of Charroux protecting clergy, peasants and their goods from violence.",
+  "importance": 6
+ },
+ {
+  "key": "goryeo-slave-review-act",
+  "type": "law",
+  "title": "Slave Review Act",
+  "time": "956..",
+  "summary": "Gwangjong's law freeing commoners who had been unjustly enslaved.",
+  "importance": 5
+ },
+ {
+  "key": "gwageo",
+  "type": "law",
+  "title": "Goryeo civil service examinations (gwageo)",
+  "time": "958..",
+  "summary": "Examinations on the Chinese model introduced by Gwangjong on Shuang Ji's advice.",
+  "importance": 7
+ },
+ {
+  "key": "wantage-code",
+  "type": "law",
+  "title": "Wantage code",
+  "time": "997..",
+  "summary": "Æthelred's law code for the Danelaw.",
+  "importance": 4
+ },
+ {
+  "key": "song-examination-reform",
+  "type": "law",
+  "title": "Song examination reform",
+  "time": "973..",
+  "summary": "Song Taizu's palace examination, which made the emperor the final examiner.",
+  "importance": 6
+ },
+ {
+  "key": "imperial-church-system",
+  "type": "concept",
+  "title": "Ottonian imperial church system",
+  "time": "c.950..",
+  "summary": "The Ottonian practice of governing through bishops and abbots appointed by the king.",
+  "importance": 6
+ },
+ {
+  "key": "danegeld-payments",
+  "type": "concept",
+  "title": "Æthelred's Danegeld",
+  "time": "991..",
+  "summary": "Tributes in silver paid by Æthelred to Viking armies from 991.",
+  "importance": 5
+ },
+ {
+  "key": "caliphal-title-cordoba",
+  "type": "concept",
+  "title": "Western caliphate",
+  "time": "929-01-21..",
+  "summary": "The claim of the Umayyads of Córdoba to the caliphate, rivalling Baghdad and the Fatimids.",
+  "importance": 5
+ },
+ {
+  "key": "fire-lance",
+  "type": "technology",
+  "title": "Fire lance",
+  "time": "c.950..",
+  "summary": "Bamboo or paper tube filled with gunpowder fixed to a spear, the first gunpowder weapon.",
+  "importance": 6
+ },
+ {
+  "key": "gerbert-abacus",
+  "type": "technology",
+  "title": "Gerbert's abacus with Hindu–Arabic numerals",
+  "time": "c.980..",
+  "summary": "Counting board with numbered counters (apices) that brought Hindu–Arabic numerals into Latin Europe.",
+  "importance": 5
+ },
+ {
+  "key": "persian-windmill",
+  "type": "technology",
+  "title": "Vertical-axis windmill",
+  "time": "c.900..",
+  "summary": "Windmill of Sistan, described by al-Mas'udi and al-Istakhri, used to grind grain and lift water.",
+  "importance": 5
  }
 ]
