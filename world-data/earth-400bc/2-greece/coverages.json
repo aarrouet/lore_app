@@ -33,7 +33,7 @@
   "place": "achaea",
   "holder": "achaean-league",
   "strength": "direct",
-  "time": "-279.."
+  "time": "-279..-145-08"
  },
  {
   "layer": "control",
@@ -48,13 +48,29 @@
   "place": "arcadia",
   "holder": "achaean-league",
   "strength": "direct",
-  "time": "-234.."
+  "time": "-234..-145-08"
  },
  {
   "layer": "control",
   "place": "argolis",
   "holder": "achaean-league",
   "strength": "direct",
-  "time": "-228.."
+  "time": "-228..-145-08"
+ },
+ {
+  "layer": "control",
+  "place": "achaea",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-145-09..",
+  "event": "sack-of-corinth"
+ },
+ {
+  "layer": "control",
+  "place": "corinthia",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-145-09..",
+  "event": "sack-of-corinth"
  }
 ]

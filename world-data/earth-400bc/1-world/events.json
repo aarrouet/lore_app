@@ -10830,5 +10830,2441 @@
     "entry": "lex-hortensia"
    }
   }
+ },
+ {
+  "key": "second-century-bc",
+  "type": "era",
+  "title": "The Second Century BC",
+  "time": "-199..-100",
+  "summary": "The century in which Rome became master of the Mediterranean, Parthia replaced the Seleucids in Iran and Han China turned against the Xiongnu.",
+  "importance": 10
+ },
+ {
+  "key": "late-roman-republic",
+  "type": "era",
+  "title": "Late Roman Republic",
+  "time": "-132..-26",
+  "summary": "From the tribunate of Tiberius Gracchus to Augustus: a century of reform, civil war and conquest.",
+  "importance": 9
+ },
+ {
+  "key": "hasmonean-period",
+  "type": "era",
+  "title": "Hasmonean period",
+  "time": "-166..-36",
+  "summary": "From the Maccabean revolt to Herod's capture of Jerusalem, when Judea was ruled by the Hasmonean priest-kings.",
+  "importance": 6
+ },
+ {
+  "key": "shunga-period",
+  "type": "era",
+  "title": "Shunga period",
+  "time": "-184..-72",
+  "summary": "The rule of the Shunga dynasty in northern India after the Maurya.",
+  "importance": 5
+ },
+ {
+  "key": "second-macedonian-war",
+  "type": "event",
+  "title": "Second Macedonian War",
+  "time": "-199..-196",
+  "summary": "Rome answered the appeals of Pergamon and Rhodes and broke the power of Philip V.",
+  "importance": 7,
+  "location": "greece",
+  "participants": [
+   {
+    "key": "philip-v",
+    "role": "commander",
+    "side": "Macedon",
+    "outcome": "defeated"
+   },
+   {
+    "key": "flamininus",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "victorious"
+   },
+   {
+    "key": "attalus-i",
+    "role": "ally",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome and allies",
+    "result": "won"
+   },
+   {
+    "name": "Macedon",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-cynoscephalae",
+  "type": "event",
+  "title": "Battle of Cynoscephalae",
+  "time": "-196",
+  "summary": "In fog on the hills of Thessaly the Roman legions broke Philip V's phalanx, showing the flexibility of the maniple.",
+  "importance": 8,
+  "location": "cynoscephalae",
+  "parent": "second-macedonian-war",
+  "participants": [
+   {
+    "key": "flamininus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "philip-v",
+    "role": "commander",
+    "side": "Macedon"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 25500
+   },
+   {
+    "name": "Macedon",
+    "result": "lost",
+    "forces": 25000
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "flamininus"
+   }
+  }
+ },
+ {
+  "key": "isthmian-proclamation",
+  "type": "event",
+  "title": "Isthmian proclamation",
+  "time": "-195",
+  "summary": "At the Isthmian Games Flamininus proclaimed the freedom of the Greeks; the crowd's shouting, it was said, brought down birds flying overhead.",
+  "importance": 7,
+  "location": "corinth",
+  "participants": [
+   {
+    "key": "flamininus",
+    "role": "speaker"
+   }
+  ]
+ },
+ {
+  "key": "memphis-decree",
+  "type": "event",
+  "title": "Memphis decree",
+  "time": "-195-03",
+  "summary": "Egyptian priests honoured the boy king Ptolemy V in a decree inscribed in hieroglyphic, demotic and Greek: the text of the Rosetta Stone.",
+  "importance": 6,
+  "location": "memphis",
+  "participants": [
+   {
+    "key": "ptolemy-v",
+    "role": "honoured"
+   }
+  ],
+  "things": [
+   {
+    "key": "rosetta-stone",
+    "role": "created"
+   }
+  ]
+ },
+ {
+  "key": "roman-seleucid-war",
+  "type": "event",
+  "title": "Roman–Seleucid War",
+  "time": "-191..-187",
+  "summary": "Antiochus III crossed into Greece at the Aetolians' call and was driven back to Asia and beaten at Magnesia.",
+  "importance": 8,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "commander",
+    "side": "Seleucids",
+    "outcome": "defeated"
+   },
+   {
+    "key": "scipio-africanus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "lucius-scipio-asiaticus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "eumenes-ii",
+    "role": "ally",
+    "side": "Rome"
+   },
+   {
+    "key": "hannibal",
+    "role": "adviser",
+    "side": "Seleucids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome, Pergamon and Rhodes",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids and Aetolians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-thermopylae-191",
+  "type": "event",
+  "title": "Battle of Thermopylae (191 BC)",
+  "time": "-190",
+  "summary": "Cato led a force over the mountain path and Antiochus III's army in the pass was routed.",
+  "importance": 6,
+  "location": "thermopylae",
+  "parent": "roman-seleucid-war",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "cato-the-elder",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-magnesia",
+  "type": "event",
+  "title": "Battle of Magnesia",
+  "time": "-189",
+  "summary": "The Scipios and Eumenes II beat Antiochus III's huge army; his scythed chariots and elephants panicked his own lines.",
+  "importance": 8,
+  "location": "magnesia-field",
+  "parent": "roman-seleucid-war",
+  "participants": [
+   {
+    "key": "lucius-scipio-asiaticus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "eumenes-ii",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "antiochus-iii",
+    "role": "commander",
+    "side": "Seleucids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome and Pergamon",
+    "result": "won",
+    "forces": 30000
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost",
+    "forces": 70000
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "lucius-scipio-asiaticus"
+   }
+  },
+  "body": "The battle was fought in the winter of 190/189 BC; ancient sources do not give the day. Scipio Africanus was ill and absent; the Roman command was formally his brother Lucius, with Gnaeus Domitius Ahenobarbus in practice."
+ },
+ {
+  "key": "treaty-of-apamea",
+  "type": "event",
+  "title": "Treaty of Apamea",
+  "time": "-187",
+  "summary": "Antiochus III gave up all Asia Minor north of the Taurus, his fleet and elephants, and paid 15,000 talents.",
+  "importance": 8,
+  "location": "apamea",
+  "parent": "roman-seleucid-war",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "signatory"
+   },
+   {
+    "key": "eumenes-ii",
+    "role": "beneficiary"
+   }
+  ]
+ },
+ {
+  "key": "death-of-antiochus-iii",
+  "type": "event",
+  "title": "Death of Antiochus III",
+  "time": "-186",
+  "summary": "Short of money for Rome's indemnity, Antiochus was killed by local people while plundering a temple of Bel in Elymais.",
+  "importance": 6,
+  "location": "elymais",
+  "participants": [
+   {
+    "key": "antiochus-iii",
+    "role": "the person"
+   },
+   {
+    "key": "seleucus-iv",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "bacchanalia-affair",
+  "type": "event",
+  "title": "Suppression of the Bacchanalia",
+  "time": "-185",
+  "summary": "The senate decreed a nationwide crackdown on the secret rites of Bacchus; thousands were executed.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "persecutor"
+   }
+  ]
+ },
+ {
+  "key": "censorship-of-cato",
+  "type": "event",
+  "title": "Censorship of Cato",
+  "time": "-183",
+  "summary": "Cato as censor expelled senators, taxed luxuries and built the first basilica in Rome.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "cato-the-elder",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "death-of-hannibal",
+  "type": "event",
+  "title": "Death of Hannibal",
+  "time": "-182",
+  "summary": "Betrayed to the Romans by Prusias I of Bithynia, Hannibal took poison he had long kept in a ring.",
+  "importance": 8,
+  "location": "bithynia",
+  "participants": [
+   {
+    "key": "hannibal",
+    "role": "the person"
+   },
+   {
+    "key": "flamininus",
+    "role": "instigator"
+   },
+   {
+    "key": "prusias-i",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "death-of-scipio-africanus",
+  "type": "event",
+  "title": "Death of Scipio Africanus",
+  "time": "-182",
+  "summary": "Embittered by prosecutions led by Cato, Scipio died in retirement at Liternum, asking to be buried away from ungrateful Rome.",
+  "importance": 6,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "scipio-africanus",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "death-of-philopoemen",
+  "type": "event",
+  "title": "Death of Philopoemen",
+  "time": "-182",
+  "summary": "Captured by the rebel Messenians, the Achaean general was made to drink poison.",
+  "importance": 5,
+  "location": "messene",
+  "participants": [
+   {
+    "key": "philopoemen",
+    "role": "the person"
+   },
+   {
+    "key": "polybius",
+    "role": "mourner"
+   }
+  ]
+ },
+ {
+  "key": "third-macedonian-war",
+  "type": "event",
+  "title": "Third Macedonian War",
+  "time": "-170..-167",
+  "summary": "Rome's war against Perseus, which ended the Macedonian kingdom.",
+  "importance": 7,
+  "location": "macedonia",
+  "participants": [
+   {
+    "key": "perseus-of-macedon",
+    "role": "commander",
+    "side": "Macedon",
+    "outcome": "defeated"
+   },
+   {
+    "key": "aemilius-paullus-macedonicus",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Macedon",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "macedon"
+  ]
+ },
+ {
+  "key": "battle-of-pydna",
+  "type": "event",
+  "title": "Battle of Pydna",
+  "time": "-167-06-19",
+  "summary": "Aemilius Paullus destroyed Perseus' phalanx on broken ground; the night before, a lunar eclipse had alarmed the Macedonians.",
+  "importance": 8,
+  "location": "pydna-field",
+  "parent": "third-macedonian-war",
+  "participants": [
+   {
+    "key": "aemilius-paullus-macedonicus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "scipio-aemilianus",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "perseus-of-macedon",
+    "role": "commander",
+    "side": "Macedon",
+    "outcome": "fled"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 38000
+   },
+   {
+    "name": "Macedon",
+    "result": "lost",
+    "forces": 44000
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "aemilius-paullus-macedonicus"
+   }
+  },
+  "body": "The date follows the lunar eclipse of 21 June 168 BC (Julian), which Livy places on the eve of the battle; the Roman calendar date was 4 September. Perseus fled to Samothrace and was captured; he walked in Paullus' triumph and died a prisoner at Alba Fucens."
+ },
+ {
+  "key": "sixth-syrian-war",
+  "type": "event",
+  "title": "Sixth Syrian War",
+  "time": "-169..-167",
+  "summary": "Antiochus IV conquered most of Egypt, but a Roman envoy turned him back outside Alexandria.",
+  "importance": 6,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "antiochus-iv",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "ptolemy-vi",
+    "role": "commander",
+    "side": "Egypt",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "withdrew"
+   },
+   {
+    "name": "Ptolemies",
+    "result": "saved by Rome"
+   }
+  ]
+ },
+ {
+  "key": "day-of-eleusis",
+  "type": "event",
+  "title": "Day of Eleusis",
+  "time": "-167",
+  "summary": "Popillius Laenas drew a circle around Antiochus IV in the sand at Eleusis near Alexandria and told him to answer the senate's order to leave Egypt before stepping out.",
+  "importance": 7,
+  "location": "alexandria",
+  "parent": "sixth-syrian-war",
+  "participants": [
+   {
+    "key": "popillius-laenas",
+    "role": "envoy"
+   },
+   {
+    "key": "antiochus-iv",
+    "role": "humiliated"
+   }
+  ]
+ },
+ {
+  "key": "sack-of-epirus",
+  "type": "event",
+  "title": "Sack of Epirus",
+  "time": "-166",
+  "summary": "On the senate's orders Aemilius Paullus plundered seventy towns of Epirus in a day and enslaved 150,000 people.",
+  "importance": 6,
+  "location": "epirus",
+  "participants": [
+   {
+    "key": "aemilius-paullus-macedonicus",
+    "role": "destroyer"
+   }
+  ],
+  "ends": [
+   "epirote-league"
+  ]
+ },
+ {
+  "key": "delos-made-free-port",
+  "type": "event",
+  "title": "Delos made a free port",
+  "time": "-165",
+  "summary": "Rome gave Delos to Athens as a customs-free port, ruining Rhodes' harbour dues; Delos became the great slave market of the Aegean.",
+  "importance": 5,
+  "location": "delos",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "founder"
+   },
+   {
+    "key": "rhodes-state",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "philosophers-embassy",
+  "type": "event",
+  "title": "Philosophers' embassy to Rome",
+  "time": "-154",
+  "summary": "Athens sent Carneades, Diogenes of Babylon and Critolaus to Rome, where Carneades' lectures for and against justice shocked Cato.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "carneades",
+    "role": "speaker"
+   },
+   {
+    "key": "cato-the-elder",
+    "role": "opponent"
+   }
+  ]
+ },
+ {
+  "key": "lusitanian-war",
+  "type": "event",
+  "title": "Lusitanian War",
+  "time": "-154..-138",
+  "summary": "The Lusitanians under Viriathus fought Rome in western Spain until he was murdered.",
+  "importance": 6,
+  "location": "lusitania",
+  "participants": [
+   {
+    "key": "viriathus",
+    "role": "commander",
+    "side": "Lusitanians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Lusitanians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-viriathus",
+  "type": "event",
+  "title": "Murder of Viriathus",
+  "time": "-138",
+  "summary": "Three of Viriathus' companions, bribed by the consul Caepio, killed him in his sleep; Rome refused to pay them.",
+  "importance": 6,
+  "location": "lusitania",
+  "parent": "lusitanian-war",
+  "participants": [
+   {
+    "key": "viriathus",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "celtiberian-wars",
+  "type": "event",
+  "title": "Numantine War",
+  "time": "-153..-132",
+  "summary": "Twenty years of war against the Celtiberians, ended by the siege of Numantia.",
+  "importance": 6,
+  "location": "celtiberia",
+  "participants": [
+   {
+    "key": "scipio-aemilianus",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Celtiberians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-numantia",
+  "type": "event",
+  "title": "Siege of Numantia",
+  "time": "-133..-132",
+  "summary": "Scipio Aemilianus surrounded Numantia with walls and camps and starved it into surrender after eight months; most defenders killed themselves.",
+  "importance": 7,
+  "location": "numantia",
+  "parent": "celtiberian-wars",
+  "participants": [
+   {
+    "key": "scipio-aemilianus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "gaius-marius",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "jugurtha",
+    "role": "ally",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 60000
+   },
+   {
+    "name": "Numantines",
+    "result": "lost",
+    "forces": 4000
+   }
+  ]
+ },
+ {
+  "key": "third-punic-war",
+  "type": "event",
+  "title": "Third Punic War",
+  "time": "-148..-145",
+  "summary": "Rome seized on Carthage's war with Massinissa to besiege and destroy it.",
+  "importance": 8,
+  "location": "carthaginian-africa",
+  "participants": [
+   {
+    "key": "scipio-aemilianus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "cato-the-elder",
+    "role": "instigator"
+   },
+   {
+    "key": "polybius",
+    "role": "witness"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Carthage",
+    "result": "destroyed"
+   }
+  ]
+ },
+ {
+  "key": "destruction-of-carthage",
+  "type": "event",
+  "title": "Destruction of Carthage",
+  "time": "-145-03",
+  "summary": "After six days of street fighting Scipio Aemilianus took Carthage; the city was burned, the survivors sold as slaves and the site cursed.",
+  "importance": 9,
+  "location": "carthage",
+  "parent": "third-punic-war",
+  "participants": [
+   {
+    "key": "scipio-aemilianus",
+    "role": "destroyer"
+   },
+   {
+    "key": "polybius",
+    "role": "witness"
+   }
+  ],
+  "ends": [
+   "carthage-state"
+  ],
+  "body": "The siege lasted from 149 to the spring of 146 BC. About 50,000 survivors, out of a city perhaps five times larger, surrendered in the citadel of the Byrsa and were enslaved. The story that the Romans sowed the ground with salt appears only in modern times. Carthaginian territory became the Roman province of Africa."
+ },
+ {
+  "key": "achaean-war",
+  "type": "event",
+  "title": "Achaean War",
+  "time": "-145",
+  "summary": "The Achaean League's defiance of Rome ended in the sack of Corinth.",
+  "importance": 7,
+  "location": "greece",
+  "participants": [
+   {
+    "key": "lucius-mummius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "achaean-league",
+    "role": "combatant",
+    "side": "Achaeans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Achaean League",
+    "result": "destroyed"
+   }
+  ],
+  "ends": [
+   "achaean-league"
+  ]
+ },
+ {
+  "key": "sack-of-corinth",
+  "type": "event",
+  "title": "Sack of Corinth",
+  "time": "-145-08",
+  "summary": "Mummius killed the men of Corinth, sold the women and children and burned the city; its art was shipped to Rome.",
+  "importance": 8,
+  "location": "corinth",
+  "parent": "achaean-war",
+  "participants": [
+   {
+    "key": "lucius-mummius",
+    "role": "destroyer"
+   }
+  ]
+ },
+ {
+  "key": "fourth-macedonian-war",
+  "type": "event",
+  "title": "Fourth Macedonian War",
+  "time": "-149..-147",
+  "summary": "The pretender Andriscus made himself king of Macedon until Metellus beat him; Macedon became a Roman province.",
+  "importance": 5,
+  "location": "macedonia",
+  "participants": [
+   {
+    "key": "andriscus",
+    "role": "commander",
+    "side": "Andriscus",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Andriscus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-massinissa",
+  "type": "event",
+  "title": "Death of Massinissa",
+  "time": "-147",
+  "summary": "The Numidian king died at about ninety, leaving Numidia to three sons under Scipio Aemilianus' arbitration.",
+  "importance": 6,
+  "location": "cirta",
+  "participants": [
+   {
+    "key": "massinissa",
+    "role": "the person"
+   },
+   {
+    "key": "micipsa",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "first-servile-war",
+  "type": "event",
+  "title": "First Servile War",
+  "time": "-134..-131",
+  "summary": "The slaves of Sicily rose under the Syrian prophet Eunus, who called himself King Antiochus, and held much of the island.",
+  "importance": 7,
+  "location": "eastern-sicily",
+  "participants": [
+   {
+    "key": "eunus",
+    "role": "leader",
+    "side": "Slaves",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Slaves",
+    "result": "lost",
+    "forces": 70000
+   },
+   {
+    "name": "Rome",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "tribunate-of-tiberius-gracchus",
+  "type": "event",
+  "title": "Tribunate of Tiberius Gracchus",
+  "time": "-132",
+  "summary": "Tiberius Gracchus passed a law sharing out public land to poor citizens, deposed a fellow tribune and sought re-election.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "tiberius-gracchus",
+    "role": "leader"
+   }
+  ],
+  "things": [
+   {
+    "key": "lex-sempronia-agraria",
+    "role": "enacted"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-tiberius-gracchus",
+  "type": "event",
+  "title": "Murder of Tiberius Gracchus",
+  "time": "-132",
+  "summary": "Senators led by Scipio Nasica clubbed Tiberius and some 300 supporters to death on the Capitol: the first bloodshed in Roman politics in centuries.",
+  "importance": 8,
+  "location": "rome",
+  "parent": "tribunate-of-tiberius-gracchus",
+  "participants": [
+   {
+    "key": "tiberius-gracchus",
+    "role": "victim"
+   },
+   {
+    "key": "scipio-nasica-serapio",
+    "role": "plotter"
+   }
+  ],
+  "ends": [
+   "tiberius-gracchus"
+  ]
+ },
+ {
+  "key": "death-of-attalus-iii",
+  "type": "event",
+  "title": "Death of Attalus III",
+  "time": "-132",
+  "summary": "The last Attalid died and left his kingdom to the Roman people.",
+  "importance": 6,
+  "location": "pergamon",
+  "participants": [
+   {
+    "key": "attalus-iii",
+    "role": "the person"
+   },
+   {
+    "key": "roman-republic",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "kingdom-of-pergamon"
+  ]
+ },
+ {
+  "key": "revolt-of-aristonicus",
+  "type": "event",
+  "title": "Revolt of Aristonicus",
+  "time": "-132..-128",
+  "summary": "Aristonicus, calling himself Eumenes III, raised slaves and the poor of Pergamon against Rome's inheritance.",
+  "importance": 6,
+  "location": "ionia",
+  "participants": [
+   {
+    "key": "aristonicus",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "reforms-of-gaius-gracchus",
+  "type": "event",
+  "title": "Reforms of Gaius Gracchus",
+  "time": "-122..-121",
+  "summary": "Gaius Gracchus passed laws on grain, land, colonies, the courts and Roman citizenship for Latins.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "gaius-gracchus",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "death-of-gaius-gracchus",
+  "type": "event",
+  "title": "Death of Gaius Gracchus",
+  "time": "-120",
+  "summary": "Under the senate's first emergency decree the consul Opimius attacked Gaius' followers; Gaius had his slave kill him and 3,000 were put to death.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "gaius-gracchus",
+    "role": "the person"
+   },
+   {
+    "key": "lucius-opimius",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "roman-conquest-of-southern-gaul",
+  "type": "event",
+  "title": "Roman conquest of southern Gaul",
+  "time": "-124..-120",
+  "summary": "Called in by Massalia, Rome beat the Salluvii, Allobroges and Arverni and made southern Gaul a province.",
+  "importance": 6,
+  "location": "transalpine-gaul",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "conqueror"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-narbo",
+  "type": "event",
+  "title": "Founding of Narbo Martius",
+  "time": "-117",
+  "summary": "Rome founded its first citizen colony outside Italy at Narbo.",
+  "importance": 5,
+  "location": "narbo",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "founder"
+   }
+  ],
+  "fields": {
+   "founded": {
+    "entry": "narbo"
+   }
+  }
+ },
+ {
+  "key": "jugurthine-war",
+  "type": "event",
+  "title": "Jugurthine War",
+  "time": "-111..-104",
+  "summary": "Rome's war against Jugurtha, which exposed the corruption of the senate and made the career of Marius.",
+  "importance": 7,
+  "location": "numidia",
+  "participants": [
+   {
+    "key": "jugurtha",
+    "role": "commander",
+    "side": "Numidia",
+    "outcome": "captured"
+   },
+   {
+    "key": "metellus-numidicus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "gaius-marius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "sulla",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Jugurtha",
+    "result": "lost"
+   }
+  ],
+  "body": "When [[jugurtha]] took [[cirta]] in 112 BC and massacred its Italian traders, Rome declared war. Commanders were bribed and an army was forced under the yoke; Jugurtha, summoned to Rome, is said to have called it 'a city for sale'. [[metellus-numidicus]] restored discipline, and [[gaius-marius]], elected consul in 107 BC, took over. The war ended when [[bocchus-i]] of Mauretania handed Jugurtha to Marius' quaestor [[sulla]]."
+ },
+ {
+  "key": "siege-of-cirta",
+  "type": "event",
+  "title": "Siege of Cirta",
+  "time": "-111",
+  "summary": "Jugurtha starved Adherbal out of Cirta, killed him and massacred the Italian merchants who had defended the town.",
+  "importance": 5,
+  "location": "cirta",
+  "parent": "jugurthine-war",
+  "participants": [
+   {
+    "key": "jugurtha",
+    "role": "commander",
+    "side": "Jugurtha"
+   },
+   {
+    "key": "adherbal",
+    "role": "commander",
+    "side": "Adherbal",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jugurtha",
+    "result": "won"
+   },
+   {
+    "name": "Adherbal",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "adherbal"
+  ]
+ },
+ {
+  "key": "betrayal-of-jugurtha",
+  "type": "event",
+  "title": "Betrayal of Jugurtha",
+  "time": "-104",
+  "summary": "Bocchus I lured Jugurtha to a meeting and handed him over to Sulla.",
+  "importance": 6,
+  "location": "numidia",
+  "parent": "jugurthine-war",
+  "participants": [
+   {
+    "key": "bocchus-i",
+    "role": "traitor"
+   },
+   {
+    "key": "sulla",
+    "role": "envoy"
+   },
+   {
+    "key": "jugurtha",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "marian-reforms",
+  "type": "event",
+  "title": "Marian reforms",
+  "time": "-106..-100",
+  "summary": "Marius enlisted volunteers without property, standardised their equipment and reorganised the legion in cohorts under the eagle.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "gaius-marius",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "cimbrian-war",
+  "type": "event",
+  "title": "Cimbrian War",
+  "time": "-112..-100",
+  "summary": "The migrating Cimbri and Teutones beat Roman armies for ten years until Marius destroyed them.",
+  "importance": 8,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "gaius-marius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "boiorix",
+    "role": "commander",
+    "side": "Cimbri",
+    "outcome": "killed"
+   },
+   {
+    "key": "cimbri",
+    "role": "combatant",
+    "side": "Cimbri and Teutones"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Cimbri and Teutones",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-arausio",
+  "type": "event",
+  "title": "Battle of Arausio",
+  "time": "-104",
+  "summary": "Two quarrelling Roman commanders were destroyed by the Cimbri and Teutones; ancient writers put Roman losses at 80,000.",
+  "importance": 8,
+  "location": "arausio-field",
+  "parent": "cimbrian-war",
+  "participants": [
+   {
+    "key": "boiorix",
+    "role": "commander",
+    "side": "Cimbri"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Cimbri and Teutones",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "body": "The battle was fought on 6 October 105 BC by the Roman calendar of the time, which did not match the solar year exactly."
+ },
+ {
+  "key": "battle-of-aquae-sextiae",
+  "type": "event",
+  "title": "Battle of Aquae Sextiae",
+  "time": "-101",
+  "summary": "Marius ambushed and annihilated the Teutones and Ambrones in Provence.",
+  "importance": 7,
+  "location": "aquae-sextiae",
+  "parent": "cimbrian-war",
+  "participants": [
+   {
+    "key": "gaius-marius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "teutobod",
+    "role": "commander",
+    "side": "Teutones",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Teutones",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-vercellae",
+  "type": "event",
+  "title": "Battle of Vercellae",
+  "time": "-100",
+  "summary": "Marius and Catulus destroyed the Cimbri on the Raudine Plain; their king Boiorix fell.",
+  "importance": 7,
+  "location": "vercellae-field",
+  "parent": "cimbrian-war",
+  "participants": [
+   {
+    "key": "gaius-marius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "lutatius-catulus-102",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "sulla",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "boiorix",
+    "role": "commander",
+    "side": "Cimbri",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Cimbri",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "boiorix",
+   "cimbri"
+  ]
+ },
+ {
+  "key": "second-servile-war",
+  "type": "event",
+  "title": "Second Servile War",
+  "time": "-103..-99",
+  "summary": "A second great slave revolt in Sicily, under Salvius (King Tryphon) and Athenion.",
+  "importance": 6,
+  "location": "sicily",
+  "participants": [
+   {
+    "key": "roman-republic",
+    "role": "combatant",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Slaves",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-seleucus-iv",
+  "type": "event",
+  "title": "Murder of Seleucus IV",
+  "time": "-174",
+  "summary": "The minister Heliodorus killed Seleucus IV; the king's brother Antiochus returned from Athens and took the throne.",
+  "importance": 5,
+  "location": "antioch",
+  "participants": [
+   {
+    "key": "seleucus-iv",
+    "role": "victim"
+   },
+   {
+    "key": "heliodorus-minister",
+    "role": "plotter"
+   },
+   {
+    "key": "antiochus-iv",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "seleucus-iv"
+  ]
+ },
+ {
+  "key": "maccabean-revolt",
+  "type": "event",
+  "title": "Maccabean Revolt",
+  "time": "-166..-159",
+  "summary": "Jewish revolt against Antiochus IV's ban on Judaism, led by Mattathias and his sons.",
+  "importance": 8,
+  "location": "judea",
+  "participants": [
+   {
+    "key": "mattathias",
+    "role": "leader"
+   },
+   {
+    "key": "judas-maccabeus",
+    "role": "leader"
+   },
+   {
+    "key": "jonathan-apphus",
+    "role": "leader"
+   },
+   {
+    "key": "simon-thassi",
+    "role": "leader"
+   },
+   {
+    "key": "antiochus-iv",
+    "role": "opponent"
+   }
+  ],
+  "body": "In 167 BC [[antiochus-iv]], backing a Hellenising party among the priests of [[jerusalem]], forbade circumcision, Sabbath observance and the Torah, and set up an altar to Olympian Zeus in the Temple. At [[modiin]] the priest [[mattathias]] killed a Jew who came to sacrifice and the king's officer, and fled to the hills with his five sons.\n\nHis son [[judas-maccabeus]] ('the Hammer') beat several Seleucid armies, among them at [[battle-of-emmaus|Emmaus]], and in December 164 BC purified and rededicated the Temple, the origin of the feast of Hanukkah. The Seleucid regent [[lysias-regent|Lysias]] restored Jewish religious freedom in 162 BC. Judas fought on for independence and fell at [[battle-of-elasa|Elasa]] in 160 BC; his brothers [[jonathan-apphus|Jonathan]] and [[simon-thassi|Simon]] won it by exploiting Seleucid civil wars. The story is told in 1 and 2 Maccabees."
+ },
+ {
+  "key": "desecration-of-the-temple",
+  "type": "event",
+  "title": "Desecration of the Temple",
+  "time": "-166-12",
+  "summary": "An altar to Olympian Zeus was set up in the Temple of Jerusalem: the 'abomination of desolation' of the Book of Daniel.",
+  "importance": 7,
+  "location": "second-temple",
+  "parent": "maccabean-revolt",
+  "participants": [
+   {
+    "key": "antiochus-iv",
+    "role": "persecutor"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-emmaus",
+  "type": "event",
+  "title": "Battle of Emmaus",
+  "time": "-164",
+  "summary": "Judas Maccabeus surprised the camp of the Seleucid general Gorgias by night.",
+  "importance": 5,
+  "location": "emmaus-field",
+  "parent": "maccabean-revolt",
+  "participants": [
+   {
+    "key": "judas-maccabeus",
+    "role": "commander",
+    "side": "Maccabees"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Maccabees",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "rededication-of-the-temple",
+  "type": "event",
+  "title": "Rededication of the Temple",
+  "time": "-163-12",
+  "summary": "Judas Maccabeus purified the Temple and rededicated the altar; Jews celebrate it as Hanukkah.",
+  "importance": 7,
+  "location": "second-temple",
+  "parent": "maccabean-revolt",
+  "participants": [
+   {
+    "key": "judas-maccabeus",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "death-of-antiochus-iv",
+  "type": "event",
+  "title": "Death of Antiochus IV",
+  "time": "-163",
+  "summary": "Antiochus IV died of illness on campaign in Iran after failing to plunder a temple in Elymais.",
+  "importance": 6,
+  "location": "persis",
+  "participants": [
+   {
+    "key": "antiochus-iv",
+    "role": "the person"
+   },
+   {
+    "key": "antiochus-v",
+    "role": "heir"
+   },
+   {
+    "key": "lysias-regent",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-beth-zechariah",
+  "type": "event",
+  "title": "Battle of Beth Zechariah",
+  "time": "-161",
+  "summary": "Lysias' army with war elephants beat Judas; his brother Eleazar died stabbing an elephant from beneath.",
+  "importance": 5,
+  "location": "beth-zechariah",
+  "parent": "maccabean-revolt",
+  "participants": [
+   {
+    "key": "lysias-regent",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "antiochus-v",
+    "role": "nominal commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "judas-maccabeus",
+    "role": "commander",
+    "side": "Maccabees"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "won"
+   },
+   {
+    "name": "Maccabees",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-elasa",
+  "type": "event",
+  "title": "Battle of Elasa",
+  "time": "-159",
+  "summary": "Judas Maccabeus, with a few hundred men, fell fighting the Seleucid general Bacchides.",
+  "importance": 6,
+  "location": "elasa",
+  "parent": "maccabean-revolt",
+  "participants": [
+   {
+    "key": "judas-maccabeus",
+    "role": "commander",
+    "side": "Maccabees",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "won"
+   },
+   {
+    "name": "Maccabees",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "judas-maccabeus"
+  ]
+ },
+ {
+  "key": "independence-of-judea",
+  "type": "event",
+  "title": "Independence of Judea",
+  "time": "-141",
+  "summary": "Demetrius II freed Judea from tribute and the Seleucid garrison left the Acra; Simon became ethnarch and high priest.",
+  "importance": 7,
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "simon-thassi",
+    "role": "leader"
+   },
+   {
+    "key": "demetrius-ii-nicator",
+    "role": "signatory"
+   }
+  ],
+  "starts": [
+   "hasmonean-judea"
+  ]
+ },
+ {
+  "key": "siege-of-jerusalem-134",
+  "type": "event",
+  "title": "Siege of Jerusalem (134 BC)",
+  "time": "-133..-131",
+  "summary": "Antiochus VII besieged Jerusalem and made John Hyrcanus pay tribute and pull down the walls, while respecting the Sabbath truce.",
+  "importance": 5,
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "antiochus-vii-sidetes",
+    "role": "commander",
+    "side": "Seleucids"
+   },
+   {
+    "key": "john-hyrcanus",
+    "role": "commander",
+    "side": "Judeans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seleucids",
+    "result": "won"
+   },
+   {
+    "name": "Judeans",
+    "result": "submitted"
+   }
+  ]
+ },
+ {
+  "key": "parthian-conquest-of-media",
+  "type": "event",
+  "title": "Parthian conquest of Media",
+  "time": "c.-147..c.-146",
+  "summary": "Mithridates I took Media from the Seleucids.",
+  "importance": 6,
+  "location": "media",
+  "participants": [
+   {
+    "key": "mithridates-i-of-parthia",
+    "role": "commander",
+    "side": "Parthia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parthia",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "parthian-conquest-of-babylonia",
+  "type": "event",
+  "title": "Parthian conquest of Babylonia",
+  "time": "-140",
+  "summary": "Mithridates I entered Seleucia on the Tigris; Babylonian tablets date Parthian rule there from July 141 BC.",
+  "importance": 7,
+  "location": "babylonia",
+  "participants": [
+   {
+    "key": "mithridates-i-of-parthia",
+    "role": "commander",
+    "side": "Parthia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parthia",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-demetrius-ii",
+  "type": "event",
+  "title": "Capture of Demetrius II",
+  "time": "-138",
+  "summary": "Marching to win back the east, Demetrius II was captured by the Parthians, who kept him in honourable captivity and married him to a princess.",
+  "importance": 5,
+  "location": "media",
+  "participants": [
+   {
+    "key": "demetrius-ii-nicator",
+    "role": "commander",
+    "side": "Seleucids",
+    "outcome": "captured"
+   },
+   {
+    "key": "mithridates-i-of-parthia",
+    "role": "commander",
+    "side": "Parthia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parthia",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "eastern-campaign-of-antiochus-vii",
+  "type": "event",
+  "title": "Eastern campaign of Antiochus VII",
+  "time": "-129..-128",
+  "summary": "Antiochus VII won back Babylonia and Media but was killed when the Parthians attacked his scattered winter quarters.",
+  "importance": 6,
+  "location": "media",
+  "participants": [
+   {
+    "key": "antiochus-vii-sidetes",
+    "role": "commander",
+    "side": "Seleucids",
+    "outcome": "killed"
+   },
+   {
+    "key": "phraates-ii",
+    "role": "commander",
+    "side": "Parthia"
+   },
+   {
+    "key": "john-hyrcanus",
+    "role": "ally",
+    "side": "Seleucids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parthia",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "antiochus-vii-sidetes"
+  ]
+ },
+ {
+  "key": "yuezhi-conquest-of-bactria",
+  "type": "event",
+  "title": "Yuezhi conquest of Bactria",
+  "time": "c.-134..c.-129",
+  "summary": "The Yuezhi nomads, pushed out of the Ili valley, overran the Greek kingdom of Bactria.",
+  "importance": 7,
+  "location": "bactria",
+  "participants": [
+   {
+    "key": "yuezhi",
+    "role": "invader"
+   }
+  ],
+  "ends": [
+   "greco-bactrian-kingdom"
+  ]
+ },
+ {
+  "key": "sack-of-ai-khanoum",
+  "type": "event",
+  "title": "Sack of Ai-Khanoum",
+  "time": "c.-144",
+  "summary": "The Greek city on the Oxus was abandoned after nomad attacks; its treasury still held Indian coins and jewels.",
+  "importance": 5,
+  "location": "ai-khanoum"
+ },
+ {
+  "key": "greek-invasion-of-india",
+  "type": "event",
+  "title": "Greek invasion of India",
+  "time": "c.-179..c.-169",
+  "summary": "Demetrius I of Bactria and his generals crossed the Hindu Kush and conquered Arachosia, Gandhara and the Punjab.",
+  "importance": 6,
+  "location": "gandhara",
+  "participants": [
+   {
+    "key": "demetrius-i-of-bactria",
+    "role": "commander",
+    "side": "Greco-Bactrians"
+   }
+  ],
+  "starts": [
+   "indo-greek-kingdom"
+  ]
+ },
+ {
+  "key": "murder-of-brihadratha",
+  "type": "event",
+  "title": "Murder of Brihadratha",
+  "time": "-184",
+  "summary": "The general Pushyamitra killed the last Maurya emperor while he reviewed the army, ending the Maurya dynasty.",
+  "importance": 7,
+  "location": "pataliputra",
+  "participants": [
+   {
+    "key": "brihadratha",
+    "role": "victim"
+   },
+   {
+    "key": "pushyamitra-shunga",
+    "role": "plotter"
+   }
+  ],
+  "starts": [
+   "shunga-empire"
+  ],
+  "ends": [
+   "brihadratha",
+   "maurya-empire"
+  ]
+ },
+ {
+  "key": "armenian-independence",
+  "type": "event",
+  "title": "Armenian independence",
+  "time": "-188",
+  "summary": "After Magnesia, the Seleucid governor Artaxias declared himself king of Armenia with Roman approval.",
+  "importance": 5,
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "artaxias-i",
+    "role": "leader"
+   }
+  ],
+  "starts": [
+   "kingdom-of-armenia"
+  ]
+ },
+ {
+  "key": "duel-of-dutthagamani-and-elara",
+  "type": "event",
+  "title": "Duel of Dutthagamani and Elara",
+  "time": "-160",
+  "summary": "Dutthagamani killed the old Chola king Elara in single combat before Anuradhapura and reunited Lanka; he honoured his enemy with a tomb.",
+  "importance": 6,
+  "location": "anuradhapura",
+  "participants": [
+   {
+    "key": "dutthagamani",
+    "role": "commander",
+    "side": "Dutthagamani"
+   },
+   {
+    "key": "elara",
+    "role": "commander",
+    "side": "Elara",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Dutthagamani",
+    "result": "won"
+   },
+   {
+    "name": "Elara",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "elara"
+  ],
+  "body": "The date comes from the traditional chronology of the Mahavamsa, written about 600 years later; it may be several decades off."
+ },
+ {
+  "key": "heliodorus-raises-his-pillar",
+  "type": "event",
+  "title": "Heliodorus raises his pillar",
+  "time": "c.-109",
+  "summary": "The Greek envoy Heliodorus set up a column topped by a Garuda at Vidisha, calling himself a devotee of Vasudeva.",
+  "importance": 5,
+  "location": "vidisha",
+  "participants": [
+   {
+    "key": "heliodorus-envoy",
+    "role": "builder"
+   },
+   {
+    "key": "antialcidas",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "heqin-treaty",
+  "type": "event",
+  "title": "Heqin treaty",
+  "time": "-197",
+  "summary": "After Baideng, Han sent a princess, silk, wine and grain to the chanyu each year in return for peace: the 'harmonious kinship' policy.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "liu-bang",
+    "role": "signatory"
+   },
+   {
+    "key": "modu-chanyu",
+    "role": "signatory"
+   },
+   {
+    "key": "han-dynasty",
+    "role": "tributary"
+   }
+  ]
+ },
+ {
+  "key": "death-of-liu-bang",
+  "type": "event",
+  "title": "Death of Liu Bang",
+  "time": "-194",
+  "summary": "The founder of Han died of an arrow wound received fighting the rebel king Ying Bu.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "liu-bang",
+    "role": "the person"
+   },
+   {
+    "key": "emperor-hui-of-han",
+    "role": "heir"
+   },
+   {
+    "key": "empress-lu",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "lu-clan-disturbance",
+  "type": "event",
+  "title": "Lü clan disturbance",
+  "time": "-179",
+  "summary": "After Empress Lü's death, Liu loyalists massacred her clan and put Liu Heng on the throne as Emperor Wen.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "empress-lu",
+    "role": "victim"
+   },
+   {
+    "key": "emperor-wen-of-han",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "xiongnu-conquest-of-the-yuezhi",
+  "type": "event",
+  "title": "Xiongnu conquest of the Yuezhi",
+  "time": "c.-176..c.-161",
+  "summary": "Modu and his son Laoshang crushed the Yuezhi, who fled west; Laoshang made a cup of their king's skull.",
+  "importance": 6,
+  "location": "hexi-corridor",
+  "participants": [
+   {
+    "key": "modu-chanyu",
+    "role": "commander",
+    "side": "Xiongnu"
+   },
+   {
+    "key": "laoshang-chanyu",
+    "role": "commander",
+    "side": "Xiongnu"
+   },
+   {
+    "key": "yuezhi",
+    "role": "combatant",
+    "side": "Yuezhi"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Xiongnu",
+    "result": "won"
+   },
+   {
+    "name": "Yuezhi",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "abolition-of-mutilating-punishments",
+  "type": "event",
+  "title": "Abolition of mutilating punishments",
+  "time": "-166",
+  "summary": "Moved by the petition of the girl Tiying, who offered herself as a slave to spare her father, Emperor Wen abolished punishments by mutilation.",
+  "importance": 5,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "emperor-wen-of-han",
+    "role": "lawgiver"
+   }
+  ]
+ },
+ {
+  "key": "rebellion-of-the-seven-states",
+  "type": "event",
+  "title": "Rebellion of the Seven States",
+  "time": "-153",
+  "summary": "Seven vassal kings led by Liu Pi of Wu rose against Emperor Jing's plan to cut their lands; Zhou Yafu crushed them in three months.",
+  "importance": 7,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "liu-pi",
+    "role": "leader"
+   },
+   {
+    "key": "emperor-jing-of-han",
+    "role": "opponent"
+   },
+   {
+    "key": "zhou-yafu",
+    "role": "opponent"
+   }
+  ],
+  "ends": [
+   "liu-pi"
+  ]
+ },
+ {
+  "key": "execution-of-chao-cuo",
+  "type": "event",
+  "title": "Execution of Chao Cuo",
+  "time": "-153",
+  "summary": "To appease the rebel kings, Emperor Jing had Chao Cuo cut in two in the market in his court robes; the rebels marched on.",
+  "importance": 5,
+  "location": "chang-an",
+  "parent": "rebellion-of-the-seven-states",
+  "participants": [
+   {
+    "key": "chao-cuo",
+    "role": "victim"
+   },
+   {
+    "key": "emperor-jing-of-han",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "chao-cuo"
+  ]
+ },
+ {
+  "key": "huainanzi-presented",
+  "type": "event",
+  "title": "Huainanzi presented to the throne",
+  "time": "-138",
+  "summary": "Liu An presented the Huainanzi, a summa of Taoist and cosmological learning, to the young Emperor Wu.",
+  "importance": 5,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "liu-an",
+    "role": "author"
+   },
+   {
+    "key": "emperor-wu-of-han",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "five-classics-academicians",
+  "type": "event",
+  "title": "Appointment of the Five Classics academicians",
+  "time": "-135",
+  "summary": "Emperor Wu appointed academicians for the five Confucian classics, making Confucian learning the basis of office.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "emperor-wu-of-han",
+    "role": "patron"
+   },
+   {
+    "key": "dong-zhongshu",
+    "role": "adviser"
+   }
+  ]
+ },
+ {
+  "key": "missions-of-zhang-qian",
+  "type": "event",
+  "title": "Missions of Zhang Qian",
+  "time": "-137..-125",
+  "summary": "Zhang Qian crossed the Xiongnu lands to Ferghana and Bactria, opening China's contact with Central Asia.",
+  "importance": 8,
+  "location": "central-asia",
+  "participants": [
+   {
+    "key": "zhang-qian",
+    "role": "leader"
+   },
+   {
+    "key": "emperor-wu-of-han",
+    "role": "patron"
+   }
+  ],
+  "places": [
+   {
+    "key": "ferghana",
+    "role": "destination"
+   },
+   {
+    "key": "bactria",
+    "role": "destination"
+   },
+   {
+    "key": "chang-an",
+    "role": "origin"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mayi",
+  "type": "event",
+  "title": "Battle of Mayi",
+  "time": "-132",
+  "summary": "Han's plan to trap the chanyu with 300,000 men failed when a captured officer gave it away; it began a century of war.",
+  "importance": 6,
+  "location": "mayi",
+  "participants": [
+   {
+    "key": "junchen-chanyu",
+    "role": "commander",
+    "side": "Xiongnu"
+   },
+   {
+    "key": "li-guang",
+    "role": "commander",
+    "side": "Han"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Xiongnu",
+    "result": "escaped"
+   },
+   {
+    "name": "Han",
+    "result": "failed"
+   }
+  ]
+ },
+ {
+  "key": "han-xiongnu-war",
+  "type": "event",
+  "title": "Han–Xiongnu War",
+  "time": "-132..",
+  "summary": "The long war in which Emperor Wu's cavalry drove the Xiongnu from the Ordos and Hexi and beyond the Gobi.",
+  "importance": 8,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "wei-qing",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "huo-qubing",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "li-guang",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "yizhixie-chanyu",
+    "role": "commander",
+    "side": "Xiongnu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han"
+   },
+   {
+    "name": "Xiongnu"
+   }
+  ],
+  "body": "The war lasted in phases until AD 89. Han lost huge numbers of horses and men; the Xiongnu lost their best pastures and split in 57 BC."
+ },
+ {
+  "key": "han-recovers-the-ordos",
+  "type": "event",
+  "title": "Han recovers the Ordos",
+  "time": "-126",
+  "summary": "Wei Qing drove the Xiongnu from the Ordos and Han founded the commandery of Shuofang there.",
+  "importance": 6,
+  "location": "ordos",
+  "parent": "han-xiongnu-war",
+  "participants": [
+   {
+    "key": "wei-qing",
+    "role": "commander",
+    "side": "Han"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Xiongnu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "imperial-academy-opens",
+  "type": "event",
+  "title": "Imperial Academy opens",
+  "time": "-123",
+  "summary": "Emperor Wu set up the Taixue, where fifty students studied the Confucian classics under the academicians.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "emperor-wu-of-han",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "han-conquest-of-hexi",
+  "type": "event",
+  "title": "Han conquest of the Hexi Corridor",
+  "time": "-120",
+  "summary": "Huo Qubing's two campaigns took the Hexi Corridor; the Xiongnu Hunye king surrendered with 40,000 people.",
+  "importance": 7,
+  "location": "hexi-corridor",
+  "parent": "han-xiongnu-war",
+  "participants": [
+   {
+    "key": "huo-qubing",
+    "role": "commander",
+    "side": "Han"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Xiongnu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mobei",
+  "type": "event",
+  "title": "Battle of Mobei",
+  "time": "-118",
+  "summary": "Wei Qing and Huo Qubing crossed the Gobi; Wei Qing beat the chanyu in a sandstorm and Huo Qubing reached the far north.",
+  "importance": 7,
+  "location": "mobei",
+  "parent": "han-xiongnu-war",
+  "participants": [
+   {
+    "key": "wei-qing",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "huo-qubing",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "li-guang",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "yizhixie-chanyu",
+    "role": "commander",
+    "side": "Xiongnu"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won",
+    "forces": 100000
+   },
+   {
+    "name": "Xiongnu",
+    "result": "lost"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "wei-qing"
+   }
+  }
+ },
+ {
+  "key": "salt-and-iron-monopolies",
+  "type": "event",
+  "title": "Salt and iron monopolies",
+  "time": "-118..-116",
+  "summary": "Emperor Wu made the production of salt and iron a state monopoly to pay for his wars.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "sang-hongyang",
+    "role": "leader"
+   },
+   {
+    "key": "emperor-wu-of-han",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "death-of-huo-qubing",
+  "type": "event",
+  "title": "Death of Huo Qubing",
+  "time": "-116",
+  "summary": "The young general died of illness; his tomb was shaped like the Qilian mountains he had conquered.",
+  "importance": 5,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "huo-qubing",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "feng-and-shan-sacrifices",
+  "type": "event",
+  "title": "Feng and Shan sacrifices",
+  "time": "-109",
+  "summary": "Emperor Wu climbed Mount Tai to report his success to Heaven, a rite few emperors had dared to perform.",
+  "importance": 5,
+  "location": "mount-tai",
+  "participants": [
+   {
+    "key": "emperor-wu-of-han",
+    "role": "leader"
+   },
+   {
+    "key": "sima-qian",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "han-conquest-of-nanyue",
+  "type": "event",
+  "title": "Han conquest of Nanyue",
+  "time": "-111..-110",
+  "summary": "After Lü Jia killed the pro-Han king and the Han envoys, Han armies and fleets took Panyu.",
+  "importance": 6,
+  "location": "lingnan",
+  "participants": [
+   {
+    "key": "lu-jia-nanyue",
+    "role": "commander",
+    "side": "Nanyue",
+    "outcome": "killed"
+   },
+   {
+    "key": "zhao-jiande",
+    "role": "commander",
+    "side": "Nanyue",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Nanyue",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "nanyue"
+  ]
+ },
+ {
+  "key": "han-conquest-of-gojoseon",
+  "type": "event",
+  "title": "Han conquest of Gojoseon",
+  "time": "-108..-107",
+  "summary": "Han besieged Wanggeom for a year; after King Ugeo was killed by his ministers the city fell and four commanderies were set up.",
+  "importance": 6,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "ugeo",
+    "role": "commander",
+    "side": "Gojoseon",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Gojoseon",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "gojoseon",
+   "ugeo"
+  ]
+ },
+ {
+  "key": "war-of-the-heavenly-horses",
+  "type": "event",
+  "title": "War of the Heavenly Horses",
+  "time": "-103..-100",
+  "summary": "Li Guangli marched to Ferghana for its horses; his first army perished, the second besieged Ershi until Dayuan gave up its horses.",
+  "importance": 6,
+  "location": "ferghana",
+  "participants": [
+   {
+    "key": "li-guangli",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "dayuan",
+    "role": "combatant",
+    "side": "Dayuan"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Dayuan",
+    "result": "submitted"
+   }
+  ]
+ },
+ {
+  "key": "taichu-calendar",
+  "type": "event",
+  "title": "Taichu calendar",
+  "time": "-103",
+  "summary": "Emperor Wu adopted a new calendar, drawn up with Sima Qian's help, starting the year in the first month of spring.",
+  "importance": 5,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "sima-qian",
+    "role": "inventor"
+   },
+   {
+    "key": "emperor-wu-of-han",
+    "role": "patron"
+   }
+  ]
  }
 ]

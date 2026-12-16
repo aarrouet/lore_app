@@ -4,9 +4,9 @@
   "type": "place",
   "title": "Earth",
   "time": "-20000..",
-  "summary": "The whole world between 401 and 201 BC, from the Atlantic to the Yellow Sea.",
+  "summary": "The whole world between 401 and 101 BC, from the Atlantic to the Yellow Sea.",
   "importance": 10,
-  "body": "This world covers [[earth|Earth]] in the fourth and third centuries BC, astronomical years -400 to -200 (401 to 201 BC).\n\nIn the fourth century Greek city-states fought each other to exhaustion, [[macedon|Macedon]] rose under [[philip-ii]] and [[alexander-the-great]] destroyed the [[achaemenid-empire]], the [[roman-republic]] conquered central Italy, the [[maurya-empire]] replaced the [[nanda-empire]] on the Ganges, and the reforms of [[shang-yang]] made [[qin]] the strongest of the Warring States.\n\nIn the third century Alexander's successors fought the [[syrian-wars]] while Celts invaded Greece and Anatolia; Rome beat [[pyrrhus]] and then Carthage in the [[first-punic-war|First]] and [[second-punic-war|Second Punic Wars]]; [[ashoka]] turned the Maurya Empire towards the dharma; and [[qin-shi-huang|Ying Zheng]] united China in 221 BC, whose empire fell to the [[han-dynasty]].\n\nThe places are arranged as a zoom: Earth, then the three continents the Greeks knew ([[europe]], [[asia]] and [[libya-africa|Libya]]), then regions, then cities, then single buildings. Dates follow the astronomical convention: year -400 is 401 BC, year -200 is 201 BC. Ancient day dates are given only where sources fix them; uncertain dates carry c."
+  "body": "This world covers [[earth|Earth]] in the fourth, third and second centuries BC, astronomical years -400 to -100 (401 to 101 BC).\n\nIn the fourth century Greek city-states fought each other to exhaustion, [[macedon|Macedon]] rose under [[philip-ii]] and [[alexander-the-great]] destroyed the [[achaemenid-empire]], the [[roman-republic]] conquered central Italy, the [[maurya-empire]] replaced the [[nanda-empire]] on the Ganges, and the reforms of [[shang-yang]] made [[qin]] the strongest of the Warring States.\n\nIn the third century Alexander's successors fought the [[syrian-wars]] while Celts invaded Greece and Anatolia; Rome beat [[pyrrhus]] and then Carthage in the [[first-punic-war|First]] and [[second-punic-war|Second Punic Wars]]; [[ashoka]] turned the Maurya Empire towards the dharma; and [[qin-shi-huang|Ying Zheng]] united China in 221 BC, whose empire fell to the [[han-dynasty]].\n\nIn the second century Rome destroyed Macedon, Carthage and Corinth and inherited Pergamon, while the Gracchi and Marius opened its age of internal strife; the Maccabees freed Judea, Parthia took Iran and Mesopotamia from the Seleucids, the Shungas replaced the Maurya, and [[emperor-wu-of-han]] drove back the Xiongnu and sent [[zhang-qian]] west.\n\nThe places are arranged as a zoom: Earth, then the three continents the Greeks knew ([[europe]], [[asia]] and [[libya-africa|Libya]]), then regions, then cities, then single buildings. Dates follow the astronomical convention: year -400 is 401 BC, year -100 is 101 BC. Ancient day dates are given only where sources fix them; uncertain dates carry c."
  },
  {
   "key": "europe",
@@ -5135,6 +5135,611 @@
   "parents": [
    {
     "key": "phocis"
+   }
+  ]
+ },
+ {
+  "key": "celtiberia",
+  "type": "place",
+  "title": "Celtiberia",
+  "time": "-20000..",
+  "summary": "The high plateau of central Spain, land of the Celtiberians.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "lusitania",
+  "type": "place",
+  "title": "Lusitania",
+  "time": "-20000..",
+  "summary": "Western Iberia, between the Tagus and the Douro, land of the Lusitanians.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "transalpine-gaul",
+  "type": "place",
+  "title": "Transalpine Gaul",
+  "time": "-20000..",
+  "summary": "The coast and Rhone valley of southern Gaul, a Roman province from 121 BC (later Narbonensis).",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Gallia Narbonensis"
+   }
+  ],
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "armenia",
+  "type": "place",
+  "title": "Armenia",
+  "time": "-20000..",
+  "summary": "Highlands around Lake Van and the Araxes, a kingdom under the Artaxiads from 189 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "elymais",
+  "type": "place",
+  "title": "Elymais",
+  "time": "-20000..",
+  "summary": "Hill country north-east of Susa, whose temples Antiochus III and Antiochus IV tried to plunder.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "susiana"
+   }
+  ]
+ },
+ {
+  "key": "nabataea",
+  "type": "place",
+  "title": "Nabataea",
+  "time": "-20000..",
+  "summary": "Desert kingdom of the Nabataean Arabs around Petra, rich from the incense trade.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "arabia"
+   }
+  ]
+ },
+ {
+  "key": "hexi-corridor",
+  "type": "place",
+  "title": "Hexi Corridor",
+  "time": "-20000..",
+  "summary": "Strip of oases between the Qilian mountains and the Gobi, taken by Han from the Xiongnu in 121 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "tarim-basin",
+  "type": "place",
+  "title": "Tarim Basin",
+  "time": "-20000..",
+  "summary": "Desert basin ringed by oasis city-states, the Western Regions of the Chinese.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "ferghana",
+  "type": "place",
+  "title": "Ferghana",
+  "time": "-20000..",
+  "summary": "Fertile valley of the upper Jaxartes, the kingdom of Dayuan and its 'heavenly horses'.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "central-asia"
+   }
+  ]
+ },
+ {
+  "key": "korea",
+  "type": "place",
+  "title": "Korean peninsula",
+  "time": "-20000..",
+  "summary": "Peninsula east of the Yellow Sea, where Gojoseon ruled the north-west until 108 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "vidisha-region",
+  "type": "place",
+  "title": "Vidisha region",
+  "time": "-20000..",
+  "summary": "Land around Vidisha and Sanchi in central India, a Shunga stronghold.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "madhyadesha"
+   }
+  ]
+ },
+ {
+  "key": "kalinga-coast",
+  "type": "place",
+  "title": "Hathigumpha hills",
+  "time": "-20000..",
+  "summary": "The Udayagiri and Khandagiri hills near Bhubaneswar, with the Jain caves of the kings of Kalinga.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "kalinga"
+   }
+  ]
+ },
+ {
+  "key": "numantia",
+  "type": "place",
+  "title": "Numantia",
+  "time": "c.-299..-132",
+  "summary": "Celtiberian hill town on the Douro that resisted Rome for twenty years and was destroyed by Scipio Aemilianus in 133 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "celtiberia"
+   }
+  ]
+ },
+ {
+  "key": "narbo",
+  "type": "place",
+  "title": "Narbo Martius",
+  "time": "-117..",
+  "summary": "The first Roman colony outside Italy, founded in 118 BC on the Via Domitia.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "transalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "aquae-sextiae",
+  "type": "place",
+  "title": "Aquae Sextiae",
+  "time": "-121..",
+  "summary": "Roman fort at hot springs founded in 122 BC; near it Marius destroyed the Teutones in 102 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "transalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "artaxata",
+  "type": "place",
+  "title": "Artaxata",
+  "time": "c.-175..",
+  "summary": "Capital founded by Artaxias I on the Araxes, according to legend on Hannibal's advice.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "armenia"
+   }
+  ]
+ },
+ {
+  "key": "petra",
+  "type": "place",
+  "title": "Petra",
+  "time": "c.-311..",
+  "summary": "Rock-cut stronghold and caravan city of the Nabataeans.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "nabataea"
+   }
+  ]
+ },
+ {
+  "key": "modiin",
+  "type": "place",
+  "title": "Modiin",
+  "time": "c.-399..",
+  "summary": "Village of the priest Mattathias, where the Maccabean revolt began in 167 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "ctesiphon",
+  "type": "place",
+  "title": "Ctesiphon",
+  "time": "c.-119..",
+  "summary": "Parthian camp-city on the Tigris facing Seleucia, later the winter capital of the Arsacids.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "babylonia"
+   }
+  ]
+ },
+ {
+  "key": "sagala",
+  "type": "place",
+  "title": "Sagala",
+  "time": "c.-499..",
+  "summary": "Capital of the Indo-Greek king Menander (Sialkot).",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Euthydemia"
+   }
+  ],
+  "parents": [
+   {
+    "key": "punjab"
+   }
+  ]
+ },
+ {
+  "key": "vidisha",
+  "type": "place",
+  "title": "Vidisha",
+  "time": "c.-499..",
+  "summary": "City near Sanchi, where the Greek envoy Heliodorus set up a pillar to Vasudeva.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Besnagar"
+   }
+  ],
+  "parents": [
+   {
+    "key": "vidisha-region"
+   }
+  ]
+ },
+ {
+  "key": "ujjain",
+  "type": "place",
+  "title": "Ujjayini",
+  "time": "c.-699..",
+  "summary": "Capital of Avanti and seat of the Maurya viceroys.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "madhyadesha"
+   }
+  ]
+ },
+ {
+  "key": "dunhuang",
+  "type": "place",
+  "title": "Dunhuang",
+  "time": "c.-110..",
+  "summary": "Han commandery at the western end of the Hexi Corridor, gateway to the Western Regions.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hexi-corridor"
+   }
+  ]
+ },
+ {
+  "key": "wanggeom",
+  "type": "place",
+  "title": "Wanggeom-seong",
+  "time": "c.-299..-107",
+  "summary": "Capital of Gojoseon, near Pyongyang, taken by Han in 108 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "changsha",
+  "type": "place",
+  "title": "Changsha",
+  "time": "c.-599..",
+  "summary": "Capital of the Han vassal kingdom of Changsha.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "jingchu"
+   }
+  ]
+ },
+ {
+  "key": "ershi",
+  "type": "place",
+  "title": "Ershi",
+  "time": "c.-299..",
+  "summary": "Capital of Dayuan, besieged by Li Guangli in 101 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "ferghana"
+   }
+  ]
+ },
+ {
+  "key": "dyrrachium",
+  "type": "place",
+  "title": "Dyrrachium",
+  "time": "c.-626..",
+  "summary": "Adriatic port (Epidamnus) where the Via Egnatia began.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Epidamnus"
+   }
+  ],
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "pergamon-altar",
+  "type": "place",
+  "title": "Great Altar of Pergamon",
+  "time": "c.-169..",
+  "summary": "Marble altar of Zeus built under Eumenes II, with a frieze of the battle of gods and giants.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "pergamon"
+   }
+  ]
+ },
+ {
+  "key": "library-of-pergamon",
+  "type": "place",
+  "title": "Library of Pergamon",
+  "time": "c.-189..",
+  "summary": "The Attalid library, rival of Alexandria; legend makes it the birthplace of parchment.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "pergamon"
+   }
+  ]
+ },
+ {
+  "key": "ruwanwelisaya",
+  "type": "place",
+  "title": "Ruwanwelisaya",
+  "time": "c.-139..",
+  "summary": "Great stupa begun by King Dutthagamani at Anuradhapura.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anuradhapura"
+   }
+  ]
+ },
+ {
+  "key": "heliodorus-pillar",
+  "type": "place",
+  "title": "Heliodorus pillar",
+  "time": "c.-109..",
+  "summary": "Stone column set up about 110 BC by Heliodorus, Greek envoy of King Antialcidas, to honour Vasudeva.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "vidisha"
+   }
+  ]
+ },
+ {
+  "key": "mawangdui",
+  "type": "place",
+  "title": "Mawangdui tombs",
+  "time": "c.-185..",
+  "summary": "Tombs of the Marquis of Dai and his family, sealed 186–168 BC, with silk books, maps and a preserved body.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "changsha"
+   }
+  ]
+ },
+ {
+  "key": "via-egnatia",
+  "type": "place",
+  "title": "Via Egnatia",
+  "time": "c.-145..",
+  "summary": "Roman road across the Balkans from Dyrrachium to Thessalonica, built about 146 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "aqua-marcia",
+  "type": "place",
+  "title": "Aqua Marcia",
+  "time": "-143..",
+  "summary": "Rome's longest aqueduct (91 km), built from 144 BC by the praetor Quintus Marcius Rex.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "temple-of-jerusalem-hasmonean",
+  "type": "place",
+  "title": "Hasmonean Baris",
+  "time": "c.-134..",
+  "summary": "Fortress beside the Temple built by the Hasmoneans, later rebuilt by Herod as the Antonia.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "jerusalem"
+   }
+  ]
+ },
+ {
+  "key": "cynoscephalae",
+  "type": "place",
+  "title": "Cynoscephalae",
+  "time": "-20000..",
+  "summary": "Hills in Thessaly where the legion beat the Macedonian phalanx in 197 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "thessaly"
+   }
+  ]
+ },
+ {
+  "key": "magnesia-field",
+  "type": "place",
+  "title": "Magnesia ad Sipylum",
+  "time": "-20000..",
+  "summary": "Plain where the Scipios beat Antiochus III at the turn of 190/189 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "lydia"
+   }
+  ]
+ },
+ {
+  "key": "pydna-field",
+  "type": "place",
+  "title": "Pydna",
+  "time": "-20000..",
+  "summary": "Plain by Pydna where Aemilius Paullus destroyed the Macedonian army in 168 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "emmaus-field",
+  "type": "place",
+  "title": "Emmaus",
+  "time": "-20000..",
+  "summary": "Place where Judas Maccabeus beat the Seleucid general Gorgias in 166/165 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "beth-zechariah",
+  "type": "place",
+  "title": "Beth Zechariah",
+  "time": "-20000..",
+  "summary": "Place where Lysias' elephants beat the Maccabees in 162 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "elasa",
+  "type": "place",
+  "title": "Elasa",
+  "time": "-20000..",
+  "summary": "Place where Judas Maccabeus fell in 160 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "arausio-field",
+  "type": "place",
+  "title": "Arausio",
+  "time": "-20000..",
+  "summary": "Place on the Rhone where the Cimbri and Teutones destroyed two Roman armies on 6 October 105 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "transalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "vercellae-field",
+  "type": "place",
+  "title": "Raudine Plain",
+  "time": "-20000..",
+  "summary": "Plain near Vercellae where Marius and Catulus annihilated the Cimbri in 101 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "mobei",
+  "type": "place",
+  "title": "Mobei",
+  "time": "-20000..",
+  "summary": "The land north of the Gobi where Wei Qing and Huo Qubing beat the Xiongnu in 119 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mongolian-steppe"
+   }
+  ]
+ },
+ {
+  "key": "mayi",
+  "type": "place",
+  "title": "Mayi",
+  "time": "-20000..",
+  "summary": "Frontier town where Han's ambush of the Xiongnu failed in 133 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "zhao-north"
    }
   ]
  }

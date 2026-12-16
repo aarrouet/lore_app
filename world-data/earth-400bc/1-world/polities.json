@@ -42,7 +42,7 @@
   "key": "macedon",
   "type": "state",
   "title": "Kingdom of Macedon",
-  "time": "c.-699..",
+  "time": "c.-699..-167",
   "summary": "The kingdom of the Argeads and then of Cassander, which became master of Greece under Philip II.",
   "importance": 9,
   "aliases": [
@@ -484,7 +484,7 @@
   "key": "carthage-state",
   "type": "state",
   "title": "Carthage",
-  "time": "c.-813..",
+  "time": "c.-813..-145",
   "summary": "The Carthaginian republic and its maritime empire in Africa, Sicily and Sardinia.",
   "importance": 9,
   "aliases": [
@@ -711,7 +711,7 @@
   "key": "maurya-empire",
   "type": "state",
   "title": "Maurya Empire",
-  "time": "c.-321..",
+  "time": "c.-321..-184",
   "summary": "The empire founded by Chandragupta Maurya, the largest state India had known.",
   "importance": 9,
   "fields": {
@@ -1022,7 +1022,7 @@
   "key": "kingdom-of-pergamon",
   "type": "state",
   "title": "Kingdom of Pergamon",
-  "time": "-281..",
+  "time": "-281..-132",
   "summary": "The Attalid kingdom built on Lysimachus' treasure, a centre of art and learning and Rome's ally.",
   "importance": 7,
   "fields": {
@@ -1117,7 +1117,7 @@
   "key": "greco-bactrian-kingdom",
   "type": "state",
   "title": "Greco-Bactrian kingdom",
-  "time": "c.-249..",
+  "time": "c.-249..c.-129",
   "summary": "Greek kingdom of Bactria that broke away from the Seleucids under Diodotus.",
   "importance": 7,
   "fields": {
@@ -1137,7 +1137,7 @@
   "key": "ardiaean-kingdom",
   "type": "state",
   "title": "Illyrian kingdom of the Ardiaei",
-  "time": "c.-249..",
+  "time": "c.-249..-167",
   "summary": "Illyrian kingdom of Agron and Teuta on the Adriatic.",
   "importance": 5,
   "fields": {
@@ -1314,7 +1314,7 @@
   "key": "nanyue",
   "type": "state",
   "title": "Nanyue",
-  "time": "-203..",
+  "time": "-203..-110",
   "summary": "Kingdom of the far south founded by the Qin general Zhao Tuo.",
   "importance": 6,
   "fields": {
@@ -1334,7 +1334,7 @@
   "key": "achaean-league",
   "type": "state",
   "title": "Achaean League",
-  "time": "-279..",
+  "time": "-279..-145",
   "summary": "Federal state of the Achaean cities, which under Aratus and Philopoemen came to include most of the Peloponnese.",
   "importance": 7,
   "fields": {
@@ -1388,7 +1388,7 @@
   "key": "epirote-league",
   "type": "state",
   "title": "Epirote League",
-  "time": "-231..",
+  "time": "-231..-166",
   "summary": "Federal republic of Epirus after the end of the Aeacid monarchy.",
   "importance": 4,
   "fields": {
@@ -1401,7 +1401,7 @@
   "key": "insubres",
   "type": "tribe",
   "title": "Insubres",
-  "time": "c.-399..",
+  "time": "c.-399..-193",
   "summary": "Celtic people of the upper Po plain around Mediolanum.",
   "importance": 5,
   "fields": {
@@ -1421,7 +1421,7 @@
   "key": "boii",
   "type": "tribe",
   "title": "Boii",
-  "time": "c.-399..",
+  "time": "c.-399..-190",
   "summary": "Celtic people of the Po plain south of the river.",
   "importance": 5,
   "fields": {
@@ -1437,6 +1437,206 @@
   "time": "-276..c.-211",
   "summary": "Celtic kingdom in Thrace founded by survivors of the invasion of 279 BC.",
   "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "shunga-empire",
+  "type": "state",
+  "title": "Shunga Empire",
+  "time": "-184..-72",
+  "summary": "Kingdom of the Shunga dynasty in the Ganges valley and central India after the fall of the Maurya.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pataliputra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  },
+  "body": "In 185 BC the general [[pushyamitra-shunga]] killed the last Maurya, [[brihadratha]], at a parade of the army and took the throne. The Shungas ruled [[magadha]] and central India from [[pataliputra]] and [[vidisha]], fought the Indo-Greeks and the kings of Kalinga, and revived Brahmanical sacrifice, though Buddhist sites such as [[great-stupa-sanchi|Sanchi]] and Bharhut were enlarged in their time. Buddhist tradition remembers Pushyamitra as a persecutor; historians debate how far this is true."
+ },
+ {
+  "key": "indo-greek-kingdom",
+  "type": "state",
+  "title": "Indo-Greek kingdoms",
+  "time": "c.-179..",
+  "summary": "Greek kingdoms south of the Hindu Kush, founded by Demetrius I of Bactria and greatest under Menander.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "taxila"
+     },
+     "time": "c.-179..c.-164"
+    },
+    {
+     "value": {
+      "entry": "sagala"
+     },
+     "time": "c.-164..c.-129"
+    },
+    {
+     "value": {
+      "entry": "taxila"
+     },
+     "time": "c.-129.."
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   }
+  },
+  "body": "About 180 BC [[demetrius-i-of-bactria]] crossed the Hindu Kush into [[arachosia]], [[gandhara]] and the [[punjab]]. His successors, often several kings at once in rival lines, ruled these lands for nearly two centuries; over forty kings are known almost only from their bilingual coins, Greek on one side and Prakrit in Kharosthi on the other. [[menander-i]] pushed east into the Ganges valley. Their culture mixed Greek art with Buddhism and Indian cults, as the [[heliodorus-pillar]] shows."
+ },
+ {
+  "key": "hasmonean-judea",
+  "type": "state",
+  "title": "Hasmonean Judea",
+  "time": "-141..",
+  "summary": "Jewish state ruled by the Hasmonean high priests, independent of the Seleucids from 142 BC.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jerusalem"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "temple-province"
+   },
+   "religion": {
+    "entry": "second-temple-judaism"
+   }
+  },
+  "body": "The [[maccabean-revolt]] began in 167 BC against [[antiochus-iv]]'s ban on Jewish practice. After [[judas-maccabeus]] and [[jonathan-apphus]], [[simon-thassi]] won the removal of the Seleucid garrison and in 142 BC Judea stopped paying tribute; in 140 BC a great assembly made him hereditary high priest, general and ethnarch. [[john-hyrcanus]] conquered Idumaea, Samaria and Galilee; [[aristobulus-i]] took the title of king, and [[alexander-jannaeus]] ruled almost the whole land of Israel."
+ },
+ {
+  "key": "kingdom-of-armenia",
+  "type": "state",
+  "title": "Kingdom of Armenia",
+  "time": "-188..",
+  "summary": "Kingdom of the Artaxiad dynasty, independent of the Seleucids after Magnesia.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "artaxata"
+     },
+     "time": "c.-175.."
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   }
+  }
+ },
+ {
+  "key": "mauretania",
+  "type": "state",
+  "title": "Mauretania",
+  "time": "c.-299..",
+  "summary": "Kingdom of the Mauri in the far west of North Africa.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "gojoseon",
+  "type": "state",
+  "title": "Gojoseon",
+  "time": "c.-399..-107",
+  "summary": "Kingdom of north-western Korea and southern Manchuria, ruled by Wiman's dynasty from about 194 BC until Han conquered it.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "wanggeom"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "warring-states-monarchy"
+   }
+  }
+ },
+ {
+  "key": "yuezhi",
+  "type": "tribe",
+  "title": "Yuezhi",
+  "time": "c.-399..",
+  "summary": "Nomad people of Gansu driven west by the Xiongnu, who settled in Bactria about 130 BC.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  },
+  "body": "The Yuezhi grazed the [[hexi-corridor]] until the [[xiongnu]] beat them about 176 BC; [[laoshang-chanyu]] killed their king and made his skull a drinking cup. Most of them moved west to the Ili valley and then, pushed by the Wusun, south to the Oxus, where they overran [[bactria]] about 130 BC. [[zhang-qian]] found them there in 128 BC. One of their five clans later founded the Kushan Empire."
+ },
+ {
+  "key": "dayuan",
+  "type": "state",
+  "title": "Dayuan",
+  "time": "c.-299..",
+  "summary": "Kingdom of Ferghana, famous in China for its 'blood-sweating' horses.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ershi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "nabataean-kingdom",
+  "type": "state",
+  "title": "Nabataean kingdom",
+  "time": "c.-167..",
+  "summary": "Arab kingdom of the incense trade, ruled from Petra.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "petra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "cimbri",
+  "type": "tribe",
+  "title": "Cimbri and Teutones",
+  "time": "c.-119..-100",
+  "summary": "Germanic peoples from Jutland who wandered through Europe and destroyed several Roman armies before Marius annihilated them.",
+  "importance": 6,
   "fields": {
    "government_type": {
     "entry": "tribal-confederation"

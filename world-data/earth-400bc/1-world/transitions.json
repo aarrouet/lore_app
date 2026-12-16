@@ -310,5 +310,168 @@
    "greco-bactrian-kingdom"
   ],
   "event": "secession-of-bactria"
+ },
+ {
+  "kind": "succession",
+  "date": "-184",
+  "before": [
+   "maurya-empire"
+  ],
+  "after": [
+   "shunga-empire"
+  ],
+  "event": "murder-of-brihadratha"
+ },
+ {
+  "kind": "absorption",
+  "date": "-167",
+  "before": [
+   "macedon"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "battle-of-pydna"
+ },
+ {
+  "kind": "absorption",
+  "date": "-145",
+  "before": [
+   "carthage-state"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "destruction-of-carthage"
+ },
+ {
+  "kind": "absorption",
+  "date": "-132",
+  "before": [
+   "kingdom-of-pergamon"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "death-of-attalus-iii"
+ },
+ {
+  "kind": "absorption",
+  "date": "-145",
+  "before": [
+   "achaean-league"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "achaean-war"
+ },
+ {
+  "kind": "absorption",
+  "date": "-166",
+  "before": [
+   "epirote-league"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "sack-of-epirus"
+ },
+ {
+  "kind": "absorption",
+  "date": "-167",
+  "before": [
+   "ardiaean-kingdom"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "third-macedonian-war"
+ },
+ {
+  "kind": "absorption",
+  "date": "-193",
+  "before": [
+   "insubres"
+  ],
+  "after": [
+   "roman-republic"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "-190",
+  "before": [
+   "boii"
+  ],
+  "after": [
+   "roman-republic"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "-110",
+  "before": [
+   "nanyue"
+  ],
+  "after": [
+   "han-dynasty"
+  ],
+  "event": "han-conquest-of-nanyue"
+ },
+ {
+  "kind": "absorption",
+  "date": "-107",
+  "before": [
+   "gojoseon"
+  ],
+  "after": [
+   "han-dynasty"
+  ],
+  "event": "han-conquest-of-gojoseon"
+ },
+ {
+  "kind": "absorption",
+  "date": "c.-129",
+  "before": [
+   "greco-bactrian-kingdom"
+  ],
+  "after": [
+   "yuezhi"
+  ],
+  "event": "yuezhi-conquest-of-bactria"
+ },
+ {
+  "kind": "breakaway",
+  "date": "-188",
+  "before": [
+   "seleucid-empire"
+  ],
+  "after": [
+   "kingdom-of-armenia"
+  ],
+  "event": "armenian-independence"
+ },
+ {
+  "kind": "breakaway",
+  "date": "-141",
+  "before": [
+   "seleucid-empire"
+  ],
+  "after": [
+   "hasmonean-judea"
+  ],
+  "event": "independence-of-judea"
+ },
+ {
+  "kind": "breakaway",
+  "date": "c.-179",
+  "before": [
+   "greco-bactrian-kingdom"
+  ],
+  "after": [
+   "indo-greek-kingdom"
+  ],
+  "event": "greek-invasion-of-india"
  }
 ]

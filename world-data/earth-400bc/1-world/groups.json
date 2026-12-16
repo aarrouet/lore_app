@@ -1881,5 +1881,90 @@
   "time": "c.-239..-221",
   "summary": "Celtic spearmen from beyond the Alps who fought naked at Telamon.",
   "importance": 4
+ },
+ {
+  "key": "hasmoneans",
+  "type": "group",
+  "title": "Hasmoneans",
+  "time": "c.-229..",
+  "summary": "Priestly family of Mattathias and the Maccabee brothers, rulers of Judea from 142 BC.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "mattathias"
+   },
+   "seat": {
+    "entry": "jerusalem"
+   }
+  }
+ },
+ {
+  "key": "shunga-dynasty",
+  "type": "group",
+  "title": "Shunga dynasty",
+  "time": "-184..-72",
+  "summary": "Brahmin dynasty of Pushyamitra that replaced the Maurya in Magadha.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "pushyamitra-shunga"
+   },
+   "seat": {
+    "entry": "pataliputra"
+   }
+  }
+ },
+ {
+  "key": "zhao-clan-nanyue",
+  "type": "group",
+  "title": "Zhao family of Nanyue",
+  "time": "-203..-110",
+  "summary": "Descendants of Zhao Tuo, kings of Nanyue.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "zhao-tuo"
+   },
+   "seat": {
+    "entry": "panyu"
+   }
+  }
+ },
+ {
+  "key": "pharisees",
+  "type": "group",
+  "title": "Pharisees",
+  "time": "c.-149..",
+  "summary": "Jewish party of lay scholars who held the oral law alongside the written Torah and believed in resurrection.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Perushim"
+   }
+  ]
+ },
+ {
+  "key": "sadducees",
+  "type": "group",
+  "title": "Sadducees",
+  "time": "c.-149..",
+  "summary": "Jewish party of the priestly aristocracy, who accepted only the written Torah.",
+  "importance": 6
+ },
+ {
+  "key": "essenes",
+  "type": "group",
+  "title": "Essenes",
+  "time": "c.-149..",
+  "summary": "Jewish ascetic community living apart in purity; probably the sect of the Dead Sea Scrolls at Qumran.",
+  "importance": 6
+ },
+ {
+  "key": "scipionic-circle",
+  "type": "group",
+  "title": "Scipionic circle",
+  "time": "c.-149..-128",
+  "summary": "The friends of Scipio Aemilianus, Greek and Roman, who brought Greek philosophy and letters into Roman public life.",
+  "importance": 5
  }
 ]
