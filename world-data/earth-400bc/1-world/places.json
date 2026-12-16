@@ -4613,6 +4613,11 @@
    {
     "key": "cisalpine-gaul"
    }
+  ],
+  "aliases": [
+   {
+    "name": "Milan"
+   }
   ]
  },
  {
@@ -16509,24 +16514,6 @@
   ]
  },
  {
-  "key": "milan",
-  "type": "place",
-  "title": "Milan",
-  "time": "-20000..",
-  "summary": "Archiepiscopal city of Lombardy, scene of the Pataria.",
-  "importance": 6,
-  "aliases": [
-   {
-    "name": "Mediolanum"
-   }
-  ],
-  "parents": [
-   {
-    "key": "lombardy"
-   }
-  ]
- },
- {
   "key": "florence",
   "type": "place",
   "title": "Florence",
@@ -17208,19 +17195,6 @@
   ]
  },
  {
-  "key": "liao-nanjing",
-  "type": "place",
-  "title": "Nanjing of Liao (Yanjing)",
-  "time": "938..",
-  "summary": "Southern capital of the Liao, on the site of Beijing.",
-  "importance": 5,
-  "parents": [
-   {
-    "key": "sixteen-prefectures"
-   }
-  ]
- },
- {
   "key": "kaifeng-iron-pagoda",
   "type": "place",
   "title": "Iron Pagoda of Kaifeng",
@@ -17464,19 +17438,6 @@
   "parents": [
    {
     "key": "mesoamerica"
-   }
-  ]
- },
- {
-  "key": "kumbi-saleh",
-  "type": "place",
-  "title": "Kumbi Saleh",
-  "time": "c.700..",
-  "summary": "Probable capital of ancient Ghana, the twin town described by al-Bakri.",
-  "importance": 5,
-  "parents": [
-   {
-    "key": "ghana-region"
    }
   ]
  }
