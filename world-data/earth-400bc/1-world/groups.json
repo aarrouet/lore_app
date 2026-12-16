@@ -1966,5 +1966,124 @@
   "time": "c.-149..-128",
   "summary": "The friends of Scipio Aemilianus, Greek and Roman, who brought Greek philosophy and letters into Roman public life.",
   "importance": 5
+ },
+ {
+  "key": "julii",
+  "type": "group",
+  "title": "Julii Caesares",
+  "time": "c.-299..",
+  "summary": "Patrician family claiming descent from Venus through Aeneas' son Iulus; the family of Caesar and, by adoption, Augustus.",
+  "importance": 7,
+  "fields": {
+   "seat": {
+    "entry": "rome"
+   }
+  }
+ },
+ {
+  "key": "herodians",
+  "type": "group",
+  "title": "Herodian dynasty",
+  "time": "c.-72..",
+  "summary": "Idumaean family of Antipater and Herod, client kings of Judea.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "herod-the-great"
+   },
+   "seat": {
+    "entry": "jerusalem"
+   }
+  }
+ },
+ {
+  "key": "artaxiads",
+  "type": "group",
+  "title": "Artaxiad dynasty",
+  "time": "-188..",
+  "summary": "Royal house of Armenia founded by Artaxias I.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "artaxias-i"
+   },
+   "seat": {
+    "entry": "artaxata"
+   }
+  }
+ },
+ {
+  "key": "kanvas",
+  "type": "group",
+  "title": "Kanva dynasty",
+  "time": "-72..-27",
+  "summary": "Brahmin dynasty that replaced the Shungas in Magadha.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "vasudeva-kanva"
+   },
+   "seat": {
+    "entry": "pataliputra"
+   }
+  }
+ },
+ {
+  "key": "optimates",
+  "type": "group",
+  "title": "Optimates",
+  "time": "c.-132..c.-26",
+  "summary": "The 'best men': senators who defended the authority of the senate against popular reformers.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Boni"
+   }
+  ]
+ },
+ {
+  "key": "populares",
+  "type": "group",
+  "title": "Populares",
+  "time": "c.-132..c.-26",
+  "summary": "Politicians who worked through the people's assemblies and tribunes, from the Gracchi to Caesar.",
+  "importance": 6
+ },
+ {
+  "key": "praetorian-guard",
+  "type": "group",
+  "title": "Praetorian Guard",
+  "time": "-26..",
+  "summary": "The emperor's household troops, nine cohorts set up by Augustus in 27 BC.",
+  "importance": 6
+ },
+ {
+  "key": "druids",
+  "type": "group",
+  "title": "Druids",
+  "time": "c.-299..",
+  "summary": "The learned priests, judges and teachers of the Gauls and Britons, who met each year in the land of the Carnutes.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Druidae"
+   }
+  ]
+ },
+ {
+  "key": "house-of-hillel",
+  "type": "group",
+  "title": "House of Hillel",
+  "time": "c.-29..",
+  "summary": "The school of Hillel's disciples, more lenient in interpreting the law.",
+  "importance": 5
+ },
+ {
+  "key": "house-of-shammai",
+  "type": "group",
+  "title": "House of Shammai",
+  "time": "c.-29..",
+  "summary": "The school of Shammai's disciples, stricter in interpreting the law.",
+  "importance": 4
  }
 ]

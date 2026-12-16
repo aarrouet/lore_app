@@ -4,9 +4,9 @@
   "type": "place",
   "title": "Earth",
   "time": "-20000..",
-  "summary": "The whole world between 401 and 101 BC, from the Atlantic to the Yellow Sea.",
+  "summary": "The whole world between 401 BC and the end of 1 BC, from the Atlantic to the Yellow Sea.",
   "importance": 10,
-  "body": "This world covers [[earth|Earth]] in the fourth, third and second centuries BC, astronomical years -400 to -100 (401 to 101 BC).\n\nIn the fourth century Greek city-states fought each other to exhaustion, [[macedon|Macedon]] rose under [[philip-ii]] and [[alexander-the-great]] destroyed the [[achaemenid-empire]], the [[roman-republic]] conquered central Italy, the [[maurya-empire]] replaced the [[nanda-empire]] on the Ganges, and the reforms of [[shang-yang]] made [[qin]] the strongest of the Warring States.\n\nIn the third century Alexander's successors fought the [[syrian-wars]] while Celts invaded Greece and Anatolia; Rome beat [[pyrrhus]] and then Carthage in the [[first-punic-war|First]] and [[second-punic-war|Second Punic Wars]]; [[ashoka]] turned the Maurya Empire towards the dharma; and [[qin-shi-huang|Ying Zheng]] united China in 221 BC, whose empire fell to the [[han-dynasty]].\n\nIn the second century Rome destroyed Macedon, Carthage and Corinth and inherited Pergamon, while the Gracchi and Marius opened its age of internal strife; the Maccabees freed Judea, Parthia took Iran and Mesopotamia from the Seleucids, the Shungas replaced the Maurya, and [[emperor-wu-of-han]] drove back the Xiongnu and sent [[zhang-qian]] west.\n\nThe places are arranged as a zoom: Earth, then the three continents the Greeks knew ([[europe]], [[asia]] and [[libya-africa|Libya]]), then regions, then cities, then single buildings. Dates follow the astronomical convention: year -400 is 401 BC, year -100 is 101 BC. Ancient day dates are given only where sources fix them; uncertain dates carry c."
+  "body": "This world covers [[earth|Earth]] in the last four centuries BC, astronomical years -400 to 0 (401 BC to 1 BC).\n\nIn the fourth century Greek city-states fought each other to exhaustion, [[macedon|Macedon]] rose under [[philip-ii]] and [[alexander-the-great]] destroyed the [[achaemenid-empire]], the [[roman-republic]] conquered central Italy, the [[maurya-empire]] replaced the [[nanda-empire]] on the Ganges, and the reforms of [[shang-yang]] made [[qin]] the strongest of the Warring States.\n\nIn the third century Alexander's successors fought the [[syrian-wars]] while Celts invaded Greece and Anatolia; Rome beat [[pyrrhus]] and then Carthage in the [[first-punic-war|First]] and [[second-punic-war|Second Punic Wars]]; [[ashoka]] turned the Maurya Empire towards the dharma; and [[qin-shi-huang|Ying Zheng]] united China in 221 BC, whose empire fell to the [[han-dynasty]].\n\nIn the second century Rome destroyed Macedon, Carthage and Corinth and inherited Pergamon, while the Gracchi and Marius opened its age of internal strife; the Maccabees freed Judea, Parthia took Iran and Mesopotamia from the Seleucids, the Shungas replaced the Maurya, and [[emperor-wu-of-han]] drove back the Xiongnu and sent [[zhang-qian]] west.\n\nIn the first century BC Roman generals fought for power: [[sulla]], [[pompey]] and [[julius-caesar]], who conquered Gaul, and then [[mark-antony]] and [[cleopatra-vii]] against [[augustus|Octavian]], who after [[battle-of-actium|Actium]] made himself the first Roman emperor. Rome annexed Syria and Egypt, [[herod-the-great]] ruled Judea, Parthia beat Crassus at [[battle-of-carrhae|Carrhae]], and Han China, at peace with a divided Xiongnu, came under the influence of the Wang family.\n\nThe places are arranged as a zoom: Earth, then the three continents the Greeks knew ([[europe]], [[asia]] and [[libya-africa|Libya]]), then regions, then cities, then single buildings. Dates follow the astronomical convention: year -400 is 401 BC, year 0 is 1 BC; there is no year zero in the BC/AD reckoning. Ancient day dates are given only where sources fix them; uncertain dates carry c."
  },
  {
   "key": "europe",
@@ -5740,6 +5740,565 @@
   "parents": [
    {
     "key": "zhao-north"
+   }
+  ]
+ },
+ {
+  "key": "britannia",
+  "type": "place",
+  "title": "Britannia",
+  "time": "-20000..",
+  "summary": "The great island north of Gaul, visited by Caesar's armies in 55 and 54 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "germania",
+  "type": "place",
+  "title": "Germania",
+  "time": "-20000..",
+  "summary": "The lands east of the Rhine, home of the Germanic peoples, invaded by Drusus from 12 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "rhine",
+  "type": "place",
+  "title": "Rhine",
+  "time": "-20000..",
+  "summary": "River dividing Gaul from Germania, bridged by Caesar in 55 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "dacia",
+  "type": "place",
+  "title": "Dacia",
+  "time": "-20000..",
+  "summary": "Land north of the lower Danube around the Carpathians, united by Burebista.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "galilee",
+  "type": "place",
+  "title": "Galilee",
+  "time": "-20000..",
+  "summary": "Hill country north of Samaria, a Jewish region from Hasmonean times and the tetrarchy of Herod Antipas.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "kush",
+  "type": "place",
+  "title": "Kush",
+  "time": "-20000..",
+  "summary": "The Nile valley south of Egypt, kingdom of Meroë.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "rubicon",
+  "type": "place",
+  "title": "Rubicon",
+  "time": "-20000..",
+  "summary": "Small river marking the border between Italy and Cisalpine Gaul, crossed by Caesar in January 49 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "belgica",
+  "type": "place",
+  "title": "Belgica",
+  "time": "-20000..",
+  "summary": "Northern Gaul between the Seine and the Rhine, land of the Belgae.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "alesia",
+  "type": "place",
+  "title": "Alesia",
+  "time": "c.-399..",
+  "summary": "Hill fort of the Mandubii where Vercingetorix surrendered to Caesar in 52 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "gergovia",
+  "type": "place",
+  "title": "Gergovia",
+  "time": "c.-149..",
+  "summary": "Oppidum of the Arverni where Vercingetorix beat Caesar in 52 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "bibracte",
+  "type": "place",
+  "title": "Bibracte",
+  "time": "c.-149..",
+  "summary": "Capital of the Aedui, where Vercingetorix was proclaimed leader of all Gaul.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "brundisium",
+  "type": "place",
+  "title": "Brundisium",
+  "time": "c.-699..",
+  "summary": "Port of south-eastern Italy, the crossing to Greece at the end of the Via Appia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "apulia"
+   }
+  ]
+ },
+ {
+  "key": "tigranocerta",
+  "type": "place",
+  "title": "Tigranocerta",
+  "time": "c.-79..",
+  "summary": "Capital founded by Tigranes the Great and peopled with deported Greeks and Syrians.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "armenia"
+   }
+  ]
+ },
+ {
+  "key": "caesarea-maritima",
+  "type": "place",
+  "title": "Caesarea Maritima",
+  "time": "-21..",
+  "summary": "Port city built by Herod from 22 to 10 BC with an artificial harbour, named after Augustus.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "bethlehem",
+  "type": "place",
+  "title": "Bethlehem",
+  "time": "c.-1399..",
+  "summary": "Village south of Jerusalem, home of King David's family; according to the Gospels, Jesus was born there.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "nazareth",
+  "type": "place",
+  "title": "Nazareth",
+  "time": "c.-199..",
+  "summary": "Hill village in Galilee, Jesus' home town.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "galilee"
+   }
+  ]
+ },
+ {
+  "key": "meroe",
+  "type": "place",
+  "title": "Meroë",
+  "time": "c.-799..",
+  "summary": "Royal city of Kush on the Nile, with pyramids and ironworks.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "kush"
+   }
+  ]
+ },
+ {
+  "key": "mathura",
+  "type": "place",
+  "title": "Mathura",
+  "time": "c.-599..",
+  "summary": "City on the Yamuna, seat of Indo-Scythian satraps in the first century BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "madhyadesha"
+   }
+  ]
+ },
+ {
+  "key": "wulei",
+  "type": "place",
+  "title": "Wulei",
+  "time": "-59..",
+  "summary": "Seat of the Han Protector-General of the Western Regions from 60 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "tarim-basin"
+   }
+  ]
+ },
+ {
+  "key": "actium",
+  "type": "place",
+  "title": "Actium",
+  "time": "c.-599..",
+  "summary": "Cape with a temple of Apollo at the mouth of the Ambracian Gulf, where Octavian beat Antony and Cleopatra.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "epirus"
+   }
+  ]
+ },
+ {
+  "key": "theatre-of-pompey",
+  "type": "place",
+  "title": "Theatre of Pompey",
+  "time": "-54..",
+  "summary": "Rome's first permanent stone theatre, dedicated by Pompey in 55 BC; Caesar was killed in its curia.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "forum-of-caesar",
+  "type": "place",
+  "title": "Forum of Caesar",
+  "time": "-45..",
+  "summary": "New forum built by Caesar around the temple of Venus Genetrix, dedicated in 46 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "pantheon",
+  "type": "place",
+  "title": "Pantheon of Agrippa",
+  "time": "c.-24..",
+  "summary": "Temple to all the gods built by Agrippa about 25 BC, rebuilt by Hadrian in the form that survives.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "mausoleum-of-augustus",
+  "type": "place",
+  "title": "Mausoleum of Augustus",
+  "time": "-27..",
+  "summary": "Great round tomb built by Octavian on the Campus Martius from 28 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "ara-pacis",
+  "type": "place",
+  "title": "Ara Pacis",
+  "time": "-8..",
+  "summary": "Altar of Augustan Peace, vowed in 13 BC and dedicated on 30 January 9 BC.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "masada",
+  "type": "place",
+  "title": "Masada",
+  "time": "c.-99..",
+  "summary": "Rock fortress above the Dead Sea, fortified by the Hasmoneans and turned into a palace by Herod.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "herodium",
+  "type": "place",
+  "title": "Herodium",
+  "time": "c.-22..",
+  "summary": "Fortified palace on an artificial hill built by Herod, who was buried there.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "weiyang-palace",
+  "type": "place",
+  "title": "Weiyang Palace",
+  "time": "-199..",
+  "summary": "The main palace of the Han emperors at Chang'an, built by Xiao He.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "chang-an"
+   }
+  ]
+ },
+ {
+  "key": "aluvihare",
+  "type": "place",
+  "title": "Aluvihare",
+  "time": "c.-99..",
+  "summary": "Cave monastery where, by tradition, the Pali Canon was first written down about 29 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lanka"
+   }
+  ]
+ },
+ {
+  "key": "abhayagiri",
+  "type": "place",
+  "title": "Abhayagiri",
+  "time": "c.-87..",
+  "summary": "Monastery founded by King Vattagamani Abhaya, rival of the Mahavihara.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anuradhapura"
+   }
+  ]
+ },
+ {
+  "key": "chaeronea-86",
+  "type": "place",
+  "title": "Chaeronea (86 BC)",
+  "time": "-20000..",
+  "summary": "Field where Sulla beat Mithridates' general Archelaus in 86 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "boeotia"
+   }
+  ]
+ },
+ {
+  "key": "colline-gate",
+  "type": "place",
+  "title": "Colline Gate",
+  "time": "-20000..",
+  "summary": "Gate of Rome where Sulla beat the Samnites and Marians in 82 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "latium"
+   }
+  ]
+ },
+ {
+  "key": "silarus-field",
+  "type": "place",
+  "title": "Silarus river",
+  "time": "-20000..",
+  "summary": "Place where Crassus destroyed Spartacus' army in 71 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "lucania"
+   }
+  ]
+ },
+ {
+  "key": "carrhae-field",
+  "type": "place",
+  "title": "Carrhae",
+  "time": "-20000..",
+  "summary": "Plain near Harran where the Parthian Surena destroyed Crassus' army in 53 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "pharsalus-field",
+  "type": "place",
+  "title": "Pharsalus",
+  "time": "-20000..",
+  "summary": "Plain where Caesar beat Pompey in 48 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "thessaly"
+   }
+  ]
+ },
+ {
+  "key": "zela-field",
+  "type": "place",
+  "title": "Zela",
+  "time": "-20000..",
+  "summary": "Place where Caesar beat Pharnaces II in 47 BC: 'I came, I saw, I conquered'.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pontus"
+   }
+  ]
+ },
+ {
+  "key": "thapsus-field",
+  "type": "place",
+  "title": "Thapsus",
+  "time": "-20000..",
+  "summary": "Coastal town where Caesar beat the Pompeians and Juba I in 46 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "carthaginian-africa"
+   }
+  ]
+ },
+ {
+  "key": "munda-field",
+  "type": "place",
+  "title": "Munda",
+  "time": "-20000..",
+  "summary": "Place in southern Spain where Caesar won the last battle of the civil war in 45 BC.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "philippi-field",
+  "type": "place",
+  "title": "Philippi",
+  "time": "-20000..",
+  "summary": "Plain where Antony and Octavian beat Brutus and Cassius in 42 BC.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "actium-sea",
+  "type": "place",
+  "title": "Gulf of Actium",
+  "time": "-20000..",
+  "summary": "Waters off Actium where Octavian's fleet under Agrippa beat Antony and Cleopatra on 2 September 31 BC.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "ionian-sea"
+   }
+  ]
+ },
+ {
+  "key": "naulochus-sea",
+  "type": "place",
+  "title": "Naulochus",
+  "time": "-20000..",
+  "summary": "Waters off north-eastern Sicily where Agrippa destroyed Sextus Pompey's fleet in 36 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "tyrrhenian-sea"
+   }
+  ]
+ },
+ {
+  "key": "zhizhi-field",
+  "type": "place",
+  "title": "Zhizhi's fort",
+  "time": "-20000..",
+  "summary": "Fort on the Talas river where Chen Tang killed the Xiongnu chanyu Zhizhi in 36 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-asia"
+   }
+  ]
+ },
+ {
+  "key": "tigranocerta-field",
+  "type": "place",
+  "title": "Tigranocerta field",
+  "time": "-20000..",
+  "summary": "Place where Lucullus routed Tigranes' huge army in 69 BC.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "armenia"
    }
   ]
  }

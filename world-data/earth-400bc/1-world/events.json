@@ -13266,5 +13266,2590 @@
     "role": "patron"
    }
   ]
+ },
+ {
+  "key": "first-century-bc",
+  "type": "era",
+  "title": "The First Century BC",
+  "time": "-99..0",
+  "summary": "The century of Rome's civil wars and the rise of Augustus, of Parthian power and of the Han dynasty at its height.",
+  "importance": 10
+ },
+ {
+  "key": "augustan-age",
+  "type": "era",
+  "title": "Augustan age",
+  "time": "-26..14",
+  "summary": "The reign of Augustus, the golden age of Latin literature and the beginning of the Roman Empire.",
+  "importance": 8
+ },
+ {
+  "key": "murder-of-livius-drusus",
+  "type": "event",
+  "title": "Murder of Marcus Livius Drusus",
+  "time": "-90",
+  "summary": "The tribune who wanted citizenship for the Italian allies was stabbed at his door; the allies rose in revolt.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "livius-drusus",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "livius-drusus"
+  ]
+ },
+ {
+  "key": "social-war",
+  "type": "event",
+  "title": "Social War",
+  "time": "-90..-87",
+  "summary": "Rome's Italian allies fought for citizenship; Rome won the war by granting it.",
+  "importance": 8,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "gaius-marius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "sulla",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "cicero",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "pompey",
+    "role": "combatant",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Italian allies",
+    "result": "won citizenship"
+   }
+  ],
+  "things": [
+   {
+    "key": "lex-julia-de-civitate",
+    "role": "enacted"
+   }
+  ],
+  "body": "The Marsi, Samnites and other allies set up their own state, Italia, with its capital at Corfinium. Rome beat them in the field but conceded what they wanted: the Lex Julia (90 BC) and the Lex Plautia Papiria (89 BC) gave citizenship to all Italians south of the Po. Etruscan, Oscan and Umbrian Italy became Roman."
+ },
+ {
+  "key": "first-mithridatic-war",
+  "type": "event",
+  "title": "First Mithridatic War",
+  "time": "-88..-84",
+  "summary": "Mithridates VI overran Roman Asia and Greece until Sulla drove him back.",
+  "importance": 8,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "mithridates-vi",
+    "role": "commander",
+    "side": "Pontus"
+   },
+   {
+    "key": "sulla",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Pontus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "asiatic-vespers",
+  "type": "event",
+  "title": "Asiatic Vespers",
+  "time": "-87",
+  "summary": "On Mithridates' orders the cities of Asia massacred all Romans and Italians in a single day; ancient writers count 80,000 dead.",
+  "importance": 8,
+  "location": "ionia",
+  "parent": "first-mithridatic-war",
+  "participants": [
+   {
+    "key": "mithridates-vi",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "sullas-march-on-rome",
+  "type": "event",
+  "title": "Sulla's march on Rome",
+  "time": "-87",
+  "summary": "When the command against Mithridates was transferred to Marius, Sulla led his legions into Rome, the first Roman to take the city by force.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "sulla",
+    "role": "leader"
+   },
+   {
+    "key": "gaius-marius",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-athens-86",
+  "type": "event",
+  "title": "Siege of Athens (87–86 BC)",
+  "time": "-86..-85",
+  "summary": "Sulla besieged Athens, which had sided with Mithridates, cut down the groves of the Academy for timber and sacked the city on 1 March 86 BC.",
+  "importance": 6,
+  "location": "athens",
+  "parent": "first-mithridatic-war",
+  "participants": [
+   {
+    "key": "sulla",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Athens and Pontus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-chaeronea-86",
+  "type": "event",
+  "title": "Battle of Chaeronea (86 BC)",
+  "time": "-85",
+  "summary": "Sulla beat Mithridates' general Archelaus on the field where Philip II had won 250 years before.",
+  "importance": 5,
+  "location": "chaeronea-86",
+  "parent": "first-mithridatic-war",
+  "participants": [
+   {
+    "key": "sulla",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Pontus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-dardanus",
+  "type": "event",
+  "title": "Treaty of Dardanus",
+  "time": "-84",
+  "summary": "Mithridates gave up his conquests and paid an indemnity, keeping his kingdom.",
+  "importance": 6,
+  "location": "hellespont",
+  "parent": "first-mithridatic-war",
+  "participants": [
+   {
+    "key": "sulla",
+    "role": "signatory"
+   },
+   {
+    "key": "mithridates-vi",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "sullas-civil-war",
+  "type": "event",
+  "title": "Sulla's civil war",
+  "time": "-82..-81",
+  "summary": "Sulla returned from the East and beat the Marians and their Samnite allies.",
+  "importance": 7,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "sulla",
+    "role": "commander",
+    "side": "Sullans"
+   },
+   {
+    "key": "pompey",
+    "role": "commander",
+    "side": "Sullans"
+   },
+   {
+    "key": "crassus",
+    "role": "commander",
+    "side": "Sullans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sullans",
+    "result": "won"
+   },
+   {
+    "name": "Marians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-colline-gate",
+  "type": "event",
+  "title": "Battle of the Colline Gate",
+  "time": "-81",
+  "summary": "Sulla and Crassus beat the Samnites and Marians under the walls of Rome.",
+  "importance": 6,
+  "location": "colline-gate",
+  "parent": "sullas-civil-war",
+  "participants": [
+   {
+    "key": "sulla",
+    "role": "commander",
+    "side": "Sullans"
+   },
+   {
+    "key": "crassus",
+    "role": "commander",
+    "side": "Sullans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sullans",
+    "result": "won"
+   },
+   {
+    "name": "Samnites and Marians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "dictatorship-of-sulla",
+  "type": "event",
+  "title": "Dictatorship of Sulla",
+  "time": "-81..-78",
+  "summary": "Sulla made himself dictator, proscribed thousands of enemies and rebuilt the constitution around the senate, then resigned.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "sulla",
+    "role": "leader"
+   },
+   {
+    "key": "julius-caesar",
+    "role": "victim"
+   }
+  ],
+  "body": "The proscription lists posted in 82 BC named men who could be killed by anyone, with their property sold off; Crassus made his first fortune buying it. The young [[julius-caesar]], married to Cinna's daughter, refused to divorce her and had to hide until friends won his pardon."
+ },
+ {
+  "key": "death-of-sulla",
+  "type": "event",
+  "title": "Death of Sulla",
+  "time": "-77",
+  "summary": "Sulla died in retirement at Puteoli; his epitaph said no friend had served him nor enemy wronged him whom he had not repaid in full.",
+  "importance": 6,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "sulla",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "sertorian-war",
+  "type": "event",
+  "title": "Sertorian War",
+  "time": "-79..-71",
+  "summary": "Sertorius held Spain with Iberians and Roman exiles against Metellus and Pompey until he was murdered.",
+  "importance": 6,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "sertorius",
+    "role": "commander",
+    "side": "Sertorians",
+    "outcome": "killed"
+   },
+   {
+    "key": "pompey",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Sertorians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-sertorius",
+  "type": "event",
+  "title": "Murder of Sertorius",
+  "time": "-72",
+  "summary": "Sertorius was stabbed at a banquet by his officer Perperna.",
+  "importance": 5,
+  "location": "iberia",
+  "parent": "sertorian-war",
+  "participants": [
+   {
+    "key": "sertorius",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "sertorius"
+  ]
+ },
+ {
+  "key": "third-servile-war",
+  "type": "event",
+  "title": "Third Servile War",
+  "time": "-72..-70",
+  "summary": "Spartacus' slave army beat several Roman armies across Italy before Crassus crushed it.",
+  "importance": 8,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "spartacus",
+    "role": "commander",
+    "side": "Slaves",
+    "outcome": "killed"
+   },
+   {
+    "key": "crassus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "pompey",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Slaves",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-silarus",
+  "type": "event",
+  "title": "Battle of the Silarus River",
+  "time": "-70",
+  "summary": "Crassus destroyed Spartacus' army; 6,000 captives were crucified along the Via Appia.",
+  "importance": 6,
+  "location": "silarus-field",
+  "parent": "third-servile-war",
+  "participants": [
+   {
+    "key": "crassus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "spartacus",
+    "role": "commander",
+    "side": "Slaves",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Slaves",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "spartacus"
+  ]
+ },
+ {
+  "key": "third-mithridatic-war",
+  "type": "event",
+  "title": "Third Mithridatic War",
+  "time": "-72..-62",
+  "summary": "Lucullus and then Pompey destroyed the power of Mithridates and Tigranes.",
+  "importance": 8,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "mithridates-vi",
+    "role": "commander",
+    "side": "Pontus",
+    "outcome": "defeated"
+   },
+   {
+    "key": "tigranes-the-great",
+    "role": "commander",
+    "side": "Armenia"
+   },
+   {
+    "key": "lucullus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "pompey",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Pontus and Armenia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tigranocerta",
+  "type": "event",
+  "title": "Battle of Tigranocerta",
+  "time": "-68",
+  "summary": "Lucullus with about 16,000 men routed Tigranes' far larger army; Tigranes is said to have mocked them as 'too many for envoys, too few for an army'.",
+  "importance": 6,
+  "location": "tigranocerta-field",
+  "parent": "third-mithridatic-war",
+  "participants": [
+   {
+    "key": "lucullus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "tigranes-the-great",
+    "role": "commander",
+    "side": "Armenia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 16000
+   },
+   {
+    "name": "Armenia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "pompeys-war-on-the-pirates",
+  "type": "event",
+  "title": "Pompey's war on the pirates",
+  "time": "-66",
+  "summary": "Given command of all the Mediterranean coasts by the Lex Gabinia, Pompey cleared the sea of pirates in three months.",
+  "importance": 7,
+  "location": "mediterranean-sea",
+  "participants": [
+   {
+    "key": "pompey",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Pirates",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "pompeys-settlement-of-the-east",
+  "type": "event",
+  "title": "Pompey's settlement of the East",
+  "time": "-63..-62",
+  "summary": "Pompey deposed the last Seleucid, made Syria a province and set up a ring of client kingdoms.",
+  "importance": 8,
+  "location": "syria",
+  "participants": [
+   {
+    "key": "pompey",
+    "role": "leader"
+   },
+   {
+    "key": "antiochus-xiii",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "seleucid-empire"
+  ]
+ },
+ {
+  "key": "death-of-mithridates-vi",
+  "type": "event",
+  "title": "Death of Mithridates VI",
+  "time": "-62",
+  "summary": "Abandoned by his son Pharnaces in the Crimea, Mithridates tried poison, to which he was immune, and had a guard kill him.",
+  "importance": 7,
+  "location": "scythia",
+  "participants": [
+   {
+    "key": "mithridates-vi",
+    "role": "the person"
+   },
+   {
+    "key": "pharnaces-ii",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "kingdom-of-pontus"
+  ]
+ },
+ {
+  "key": "hasmonean-civil-war",
+  "type": "event",
+  "title": "Hasmonean civil war",
+  "time": "-66..-62",
+  "summary": "The brothers Hyrcanus II and Aristobulus II fought for the throne until both appealed to Pompey.",
+  "importance": 6,
+  "location": "judea",
+  "participants": [
+   {
+    "key": "hyrcanus-ii",
+    "role": "commander",
+    "side": "Hyrcanus"
+   },
+   {
+    "key": "aristobulus-ii",
+    "role": "commander",
+    "side": "Aristobulus"
+   },
+   {
+    "key": "antipater-the-idumaean",
+    "role": "adviser",
+    "side": "Hyrcanus"
+   },
+   {
+    "key": "aretas-iii",
+    "role": "ally",
+    "side": "Hyrcanus"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hyrcanus",
+    "result": "won with Roman help"
+   },
+   {
+    "name": "Aristobulus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-jerusalem-63",
+  "type": "event",
+  "title": "Siege of Jerusalem (63 BC)",
+  "time": "-62",
+  "summary": "Pompey stormed the Temple Mount after three months and entered the Holy of Holies, but left the treasure untouched.",
+  "importance": 7,
+  "location": "jerusalem",
+  "parent": "hasmonean-civil-war",
+  "participants": [
+   {
+    "key": "pompey",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "aristobulus-ii",
+    "role": "commander",
+    "side": "Aristobulus",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Aristobulus' party",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "catilinarian-conspiracy",
+  "type": "event",
+  "title": "Catilinarian conspiracy",
+  "time": "-62",
+  "summary": "Catiline plotted to seize power; the consul Cicero exposed him in four speeches and had five conspirators strangled without trial.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "catiline",
+    "role": "leader"
+   },
+   {
+    "key": "cicero",
+    "role": "opponent"
+   },
+   {
+    "key": "cato-the-younger",
+    "role": "opponent"
+   },
+   {
+    "key": "julius-caesar",
+    "role": "speaker"
+   }
+  ],
+  "ends": [
+   "catiline"
+  ]
+ },
+ {
+  "key": "first-triumvirate",
+  "type": "event",
+  "title": "Formation of the First Triumvirate",
+  "time": "-59",
+  "summary": "Caesar, Pompey and Crassus formed a private alliance to get their way against the senate.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "signatory"
+   },
+   {
+    "key": "pompey",
+    "role": "signatory"
+   },
+   {
+    "key": "crassus",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "gallic-wars",
+  "type": "event",
+  "title": "Gallic Wars",
+  "time": "-57..-49",
+  "summary": "In eight years Caesar conquered all Gaul between the Pyrenees, the Alps and the Rhine; ancient sources speak of a million dead and a million enslaved.",
+  "importance": 9,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "mark-antony",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "vercingetorix",
+    "role": "commander",
+    "side": "Gauls",
+    "outcome": "captured"
+   },
+   {
+    "key": "ariovistus",
+    "role": "commander",
+    "side": "Suebi"
+   },
+   {
+    "key": "diviciacus",
+    "role": "ally",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Gauls",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "commentarii-de-bello-gallico",
+    "role": "described"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-bibracte",
+  "type": "event",
+  "title": "Battle of Bibracte",
+  "time": "-57",
+  "summary": "Caesar beat the migrating Helvetii and sent the survivors home.",
+  "importance": 5,
+  "location": "bibracte",
+  "parent": "gallic-wars",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Helvetii",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "caesars-invasions-of-britain",
+  "type": "event",
+  "title": "Caesar's invasions of Britain",
+  "time": "-54..-53",
+  "summary": "Caesar crossed the Channel twice; the second time he beat Cassivellaunus and imposed tribute, but left.",
+  "importance": 7,
+  "location": "britannia",
+  "parent": "gallic-wars",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "cassivellaunus",
+    "role": "commander",
+    "side": "Britons"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Britons",
+    "result": "submitted"
+   }
+  ]
+ },
+ {
+  "key": "caesars-rhine-bridge",
+  "type": "event",
+  "title": "Caesar's Rhine bridge",
+  "time": "-54",
+  "summary": "Caesar's engineers built a timber bridge over the Rhine in ten days; he crossed, burned some villages, came back and destroyed it.",
+  "importance": 6,
+  "location": "rhine",
+  "parent": "gallic-wars",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-vercingetorix",
+  "type": "event",
+  "title": "Revolt of Vercingetorix",
+  "time": "-51",
+  "summary": "Almost all Gaul rose under the Arvernian Vercingetorix; he beat Caesar at Gergovia but was shut up in Alesia.",
+  "importance": 8,
+  "location": "gaul",
+  "parent": "gallic-wars",
+  "participants": [
+   {
+    "key": "vercingetorix",
+    "role": "leader"
+   },
+   {
+    "key": "julius-caesar",
+    "role": "opponent"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-gergovia",
+  "type": "event",
+  "title": "Siege of Gergovia",
+  "time": "-51",
+  "summary": "Caesar's assault on the Arvernian stronghold failed with heavy losses, his only defeat in Gaul.",
+  "importance": 6,
+  "location": "gergovia",
+  "parent": "revolt-of-vercingetorix",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "vercingetorix",
+    "role": "commander",
+    "side": "Gauls"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Gauls",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-alesia",
+  "type": "event",
+  "title": "Siege of Alesia",
+  "time": "-51",
+  "summary": "Caesar walled in Vercingetorix with a double line of fortifications, beat off a vast relief army and forced his surrender.",
+  "importance": 9,
+  "location": "alesia",
+  "parent": "revolt-of-vercingetorix",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "mark-antony",
+    "role": "combatant",
+    "side": "Rome"
+   },
+   {
+    "key": "vercingetorix",
+    "role": "commander",
+    "side": "Gauls",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Gauls",
+    "result": "lost"
+   }
+  ],
+  "body": "Caesar built 18 km of inner lines against Alesia and 21 km of outer lines facing out, with ditches, stakes and towers. A Gallic relief army, perhaps 100,000 strong (Caesar says 250,000), attacked for several days and was routed. Vercingetorix rode out and laid his arms at Caesar's feet; he was kept prisoner for six years, shown in Caesar's triumph in 46 BC and then strangled."
+ },
+ {
+  "key": "battle-of-carrhae",
+  "type": "event",
+  "title": "Battle of Carrhae",
+  "time": "-52",
+  "summary": "The Parthian Surena's horse archers, kept supplied with arrows by camel trains, destroyed Crassus' army; Crassus was killed at a parley.",
+  "importance": 9,
+  "location": "carrhae-field",
+  "participants": [
+   {
+    "key": "crassus",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "killed"
+   },
+   {
+    "key": "surena",
+    "role": "commander",
+    "side": "Parthia"
+   },
+   {
+    "key": "gaius-cassius",
+    "role": "combatant",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parthia",
+    "result": "won",
+    "forces": 10000
+   },
+   {
+    "name": "Rome",
+    "result": "lost",
+    "forces": 40000
+   }
+  ],
+  "ends": [
+   "crassus"
+  ],
+  "fields": {
+   "victor": {
+    "entry": "surena"
+   }
+  },
+  "body": "About 20,000 Romans died and 10,000 were taken prisoner and settled in Margiana. The legions' eagles were taken to Parthia and became a Roman obsession until [[augustus]] recovered them by treaty in 20 BC."
+ },
+ {
+  "key": "murder-of-clodius",
+  "type": "event",
+  "title": "Murder of Clodius",
+  "time": "-51",
+  "summary": "Clodius was killed in a brawl with Milo's gang on the Via Appia; his supporters burned the senate house as his pyre.",
+  "importance": 5,
+  "location": "latium",
+  "participants": [
+   {
+    "key": "clodius",
+    "role": "victim"
+   },
+   {
+    "key": "cicero",
+    "role": "defender"
+   }
+  ],
+  "ends": [
+   "clodius"
+  ]
+ },
+ {
+  "key": "caesars-civil-war",
+  "type": "event",
+  "title": "Caesar's civil war",
+  "time": "-48..-44",
+  "summary": "Caesar fought Pompey and the senate's party across the Roman world and won.",
+  "importance": 9,
+  "location": "mediterranean-sea",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Caesarians"
+   },
+   {
+    "key": "pompey",
+    "role": "commander",
+    "side": "Pompeians",
+    "outcome": "killed"
+   },
+   {
+    "key": "cato-the-younger",
+    "role": "commander",
+    "side": "Pompeians"
+   },
+   {
+    "key": "mark-antony",
+    "role": "commander",
+    "side": "Caesarians"
+   },
+   {
+    "key": "juba-i",
+    "role": "ally",
+    "side": "Pompeians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caesarians",
+    "result": "won"
+   },
+   {
+    "name": "Pompeians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "crossing-of-the-rubicon",
+  "type": "event",
+  "title": "Crossing of the Rubicon",
+  "time": "-48-01",
+  "summary": "Caesar led a legion across the border of Italy, saying, Suetonius reports, 'the die is cast'.",
+  "importance": 9,
+  "location": "rubicon",
+  "parent": "caesars-civil-war",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Caesarians"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-massalia",
+  "type": "event",
+  "title": "Siege of Massalia",
+  "time": "-48",
+  "summary": "Massalia closed its gates to Caesar and was taken by his legate Trebonius after a long siege; it kept only nominal freedom.",
+  "importance": 5,
+  "location": "massalia",
+  "parent": "caesars-civil-war",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Caesarians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caesarians",
+    "result": "won"
+   },
+   {
+    "name": "Massalia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-pharsalus",
+  "type": "event",
+  "title": "Battle of Pharsalus",
+  "time": "-47",
+  "summary": "Caesar's veterans beat Pompey's larger army in Thessaly; Pompey fled to Egypt.",
+  "importance": 9,
+  "location": "pharsalus-field",
+  "parent": "caesars-civil-war",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Caesarians"
+   },
+   {
+    "key": "mark-antony",
+    "role": "commander",
+    "side": "Caesarians"
+   },
+   {
+    "key": "pompey",
+    "role": "commander",
+    "side": "Pompeians"
+   },
+   {
+    "key": "marcus-brutus",
+    "role": "combatant",
+    "side": "Pompeians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caesarians",
+    "result": "won",
+    "forces": 22000
+   },
+   {
+    "name": "Pompeians",
+    "result": "lost",
+    "forces": 45000
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "julius-caesar"
+   }
+  },
+  "body": "The battle was fought on 9 August 48 BC by the unreformed Roman calendar, which was then running ahead of the seasons; the true date was probably in June."
+ },
+ {
+  "key": "murder-of-pompey",
+  "type": "event",
+  "title": "Murder of Pompey",
+  "time": "-47",
+  "summary": "As Pompey landed at Pelusium, the advisers of Ptolemy XIII had him stabbed; his head was presented to Caesar, who wept.",
+  "importance": 8,
+  "location": "pelusium",
+  "parent": "caesars-civil-war",
+  "participants": [
+   {
+    "key": "pompey",
+    "role": "victim"
+   },
+   {
+    "key": "ptolemy-xiii",
+    "role": "plotter"
+   }
+  ],
+  "ends": [
+   "pompey"
+  ]
+ },
+ {
+  "key": "alexandrian-war",
+  "type": "event",
+  "title": "Alexandrian War",
+  "time": "-47..-46",
+  "summary": "Besieged in Alexandria by the army of Ptolemy XIII, Caesar held out until relieved and put Cleopatra on the throne.",
+  "importance": 7,
+  "location": "alexandria",
+  "parent": "caesars-civil-war",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Caesar and Cleopatra"
+   },
+   {
+    "key": "cleopatra-vii",
+    "role": "ally",
+    "side": "Caesar and Cleopatra"
+   },
+   {
+    "key": "ptolemy-xiii",
+    "role": "commander",
+    "side": "Ptolemy XIII",
+    "outcome": "killed"
+   },
+   {
+    "key": "arsinoe-iv",
+    "role": "commander",
+    "side": "Ptolemy XIII",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caesar and Cleopatra",
+    "result": "won"
+   },
+   {
+    "name": "Ptolemy XIII",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "ptolemy-xiii"
+  ]
+ },
+ {
+  "key": "fire-of-alexandria-48",
+  "type": "event",
+  "title": "Fire of Alexandria (48 BC)",
+  "time": "-47",
+  "summary": "Caesar set fire to the ships in Alexandria's harbour; the fire spread to the docks and burned stores of books, perhaps part of the Library.",
+  "importance": 7,
+  "location": "alexandria",
+  "parent": "alexandrian-war",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "instigator"
+   }
+  ],
+  "places": [
+   {
+    "key": "library-of-alexandria",
+    "role": "damaged"
+   }
+  ],
+  "body": "How much of the Library itself burned is disputed. Seneca speaks of 40,000 scrolls lost, perhaps from warehouses near the harbour; Strabo worked in the Mouseion some twenty years later, and the institution survived into the Roman period."
+ },
+ {
+  "key": "battle-of-zela",
+  "type": "event",
+  "title": "Battle of Zela",
+  "time": "-46",
+  "summary": "Caesar beat Pharnaces II in a few hours and reported to Rome: 'Veni, vidi, vici'.",
+  "importance": 6,
+  "location": "zela-field",
+  "parent": "caesars-civil-war",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Caesarians"
+   },
+   {
+    "key": "pharnaces-ii",
+    "role": "commander",
+    "side": "Pontus"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caesarians",
+    "result": "won"
+   },
+   {
+    "name": "Pontus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-thapsus",
+  "type": "event",
+  "title": "Battle of Thapsus",
+  "time": "-45",
+  "summary": "Caesar crushed the Pompeians and Juba I in Africa; Cato killed himself at Utica and Juba died in a suicide pact.",
+  "importance": 7,
+  "location": "thapsus-field",
+  "parent": "caesars-civil-war",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Caesarians"
+   },
+   {
+    "key": "juba-i",
+    "role": "commander",
+    "side": "Pompeians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caesarians",
+    "result": "won"
+   },
+   {
+    "name": "Pompeians and Numidians",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "massylian-kingdom"
+  ]
+ },
+ {
+  "key": "death-of-cato-the-younger",
+  "type": "event",
+  "title": "Death of Cato the Younger",
+  "time": "-45",
+  "summary": "After Thapsus, Cato read Plato's Phaedo and stabbed himself at Utica rather than accept Caesar's mercy.",
+  "importance": 7,
+  "location": "utica",
+  "parent": "caesars-civil-war",
+  "participants": [
+   {
+    "key": "cato-the-younger",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "julian-calendar-introduced",
+  "type": "event",
+  "title": "Introduction of the Julian calendar",
+  "time": "-45-12-30",
+  "summary": "Caesar's solar calendar of 365 days with a leap day every fourth year came into force on 1 January 45 BC, after a 'year of confusion' of 445 days.",
+  "importance": 9,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "lawgiver"
+   },
+   {
+    "key": "sosigenes",
+    "role": "adviser"
+   }
+  ],
+  "things": [
+   {
+    "key": "julian-calendar",
+    "role": "enacted"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-munda",
+  "type": "event",
+  "title": "Battle of Munda",
+  "time": "-44-03-15",
+  "summary": "Caesar beat Pompey's sons in Spain in the hardest fight of the war, saying he had often fought for victory but now for his life.",
+  "importance": 7,
+  "location": "munda-field",
+  "parent": "caesars-civil-war",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "commander",
+    "side": "Caesarians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caesarians",
+    "result": "won"
+   },
+   {
+    "name": "Pompeians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-julius-caesar",
+  "type": "event",
+  "title": "Assassination of Julius Caesar",
+  "time": "-43-03-13",
+  "summary": "On the Ides of March some sixty senators led by Brutus and Cassius stabbed Caesar to death in the curia of Pompey's theatre.",
+  "importance": 10,
+  "location": "theatre-of-pompey",
+  "participants": [
+   {
+    "key": "julius-caesar",
+    "role": "victim"
+   },
+   {
+    "key": "marcus-brutus",
+    "role": "plotter"
+   },
+   {
+    "key": "gaius-cassius",
+    "role": "plotter"
+   },
+   {
+    "key": "mark-antony",
+    "role": "heir"
+   },
+   {
+    "key": "augustus",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "julius-caesar"
+  ],
+  "body": "Caesar had been named dictator for life in February 44 BC and was about to leave for a war against Parthia. Struck twenty-three times, he fell at the foot of Pompey's statue. The conspirators expected the Republic to revive; instead [[mark-antony]]'s funeral speech turned the crowd against them, and Caesar's will made his great-nephew Octavius his son and heir. The Ides of March was 15 March by the new Julian calendar."
+ },
+ {
+  "key": "second-triumvirate",
+  "type": "event",
+  "title": "Formation of the Second Triumvirate",
+  "time": "-42",
+  "summary": "Antony, Octavian and Lepidus were made triumvirs for five years with full powers and drew up proscription lists.",
+  "importance": 8,
+  "location": "cisalpine-gaul",
+  "participants": [
+   {
+    "key": "mark-antony",
+    "role": "signatory"
+   },
+   {
+    "key": "augustus",
+    "role": "signatory"
+   },
+   {
+    "key": "lepidus",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "death-of-cicero",
+  "type": "event",
+  "title": "Death of Cicero",
+  "time": "-42-12-05",
+  "summary": "Proscribed on Antony's demand, Cicero was overtaken by soldiers near Formiae and beheaded.",
+  "importance": 7,
+  "location": "latium",
+  "participants": [
+   {
+    "key": "cicero",
+    "role": "the person"
+   },
+   {
+    "key": "mark-antony",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-philippi",
+  "type": "event",
+  "title": "Battle of Philippi",
+  "time": "-41",
+  "summary": "In two battles Antony and Octavian beat Brutus and Cassius, who both killed themselves.",
+  "importance": 8,
+  "location": "philippi-field",
+  "participants": [
+   {
+    "key": "mark-antony",
+    "role": "commander",
+    "side": "Triumvirs"
+   },
+   {
+    "key": "augustus",
+    "role": "commander",
+    "side": "Triumvirs"
+   },
+   {
+    "key": "marcus-brutus",
+    "role": "commander",
+    "side": "Liberators",
+    "outcome": "killed"
+   },
+   {
+    "key": "gaius-cassius",
+    "role": "commander",
+    "side": "Liberators",
+    "outcome": "killed"
+   },
+   {
+    "key": "horace",
+    "role": "combatant",
+    "side": "Liberators"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Triumvirs",
+    "result": "won"
+   },
+   {
+    "name": "Liberators",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "marcus-brutus",
+   "gaius-cassius"
+  ]
+ },
+ {
+  "key": "parthian-invasion-of-syria",
+  "type": "event",
+  "title": "Parthian invasion of Syria",
+  "time": "-39..-37",
+  "summary": "Pacorus and the Roman renegade Labienus overran Syria and Judea and set up Antigonus; Ventidius drove them back and Pacorus fell.",
+  "importance": 6,
+  "location": "syria",
+  "participants": [
+   {
+    "key": "pacorus-i",
+    "role": "commander",
+    "side": "Parthia",
+    "outcome": "killed"
+   },
+   {
+    "key": "antigonus-mattathias",
+    "role": "ally",
+    "side": "Parthia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Parthia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-jerusalem-37",
+  "type": "event",
+  "title": "Siege of Jerusalem (37 BC)",
+  "time": "-36",
+  "summary": "Herod and the Roman general Sosius took Jerusalem from Antigonus, the last Hasmonean king.",
+  "importance": 6,
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "herod-the-great",
+    "role": "commander",
+    "side": "Herod and Rome"
+   },
+   {
+    "key": "antigonus-mattathias",
+    "role": "commander",
+    "side": "Antigonus",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Herod and Rome",
+    "result": "won"
+   },
+   {
+    "name": "Antigonus",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "herodian-kingdom"
+  ],
+  "ends": [
+   "hasmonean-judea"
+  ]
+ },
+ {
+  "key": "battle-of-naulochus",
+  "type": "event",
+  "title": "Battle of Naulochus",
+  "time": "-35",
+  "summary": "Agrippa destroyed Sextus Pompey's fleet off Sicily.",
+  "importance": 6,
+  "location": "naulochus-sea",
+  "participants": [
+   {
+    "key": "agrippa",
+    "role": "commander",
+    "side": "Octavian"
+   },
+   {
+    "key": "sextus-pompey",
+    "role": "commander",
+    "side": "Sextus Pompey"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Octavian",
+    "result": "won"
+   },
+   {
+    "name": "Sextus Pompey",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "antonys-parthian-campaign",
+  "type": "event",
+  "title": "Antony's Parthian campaign",
+  "time": "-35",
+  "summary": "Antony invaded Media Atropatene, lost his siege train and retreated through the mountains in winter, losing perhaps a third of his army.",
+  "importance": 6,
+  "location": "media",
+  "participants": [
+   {
+    "key": "mark-antony",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "phraates-iv",
+    "role": "commander",
+    "side": "Parthia"
+   },
+   {
+    "key": "artavasdes-ii",
+    "role": "ally",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parthia",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "donations-of-alexandria",
+  "type": "event",
+  "title": "Donations of Alexandria",
+  "time": "-33",
+  "summary": "In a ceremony at Alexandria Antony gave Roman and Parthian lands to Cleopatra and her children; Octavian used it to turn Rome against him.",
+  "importance": 7,
+  "location": "alexandria",
+  "participants": [
+   {
+    "key": "mark-antony",
+    "role": "speaker"
+   },
+   {
+    "key": "cleopatra-vii",
+    "role": "beneficiary"
+   },
+   {
+    "key": "caesarion",
+    "role": "beneficiary"
+   },
+   {
+    "key": "cleopatra-selene",
+    "role": "beneficiary"
+   }
+  ]
+ },
+ {
+  "key": "final-war-of-the-roman-republic",
+  "type": "event",
+  "title": "War of Actium",
+  "time": "-31..-29",
+  "summary": "Octavian, in the name of Rome, made war on Cleopatra; Antony and Cleopatra were beaten and killed themselves.",
+  "importance": 9,
+  "location": "mediterranean-sea",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "commander",
+    "side": "Octavian"
+   },
+   {
+    "key": "agrippa",
+    "role": "commander",
+    "side": "Octavian"
+   },
+   {
+    "key": "mark-antony",
+    "role": "commander",
+    "side": "Antony and Cleopatra",
+    "outcome": "killed"
+   },
+   {
+    "key": "cleopatra-vii",
+    "role": "commander",
+    "side": "Antony and Cleopatra",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Octavian",
+    "result": "won"
+   },
+   {
+    "name": "Antony and Cleopatra",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-actium",
+  "type": "event",
+  "title": "Battle of Actium",
+  "time": "-30-08-31",
+  "summary": "Agrippa's fleet beat Antony and Cleopatra off Actium; Cleopatra's squadron broke away and Antony followed her to Egypt.",
+  "importance": 10,
+  "location": "actium-sea",
+  "parent": "final-war-of-the-roman-republic",
+  "participants": [
+   {
+    "key": "agrippa",
+    "role": "commander",
+    "side": "Octavian"
+   },
+   {
+    "key": "augustus",
+    "role": "commander",
+    "side": "Octavian"
+   },
+   {
+    "key": "mark-antony",
+    "role": "commander",
+    "side": "Antony and Cleopatra"
+   },
+   {
+    "key": "cleopatra-vii",
+    "role": "commander",
+    "side": "Antony and Cleopatra"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Octavian",
+    "result": "won"
+   },
+   {
+    "name": "Antony and Cleopatra",
+    "result": "lost"
+   }
+  ],
+  "fields": {
+   "victor": {
+    "entry": "agrippa"
+   }
+  },
+  "body": "Antony had some 230 large warships and Octavian about 400 smaller ones, according to the usual reading of the sources. After Cleopatra's sixty ships escaped through a gap in the line, Antony broke out with a few others; most of his fleet surrendered, and his land army went over to Octavian a week later."
+ },
+ {
+  "key": "death-of-mark-antony",
+  "type": "event",
+  "title": "Death of Mark Antony",
+  "time": "-29-08",
+  "summary": "As Octavian entered Alexandria, Antony fell on his sword and died in Cleopatra's arms.",
+  "importance": 7,
+  "location": "alexandria",
+  "parent": "final-war-of-the-roman-republic",
+  "participants": [
+   {
+    "key": "mark-antony",
+    "role": "the person"
+   },
+   {
+    "key": "augustus",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "death-of-cleopatra",
+  "type": "event",
+  "title": "Death of Cleopatra",
+  "time": "-29-08",
+  "summary": "Cleopatra killed herself, by tradition with the bite of an asp, rather than walk in Octavian's triumph.",
+  "importance": 9,
+  "location": "alexandria",
+  "parent": "final-war-of-the-roman-republic",
+  "participants": [
+   {
+    "key": "cleopatra-vii",
+    "role": "the person"
+   },
+   {
+    "key": "augustus",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "ptolemaic-kingdom"
+  ]
+ },
+ {
+  "key": "roman-annexation-of-egypt",
+  "type": "event",
+  "title": "Roman annexation of Egypt",
+  "time": "-29",
+  "summary": "Egypt became a province governed by an equestrian prefect answerable to Octavian alone; Caesarion was put to death.",
+  "importance": 8,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "leader"
+   },
+   {
+    "key": "caesarion",
+    "role": "victim"
+   }
+  ],
+  "ends": [
+   "caesarion"
+  ]
+ },
+ {
+  "key": "first-settlement-of-augustus",
+  "type": "event",
+  "title": "First settlement of Augustus",
+  "time": "-26-01-14",
+  "summary": "Octavian handed the state back to the senate and people and was voted the name Augustus and command of the frontier provinces: the start of the Roman Empire.",
+  "importance": 9,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "cantabrian-wars",
+  "type": "event",
+  "title": "Cantabrian Wars",
+  "time": "-28..-18",
+  "summary": "Augustus and Agrippa completed the conquest of northern Spain.",
+  "importance": 5,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "agrippa",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Cantabri and Astures",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "meroitic-war",
+  "type": "event",
+  "title": "Meroitic War",
+  "time": "-24..-21",
+  "summary": "Kush raided Roman Egypt under the Kandake Amanirenas; Petronius sacked Napata, and a treaty at Samos gave Kush generous terms.",
+  "importance": 6,
+  "location": "kush",
+  "participants": [
+   {
+    "key": "amanirenas",
+    "role": "commander",
+    "side": "Kush"
+   },
+   {
+    "key": "augustus",
+    "role": "signatory",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Kush",
+    "result": "won a favourable peace"
+   }
+  ]
+ },
+ {
+  "key": "return-of-the-standards",
+  "type": "event",
+  "title": "Return of the standards",
+  "time": "-19",
+  "summary": "Phraates IV handed back the eagles and prisoners taken at Carrhae; Augustus celebrated it as a victory.",
+  "importance": 7,
+  "location": "euphrates",
+  "participants": [
+   {
+    "key": "phraates-iv",
+    "role": "signatory"
+   },
+   {
+    "key": "augustus",
+    "role": "signatory"
+   },
+   {
+    "key": "tiberius",
+    "role": "envoy"
+   }
+  ]
+ },
+ {
+  "key": "death-of-virgil",
+  "type": "event",
+  "title": "Death of Virgil",
+  "time": "-18",
+  "summary": "Virgil died at Brundisium on his way back from Greece; Augustus overruled his wish to burn the Aeneid.",
+  "importance": 6,
+  "location": "brundisium",
+  "participants": [
+   {
+    "key": "virgil",
+    "role": "the person"
+   },
+   {
+    "key": "augustus",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "augustan-marriage-laws",
+  "type": "event",
+  "title": "Augustan marriage laws",
+  "time": "-17",
+  "summary": "The Lex Julia made adultery a crime and penalised the unmarried and childless among the upper classes.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "lawgiver"
+   }
+  ],
+  "things": [
+   {
+    "key": "lex-julia-de-maritandis-ordinibus",
+    "role": "enacted"
+   }
+  ]
+ },
+ {
+  "key": "secular-games-17",
+  "type": "event",
+  "title": "Secular Games of 17 BC",
+  "time": "-16",
+  "summary": "Augustus celebrated the Secular Games to mark a new age; Horace wrote the hymn sung by a choir of boys and girls.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "patron"
+   },
+   {
+    "key": "agrippa",
+    "role": "patron"
+   },
+   {
+    "key": "horace",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "key": "campaigns-of-drusus",
+  "type": "event",
+  "title": "Campaigns of Drusus in Germania",
+  "time": "-11..-8",
+  "summary": "Drusus led Roman armies from the Rhine to the Elbe.",
+  "importance": 6,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "drusus-the-elder",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Germanic peoples",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-drusus",
+  "type": "event",
+  "title": "Death of Drusus",
+  "time": "-8",
+  "summary": "Drusus died after falling from his horse on the way back from the Elbe; Tiberius rode 300 km in a day and a night to reach him.",
+  "importance": 5,
+  "location": "germania",
+  "parent": "campaigns-of-drusus",
+  "participants": [
+   {
+    "key": "drusus-the-elder",
+    "role": "the person"
+   },
+   {
+    "key": "tiberius",
+    "role": "mourner"
+   }
+  ]
+ },
+ {
+  "key": "dedication-of-the-ara-pacis",
+  "type": "event",
+  "title": "Dedication of the Ara Pacis",
+  "time": "-8-01-28",
+  "summary": "The Altar of Augustan Peace was dedicated on the birthday of Livia.",
+  "importance": 6,
+  "location": "ara-pacis",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "patron"
+   },
+   {
+    "key": "livia",
+    "role": "honoured"
+   }
+  ]
+ },
+ {
+  "key": "exile-of-julia",
+  "type": "event",
+  "title": "Exile of Julia",
+  "time": "-1",
+  "summary": "Augustus banished his daughter Julia to the island of Pandateria for adultery.",
+  "importance": 5,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "julia-daughter-of-augustus",
+    "role": "exile"
+   },
+   {
+    "key": "augustus",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "augustus-pater-patriae",
+  "type": "event",
+  "title": "Augustus named Father of his Country",
+  "time": "-1-02",
+  "summary": "The senate, equestrians and people hailed Augustus as Pater Patriae.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "augustus",
+    "role": "honoured"
+   }
+  ]
+ },
+ {
+  "key": "tigranes-conquers-syria",
+  "type": "event",
+  "title": "Tigranes conquers Syria",
+  "time": "-82",
+  "summary": "The Syrians, tired of Seleucid civil wars, accepted Tigranes of Armenia as their king.",
+  "importance": 6,
+  "location": "syria",
+  "participants": [
+   {
+    "key": "tigranes-the-great",
+    "role": "commander",
+    "side": "Armenia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Armenia",
+    "result": "won"
+   },
+   {
+    "name": "Seleucids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "herod-rebuilds-the-temple",
+  "type": "event",
+  "title": "Herod rebuilds the Temple",
+  "time": "-19..-9",
+  "summary": "Herod rebuilt the Temple of Jerusalem on a vastly enlarged platform; priests trained as masons built the sanctuary itself.",
+  "importance": 8,
+  "location": "second-temple",
+  "participants": [
+   {
+    "key": "herod-the-great",
+    "role": "builder"
+   }
+  ],
+  "body": "Work began in Herod's eighteenth year (20/19 BC). The sanctuary was finished in eighteen months and the main courts in about eight years, but work on the complex went on until AD 63, seven years before the Romans destroyed it. The Western Wall in Jerusalem is part of its retaining wall."
+ },
+ {
+  "key": "founding-of-caesarea-maritima",
+  "type": "event",
+  "title": "Founding of Caesarea Maritima",
+  "time": "-21..-9",
+  "summary": "Herod built a port city with a harbour made of underwater concrete and named it after Augustus.",
+  "importance": 6,
+  "location": "caesarea-maritima",
+  "participants": [
+   {
+    "key": "herod-the-great",
+    "role": "founder"
+   }
+  ],
+  "fields": {
+   "founded": {
+    "entry": "caesarea-maritima"
+   }
+  }
+ },
+ {
+  "key": "death-of-herod",
+  "type": "event",
+  "title": "Death of Herod",
+  "time": "-3",
+  "summary": "Herod died at Jericho after a painful illness, having executed his son Antipater five days earlier; his kingdom was divided among three sons.",
+  "importance": 7,
+  "location": "judea",
+  "participants": [
+   {
+    "key": "herod-the-great",
+    "role": "the person"
+   },
+   {
+    "key": "herod-archelaus",
+    "role": "heir"
+   },
+   {
+    "key": "herod-antipas",
+    "role": "heir"
+   }
+  ],
+  "ends": [
+   "herodian-kingdom"
+  ],
+  "body": "Josephus places the death between a lunar eclipse and Passover; the eclipse of 13 March 4 BC fits best, though some scholars argue for 5 or 1 BC."
+ },
+ {
+  "key": "birth-of-jesus",
+  "type": "event",
+  "title": "Birth of Jesus",
+  "time": "c.-5..c.-3",
+  "summary": "According to the Gospels of Matthew and Luke, Jesus was born in Bethlehem in the last years of Herod the Great.",
+  "importance": 9,
+  "status": "draft",
+  "location": "bethlehem",
+  "participants": [
+   {
+    "key": "jesus",
+    "role": "the person"
+   }
+  ],
+  "body": "The date is an estimate from the Gospels' statement that Jesus was born under Herod, who died in 4 BC. Luke's link with the census of Quirinius (AD 6) cannot be reconciled with it, and the details of the nativity stories are not confirmed by other sources."
+ },
+ {
+  "key": "indo-scythian-conquest-of-gandhara",
+  "type": "event",
+  "title": "Indo-Scythian conquest of Gandhara",
+  "time": "c.-89..c.-79",
+  "summary": "Saka tribes under Maues took Gandhara and Taxila from the Indo-Greeks.",
+  "importance": 5,
+  "location": "gandhara",
+  "participants": [
+   {
+    "key": "maues",
+    "role": "leader"
+   }
+  ],
+  "starts": [
+   "indo-scythian-kingdom"
+  ]
+ },
+ {
+  "key": "murder-of-devabhuti",
+  "type": "event",
+  "title": "Murder of Devabhuti",
+  "time": "-72",
+  "summary": "The last Shunga king was killed at the instigation of his minister Vasudeva, who founded the Kanva dynasty.",
+  "importance": 5,
+  "location": "pataliputra",
+  "participants": [
+   {
+    "key": "devabhuti",
+    "role": "victim"
+   },
+   {
+    "key": "vasudeva-kanva",
+    "role": "plotter"
+   }
+  ],
+  "starts": [
+   "kanva-dynasty-state"
+  ],
+  "ends": [
+   "devabhuti",
+   "shunga-empire"
+  ]
+ },
+ {
+  "key": "writing-of-the-pali-canon",
+  "type": "event",
+  "title": "Writing down of the Pali Canon",
+  "time": "c.-28",
+  "summary": "Fearing that famine and war would break the chain of oral teaching, monks at Aluvihare wrote down the Buddhist scriptures on palm leaves.",
+  "importance": 7,
+  "location": "aluvihare",
+  "things": [
+   {
+    "key": "pali-canon",
+    "role": "created"
+   }
+  ],
+  "body": "The Sri Lankan chronicles place this in the reign of [[vattagamani-abhaya]], traditionally 89–77 BC; modern dating of his reign varies, and many books give about 29 BC. Either way it was among the first written collections of Buddhist scripture."
+ },
+ {
+  "key": "founding-of-abhayagiri",
+  "type": "event",
+  "title": "Founding of Abhayagiri",
+  "time": "c.-87",
+  "summary": "King Vattagamani built the Abhayagiri monastery at Anuradhapura after regaining his throne.",
+  "importance": 4,
+  "location": "abhayagiri",
+  "participants": [
+   {
+    "key": "vattagamani-abhaya",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "death-of-burebista",
+  "type": "event",
+  "title": "Death of Burebista",
+  "time": "-43",
+  "summary": "Burebista was murdered in the same year as Caesar, who had planned a war against him; his kingdom broke apart.",
+  "importance": 5,
+  "location": "dacia",
+  "participants": [
+   {
+    "key": "burebista",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "witchcraft-affair-of-91",
+  "type": "event",
+  "title": "Witchcraft affair of 91 BC",
+  "time": "-90",
+  "summary": "Accused of witchcraft against Emperor Wu, the crown prince Liu Ju rose in Chang'an and was crushed; tens of thousands died.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "emperor-wu-of-han",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-junji-mountains",
+  "type": "event",
+  "title": "Battle of the Junji Mountains",
+  "time": "-98",
+  "summary": "Li Ling with 5,000 infantry fought a Xiongnu army for days before surrendering; Sima Qian was castrated for defending him.",
+  "importance": 5,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "li-ling",
+    "role": "commander",
+    "side": "Han",
+    "outcome": "captured"
+   },
+   {
+    "key": "sima-qian",
+    "role": "defender"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Xiongnu",
+    "result": "won"
+   },
+   {
+    "name": "Han",
+    "result": "lost",
+    "forces": 5000
+   }
+  ]
+ },
+ {
+  "key": "death-of-emperor-wu",
+  "type": "event",
+  "title": "Death of Emperor Wu",
+  "time": "-86",
+  "summary": "Emperor Wu died after naming his eight-year-old son Liu Fuling heir, under the regency of Huo Guang.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "emperor-wu-of-han",
+    "role": "the person"
+   },
+   {
+    "key": "emperor-zhao-of-han",
+    "role": "heir"
+   },
+   {
+    "key": "huo-guang",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "salt-and-iron-debate",
+  "type": "event",
+  "title": "Debate on salt and iron",
+  "time": "-80",
+  "summary": "Confucian scholars and Sang Hongyang argued at court over the state monopolies; the record became the Discourses on Salt and Iron.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "sang-hongyang",
+    "role": "speaker"
+   },
+   {
+    "key": "huo-guang",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "return-of-su-wu",
+  "type": "event",
+  "title": "Return of Su Wu",
+  "time": "-80",
+  "summary": "After nineteen years as a herdsman captive of the Xiongnu, Su Wu came home with his envoy's staff stripped bare.",
+  "importance": 5,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "su-wu",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "deposition-of-liu-he",
+  "type": "event",
+  "title": "Deposition of Liu He",
+  "time": "-73",
+  "summary": "Huo Guang deposed the new emperor Liu He after 27 days, listing 1,127 misdeeds, and chose Liu Bingyi (Emperor Xuan).",
+  "importance": 5,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "huo-guang",
+    "role": "leader"
+   },
+   {
+    "key": "liu-he",
+    "role": "victim"
+   },
+   {
+    "key": "emperor-xuan-of-han",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "protectorate-of-the-western-regions",
+  "type": "event",
+  "title": "Protectorate of the Western Regions",
+  "time": "-59",
+  "summary": "After the Xiongnu king in the west surrendered, Han made Zheng Ji Protector-General of the oasis states of the Tarim Basin.",
+  "importance": 7,
+  "location": "wulei",
+  "participants": [
+   {
+    "key": "zheng-ji",
+    "role": "founder"
+   },
+   {
+    "key": "emperor-xuan-of-han",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "xiongnu-civil-war",
+  "type": "event",
+  "title": "Xiongnu civil war",
+  "time": "-56..-53",
+  "summary": "Five chanyus fought for the throne; Huhanye and his brother Zhizhi survived as rivals.",
+  "importance": 6,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "huhanye-chanyu",
+    "role": "commander",
+    "side": "Huhanye"
+   },
+   {
+    "key": "zhizhi-chanyu",
+    "role": "commander",
+    "side": "Zhizhi"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Zhizhi"
+   },
+   {
+    "name": "Huhanye"
+   }
+  ]
+ },
+ {
+  "key": "submission-of-huhanye",
+  "type": "event",
+  "title": "Submission of Huhanye",
+  "time": "-50",
+  "summary": "Huhanye came to Chang'an to pay homage to Emperor Xuan and was received with honours above the kings.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "huhanye-chanyu",
+    "role": "signatory"
+   },
+   {
+    "key": "emperor-xuan-of-han",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-zhizhi",
+  "type": "event",
+  "title": "Battle of Zhizhi",
+  "time": "-35",
+  "summary": "Chen Tang and Gan Yanshou stormed Zhizhi's fort on the Talas and killed the chanyu; some think Roman prisoners from Carrhae fought for him.",
+  "importance": 6,
+  "location": "zhizhi-field",
+  "participants": [
+   {
+    "key": "chen-tang",
+    "role": "commander",
+    "side": "Han"
+   },
+   {
+    "key": "zhizhi-chanyu",
+    "role": "commander",
+    "side": "Zhizhi",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Han",
+    "result": "won"
+   },
+   {
+    "name": "Zhizhi",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "zhizhi-chanyu"
+  ],
+  "body": "The theory that Roman legionaries captured at Carrhae served at Zhizhi's fort, based on the 'fish-scale formation' and double palisade in the Chinese account, was proposed by Homer Dubs in 1957 and is not accepted by most historians."
+ },
+ {
+  "key": "marriage-of-wang-zhaojun",
+  "type": "event",
+  "title": "Marriage of Wang Zhaojun",
+  "time": "-32",
+  "summary": "Emperor Yuan gave the palace lady Wang Zhaojun to Huhanye as his wife, sealing the peace with the Xiongnu.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "wang-zhaojun",
+    "role": "bride"
+   },
+   {
+    "key": "huhanye-chanyu",
+    "role": "groom"
+   },
+   {
+    "key": "emperor-yuan-of-han",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "cataloguing-of-the-imperial-library",
+  "type": "event",
+  "title": "Cataloguing of the imperial library",
+  "time": "-25..-5",
+  "summary": "Liu Xiang and then his son Liu Xin collated and catalogued all the books of the imperial library, fixing the texts of many classics.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "liu-xiang",
+    "role": "author"
+   },
+   {
+    "key": "liu-xin",
+    "role": "author"
+   },
+   {
+    "key": "emperor-cheng-of-han",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "wang-mang-becomes-regent",
+  "type": "event",
+  "title": "Wang Mang becomes regent",
+  "time": "0",
+  "summary": "After the death of Emperor Ai, the empress dowager Wang Zhengjun made her nephew Wang Mang regent for the child Emperor Ping.",
+  "importance": 7,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "wang-mang",
+    "role": "leader"
+   },
+   {
+    "key": "wang-zhengjun",
+    "role": "patron"
+   },
+   {
+    "key": "emperor-ping-of-han",
+    "role": "heir"
+   }
+  ]
  }
 ]

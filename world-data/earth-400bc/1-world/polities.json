@@ -120,7 +120,7 @@
   "key": "ptolemaic-kingdom",
   "type": "state",
   "title": "Ptolemaic Egypt",
-  "time": "-322-06..",
+  "time": "-322-06..-29",
   "summary": "Egypt ruled by Ptolemy son of Lagus, first as satrap and from 305 BC as king.",
   "importance": 8,
   "aliases": [
@@ -156,7 +156,7 @@
   "key": "seleucid-empire",
   "type": "state",
   "title": "Seleucid Empire",
-  "time": "-311..",
+  "time": "-311..-63",
   "summary": "The realm of Seleucus I, from his return to Babylon in 312/311 BC to its expansion over Iran, Syria and beyond.",
   "importance": 8,
   "aliases": [
@@ -524,14 +524,31 @@
      }
     }
    ],
-   "government_type": {
-    "entry": "roman-constitution"
-   },
+   "government_type": [
+    {
+     "value": {
+      "entry": "roman-constitution"
+     },
+     "time": "..-27"
+    },
+    {
+     "value": {
+      "entry": "principate"
+     },
+     "time": "-26.."
+    }
+   ],
    "religion": {
     "entry": "roman-state-cult"
    }
   },
-  "body": "In 400 BC the Roman Republic was a regional power fighting [[veii]]. It took Veii in 396 BC, survived the [[gallic-sack-of-rome]] and rebuilt with the [[servian-wall]].\n\nAt home the [[conflict-of-the-orders]] between patricians and plebeians led to the [[licinian-sextian-laws]] of 367 BC and the opening of all offices to plebeians. Abroad Rome won the [[latin-war]] (340–338 BC), dissolved the [[latin-league]] and created a system of citizens, half-citizens and allies, then fought the [[samnite-wars]]. Roads like the [[via-appia]] and colonies held the conquests together."
+  "body": "In 400 BC the Roman Republic was a regional power fighting [[veii]]. It took Veii in 396 BC, survived the [[gallic-sack-of-rome]] and rebuilt with the [[servian-wall]].\n\nAt home the [[conflict-of-the-orders]] between patricians and plebeians led to the [[licinian-sextian-laws]] of 367 BC and the opening of all offices to plebeians. Abroad Rome won the [[latin-war]] (340–338 BC), dissolved the [[latin-league]] and created a system of citizens, half-citizens and allies, then fought the [[samnite-wars]]. Roads like the [[via-appia]] and colonies held the conquests together.",
+  "aliases": [
+   {
+    "name": "Roman Empire",
+    "time": "-26.."
+   }
+  ]
  },
  {
   "key": "latin-league",
@@ -1042,7 +1059,7 @@
   "key": "kingdom-of-bithynia",
   "type": "state",
   "title": "Kingdom of Bithynia",
-  "time": "-296..",
+  "time": "-296..-73",
   "summary": "Thracian kingdom on the Asian shore of the Bosporus.",
   "importance": 5,
   "fields": {
@@ -1063,7 +1080,7 @@
   "key": "kingdom-of-pontus",
   "type": "state",
   "title": "Kingdom of Pontus",
-  "time": "-280..",
+  "time": "-280..-62",
   "summary": "Kingdom of the Mithridatids on the south shore of the Black Sea.",
   "importance": 5,
   "fields": {
@@ -1083,7 +1100,7 @@
   "key": "galatians",
   "type": "tribe",
   "title": "Galatians",
-  "time": "-277..",
+  "time": "-277..-24",
   "summary": "The Celtic Tolistobogii, Tectosages and Trocmi, settled in central Anatolia after 278 BC.",
   "importance": 6,
   "fields": {
@@ -1157,7 +1174,7 @@
   "key": "massylian-kingdom",
   "type": "state",
   "title": "Kingdom of the Massylii",
-  "time": "c.-299..",
+  "time": "c.-299..-45",
   "summary": "Kingdom of the eastern Numidians, united Numidia under Massinissa.",
   "importance": 5,
   "fields": {
@@ -1468,7 +1485,7 @@
   "key": "indo-greek-kingdom",
   "type": "state",
   "title": "Indo-Greek kingdoms",
-  "time": "c.-179..",
+  "time": "c.-179..c.10",
   "summary": "Greek kingdoms south of the Hindu Kush, founded by Demetrius I of Bactria and greatest under Menander.",
   "importance": 6,
   "fields": {
@@ -1502,7 +1519,7 @@
   "key": "hasmonean-judea",
   "type": "state",
   "title": "Hasmonean Judea",
-  "time": "-141..",
+  "time": "-141..-36",
   "summary": "Jewish state ruled by the Hasmonean high priests, independent of the Seleucids from 142 BC.",
   "importance": 7,
   "fields": {
@@ -1640,6 +1657,142 @@
   "fields": {
    "government_type": {
     "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "herodian-kingdom",
+  "type": "state",
+  "title": "Herodian kingdom of Judea",
+  "time": "-36..-3",
+  "summary": "Client kingdom of Herod the Great, from his capture of Jerusalem to his death.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jerusalem"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   },
+   "religion": {
+    "entry": "second-temple-judaism"
+   }
+  }
+ },
+ {
+  "key": "ethnarchy-of-judea",
+  "type": "state",
+  "title": "Ethnarchy of Judea",
+  "time": "-3..",
+  "summary": "Judea, Samaria and Idumaea under Herod's son Archelaus, until Augustus deposed him in AD 6.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jerusalem"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   },
+   "religion": {
+    "entry": "second-temple-judaism"
+   }
+  }
+ },
+ {
+  "key": "tetrarchy-of-galilee",
+  "type": "state",
+  "title": "Tetrarchy of Galilee and Peraea",
+  "time": "-3..",
+  "summary": "The share of Herod's kingdom left to Herod Antipas.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "hellenistic-kingship"
+   },
+   "religion": {
+    "entry": "second-temple-judaism"
+   }
+  }
+ },
+ {
+  "key": "dacian-kingdom",
+  "type": "state",
+  "title": "Dacian kingdom",
+  "time": "c.-81..",
+  "summary": "Realm of the Dacians and Getae united by Burebista; after his murder in 44 BC it broke into four or five kingdoms.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "kush-kingdom",
+  "type": "state",
+  "title": "Kingdom of Kush",
+  "time": "c.-799..",
+  "summary": "Nubian kingdom of the middle Nile, ruled from Meroë, with its own script and queens called Kandake.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "meroe"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  },
+  "body": "After Egyptian rule in Nubia ended, the kings of Kush ruled Egypt as its Twenty-fifth Dynasty (c.747–656 BC), then withdrew south to Napata and later [[meroe|Meroë]], where pyramids, iron-smelting and a cursive script developed. In 25 BC Kushite forces under the Kandake [[amanirenas]] raided Roman Egypt; after the counter-attack of the prefect Petronius, a treaty at Samos in 21/20 BC gave Kush favourable terms."
+ },
+ {
+  "key": "indo-scythian-kingdom",
+  "type": "state",
+  "title": "Indo-Scythian kingdom",
+  "time": "c.-89..",
+  "summary": "Saka kingdom in Gandhara and the Punjab founded by Maues.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "taxila"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  }
+ },
+ {
+  "key": "kanva-dynasty-state",
+  "type": "state",
+  "title": "Kanva kingdom",
+  "time": "-72..-27",
+  "summary": "The last kingdom of Magadha ruled from Pataliputra before the Satavahanas.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pataliputra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
    }
   }
  }

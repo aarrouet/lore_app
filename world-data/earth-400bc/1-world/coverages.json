@@ -1488,7 +1488,7 @@
   "place": "egypt",
   "holder": "ptolemaic-kingdom",
   "strength": "direct",
-  "time": "-322-06-07..",
+  "time": "-322-06-07..-29-07",
   "event": "partition-of-babylon"
  },
  {
@@ -1590,7 +1590,7 @@
   "place": "syria",
   "holder": "seleucid-empire",
   "strength": "direct",
-  "time": "-300..",
+  "time": "-300..-83",
   "event": "battle-of-ipsus"
  },
  {
@@ -2836,7 +2836,7 @@
   "place": "cyrenaica",
   "holder": "ptolemaic-kingdom",
   "strength": "direct",
-  "time": "c.-248.."
+  "time": "c.-248..-95"
  },
  {
   "layer": "control",
@@ -2858,7 +2858,7 @@
   "place": "phoenicia",
   "holder": "seleucid-empire",
   "strength": "direct",
-  "time": "-199..",
+  "time": "-199..-83",
   "event": "battle-of-panium"
  },
  {
@@ -2934,21 +2934,21 @@
   "place": "bithynia",
   "holder": "kingdom-of-bithynia",
   "strength": "direct",
-  "time": "-296.."
+  "time": "-296..-73-06"
  },
  {
   "layer": "control",
   "place": "pontus",
   "holder": "kingdom-of-pontus",
   "strength": "direct",
-  "time": "-280.."
+  "time": "-280..-62-06"
  },
  {
   "layer": "control",
   "place": "galatia",
   "holder": "galatians",
   "strength": "direct",
-  "time": "-277.."
+  "time": "-277..-24-06"
  },
  {
   "layer": "control",
@@ -3182,7 +3182,7 @@
   "place": "numidia",
   "holder": "massylian-kingdom",
   "strength": "direct",
-  "time": "-201.."
+  "time": "-201..-45-03"
  },
  {
   "layer": "control",
@@ -3537,21 +3537,21 @@
   "place": "magadha",
   "holder": "shunga-empire",
   "strength": "direct",
-  "time": "-183.."
+  "time": "-183..-72"
  },
  {
   "layer": "control",
   "place": "madhyadesha",
   "holder": "shunga-empire",
   "strength": "direct",
-  "time": "-183.."
+  "time": "-183..-72"
  },
  {
   "layer": "control",
   "place": "gandhara",
   "holder": "indo-greek-kingdom",
   "strength": "direct",
-  "time": "c.-179.."
+  "time": "c.-179..c.-89"
  },
  {
   "layer": "control",
@@ -3565,7 +3565,7 @@
   "place": "arachosia",
   "holder": "indo-greek-kingdom",
   "strength": "direct",
-  "time": "c.-179.."
+  "time": "c.-179..c.-89"
  },
  {
   "layer": "control",
@@ -3750,7 +3750,7 @@
   "place": "judea",
   "holder": "hasmonean-judea",
   "strength": "direct",
-  "time": "-141..",
+  "time": "-141..-36-06",
   "event": "independence-of-judea"
  },
  {
@@ -3811,7 +3811,7 @@
   "place": "tarim-basin",
   "holder": "xiongnu",
   "strength": "through a subject",
-  "time": "c.-175..",
+  "time": "c.-175..-60",
   "note": "The oasis kingdoms paid tribute to the Xiongnu"
  },
  {
@@ -3985,7 +3985,7 @@
   "place": "vidisha-region",
   "holder": "shunga-empire",
   "strength": "direct",
-  "time": "-183.."
+  "time": "-183..-72"
  },
  {
   "layer": "culture",
@@ -4007,5 +4007,291 @@
   "place": "judea",
   "holder": "judeans",
   "strength": "dominant"
+ },
+ {
+  "layer": "control",
+  "place": "syria",
+  "holder": "kingdom-of-armenia",
+  "strength": "direct",
+  "time": "-82..-69",
+  "event": "tigranes-conquers-syria"
+ },
+ {
+  "layer": "control",
+  "place": "syria",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-63..",
+  "event": "pompeys-settlement-of-the-east",
+  "note": "Province of Syria"
+ },
+ {
+  "layer": "control",
+  "place": "phoenicia",
+  "holder": "kingdom-of-armenia",
+  "strength": "direct",
+  "time": "-82..-69",
+  "event": "tigranes-conquers-syria"
+ },
+ {
+  "layer": "control",
+  "place": "phoenicia",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-63..",
+  "event": "pompeys-settlement-of-the-east",
+  "note": "Province of Syria"
+ },
+ {
+  "layer": "control",
+  "place": "syria",
+  "holder": "seleucid-empire",
+  "strength": "direct",
+  "time": "-68..-64",
+  "note": "The rump kingdom of Antiochus XIII"
+ },
+ {
+  "layer": "control",
+  "place": "egypt",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-29-08..",
+  "event": "roman-annexation-of-egypt",
+  "note": "Province of Aegyptus, under a prefect appointed by Augustus"
+ },
+ {
+  "layer": "control",
+  "place": "cyrenaica",
+  "holder": "roman-republic",
+  "strength": "nominal",
+  "time": "-94..-74",
+  "note": "Bequeathed by Ptolemy Apion; the cities were left free"
+ },
+ {
+  "layer": "control",
+  "place": "cyrenaica",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-73..",
+  "note": "Province of Cyrene"
+ },
+ {
+  "layer": "control",
+  "place": "pontus",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-62-07..",
+  "event": "death-of-mithridates-vi"
+ },
+ {
+  "layer": "control",
+  "place": "ionia",
+  "holder": "kingdom-of-pontus",
+  "strength": "occupied",
+  "time": "-87..-84",
+  "event": "asiatic-vespers"
+ },
+ {
+  "layer": "control",
+  "place": "lydia",
+  "holder": "kingdom-of-pontus",
+  "strength": "occupied",
+  "time": "-87..-84",
+  "event": "asiatic-vespers"
+ },
+ {
+  "layer": "control",
+  "place": "caria",
+  "holder": "kingdom-of-pontus",
+  "strength": "occupied",
+  "time": "-87..-84",
+  "event": "asiatic-vespers"
+ },
+ {
+  "layer": "control",
+  "place": "hellespontine-phrygia",
+  "holder": "kingdom-of-pontus",
+  "strength": "occupied",
+  "time": "-87..-84",
+  "event": "asiatic-vespers"
+ },
+ {
+  "layer": "control",
+  "place": "phrygia",
+  "holder": "kingdom-of-pontus",
+  "strength": "occupied",
+  "time": "-87..-84",
+  "event": "asiatic-vespers"
+ },
+ {
+  "layer": "control",
+  "place": "pergamon",
+  "holder": "kingdom-of-pontus",
+  "strength": "occupied",
+  "time": "-87..-84",
+  "event": "asiatic-vespers"
+ },
+ {
+  "layer": "control",
+  "place": "mysia",
+  "holder": "kingdom-of-pontus",
+  "strength": "occupied",
+  "time": "-87..-84",
+  "event": "asiatic-vespers"
+ },
+ {
+  "layer": "control",
+  "place": "bithynia",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-73-07..",
+  "note": "Province of Bithynia, bequeathed by Nicomedes IV"
+ },
+ {
+  "layer": "control",
+  "place": "galatia",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-24-07..",
+  "note": "Province of Galatia"
+ },
+ {
+  "layer": "control",
+  "place": "numidia",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-45-04..",
+  "event": "battle-of-thapsus",
+  "note": "Province of Africa Nova"
+ },
+ {
+  "layer": "control",
+  "place": "judea",
+  "holder": "herodian-kingdom",
+  "strength": "direct",
+  "time": "-36-07..-3-03",
+  "event": "siege-of-jerusalem-37"
+ },
+ {
+  "layer": "control",
+  "place": "judea",
+  "holder": "ethnarchy-of-judea",
+  "strength": "direct",
+  "time": "-3-04..",
+  "event": "death-of-herod"
+ },
+ {
+  "layer": "control",
+  "place": "galilee",
+  "holder": "hasmonean-judea",
+  "strength": "direct",
+  "time": "c.-102..-36"
+ },
+ {
+  "layer": "control",
+  "place": "galilee",
+  "holder": "herodian-kingdom",
+  "strength": "direct",
+  "time": "-35..-3-03"
+ },
+ {
+  "layer": "control",
+  "place": "galilee",
+  "holder": "tetrarchy-of-galilee",
+  "strength": "direct",
+  "time": "-3-04.."
+ },
+ {
+  "layer": "control",
+  "place": "judea",
+  "holder": "roman-republic",
+  "strength": "through a subject",
+  "time": "-62..",
+  "event": "siege-of-jerusalem-63"
+ },
+ {
+  "layer": "control",
+  "place": "magadha",
+  "holder": "kanva-dynasty-state",
+  "strength": "direct",
+  "time": "-71..-27"
+ },
+ {
+  "layer": "control",
+  "place": "gandhara",
+  "holder": "indo-scythian-kingdom",
+  "strength": "direct",
+  "time": "c.-84..",
+  "event": "indo-scythian-conquest-of-gandhara"
+ },
+ {
+  "layer": "control",
+  "place": "arachosia",
+  "holder": "indo-scythian-kingdom",
+  "strength": "direct",
+  "time": "c.-84..",
+  "event": "indo-scythian-conquest-of-gandhara"
+ },
+ {
+  "layer": "control",
+  "place": "tarim-basin",
+  "holder": "han-dynasty",
+  "strength": "through a subject",
+  "time": "-59..",
+  "event": "protectorate-of-the-western-regions"
+ },
+ {
+  "layer": "control",
+  "place": "gaul",
+  "holder": "roman-republic",
+  "strength": "contested",
+  "time": "-57..-50",
+  "event": "gallic-wars"
+ },
+ {
+  "layer": "control",
+  "place": "gaul",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-49..",
+  "event": "gallic-wars",
+  "note": "Gallia Comata, divided by Augustus into three provinces"
+ },
+ {
+  "layer": "control",
+  "place": "germania",
+  "holder": "roman-republic",
+  "strength": "contested",
+  "time": "-11..-8",
+  "event": "campaigns-of-drusus"
+ },
+ {
+  "layer": "control",
+  "place": "dacia",
+  "holder": "dacian-kingdom",
+  "strength": "direct",
+  "time": "c.-81.."
+ },
+ {
+  "layer": "control",
+  "place": "kush",
+  "holder": "kush-kingdom",
+  "strength": "direct",
+  "time": "c.-799.."
+ },
+ {
+  "layer": "culture",
+  "place": "galilee",
+  "holder": "judeans",
+  "strength": "dominant",
+  "time": "c.-99..",
+  "note": "Jewish settlement after the Hasmonean conquest"
+ },
+ {
+  "layer": "religion",
+  "place": "galilee",
+  "holder": "second-temple-judaism",
+  "strength": "dominant",
+  "time": "c.-99.."
  }
 ]

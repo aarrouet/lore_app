@@ -473,5 +473,104 @@
    "indo-greek-kingdom"
   ],
   "event": "greek-invasion-of-india"
+ },
+ {
+  "kind": "absorption",
+  "date": "-63",
+  "before": [
+   "seleucid-empire"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "pompeys-settlement-of-the-east"
+ },
+ {
+  "kind": "absorption",
+  "date": "-29",
+  "before": [
+   "ptolemaic-kingdom"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "roman-annexation-of-egypt"
+ },
+ {
+  "kind": "absorption",
+  "date": "-62",
+  "before": [
+   "kingdom-of-pontus"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "death-of-mithridates-vi"
+ },
+ {
+  "kind": "absorption",
+  "date": "-73",
+  "before": [
+   "kingdom-of-bithynia"
+  ],
+  "after": [
+   "roman-republic"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "-45",
+  "before": [
+   "massylian-kingdom"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "battle-of-thapsus"
+ },
+ {
+  "kind": "absorption",
+  "date": "-24",
+  "before": [
+   "galatians"
+  ],
+  "after": [
+   "roman-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "-36",
+  "before": [
+   "hasmonean-judea"
+  ],
+  "after": [
+   "herodian-kingdom"
+  ],
+  "event": "siege-of-jerusalem-37"
+ },
+ {
+  "kind": "split",
+  "date": "-3",
+  "before": [
+   "herodian-kingdom"
+  ],
+  "after": [
+   "ethnarchy-of-judea",
+   "tetrarchy-of-galilee"
+  ],
+  "event": "death-of-herod",
+  "note": "A third share, Batanaea and the north-east, went to Philip the Tetrarch"
+ },
+ {
+  "kind": "succession",
+  "date": "-72",
+  "before": [
+   "shunga-empire"
+  ],
+  "after": [
+   "kanva-dynasty-state"
+  ],
+  "event": "murder-of-devabhuti"
  }
 ]

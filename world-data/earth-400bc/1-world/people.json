@@ -10422,6 +10422,9 @@
    "gender": "Male",
    "species": {
     "entry": "human"
+   },
+   "house": {
+    "entry": "artaxiads"
    }
   }
  },
@@ -11594,5 +11597,2181 @@
     }
    ]
   }
+ },
+ {
+  "key": "julius-caesar",
+  "type": "person",
+  "title": "Gaius Julius Caesar",
+  "time": "-99..-43",
+  "summary": "Patrician general and politician who conquered Gaul, won the civil war against Pompey and was murdered as dictator.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Caesar"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "julii"
+   },
+   "death_place": {
+    "entry": "rome"
+   }
+  },
+  "body": "Born into an old but poor patrician family, Caesar married into [[gaius-marius]]' faction and narrowly escaped [[sulla]]'s proscriptions. He rose by spending borrowed money on games and votes, became pontifex maximus in 63 BC and, allied with [[pompey]] and [[crassus]] in the [[first-triumvirate]], consul in 59 BC.\n\nHis command in Gaul (58–50 BC) became the conquest of the whole country, told in his own Commentaries: he beat the Helvetii and [[ariovistus]], bridged the [[rhine]], crossed twice to [[britannia]] and crushed the great revolt of [[vercingetorix]] at [[siege-of-alesia|Alesia]] in 52 BC. When the senate ordered him to give up his army, he crossed the [[rubicon]] in January 49 BC.\n\nHe beat Pompey at [[battle-of-pharsalus|Pharsalus]] (48 BC), stayed in Egypt with [[cleopatra-vii]], and won further wars at [[battle-of-zela|Zela]], [[battle-of-thapsus|Thapsus]] and [[battle-of-munda|Munda]]. As dictator he reformed the calendar (the [[julian-calendar]]), settled veterans in colonies and enlarged the senate. Made dictator for life in early 44 BC, he was stabbed to death in the curia of Pompey's theatre on the Ides of March by senators led by [[marcus-brutus|Brutus]] and [[gaius-cassius|Cassius]]."
+ },
+ {
+  "key": "pompey",
+  "type": "person",
+  "title": "Gnaeus Pompeius Magnus",
+  "time": "-105..-47",
+  "summary": "General who cleared the seas of pirates, reorganised the East and became Caesar's ally and then his enemy.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Pompey the Great"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "egypt"
+   }
+  },
+  "body": "Pompey raised a private army for Sulla at twenty-three and won triumphs before holding any office. He finished the war against [[sertorius]], helped end the revolt of [[spartacus]], and was consul with [[crassus]] in 70 BC. Special commands in 67 and 66 BC let him sweep the pirates from the Mediterranean in three months and end the war with [[mithridates-vi]]; he then annexed Syria, ended the Seleucid kingdom, took [[jerusalem]] and set up a ring of client kings.\n\nJoined with Caesar and Crassus in 60 BC and married to Caesar's daughter [[julia-daughter-of-caesar|Julia]], he drifted to the senate's side after her death. Beaten at [[battle-of-pharsalus|Pharsalus]] in 48 BC, he fled to Egypt, where the advisers of [[ptolemy-xiii]] had him killed as he stepped ashore."
+ },
+ {
+  "key": "crassus",
+  "type": "person",
+  "title": "Marcus Licinius Crassus",
+  "time": "c.-114..-52",
+  "summary": "The richest man in Rome, who crushed Spartacus and died invading Parthia.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "carrhae-field"
+   }
+  }
+ },
+ {
+  "key": "cicero",
+  "type": "person",
+  "title": "Marcus Tullius Cicero",
+  "time": "-105..-42",
+  "summary": "Orator, philosopher and consul who crushed Catiline's conspiracy and was killed on Antony's orders.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Tully"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "A 'new man' from Arpinum, Cicero became the leading advocate of Rome with his prosecution of Verres (70 BC) and reached the consulship in 63 BC, when he exposed the conspiracy of [[catiline]] and had five conspirators executed without trial, for which he was exiled in 58–57 BC.\n\nHe backed Pompey in the civil war, was pardoned by Caesar, and after the Ides of March attacked [[mark-antony]] in the Philippics. When Antony and Octavian formed the [[second-triumvirate]], his name was put on the proscription list; he was killed near his villa at Formiae on 7 December 43 BC and his head and hands were nailed up in the Forum.\n\nHis speeches, letters and philosophical works made his Latin the model of prose for two thousand years."
+ },
+ {
+  "key": "cato-the-younger",
+  "type": "person",
+  "title": "Marcus Porcius Cato Uticensis",
+  "time": "-94..-45",
+  "summary": "Stoic senator, the stubborn defender of the Republic, who killed himself at Utica rather than accept Caesar's pardon.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "utica"
+   }
+  }
+ },
+ {
+  "key": "mark-antony",
+  "type": "person",
+  "title": "Marcus Antonius",
+  "time": "-82..-29",
+  "summary": "Caesar's lieutenant and avenger, triumvir, ruler of the East and lover of Cleopatra, beaten at Actium.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Mark Antony"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "alexandria"
+   }
+  }
+ },
+ {
+  "key": "augustus",
+  "type": "person",
+  "title": "Augustus",
+  "time": "-62..14",
+  "summary": "Caesar's adopted heir Octavian, who won the civil wars and became the first Roman emperor.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Octavian"
+   },
+   {
+    "name": "Gaius Octavius"
+   },
+   {
+    "name": "Imperator Caesar Divi filius Augustus"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "julii"
+   }
+  },
+  "body": "Gaius Octavius, great-nephew of [[julius-caesar]], was nineteen when Caesar's will made him his adopted son and heir. Using Caesar's name and veterans, he forced the senate to make him consul, joined [[mark-antony]] and [[lepidus]] in the [[second-triumvirate]], and beat Caesar's murderers at [[battle-of-philippi|Philippi]] (42 BC).\n\nHis admiral [[agrippa]] destroyed Sextus Pompey's fleet in 36 BC, and in 31 BC beat Antony and [[cleopatra-vii]] at [[battle-of-actium|Actium]]; Egypt became his personal province. In January 27 BC he 'restored the Republic' to the senate and people and received the name Augustus, while keeping command of most armies.\n\nOver the next forty years he built a new order behind republican forms: a standing army paid from a military treasury, the Praetorian Guard, provinces governed by his legates, laws on marriage and morals, and a building programme that, he said, found Rome brick and left it marble. He died in AD 14, outside this world's span."
+ },
+ {
+  "key": "agrippa",
+  "type": "person",
+  "title": "Marcus Vipsanius Agrippa",
+  "time": "c.-62..-11",
+  "summary": "Octavian's friend and general, victor of Naulochus and Actium, builder of the Pantheon and Augustus' son-in-law.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "livia",
+  "type": "person",
+  "title": "Livia Drusilla",
+  "time": "-57..29",
+  "summary": "Wife of Augustus and mother of Tiberius, the most powerful woman in Rome.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tiberius",
+  "type": "person",
+  "title": "Tiberius",
+  "time": "-41..37",
+  "summary": "Livia's son, Augustus' general in Pannonia and Germany, and his successor.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Tiberius Claudius Nero"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "drusus-the-elder",
+  "type": "person",
+  "title": "Nero Claudius Drusus",
+  "time": "-37..-8",
+  "summary": "Tiberius' brother, who campaigned to the Elbe and died after a fall from his horse.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "octavia-minor",
+  "type": "person",
+  "title": "Octavia",
+  "time": "-68..-10",
+  "summary": "Sister of Octavian and wife of Mark Antony, admired for her loyalty.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "julia-daughter-of-augustus",
+  "type": "person",
+  "title": "Julia the Elder",
+  "time": "-38..14",
+  "summary": "Augustus' only child, married to Marcellus, Agrippa and Tiberius, and exiled by her father in 2 BC.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "julia-daughter-of-caesar",
+  "type": "person",
+  "title": "Julia",
+  "time": "c.-75..-53",
+  "summary": "Caesar's daughter, whose marriage to Pompey held the two men together until she died in childbirth.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "marcus-brutus",
+  "type": "person",
+  "title": "Marcus Junius Brutus",
+  "time": "-84..-41",
+  "summary": "Senator pardoned by Caesar who led the conspiracy to kill him and died at Philippi.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gaius-cassius",
+  "type": "person",
+  "title": "Gaius Cassius Longinus",
+  "time": "c.-85..-41",
+  "summary": "Survivor of Carrhae and organiser of the plot against Caesar, who killed himself at Philippi.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lepidus",
+  "type": "person",
+  "title": "Marcus Aemilius Lepidus",
+  "time": "c.-88..c.-12",
+  "summary": "Caesar's master of horse and third triumvir, pushed aside by Octavian in 36 BC but left pontifex maximus.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sertorius",
+  "type": "person",
+  "title": "Quintus Sertorius",
+  "time": "c.-125..-72",
+  "summary": "Marian general who made Spain his own state, with a senate of exiles and a white fawn as his oracle; murdered by his officers.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "spartacus",
+  "type": "person",
+  "title": "Spartacus",
+  "time": "c.-110..-70",
+  "summary": "Thracian gladiator who broke out of Capua and led a slave army that beat several Roman armies.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Spartacus, a Thracian who may once have served Rome as an auxiliary, escaped from the gladiator school of Lentulus Batiatus at [[capua]] in 73 BC with about seventy men. On Vesuvius and then across Italy his band grew into an army of perhaps 70,000 or more slaves and poor free men, which beat two consular armies and marched to the Alps and back. In 71 BC [[crassus]], with eight legions, cornered him in Lucania; Spartacus died fighting at the [[silarus-field|Silarus]], and 6,000 captives were crucified along the Via Appia from Capua to Rome."
+ },
+ {
+  "key": "catiline",
+  "type": "person",
+  "title": "Lucius Sergius Catilina",
+  "time": "-107..-61",
+  "summary": "Bankrupt patrician who plotted to seize power in 63 BC and died fighting in Etruria.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Catiline"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "clodius",
+  "type": "person",
+  "title": "Publius Clodius Pulcher",
+  "time": "c.-92..-51",
+  "summary": "Patrician turned plebeian tribune who ruled the streets of Rome with his gangs; killed by Milo's men.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lucullus",
+  "type": "person",
+  "title": "Lucius Licinius Lucullus",
+  "time": "-117..c.-56",
+  "summary": "General who beat Mithridates and Tigranes and retired to legendary luxury.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "livius-drusus",
+  "type": "person",
+  "title": "Marcus Livius Drusus",
+  "time": "c.-123..-90",
+  "summary": "Tribune who proposed citizenship for the Italian allies and was murdered, setting off the Social War.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cinna",
+  "type": "person",
+  "title": "Lucius Cornelius Cinna",
+  "time": "c.-129..-83",
+  "summary": "Marian consul who ruled Rome from 87 to 84 BC and was killed by mutinous soldiers.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sextus-pompey",
+  "type": "person",
+  "title": "Sextus Pompeius",
+  "time": "c.-66..-34",
+  "summary": "Pompey's younger son, who held Sicily with a pirate fleet until Agrippa destroyed it.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "maecenas",
+  "type": "person",
+  "title": "Gaius Maecenas",
+  "time": "-67..-7",
+  "summary": "Etruscan knight, Octavian's diplomat and the patron of Virgil and Horace.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lucretius",
+  "type": "person",
+  "title": "Titus Lucretius Carus",
+  "time": "c.-98..c.-54",
+  "summary": "Poet who set out Epicurus' atomism in the Latin poem On the Nature of Things.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "catullus",
+  "type": "person",
+  "title": "Gaius Valerius Catullus",
+  "time": "c.-83..c.-53",
+  "summary": "Poet of Verona whose love poems to 'Lesbia' are the most personal verse of antiquity.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sallust",
+  "type": "person",
+  "title": "Gaius Sallustius Crispus",
+  "time": "-85..-34",
+  "summary": "Caesarian politician turned historian of Catiline and Jugurtha.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "varro",
+  "type": "person",
+  "title": "Marcus Terentius Varro",
+  "time": "-115..-26",
+  "summary": "The most learned Roman, author of some 74 works on language, farming and antiquities.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "virgil",
+  "type": "person",
+  "title": "Publius Vergilius Maro",
+  "time": "-69..-18",
+  "summary": "Poet of the Eclogues, the Georgics and the Aeneid, Rome's national epic.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Vergil"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Born near Mantua, Virgil lost his family farm in the confiscations after Philippi and found a patron in [[maecenas]]. His Eclogues (c.39 BC) and Georgics (29 BC) were followed by eleven years of work on the [[aeneid]], the story of the Trojan Aeneas, ancestor of the Romans and of [[augustus]]' family. Dying at Brundisium in 19 BC, he asked for the unfinished poem to be burned; Augustus had it published."
+ },
+ {
+  "key": "horace",
+  "type": "person",
+  "title": "Quintus Horatius Flaccus",
+  "time": "-64..-7",
+  "summary": "Freedman's son who fought for Brutus at Philippi and became the poet of the Odes, Satires and Epistles.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Horace"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "livy",
+  "type": "person",
+  "title": "Titus Livius",
+  "time": "-58..17",
+  "summary": "Historian of Padua whose 142 books told the history of Rome from its foundation.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Livy"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ovid",
+  "type": "person",
+  "title": "Publius Ovidius Naso",
+  "time": "-42..17",
+  "summary": "Poet of love and of the Metamorphoses, exiled by Augustus to the Black Sea in AD 8.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Ovid"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "vitruvius",
+  "type": "person",
+  "title": "Vitruvius",
+  "time": "c.-79..c.-14",
+  "summary": "Military engineer whose Ten Books on Architecture are the only such work surviving from antiquity.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "posidonius",
+  "type": "person",
+  "title": "Posidonius",
+  "time": "c.-134..c.-50",
+  "summary": "Stoic polymath of Rhodes who measured the earth, studied the tides and taught Cicero.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "diodorus-siculus",
+  "type": "person",
+  "title": "Diodorus Siculus",
+  "time": "c.-89..c.-29",
+  "summary": "Sicilian Greek who wrote a world history, the Bibliotheca, in forty books.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "strabo",
+  "type": "person",
+  "title": "Strabo",
+  "time": "-63..c.24",
+  "summary": "Greek geographer from Amaseia whose Geography describes the known world under Augustus.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sosigenes",
+  "type": "person",
+  "title": "Sosigenes of Alexandria",
+  "time": "c.-89..c.-39",
+  "summary": "Astronomer who advised Caesar on the reform of the calendar.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "vercingetorix",
+  "type": "person",
+  "title": "Vercingetorix",
+  "time": "c.-81..-45",
+  "summary": "Arvernian chief who united Gaul against Caesar, beat him at Gergovia and surrendered at Alesia.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "rome"
+   }
+  }
+ },
+ {
+  "key": "ariovistus",
+  "type": "person",
+  "title": "Ariovistus",
+  "time": "c.-99..c.-53",
+  "summary": "King of the Germanic Suebi who settled in Gaul and was driven back over the Rhine by Caesar in 58 BC.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "diviciacus",
+  "type": "person",
+  "title": "Diviciacus",
+  "time": "c.-99..c.-44",
+  "summary": "Druid and noble of the Aedui, Caesar's ally and Cicero's guest.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cassivellaunus",
+  "type": "person",
+  "title": "Cassivellaunus",
+  "time": "c.-99..c.-49",
+  "summary": "British war leader who opposed Caesar's second invasion in 54 BC.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "burebista",
+  "type": "person",
+  "title": "Burebista",
+  "time": "c.-109..-43",
+  "summary": "King who united the Dacians and Getae into a great realm north of the Danube; murdered in 44 BC.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ptolemy-xii",
+  "type": "person",
+  "title": "Ptolemy XII Auletes",
+  "time": "c.-116..-50",
+  "summary": "The 'Flute-player', who bought Rome's recognition and was restored by a Roman army.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-79-05..-57"
+    }
+   ]
+  }
+ },
+ {
+  "key": "berenice-iii",
+  "type": "person",
+  "title": "Berenice III",
+  "time": "c.-119..-79",
+  "summary": "Queen of Egypt, murdered by Ptolemy XI nineteen days after their marriage.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   }
+  }
+ },
+ {
+  "key": "ptolemy-xi",
+  "type": "person",
+  "title": "Ptolemy XI Alexander II",
+  "time": "c.-104..-79",
+  "summary": "Rome's candidate who killed his bride Berenice III and was lynched by the Alexandrians.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   }
+  }
+ },
+ {
+  "key": "berenice-iv",
+  "type": "person",
+  "title": "Berenice IV",
+  "time": "c.-76..-54",
+  "summary": "Daughter of Ptolemy XII who ruled while he was in exile and was executed on his return.",
+  "importance": 3,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   }
+  }
+ },
+ {
+  "key": "cleopatra-vii",
+  "type": "person",
+  "title": "Cleopatra VII",
+  "time": "-68..-29",
+  "summary": "Last Ptolemaic ruler of Egypt, ally and lover of Caesar and of Mark Antony.",
+  "importance": 10,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "pharaoh"
+     },
+     "time": "-50..-29"
+    }
+   ],
+   "death_place": {
+    "entry": "alexandria"
+   },
+   "languages": [
+    {
+     "value": {
+      "entry": "ancient-greek"
+     }
+    },
+    {
+     "value": {
+      "entry": "egyptian-language"
+     }
+    },
+    {
+     "value": {
+      "entry": "aramaic"
+     }
+    },
+    {
+     "value": {
+      "entry": "hebrew"
+     }
+    }
+   ]
+  },
+  "body": "Daughter of [[ptolemy-xii]], Cleopatra became queen at eighteen in 51 BC with her brother [[ptolemy-xiii]], and was the first of her dynasty, Plutarch says, to learn Egyptian. Driven out by her brother's advisers, she had herself smuggled to [[julius-caesar]] in Alexandria in 48 BC; Caesar's victory in the [[alexandrian-war]] left her on the throne, and she bore him a son, [[caesarion]], and joined him in Rome until the Ides of March.\n\nIn 41 BC she met [[mark-antony]] at Tarsus. Their alliance, and the [[donations-of-alexandria]] of 34 BC, which gave Roman eastern lands to her children, let Octavian declare war on her. After defeat at [[battle-of-actium|Actium]] (31 BC) and Antony's suicide, she killed herself in August 30 BC, by tradition with an asp, rather than be led in Octavian's triumph. Egypt became a Roman province."
+ },
+ {
+  "key": "ptolemy-xiii",
+  "type": "person",
+  "title": "Ptolemy XIII",
+  "time": "-61..-46",
+  "summary": "Brother and co-ruler of Cleopatra whose advisers killed Pompey; he drowned in the Nile after defeat by Caesar.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   }
+  }
+ },
+ {
+  "key": "ptolemy-xiv",
+  "type": "person",
+  "title": "Ptolemy XIV",
+  "time": "c.-58..-43",
+  "summary": "Younger brother and nominal co-ruler of Cleopatra, probably poisoned by her.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   }
+  }
+ },
+ {
+  "key": "caesarion",
+  "type": "person",
+  "title": "Ptolemy XV Caesarion",
+  "time": "-46..-29",
+  "summary": "Son of Cleopatra and, she said, of Julius Caesar; killed on Octavian's orders.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   }
+  }
+ },
+ {
+  "key": "arsinoe-iv",
+  "type": "person",
+  "title": "Arsinoe IV",
+  "time": "c.-67..-40",
+  "summary": "Younger sister of Cleopatra who led Alexandria against Caesar; killed at Ephesus on Antony's orders.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   }
+  }
+ },
+ {
+  "key": "seleucus-vi",
+  "type": "person",
+  "title": "Seleucus VI Epiphanes",
+  "time": "c.-114..-93",
+  "summary": "Son of Antiochus VIII, burned alive by the people of Mopsuestia.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-95..-93"
+    }
+   ]
+  }
+ },
+ {
+  "key": "philip-i-philadelphus",
+  "type": "person",
+  "title": "Philip I Philadelphus",
+  "time": "c.-123..c.-82",
+  "summary": "One of the brothers who fought over the last of the Seleucid realm.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-93..c.-82"
+    }
+   ]
+  }
+ },
+ {
+  "key": "antiochus-xiii",
+  "type": "person",
+  "title": "Antiochus XIII Asiaticus",
+  "time": "c.-84..-63",
+  "summary": "Last Seleucid king, set up by Lucullus and deposed by Pompey.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seleucids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-68..-63"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tigranes-the-great",
+  "type": "person",
+  "title": "Tigranes the Great",
+  "time": "c.-139..-54",
+  "summary": "King who made Armenia an empire from the Caspian to Syria, then submitted to Pompey.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "artaxiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "-94..-54"
+    }
+   ]
+  }
+ },
+ {
+  "key": "artavasdes-ii",
+  "type": "person",
+  "title": "Artavasdes II",
+  "time": "c.-79..-30",
+  "summary": "Armenian king and Greek playwright, captured by Antony and executed by Cleopatra.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "artaxiads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "-54..-33"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pharnaces-ii",
+  "type": "person",
+  "title": "Pharnaces II",
+  "time": "c.-96..-46",
+  "summary": "Son of Mithridates VI who rebelled against him, ruled the Bosporus and was beaten by Caesar at Zela.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mithridatids"
+   }
+  }
+ },
+ {
+  "key": "nicomedes-iv",
+  "type": "person",
+  "title": "Nicomedes IV Philopator",
+  "time": "c.-119..-73",
+  "summary": "Last king of Bithynia, twice driven out by Mithridates, who left his kingdom to Rome.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "hellenistic-basileus"
+     },
+     "time": "-93..-73"
+    }
+   ]
+  }
+ },
+ {
+  "key": "deiotarus",
+  "type": "person",
+  "title": "Deiotarus",
+  "time": "c.-104..c.-39",
+  "summary": "Galatian tetrarch made king by Pompey, defended by Cicero before Caesar.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "amyntas-of-galatia",
+  "type": "person",
+  "title": "Amyntas",
+  "time": "c.-79..-24",
+  "summary": "Last king of Galatia, whose kingdom became a Roman province at his death.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sinatruces",
+  "type": "person",
+  "title": "Sinatruces",
+  "time": "c.-156..-68",
+  "summary": "Aged Arsacid restored with Saka help.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "c.-76..-68"
+    }
+   ]
+  }
+ },
+ {
+  "key": "phraates-iii",
+  "type": "person",
+  "title": "Phraates III",
+  "time": "c.-109..-56",
+  "summary": "Parthian king murdered by his sons.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "-68..-56"
+    }
+   ]
+  }
+ },
+ {
+  "key": "orodes-ii",
+  "type": "person",
+  "title": "Orodes II",
+  "time": "c.-89..-36",
+  "summary": "Parthian king whose general Surena destroyed Crassus at Carrhae; killed by his son.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "-56..-36"
+    }
+   ]
+  }
+ },
+ {
+  "key": "phraates-iv",
+  "type": "person",
+  "title": "Phraates IV",
+  "time": "c.-64..-1",
+  "summary": "Parthian king who beat Antony, returned the standards of Crassus to Augustus and was poisoned by his Roman wife Musa.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "-36..-1"
+    }
+   ]
+  }
+ },
+ {
+  "key": "musa-of-parthia",
+  "type": "person",
+  "title": "Musa",
+  "time": "c.-39..4",
+  "summary": "Italian slave girl given to Phraates IV by Augustus, who became queen and ruled Parthia with her son.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   }
+  }
+ },
+ {
+  "key": "phraates-v",
+  "type": "person",
+  "title": "Phraates V",
+  "time": "c.-18..4",
+  "summary": "Son of Musa, who poisoned his father and ruled with his mother.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   }
+  }
+ },
+ {
+  "key": "surena",
+  "type": "person",
+  "title": "Surena",
+  "time": "c.-83..-51",
+  "summary": "Parthian noble who destroyed Crassus' army at Carrhae with horse archers and camel-borne arrows; executed by a jealous Orodes.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pacorus-i",
+  "type": "person",
+  "title": "Pacorus I",
+  "time": "c.-62..-37",
+  "summary": "Son of Orodes II who overran Syria and Judea in 40 BC and fell fighting Ventidius.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arsacids"
+   }
+  }
+ },
+ {
+  "key": "aristobulus-ii",
+  "type": "person",
+  "title": "Aristobulus II",
+  "time": "c.-99..-48",
+  "summary": "Hasmonean king who seized power from his brother and was taken to Rome by Pompey.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hasmoneans"
+   }
+  }
+ },
+ {
+  "key": "hyrcanus-ii",
+  "type": "person",
+  "title": "Hyrcanus II",
+  "time": "c.-109..-29",
+  "summary": "Weak Hasmonean high priest, ruler under Rome while Antipater and Herod held real power; executed by Herod.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hasmoneans"
+   }
+  }
+ },
+ {
+  "key": "antigonus-mattathias",
+  "type": "person",
+  "title": "Antigonus II Mattathias",
+  "time": "c.-79..-36",
+  "summary": "Last Hasmonean king, put on the throne by the Parthians and beheaded by Antony.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hasmoneans"
+   }
+  }
+ },
+ {
+  "key": "antipater-the-idumaean",
+  "type": "person",
+  "title": "Antipater the Idumaean",
+  "time": "c.-99..-42",
+  "summary": "Idumaean minister of Hyrcanus II who won Caesar's favour and made his sons governors; poisoned.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "herod-the-great",
+  "type": "person",
+  "title": "Herod the Great",
+  "time": "c.-72..-3",
+  "summary": "King of Judea under Rome who rebuilt the Temple, built Caesarea and Masada, and killed his wife and sons.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "herodians"
+   },
+   "death_place": {
+    "entry": "judea"
+   },
+   "burial_place": {
+    "entry": "herodium"
+   }
+  },
+  "body": "Herod, son of [[antipater-the-idumaean]], was governor of Galilee at twenty-five. When the Parthians put [[antigonus-mattathias]] on the throne in 40 BC, Herod fled to Rome, where the senate, on [[mark-antony]]'s motion, named him king of Judea; with Roman troops he took [[jerusalem]] in 37 BC. He married the Hasmonean princess [[mariamne-i]], survived Antony's fall by winning over Octavian, and ruled for thirty-three years as Rome's client.\n\nHe was the greatest builder of his age: he rebuilt the [[second-temple|Temple]] on an enlarged platform, created the port of [[caesarea-maritima]], and fortified [[masada]] and the [[herodium]]. He was also murderously suspicious: he had Mariamne, her brother, her grandfather [[hyrcanus-ii]] and three of his own sons killed. The Gospel of Matthew adds the massacre of the infants of Bethlehem, which no other source mentions. He died in 4 BC and his kingdom was divided among three sons."
+ },
+ {
+  "key": "mariamne-i",
+  "type": "person",
+  "title": "Mariamne",
+  "time": "c.-53..-28",
+  "summary": "Hasmonean princess, Herod's beloved wife, executed on a charge of adultery.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hasmoneans"
+   }
+  }
+ },
+ {
+  "key": "herod-archelaus",
+  "type": "person",
+  "title": "Herod Archelaus",
+  "time": "-22..c.18",
+  "summary": "Herod's son, ethnarch of Judea and Samaria until Augustus deposed him in AD 6.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "herodians"
+   }
+  }
+ },
+ {
+  "key": "herod-antipas",
+  "type": "person",
+  "title": "Herod Antipas",
+  "time": "c.-19..c.39",
+  "summary": "Herod's son, tetrarch of Galilee and Peraea, who later had John the Baptist killed.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "herodians"
+   }
+  }
+ },
+ {
+  "key": "hillel",
+  "type": "person",
+  "title": "Hillel the Elder",
+  "time": "c.-109..c.10",
+  "summary": "Sage from Babylon who led the Pharisees and taught that the whole Torah is 'what is hateful to you, do not do to your neighbour'.",
+  "importance": 7,
+  "tags": [
+   "traditional-chronology"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "shammai",
+  "type": "person",
+  "title": "Shammai",
+  "time": "c.-49..c.30",
+  "summary": "Sage whose stricter school debated Hillel's.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jesus",
+  "type": "person",
+  "title": "Jesus of Nazareth",
+  "time": "c.-5..c.30",
+  "summary": "Jewish preacher from Galilee, born under Herod the Great, whose followers founded Christianity.",
+  "importance": 10,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Most historians accept that Jesus was a Jewish teacher from [[nazareth]] in [[galilee]] who was executed in Jerusalem under Pontius Pilate about AD 30. The Gospels of Matthew and Luke place his birth in [[bethlehem]] in the reign of [[herod-the-great]], who died in 4 BC; the usual estimate is therefore 6–4 BC. The monk Dionysius Exiguus, who in AD 525 created the AD era, put it a few years too late. Nothing else about his birth can be checked; this world ends in 1 BC, when he was a small child."
+ },
+ {
+  "key": "john-the-baptist",
+  "type": "person",
+  "title": "John the Baptist",
+  "time": "c.-5..c.30",
+  "summary": "Jewish prophet who baptised in the Jordan; according to Luke, born a few months before Jesus.",
+  "importance": 4,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hiempsal-ii",
+  "type": "person",
+  "title": "Hiempsal II",
+  "time": "c.-119..c.-59",
+  "summary": "King of Numidia, author of Punic books used by Sallust.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-numidia"
+     },
+     "time": "c.-87..c.-59"
+    }
+   ]
+  }
+ },
+ {
+  "key": "juba-i",
+  "type": "person",
+  "title": "Juba I",
+  "time": "c.-84..-45",
+  "summary": "King of Numidia who sided with Pompey, destroyed Curio's army and killed himself after Thapsus.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-numidia"
+     },
+     "time": "c.-59..-45"
+    }
+   ]
+  }
+ },
+ {
+  "key": "juba-ii",
+  "type": "person",
+  "title": "Juba II",
+  "time": "c.-47..23",
+  "summary": "Son of Juba I, raised in Rome, scholar and king of Mauretania from 25 BC; husband of Cleopatra Selene.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cleopatra-selene",
+  "type": "person",
+  "title": "Cleopatra Selene II",
+  "time": "-39..c.5",
+  "summary": "Daughter of Antony and Cleopatra, walked in Octavian's triumph and became queen of Mauretania.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ptolemies"
+   }
+  }
+ },
+ {
+  "key": "amanirenas",
+  "type": "person",
+  "title": "Amanirenas",
+  "time": "c.-59..c.-9",
+  "summary": "One-eyed Kandake of Kush who fought Augustus' prefect Petronius and won a favourable peace.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aretas-iii",
+  "type": "person",
+  "title": "Aretas III",
+  "time": "c.-119..-61",
+  "summary": "Nabataean king who ruled Damascus and fought Pompey's general Scaurus.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "maues",
+  "type": "person",
+  "title": "Maues",
+  "time": "c.-119..c.-59",
+  "summary": "Saka king who conquered Gandhara and Taxila from the Indo-Greeks.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "azes-i",
+  "type": "person",
+  "title": "Azes I",
+  "time": "c.-99..c.-34",
+  "summary": "Indo-Scythian king whose era, begun in 57 BC, may be the Vikrama era still used in India.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "vasudeva-kanva",
+  "type": "person",
+  "title": "Vasudeva Kanva",
+  "time": "c.-109..c.-63",
+  "summary": "Brahmin minister who killed the last Shunga king Devabhuti and founded the Kanva dynasty.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kanvas"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "-72..c.-63"
+    }
+   ]
+  }
+ },
+ {
+  "key": "susharman",
+  "type": "person",
+  "title": "Susharman",
+  "time": "c.-69..-27",
+  "summary": "Last Kanva king, overthrown by the Satavahanas according to the Puranas.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kanvas"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-magadha"
+     },
+     "time": "c.-37..-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "devabhuti",
+  "type": "person",
+  "title": "Devabhuti",
+  "time": "c.-109..-72",
+  "summary": "Last Shunga king, killed through his minister Vasudeva, the Puranas say by a slave girl disguised as his queen.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "shunga-dynasty"
+   }
+  }
+ },
+ {
+  "key": "vattagamani-abhaya",
+  "type": "person",
+  "title": "Vattagamani Abhaya",
+  "time": "c.-119..-76",
+  "summary": "King of Lanka who regained his throne from Tamil invaders, founded the Abhayagiri monastery and in whose reign the Pali Canon was written down.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated",
+   "traditional-chronology"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "raja-of-lanka"
+     },
+     "time": "-88..-76"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-zhao-of-han",
+  "type": "person",
+  "title": "Emperor Zhao of Han",
+  "time": "-93..-73",
+  "summary": "Boy emperor under the regent Huo Guang, in whose reign the salt and iron debate was held.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "-86..-73"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-xuan-of-han",
+  "type": "person",
+  "title": "Emperor Xuan of Han",
+  "time": "-90..-47",
+  "summary": "Great-grandson of Emperor Wu, raised in prison and among commoners, whose reign saw the submission of the Xiongnu.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "-73-09..-47"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-yuan-of-han",
+  "type": "person",
+  "title": "Emperor Yuan of Han",
+  "time": "-74..-32",
+  "summary": "Confucian-minded emperor dominated by eunuchs.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "-47..-32"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-cheng-of-han",
+  "type": "person",
+  "title": "Emperor Cheng of Han",
+  "time": "-50..-6",
+  "summary": "Emperor devoted to pleasure, under whom the Wang family rose to power.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "-32..-6"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-ai-of-han",
+  "type": "person",
+  "title": "Emperor Ai of Han",
+  "time": "-24..0",
+  "summary": "Emperor who tried to curb the Wang family and favoured his lover Dong Xian.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "-6..0"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-ping-of-han",
+  "type": "person",
+  "title": "Emperor Ping of Han",
+  "time": "-8..6",
+  "summary": "Child emperor under the regent Wang Mang, who poisoned him.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "0..6"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liu-he",
+  "type": "person",
+  "title": "Liu He",
+  "time": "-91..-58",
+  "summary": "Grandson of Emperor Wu, made emperor in 74 BC and deposed after 27 days by Huo Guang; his rich tomb was found in 2011.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "Marquis of Haihun"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   }
+  }
+ },
+ {
+  "key": "huo-guang",
+  "type": "person",
+  "title": "Huo Guang",
+  "time": "c.-129..-67",
+  "summary": "Half-brother of Huo Qubing, regent for Emperor Zhao, who deposed one emperor and chose another.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wang-zhengjun",
+  "type": "person",
+  "title": "Wang Zhengjun",
+  "time": "-70..13",
+  "summary": "Empress of Emperor Yuan and empress dowager for over forty years, through whom her nephew Wang Mang rose.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wang-mang",
+  "type": "person",
+  "title": "Wang Mang",
+  "time": "-44..23",
+  "summary": "Nephew of the empress dowager who became regent in 1 BC and in AD 9 seized the throne as founder of the Xin dynasty.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ban-jieyu",
+  "type": "person",
+  "title": "Ban Jieyu",
+  "time": "c.-47..c.2",
+  "summary": "Poet and consort of Emperor Cheng, a model of the virtuous lady, great-aunt of the historian Ban Gu.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhao-feiyan",
+  "type": "person",
+  "title": "Zhao Feiyan",
+  "time": "c.-44..0",
+  "summary": "Dancer who became Emperor Cheng's empress; forced to suicide after his death.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "liu-xiang",
+  "type": "person",
+  "title": "Liu Xiang",
+  "time": "-76..-5",
+  "summary": "Scholar who catalogued the imperial library and compiled the Zhanguo Ce and the Biographies of Exemplary Women.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   }
+  }
+ },
+ {
+  "key": "liu-xin",
+  "type": "person",
+  "title": "Liu Xin",
+  "time": "c.-49..23",
+  "summary": "Son of Liu Xiang, bibliographer and astronomer, who worked for Wang Mang.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "liu-clan"
+   }
+  }
+ },
+ {
+  "key": "su-wu",
+  "type": "person",
+  "title": "Su Wu",
+  "time": "c.-139..-59",
+  "summary": "Han envoy held by the Xiongnu for nineteen years, herding sheep by Lake Baikal without giving up his staff of office.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-ling",
+  "type": "person",
+  "title": "Li Ling",
+  "time": "c.-133..-73",
+  "summary": "Grandson of Li Guang who surrendered to the Xiongnu in 99 BC; Sima Qian's defence of him cost the historian his manhood.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zheng-ji",
+  "type": "person",
+  "title": "Zheng Ji",
+  "time": "c.-109..-48",
+  "summary": "First Protector-General of the Western Regions, from 60 BC.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chen-tang",
+  "type": "person",
+  "title": "Chen Tang",
+  "time": "c.-79..c.-5",
+  "summary": "Officer who, forging an imperial order, led an army to the Talas and killed the chanyu Zhizhi in 36 BC.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wang-zhaojun",
+  "type": "person",
+  "title": "Wang Zhaojun",
+  "time": "c.-51..c.-14",
+  "summary": "Palace lady married to the chanyu Huhanye in 33 BC, one of the Four Beauties of Chinese legend; her death date is unknown.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "huyandi-chanyu",
+  "type": "person",
+  "title": "Huyandi Chanyu",
+  "time": "c.-109..-67",
+  "summary": "Chanyu under whom the Xiongnu lost ground to Han and to their own subject peoples.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "luanti-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "chanyu"
+     },
+     "time": "-84..-67"
+    }
+   ]
+  }
+ },
+ {
+  "key": "huhanye-chanyu",
+  "type": "person",
+  "title": "Huhanye Chanyu",
+  "time": "c.-89..-30",
+  "summary": "Chanyu who, beaten by his brother Zhizhi, submitted to Han in 51 BC and married Wang Zhaojun.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "luanti-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "chanyu"
+     },
+     "time": "-57..-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zhizhi-chanyu",
+  "type": "person",
+  "title": "Zhizhi Chanyu",
+  "time": "c.-94..-35",
+  "summary": "Elder brother and rival of Huhanye who moved west to the Talas and was killed by Chen Tang.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "luanti-clan"
+   }
+  },
+  "tags": [
+   "birth-estimated"
+  ]
  }
 ]

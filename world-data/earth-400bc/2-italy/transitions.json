@@ -20,5 +20,38 @@
    "roman-republic"
   ],
   "event": "roman-capture-of-volsinii"
+ },
+ {
+  "kind": "absorption",
+  "date": "-88",
+  "before": [
+   "tarquinii-state"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "social-war"
+ },
+ {
+  "kind": "absorption",
+  "date": "-88",
+  "before": [
+   "caere-state"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "social-war"
+ },
+ {
+  "kind": "absorption",
+  "date": "-48",
+  "before": [
+   "massalia-state"
+  ],
+  "after": [
+   "roman-republic"
+  ],
+  "event": "siege-of-massalia"
  }
 ]

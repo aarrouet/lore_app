@@ -4,14 +4,14 @@
   "place": "tarquinii",
   "holder": "tarquinii-state",
   "strength": "direct",
-  "time": "c.-899.."
+  "time": "c.-899..-88"
  },
  {
   "layer": "control",
   "place": "caere",
   "holder": "caere-state",
   "strength": "direct",
-  "time": "c.-899.."
+  "time": "c.-899..-88"
  },
  {
   "layer": "control",
@@ -39,6 +39,30 @@
   "place": "massalia",
   "holder": "massalia-state",
   "strength": "direct",
-  "time": "-599.."
+  "time": "-599..-48-08"
+ },
+ {
+  "layer": "control",
+  "place": "tarquinii",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-87..",
+  "event": "social-war"
+ },
+ {
+  "layer": "control",
+  "place": "caere",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-87..",
+  "event": "social-war"
+ },
+ {
+  "layer": "control",
+  "place": "massalia",
+  "holder": "roman-republic",
+  "strength": "direct",
+  "time": "-48-09..",
+  "event": "siege-of-massalia"
  }
 ]
