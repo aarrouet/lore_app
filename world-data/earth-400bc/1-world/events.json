@@ -22434,5 +22434,1822 @@
     "role": "patron"
    }
   ]
+ },
+ {
+  "key": "fifth-century-ad",
+  "type": "era",
+  "title": "The Fifth Century AD",
+  "time": "401..500",
+  "summary": "The century of the fall of the western Roman Empire, Attila, the councils of Ephesus and Chalcedon, the late Guptas and the Northern and Southern Dynasties.",
+  "importance": 10
+ },
+ {
+  "key": "migration-period",
+  "type": "era",
+  "title": "Migration Period",
+  "time": "c.375..568",
+  "summary": "The age when Germanic, Hunnic and other peoples moved into the Roman world and founded kingdoms on its ruins.",
+  "importance": 8
+ },
+ {
+  "key": "northern-and-southern-dynasties",
+  "type": "era",
+  "title": "Northern and Southern Dynasties",
+  "time": "420..589",
+  "summary": "China divided between the Northern Wei and its successors and the southern dynasties of Song, Qi, Liang and Chen.",
+  "importance": 8
+ },
+ {
+  "key": "kofun-period",
+  "type": "era",
+  "title": "Kofun period",
+  "time": "c.250..538",
+  "summary": "Age of the great keyhole tombs of Japan and the rise of the Yamato kings.",
+  "importance": 6
+ },
+ {
+  "key": "battle-of-pollentia",
+  "type": "event",
+  "title": "Battle of Pollentia",
+  "time": "402-04-07",
+  "summary": "Stilicho attacked Alaric's Goths on Easter Day, capturing his family and baggage; Alaric withdrew from Italy.",
+  "importance": 5,
+  "location": "pollentia",
+  "participants": [
+   {
+    "key": "stilicho",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "alaric-i",
+    "role": "commander",
+    "side": "Goths"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Goths",
+    "result": "withdrew"
+   }
+  ]
+ },
+ {
+  "key": "court-moves-to-ravenna",
+  "type": "event",
+  "title": "Court moves to Ravenna",
+  "time": "402",
+  "summary": "Frightened by Alaric, Honorius moved the western court from Milan to marsh-protected Ravenna.",
+  "importance": 6,
+  "location": "ravenna",
+  "participants": [
+   {
+    "key": "honorius",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-faesulae",
+  "type": "event",
+  "title": "Battle of Faesulae",
+  "time": "406-08-24",
+  "summary": "Stilicho surrounded Radagaisus' horde above Florence, starved it and executed its king; 12,000 Goths joined the Roman army.",
+  "importance": 5,
+  "location": "faesulae",
+  "participants": [
+   {
+    "key": "stilicho",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Radagaisus' Goths",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "crossing-of-the-rhine",
+  "type": "event",
+  "title": "Crossing of the Rhine",
+  "time": "407-01-01",
+  "summary": "Vandals, Alans and Sueves crossed the frozen Rhine near Mainz and plundered Gaul for three years before passing into Spain.",
+  "importance": 8,
+  "location": "gaul",
+  "body": "The traditional date is the last day of 406; some historians argue for 405."
+ },
+ {
+  "key": "execution-of-stilicho",
+  "type": "event",
+  "title": "Execution of Stilicho",
+  "time": "408-08-23",
+  "summary": "Accused of plotting with Alaric, Stilicho was beheaded at Ravenna; Roman troops then massacred the families of barbarian soldiers, who went over to Alaric.",
+  "importance": 6,
+  "location": "ravenna",
+  "participants": [
+   {
+    "key": "stilicho",
+    "role": "the person"
+   },
+   {
+    "key": "honorius",
+    "role": "executioner"
+   }
+  ]
+ },
+ {
+  "key": "gothic-capture-of-rome",
+  "type": "event",
+  "title": "Goths take Rome (410)",
+  "time": "410-08-25",
+  "summary": "After three sieges Alaric's Goths entered Rome through the Salarian Gate and plundered it for three days, the first capture of the city by a foreign enemy in 800 years.",
+  "importance": 9,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "alaric-i",
+    "role": "commander",
+    "side": "Goths"
+   },
+   {
+    "key": "honorius",
+    "role": "ruler",
+    "side": "Rome"
+   },
+   {
+    "key": "galla-placidia",
+    "role": "captive",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goths",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "body": "The Goths spared the churches and those who took refuge in them. The shock across the empire was enormous; [[jerome]] wrote from Bethlehem that 'the city which took the whole world is itself taken', and [[augustine]] began [[city-of-god|The City of God]] to answer pagans who blamed the Christians. Alaric died later that year in southern Italy and was buried, legend says, in the bed of the river Busento."
+ },
+ {
+  "key": "death-of-alaric",
+  "type": "event",
+  "title": "Death of Alaric",
+  "time": "410",
+  "summary": "Alaric died of fever at Cosenza while planning to cross to Africa.",
+  "importance": 5,
+  "location": "magna-graecia",
+  "participants": [
+   {
+    "key": "alaric-i",
+    "role": "the person"
+   },
+   {
+    "key": "ataulf",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "end-of-roman-britain",
+  "type": "event",
+  "title": "End of Roman rule in Britain",
+  "time": "410",
+  "summary": "Britain, stripped of troops by usurpers, threw out the Roman officials; Honorius told the cities to look to their own defence.",
+  "importance": 7,
+  "status": "draft",
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "honorius",
+    "role": "ruler"
+   }
+  ],
+  "body": "The 'Rescript of Honorius' may in fact have been addressed to Bruttium in Italy, not Britain."
+ },
+ {
+  "key": "pelagian-controversy",
+  "type": "event",
+  "title": "Pelagian controversy",
+  "time": "411..431",
+  "summary": "Augustine and others attacked Pelagius' teaching on free will; councils and popes condemned it.",
+  "importance": 6,
+  "location": "carthaginian-africa",
+  "participants": [
+   {
+    "key": "augustine",
+    "role": "opponent"
+   },
+   {
+    "key": "pelagius",
+    "role": "instigator"
+   },
+   {
+    "key": "jerome",
+    "role": "opponent"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-hypatia",
+  "type": "event",
+  "title": "Murder of Hypatia",
+  "time": "415-03",
+  "summary": "A Christian mob dragged the philosopher Hypatia from her carriage in Alexandria and tore her to pieces, amid a feud between Bishop Cyril and the prefect.",
+  "importance": 7,
+  "location": "alexandria",
+  "participants": [
+   {
+    "key": "hypatia",
+    "role": "victim"
+   },
+   {
+    "key": "cyril-of-alexandria",
+    "role": "accused"
+   }
+  ],
+  "ends": [
+   "hypatia"
+  ]
+ },
+ {
+  "key": "visigoths-settled-in-aquitaine",
+  "type": "event",
+  "title": "Visigoths settled in Aquitaine",
+  "time": "418",
+  "summary": "Constantius settled the Visigoths as federates in the Garonne valley, the start of the kingdom of Toulouse.",
+  "importance": 7,
+  "location": "aquitaine",
+  "participants": [
+   {
+    "key": "constantius-iii",
+    "role": "signatory"
+   },
+   {
+    "key": "wallia",
+    "role": "signatory"
+   }
+  ],
+  "starts": [
+   "visigothic-kingdom"
+  ],
+  "ends": [
+   "goths"
+  ]
+ },
+ {
+  "key": "vandal-crossing-to-africa",
+  "type": "event",
+  "title": "Vandal crossing to Africa",
+  "time": "429-05",
+  "summary": "Gaiseric ferried some 80,000 Vandals and Alans across the Strait of Gibraltar into Roman Africa.",
+  "importance": 8,
+  "location": "mauretania-region",
+  "participants": [
+   {
+    "key": "gaiseric",
+    "role": "leader"
+   }
+  ],
+  "starts": [
+   "vandal-kingdom"
+  ]
+ },
+ {
+  "key": "siege-of-hippo",
+  "type": "event",
+  "title": "Siege of Hippo",
+  "time": "430-05..431-07",
+  "summary": "The Vandals besieged Hippo for fourteen months; Augustine died in the third month.",
+  "importance": 6,
+  "location": "hippo-regius",
+  "participants": [
+   {
+    "key": "gaiseric",
+    "role": "commander",
+    "side": "Vandals"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vandals",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-augustine",
+  "type": "event",
+  "title": "Death of Augustine",
+  "time": "430-08-28",
+  "summary": "Augustine died at Hippo during the siege, reciting the penitential psalms written on his wall.",
+  "importance": 7,
+  "location": "hippo-regius",
+  "participants": [
+   {
+    "key": "augustine",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "council-of-ephesus",
+  "type": "event",
+  "title": "Council of Ephesus",
+  "time": "431-06-22..431-07-31",
+  "summary": "Cyril's council condemned Nestorius and proclaimed Mary Theotokos, 'Mother of God'.",
+  "importance": 8,
+  "location": "ephesus",
+  "participants": [
+   {
+    "key": "cyril-of-alexandria",
+    "role": "president"
+   },
+   {
+    "key": "nestorius",
+    "role": "condemned"
+   },
+   {
+    "key": "theodosius-ii",
+    "role": "convener"
+   }
+  ]
+ },
+ {
+  "key": "mission-of-patrick",
+  "type": "event",
+  "title": "Mission of Patrick",
+  "time": "c.432..c.461",
+  "summary": "Patrick worked as bishop in Ireland, baptising and ordaining clergy; later legend added the shamrock and the snakes.",
+  "importance": 7,
+  "status": "draft",
+  "location": "hibernia",
+  "participants": [
+   {
+    "key": "patrick",
+    "role": "missionary"
+   }
+  ]
+ },
+ {
+  "key": "huns-destroy-the-burgundians",
+  "type": "event",
+  "title": "Huns destroy the Burgundians",
+  "time": "437",
+  "summary": "Hunnic allies of Aetius destroyed the Burgundian kingdom on the Rhine and killed King Gundahar, the story behind the Nibelungenlied.",
+  "importance": 6,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "gundahar",
+    "role": "victim"
+   },
+   {
+    "key": "flavius-aetius",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "gundahar"
+  ]
+ },
+ {
+  "key": "theodosian-code-issued",
+  "type": "event",
+  "title": "Theodosian Code issued",
+  "time": "438-02-16",
+  "summary": "Theodosius II published the code of imperial laws, accepted by the western senate the same year.",
+  "importance": 7,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "theodosius-ii",
+    "role": "issuer"
+   },
+   {
+    "key": "valentinian-iii",
+    "role": "co-issuer"
+   }
+  ],
+  "things": [
+   {
+    "key": "theodosian-code",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "vandal-capture-of-carthage",
+  "type": "event",
+  "title": "Vandals take Carthage",
+  "time": "439-10-20",
+  "summary": "Gaiseric seized Carthage by surprise in peacetime, taking the richest province of the west and its fleet.",
+  "importance": 8,
+  "location": "carthage",
+  "participants": [
+   {
+    "key": "gaiseric",
+    "role": "commander",
+    "side": "Vandals"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vandals",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "attilas-balkan-campaigns",
+  "type": "event",
+  "title": "Attila's Balkan campaigns",
+  "time": "441..447",
+  "summary": "The Huns sacked Naissus, Sirmium and dozens of cities and forced Constantinople to triple its tribute.",
+  "importance": 7,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "attila",
+    "role": "commander",
+    "side": "Huns"
+   },
+   {
+    "key": "bleda",
+    "role": "commander",
+    "side": "Huns"
+   },
+   {
+    "key": "theodosius-ii",
+    "role": "ruler",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Huns",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "paid tribute"
+   }
+  ],
+  "places": [
+   {
+    "key": "naissus",
+    "role": "sacked"
+   },
+   {
+    "key": "sirmium",
+    "role": "sacked"
+   }
+  ]
+ },
+ {
+  "key": "embassy-to-attila",
+  "type": "event",
+  "title": "Embassy of Priscus to Attila",
+  "time": "449",
+  "summary": "Priscus went with an embassy to Attila's court on the Hungarian plain and left the only eyewitness account of the Huns.",
+  "importance": 6,
+  "location": "danube",
+  "participants": [
+   {
+    "key": "priscus",
+    "role": "envoy"
+   },
+   {
+    "key": "attila",
+    "role": "host"
+   },
+   {
+    "key": "orestes",
+    "role": "secretary"
+   }
+  ]
+ },
+ {
+  "key": "second-council-of-ephesus",
+  "type": "event",
+  "title": "Second Council of Ephesus",
+  "time": "449-08",
+  "summary": "Dioscorus' council restored Eutyches and roughed up the papal legates; Leo called it the 'Robber Council'.",
+  "importance": 5,
+  "location": "ephesus",
+  "participants": [
+   {
+    "key": "dioscorus-of-alexandria",
+    "role": "president"
+   },
+   {
+    "key": "pope-leo-i",
+    "role": "opponent"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-avarayr",
+  "type": "event",
+  "title": "Battle of Avarayr",
+  "time": "451-06-02",
+  "summary": "Vardan Mamikonian's Armenians lost to the Persian army and Vardan died, but the resistance won Armenia the right to keep its faith.",
+  "importance": 7,
+  "location": "avarayr",
+  "participants": [
+   {
+    "key": "vardan-mamikonian",
+    "role": "commander",
+    "side": "Armenians",
+    "outcome": "killed"
+   },
+   {
+    "key": "yazdegerd-ii",
+    "role": "ruler",
+    "side": "Persians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persians",
+    "result": "won"
+   },
+   {
+    "name": "Armenians",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "vardan-mamikonian"
+  ]
+ },
+ {
+  "key": "attilas-invasion-of-gaul",
+  "type": "event",
+  "title": "Attila's invasion of Gaul",
+  "time": "451-03..451-07",
+  "summary": "Attila crossed the Rhine with Huns, Gepids and Ostrogoths, sacked Metz and besieged Orléans until Aetius and the Visigoths came.",
+  "importance": 8,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "attila",
+    "role": "commander",
+    "side": "Huns"
+   },
+   {
+    "key": "flavius-aetius",
+    "role": "commander",
+    "side": "Romans and allies"
+   },
+   {
+    "key": "theodoric-i",
+    "role": "commander",
+    "side": "Romans and allies"
+   },
+   {
+    "key": "genevieve",
+    "role": "witness"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Romans and allies",
+    "result": "held"
+   },
+   {
+    "name": "Huns",
+    "result": "withdrew"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-catalaunian-plains",
+  "type": "event",
+  "title": "Battle of the Catalaunian Plains",
+  "time": "451-06-21",
+  "summary": "Aetius, Theodoric I and their allies fought Attila to a bloody standstill in Champagne; Theodoric was killed and Attila withdrew.",
+  "importance": 9,
+  "location": "catalaunian-fields",
+  "parent": "attilas-invasion-of-gaul",
+  "participants": [
+   {
+    "key": "flavius-aetius",
+    "role": "commander",
+    "side": "Romans and allies"
+   },
+   {
+    "key": "theodoric-i",
+    "role": "commander",
+    "side": "Romans and allies",
+    "outcome": "killed"
+   },
+   {
+    "key": "attila",
+    "role": "commander",
+    "side": "Huns"
+   },
+   {
+    "key": "ardaric",
+    "role": "officer",
+    "side": "Huns"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Romans and allies",
+    "result": "won"
+   },
+   {
+    "name": "Huns",
+    "result": "withdrew"
+   }
+  ],
+  "ends": [
+   "theodoric-i"
+  ],
+  "body": "The date is traditional (20 June in the Julian calendar); some argue for September. Ancient writers' figure of 165,000 dead is impossible."
+ },
+ {
+  "key": "council-of-chalcedon",
+  "type": "event",
+  "title": "Council of Chalcedon",
+  "time": "451-10-09..451-11-02",
+  "summary": "Some 520 bishops defined Christ as one person 'in two natures', deposed Dioscorus and raised Constantinople to equal Rome; Egypt and Syria largely rejected it.",
+  "importance": 9,
+  "location": "chalcedon",
+  "participants": [
+   {
+    "key": "marcian",
+    "role": "convener"
+   },
+   {
+    "key": "pulcheria",
+    "role": "convener"
+   },
+   {
+    "key": "pope-leo-i",
+    "role": "author of the Tome"
+   },
+   {
+    "key": "dioscorus-of-alexandria",
+    "role": "deposed"
+   }
+  ],
+  "things": [
+   {
+    "key": "tome-of-leo",
+    "role": "acclaimed"
+   }
+  ],
+  "starts": [
+   "miaphysite-church"
+  ]
+ },
+ {
+  "key": "attilas-invasion-of-italy",
+  "type": "event",
+  "title": "Attila's invasion of Italy",
+  "time": "452",
+  "summary": "Attila razed Aquileia and took Milan; he withdrew after meeting Pope Leo and other envoys on the Mincio, his army also stricken by famine and disease.",
+  "importance": 7,
+  "location": "cisalpine-gaul",
+  "participants": [
+   {
+    "key": "attila",
+    "role": "commander",
+    "side": "Huns"
+   },
+   {
+    "key": "pope-leo-i",
+    "role": "envoy",
+    "side": "Rome"
+   },
+   {
+    "key": "valentinian-iii",
+    "role": "ruler",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Huns",
+    "result": "withdrew"
+   },
+   {
+    "name": "Rome",
+    "result": "paid"
+   }
+  ],
+  "places": [
+   {
+    "key": "aquileia",
+    "role": "razed"
+   }
+  ]
+ },
+ {
+  "key": "death-of-attila",
+  "type": "event",
+  "title": "Death of Attila",
+  "time": "453",
+  "summary": "Attila died of a burst artery on his wedding night with Ildico; his sons divided his people.",
+  "importance": 8,
+  "location": "danube",
+  "participants": [
+   {
+    "key": "attila",
+    "role": "the person"
+   },
+   {
+    "key": "ellac",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-nedao",
+  "type": "event",
+  "title": "Battle of Nedao",
+  "time": "454",
+  "summary": "The Gepids under Ardaric and other subject peoples beat the sons of Attila; Ellac fell and the Hunnic empire collapsed.",
+  "importance": 7,
+  "location": "nedao",
+  "participants": [
+   {
+    "key": "ardaric",
+    "role": "commander",
+    "side": "Gepids and allies"
+   },
+   {
+    "key": "ellac",
+    "role": "commander",
+    "side": "Huns",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Gepids and allies",
+    "result": "won"
+   },
+   {
+    "name": "Huns",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "gepids"
+  ],
+  "ends": [
+   "ellac"
+  ]
+ },
+ {
+  "key": "murder-of-aetius",
+  "type": "event",
+  "title": "Murder of Aetius",
+  "time": "454-09-22",
+  "summary": "Valentinian III struck down Aetius with his own sword in the palace; 'you have cut off your right hand with your left', a courtier told him.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "flavius-aetius",
+    "role": "victim"
+   },
+   {
+    "key": "valentinian-iii",
+    "role": "assassin"
+   }
+  ],
+  "ends": [
+   "flavius-aetius"
+  ]
+ },
+ {
+  "key": "assassination-of-valentinian-iii",
+  "type": "event",
+  "title": "Assassination of Valentinian III",
+  "time": "455-03-17",
+  "summary": "Two of Aetius' guardsmen killed Valentinian on the Campus Martius, ending the Theodosian line in the west.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "valentinian-iii",
+    "role": "victim"
+   },
+   {
+    "key": "petronius-maximus",
+    "role": "instigator"
+   }
+  ],
+  "ends": [
+   "valentinian-iii"
+  ]
+ },
+ {
+  "key": "vandal-capture-of-rome",
+  "type": "event",
+  "title": "Vandals take Rome (455)",
+  "time": "455-06-03",
+  "summary": "Gaiseric's Vandals plundered Rome for two weeks, carrying off the empress, her daughters and the treasures of the Temple of Jerusalem.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "gaiseric",
+    "role": "commander",
+    "side": "Vandals"
+   },
+   {
+    "key": "pope-leo-i",
+    "role": "negotiator",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vandals",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ],
+  "body": "Pope Leo persuaded Gaiseric to spare the city from burning and massacre. The word 'vandalism' was coined in 1794 from this event."
+ },
+ {
+  "key": "battle-of-cap-bon",
+  "type": "event",
+  "title": "Battle of Cape Bon",
+  "time": "468",
+  "summary": "The great eastern and western expedition against Carthage, some 1,100 ships under Basiliscus, was burned by Vandal fire ships.",
+  "importance": 7,
+  "location": "cap-bon",
+  "participants": [
+   {
+    "key": "basiliscus",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "gaiseric",
+    "role": "commander",
+    "side": "Vandals"
+   },
+   {
+    "key": "leo-i",
+    "role": "ruler",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vandals",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "conquests-of-euric",
+  "type": "event",
+  "title": "Conquests of Euric",
+  "time": "466..477",
+  "summary": "Euric threw off Roman alliance and took Provence, the Auvergne and most of Spain.",
+  "importance": 6,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "euric",
+    "role": "commander",
+    "side": "Visigoths"
+   },
+   {
+    "key": "sidonius-apollinaris",
+    "role": "defender",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Visigoths",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "deposition-of-romulus-augustulus",
+  "type": "event",
+  "title": "Deposition of Romulus Augustulus",
+  "time": "476-09-04",
+  "summary": "Odoacer, raised king by the barbarian troops in Italy, killed Orestes, sent the boy emperor into retirement and returned the imperial regalia to Constantinople.",
+  "importance": 10,
+  "location": "ravenna",
+  "participants": [
+   {
+    "key": "odoacer",
+    "role": "usurper"
+   },
+   {
+    "key": "romulus-augustulus",
+    "role": "victim"
+   },
+   {
+    "key": "zeno",
+    "role": "recipient"
+   }
+  ],
+  "starts": [
+   "kingdom-of-odoacer"
+  ],
+  "ends": [
+   "western-roman-empire"
+  ],
+  "body": "Contemporaries hardly noticed a break: [[julius-nepos]] was still recognised as emperor by Constantinople until 480, and Odoacer ruled in the name of [[zeno]]. The date became the conventional end of the western Roman Empire and of antiquity only later."
+ },
+ {
+  "key": "death-of-gaiseric",
+  "type": "event",
+  "title": "Death of Gaiseric",
+  "time": "477-01-25",
+  "summary": "Gaiseric died after almost fifty years as king, having made peace with Zeno.",
+  "importance": 5,
+  "location": "carthage",
+  "participants": [
+   {
+    "key": "gaiseric",
+    "role": "the person"
+   },
+   {
+    "key": "huneric",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-soissons",
+  "type": "event",
+  "title": "Battle of Soissons",
+  "time": "486",
+  "summary": "Clovis beat Syagrius, the last Roman ruler of northern Gaul, who fled to the Visigoths and was handed back and killed.",
+  "importance": 7,
+  "location": "soissons",
+  "participants": [
+   {
+    "key": "clovis-i",
+    "role": "commander",
+    "side": "Franks"
+   },
+   {
+    "key": "syagrius",
+    "role": "commander",
+    "side": "Romans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Romans",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "domain-of-soissons"
+  ]
+ },
+ {
+  "key": "ostrogothic-conquest-of-italy",
+  "type": "event",
+  "title": "Ostrogothic conquest of Italy",
+  "time": "489-08..493-03-16",
+  "summary": "Sent by Zeno, Theodoric led the Ostrogoths into Italy, beat Odoacer on the Isonzo and at Verona, besieged Ravenna for three years and killed Odoacer at a banquet.",
+  "importance": 8,
+  "location": "cisalpine-gaul",
+  "participants": [
+   {
+    "key": "theodoric-the-great",
+    "role": "commander",
+    "side": "Ostrogoths"
+   },
+   {
+    "key": "odoacer",
+    "role": "commander",
+    "side": "Odoacer",
+    "outcome": "killed"
+   },
+   {
+    "key": "zeno",
+    "role": "sponsor",
+    "side": "Ostrogoths"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ostrogoths",
+    "result": "won"
+   },
+   {
+    "name": "Odoacer",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "ostrogothic-kingdom"
+  ],
+  "ends": [
+   "kingdom-of-odoacer",
+   "odoacer"
+  ]
+ },
+ {
+  "key": "siege-of-ravenna-490",
+  "type": "event",
+  "title": "Siege of Ravenna",
+  "time": "490..493-03-05",
+  "summary": "Theodoric besieged Odoacer in Ravenna until a bishop arranged a power-sharing treaty; ten days later Theodoric killed him with his own hand.",
+  "importance": 6,
+  "location": "ravenna",
+  "parent": "ostrogothic-conquest-of-italy",
+  "participants": [
+   {
+    "key": "theodoric-the-great",
+    "role": "commander",
+    "side": "Ostrogoths"
+   },
+   {
+    "key": "odoacer",
+    "role": "commander",
+    "side": "Odoacer"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ostrogoths",
+    "result": "won"
+   },
+   {
+    "name": "Odoacer",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "henotikon-and-acacian-schism",
+  "type": "event",
+  "title": "Acacian schism",
+  "time": "484..519",
+  "summary": "Rome excommunicated Patriarch Acacius over Zeno's Henotikon, splitting the churches of Rome and Constantinople for 35 years.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "zeno",
+    "role": "instigator"
+   }
+  ],
+  "things": [
+   {
+    "key": "henotikon",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tolbiac",
+  "type": "event",
+  "title": "Battle of Tolbiac",
+  "time": "c.496",
+  "summary": "Clovis beat the Alamanni; Gregory of Tours says that he prayed to Clotilde's God in the battle and was baptised afterwards.",
+  "importance": 6,
+  "status": "draft",
+  "location": "tolbiac",
+  "participants": [
+   {
+    "key": "clovis-i",
+    "role": "commander",
+    "side": "Franks"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Alamanni",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "baptism-of-clovis",
+  "type": "event",
+  "title": "Baptism of Clovis",
+  "time": "c.496",
+  "summary": "Remigius baptised Clovis and 3,000 of his warriors at Reims, making the Franks Catholic rather than Arian; the year is disputed between 496 and 508.",
+  "importance": 8,
+  "status": "draft",
+  "location": "belgica",
+  "participants": [
+   {
+    "key": "clovis-i",
+    "role": "convert"
+   },
+   {
+    "key": "remigius",
+    "role": "baptiser"
+   },
+   {
+    "key": "clotilde",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "simeon-climbs-his-pillar",
+  "type": "event",
+  "title": "Simeon climbs his pillar",
+  "time": "c.423",
+  "summary": "Simeon began living on a pillar near Aleppo, raising it over the years to some 15 metres.",
+  "importance": 5,
+  "status": "draft",
+  "location": "syria",
+  "participants": [
+   {
+    "key": "simeon-stylites",
+    "role": "ascetic"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-theodosian-walls",
+  "type": "event",
+  "title": "Building of the Theodosian Walls",
+  "time": "413..447",
+  "summary": "The prefect Anthemius built new land walls for Constantinople; after an earthquake in 447 they were rebuilt in sixty days as Attila approached.",
+  "importance": 7,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "theodosius-ii",
+    "role": "ruler"
+   }
+  ],
+  "places": [
+   {
+    "key": "theodosian-walls",
+    "role": "built"
+   }
+  ]
+ },
+ {
+  "key": "armenian-alphabet-created",
+  "type": "event",
+  "title": "Creation of the Armenian alphabet",
+  "time": "405",
+  "summary": "Mesrop Mashtots devised an alphabet for Armenian and began translating the Bible.",
+  "importance": 6,
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "mesrop-mashtots",
+    "role": "inventor"
+   }
+  ],
+  "things": [
+   {
+    "key": "armenian-alphabet",
+    "role": "created"
+   }
+  ]
+ },
+ {
+  "key": "synod-of-seleucia-ctesiphon",
+  "type": "event",
+  "title": "Synod of Seleucia-Ctesiphon",
+  "time": "410",
+  "summary": "With Yazdegerd I's blessing the bishops of Persia accepted Nicaea and organised their church under the bishop of the capital.",
+  "importance": 6,
+  "location": "ctesiphon",
+  "participants": [
+   {
+    "key": "yazdegerd-i",
+    "role": "patron"
+   }
+  ],
+  "starts": [
+   "church-of-the-east"
+  ]
+ },
+ {
+  "key": "end-of-the-armenian-kingdom",
+  "type": "event",
+  "title": "End of the Armenian monarchy",
+  "time": "428",
+  "summary": "At the request of Armenian nobles Bahram V deposed the last Arsacid king and placed Persarmenia under a Persian governor.",
+  "importance": 6,
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "bahram-v",
+    "role": "ruler"
+   }
+  ],
+  "ends": [
+   "kingdom-of-armenia"
+  ]
+ },
+ {
+  "key": "battle-of-herat-484",
+  "type": "event",
+  "title": "Defeat of Peroz",
+  "time": "484",
+  "summary": "Peroz invaded the Hephthalite lands and was killed with most of his army, after which Persia paid the Hephthalites tribute.",
+  "importance": 6,
+  "location": "aria",
+  "participants": [
+   {
+    "key": "peroz-i",
+    "role": "commander",
+    "side": "Persians",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hephthalites",
+    "result": "won"
+   },
+   {
+    "name": "Persians",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "peroz-i"
+  ]
+ },
+ {
+  "key": "mazdakite-movement",
+  "type": "event",
+  "title": "Mazdakite movement",
+  "time": "c.488..c.528",
+  "summary": "Mazdak's preaching of equality won Kavad I's support and led to seizures of noble estates, until Khosrow crushed it.",
+  "importance": 6,
+  "status": "draft",
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "mazdak",
+    "role": "leader"
+   },
+   {
+    "key": "kavad-i",
+    "role": "patron"
+   }
+  ],
+  "starts": [
+   "mazdakism"
+  ]
+ },
+ {
+  "key": "gupta-conquest-of-the-western-satraps",
+  "type": "event",
+  "title": "Gupta conquest of the Western Satraps",
+  "time": "c.395..c.415",
+  "summary": "Chandragupta II ended Saka rule at Ujjain, giving the Guptas the ports of the Arabian Sea.",
+  "importance": 6,
+  "status": "draft",
+  "location": "western-india",
+  "participants": [
+   {
+    "key": "chandragupta-ii",
+    "role": "commander",
+    "side": "Guptas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Guptas",
+    "result": "won"
+   },
+   {
+    "name": "Western Satraps",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "western-satraps"
+  ]
+ },
+ {
+  "key": "founding-of-nalanda",
+  "type": "event",
+  "title": "Establishment of Nalanda",
+  "time": "c.427",
+  "summary": "A Buddhist monastery was founded at Nalanda, traditionally by Kumaragupta I; it grew into the greatest university of Asia.",
+  "importance": 7,
+  "status": "draft",
+  "location": "nalanda",
+  "participants": [
+   {
+    "key": "kumaragupta-i",
+    "role": "patron"
+   }
+  ],
+  "places": [
+   {
+    "key": "nalanda",
+    "role": "founded"
+   }
+  ]
+ },
+ {
+  "key": "first-hunnic-invasion-of-india",
+  "type": "event",
+  "title": "First Hunnic invasion of India",
+  "time": "c.455..c.460",
+  "summary": "Skandagupta beat back the Huns, as his Bhitari pillar records, at great cost to the treasury.",
+  "importance": 6,
+  "status": "draft",
+  "location": "punjab",
+  "participants": [
+   {
+    "key": "skandagupta",
+    "role": "commander",
+    "side": "Guptas"
+   },
+   {
+    "key": "khingila",
+    "role": "commander",
+    "side": "Huns"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Guptas",
+    "result": "won"
+   },
+   {
+    "name": "Huns",
+    "result": "withdrew"
+   }
+  ]
+ },
+ {
+  "key": "aryabhatiya-written",
+  "type": "event",
+  "title": "Aryabhata writes the Aryabhatiya",
+  "time": "499",
+  "summary": "At 23 Aryabhata completed his treatise at Kusumapura, proposing that the Earth turns on its axis.",
+  "importance": 7,
+  "location": "pataliputra",
+  "participants": [
+   {
+    "key": "aryabhata",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "aryabhatiya",
+    "role": "written"
+   }
+  ]
+ },
+ {
+  "key": "kashyapa-builds-sigiriya",
+  "type": "event",
+  "title": "Kashyapa builds Sigiriya",
+  "time": "477..495",
+  "summary": "Having walled up his father, Kashyapa built a palace on Sigiriya rock; his brother Moggallana beat him in 495.",
+  "importance": 5,
+  "location": "sigiriya",
+  "participants": [
+   {
+    "key": "kashyapa-i",
+    "role": "builder"
+   }
+  ],
+  "places": [
+   {
+    "key": "sigiriya",
+    "role": "built"
+   }
+  ]
+ },
+ {
+  "key": "liu-yu-conquers-southern-yan",
+  "type": "event",
+  "title": "Liu Yu conquers Southern Yan",
+  "time": "409..410-03",
+  "summary": "Liu Yu besieged Guanggu and destroyed Southern Yan.",
+  "importance": 5,
+  "location": "shandong",
+  "participants": [
+   {
+    "key": "liu-yu",
+    "role": "commander",
+    "side": "Jin"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jin",
+    "result": "won"
+   },
+   {
+    "name": "Southern Yan",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "southern-yan"
+  ]
+ },
+ {
+  "key": "liu-yus-northern-expedition",
+  "type": "event",
+  "title": "Liu Yu's northern expedition",
+  "time": "416..417",
+  "summary": "Liu Yu retook Luoyang and Chang'an and destroyed Later Qin, but Chang'an was lost to Xia the next year.",
+  "importance": 6,
+  "location": "guanzhong",
+  "participants": [
+   {
+    "key": "liu-yu",
+    "role": "commander",
+    "side": "Jin"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jin",
+    "result": "won"
+   },
+   {
+    "name": "Later Qin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "liu-yu-founds-song",
+  "type": "event",
+  "title": "Liu Yu founds the Song dynasty",
+  "time": "420-07-11",
+  "summary": "Emperor Gong of Jin abdicated to Liu Yu, who founded the Song dynasty at Jiankang.",
+  "importance": 7,
+  "location": "jianye",
+  "participants": [
+   {
+    "key": "liu-yu",
+    "role": "founder"
+   },
+   {
+    "key": "emperor-gong-of-jin",
+    "role": "abdicator"
+   }
+  ],
+  "starts": [
+   "liu-song"
+  ],
+  "ends": [
+   "jin-dynasty"
+  ]
+ },
+ {
+  "key": "goguryeo-moves-to-pyongyang",
+  "type": "event",
+  "title": "Goguryeo moves its capital to Pyongyang",
+  "time": "427",
+  "summary": "King Jangsu moved the capital south from the Yalu to Pyongyang, turning towards the peninsula.",
+  "importance": 5,
+  "location": "pyongyang",
+  "participants": [
+   {
+    "key": "jangsu-of-goguryeo",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "northern-wei-unifies-the-north",
+  "type": "event",
+  "title": "Northern Wei unifies northern China",
+  "time": "439-10",
+  "summary": "Emperor Taiwu took Guzang and destroyed Northern Liang, the last of the Sixteen Kingdoms.",
+  "importance": 8,
+  "location": "hexi-corridor",
+  "participants": [
+   {
+    "key": "emperor-taiwu-of-northern-wei",
+    "role": "commander",
+    "side": "Northern Wei"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Northern Wei",
+    "result": "won"
+   },
+   {
+    "name": "Northern Liang",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "northern-liang"
+  ]
+ },
+ {
+  "key": "persecution-of-buddhism-446",
+  "type": "event",
+  "title": "Taiwu's persecution of Buddhism",
+  "time": "446..452",
+  "summary": "Urged by Cui Hao and Kou Qianzhi, Emperor Taiwu ordered monks killed and temples and images destroyed.",
+  "importance": 6,
+  "location": "guanzhong",
+  "participants": [
+   {
+    "key": "emperor-taiwu-of-northern-wei",
+    "role": "persecutor"
+   },
+   {
+    "key": "cui-hao",
+    "role": "instigator"
+   },
+   {
+    "key": "kou-qianzhi",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-cui-hao",
+  "type": "event",
+  "title": "Execution of Cui Hao",
+  "time": "450",
+  "summary": "Cui Hao and his clan were executed after his official history, carved on stone, offended the Tuoba nobles.",
+  "importance": 5,
+  "location": "pingcheng",
+  "participants": [
+   {
+    "key": "cui-hao",
+    "role": "the person"
+   },
+   {
+    "key": "emperor-taiwu-of-northern-wei",
+    "role": "executioner"
+   }
+  ]
+ },
+ {
+  "key": "wei-song-war-450",
+  "type": "event",
+  "title": "Wei–Song war of 450",
+  "time": "450..451",
+  "summary": "A Song offensive failed and Emperor Taiwu struck south to the Yangtze opposite Jiankang, wasting the Huai lands.",
+  "importance": 6,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "emperor-taiwu-of-northern-wei",
+    "role": "commander",
+    "side": "Northern Wei"
+   },
+   {
+    "key": "emperor-wen-of-liu-song",
+    "role": "ruler",
+    "side": "Song"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Northern Wei",
+    "result": "won"
+   },
+   {
+    "name": "Song",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "yungang-grottoes-begun",
+  "type": "event",
+  "title": "Yungang Grottoes begun",
+  "time": "460",
+  "summary": "Tanyao began carving five giant Buddhas near Pingcheng, said to represent the first five Wei emperors.",
+  "importance": 6,
+  "location": "yungang-grottoes",
+  "participants": [
+   {
+    "key": "tanyao",
+    "role": "founder"
+   },
+   {
+    "key": "emperor-wencheng-of-northern-wei",
+    "role": "patron"
+   }
+  ],
+  "places": [
+   {
+    "key": "yungang-grottoes",
+    "role": "founded"
+   }
+  ]
+ },
+ {
+  "key": "goguryeo-takes-hanseong",
+  "type": "event",
+  "title": "Goguryeo takes Hanseong",
+  "time": "475",
+  "summary": "Jangsu took the Baekje capital and killed King Gaero; Baekje moved south to Ungjin.",
+  "importance": 6,
+  "location": "hanseong",
+  "participants": [
+   {
+    "key": "jangsu-of-goguryeo",
+    "role": "commander",
+    "side": "Goguryeo"
+   },
+   {
+    "key": "gaero-of-baekje",
+    "role": "commander",
+    "side": "Baekje",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goguryeo",
+    "result": "won"
+   },
+   {
+    "name": "Baekje",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "gaero-of-baekje"
+  ]
+ },
+ {
+  "key": "letter-of-king-bu",
+  "type": "event",
+  "title": "Letter of King Bu of Wa",
+  "time": "478",
+  "summary": "King Bu of Wa sent the Song court a letter claiming the conquest of many countries and asking for titles over Korea.",
+  "importance": 5,
+  "status": "draft",
+  "location": "jianye",
+  "participants": [
+   {
+    "key": "king-bu-of-wa",
+    "role": "sender"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-southern-qi",
+  "type": "event",
+  "title": "Xiao Daocheng founds Southern Qi",
+  "time": "479-06",
+  "summary": "The general Xiao Daocheng forced the last Song emperor to abdicate.",
+  "importance": 6,
+  "location": "jianye",
+  "participants": [
+   {
+    "key": "xiao-daocheng",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "southern-qi"
+  ],
+  "ends": [
+   "liu-song"
+  ]
+ },
+ {
+  "key": "equal-field-reform",
+  "type": "event",
+  "title": "Equal-field reform",
+  "time": "485",
+  "summary": "Northern Wei decreed that land be shared out to every adult by the state, followed in 486 by the three-elders system of village registration.",
+  "importance": 7,
+  "location": "pingcheng",
+  "participants": [
+   {
+    "key": "empress-dowager-feng",
+    "role": "instigator"
+   },
+   {
+    "key": "emperor-xiaowen-of-northern-wei",
+    "role": "ruler"
+   }
+  ],
+  "things": [
+   {
+    "key": "equal-field-system",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "move-of-the-capital-to-luoyang",
+  "type": "event",
+  "title": "Northern Wei moves to Luoyang",
+  "time": "493..494",
+  "summary": "Xiaowen marched south as if to attack Qi, then announced that the capital would move to Luoyang, and followed with laws making the Xianbei adopt Chinese ways.",
+  "importance": 7,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "emperor-xiaowen-of-northern-wei",
+    "role": "reformer"
+   }
+  ],
+  "places": [
+   {
+    "key": "luoyang",
+    "role": "new capital"
+   },
+   {
+    "key": "pingcheng",
+    "role": "abandoned capital"
+   }
+  ]
+ },
+ {
+  "key": "zu-chongzhi-computes-pi",
+  "type": "event",
+  "title": "Zu Chongzhi computes pi",
+  "time": "c.480",
+  "summary": "Zu Chongzhi found pi to lie between 3.1415926 and 3.1415927 and gave 355/113 as a close value.",
+  "importance": 6,
+  "status": "draft",
+  "location": "jiangdong",
+  "participants": [
+   {
+    "key": "zu-chongzhi",
+    "role": "discoverer"
+   }
+  ]
+ },
+ {
+  "key": "rouran-khaganate-founded",
+  "type": "event",
+  "title": "Shelun founds the Rouran Khaganate",
+  "time": "402",
+  "summary": "Shelun united the Rouran tribes and took the title khagan, the first ruler known to use it.",
+  "importance": 5,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "shelun",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "rouran-khaganate"
+  ]
  }
 ]

@@ -4379,7 +4379,7 @@
    ],
    "title": "Emperor",
    "how": "inheritance",
-   "time": "396-12..419"
+   "time": "396-12..419-01"
   },
   {
    "polity": "han-zhao",
@@ -4542,6 +4542,756 @@
    "title": "Ruler",
    "how": "inheritance",
    "time": "356..402"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "honorius",
+    "constantius-iii"
+   ],
+   "title": "Joint emperors",
+   "how": "appointment",
+   "time": "421-02-08..421-09-02"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "honorius"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "421-09-03..423-08-15"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "joannes"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "423-11-20..425-05"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "valentinian-iii"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "425-10-24..455-03-17"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "petronius-maximus"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "455-03-18..455-05-31"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "avitus"
+   ],
+   "title": "Emperor",
+   "how": "election",
+   "time": "455-07-09..456-10-17"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "majorian"
+   ],
+   "title": "Emperor",
+   "how": "election",
+   "time": "457-12-28..461-08-07"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "libius-severus"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "461-11-19..465-11-14"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "anthemius"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "467-04-12..472-07-11"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "olybrius"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "472-07-12..472-11-02"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "glycerius"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "473-03-03..474-06"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "julius-nepos"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "474-06-24..475-08-28"
+  },
+  {
+   "polity": "western-roman-empire",
+   "rulers": [
+    "romulus-augustulus"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "475-10-31..476-09-04"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "theodosius-ii"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "408-05-02..450-07-29"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "marcian"
+   ],
+   "title": "Emperor",
+   "how": "election",
+   "time": "450-08-25..457-01-27"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "leo-i"
+   ],
+   "title": "Emperor",
+   "how": "election",
+   "time": "457-02-07..474-01-18"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "leo-ii"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "474-01-19..474-02-08"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "leo-ii",
+    "zeno"
+   ],
+   "title": "Joint emperors",
+   "how": "inheritance",
+   "time": "474-02-09..474-11-17"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "zeno"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "474-11-18..475-01-08"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "basiliscus"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "475-01-09..476-08"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "zeno"
+   ],
+   "title": "Emperor",
+   "how": "conquest",
+   "time": "476-09..491-04-10"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "rulers": [
+    "anastasius-i"
+   ],
+   "title": "Emperor",
+   "how": "election",
+   "time": "491-04-11..518-07-09"
+  },
+  {
+   "polity": "domain-of-soissons",
+   "rulers": [
+    "aegidius"
+   ],
+   "title": "Ruler",
+   "how": "usurpation",
+   "time": "461..464"
+  },
+  {
+   "polity": "domain-of-soissons",
+   "rulers": [
+    "syagrius"
+   ],
+   "title": "King of the Romans",
+   "how": "inheritance",
+   "time": "464..486"
+  },
+  {
+   "polity": "kingdom-of-odoacer",
+   "rulers": [
+    "odoacer"
+   ],
+   "title": "King of Italy",
+   "how": "usurpation",
+   "time": "476-09-04..493-03-16"
+  },
+  {
+   "polity": "ostrogothic-kingdom",
+   "rulers": [
+    "theodoric-the-great"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "493-03-17..526"
+  },
+  {
+   "polity": "goths",
+   "rulers": [
+    "ataulf"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "410..415"
+  },
+  {
+   "polity": "goths",
+   "rulers": [
+    "wallia"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "415..418"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "theodoric-i"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "419..451-06-21"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "theodoric-ii"
+   ],
+   "title": "King",
+   "how": "usurpation",
+   "time": "453..466"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "euric"
+   ],
+   "title": "King",
+   "how": "usurpation",
+   "time": "466..484"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "alaric-ii"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "484..507"
+  },
+  {
+   "polity": "visigothic-kingdom",
+   "rulers": [
+    "wallia"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "418..419"
+  },
+  {
+   "polity": "vandal-kingdom",
+   "rulers": [
+    "gaiseric"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "429..477-01-25"
+  },
+  {
+   "polity": "vandal-kingdom",
+   "rulers": [
+    "huneric"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "477-01-26..484"
+  },
+  {
+   "polity": "vandal-kingdom",
+   "rulers": [
+    "gunthamund"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "484..496"
+  },
+  {
+   "polity": "vandal-kingdom",
+   "rulers": [
+    "thrasamund"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "496..523"
+  },
+  {
+   "polity": "huns",
+   "rulers": [
+    "uldin"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "c.400..c.410"
+  },
+  {
+   "polity": "huns",
+   "rulers": [
+    "rugila"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "c.425..434"
+  },
+  {
+   "polity": "huns",
+   "rulers": [
+    "bleda",
+    "attila"
+   ],
+   "title": "Kings",
+   "how": "inheritance",
+   "time": "434..445"
+  },
+  {
+   "polity": "huns",
+   "rulers": [
+    "attila"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "445..453"
+  },
+  {
+   "polity": "huns",
+   "rulers": [
+    "ellac"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "453..454"
+  },
+  {
+   "polity": "gepids",
+   "rulers": [
+    "ardaric"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "454..c.460"
+  },
+  {
+   "polity": "burgundian-kingdom",
+   "rulers": [
+    "gundahar"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "411..437"
+  },
+  {
+   "polity": "burgundian-kingdom",
+   "rulers": [
+    "gundobad"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "473..516"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "childeric-i"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.457..481"
+  },
+  {
+   "polity": "franks",
+   "rulers": [
+    "clovis-i"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "481..511"
+  },
+  {
+   "polity": "suebic-kingdom",
+   "rulers": [
+    "hermeric"
+   ],
+   "title": "King",
+   "how": "election",
+   "time": "409..438"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "bahram-v"
+   ],
+   "title": "King of Kings",
+   "how": "inheritance",
+   "time": "420..438"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "yazdegerd-ii"
+   ],
+   "title": "King of Kings",
+   "how": "inheritance",
+   "time": "438..457"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "hormizd-iii"
+   ],
+   "title": "King of Kings",
+   "how": "inheritance",
+   "time": "457..459"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "peroz-i"
+   ],
+   "title": "King of Kings",
+   "how": "usurpation",
+   "time": "459..484"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "balash"
+   ],
+   "title": "King of Kings",
+   "how": "election",
+   "time": "484..488"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "kavad-i"
+   ],
+   "title": "King of Kings",
+   "how": "inheritance",
+   "time": "488..496"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "zamasp"
+   ],
+   "title": "King of Kings",
+   "how": "appointment",
+   "time": "496..498"
+  },
+  {
+   "polity": "sasanian-empire",
+   "rulers": [
+    "kavad-i"
+   ],
+   "title": "King of Kings",
+   "how": "conquest",
+   "time": "498..531"
+  },
+  {
+   "polity": "hephthalite-empire",
+   "rulers": [
+    "khingila"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "c.470..c.490"
+  },
+  {
+   "polity": "hephthalite-empire",
+   "rulers": [
+    "toramana"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "c.493..515"
+  },
+  {
+   "polity": "rouran-khaganate",
+   "rulers": [
+    "shelun"
+   ],
+   "title": "Khagan",
+   "how": "conquest",
+   "time": "402..410"
+  },
+  {
+   "polity": "gupta-empire",
+   "rulers": [
+    "kumaragupta-i"
+   ],
+   "title": "Maharajadhiraja",
+   "how": "inheritance",
+   "time": "c.415..c.455"
+  },
+  {
+   "polity": "gupta-empire",
+   "rulers": [
+    "skandagupta"
+   ],
+   "title": "Maharajadhiraja",
+   "how": "inheritance",
+   "time": "c.455..c.467"
+  },
+  {
+   "polity": "gupta-empire",
+   "rulers": [
+    "budhagupta"
+   ],
+   "title": "Maharajadhiraja",
+   "how": "inheritance",
+   "time": "c.476..c.495"
+  },
+  {
+   "polity": "vakataka-kingdom",
+   "rulers": [
+    "harishena-vakataka"
+   ],
+   "title": "King",
+   "how": "inheritance",
+   "time": "c.460..c.478"
+  },
+  {
+   "polity": "anuradhapura-kingdom",
+   "rulers": [
+    "dhatusena"
+   ],
+   "title": "King",
+   "how": "conquest",
+   "time": "455..473"
+  },
+  {
+   "polity": "anuradhapura-kingdom",
+   "rulers": [
+    "kashyapa-i"
+   ],
+   "title": "King",
+   "how": "usurpation",
+   "time": "473..495"
+  },
+  {
+   "polity": "jin-dynasty",
+   "rulers": [
+    "emperor-gong-of-jin"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "419-02..420-07-10"
+  },
+  {
+   "polity": "liu-song",
+   "rulers": [
+    "liu-yu"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "420-07-11..422"
+  },
+  {
+   "polity": "liu-song",
+   "rulers": [
+    "emperor-wen-of-liu-song"
+   ],
+   "title": "Emperor",
+   "how": "appointment",
+   "time": "424..453"
+  },
+  {
+   "polity": "liu-song",
+   "rulers": [
+    "emperor-xiaowu-of-liu-song"
+   ],
+   "title": "Emperor",
+   "how": "conquest",
+   "time": "453..464"
+  },
+  {
+   "polity": "liu-song",
+   "rulers": [
+    "emperor-ming-of-liu-song"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "466..472"
+  },
+  {
+   "polity": "southern-qi",
+   "rulers": [
+    "xiao-daocheng"
+   ],
+   "title": "Emperor",
+   "how": "usurpation",
+   "time": "479-06..482"
+  },
+  {
+   "polity": "southern-qi",
+   "rulers": [
+    "emperor-wu-of-southern-qi"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "482..493"
+  },
+  {
+   "polity": "northern-wei",
+   "rulers": [
+    "emperor-mingyuan-of-northern-wei"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "409..423"
+  },
+  {
+   "polity": "northern-wei",
+   "rulers": [
+    "emperor-taiwu-of-northern-wei"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "423..452"
+  },
+  {
+   "polity": "northern-wei",
+   "rulers": [
+    "emperor-wencheng-of-northern-wei"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "452..465"
+  },
+  {
+   "polity": "northern-wei",
+   "rulers": [
+    "emperor-xianwen-of-northern-wei"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "465..471"
+  },
+  {
+   "polity": "northern-wei",
+   "rulers": [
+    "emperor-xiaowen-of-northern-wei"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "471..499"
+  },
+  {
+   "polity": "northern-wei",
+   "rulers": [
+    "emperor-xuanwu-of-northern-wei"
+   ],
+   "title": "Emperor",
+   "how": "inheritance",
+   "time": "499..515"
+  },
+  {
+   "polity": "goguryeo",
+   "rulers": [
+    "jangsu-of-goguryeo"
+   ],
+   "title": "Ruler",
+   "how": "inheritance",
+   "time": "413..491"
+  },
+  {
+   "polity": "baekje",
+   "rulers": [
+    "gaero-of-baekje"
+   ],
+   "title": "Ruler",
+   "how": "inheritance",
+   "time": "455..475"
+  },
+  {
+   "polity": "helian-xia",
+   "rulers": [
+    "helian-bobo"
+   ],
+   "title": "Emperor",
+   "how": "conquest",
+   "time": "407..425"
+  },
+  {
+   "polity": "northern-liang",
+   "rulers": [
+    "juqu-mengxun"
+   ],
+   "title": "Prince of Hexi",
+   "how": "usurpation",
+   "time": "401..433"
+  },
+  {
+   "polity": "yamato-kingdom",
+   "rulers": [
+    "king-bu-of-wa"
+   ],
+   "title": "Great king",
+   "how": "inheritance",
+   "time": "c.456..c.479"
   }
  ],
  "members": [
@@ -5940,6 +6690,182 @@
    "polity": "northern-wei",
    "member": "ancestral-cult",
    "standing": "court rites"
+  },
+  {
+   "polity": "mazdakism",
+   "member": "mazdak",
+   "standing": "leader",
+   "time": "c.488..c.528"
+  },
+  {
+   "polity": "miaphysite-church",
+   "member": "dioscorus-of-alexandria",
+   "standing": "patriarch",
+   "time": "451..454"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "pope-leo-i",
+   "standing": "bishop",
+   "time": "440..461-11-11"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "cyril-of-alexandria",
+   "standing": "bishop",
+   "time": "412..444"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "nestorius",
+   "standing": "bishop",
+   "time": "428..431"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "dioscorus-of-alexandria",
+   "standing": "bishop",
+   "time": "444..451"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "patrick",
+   "standing": "bishop",
+   "time": "c.432..c.461"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "john-cassian",
+   "standing": "abbot",
+   "time": "c.415..c.435"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "simeon-stylites",
+   "standing": "ascetic",
+   "time": "c.412..459"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "shenoute",
+   "standing": "abbot",
+   "time": "c.385..451"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "orosius",
+   "standing": "priest",
+   "time": "c.410..c.420"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "sidonius-apollinaris",
+   "standing": "bishop",
+   "time": "c.470..489"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "severinus-of-noricum",
+   "standing": "monk",
+   "time": "c.454..482"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "genevieve",
+   "standing": "nun",
+   "time": "c.435..c.502"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "remigius",
+   "standing": "bishop",
+   "time": "c.459..533"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "pelagius",
+   "standing": "monk",
+   "time": "c.390..c.418"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "clotilde",
+   "standing": "member",
+   "time": "c.490..545"
+  },
+  {
+   "polity": "nicene-church",
+   "member": "pulcheria",
+   "standing": "member",
+   "time": "414..453-07"
+  },
+  {
+   "polity": "armenian-church",
+   "member": "mesrop-mashtots",
+   "standing": "monk",
+   "time": "c.395..440"
+  },
+  {
+   "polity": "armenian-church",
+   "member": "vardan-mamikonian",
+   "standing": "defender",
+   "time": "c.420..451-06-02"
+  },
+  {
+   "polity": "neoplatonism",
+   "member": "proclus",
+   "standing": "head of the Academy",
+   "time": "437..485"
+  },
+  {
+   "polity": "taoism",
+   "member": "kou-qianzhi",
+   "standing": "master",
+   "time": "c.415..448"
+  },
+  {
+   "polity": "taoism",
+   "member": "lu-xiujing",
+   "standing": "master",
+   "time": "c.450..477"
+  },
+  {
+   "polity": "buddhism",
+   "member": "tanyao",
+   "standing": "monk",
+   "time": "c.440..c.485"
+  },
+  {
+   "polity": "buddhism",
+   "member": "daosheng",
+   "standing": "monk",
+   "time": "c.380..434"
+  },
+  {
+   "polity": "buddhism",
+   "member": "buddhaghosa",
+   "standing": "monk",
+   "time": "c.400..c.450"
+  },
+  {
+   "polity": "liu-song",
+   "member": "huaxia",
+   "standing": "primary"
+  },
+  {
+   "polity": "liu-song",
+   "member": "ancestral-cult",
+   "standing": "state faith"
+  },
+  {
+   "polity": "southern-qi",
+   "member": "huaxia",
+   "standing": "primary"
+  },
+  {
+   "polity": "southern-qi",
+   "member": "ancestral-cult",
+   "standing": "state faith"
   }
  ],
  "offices": [
@@ -7376,6 +8302,96 @@
    "office": "Chancellor",
    "holder": "wang-meng",
    "time": "357..375"
+  },
+  {
+   "polity": "western-roman-empire",
+   "office": "Regent",
+   "holder": "galla-placidia",
+   "time": "425-10-24..437"
+  },
+  {
+   "polity": "northern-wei",
+   "office": "Empress dowager regent",
+   "holder": "empress-dowager-feng",
+   "time": "476..490"
+  },
+  {
+   "polity": "western-roman-empire",
+   "office": "Master of soldiers",
+   "holder": "flavius-aetius",
+   "time": "433..454-09-22"
+  },
+  {
+   "polity": "western-roman-empire",
+   "office": "Master of soldiers",
+   "holder": "constantius-iii",
+   "time": "411..421-02-07"
+  },
+  {
+   "polity": "western-roman-empire",
+   "office": "Master of soldiers",
+   "holder": "ricimer",
+   "time": "456..472-08-18"
+  },
+  {
+   "polity": "western-roman-empire",
+   "office": "Master of soldiers",
+   "holder": "orestes",
+   "time": "475..476-08-28"
+  },
+  {
+   "polity": "western-roman-empire",
+   "office": "Master of soldiers in Gaul",
+   "holder": "aegidius",
+   "time": "457..461"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "office": "Master of soldiers",
+   "holder": "aspar",
+   "time": "c.431..471"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "office": "Bishop of Constantinople",
+   "holder": "nestorius",
+   "time": "428..431"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "office": "Regent (Augusta)",
+   "holder": "pulcheria",
+   "time": "414..416"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "office": "Master of soldiers",
+   "holder": "theodoric-the-great",
+   "time": "483..487"
+  },
+  {
+   "polity": "eastern-roman-empire",
+   "office": "Patrician",
+   "holder": "odoacer",
+   "time": "476..489"
+  },
+  {
+   "polity": "western-roman-empire",
+   "office": "Prefect of Rome",
+   "holder": "sidonius-apollinaris",
+   "time": "468..469"
+  },
+  {
+   "polity": "northern-wei",
+   "office": "Minister",
+   "holder": "cui-hao",
+   "time": "423..450"
+  },
+  {
+   "polity": "jin-dynasty",
+   "office": "Grand Commandant",
+   "holder": "liu-yu",
+   "time": "404..420-07-10"
   }
  ],
  "subjects": [
@@ -7684,6 +8700,38 @@
    "time": "c.380..",
    "obligation": "normal",
    "terms": "Allied by the marriage of Prabhavatigupta"
+  },
+  {
+   "subject": "kingdom-of-odoacer",
+   "overlord": "eastern-roman-empire",
+   "kind": "vassal",
+   "time": "476-09-04..489",
+   "obligation": "low",
+   "terms": "Odoacer ruled as patrician in the name of Zeno"
+  },
+  {
+   "subject": "ostrogothic-kingdom",
+   "overlord": "eastern-roman-empire",
+   "kind": "vassal",
+   "time": "497..",
+   "obligation": "low",
+   "terms": "Recognised by Anastasius in 497"
+  },
+  {
+   "subject": "visigothic-kingdom",
+   "overlord": "western-roman-empire",
+   "kind": "vassal",
+   "time": "418..466",
+   "obligation": "low",
+   "terms": "Federate allies settled in Aquitaine"
+  },
+  {
+   "subject": "burgundian-kingdom",
+   "overlord": "western-roman-empire",
+   "kind": "vassal",
+   "time": "443..476-09-04",
+   "obligation": "low",
+   "terms": "Federates settled in Sapaudia"
   }
  ]
 }

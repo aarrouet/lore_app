@@ -11217,6 +11217,474 @@
   "block": "marker-battlefield"
  },
  {
+  "entry": "hibernia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "hibernia",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "hibernia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "aquitaine",
+  "block": "form-landform"
+ },
+ {
+  "entry": "aquitaine",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "aquitaine",
+  "block": "shape-area"
+ },
+ {
+  "entry": "sapaudia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "sapaudia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "sapaudia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "gallaecia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "gallaecia",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "gallaecia",
+  "block": "shape-area"
+ },
+ {
+  "entry": "northern-gaul",
+  "block": "form-landform"
+ },
+ {
+  "entry": "northern-gaul",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "northern-gaul",
+  "block": "shape-area"
+ },
+ {
+  "entry": "ravenna",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ravenna",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ravenna",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ravenna",
+  "block": "size-city"
+ },
+ {
+  "entry": "ravenna",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ravenna",
+  "block": "function-seat"
+ },
+ {
+  "entry": "ravenna",
+  "block": "function-port"
+ },
+ {
+  "entry": "ravenna",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "ravenna",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "tolosa",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tolosa",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tolosa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tolosa",
+  "block": "size-city"
+ },
+ {
+  "entry": "tolosa",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tolosa",
+  "block": "function-seat"
+ },
+ {
+  "entry": "soissons",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "soissons",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "soissons",
+  "block": "shape-point"
+ },
+ {
+  "entry": "soissons",
+  "block": "size-town"
+ },
+ {
+  "entry": "soissons",
+  "block": "marker-city"
+ },
+ {
+  "entry": "soissons",
+  "block": "function-seat"
+ },
+ {
+  "entry": "pyongyang",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pyongyang",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pyongyang",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pyongyang",
+  "block": "size-city"
+ },
+ {
+  "entry": "pyongyang",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pyongyang",
+  "block": "function-seat"
+ },
+ {
+  "entry": "hanseong",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "hanseong",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "hanseong",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hanseong",
+  "block": "size-town"
+ },
+ {
+  "entry": "hanseong",
+  "block": "marker-city"
+ },
+ {
+  "entry": "hanseong",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tongwan",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tongwan",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tongwan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tongwan",
+  "block": "size-town"
+ },
+ {
+  "entry": "tongwan",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tongwan",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tongwan",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "theodosian-walls",
+  "block": "form-structure"
+ },
+ {
+  "entry": "theodosian-walls",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "theodosian-walls",
+  "block": "shape-point"
+ },
+ {
+  "entry": "theodosian-walls",
+  "block": "structure-wall"
+ },
+ {
+  "entry": "theodosian-walls",
+  "block": "built-stone"
+ },
+ {
+  "entry": "theodosian-walls",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "mausoleum-of-galla-placidia",
+  "block": "form-structure"
+ },
+ {
+  "entry": "mausoleum-of-galla-placidia",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "mausoleum-of-galla-placidia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mausoleum-of-galla-placidia",
+  "block": "structure-tomb"
+ },
+ {
+  "entry": "mausoleum-of-galla-placidia",
+  "block": "function-burial"
+ },
+ {
+  "entry": "nalanda",
+  "block": "form-structure"
+ },
+ {
+  "entry": "nalanda",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "nalanda",
+  "block": "shape-point"
+ },
+ {
+  "entry": "nalanda",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "nalanda",
+  "block": "function-learning"
+ },
+ {
+  "entry": "nalanda",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "ajanta-caves",
+  "block": "form-structure"
+ },
+ {
+  "entry": "ajanta-caves",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "ajanta-caves",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ajanta-caves",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "ajanta-caves",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "sigiriya",
+  "block": "form-structure"
+ },
+ {
+  "entry": "sigiriya",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "sigiriya",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sigiriya",
+  "block": "structure-palace"
+ },
+ {
+  "entry": "sigiriya",
+  "block": "function-seat"
+ },
+ {
+  "entry": "sigiriya",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "yungang-grottoes",
+  "block": "form-structure"
+ },
+ {
+  "entry": "yungang-grottoes",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "yungang-grottoes",
+  "block": "shape-point"
+ },
+ {
+  "entry": "yungang-grottoes",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "yungang-grottoes",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "daisen-kofun",
+  "block": "form-structure"
+ },
+ {
+  "entry": "daisen-kofun",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "daisen-kofun",
+  "block": "shape-point"
+ },
+ {
+  "entry": "daisen-kofun",
+  "block": "structure-tomb"
+ },
+ {
+  "entry": "daisen-kofun",
+  "block": "function-burial"
+ },
+ {
+  "entry": "pollentia",
+  "block": "form-landform"
+ },
+ {
+  "entry": "pollentia",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "pollentia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pollentia",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "faesulae",
+  "block": "form-landform"
+ },
+ {
+  "entry": "faesulae",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "faesulae",
+  "block": "shape-point"
+ },
+ {
+  "entry": "faesulae",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "nedao",
+  "block": "form-landform"
+ },
+ {
+  "entry": "nedao",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "nedao",
+  "block": "shape-point"
+ },
+ {
+  "entry": "nedao",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "avarayr",
+  "block": "form-landform"
+ },
+ {
+  "entry": "avarayr",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "avarayr",
+  "block": "shape-point"
+ },
+ {
+  "entry": "avarayr",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "cap-bon",
+  "block": "form-landform"
+ },
+ {
+  "entry": "cap-bon",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "cap-bon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cap-bon",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "tolbiac",
+  "block": "form-landform"
+ },
+ {
+  "entry": "tolbiac",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "tolbiac",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tolbiac",
+  "block": "marker-battlefield"
+ },
+ {
   "entry": "seleucia-pieria",
   "block": "terrain-coast"
  },

@@ -867,5 +867,145 @@
   "after": [
    "kidarite-kingdom"
   ]
+ },
+ {
+  "kind": "succession",
+  "date": "418",
+  "before": [
+   "goths"
+  ],
+  "after": [
+   "visigothic-kingdom"
+  ],
+  "event": "visigoths-settled-in-aquitaine"
+ },
+ {
+  "kind": "succession",
+  "date": "420",
+  "before": [
+   "jin-dynasty"
+  ],
+  "after": [
+   "liu-song"
+  ],
+  "event": "liu-yu-founds-song"
+ },
+ {
+  "kind": "succession",
+  "date": "479",
+  "before": [
+   "liu-song"
+  ],
+  "after": [
+   "southern-qi"
+  ],
+  "event": "founding-of-southern-qi"
+ },
+ {
+  "kind": "succession",
+  "date": "476",
+  "before": [
+   "western-roman-empire"
+  ],
+  "after": [
+   "kingdom-of-odoacer"
+  ],
+  "event": "deposition-of-romulus-augustulus"
+ },
+ {
+  "kind": "succession",
+  "date": "493",
+  "before": [
+   "kingdom-of-odoacer"
+  ],
+  "after": [
+   "ostrogothic-kingdom"
+  ],
+  "event": "ostrogothic-conquest-of-italy"
+ },
+ {
+  "kind": "absorption",
+  "date": "486",
+  "before": [
+   "domain-of-soissons"
+  ],
+  "after": [
+   "franks"
+  ],
+  "event": "battle-of-soissons"
+ },
+ {
+  "kind": "absorption",
+  "date": "c.470",
+  "before": [
+   "kidarite-kingdom"
+  ],
+  "after": [
+   "hephthalite-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "431",
+  "before": [
+   "helian-xia"
+  ],
+  "after": [
+   "northern-wei"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "436",
+  "before": [
+   "northern-yan"
+  ],
+  "after": [
+   "northern-wei"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "439",
+  "before": [
+   "northern-liang"
+  ],
+  "after": [
+   "northern-wei"
+  ],
+  "event": "northern-wei-unifies-the-north"
+ },
+ {
+  "kind": "absorption",
+  "date": "410",
+  "before": [
+   "southern-yan"
+  ],
+  "after": [
+   "jin-dynasty"
+  ],
+  "event": "liu-yu-conquers-southern-yan"
+ },
+ {
+  "kind": "breakaway",
+  "date": "451",
+  "before": [
+   "nicene-church"
+  ],
+  "after": [
+   "miaphysite-church"
+  ],
+  "event": "council-of-chalcedon"
+ },
+ {
+  "kind": "breakaway",
+  "date": "410",
+  "before": [
+   "nicene-church"
+  ],
+  "after": [
+   "church-of-the-east"
+  ],
+  "event": "synod-of-seleucia-ctesiphon"
  }
 ]

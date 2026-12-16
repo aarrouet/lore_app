@@ -1567,7 +1567,7 @@
   "key": "kingdom-of-armenia",
   "type": "state",
   "title": "Kingdom of Armenia",
-  "time": "-188..",
+  "time": "-188..428",
   "summary": "Kingdom of the Artaxiad dynasty, independent of the Seleucids after Magnesia.",
   "importance": 6,
   "fields": {
@@ -1994,7 +1994,7 @@
   "key": "xianbei",
   "type": "tribe",
   "title": "Xianbei",
-  "time": "c.-200..",
+  "time": "c.-200..c.402",
   "summary": "Nomad peoples of the eastern steppe who took the Mongolian grasslands after the fall of the Northern Xiongnu.",
   "importance": 6,
   "fields": {
@@ -2180,7 +2180,7 @@
   "key": "goths",
   "type": "tribe",
   "title": "Goths",
-  "time": "c.150..",
+  "time": "c.150..418",
   "summary": "East Germanic people who moved from the Vistula to the Black Sea steppe and from 238 raided the Roman Balkans.",
   "importance": 8,
   "fields": {
@@ -2304,7 +2304,7 @@
   "key": "jin-dynasty",
   "type": "state",
   "title": "Jin dynasty",
-  "time": "266-02-08..",
+  "time": "266-02-08..420-07-10",
   "summary": "Dynasty of the Sima family, which reunited China in 280 and soon fell into civil war.",
   "importance": 8,
   "aliases": [
@@ -2640,7 +2640,7 @@
   "key": "huns",
   "type": "tribe",
   "title": "Huns",
-  "time": "c.370..",
+  "time": "c.370..469",
   "summary": "Nomad horsemen from the east who crossed the Volga about 370 and drove the Goths into the Roman Empire.",
   "importance": 8,
   "fields": {
@@ -2653,7 +2653,7 @@
   "key": "kidarite-kingdom",
   "type": "state",
   "title": "Kidarites",
-  "time": "c.350..",
+  "time": "c.350..c.470",
   "summary": "Hunnic rulers of Bactria and Gandhara who took over the last Kushan lands.",
   "importance": 5,
   "aliases": [
@@ -2671,7 +2671,7 @@
   "key": "western-roman-empire",
   "type": "state",
   "title": "Western Roman Empire",
-  "time": "395-01-18..",
+  "time": "395-01-18..476-09-04",
   "summary": "The western half of the empire, ruled by Honorius from Milan and then Ravenna.",
   "importance": 9,
   "aliases": [
@@ -2684,7 +2684,14 @@
     {
      "value": {
       "entry": "mediolanum"
-     }
+     },
+     "time": "395-01-18..402"
+    },
+    {
+     "value": {
+      "entry": "ravenna"
+     },
+     "time": "402.."
     }
    ],
    "government_type": {
@@ -2727,5 +2734,301 @@
    }
   },
   "body": "When [[theodosius-i]] died in January 395 the empire passed to his two sons, [[arcadius]] in the east and [[honorius]] in the west. Such divisions had happened before, but this one proved final. The east, richer and more urban, survived the fall of the west by a thousand years."
+ },
+ {
+  "key": "visigothic-kingdom",
+  "type": "state",
+  "title": "Visigothic kingdom",
+  "time": "418..",
+  "summary": "Kingdom of the Visigoths, first at Toulouse as Roman allies, then over southern Gaul and Spain.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tolosa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "arianism"
+   }
+  }
+ },
+ {
+  "key": "vandal-kingdom",
+  "type": "state",
+  "title": "Vandal kingdom",
+  "time": "429..",
+  "summary": "Kingdom of the Vandals and Alans in Roman Africa, ruled from Carthage from 439.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "carthage"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "arianism"
+   }
+  },
+  "body": "Some 80,000 Vandals and Alans under [[gaiseric]] crossed from Spain to Africa in 429. They took Hippo in 431 and Carthage in 439, built a fleet that ruled the western Mediterranean, and sacked Rome in 455. The Arian kings persecuted the Catholic clergy at times."
+ },
+ {
+  "key": "suebic-kingdom",
+  "type": "state",
+  "title": "Suebic kingdom",
+  "time": "409..",
+  "summary": "Kingdom of the Sueves in Gallaecia, the first barbarian kingdom of the west.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "burgundian-kingdom",
+  "type": "state",
+  "title": "Burgundian kingdom",
+  "time": "411..",
+  "summary": "Kingdom of the Burgundians, first on the Rhine at Worms, then from 443 in Sapaudia and the Rhône valley.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "arianism"
+   }
+  }
+ },
+ {
+  "key": "domain-of-soissons",
+  "type": "state",
+  "title": "Domain of Soissons",
+  "time": "461..486",
+  "summary": "Rump Roman state in northern Gaul under Aegidius and his son Syagrius.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "soissons"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-odoacer",
+  "type": "state",
+  "title": "Kingdom of Odoacer",
+  "time": "476-09-04..493-03-16",
+  "summary": "Italy under Odoacer, ruled with the Roman senate and nominally for the eastern emperor.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ravenna"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "arianism"
+   }
+  }
+ },
+ {
+  "key": "ostrogothic-kingdom",
+  "type": "state",
+  "title": "Ostrogothic kingdom",
+  "time": "493-03-17..",
+  "summary": "Kingdom of Theodoric's Ostrogoths in Italy.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ravenna"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "arianism"
+   }
+  },
+  "body": "[[theodoric-the-great]], sent by [[zeno]] to replace [[odoacer]], invaded Italy in 489 and took Ravenna in 493. He kept the Roman administration and senate, employed Romans such as Cassiodorus and Boethius, and reserved the army for the Arian Goths."
+ },
+ {
+  "key": "gepids",
+  "type": "state",
+  "title": "Gepid kingdom",
+  "time": "454..",
+  "summary": "Kingdom of the Gepids in the old Dacia after the fall of the Huns.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "arianism"
+   }
+  }
+ },
+ {
+  "key": "hephthalite-empire",
+  "type": "state",
+  "title": "Hephthalites",
+  "time": "c.440..",
+  "summary": "Hunnic peoples who ruled Bactria and, through the Alchon branch, Gandhara and the Punjab, beating the Sasanians and the Guptas.",
+  "importance": 7,
+  "fields": {
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  }
+ },
+ {
+  "key": "rouran-khaganate",
+  "type": "state",
+  "title": "Rouran Khaganate",
+  "time": "402..",
+  "summary": "Nomad empire of the Mongolian steppe, enemy of Northern Wei.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "steppe-kingship"
+   }
+  }
+ },
+ {
+  "key": "liu-song",
+  "type": "state",
+  "title": "Liu Song",
+  "time": "420-07-11..479-05",
+  "summary": "Southern dynasty founded by Liu Yu, successor of Eastern Jin.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jianye"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "southern-qi",
+  "type": "state",
+  "title": "Southern Qi",
+  "time": "479-06..",
+  "summary": "Southern dynasty of the Xiao family, successor of Liu Song.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jianye"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "ancestral-cult"
+   }
+  }
+ },
+ {
+  "key": "helian-xia",
+  "type": "state",
+  "title": "Xia (Helian)",
+  "time": "407..431",
+  "summary": "Xiongnu state of Helian Bobo in the Ordos.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tongwan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "northern-liang",
+  "type": "state",
+  "title": "Northern Liang",
+  "time": "397..439",
+  "summary": "State of the Juqu family in the Gansu corridor, the last of the Sixteen Kingdoms to fall to Wei.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "buddhism"
+   }
+  }
+ },
+ {
+  "key": "northern-yan",
+  "type": "state",
+  "title": "Northern Yan",
+  "time": "407..436",
+  "summary": "Successor of Later Yan in the north-east, taken by Wei in 436.",
+  "importance": 3,
+  "fields": {
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "southern-yan",
+  "type": "state",
+  "title": "Southern Yan",
+  "time": "398..410",
+  "summary": "Murong state in Shandong destroyed by Liu Yu in 410.",
+  "importance": 3,
+  "fields": {
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   }
+  }
  }
 ]

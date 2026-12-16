@@ -2487,5 +2487,60 @@
     "key": "christianity"
    }
   ]
+ },
+ {
+  "key": "church-of-the-east",
+  "type": "faith",
+  "title": "Church of the East",
+  "time": "410..",
+  "summary": "The church of the Christians of the Persian Empire, organised at the Synod of Seleucia-Ctesiphon in 410, later called Nestorian.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ]
+ },
+ {
+  "key": "miaphysite-church",
+  "type": "faith",
+  "title": "Miaphysite churches",
+  "time": "451..",
+  "summary": "Churches of Egypt and Syria that rejected the Council of Chalcedon and held that Christ has one united nature; today's Oriental Orthodox.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ]
+ },
+ {
+  "key": "mazdakism",
+  "type": "faith",
+  "title": "Mazdakism",
+  "time": "c.488..",
+  "summary": "The movement of Mazdak, who preached that property and women should be shared to end strife and greed.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "zoroastrianism"
+   }
+  ]
+ },
+ {
+  "key": "merovingian-dynasty",
+  "type": "group",
+  "title": "Merovingian dynasty",
+  "time": "c.450..751",
+  "summary": "The family of Merovech, Childeric and Clovis, kings of the Franks.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "childeric-i"
+   },
+   "seat": {
+    "entry": "soissons"
+   }
+  }
  }
 ]

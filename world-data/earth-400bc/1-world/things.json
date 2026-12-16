@@ -1764,5 +1764,205 @@
   "fields": {
    "material": "Marble and bronze"
   }
+ },
+ {
+  "key": "city-of-god",
+  "type": "thing",
+  "title": "The City of God",
+  "time": "413..426",
+  "summary": "Augustine's 22 books answering the pagans after the sack of Rome: the earthly city passes, the city of God endures.",
+  "importance": 9,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "seven-books-against-the-pagans",
+  "type": "thing",
+  "title": "Seven Books of History against the Pagans",
+  "time": "417..",
+  "summary": "Orosius' history arguing that the world had suffered worse before Christ.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "tome-of-leo",
+  "type": "thing",
+  "title": "Tome of Leo",
+  "time": "449..",
+  "summary": "Pope Leo's letter defining one person in two natures, acclaimed at Chalcedon: 'Peter has spoken through Leo'.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "confession-of-st-patrick",
+  "type": "thing",
+  "title": "Confessio",
+  "time": "c.450..",
+  "summary": "Patrick's own short account of his enslavement, escape and mission.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "book-of-the-later-han",
+  "type": "thing",
+  "title": "Book of the Later Han",
+  "time": "c.445..",
+  "summary": "Fan Ye's history of the Eastern Han.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "shishuo-xinyu",
+  "type": "thing",
+  "title": "A New Account of the Tales of the World",
+  "time": "c.430..",
+  "summary": "Liu Yiqing's anecdotes of witty and eccentric gentlemen of the third and fourth centuries.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "peach-blossom-spring",
+  "type": "thing",
+  "title": "Peach Blossom Spring",
+  "time": "421..",
+  "summary": "Tao Yuanming's tale of a fisherman who finds a hidden valley untouched by war.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "records-of-buddhist-kingdoms",
+  "type": "thing",
+  "title": "Record of Buddhist Kingdoms",
+  "time": "416..",
+  "summary": "Faxian's account of his journey to India and Sri Lanka.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "shakuntala",
+  "type": "thing",
+  "title": "Abhijnanashakuntalam",
+  "time": "c.420..",
+  "summary": "Kalidasa's play of King Dushyanta and Shakuntala.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ],
+  "status": "draft"
+ },
+ {
+  "key": "meghaduta",
+  "type": "thing",
+  "title": "Meghaduta",
+  "time": "c.420..",
+  "summary": "Kalidasa's poem in which an exiled yaksha sends a cloud as messenger to his wife.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ],
+  "status": "draft"
+ },
+ {
+  "key": "aryabhatiya",
+  "type": "thing",
+  "title": "Aryabhatiya",
+  "time": "499..",
+  "summary": "Aryabhata's treatise in 121 verses on arithmetic, algebra, trigonometry and astronomy.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "visuddhimagga",
+  "type": "thing",
+  "title": "Visuddhimagga",
+  "time": "c.430..",
+  "summary": "Buddhaghosa's 'Path of Purification', the great handbook of Theravada.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "commentary-on-plato",
+  "type": "thing",
+  "title": "Elements of Theology",
+  "time": "c.460..",
+  "summary": "Proclus' 211 propositions setting out the Neoplatonic system.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "daming-calendar",
+  "type": "thing",
+  "title": "Daming calendar",
+  "time": "463..",
+  "summary": "Zu Chongzhi's calendar, the first in China to account for the precession of the equinoxes.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "gwanggaeto-stele",
+  "type": "artifact",
+  "title": "Gwanggaeto Stele",
+  "time": "414..",
+  "summary": "Six-metre stone of 1,775 characters recording the conquests of Gwanggaeto, set up by his son Jangsu.",
+  "importance": 7,
+  "fields": {
+   "material": "Stone"
+  }
+ },
+ {
+  "key": "inariyama-sword",
+  "type": "artifact",
+  "title": "Inariyama sword",
+  "time": "471..",
+  "summary": "Iron sword inlaid in gold with an inscription naming the great king Wakatakeru, found in a Saitama mound in 1968.",
+  "importance": 5,
+  "fields": {
+   "material": "Iron and gold"
+  }
+ },
+ {
+  "key": "tomb-of-childeric",
+  "type": "artifact",
+  "title": "Treasure of Childeric",
+  "time": "481..",
+  "summary": "Grave goods of Childeric I found at Tournai in 1653, with his signet ring and golden bees; mostly stolen in 1831.",
+  "importance": 5,
+  "fields": {
+   "material": "Gold and garnet"
+  }
+ },
+ {
+  "key": "sigiriya-frescoes",
+  "type": "artifact",
+  "title": "Sigiriya maidens",
+  "time": "c.480..",
+  "summary": "Paintings of celestial women on the rock face of Sigiriya.",
+  "importance": 5,
+  "fields": {
+   "material": "Paint on plaster"
+  }
  }
 ]
