@@ -23198,5 +23198,5278 @@
     "entry": "human"
    }
   }
+ },
+ {
+  "key": "justin-i",
+  "type": "person",
+  "title": "Justin I",
+  "time": "c.450..527-08-03",
+  "summary": "Illyrian peasant who rose to command the palace guard and became emperor in 518; uncle and patron of Justinian.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "justinian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "518-07-12..527-08-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "justinian-i",
+  "type": "person",
+  "title": "Justinian I",
+  "time": "c.482..565-11-16",
+  "summary": "Emperor 527–565 who codified Roman law, built Hagia Sophia and reconquered Africa, Italy and southern Spain.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Flavius Petrus Sabbatius Iustinianus"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "justinian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "527-04-03..565-11-16"
+    }
+   ],
+   "death_place": {
+    "entry": "byzantium"
+   }
+  },
+  "body": "Justinian was born Petrus Sabbatius in a Latin-speaking village near Naissus, the nephew of [[justin-i]], who brought him to Constantinople and had him educated. He was the power behind his uncle's throne and became co-emperor in April 527 and sole emperor that August. He married the former actress [[theodora]], who shared his rule.\n\nHe set out to restore the Roman Empire. [[tribonian]] and his commission produced the [[corpus-juris-civilis]] (529–534), the foundation of later European law. After the [[nika-riot]] of 532 nearly overthrew him, he rebuilt the city's centre and raised [[hagia-sophia]], designed by [[anthemius-of-tralles]] and [[isidore-of-miletus]] and consecrated in 537.\n\nHis general [[belisarius]] destroyed the [[vandal-kingdom]] in 533–534 and began the [[gothic-war-535-554|Gothic War]], which [[narses]] finished in 552–554; an army took southern Spain in 552. In the east he paid [[khosrow-i]] for an 'Eternal Peace' (532), but war returned in 540 with the sack of Antioch. The [[plague-of-justinian|plague of 541–542]], which he himself caught and survived, killed a large part of the population.\n\nJustinian was a zealous theologian who closed the pagan school of Athens in 529, persecuted heretics and tried to reconcile the miaphysites, calling the [[second-council-of-constantinople|Second Council of Constantinople]] in 553. He died in 565 leaving an exhausted treasury and an empire stretched beyond its strength; within a few years the Lombards invaded Italy."
+ },
+ {
+  "key": "theodora",
+  "type": "person",
+  "title": "Theodora",
+  "time": "c.497..548-06-30",
+  "summary": "Former actress who married Justinian and ruled as empress, famed for her courage in the Nika riot and her protection of the miaphysites.",
+  "importance": 9,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "justinian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "527-04-03..548-06-30"
+    }
+   ]
+  },
+  "body": "Theodora was the daughter of a bear-keeper of the Green faction in the Hippodrome. She became an actress, a profession then equal to prostitution, and travelled to North Africa and Alexandria, where she met miaphysite churchmen and turned to religion.\n\nBack in Constantinople she captivated [[justinian-i]], who had the law against senators marrying actresses repealed. Crowned with him in 527, she took part in government, receiving envoys and corresponding with rulers. During the [[nika-riot]] of 532, when the emperor prepared to flee, she is said to have declared that 'royalty is a good burial shroud', and he stayed.\n\nShe protected the miaphysites, sheltering bishops in the palace, supporting Jacob Baradaeus and sending a mission to Nubia. She founded homes for repentant prostitutes. [[procopius]] attacked her viciously in his Secret History. She died, probably of cancer, in 548."
+ },
+ {
+  "key": "belisarius",
+  "type": "person",
+  "title": "Belisarius",
+  "time": "c.500..565-03",
+  "summary": "Justinian's great general, who conquered the Vandals and Ostrogoths and saved Constantinople from the Kutrigurs.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Flavius Belisarius"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "antonina",
+  "type": "person",
+  "title": "Antonina",
+  "time": "c.484..c.565",
+  "summary": "Wife of Belisarius and friend of Theodora, who accompanied his campaigns and wielded influence at court.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "narses",
+  "type": "person",
+  "title": "Narses",
+  "time": "c.478..c.573",
+  "summary": "Armenian eunuch chamberlain who as a general destroyed the Ostrogoths at Taginae and the Franks at Casilinum, and governed Italy.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-the-cappadocian",
+  "type": "person",
+  "title": "John the Cappadocian",
+  "time": "c.490..c.550",
+  "summary": "Praetorian prefect of the East, a ruthless tax-raiser whom the Nika rioters demanded be dismissed; brought down by Theodora.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tribonian",
+  "type": "person",
+  "title": "Tribonian",
+  "time": "c.485..542",
+  "summary": "Jurist from Pamphylia who led the commission that compiled the Code, Digest and Institutes of Justinian.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "procopius",
+  "type": "person",
+  "title": "Procopius of Caesarea",
+  "time": "c.500..c.570",
+  "summary": "Secretary of Belisarius and historian of Justinian's wars, buildings and, in secret, his vices.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "anthemius-of-tralles",
+  "type": "person",
+  "title": "Anthemius of Tralles",
+  "time": "c.474..c.534",
+  "summary": "Geometer and engineer who designed Hagia Sophia.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "isidore-of-miletus",
+  "type": "person",
+  "title": "Isidore of Miletus",
+  "time": "c.475..c.540",
+  "summary": "Mathematician who completed Hagia Sophia with Anthemius and edited Archimedes.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "romanos-the-melodist",
+  "type": "person",
+  "title": "Romanos the Melodist",
+  "time": "c.490..c.556",
+  "summary": "Syrian deacon at Constantinople, the greatest composer of Greek hymns (kontakia).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-philoponus",
+  "type": "person",
+  "title": "John Philoponus",
+  "time": "c.490..c.570",
+  "summary": "Alexandrian philosopher who attacked Aristotle's physics with an early theory of impetus.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "simplicius",
+  "type": "person",
+  "title": "Simplicius of Cilicia",
+  "time": "c.490..c.560",
+  "summary": "Neoplatonist whose commentaries on Aristotle preserve much early Greek philosophy; went into exile in Persia in 531.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "damascius",
+  "type": "person",
+  "title": "Damascius",
+  "time": "c.458..c.540",
+  "summary": "Last head of the Academy at Athens, who led its philosophers to Persia after Justinian's ban of 529.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-of-ephesus",
+  "type": "person",
+  "title": "John of Ephesus",
+  "time": "c.507..c.588",
+  "summary": "Miaphysite bishop who converted thousands of pagans in Anatolia and wrote a church history.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jacob-baradaeus",
+  "type": "person",
+  "title": "Jacob Baradaeus",
+  "time": "c.500..578",
+  "summary": "Bishop of Edessa who, disguised as a beggar, ordained a whole miaphysite clergy for Syria; the Jacobites take his name.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "severus-of-antioch",
+  "type": "person",
+  "title": "Severus of Antioch",
+  "time": "c.465..538",
+  "summary": "Patriarch of Antioch and the great theologian of the miaphysites, deposed by Justin I.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hypatius",
+  "type": "person",
+  "title": "Hypatius",
+  "time": "c.475..532-01-21",
+  "summary": "Nephew of Anastasius, crowned emperor against his will by the Nika rioters and executed.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "vitalian",
+  "type": "person",
+  "title": "Vitalian",
+  "time": "c.470..520",
+  "summary": "Gothic general who rebelled against Anastasius for the Chalcedonian cause and was murdered under Justin.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "justin-ii",
+  "type": "person",
+  "title": "Justin II",
+  "time": "c.520..578-10-07",
+  "summary": "Justinian's nephew, who refused tribute to the Avars and Persians, lost Dara in 573 and went mad.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "justinian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "565-11-17..578-10-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sophia-empress",
+  "type": "person",
+  "title": "Sophia",
+  "time": "c.530..c.601",
+  "summary": "Niece of Theodora and wife of Justin II, who governed during his madness.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "justinian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "tiberius-ii",
+  "type": "person",
+  "title": "Tiberius II Constantine",
+  "time": "c.535..582-08-16",
+  "summary": "Commander of the guard adopted by Justin II, a generous emperor who emptied the treasury.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "578-09-28..582-08-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "maurice",
+  "type": "person",
+  "title": "Maurice",
+  "time": "c.539..602-11-29",
+  "summary": "General and emperor who ended the Persian war by restoring Khosrow II, fought the Avars and Slavs on the Danube, and wrote the Strategikon.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "582-08-15..602-11-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "germanus-cousin-of-justinian",
+  "type": "person",
+  "title": "Germanus",
+  "time": "c.505..550",
+  "summary": "Justinian's cousin and general, married to Matasuntha, who died on the way to command in Italy.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "solomon-general",
+  "type": "person",
+  "title": "Solomon",
+  "time": "c.480..544",
+  "summary": "Eunuch general who governed Africa after the Vandal war and was killed fighting the Moors.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cosmas-indicopleustes",
+  "type": "person",
+  "title": "Cosmas Indicopleustes",
+  "time": "c.500..c.560",
+  "summary": "Alexandrian merchant who sailed to India and wrote a Christian Topography arguing that the earth is flat.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "boethius",
+  "type": "person",
+  "title": "Boethius",
+  "time": "c.477..c.524",
+  "summary": "Roman senator and philosopher who translated Aristotle into Latin and wrote the Consolation of Philosophy in prison before Theodoric had him executed.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Anicius Manlius Severinus Boethius"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "pavia"
+   }
+  }
+ },
+ {
+  "key": "symmachus-senator",
+  "type": "person",
+  "title": "Symmachus",
+  "time": "c.440..526",
+  "summary": "Head of the senate and father-in-law of Boethius, executed after him.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cassiodorus",
+  "type": "person",
+  "title": "Cassiodorus",
+  "time": "c.485..c.585",
+  "summary": "Minister of Theodoric and his heirs who retired to found the monastery of Vivarium, where monks copied classical and Christian books.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "vivarium"
+   }
+  }
+ },
+ {
+  "key": "amalasuntha",
+  "type": "person",
+  "title": "Amalasuntha",
+  "time": "c.495..535-05-02",
+  "summary": "Daughter of Theodoric, educated in Greek and Latin, regent of the Ostrogoths for her son Athalaric, murdered on Theodahad's orders.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "amali"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "534-10..535-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "athalaric",
+  "type": "person",
+  "title": "Athalaric",
+  "time": "516..534-10-04",
+  "summary": "Boy king of the Ostrogoths, grandson of Theodoric, who died of drink at eighteen.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "amali"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "526-09..534-10-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theodahad",
+  "type": "person",
+  "title": "Theodahad",
+  "time": "c.480..536-12",
+  "summary": "Nephew of Theodoric, a scholarly but greedy king who had Amalasuntha killed and was murdered by his own men.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "amali"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "534-10..536-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "witiges",
+  "type": "person",
+  "title": "Witiges",
+  "time": "c.500..c.542",
+  "summary": "Gothic general elected king, who besieged Rome for a year and surrendered Ravenna to Belisarius.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "536-12..540-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "matasuntha",
+  "type": "person",
+  "title": "Matasuntha",
+  "time": "c.518..c.550",
+  "summary": "Granddaughter of Theodoric, married by force to Witiges and then to Germanus.",
+  "importance": 3,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "amali"
+   }
+  }
+ },
+ {
+  "key": "ildibad",
+  "type": "person",
+  "title": "Ildibad",
+  "time": "c.500..541-05",
+  "summary": "Gothic king after Witiges, murdered after a year.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "540-06..541-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "totila",
+  "type": "person",
+  "title": "Totila",
+  "time": "c.516..552-07",
+  "summary": "Gothic king who reconquered almost all Italy, took Rome twice, and fell at Taginae.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Baduila"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "541-10..552-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "teia",
+  "type": "person",
+  "title": "Teia",
+  "time": "c.520..552-10",
+  "summary": "Last king of the Ostrogoths, killed fighting Narses at Mons Lactarius.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "552-08..552-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "benedict-of-nursia",
+  "type": "person",
+  "title": "Benedict of Nursia",
+  "time": "c.480..c.547",
+  "summary": "Umbrian monk who founded Monte Cassino and wrote the Rule that became the basis of western monasticism.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "monte-cassino"
+   }
+  }
+ },
+ {
+  "key": "scholastica",
+  "type": "person",
+  "title": "Scholastica",
+  "time": "c.480..c.543",
+  "summary": "Benedict's sister, abbess of a community near Monte Cassino.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dionysius-exiguus",
+  "type": "person",
+  "title": "Dionysius Exiguus",
+  "time": "c.470..c.544",
+  "summary": "Scythian monk at Rome who calculated the Easter tables and began counting years from the birth of Christ (Anno Domini).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-vigilius",
+  "type": "person",
+  "title": "Vigilius",
+  "time": "c.500..555-06-09",
+  "summary": "Pope carried off to Constantinople and forced by Justinian to condemn the Three Chapters.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-gregory-i",
+  "type": "person",
+  "title": "Gregory I",
+  "time": "c.540..604-03-15",
+  "summary": "Roman prefect turned monk and pope (590–604), who fed Rome, negotiated with the Lombards and sent missionaries to England; 'the Great'.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Gregory the Great"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jordanes",
+  "type": "person",
+  "title": "Jordanes",
+  "time": "c.500..c.560",
+  "summary": "Goth at Constantinople who wrote the Getica, a history of the Goths drawn from a lost work of Cassiodorus.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "priscian",
+  "type": "person",
+  "title": "Priscian",
+  "time": "c.480..c.530",
+  "summary": "Latin grammarian at Constantinople whose Institutes were the standard grammar of the Middle Ages.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arator",
+  "type": "person",
+  "title": "Arator",
+  "time": "c.490..c.550",
+  "summary": "Ligurian poet who turned the Acts of the Apostles into Latin verse.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alboin",
+  "type": "person",
+  "title": "Alboin",
+  "time": "c.530..572-06-30",
+  "summary": "Lombard king who destroyed the Gepids, married their princess Rosamund, and led his people into Italy in 568; murdered at her instigation.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "568-04..572-06-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cleph",
+  "type": "person",
+  "title": "Cleph",
+  "time": "c.530..574",
+  "summary": "Lombard king murdered after eighteen months, after which the dukes ruled without a king for ten years.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "572-08..574"
+    }
+   ]
+  }
+ },
+ {
+  "key": "authari",
+  "type": "person",
+  "title": "Authari",
+  "time": "c.540..590-09-07",
+  "summary": "Son of Cleph, chosen king to face the Franks and Byzantines; married Theodelinda.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "584..590-09-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "agilulf",
+  "type": "person",
+  "title": "Agilulf",
+  "time": "c.555..616",
+  "summary": "Duke of Turin who married Authari's widow Theodelinda and became king, making peace with Pope Gregory.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "590-11..616"
+    }
+   ]
+  }
+ },
+ {
+  "key": "audoin",
+  "type": "person",
+  "title": "Audoin",
+  "time": "c.500..c.560",
+  "summary": "King of the Lombards in Pannonia, ally of Justinian against the Gepids.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rosamund",
+  "type": "person",
+  "title": "Rosamund",
+  "time": "c.540..573",
+  "summary": "Gepid princess forced to marry her father's killer Alboin, who had him murdered and fled to Ravenna.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cunimund",
+  "type": "person",
+  "title": "Cunimund",
+  "time": "c.520..567",
+  "summary": "Last king of the Gepids, killed by Alboin, who made a drinking cup of his skull.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theodelinda",
+  "type": "person",
+  "title": "Theodelinda",
+  "time": "c.570..628-01-22",
+  "summary": "Bavarian princess, queen of the Lombards to two kings, who brought them towards Catholicism and built the church of Monza.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theuderic-i",
+  "type": "person",
+  "title": "Theuderic I",
+  "time": "c.485..533",
+  "summary": "Eldest son of Clovis, king at Reims, who conquered Thuringia.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "511..533"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chlodomer",
+  "type": "person",
+  "title": "Chlodomer",
+  "time": "c.495..524-06-25",
+  "summary": "Son of Clovis, king at Orléans, killed by the Burgundians at Vézeronce.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "511..524-06-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "childebert-i",
+  "type": "person",
+  "title": "Childebert I",
+  "time": "c.496..558-12-15",
+  "summary": "Son of Clovis, king at Paris, who murdered his nephews with Chlothar.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "511..558-12-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chlothar-i",
+  "type": "person",
+  "title": "Chlothar I",
+  "time": "c.497..561-12-01",
+  "summary": "Youngest son of Clovis, king at Soissons, who outlived his brothers and reunited the Franks in 558.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "511..561-12-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theudebert-i",
+  "type": "person",
+  "title": "Theudebert I",
+  "time": "c.500..548",
+  "summary": "King at Metz who invaded Italy and struck gold coins in his own name.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "534..548"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theudebald",
+  "type": "person",
+  "title": "Theudebald",
+  "time": "c.535..555",
+  "summary": "Sickly son of Theudebert, king at Metz.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "548..555"
+    }
+   ]
+  }
+ },
+ {
+  "key": "charibert-i",
+  "type": "person",
+  "title": "Charibert I",
+  "time": "c.517..567",
+  "summary": "Son of Chlothar, king at Paris, father of Bertha of Kent.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "561..567"
+    }
+   ]
+  }
+ },
+ {
+  "key": "guntram",
+  "type": "person",
+  "title": "Guntram",
+  "time": "c.532..592-03-30",
+  "summary": "Son of Chlothar, king of Burgundy, the peacemaker among his feuding brothers; later venerated as a saint.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "561..592-03-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sigebert-i",
+  "type": "person",
+  "title": "Sigebert I",
+  "time": "c.535..575",
+  "summary": "Son of Chlothar, king of Austrasia, husband of Brunhilda, murdered by Fredegund's agents.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "561..575"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chilperic-i",
+  "type": "person",
+  "title": "Chilperic I",
+  "time": "c.539..584-09",
+  "summary": "Son of Chlothar, king of Neustria, husband of Fredegund; Gregory of Tours called him 'the Nero of our age'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "561..584-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "childebert-ii",
+  "type": "person",
+  "title": "Childebert II",
+  "time": "570..596",
+  "summary": "Son of Sigebert and Brunhilda, king of Austrasia and heir of Guntram.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "575..596"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chlothar-ii",
+  "type": "person",
+  "title": "Chlothar II",
+  "time": "584-05..629",
+  "summary": "Son of Chilperic and Fredegund, king from infancy, who reunited the Franks in 613 after killing Brunhilda.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "584..629"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theudebert-ii",
+  "type": "person",
+  "title": "Theudebert II",
+  "time": "585..612",
+  "summary": "Son of Childebert II, king of Austrasia, killed by his brother.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "596..612"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theuderic-ii",
+  "type": "person",
+  "title": "Theuderic II",
+  "time": "587..613",
+  "summary": "Son of Childebert II, king of Burgundy under his grandmother Brunhilda.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "596..613"
+    }
+   ]
+  }
+ },
+ {
+  "key": "brunhilda",
+  "type": "person",
+  "title": "Brunhilda",
+  "time": "c.543..613",
+  "summary": "Visigothic princess, queen of Austrasia, who governed for her son and grandsons for forty years until Chlothar II had her torn apart by horses.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "fredegund",
+  "type": "person",
+  "title": "Fredegund",
+  "time": "c.545..597",
+  "summary": "Servant who became queen of Neustria, murdered her rivals and fought a long feud with Brunhilda.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "galswintha",
+  "type": "person",
+  "title": "Galswintha",
+  "time": "c.540..568",
+  "summary": "Sister of Brunhilda and wife of Chilperic, strangled at Fredegund's instigation.",
+  "importance": 3,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "radegund",
+  "type": "person",
+  "title": "Radegund",
+  "time": "c.520..587-08-15",
+  "summary": "Thuringian princess, captive wife of Chlothar I, who fled to found the convent of the Holy Cross at Poitiers.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gregory-of-tours",
+  "type": "person",
+  "title": "Gregory of Tours",
+  "time": "538-11-30..594-11-19",
+  "summary": "Gallo-Roman bishop of Tours, whose Ten Books of Histories are the main source for the Merovingian kingdoms.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "venantius-fortunatus",
+  "type": "person",
+  "title": "Venantius Fortunatus",
+  "time": "c.530..c.609",
+  "summary": "Italian poet at the Frankish courts and bishop of Poitiers, author of the hymns Vexilla regis and Pange lingua.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "columbanus",
+  "type": "person",
+  "title": "Columbanus",
+  "time": "543..615-11-23",
+  "summary": "Irish monk who founded Luxeuil and Bobbio, rebuked kings and queens, and spread Irish monasticism on the continent.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gesalec",
+  "type": "person",
+  "title": "Gesalec",
+  "time": "c.480..513",
+  "summary": "Illegitimate son of Alaric II, king after Vouillé, driven out by Theodoric's army.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "507..511"
+    }
+   ]
+  }
+ },
+ {
+  "key": "amalaric",
+  "type": "person",
+  "title": "Amalaric",
+  "time": "502..531",
+  "summary": "Son of Alaric II and grandson of Theodoric, beaten by the Franks and murdered at Barcelona.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "526-09..531"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theudis",
+  "type": "person",
+  "title": "Theudis",
+  "time": "c.470..548-06",
+  "summary": "Ostrogothic general who ruled Spain for Theodoric and became king; murdered in his palace.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "531..548-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theudigisel",
+  "type": "person",
+  "title": "Theudigisel",
+  "time": "c.500..549-12",
+  "summary": "Visigothic king murdered at a banquet in Seville.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "548-07..549-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "agila-i",
+  "type": "person",
+  "title": "Agila I",
+  "time": "c.500..554",
+  "summary": "Visigothic king defeated by Athanagild and his Byzantine allies, murdered by his own men.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "550..554"
+    }
+   ]
+  }
+ },
+ {
+  "key": "athanagild",
+  "type": "person",
+  "title": "Athanagild",
+  "time": "c.517..567",
+  "summary": "Rebel who seized the Visigothic throne with Byzantine help, moved the court to Toledo, and married his daughters to Frankish kings.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "554..567"
+    }
+   ]
+  }
+ },
+ {
+  "key": "leovigild",
+  "type": "person",
+  "title": "Leovigild",
+  "time": "c.519..586-04",
+  "summary": "The greatest Visigothic king, who conquered the Sueves, drove back the Byzantines and Basques, and put down his son's revolt.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "572..586-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "reccared-i",
+  "type": "person",
+  "title": "Reccared I",
+  "time": "c.559..601-12",
+  "summary": "Son of Leovigild, who converted to Catholicism and brought his people with him at the Third Council of Toledo in 589.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "586-05..601-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "liuva-i",
+  "type": "person",
+  "title": "Liuva I",
+  "time": "c.520..572",
+  "summary": "Visigothic king who made his brother Leovigild co-king and ruler of Spain.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "568..572"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hermenegild",
+  "type": "person",
+  "title": "Hermenegild",
+  "time": "c.564..585",
+  "summary": "Son of Leovigild who turned Catholic, rebelled at Seville and was executed; later venerated as a martyr.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "goiswintha",
+  "type": "person",
+  "title": "Goiswintha",
+  "time": "c.525..589",
+  "summary": "Queen of Athanagild and then Leovigild, mother of Brunhilda, a fierce Arian.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "leander-of-seville",
+  "type": "person",
+  "title": "Leander of Seville",
+  "time": "c.534..601-03-15",
+  "summary": "Bishop of Seville who converted Hermenegild and Reccared and led the Third Council of Toledo.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "isidore-of-seville",
+  "type": "person",
+  "title": "Isidore of Seville",
+  "time": "c.560..636-04-07",
+  "summary": "Leander's brother and successor, whose Etymologies gathered all ancient knowledge into one encyclopedia.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-of-biclaro",
+  "type": "person",
+  "title": "John of Biclaro",
+  "time": "c.540..c.621",
+  "summary": "Gothic monk educated at Constantinople, chronicler of Leovigild and Reccared.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "martin-of-braga",
+  "type": "person",
+  "title": "Martin of Braga",
+  "time": "c.520..580",
+  "summary": "Pannonian monk who converted the Sueves of Galicia to Catholicism.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "miro-of-galicia",
+  "type": "person",
+  "title": "Miro",
+  "time": "c.540..583",
+  "summary": "Catholic king of the Sueves who fought the Basques and died besieging Seville with Leovigild.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "andeca",
+  "type": "person",
+  "title": "Andeca",
+  "time": "c.540..c.590",
+  "summary": "Usurper, last king of the Sueves, deposed by Leovigild.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sigismund-of-burgundy",
+  "type": "person",
+  "title": "Sigismund",
+  "time": "c.475..524-05-03",
+  "summary": "Burgundian king who turned Catholic, killed his own son, and was defeated and drowned by the Franks.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "godomar",
+  "type": "person",
+  "title": "Godomar",
+  "time": "c.480..c.534",
+  "summary": "Last king of the Burgundians, who beat the Franks at Vézeronce and lost his kingdom to them in 534.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hilderic",
+  "type": "person",
+  "title": "Hilderic",
+  "time": "c.460..533",
+  "summary": "Vandal king, grandson of Valentinian III, who favoured the Catholics and was deposed by Gelimer.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gelimer",
+  "type": "person",
+  "title": "Gelimer",
+  "time": "c.480..c.553",
+  "summary": "Last king of the Vandals, who lost Africa to Belisarius in 533–534, walked in his triumph and retired to an estate in Galatia.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gildas",
+  "type": "person",
+  "title": "Gildas",
+  "time": "c.500..c.570",
+  "summary": "British monk whose On the Ruin of Britain denounced the kings of his day and told of the Saxon revolt and Mount Badon.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "david-of-wales",
+  "type": "person",
+  "title": "David",
+  "time": "c.500..c.589",
+  "summary": "Bishop and monastic founder in south-west Wales, later patron saint of the Welsh.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "maelgwn-gwynedd",
+  "type": "person",
+  "title": "Maelgwn Gwynedd",
+  "time": "c.480..c.549",
+  "summary": "King of Gwynedd, whom Gildas called 'dragon of the island'; said to have died of plague.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "brigid",
+  "type": "person",
+  "title": "Brigid of Kildare",
+  "time": "c.451..c.525",
+  "summary": "Irish abbess who founded Kildare, venerated as one of Ireland's patron saints.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "columba",
+  "type": "person",
+  "title": "Columba",
+  "time": "521-12-09..597-06-11",
+  "summary": "Irish prince-monk who founded Iona in 563 and brought Christianity to the Picts.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Colum Cille"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "iona"
+   }
+  }
+ },
+ {
+  "key": "diarmait-mac-cerbaill",
+  "type": "person",
+  "title": "Diarmait mac Cerbaill",
+  "time": "c.500..565",
+  "summary": "King of Tara of the Uí Néill, said to have held the last pagan feast of Tara.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aedan-mac-gabrain",
+  "type": "person",
+  "title": "Áedán mac Gabráin",
+  "time": "c.533..c.609",
+  "summary": "King of Dál Riata, ordained by Columba, who fought the Picts and the Angles until his defeat at Degsastan in 603.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ida-of-bernicia",
+  "type": "person",
+  "title": "Ida",
+  "time": "c.500..559",
+  "summary": "First king of Bernicia, who according to Bede began to reign in 547 and built Bamburgh.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aethelfrith",
+  "type": "person",
+  "title": "Æthelfrith",
+  "time": "c.570..616",
+  "summary": "King of Bernicia and Deira, who beat the Scots at Degsastan and the Britons at Chester.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "urien-of-rheged",
+  "type": "person",
+  "title": "Urien of Rheged",
+  "time": "c.530..c.590",
+  "summary": "British king in Cumbria praised by the poet Taliesin, murdered while besieging the Angles on Lindisfarne.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "taliesin",
+  "type": "person",
+  "title": "Taliesin",
+  "time": "c.534..c.599",
+  "summary": "British bard whose praise poems for Urien are among the oldest Welsh verse.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aethelberht-of-kent",
+  "type": "person",
+  "title": "Æthelberht",
+  "time": "c.560..616-02-27",
+  "summary": "King of Kent and overlord of southern England, the first English king to be baptised, who issued the first English laws.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "oiscingas"
+   }
+  }
+ },
+ {
+  "key": "bertha-of-kent",
+  "type": "person",
+  "title": "Bertha",
+  "time": "c.565..c.601",
+  "summary": "Frankish princess, daughter of Charibert, Christian queen of Kent who prepared the way for Augustine.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "augustine-of-canterbury",
+  "type": "person",
+  "title": "Augustine of Canterbury",
+  "time": "c.540..604-05-29",
+  "summary": "Roman monk sent by Gregory the Great who converted Æthelberht and became the first archbishop of Canterbury.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "death_place": {
+    "entry": "canterbury"
+   }
+  }
+ },
+ {
+  "key": "ceawlin-of-wessex",
+  "type": "person",
+  "title": "Ceawlin",
+  "time": "c.530..593",
+  "summary": "King of the West Saxons and overlord of the southern English, who beat the Britons at Dyrham in 577.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "khosrow-i",
+  "type": "person",
+  "title": "Khosrow I",
+  "time": "c.501..579-02",
+  "summary": "Sasanian king of kings (531–579), 'of the immortal soul', who reformed taxes and army, sacked Antioch, destroyed the Hephthalites and conquered Yemen.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Anushirvan"
+   },
+   {
+    "name": "Chosroes I"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "531-09-16..579-02"
+    }
+   ]
+  },
+  "body": "Khosrow, the favourite son of [[kavad-i]], helped his father crush the [[mazdak|Mazdakites]] about 528 and succeeded him in 531. Persian tradition remembered him as Anushirvan, 'of the immortal soul', the model of the just king.\n\nHe rebuilt the state after the turmoil of the Mazdakite years: a land survey fixed a regular tax on land and trees, a paid army of lesser nobles (dehqans) balanced the great houses, and the empire was divided into four military quarters. He built the great vault of [[taq-kasra]] and welcomed the Greek philosophers exiled from Athens.\n\nAgainst Rome he signed the Eternal Peace in 532, then broke it in 540, sacking [[antioch]] and deporting its people to a new 'Better Antioch of Khosrow'. With the Turks he destroyed the [[hephthalite-empire|Hephthalites]] about 560; about 570 his army under Wahriz drove the Aksumites from [[yemen]].\n\nHis court translated Indian books such as the Panchatantra and the game of chess was said to have come to Persia in his reign. He died in 579 during a new war with Rome."
+ },
+ {
+  "key": "hormizd-iv",
+  "type": "person",
+  "title": "Hormizd IV",
+  "time": "c.540..590-06",
+  "summary": "Son of Khosrow I, who favoured the common people against the nobles and was deposed and blinded.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "579-03..590-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bahram-chobin",
+  "type": "person",
+  "title": "Bahram Chobin",
+  "time": "c.540..592",
+  "summary": "Parthian general of the house of Mihran who beat the Turks, rebelled against Hormizd IV and seized the throne as Bahram VI until Roman troops restored Khosrow II.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "590-03..591-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "khosrow-ii",
+  "type": "person",
+  "title": "Khosrow II",
+  "time": "c.570..628-02-28",
+  "summary": "Son of Hormizd IV, restored to the Persian throne by Maurice in 591; he later conquered Syria and Egypt from Rome.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Khosrow Parviz"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sasanian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "king-of-kings"
+     },
+     "time": "590..628-02-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shirin",
+  "type": "person",
+  "title": "Shirin",
+  "time": "c.570..628",
+  "summary": "Christian wife of Khosrow II, patron of the miaphysites, heroine of later Persian romance.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "burzoy",
+  "type": "person",
+  "title": "Burzoy",
+  "time": "c.500..c.580",
+  "summary": "Physician of Khosrow I who brought the Panchatantra from India and translated it into Middle Persian.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wahriz",
+  "type": "person",
+  "title": "Wahriz",
+  "time": "c.500..c.575",
+  "summary": "Persian commander who conquered Yemen for Khosrow I about 570.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-mundhir-iii",
+  "type": "person",
+  "title": "al-Mundhir III",
+  "time": "c.480..554-06",
+  "summary": "Lakhmid king of al-Hira, Persia's Arab ally, who raided Syria for fifty years and was killed by the Ghassanids at the Day of Halima.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lakhmid-dynasty"
+   }
+  }
+ },
+ {
+  "key": "amr-ibn-hind",
+  "type": "person",
+  "title": "Amr ibn Hind",
+  "time": "c.510..569",
+  "summary": "Lakhmid king, patron and enemy of poets, killed by the poet-chief Amr ibn Kulthum.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lakhmid-dynasty"
+   }
+  }
+ },
+ {
+  "key": "al-numan-iii",
+  "type": "person",
+  "title": "al-Numan III",
+  "time": "c.550..c.602",
+  "summary": "Last Lakhmid king, a Christian, executed by Khosrow II.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lakhmid-dynasty"
+   }
+  }
+ },
+ {
+  "key": "al-harith-ibn-jabalah",
+  "type": "person",
+  "title": "al-Harith ibn Jabalah",
+  "time": "c.500..569",
+  "summary": "Ghassanid king made supreme phylarch by Justinian, victor at Halima, protector of the miaphysites.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ghassanids-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "phylarch"
+     },
+     "time": "528..569"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-mundhir-ibn-al-harith",
+  "type": "person",
+  "title": "al-Mundhir ibn al-Harith",
+  "time": "c.530..c.600",
+  "summary": "Ghassanid king who sacked al-Hira in 578, then was arrested by the Romans and exiled to Sicily.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ghassanids-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "phylarch"
+     },
+     "time": "569..581"
+    }
+   ]
+  }
+ },
+ {
+  "key": "imru-al-qais",
+  "type": "person",
+  "title": "Imru' al-Qais",
+  "time": "c.501..c.544",
+  "summary": "Wandering prince of Kinda and the most famous poet of pre-Islamic Arabia, author of the first of the Mu'allaqat.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "antarah-ibn-shaddad",
+  "type": "person",
+  "title": "Antarah ibn Shaddad",
+  "time": "c.525..c.608",
+  "summary": "Warrior-poet of the Abs, son of an Ethiopian slave woman, who won freedom by his courage.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abd-al-muttalib",
+  "type": "person",
+  "title": "Abd al-Muttalib",
+  "time": "c.497..578",
+  "summary": "Chief of the clan of Hashim of Quraysh, keeper of the Zamzam well at Mecca and grandfather of Muhammad.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "banu-hashim"
+   }
+  }
+ },
+ {
+  "key": "abdullah-ibn-abd-al-muttalib",
+  "type": "person",
+  "title": "Abdullah ibn Abd al-Muttalib",
+  "time": "c.545..c.570",
+  "summary": "Father of Muhammad, who died before his son was born.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "banu-hashim"
+   }
+  }
+ },
+ {
+  "key": "amina-bint-wahb",
+  "type": "person",
+  "title": "Amina bint Wahb",
+  "time": "c.549..c.577",
+  "summary": "Mother of Muhammad, who died when he was six.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abu-talib",
+  "type": "person",
+  "title": "Abu Talib",
+  "time": "c.535..c.619",
+  "summary": "Uncle of Muhammad, chief of Hashim, who raised and protected him.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "banu-hashim"
+   }
+  }
+ },
+ {
+  "key": "muhammad",
+  "type": "person",
+  "title": "Muhammad",
+  "time": "c.570..632-06-11",
+  "summary": "Meccan merchant who from about 610 preached Islam as the Messenger of God, and united Arabia before his death in 632.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Muhammad ibn Abdullah"
+   }
+  ],
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "banu-hashim"
+   }
+  },
+  "body": "Muhammad was born in [[mecca]] about 570, in the clan of Hashim of the Quraysh tribe, the traditional 'Year of the Elephant'. His father [[abdullah-ibn-abd-al-muttalib]] died before his birth and his mother [[amina-bint-wahb]] when he was six; he was raised by his grandfather [[abd-al-muttalib]] and his uncle [[abu-talib]].\n\nHe worked in the caravan trade and became known as al-Amin, 'the trustworthy'. About 595 he married [[khadija]], a wealthy widow who had employed him. In his late thirties he took to retreats in a cave on Mount Hira; about 610, according to Muslim tradition, the angel Gabriel brought him the first revelation of the Qur'an.\n\nThe rest of his life, his preaching in Mecca, the emigration to Yathrib in 622 and the founding of the Islamic community and state, belongs to the seventh century."
+ },
+ {
+  "key": "khadija",
+  "type": "person",
+  "title": "Khadija bint Khuwaylid",
+  "time": "c.555..619",
+  "summary": "Wealthy Meccan merchant who employed and married Muhammad, and was the first to believe in his revelation.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kaleb-of-aksum",
+  "type": "person",
+  "title": "Kaleb",
+  "time": "c.480..c.540",
+  "summary": "King of Aksum who crossed the Red Sea about 525 to avenge the Christians of Najran and conquered Himyar.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Ella Asbeha"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "negusa-nagast"
+     },
+     "time": "c.510..c.540"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yusuf-dhu-nuwas",
+  "type": "person",
+  "title": "Yusuf As'ar Yath'ar (Dhu Nuwas)",
+  "time": "c.490..525",
+  "summary": "Jewish king of Himyar who massacred the Christians of Najran in 523 and died fighting the Aksumites.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abraha",
+  "type": "person",
+  "title": "Abraha",
+  "time": "c.500..c.570",
+  "summary": "Aksumite general who made himself king of Yemen, repaired the Marib dam and, according to tradition, marched on Mecca with an elephant.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sumyafa-ashwa",
+  "type": "person",
+  "title": "Sumyafa Ashwa'",
+  "time": "c.480..c.535",
+  "summary": "Christian Himyarite set up as king by Kaleb, overthrown by Abraha.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "julian-missionary",
+  "type": "person",
+  "title": "Julian",
+  "time": "c.500..c.555",
+  "summary": "Miaphysite priest sent by Theodora, who converted the king of Nobadia about 543.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "longinus-of-nubia",
+  "type": "person",
+  "title": "Longinus",
+  "time": "c.520..c.585",
+  "summary": "Miaphysite bishop of Nobadia who converted the kingdom of Alodia in 580.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bumin-qaghan",
+  "type": "person",
+  "title": "Bumin",
+  "time": "c.490..552",
+  "summary": "Ashina chief who rebelled against the Rouran, took the title of khagan and founded the Turkic empire.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ashina"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "552..552"
+    }
+   ]
+  }
+ },
+ {
+  "key": "muqan-qaghan",
+  "type": "person",
+  "title": "Muqan",
+  "time": "c.520..572",
+  "summary": "Son of Bumin, who destroyed the Rouran, conquered the Khitans and Kyrgyz and made the Chinese courts pay tribute.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ashina"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "553..572"
+    }
+   ]
+  }
+ },
+ {
+  "key": "taspar-qaghan",
+  "type": "person",
+  "title": "Taspar",
+  "time": "c.530..581",
+  "summary": "Brother of Muqan, khagan at the height of Turkic power, who patronised Buddhism.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ashina"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "572..581"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ishbara-qaghan",
+  "type": "person",
+  "title": "Ishbara",
+  "time": "c.540..587",
+  "summary": "Khagan whose reign saw the split of the Turks and submission to the Sui.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ashina"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "581..587"
+    }
+   ]
+  }
+ },
+ {
+  "key": "istami",
+  "type": "person",
+  "title": "Istämi",
+  "time": "c.500..576",
+  "summary": "Younger brother of Bumin, yabgu of the western Turks, who destroyed the Hephthalites with Persia and exchanged embassies with Constantinople.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Sizabul"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ashina"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "yabgu"
+     },
+     "time": "552..576"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tardu",
+  "type": "person",
+  "title": "Tardu",
+  "time": "c.530..603",
+  "summary": "Son of Istämi, khagan of the western Turks, who broke away from the east.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ashina"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "576..603"
+    }
+   ]
+  }
+ },
+ {
+  "key": "anagui",
+  "type": "person",
+  "title": "Anagui",
+  "time": "c.490..552",
+  "summary": "Last great khagan of the Rouran, who insulted the Turkic smiths and was destroyed by them.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "520..552"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bayan-i",
+  "type": "person",
+  "title": "Bayan I",
+  "time": "c.530..c.602",
+  "summary": "Khagan of the Avars, who led them into the Pannonian basin, took Sirmium in 582 and extorted tribute from Constantinople.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "c.562..c.602"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zemarchus",
+  "type": "person",
+  "title": "Zemarchus",
+  "time": "c.520..c.580",
+  "summary": "Roman envoy who travelled to the court of Istämi in the Altai in 569.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "maniakh",
+  "type": "person",
+  "title": "Maniakh",
+  "time": "c.520..c.570",
+  "summary": "Sogdian merchant who led the Turkic embassy to Constantinople in 568 to sell silk and seek an alliance.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "mihirakula",
+  "type": "person",
+  "title": "Mihirakula",
+  "time": "c.490..c.542",
+  "summary": "Alchon Hun king, son of Toramana, who ruled the Punjab from Sakala, persecuted Buddhists and was defeated by Yashodharman.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "515..c.542"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yashodharman",
+  "type": "person",
+  "title": "Yashodharman",
+  "time": "c.490..c.545",
+  "summary": "Aulikara king of Mandsaur who defeated Mihirakula and boasted on victory pillars of conquests from the Himalayas to the sea.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "narasimhagupta",
+  "type": "person",
+  "title": "Narasimhagupta Baladitya",
+  "time": "c.470..c.530",
+  "summary": "Gupta emperor who, Xuanzang says, captured Mihirakula and let him go.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gupta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.495..c.530"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vishnugupta",
+  "type": "person",
+  "title": "Vishnugupta",
+  "time": "c.510..c.550",
+  "summary": "Last known Gupta emperor.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gupta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.540..c.550"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ishanavarman",
+  "type": "person",
+  "title": "Ishanavarman",
+  "time": "c.510..c.576",
+  "summary": "Maukhari king of Kannauj, the first to call himself maharajadhiraja, who fought the Later Guptas and the Huns.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "prabhakaravardhana",
+  "type": "person",
+  "title": "Prabhakaravardhana",
+  "time": "c.550..605",
+  "summary": "King of Thanesar who fought the Huns, father of Harsha.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pulakeshin-i",
+  "type": "person",
+  "title": "Pulakeshin I",
+  "time": "c.510..566",
+  "summary": "Founder of the Chalukya kingdom, who fortified Badami in 543 and performed the horse sacrifice.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chalukya-dynasty"
+   }
+  }
+ },
+ {
+  "key": "kirtivarman-i",
+  "type": "person",
+  "title": "Kirtivarman I",
+  "time": "c.540..597",
+  "summary": "Chalukya king who conquered the Kadambas and built the cave temples of Badami.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chalukya-dynasty"
+   }
+  }
+ },
+ {
+  "key": "mangalesha",
+  "type": "person",
+  "title": "Mangalesha",
+  "time": "c.550..610",
+  "summary": "Brother of Kirtivarman, regent and king of the Chalukyas, killed by his nephew Pulakeshin II.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chalukya-dynasty"
+   }
+  }
+ },
+ {
+  "key": "simhavishnu",
+  "type": "person",
+  "title": "Simhavishnu",
+  "time": "c.540..c.600",
+  "summary": "Pallava king of Kanchipuram who ended the Kalabhra interregnum and conquered the Chola country.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pallava-dynasty"
+   }
+  }
+ },
+ {
+  "key": "mahendravarman-i",
+  "type": "person",
+  "title": "Mahendravarman I",
+  "time": "c.571..630",
+  "summary": "Pallava king, playwright and patron of rock-cut temples, converted from Jainism to Shaivism.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pallava-dynasty"
+   }
+  }
+ },
+ {
+  "key": "varahamihira",
+  "type": "person",
+  "title": "Varahamihira",
+  "time": "c.505..587",
+  "summary": "Astronomer-astrologer of Ujjain, author of the Pancha-siddhantika and the encyclopedic Brihat-samhita.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bodhidharma",
+  "type": "person",
+  "title": "Bodhidharma",
+  "time": "c.470..c.535",
+  "summary": "Indian or Central Asian monk who, according to tradition, brought Chan meditation to China and sat nine years facing a wall at Shaolin.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "paramartha",
+  "type": "person",
+  "title": "Paramartha",
+  "time": "499..569",
+  "summary": "Indian monk from Ujjain who reached Liang China in 546 and translated Yogacara works.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bhaviveka",
+  "type": "person",
+  "title": "Bhaviveka",
+  "time": "c.500..c.578",
+  "summary": "Buddhist philosopher of the Madhyamaka school who used formal logic to argue emptiness.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dignaga",
+  "type": "person",
+  "title": "Dignaga",
+  "time": "c.480..c.540",
+  "summary": "Buddhist logician who founded the Indian school of epistemology.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "moggallana-i",
+  "type": "person",
+  "title": "Moggallana I",
+  "time": "c.470..512",
+  "summary": "Brother of Kashyapa I who returned with an army from India, took Anuradhapura and gave Sigiriya to the monks.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "emperor-he-of-southern-qi",
+  "type": "person",
+  "title": "Emperor He of Southern Qi",
+  "time": "488..502",
+  "summary": "Boy emperor set up by Xiao Yan, who deposed and killed him.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "501-04..502-04-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-wu-of-liang",
+  "type": "person",
+  "title": "Emperor Wu of Liang",
+  "time": "464..549-06-14",
+  "summary": "Xiao Yan, founder of Liang, a learned and devout Buddhist emperor who four times gave himself to a monastery and died a prisoner of Hou Jing.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lanling-xiao"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "502-04-30..549-06-14"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-jianwen-of-liang",
+  "type": "person",
+  "title": "Emperor Jianwen of Liang",
+  "time": "503..551-11",
+  "summary": "Xiao Gang, poet son of Emperor Wu, puppet of Hou Jing, who had him killed.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lanling-xiao"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "549-06-15..551-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-yuan-of-liang",
+  "type": "person",
+  "title": "Emperor Yuan of Liang",
+  "time": "508..555-01",
+  "summary": "Xiao Yi, one-eyed bibliophile who defeated Hou Jing and ruled from Jiangling, where he burned his library before the Western Wei killed him.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lanling-xiao"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "552-12..555-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-jing-of-liang",
+  "type": "person",
+  "title": "Emperor Jing of Liang",
+  "time": "543..558",
+  "summary": "Xiao Fangzhi, boy emperor installed and deposed by Chen Baxian.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lanling-xiao"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "555-11..557-11-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hou-jing",
+  "type": "person",
+  "title": "Hou Jing",
+  "time": "503..552-05",
+  "summary": "Xianbei general who defected from Eastern Wei to Liang, rebelled, starved Jiankang into submission and proclaimed himself emperor of Han.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "xiao-tong",
+  "type": "person",
+  "title": "Xiao Tong",
+  "time": "501..531",
+  "summary": "Crown prince of Liang who compiled the Wen Xuan, the great anthology of Chinese literature.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "lanling-xiao"
+   }
+  }
+ },
+ {
+  "key": "liu-xie",
+  "type": "person",
+  "title": "Liu Xie",
+  "time": "c.465..c.522",
+  "summary": "Author of the Wenxin Diaolong, the first systematic work of Chinese literary criticism; ended his life as a monk.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tao-hongjing",
+  "type": "person",
+  "title": "Tao Hongjing",
+  "time": "456..536",
+  "summary": "Taoist master of Maoshan, alchemist and pharmacologist, adviser of Emperor Wu of Liang, 'the prime minister in the mountains'.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chen-baxian",
+  "type": "person",
+  "title": "Chen Baxian",
+  "time": "503..559-08",
+  "summary": "General who fought Hou Jing and founded the Chen dynasty in 557.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chen-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "557-11..559-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-wen-of-chen",
+  "type": "person",
+  "title": "Emperor Wen of Chen",
+  "time": "522..566-05",
+  "summary": "Nephew of Chen Baxian, a diligent ruler who restored the south.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chen-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "559-08..566-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-fei-of-chen",
+  "type": "person",
+  "title": "Chen Bozong",
+  "time": "554..570",
+  "summary": "Son of Emperor Wen, deposed by his uncle.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chen-clan"
+   }
+  }
+ },
+ {
+  "key": "emperor-xuan-of-chen",
+  "type": "person",
+  "title": "Emperor Xuan of Chen",
+  "time": "530..582-02",
+  "summary": "Chen Xu, who deposed his nephew and lost the lands north of the Yangtze to Northern Zhou.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chen-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "569-02..582-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chen-shubao",
+  "type": "person",
+  "title": "Chen Shubao",
+  "time": "553..604",
+  "summary": "Last emperor of Chen, a poet and pleasure-lover, captured hiding in a well when the Sui took Jiankang in 589.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "chen-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "582-02..589-02-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "xu-ling",
+  "type": "person",
+  "title": "Xu Ling",
+  "time": "507..583",
+  "summary": "Liang and Chen poet who compiled the love-poetry anthology New Songs from a Jade Terrace.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhiyi",
+  "type": "person",
+  "title": "Zhiyi",
+  "time": "538..597",
+  "summary": "Monk who founded the Tiantai school on Mount Tiantai, systematising all Buddhist teachings around the Lotus Sutra.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "huisi",
+  "type": "person",
+  "title": "Huisi",
+  "time": "515..577",
+  "summary": "Meditation master, teacher of Zhiyi.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "huike",
+  "type": "person",
+  "title": "Huike",
+  "time": "487..593",
+  "summary": "Disciple of Bodhidharma, said to have cut off his arm to prove his sincerity; second patriarch of Chan.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yu-xin",
+  "type": "person",
+  "title": "Yu Xin",
+  "time": "513..581",
+  "summary": "Liang poet held at the northern courts, whose Lament for the South mourns the fall of Liang.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "emperor-xiaoming-of-northern-wei",
+  "type": "person",
+  "title": "Emperor Xiaoming of Northern Wei",
+  "time": "510..528-03",
+  "summary": "Boy emperor dominated by his mother, Empress Dowager Hu, who poisoned him.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "515-02..528-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-xiaozhuang-of-northern-wei",
+  "type": "person",
+  "title": "Emperor Xiaozhuang of Northern Wei",
+  "time": "507..531-01",
+  "summary": "Emperor set up by Erzhu Rong, whom he killed with his own hand, and was then killed by Rong's kin.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "528-05..530-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-xiaowu-of-northern-wei",
+  "type": "person",
+  "title": "Emperor Xiaowu of Northern Wei",
+  "time": "510..535-02",
+  "summary": "Emperor set up by Gao Huan, who fled to Yuwen Tai at Chang'an, splitting the empire; poisoned by Yuwen Tai.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "532-06..534-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "empress-dowager-hu",
+  "type": "person",
+  "title": "Empress Dowager Hu",
+  "time": "c.490..528-05",
+  "summary": "Regent of Northern Wei, lavish patron of Buddhism who built the Yongning pagoda; drowned in the Yellow River by Erzhu Rong.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "erzhu-rong",
+  "type": "person",
+  "title": "Erzhu Rong",
+  "time": "493..530-11",
+  "summary": "Chief of the Xiu-Rong, who seized Luoyang in 528, massacred the court at Heyin and dominated the empire until the emperor killed him.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-daoyuan",
+  "type": "person",
+  "title": "Li Daoyuan",
+  "time": "c.470..527",
+  "summary": "Official and geographer whose Commentary on the Water Classic describes over a thousand rivers of China.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yang-xuanzhi",
+  "type": "person",
+  "title": "Yang Xuanzhi",
+  "time": "c.500..c.560",
+  "summary": "Official who described the vanished splendour of Luoyang's temples in the Record of Buddhist Monasteries of Luoyang (547).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jia-sixie",
+  "type": "person",
+  "title": "Jia Sixie",
+  "time": "c.490..c.550",
+  "summary": "Northern Wei official whose Qimin Yaoshu is the oldest complete Chinese treatise on agriculture.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gao-huan",
+  "type": "person",
+  "title": "Gao Huan",
+  "time": "496..547-02",
+  "summary": "Xianbeified general who overthrew the Erzhu, set up the Eastern Wei and ruled it as regent from Jinyang.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gao-clan"
+   }
+  }
+ },
+ {
+  "key": "gao-cheng",
+  "type": "person",
+  "title": "Gao Cheng",
+  "time": "521..549-09",
+  "summary": "Son of Gao Huan and regent of Eastern Wei, murdered by a slave cook.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gao-clan"
+   }
+  }
+ },
+ {
+  "key": "emperor-xiaojing-of-eastern-wei",
+  "type": "person",
+  "title": "Emperor Xiaojing of Eastern Wei",
+  "time": "524..552",
+  "summary": "Yuan Shanjian, the only emperor of Eastern Wei, a puppet of the Gao, forced to abdicate in 550 and poisoned.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "534-11..550-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yuwen-tai",
+  "type": "person",
+  "title": "Yuwen Tai",
+  "time": "507..556-11",
+  "summary": "Xianbei general who ruled Western Wei, created the fubing militia and laid the foundations of the Northern Zhou and Sui.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yuwen-clan"
+   }
+  }
+ },
+ {
+  "key": "emperor-wen-of-western-wei",
+  "type": "person",
+  "title": "Emperor Wen of Western Wei",
+  "time": "507..551-03",
+  "summary": "Yuan Baoju, emperor of Western Wei under Yuwen Tai.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "535-02..551-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "su-chuo",
+  "type": "person",
+  "title": "Su Chuo",
+  "time": "498..546",
+  "summary": "Minister of Yuwen Tai who drafted the Six Edicts on government reform.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "emperor-wenxuan-of-northern-qi",
+  "type": "person",
+  "title": "Emperor Wenxuan of Northern Qi",
+  "time": "526..559-11",
+  "summary": "Gao Yang, son of Gao Huan, who founded Northern Qi; brilliant at first, then a drunken tyrant.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "550-06..559-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gao-yin",
+  "type": "person",
+  "title": "Gao Yin",
+  "time": "545..561",
+  "summary": "Son of Wenxuan, deposed and killed by his uncle.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "559-11..560-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-xiaozhao-of-northern-qi",
+  "type": "person",
+  "title": "Emperor Xiaozhao of Northern Qi",
+  "time": "535..561-12",
+  "summary": "Gao Yan, an able ruler who died after a fall from his horse.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "560-09..561-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-wucheng-of-northern-qi",
+  "type": "person",
+  "title": "Emperor Wucheng of Northern Qi",
+  "time": "537..569",
+  "summary": "Gao Zhan, who abdicated to his son but kept power.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "561-12..565-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gao-wei",
+  "type": "person",
+  "title": "Gao Wei",
+  "time": "556..577-11",
+  "summary": "Last emperor of Northern Qi, who killed his best general Lanling and lost his empire to Northern Zhou.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gao-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "565-05..577-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gao-changgong",
+  "type": "person",
+  "title": "Gao Changgong (Prince of Lanling)",
+  "time": "541..573",
+  "summary": "Northern Qi general who fought in a fierce mask; forced to take poison by Gao Wei.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Prince Lanling"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gao-clan"
+   }
+  }
+ },
+ {
+  "key": "emperor-xiaomin-of-northern-zhou",
+  "type": "person",
+  "title": "Emperor Xiaomin of Northern Zhou",
+  "time": "542..557-11",
+  "summary": "Yuwen Jue, first Zhou emperor, deposed and killed by his cousin Yuwen Hu.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yuwen-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "557-02..557-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-ming-of-northern-zhou",
+  "type": "person",
+  "title": "Emperor Ming of Northern Zhou",
+  "time": "534..560-05",
+  "summary": "Yuwen Yu, poisoned by Yuwen Hu.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yuwen-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "557-10..560-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-wu-of-northern-zhou",
+  "type": "person",
+  "title": "Emperor Wu of Northern Zhou",
+  "time": "543..578-06",
+  "summary": "Yuwen Yong, who killed the regent Yuwen Hu, banned Buddhism and Taoism in 574, and conquered Northern Qi in 577.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yuwen-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "560-05..578-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-xuan-of-northern-zhou",
+  "type": "person",
+  "title": "Emperor Xuan of Northern Zhou",
+  "time": "559..580-06",
+  "summary": "Yuwen Yun, a cruel and erratic ruler who abdicated to his infant son and died at 21.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yuwen-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "578-06..579-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-jing-of-northern-zhou",
+  "type": "person",
+  "title": "Emperor Jing of Northern Zhou",
+  "time": "573..581",
+  "summary": "Yuwen Chan, child emperor who yielded the throne to his grandfather Yang Jian and was killed.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yuwen-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "579-04..581-03-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yuwen-hu",
+  "type": "person",
+  "title": "Yuwen Hu",
+  "time": "513..572-04",
+  "summary": "Nephew of Yuwen Tai, regent who made and killed three emperors until Emperor Wu struck him down with a jade tablet.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yuwen-clan"
+   }
+  }
+ },
+ {
+  "key": "yang-jian",
+  "type": "person",
+  "title": "Emperor Wen of Sui",
+  "time": "541-07..604-08",
+  "summary": "Yang Jian, Northern Zhou minister who founded the Sui in 581, conquered Chen in 589 and reunited China after nearly three centuries.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "581-03-04..604-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "empress-dugu",
+  "type": "person",
+  "title": "Empress Dugu Qieluo",
+  "time": "544..602-09",
+  "summary": "Wife and partner in power of Yang Jian, who made him swear to take no concubines.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yang-clan"
+   }
+  }
+ },
+ {
+  "key": "yang-guang",
+  "type": "person",
+  "title": "Yang Guang",
+  "time": "569..618-04",
+  "summary": "Second son of Yang Jian, who commanded the conquest of Chen in 589 and later reigned as Emperor Yang.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yang-clan"
+   }
+  }
+ },
+ {
+  "key": "yang-yong",
+  "type": "person",
+  "title": "Yang Yong",
+  "time": "c.566..604",
+  "summary": "Eldest son of Yang Jian, deposed as crown prince in 600 and killed by his brother.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yang-clan"
+   }
+  }
+ },
+ {
+  "key": "gao-jiong",
+  "type": "person",
+  "title": "Gao Jiong",
+  "time": "541..607",
+  "summary": "Chief minister of Sui who planned the conquest of Chen.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yang-su",
+  "type": "person",
+  "title": "Yang Su",
+  "time": "c.544..606",
+  "summary": "Sui general who built the river fleet against Chen and defeated the Turks.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yuwen-kai",
+  "type": "person",
+  "title": "Yuwen Kai",
+  "time": "555..612",
+  "summary": "Architect who planned Daxing, the new capital at Chang'an, and later the Grand Canal works.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yan-zhitui",
+  "type": "person",
+  "title": "Yan Zhitui",
+  "time": "531..c.591",
+  "summary": "Scholar-official who served four dynasties and wrote the Family Instructions of the Yan Clan.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "princess-qianjin",
+  "type": "person",
+  "title": "Princess Qianjin",
+  "time": "c.560..593",
+  "summary": "Northern Zhou princess married to the Turkic khagan, who urged him against the Sui; later killed.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "munjamyeong-of-goguryeo",
+  "type": "person",
+  "title": "Munjamyeong",
+  "time": "c.470..519",
+  "summary": "Grandson of Jangsu, under whom Goguryeo reached its greatest extent.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "491..519"
+    }
+   ]
+  }
+ },
+ {
+  "key": "anjang-of-goguryeo",
+  "type": "person",
+  "title": "Anjang",
+  "time": "c.490..531",
+  "summary": "King of Goguryeo, perhaps murdered.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "519..531"
+    }
+   ]
+  }
+ },
+ {
+  "key": "anwon-of-goguryeo",
+  "type": "person",
+  "title": "Anwon",
+  "time": "c.495..545",
+  "summary": "King whose death set off a succession war among the nobles.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "531..545"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yangwon-of-goguryeo",
+  "type": "person",
+  "title": "Yangwon",
+  "time": "c.525..559",
+  "summary": "King who lost the Han river valley to Baekje and Silla in 551.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "545..559"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pyeongwon-of-goguryeo",
+  "type": "person",
+  "title": "Pyeongwon",
+  "time": "c.540..590",
+  "summary": "King who moved the capital to the new walled city of Jangan at Pyongyang.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "559..590"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yeongyang-of-goguryeo",
+  "type": "person",
+  "title": "Yeongyang",
+  "time": "c.565..618",
+  "summary": "King who raided the Sui frontier in 598 and later defeated Emperor Yang's invasions.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "590..618"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dongseong-of-baekje",
+  "type": "person",
+  "title": "Dongseong",
+  "time": "c.460..501",
+  "summary": "King who rebuilt Baekje at Ungjin after the loss of Hanseong.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "479..501"
+    }
+   ]
+  }
+ },
+ {
+  "key": "muryeong-of-baekje",
+  "type": "person",
+  "title": "Muryeong",
+  "time": "462..523",
+  "summary": "King who restored Baekje's power; his intact tomb at Gongju, found in 1971, is a treasure-house of Baekje art.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "501..523"
+    }
+   ]
+  }
+ },
+ {
+  "key": "seong-of-baekje",
+  "type": "person",
+  "title": "Seong",
+  "time": "c.500..554",
+  "summary": "King who moved the capital to Sabi, sent Buddhism to Japan, retook Hanseong with Silla in 551 and was killed by Silla at Gwansan fortress.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "523..554"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wideok-of-baekje",
+  "type": "person",
+  "title": "Wideok",
+  "time": "525..598",
+  "summary": "Son of Seong, who spent his long reign rebuilding Baekje.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "554..598"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mu-of-baekje",
+  "type": "person",
+  "title": "Mu",
+  "time": "c.580..641",
+  "summary": "King of Baekje who built Mireuksa, the largest temple of the Three Kingdoms.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "600..641"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jijeung-of-silla",
+  "type": "person",
+  "title": "Jijeung",
+  "time": "437..514",
+  "summary": "King who adopted the Chinese title 'wang' and the name Silla, banned human sacrifice and annexed Usan (Ulleungdo).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "500..514"
+    }
+   ]
+  }
+ },
+ {
+  "key": "beopheung-of-silla",
+  "type": "person",
+  "title": "Beopheung",
+  "time": "c.480..540",
+  "summary": "King who issued a law code, adopted Buddhism after Ichadon's martyrdom in 527 and annexed Geumgwan Gaya.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "514..540"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jinheung-of-silla",
+  "type": "person",
+  "title": "Jinheung",
+  "time": "526..576",
+  "summary": "King who took the Han river valley from Baekje, destroyed Daegaya in 562, set up boundary stelae and founded the hwarang.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "540..576"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jinji-of-silla",
+  "type": "person",
+  "title": "Jinji",
+  "time": "c.550..579",
+  "summary": "King deposed by the nobles' council (Hwabaek).",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "576..579"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jinpyeong-of-silla",
+  "type": "person",
+  "title": "Jinpyeong",
+  "time": "c.567..632",
+  "summary": "Long-reigning king who allied with the Sui and Tang.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "579..632"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ichadon",
+  "type": "person",
+  "title": "Ichadon",
+  "time": "501..527",
+  "summary": "Silla courtier whose martyrdom, when milk-white blood flowed from his severed neck, persuaded the nobles to accept Buddhism.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kim-isabu",
+  "type": "person",
+  "title": "Kim Isabu",
+  "time": "c.490..c.570",
+  "summary": "Silla general who conquered Usan with wooden lions in 512 and Daegaya in 562.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ureuk",
+  "type": "person",
+  "title": "Ureuk",
+  "time": "c.500..c.580",
+  "summary": "Gaya musician who created the gayageum zither and took it to Silla.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "geochilbu",
+  "type": "person",
+  "title": "Geochilbu",
+  "time": "c.510..c.580",
+  "summary": "Silla general and scholar who compiled the first national history in 545.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "keitai",
+  "type": "person",
+  "title": "Keitai",
+  "time": "c.450..531",
+  "summary": "Distant royal kinsman from Echizen brought in to found a new line of Yamato kings.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "okimi"
+     },
+     "time": "507..531"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ankan",
+  "type": "person",
+  "title": "Ankan",
+  "time": "c.466..536",
+  "summary": "Son of Keitai.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "okimi"
+     },
+     "time": "531..535"
+    }
+   ]
+  }
+ },
+ {
+  "key": "senka",
+  "type": "person",
+  "title": "Senka",
+  "time": "c.467..539",
+  "summary": "Son of Keitai.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "okimi"
+     },
+     "time": "536..539"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kinmei",
+  "type": "person",
+  "title": "Kinmei",
+  "time": "c.509..571",
+  "summary": "Great king under whom Baekje sent the first Buddha image and the Soga and Mononobe quarrelled over it.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "okimi"
+     },
+     "time": "539..571"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bidatsu",
+  "type": "person",
+  "title": "Bidatsu",
+  "time": "538..585",
+  "summary": "Son of Kinmei, hostile to Buddhism.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "okimi"
+     },
+     "time": "572..585"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yomei",
+  "type": "person",
+  "title": "Yōmei",
+  "time": "c.540..587",
+  "summary": "Son of Kinmei and a Soga mother, the first king to embrace Buddhism.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "okimi"
+     },
+     "time": "585..587"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sushun",
+  "type": "person",
+  "title": "Sushun",
+  "time": "c.520..592-12",
+  "summary": "Great king raised by the Soga and murdered on Soga no Umako's orders.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "okimi"
+     },
+     "time": "587..592-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "suiko",
+  "type": "person",
+  "title": "Suiko",
+  "time": "554..628",
+  "summary": "Daughter of Kinmei and widow of Bidatsu, the first reigning empress of Japan, who ruled with Shōtoku and Soga no Umako.",
+  "importance": 8,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "okimi"
+     },
+     "time": "593-01..628"
+    }
+   ]
+  }
+ },
+ {
+  "key": "iwai",
+  "type": "person",
+  "title": "Iwai",
+  "time": "c.480..528",
+  "summary": "Chief of Tsukushi in Kyushu, who rebelled against Keitai in alliance with Silla and was killed.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "soga-no-iname",
+  "type": "person",
+  "title": "Soga no Iname",
+  "time": "c.506..570",
+  "summary": "Great minister (ōomi) of Kinmei who championed Buddhism and married his daughters into the royal house.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "soga-clan"
+   }
+  }
+ },
+ {
+  "key": "soga-no-umako",
+  "type": "person",
+  "title": "Soga no Umako",
+  "time": "c.551..626",
+  "summary": "Great minister who destroyed the Mononobe in 587, had King Sushun murdered, built Asuka-dera and ruled with Suiko and Shōtoku.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "soga-clan"
+   }
+  }
+ },
+ {
+  "key": "mononobe-no-moriya",
+  "type": "person",
+  "title": "Mononobe no Moriya",
+  "time": "c.530..587",
+  "summary": "Head of the warrior clan of Mononobe, who opposed Buddhism and was killed by the Soga at Shigisan.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "prince-shotoku",
+  "type": "person",
+  "title": "Shōtoku",
+  "time": "574..622",
+  "summary": "Regent of Suiko, patron of Buddhism and Chinese learning, credited with the Seventeen-Article Constitution and the temple of Hōryū-ji.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Prince Umayado"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   }
+  }
+ },
+ {
+  "key": "chak-tok-ichaak-ii",
+  "type": "person",
+  "title": "Chak Tok Ich'aak II",
+  "time": "c.460..508",
+  "summary": "Tikal king killed in 508, apparently in a war with Yaxchilan.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tikal-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "c.486..508"
+    }
+   ]
+  }
+ },
+ {
+  "key": "lady-of-tikal",
+  "type": "person",
+  "title": "Lady of Tikal",
+  "time": "504..c.530",
+  "summary": "Daughter of Chak Tok Ich'aak II who became queen of Tikal at six, ruling with male co-rulers.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tikal-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "511..527"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wak-chan-kawiil",
+  "type": "person",
+  "title": "Wak Chan K'awiil",
+  "time": "c.500..562",
+  "summary": "Tikal king who backed a rebel at Caracol and was defeated, and probably sacrificed, by Caracol and Calakmul in 562.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tikal-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "537..562"
+    }
+   ]
+  }
+ },
+ {
+  "key": "animal-skull",
+  "type": "person",
+  "title": "Animal Skull",
+  "time": "c.540..c.593",
+  "summary": "Tikal king of a new line during the hiatus after the defeat of 562, buried in a rich tomb.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tikal-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "c.562..c.593"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tuun-kab-hix",
+  "type": "person",
+  "title": "Tuun K'ab Hix",
+  "time": "c.500..c.550",
+  "summary": "Snake king who installed a vassal at Naranjo and built the Kaanul alliance.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kaan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "c.520..c.546"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sky-witness",
+  "type": "person",
+  "title": "Sky Witness",
+  "time": "c.530..572",
+  "summary": "Snake king of Dzibanche who led the coalition that defeated Tikal in 562.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kaan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "c.561..572"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yax-yopaat",
+  "type": "person",
+  "title": "Yax Yopaat",
+  "time": "c.540..579",
+  "summary": "Snake king, successor of Sky Witness.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kaan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "572..579"
+    }
+   ]
+  }
+ },
+ {
+  "key": "scroll-serpent",
+  "type": "person",
+  "title": "Scroll Serpent",
+  "time": "c.550..c.611",
+  "summary": "Snake king who sacked Palenque in 599.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kaan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "579..c.611"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yajaw-te-kinich-ii",
+  "type": "person",
+  "title": "Yajaw Te' K'inich II",
+  "time": "c.520..c.600",
+  "summary": "King of Caracol, installed under Tikal's patronage, who turned against it and shared in the victory of 562.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "553..c.593"
+    }
+   ]
+  }
+ },
+ {
+  "key": "knot-ajaw",
+  "type": "person",
+  "title": "Knot Ajaw",
+  "time": "c.570..c.613",
+  "summary": "Son of Yajaw Te' K'inich II.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "c.594..c.613"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ahkal-mo-nahb-i",
+  "type": "person",
+  "title": "Ahkal Mo' Nahb I",
+  "time": "465..524",
+  "summary": "King of Palenque in the early sixth century.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "baakal-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "501..524"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kan-bahlam-i",
+  "type": "person",
+  "title": "K'an Bahlam I",
+  "time": "490..583",
+  "summary": "King of Palenque, succeeded by Lady Yohl Ik'nal.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "baakal-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "572..583"
+    }
+   ]
+  }
+ },
+ {
+  "key": "lady-yohl-iknal",
+  "type": "person",
+  "title": "Lady Yohl Ik'nal",
+  "time": "c.540..604",
+  "summary": "Queen regnant of Palenque, who resisted the Kaanul attack of 599.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "baakal-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "583..604"
+    }
+   ]
+  }
+ },
+ {
+  "key": "moon-jaguar",
+  "type": "person",
+  "title": "Moon Jaguar",
+  "time": "c.520..578",
+  "summary": "Tenth king of Copan, who built the Rosalila temple.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yax-kuk-mo-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "553..578"
+    }
+   ]
+  }
+ },
+ {
+  "key": "butz-chan",
+  "type": "person",
+  "title": "Butz' Chan",
+  "time": "563..628",
+  "summary": "Eleventh king of Copan, with a fifty-year reign.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yax-kuk-mo-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "578..628"
+    }
+   ]
+  }
  }
 ]

@@ -7421,7 +7421,8 @@
    {
     "key": "byzantium"
    }
-  ]
+  ],
+  "body": "The first church was dedicated in 360 and burned in 404 and again in the Nika riot of 532. [[justinian-i]] had it rebuilt in under six years by [[anthemius-of-tralles]] and [[isidore-of-miletus]]; the new church, with a dome 31 metres across, was dedicated on 27 December 537 (Julian). The dome fell in an earthquake in 558 and was rebuilt higher by 562."
  },
  {
   "key": "serapeum",
@@ -7867,6 +7868,1788 @@
   "parents": [
    {
     "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "americas",
+  "type": "place",
+  "title": "The Americas",
+  "time": "-20000..",
+  "summary": "The two continents across the Atlantic, peopled for over 15,000 years and unknown to the Old World.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "earth"
+   }
+  ]
+ },
+ {
+  "key": "mesoamerica",
+  "type": "place",
+  "title": "Mesoamerica",
+  "time": "-20000..",
+  "summary": "Central Mexico and Central America, land of maize farmers, temple cities and a shared calendar.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "americas"
+   }
+  ]
+ },
+ {
+  "key": "maya-lowlands",
+  "type": "place",
+  "title": "Maya Lowlands",
+  "time": "-20000..",
+  "summary": "The forested limestone plain of Petén and Yucatán, heartland of Classic Maya cities.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
+ },
+ {
+  "key": "valley-of-mexico",
+  "type": "place",
+  "title": "Valley of Mexico",
+  "time": "-20000..",
+  "summary": "Highland basin with shallow lakes, home of Teotihuacan.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
+ },
+ {
+  "key": "oaxaca-valley",
+  "type": "place",
+  "title": "Valley of Oaxaca",
+  "time": "-20000..",
+  "summary": "Highland valley of the Zapotecs.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
+ },
+ {
+  "key": "maya-highlands",
+  "type": "place",
+  "title": "Maya Highlands",
+  "time": "-20000..",
+  "summary": "Volcanic highlands of Guatemala.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
+ },
+ {
+  "key": "andes",
+  "type": "place",
+  "title": "Andes",
+  "time": "-20000..",
+  "summary": "The mountain chain and coast of western South America.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "americas"
+   }
+  ]
+ },
+ {
+  "key": "titicaca-basin",
+  "type": "place",
+  "title": "Titicaca Basin",
+  "time": "-20000..",
+  "summary": "High plateau around Lake Titicaca, home of Tiwanaku.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "andes"
+   }
+  ]
+ },
+ {
+  "key": "north-coast-peru",
+  "type": "place",
+  "title": "North coast of Peru",
+  "time": "-20000..",
+  "summary": "Desert coast cut by river valleys, land of the Moche.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "andes"
+   }
+  ]
+ },
+ {
+  "key": "ayacucho-basin",
+  "type": "place",
+  "title": "Ayacucho basin",
+  "time": "-20000..",
+  "summary": "Highland valley where Wari rose.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "andes"
+   }
+  ]
+ },
+ {
+  "key": "pannonian-basin",
+  "type": "place",
+  "title": "Pannonian Basin",
+  "time": "-20000..",
+  "summary": "The plain of the middle Danube, home in turn of Huns, Gepids, Lombards and Avars.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "sclavinia",
+  "type": "place",
+  "title": "Sclavinia",
+  "time": "-20000..",
+  "summary": "Lands north of the lower Danube and in the Balkans settled by Slavs in the sixth century.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "east-slav-lands",
+  "type": "place",
+  "title": "Dnieper forest lands",
+  "time": "-20000..",
+  "summary": "Forests and rivers of the upper Dnieper, Volkhov and Oka, settled by East Slavs.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "scandinavia",
+  "type": "place",
+  "title": "Scandinavia",
+  "time": "-20000..",
+  "summary": "The peninsula of Sweden and Norway with Denmark, land of the Svear, Götar and Danes.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "frisia",
+  "type": "place",
+  "title": "Frisia",
+  "time": "-20000..",
+  "summary": "The North Sea coast of the Low Countries.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "europe"
+   }
+  ]
+ },
+ {
+  "key": "sinai",
+  "type": "place",
+  "title": "Sinai",
+  "time": "-20000..",
+  "summary": "Desert peninsula between Egypt and Palestine, with the mountain of Moses.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "hejaz",
+  "type": "place",
+  "title": "Hejaz",
+  "time": "-20000..",
+  "summary": "Western Arabia along the Red Sea, with the towns of Mecca, Yathrib and Ta'if.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "arabia"
+   }
+  ]
+ },
+ {
+  "key": "yemen",
+  "type": "place",
+  "title": "Yemen",
+  "time": "-20000..",
+  "summary": "South-western Arabia, land of Himyar and of incense and terraced fields.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "arabia"
+   }
+  ]
+ },
+ {
+  "key": "najd",
+  "type": "place",
+  "title": "Najd",
+  "time": "-20000..",
+  "summary": "The high desert of central Arabia.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "arabia"
+   }
+  ]
+ },
+ {
+  "key": "nubia",
+  "type": "place",
+  "title": "Nubia",
+  "time": "-20000..",
+  "summary": "The Nile valley south of Egypt, divided in the sixth century into Nobadia, Makuria and Alodia.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "khorasan",
+  "type": "place",
+  "title": "Khorasan",
+  "time": "-20000..",
+  "summary": "North-eastern Iran, with Merv and Nishapur.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "khwarazm",
+  "type": "place",
+  "title": "Khwarazm",
+  "time": "-20000..",
+  "summary": "Oasis of the lower Oxus south of the Aral Sea.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-asia"
+   }
+  ]
+ },
+ {
+  "key": "zhetysu",
+  "type": "place",
+  "title": "Zhetysu",
+  "time": "-20000..",
+  "summary": "Land of the Seven Rivers south of Lake Balkhash, seat of the western Turkic khagans.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-asia"
+   }
+  ]
+ },
+ {
+  "key": "south-india",
+  "type": "place",
+  "title": "Tamilakam",
+  "time": "-20000..",
+  "summary": "The far south of India, land of Tamil kingdoms.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "southeast-asia",
+  "type": "place",
+  "title": "Southeast Asia",
+  "time": "-20000..",
+  "summary": "Mainland and islands between India and China.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "mekong-delta",
+  "type": "place",
+  "title": "Mekong delta",
+  "time": "-20000..",
+  "summary": "Delta of the Mekong, heart of Funan.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "champa-coast",
+  "type": "place",
+  "title": "Champa coast",
+  "time": "-20000..",
+  "summary": "Central coast of Vietnam, land of the Cham.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "sumatra",
+  "type": "place",
+  "title": "Sumatra",
+  "time": "-20000..",
+  "summary": "Great island on the Strait of Malacca.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "java",
+  "type": "place",
+  "title": "Java",
+  "time": "-20000..",
+  "summary": "Fertile volcanic island of rice farmers.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "gaya-region",
+  "type": "place",
+  "title": "Gaya",
+  "time": "-20000..",
+  "summary": "League of small states on the Nakdong river in southern Korea, absorbed by Silla in 532–562.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "yamato-basin",
+  "type": "place",
+  "title": "Yamato basin",
+  "time": "-20000..",
+  "summary": "The Nara basin, home of the Yamato kings.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "kyushu",
+  "type": "place",
+  "title": "Kyushu",
+  "time": "-20000..",
+  "summary": "Southern island of Japan, facing Korea.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "jiangnan",
+  "type": "place",
+  "title": "Jiangnan",
+  "time": "-20000..",
+  "summary": "The lands south of the lower Yangtze.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "teotihuacan",
+  "type": "place",
+  "title": "Teotihuacan",
+  "time": "c.-100..c.650",
+  "summary": "Great planned city of perhaps 100,000 people around the Avenue of the Dead, the largest in the Americas.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "valley-of-mexico"
+   }
+  ]
+ },
+ {
+  "key": "pyramid-of-the-sun",
+  "type": "place",
+  "title": "Pyramid of the Sun",
+  "time": "c.200..",
+  "summary": "Giant stepped pyramid on the Avenue of the Dead.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "teotihuacan"
+   }
+  ]
+ },
+ {
+  "key": "tikal",
+  "type": "place",
+  "title": "Tikal",
+  "time": "c.-600..c.900",
+  "summary": "Classic Maya capital of the Mutul kingdom, with towering temple pyramids.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "calakmul",
+  "type": "place",
+  "title": "Calakmul",
+  "time": "c.-400..c.900",
+  "summary": "Seat of the Kaanul (Snake) kings, Tikal's great rivals.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "caracol",
+  "type": "place",
+  "title": "Caracol",
+  "time": "c.-600..c.1050",
+  "summary": "Maya city in Belize that defeated Tikal in 562.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "palenque",
+  "type": "place",
+  "title": "Palenque",
+  "time": "c.-100..c.800",
+  "summary": "Maya city of the western lowlands, capital of Baakal.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "copan",
+  "type": "place",
+  "title": "Copán",
+  "time": "c.400..c.900",
+  "summary": "Southernmost great Maya city, famous for its carved stelae.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "yaxchilan",
+  "type": "place",
+  "title": "Yaxchilan",
+  "time": "c.350..c.810",
+  "summary": "Maya city on the Usumacinta river.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "piedras-negras",
+  "type": "place",
+  "title": "Piedras Negras",
+  "time": "c.400..c.810",
+  "summary": "Maya city on the Usumacinta whose stelae let Tatiana Proskouriakoff read Maya history.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "naranjo",
+  "type": "place",
+  "title": "Naranjo",
+  "time": "c.-500..c.950",
+  "summary": "Maya city east of Tikal.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "dzibanche",
+  "type": "place",
+  "title": "Dzibanche",
+  "time": "c.-200..c.700",
+  "summary": "Early seat of the Kaanul dynasty before Calakmul.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "monte-alban",
+  "type": "place",
+  "title": "Monte Albán",
+  "time": "c.-500..c.800",
+  "summary": "Hilltop capital of the Zapotecs.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "oaxaca-valley"
+   }
+  ]
+ },
+ {
+  "key": "kaminaljuyu",
+  "type": "place",
+  "title": "Kaminaljuyu",
+  "time": "c.-1500..c.1200",
+  "summary": "Highland Maya city with strong Teotihuacan ties.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maya-highlands"
+   }
+  ]
+ },
+ {
+  "key": "tiwanaku",
+  "type": "place",
+  "title": "Tiwanaku",
+  "time": "c.200..c.1000",
+  "summary": "Ceremonial city near Lake Titicaca with the Gateway of the Sun.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "titicaca-basin"
+   }
+  ]
+ },
+ {
+  "key": "huacas-de-moche",
+  "type": "place",
+  "title": "Huacas de Moche",
+  "time": "c.100..c.850",
+  "summary": "Moche centre with the huge adobe Huaca del Sol and Huaca de la Luna.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "north-coast-peru"
+   }
+  ]
+ },
+ {
+  "key": "wari",
+  "type": "place",
+  "title": "Wari",
+  "time": "c.500..c.1000",
+  "summary": "Highland city that became the capital of the first Andean empire.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "ayacucho-basin"
+   }
+  ]
+ },
+ {
+  "key": "great-palace-of-constantinople",
+  "type": "place",
+  "title": "Great Palace",
+  "time": "330..",
+  "summary": "The imperial palace complex between the Hippodrome and the sea.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "byzantium"
+   }
+  ]
+ },
+ {
+  "key": "hippodrome-of-constantinople",
+  "type": "place",
+  "title": "Hippodrome of Constantinople",
+  "time": "203..",
+  "summary": "Chariot-racing stadium of 100,000 seats, arena of the Blue and Green factions.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "byzantium"
+   }
+  ]
+ },
+ {
+  "key": "basilica-cistern",
+  "type": "place",
+  "title": "Basilica Cistern",
+  "time": "532..",
+  "summary": "Underground reservoir of 336 columns built by Justinian.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "byzantium"
+   }
+  ]
+ },
+ {
+  "key": "san-vitale",
+  "type": "place",
+  "title": "San Vitale",
+  "time": "547..",
+  "summary": "Octagonal church in Ravenna with mosaics of Justinian and Theodora.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "ravenna"
+   }
+  ]
+ },
+ {
+  "key": "sant-apollinare-nuovo",
+  "type": "place",
+  "title": "Sant'Apollinare Nuovo",
+  "time": "c.505..",
+  "summary": "Theodoric's Arian palace church, with processions of martyrs in mosaic.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "ravenna"
+   }
+  ]
+ },
+ {
+  "key": "mausoleum-of-theodoric",
+  "type": "place",
+  "title": "Mausoleum of Theodoric",
+  "time": "c.520..",
+  "summary": "Tomb roofed by a single 300-tonne stone.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "ravenna"
+   }
+  ]
+ },
+ {
+  "key": "monte-cassino",
+  "type": "place",
+  "title": "Monte Cassino",
+  "time": "c.529..",
+  "summary": "Monastery founded by Benedict of Nursia on a hill above Cassino.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "latium"
+   }
+  ]
+ },
+ {
+  "key": "vivarium",
+  "type": "place",
+  "title": "Vivarium",
+  "time": "c.550..",
+  "summary": "Cassiodorus' monastery in Calabria, devoted to copying books.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "magna-graecia"
+   }
+  ]
+ },
+ {
+  "key": "pavia",
+  "type": "place",
+  "title": "Pavia",
+  "time": "c.-200..",
+  "summary": "City on the Ticino (Ticinum), capital of the Lombard kings.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Ticinum"
+   }
+  ],
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "verona",
+  "type": "place",
+  "title": "Verona",
+  "time": "c.-550..",
+  "summary": "City on the Adige, a favourite residence of Theodoric.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "cisalpine-gaul"
+   }
+  ]
+ },
+ {
+  "key": "naples",
+  "type": "place",
+  "title": "Naples",
+  "time": "c.-600..",
+  "summary": "Greek city on the bay, taken by Belisarius in 536.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Neapolis"
+   }
+  ],
+  "parents": [
+   {
+    "key": "campania"
+   }
+  ]
+ },
+ {
+  "key": "benevento",
+  "type": "place",
+  "title": "Benevento",
+  "time": "c.-300..",
+  "summary": "City of Samnium, seat of a Lombard duchy from 571.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "samnium"
+   }
+  ]
+ },
+ {
+  "key": "spoleto",
+  "type": "place",
+  "title": "Spoleto",
+  "time": "c.-241..",
+  "summary": "Umbrian town, seat of a Lombard duchy.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "umbria"
+   }
+  ]
+ },
+ {
+  "key": "toledo",
+  "type": "place",
+  "title": "Toledo",
+  "time": "c.-200..",
+  "summary": "City on the Tagus, capital of the Visigothic kingdom from Leovigild's reign.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Toletum"
+   }
+  ],
+  "parents": [
+   {
+    "key": "celtiberia"
+   }
+  ]
+ },
+ {
+  "key": "cordoba",
+  "type": "place",
+  "title": "Córdoba",
+  "time": "c.-169..",
+  "summary": "City on the Guadalquivir, capital of Roman Baetica.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "seville",
+  "type": "place",
+  "title": "Seville",
+  "time": "c.-800..",
+  "summary": "City of Baetica (Hispalis), see of Isidore.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Hispalis"
+   }
+  ],
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "reims",
+  "type": "place",
+  "title": "Reims",
+  "time": "c.-80..",
+  "summary": "City of the Remi where Remigius baptised Clovis.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Durocortorum"
+   }
+  ],
+  "parents": [
+   {
+    "key": "belgica"
+   }
+  ]
+ },
+ {
+  "key": "tours",
+  "type": "place",
+  "title": "Tours",
+  "time": "c.-20..",
+  "summary": "City on the Loire with the shrine of St Martin, see of Gregory of Tours.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "metz",
+  "type": "place",
+  "title": "Metz",
+  "time": "c.-50..",
+  "summary": "Capital of the Frankish kingdom of Austrasia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "belgica"
+   }
+  ]
+ },
+ {
+  "key": "orleans",
+  "type": "place",
+  "title": "Orléans",
+  "time": "c.-50..",
+  "summary": "City on the Loire, capital of a Frankish kingdom from 511.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "vouille",
+  "type": "place",
+  "title": "Vouillé",
+  "time": "-20000..",
+  "summary": "Place near Poitiers where Clovis beat Alaric II in 507.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "aquitaine"
+   }
+  ]
+ },
+ {
+  "key": "canterbury",
+  "type": "place",
+  "title": "Canterbury",
+  "time": "c.-50..",
+  "summary": "Seat of the kings of Kent, where Augustine founded the first English see in 597.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "eboracum",
+  "type": "place",
+  "title": "York",
+  "time": "71..",
+  "summary": "Roman legionary fortress (Eboracum), later the capital of Northumbria.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Eboracum"
+   },
+   {
+    "name": "Eoforwic"
+   }
+  ],
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "bamburgh",
+  "type": "place",
+  "title": "Bamburgh",
+  "time": "c.547..",
+  "summary": "Rock fortress of the kings of Bernicia.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "mount-badon",
+  "type": "place",
+  "title": "Mount Badon",
+  "time": "-20000..",
+  "summary": "Unknown place of a British victory over the Saxons about 500, named by Gildas.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "iona",
+  "type": "place",
+  "title": "Iona",
+  "time": "563..",
+  "summary": "Island monastery founded by Columba, mother house of the Celtic church.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "dunadd",
+  "type": "place",
+  "title": "Dunadd",
+  "time": "c.500..",
+  "summary": "Hill fort of the kings of Dál Riata.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "clonmacnoise",
+  "type": "place",
+  "title": "Clonmacnoise",
+  "time": "c.545..",
+  "summary": "Monastery on the Shannon founded by Ciarán.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hibernia"
+   }
+  ]
+ },
+ {
+  "key": "armagh",
+  "type": "place",
+  "title": "Armagh",
+  "time": "c.445..",
+  "summary": "Church site claimed as Patrick's see, head of the Irish church.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hibernia"
+   }
+  ]
+ },
+ {
+  "key": "tara",
+  "type": "place",
+  "title": "Tara",
+  "time": "c.-3000..",
+  "summary": "Hill of the high kings of Ireland.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hibernia"
+   }
+  ]
+ },
+ {
+  "key": "luxeuil",
+  "type": "place",
+  "title": "Luxeuil",
+  "time": "c.590..",
+  "summary": "Monastery founded by Columbanus in the Vosges.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "uppsala",
+  "type": "place",
+  "title": "Old Uppsala",
+  "time": "c.500..",
+  "summary": "Royal mounds and temple site of the Svear kings.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "sutton-hoo",
+  "type": "place",
+  "title": "Sutton Hoo",
+  "time": "c.590..",
+  "summary": "Royal burial ground of East Anglia with a great ship burial.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "britannia"
+   }
+  ]
+ },
+ {
+  "key": "dara",
+  "type": "place",
+  "title": "Dara",
+  "time": "505..",
+  "summary": "Fortress built by Anastasius on the Persian frontier, where Belisarius won in 530.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "callinicum",
+  "type": "place",
+  "title": "Callinicum",
+  "time": "-20000..",
+  "summary": "Town on the Euphrates where the Persians beat Belisarius in 531.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "st-catherines-monastery",
+  "type": "place",
+  "title": "Saint Catherine's Monastery",
+  "time": "c.548..",
+  "summary": "Fortified monastery at the foot of Mount Sinai built by Justinian.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "sinai"
+   }
+  ]
+ },
+ {
+  "key": "ad-decimum",
+  "type": "place",
+  "title": "Ad Decimum",
+  "time": "-20000..",
+  "summary": "Milestone ten miles from Carthage where Belisarius beat Gelimer in 533.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "carthaginian-africa"
+   }
+  ]
+ },
+ {
+  "key": "tricamarum",
+  "type": "place",
+  "title": "Tricamarum",
+  "time": "-20000..",
+  "summary": "Place where Belisarius finished the Vandals in 533.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "carthaginian-africa"
+   }
+  ]
+ },
+ {
+  "key": "taginae",
+  "type": "place",
+  "title": "Taginae",
+  "time": "-20000..",
+  "summary": "Plain in the Apennines where Narses killed Totila in 552.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "umbria"
+   }
+  ]
+ },
+ {
+  "key": "mons-lactarius",
+  "type": "place",
+  "title": "Mons Lactarius",
+  "time": "-20000..",
+  "summary": "Hill near Vesuvius where the last Ostrogothic king fell in 553.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "campania"
+   }
+  ]
+ },
+ {
+  "key": "faras",
+  "type": "place",
+  "title": "Faras",
+  "time": "c.-200..",
+  "summary": "Capital of Nobadia (Pachoras), later famous for its cathedral frescoes.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "Pachoras"
+   }
+  ],
+  "parents": [
+   {
+    "key": "nubia"
+   }
+  ]
+ },
+ {
+  "key": "old-dongola",
+  "type": "place",
+  "title": "Old Dongola",
+  "time": "c.500..",
+  "summary": "Capital of Makuria.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "nubia"
+   }
+  ]
+ },
+ {
+  "key": "soba",
+  "type": "place",
+  "title": "Soba",
+  "time": "c.500..",
+  "summary": "Capital of Alodia on the Blue Nile.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "nubia"
+   }
+  ]
+ },
+ {
+  "key": "mecca",
+  "type": "place",
+  "title": "Mecca",
+  "time": "c.400..",
+  "summary": "Valley town of the Quraysh around the Kaaba, a pilgrimage shrine and trading centre.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "kaaba",
+  "type": "place",
+  "title": "Kaaba",
+  "time": "c.400..",
+  "summary": "Cube-shaped sanctuary of Mecca, filled before Islam with idols of many gods.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "mecca"
+   }
+  ]
+ },
+ {
+  "key": "yathrib",
+  "type": "place",
+  "title": "Yathrib",
+  "time": "c.-600..",
+  "summary": "Oasis of date palms north of Mecca, home of the Aws, Khazraj and Jewish tribes; later Medina.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Medina (from 622)"
+   }
+  ],
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "taif",
+  "type": "place",
+  "title": "Ta'if",
+  "time": "c.-500..",
+  "summary": "Mountain town of the Thaqif with the shrine of al-Lat.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hejaz"
+   }
+  ]
+ },
+ {
+  "key": "najran",
+  "type": "place",
+  "title": "Najran",
+  "time": "c.-800..",
+  "summary": "Oasis town of a Christian community massacred by Dhu Nuwas in 523.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yemen"
+   }
+  ]
+ },
+ {
+  "key": "zafar",
+  "type": "place",
+  "title": "Zafar",
+  "time": "c.-100..c.570",
+  "summary": "Capital of the kings of Himyar.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yemen"
+   }
+  ]
+ },
+ {
+  "key": "sanaa",
+  "type": "place",
+  "title": "Sana'a",
+  "time": "c.-500..",
+  "summary": "Highland city where Abraha built a great church.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yemen"
+   }
+  ]
+ },
+ {
+  "key": "marib-dam",
+  "type": "place",
+  "title": "Marib Dam",
+  "time": "c.-750..c.575",
+  "summary": "Ancient dam of Saba, repaired by Abraha in 548 and finally burst in about 570.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "yemen"
+   }
+  ]
+ },
+ {
+  "key": "al-hira",
+  "type": "place",
+  "title": "al-Hira",
+  "time": "c.200..",
+  "summary": "Capital of the Lakhmid Arab kings, clients of Persia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "jabiya",
+  "type": "place",
+  "title": "Jabiya",
+  "time": "c.500..",
+  "summary": "Camp-town of the Ghassanid Arab kings, clients of Rome.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "syria"
+   }
+  ]
+ },
+ {
+  "key": "taq-kasra",
+  "type": "place",
+  "title": "Taq Kasra",
+  "time": "c.540..",
+  "summary": "Sasanian palace hall at Ctesiphon with the largest brick vault of the ancient world.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "ctesiphon"
+   }
+  ]
+ },
+ {
+  "key": "gundeshapur",
+  "type": "place",
+  "title": "Gundeshapur",
+  "time": "c.260..",
+  "summary": "City founded by Shapur I, with a famous hospital and medical school.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "susiana"
+   }
+  ]
+ },
+ {
+  "key": "merv",
+  "type": "place",
+  "title": "Merv",
+  "time": "c.-500..",
+  "summary": "Great oasis city of Khorasan on the Silk Road.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "khorasan"
+   }
+  ]
+ },
+ {
+  "key": "nishapur",
+  "type": "place",
+  "title": "Nishapur",
+  "time": "c.250..",
+  "summary": "City of Khorasan founded by Shapur.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "khorasan"
+   }
+  ]
+ },
+ {
+  "key": "bukhara",
+  "type": "place",
+  "title": "Bukhara",
+  "time": "c.-500..",
+  "summary": "Sogdian oasis city.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sogdiana"
+   }
+  ]
+ },
+ {
+  "key": "otuken",
+  "type": "place",
+  "title": "Ötüken",
+  "time": "-20000..",
+  "summary": "Sacred forested mountains of the Khangai, seat of the Turkic khagans.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mongolian-steppe"
+   }
+  ]
+ },
+ {
+  "key": "altai",
+  "type": "place",
+  "title": "Altai Mountains",
+  "time": "-20000..",
+  "summary": "Mountains where the Turks were iron-smiths for the Rouran before their rise.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "central-asia"
+   }
+  ]
+ },
+ {
+  "key": "suyab",
+  "type": "place",
+  "title": "Suyab",
+  "time": "c.500..",
+  "summary": "Sogdian town on the Chu, seat of the western Turkic khagans.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "zhetysu"
+   }
+  ]
+ },
+ {
+  "key": "kannauj",
+  "type": "place",
+  "title": "Kannauj",
+  "time": "c.-500..",
+  "summary": "City on the Ganges, capital of the Maukharis and then of Harsha.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "madhyadesha"
+   }
+  ]
+ },
+ {
+  "key": "thanesar",
+  "type": "place",
+  "title": "Thanesar",
+  "time": "c.-500..",
+  "summary": "City of the Pushyabhuti kings.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "madhyadesha"
+   }
+  ]
+ },
+ {
+  "key": "valabhi",
+  "type": "place",
+  "title": "Valabhi",
+  "time": "c.480..",
+  "summary": "Capital of the Maitraka kings, with a Buddhist university.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "western-india"
+   }
+  ]
+ },
+ {
+  "key": "badami",
+  "type": "place",
+  "title": "Badami",
+  "time": "543..",
+  "summary": "Capital of the Chalukyas among red sandstone cliffs, with rock-cut temples.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Vatapi"
+   }
+  ],
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "kanchipuram",
+  "type": "place",
+  "title": "Kanchipuram",
+  "time": "c.-200..",
+  "summary": "Capital of the Pallavas, 'city of a thousand temples'.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "south-india"
+   }
+  ]
+ },
+ {
+  "key": "madurai",
+  "type": "place",
+  "title": "Madurai",
+  "time": "c.-300..",
+  "summary": "Capital of the Pandyas.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "south-india"
+   }
+  ]
+ },
+ {
+  "key": "mandsaur",
+  "type": "place",
+  "title": "Mandsaur",
+  "time": "c.-200..",
+  "summary": "Town of the Aulikara king Yashodharman, who beat the Huns about 528.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "western-india"
+   }
+  ]
+ },
+ {
+  "key": "elephanta-caves",
+  "type": "place",
+  "title": "Elephanta Caves",
+  "time": "c.550..",
+  "summary": "Rock-cut cave temple to Shiva on an island off Bombay, with a giant three-headed bust.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "western-india"
+   }
+  ]
+ },
+ {
+  "key": "oc-eo",
+  "type": "place",
+  "title": "Óc Eo",
+  "time": "c.100..c.650",
+  "summary": "Port of Funan where Roman coins and Indian seals have been found.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mekong-delta"
+   }
+  ]
+ },
+ {
+  "key": "daxing",
+  "type": "place",
+  "title": "Daxing",
+  "time": "582..",
+  "summary": "Grid-planned capital built by the Sui beside old Chang'an; the Tang called it Chang'an again.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "jinyang",
+  "type": "place",
+  "title": "Jinyang",
+  "time": "c.-500..",
+  "summary": "City of Taiyuan, base of the Northern Qi and later of the Tang founders.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hedong"
+   }
+  ]
+ },
+ {
+  "key": "jiangling",
+  "type": "place",
+  "title": "Jiangling",
+  "time": "c.-600..",
+  "summary": "City on the middle Yangtze, sacked by Western Wei in 554 when 140,000 books were burned.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "jingchu"
+   }
+  ]
+ },
+ {
+  "key": "yangzhou",
+  "type": "place",
+  "title": "Yangzhou",
+  "time": "c.-486..",
+  "summary": "City at the meeting of the Yangtze and the canals.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "jiangdong"
+   }
+  ]
+ },
+ {
+  "key": "mount-tiantai",
+  "type": "place",
+  "title": "Mount Tiantai",
+  "time": "-20000..",
+  "summary": "Mountain where Zhiyi founded the Tiantai school.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "jiangnan"
+   }
+  ]
+ },
+ {
+  "key": "shaolin-monastery",
+  "type": "place",
+  "title": "Shaolin Monastery",
+  "time": "495..",
+  "summary": "Monastery on Mount Song founded for the Indian monk Batuo.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "longmen-grottoes",
+  "type": "place",
+  "title": "Longmen Grottoes",
+  "time": "c.493..",
+  "summary": "Buddhist cave temples near Luoyang.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "gyeongju",
+  "type": "place",
+  "title": "Gyeongju",
+  "time": "c.-57..",
+  "summary": "Capital of Silla, city of royal mounds.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Seorabeol"
+   }
+  ],
+  "parents": [
+   {
+    "key": "silla-region"
+   }
+  ]
+ },
+ {
+  "key": "sabi",
+  "type": "place",
+  "title": "Sabi",
+  "time": "538..",
+  "summary": "Capital of Baekje from 538 (Buyeo).",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "baekje-region"
+   }
+  ]
+ },
+ {
+  "key": "asuka",
+  "type": "place",
+  "title": "Asuka",
+  "time": "c.540..",
+  "summary": "Valley south of the Nara basin where the Yamato kings had their palaces.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "yamato-basin"
+   }
+  ]
+ },
+ {
+  "key": "asuka-dera",
+  "type": "place",
+  "title": "Asuka-dera",
+  "time": "596..",
+  "summary": "First full Buddhist temple of Japan, built by Soga no Umako.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asuka"
+   }
+  ]
+ },
+ {
+  "key": "naniwa",
+  "type": "place",
+  "title": "Naniwa",
+  "time": "c.400..",
+  "summary": "Harbour of the Yamato court on the Inland Sea (Osaka).",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "ise-shrine",
+  "type": "place",
+  "title": "Ise Shrine",
+  "time": "c.400..",
+  "summary": "Shrine of the sun goddess Amaterasu, rebuilt every twenty years.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "izumo-taisha",
+  "type": "place",
+  "title": "Izumo Taisha",
+  "time": "c.400..",
+  "summary": "Great shrine of Izumo dedicated to Ōkuninushi.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "japan"
    }
   ]
  }

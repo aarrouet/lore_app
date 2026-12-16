@@ -1007,5 +1007,191 @@
    "church-of-the-east"
   ],
   "event": "synod-of-seleucia-ctesiphon"
+ },
+ {
+  "kind": "succession",
+  "date": "502-04-30",
+  "before": [
+   "southern-qi"
+  ],
+  "after": [
+   "liang-dynasty"
+  ],
+  "event": "xiao-yan-founds-liang"
+ },
+ {
+  "kind": "breakaway",
+  "date": "534-11",
+  "before": [
+   "northern-wei"
+  ],
+  "after": [
+   "eastern-wei"
+  ],
+  "event": "division-of-northern-wei"
+ },
+ {
+  "kind": "succession",
+  "date": "535-02",
+  "before": [
+   "northern-wei"
+  ],
+  "after": [
+   "western-wei"
+  ],
+  "event": "division-of-northern-wei"
+ },
+ {
+  "kind": "succession",
+  "date": "550-06",
+  "before": [
+   "eastern-wei"
+  ],
+  "after": [
+   "northern-qi"
+  ],
+  "event": "gao-yang-founds-northern-qi"
+ },
+ {
+  "kind": "succession",
+  "date": "557-02",
+  "before": [
+   "western-wei"
+  ],
+  "after": [
+   "northern-zhou"
+  ],
+  "event": "yuwen-jue-founds-northern-zhou"
+ },
+ {
+  "kind": "succession",
+  "date": "557-11-16",
+  "before": [
+   "liang-dynasty"
+  ],
+  "after": [
+   "chen-dynasty"
+  ],
+  "event": "chen-baxian-founds-chen"
+ },
+ {
+  "kind": "absorption",
+  "date": "577-02",
+  "before": [
+   "northern-qi"
+  ],
+  "after": [
+   "northern-zhou"
+  ],
+  "event": "northern-zhou-conquers-northern-qi"
+ },
+ {
+  "kind": "succession",
+  "date": "581-03-04",
+  "before": [
+   "northern-zhou"
+  ],
+  "after": [
+   "sui-dynasty"
+  ],
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "kind": "absorption",
+  "date": "589-02-12",
+  "before": [
+   "chen-dynasty"
+  ],
+  "after": [
+   "sui-dynasty"
+  ],
+  "event": "sui-conquest-of-chen"
+ },
+ {
+  "kind": "absorption",
+  "date": "534-03",
+  "before": [
+   "vandal-kingdom"
+  ],
+  "after": [
+   "eastern-roman-empire"
+  ],
+  "event": "vandalic-war"
+ },
+ {
+  "kind": "absorption",
+  "date": "553",
+  "before": [
+   "ostrogothic-kingdom"
+  ],
+  "after": [
+   "eastern-roman-empire"
+  ],
+  "event": "gothic-war-535-554"
+ },
+ {
+  "kind": "absorption",
+  "date": "534",
+  "before": [
+   "burgundian-kingdom"
+  ],
+  "after": [
+   "franks"
+  ],
+  "event": "frankish-conquest-of-burgundy"
+ },
+ {
+  "kind": "absorption",
+  "date": "585",
+  "before": [
+   "suebic-kingdom"
+  ],
+  "after": [
+   "visigothic-kingdom"
+  ],
+  "event": "leovigild-conquers-the-sueves"
+ },
+ {
+  "kind": "absorption",
+  "date": "567",
+  "before": [
+   "gepids"
+  ],
+  "after": [
+   "avar-khaganate"
+  ],
+  "event": "lombard-avar-destruction-of-the-gepids"
+ },
+ {
+  "kind": "absorption",
+  "date": "555",
+  "before": [
+   "rouran-khaganate"
+  ],
+  "after": [
+   "first-turkic-khaganate"
+  ],
+  "event": "turkic-revolt-against-the-rouran"
+ },
+ {
+  "kind": "breakaway",
+  "date": "581",
+  "before": [
+   "first-turkic-khaganate"
+  ],
+  "after": [
+   "western-turkic-khaganate"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "562",
+  "before": [
+   "gaya-confederacy"
+  ],
+  "after": [
+   "silla"
+  ],
+  "event": "silla-conquers-daegaya"
  }
 ]

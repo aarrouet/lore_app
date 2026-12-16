@@ -245,7 +245,7 @@
   "key": "athens-state",
   "type": "city-state",
   "title": "Athens (city-state)",
-  "time": "c.-999..",
+  "time": "c.-999..-145",
   "summary": "The Athenian polis, a democracy for most of the century and leader of the Second Athenian League.",
   "importance": 8,
   "aliases": [
@@ -291,7 +291,7 @@
   "key": "sparta-state",
   "type": "city-state",
   "title": "Sparta (Lacedaemon)",
-  "time": "c.-899..",
+  "time": "c.-899..-145",
   "summary": "The Spartan state, leader of the Peloponnesian League and of Greece until Leuctra.",
   "importance": 8,
   "aliases": [
@@ -323,7 +323,7 @@
   "key": "thebes-state",
   "type": "city-state",
   "title": "Thebes (city-state)",
-  "time": "c.-1399..",
+  "time": "c.-1399..-145",
   "summary": "The Theban polis, leader of the Boeotians and briefly of Greece (371–362 BC).",
   "importance": 7,
   "fields": {
@@ -346,7 +346,7 @@
   "key": "boeotian-league",
   "type": "state",
   "title": "Boeotian League",
-  "time": "-446..",
+  "time": "-446..-145",
   "summary": "The federation of the Boeotian cities under Theban leadership.",
   "importance": 7,
   "fields": {
@@ -1389,7 +1389,7 @@
   "key": "rhodes-state",
   "type": "city-state",
   "title": "Rhodes",
-  "time": "-407..",
+  "time": "-407..44",
   "summary": "The island republic of Rhodes, the leading naval and trading power of the Aegean in the third century.",
   "importance": 6,
   "fields": {
@@ -1635,7 +1635,7 @@
   "key": "dayuan",
   "type": "state",
   "title": "Dayuan",
-  "time": "c.-299..",
+  "time": "c.-299..c.200",
   "summary": "Kingdom of Ferghana, famous in China for its 'blood-sweating' horses.",
   "importance": 4,
   "fields": {
@@ -1784,7 +1784,7 @@
   "key": "indo-scythian-kingdom",
   "type": "state",
   "title": "Indo-Scythian kingdom",
-  "time": "c.-89..",
+  "time": "c.-89..c.20",
   "summary": "Saka kingdom in Gandhara and the Punjab founded by Maues.",
   "importance": 5,
   "fields": {
@@ -1921,7 +1921,7 @@
   "key": "indo-parthian-kingdom",
   "type": "state",
   "title": "Indo-Parthian kingdom",
-  "time": "c.19..",
+  "time": "c.19..c.230",
   "summary": "Kingdom of Gondophares and his successors in Arachosia and Gandhara.",
   "importance": 5,
   "fields": {
@@ -1981,7 +1981,7 @@
   "key": "southern-xiongnu",
   "type": "state",
   "title": "Southern Xiongnu",
-  "time": "48..",
+  "time": "48..216",
   "summary": "Xiongnu who split from the northern chanyu in 48 and settled inside the Han frontier.",
   "importance": 5,
   "fields": {
@@ -2193,7 +2193,7 @@
   "key": "alamanni",
   "type": "tribe",
   "title": "Alamanni",
-  "time": "213..",
+  "time": "213..746",
   "summary": "Confederation of Germanic tribes on the upper Rhine, first named in 213, who took the Agri Decumates about 260.",
   "importance": 6,
   "fields": {
@@ -2210,9 +2210,34 @@
   "summary": "Confederation of Germanic peoples of the lower Rhine, first named in the 250s.",
   "importance": 7,
   "fields": {
-   "government_type": {
-    "entry": "tribal-confederation"
-   }
+   "government_type": [
+    {
+     "value": {
+      "entry": "tribal-confederation"
+     },
+     "time": "c.257..481"
+    },
+    {
+     "value": {
+      "entry": "germanic-kingship"
+     },
+     "time": "481.."
+    }
+   ],
+   "capital": [
+    {
+     "value": {
+      "entry": "soissons"
+     },
+     "time": "486..507"
+    },
+    {
+     "value": {
+      "entry": "lutetia"
+     },
+     "time": "508.."
+    }
+   ]
   }
  },
  {
@@ -2332,7 +2357,7 @@
   "key": "vakataka-kingdom",
   "type": "state",
   "title": "Vakataka kingdom",
-  "time": "c.250..",
+  "time": "c.250..c.500",
   "summary": "Brahmin dynasty of the northern Deccan, successors of the Satavahanas and later allies of the Guptas.",
   "importance": 6,
   "fields": {
@@ -2388,7 +2413,7 @@
   "key": "gupta-empire",
   "type": "state",
   "title": "Gupta Empire",
-  "time": "c.319..",
+  "time": "c.319..c.550",
   "summary": "Empire of the Guptas in northern India, an age of Sanskrit literature, science and Hindu temple art.",
   "importance": 9,
   "fields": {
@@ -2563,7 +2588,7 @@
   "key": "northern-wei",
   "type": "state",
   "title": "Northern Wei",
-  "time": "386..",
+  "time": "386..535-02",
   "summary": "Xianbei state of the Tuoba clan that would reunite northern China.",
   "importance": 8,
   "aliases": [
@@ -2594,7 +2619,15 @@
   "fields": {
    "government_type": {
     "entry": "city-kingship"
-   }
+   },
+   "capital": [
+    {
+     "value": {
+      "entry": "pyongyang"
+     },
+     "time": "427.."
+    }
+   ]
   }
  },
  {
@@ -2607,7 +2640,15 @@
   "fields": {
    "government_type": {
     "entry": "city-kingship"
-   }
+   },
+   "capital": [
+    {
+     "value": {
+      "entry": "sabi"
+     },
+     "time": "538.."
+    }
+   ]
   }
  },
  {
@@ -2619,8 +2660,15 @@
   "importance": 5,
   "fields": {
    "government_type": {
-    "entry": "city-kingship"
-   }
+    "entry": "bone-rank-monarchy"
+   },
+   "capital": [
+    {
+     "value": {
+      "entry": "gyeongju"
+     }
+    }
+   ]
   }
  },
  {
@@ -2632,8 +2680,16 @@
   "importance": 6,
   "fields": {
    "government_type": {
-    "entry": "tribal-confederation"
-   }
+    "entry": "uji-kingship"
+   },
+   "capital": [
+    {
+     "value": {
+      "entry": "asuka"
+     },
+     "time": "592.."
+    }
+   ]
   }
  },
  {
@@ -2747,11 +2803,24 @@
     {
      "value": {
       "entry": "tolosa"
-     }
+     },
+     "time": "418..507"
+    },
+    {
+     "value": {
+      "entry": "narbo"
+     },
+     "time": "507..c.531"
+    },
+    {
+     "value": {
+      "entry": "toledo"
+     },
+     "time": "c.567.."
     }
    ],
    "government_type": {
-    "entry": "city-kingship"
+    "entry": "germanic-kingship"
    },
    "religion": {
     "entry": "arianism"
@@ -2762,7 +2831,7 @@
   "key": "vandal-kingdom",
   "type": "state",
   "title": "Vandal kingdom",
-  "time": "429..",
+  "time": "429..534-03",
   "summary": "Kingdom of the Vandals and Alans in Roman Africa, ruled from Carthage from 439.",
   "importance": 8,
   "fields": {
@@ -2774,7 +2843,7 @@
     }
    ],
    "government_type": {
-    "entry": "city-kingship"
+    "entry": "germanic-kingship"
    },
    "religion": {
     "entry": "arianism"
@@ -2786,12 +2855,12 @@
   "key": "suebic-kingdom",
   "type": "state",
   "title": "Suebic kingdom",
-  "time": "409..",
+  "time": "409..585",
   "summary": "Kingdom of the Sueves in Gallaecia, the first barbarian kingdom of the west.",
   "importance": 5,
   "fields": {
    "government_type": {
-    "entry": "city-kingship"
+    "entry": "germanic-kingship"
    }
   }
  },
@@ -2799,12 +2868,12 @@
   "key": "burgundian-kingdom",
   "type": "state",
   "title": "Burgundian kingdom",
-  "time": "411..",
+  "time": "411..534",
   "summary": "Kingdom of the Burgundians, first on the Rhine at Worms, then from 443 in Sapaudia and the Rhône valley.",
   "importance": 6,
   "fields": {
    "government_type": {
-    "entry": "city-kingship"
+    "entry": "germanic-kingship"
    },
    "religion": {
     "entry": "arianism"
@@ -2861,7 +2930,7 @@
   "key": "ostrogothic-kingdom",
   "type": "state",
   "title": "Ostrogothic kingdom",
-  "time": "493-03-17..",
+  "time": "493-03-17..553",
   "summary": "Kingdom of Theodoric's Ostrogoths in Italy.",
   "importance": 8,
   "fields": {
@@ -2873,7 +2942,7 @@
     }
    ],
    "government_type": {
-    "entry": "city-kingship"
+    "entry": "germanic-kingship"
    },
    "religion": {
     "entry": "arianism"
@@ -2885,7 +2954,7 @@
   "key": "gepids",
   "type": "state",
   "title": "Gepid kingdom",
-  "time": "454..",
+  "time": "454..567",
   "summary": "Kingdom of the Gepids in the old Dacia after the fall of the Huns.",
   "importance": 5,
   "fields": {
@@ -2901,7 +2970,7 @@
   "key": "hephthalite-empire",
   "type": "state",
   "title": "Hephthalites",
-  "time": "c.440..",
+  "time": "c.440..c.560",
   "summary": "Hunnic peoples who ruled Bactria and, through the Alchon branch, Gandhara and the Punjab, beating the Sasanians and the Guptas.",
   "importance": 7,
   "fields": {
@@ -2914,12 +2983,12 @@
   "key": "rouran-khaganate",
   "type": "state",
   "title": "Rouran Khaganate",
-  "time": "402..",
+  "time": "402..555",
   "summary": "Nomad empire of the Mongolian steppe, enemy of Northern Wei.",
   "importance": 6,
   "fields": {
    "government_type": {
-    "entry": "steppe-kingship"
+    "entry": "khaganate"
    }
   }
  },
@@ -2950,7 +3019,7 @@
   "key": "southern-qi",
   "type": "state",
   "title": "Southern Qi",
-  "time": "479-06..",
+  "time": "479-06..502-04-29",
   "summary": "Southern dynasty of the Xiao family, successor of Liu Song.",
   "importance": 5,
   "fields": {
@@ -3028,6 +3097,903 @@
   "fields": {
    "government_type": {
     "entry": "imperial-commandery-state"
+   }
+  }
+ },
+ {
+  "key": "lombard-kingdom",
+  "type": "state",
+  "title": "Kingdom of the Lombards",
+  "time": "568-04..774",
+  "summary": "Kingdom founded by Alboin's invasion of Italy in 568, with its capital at Pavia.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pavia"
+     },
+     "time": "572.."
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "arianism"
+   }
+  }
+ },
+ {
+  "key": "avar-khaganate",
+  "type": "state",
+  "title": "Avar Khaganate",
+  "time": "c.562..c.822",
+  "summary": "Empire of the Avars in the Pannonian basin, ruling Slavs, Gepids and Bulgars.",
+  "importance": 7,
+  "fields": {
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "turkic-tengri-cult"
+   }
+  }
+ },
+ {
+  "key": "first-turkic-khaganate",
+  "type": "state",
+  "title": "First Turkic Khaganate",
+  "time": "552..630",
+  "summary": "Steppe empire founded by Bumin in 552, stretching from Manchuria to the Black Sea.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "otuken"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "turkic-tengri-cult"
+   }
+  }
+ },
+ {
+  "key": "western-turkic-khaganate",
+  "type": "state",
+  "title": "Western Turkic Khaganate",
+  "time": "581..657",
+  "summary": "Western half of the Turkic empire, from the Altai to the Oxus, independent from the 580s.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "suyab"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "turkic-tengri-cult"
+   }
+  }
+ },
+ {
+  "key": "liang-dynasty",
+  "type": "state",
+  "title": "Liang dynasty",
+  "time": "502-04-30..557-11-15",
+  "summary": "Southern dynasty founded by Xiao Yan (Emperor Wu), a golden age of Buddhism and letters ended by Hou Jing's rebellion.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jianye"
+     },
+     "time": "502..552"
+    },
+    {
+     "value": {
+      "entry": "jiangling"
+     },
+     "time": "552-12..555-01"
+    },
+    {
+     "value": {
+      "entry": "jianye"
+     },
+     "time": "555-11.."
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "western-liang",
+  "type": "state",
+  "title": "Western Liang",
+  "time": "555..587",
+  "summary": "Puppet state of the Liang princes at Jiangling under the Western Wei, Northern Zhou and Sui.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jiangling"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "chen-dynasty",
+  "type": "state",
+  "title": "Chen dynasty",
+  "time": "557-11-16..589-02-12",
+  "summary": "Last of the Southern Dynasties, founded by Chen Baxian and conquered by the Sui.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jianye"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "eastern-wei",
+  "type": "state",
+  "title": "Eastern Wei",
+  "time": "534-11..550-06",
+  "summary": "Northern state ruled by Gao Huan in the name of a Yuan emperor at Ye.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ye"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "western-wei",
+  "type": "state",
+  "title": "Western Wei",
+  "time": "535-02..557-02",
+  "summary": "Northern state ruled by Yuwen Tai in the name of a Yuan emperor at Chang'an.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chang-an"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "northern-qi",
+  "type": "state",
+  "title": "Northern Qi",
+  "time": "550-06..577-02",
+  "summary": "Northern dynasty of the Gao family at Ye, conquered by Northern Zhou.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ye"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "northern-zhou",
+  "type": "state",
+  "title": "Northern Zhou",
+  "time": "557-02..581-03-03",
+  "summary": "Northern dynasty of the Yuwen family at Chang'an, which reunited the north in 577.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chang-an"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "sui-dynasty",
+  "type": "state",
+  "title": "Sui dynasty",
+  "time": "581-03-04..619",
+  "summary": "Dynasty of Yang Jian which reunited China in 589, built a new capital and the Grand Canal.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chang-an"
+     },
+     "time": "581..583"
+    },
+    {
+     "value": {
+      "entry": "daxing"
+     },
+     "time": "583.."
+    }
+   ],
+   "government_type": {
+    "entry": "imperial-commandery-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "tikal-kingdom",
+  "type": "city-state",
+  "title": "Tikal (Mutul)",
+  "time": "c.90..c.869",
+  "summary": "The great Maya kingdom of Mutul at Tikal.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tikal"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "kaan-kingdom",
+  "type": "state",
+  "title": "Kaanul (Snake Kingdom)",
+  "time": "c.400..c.900",
+  "summary": "The Snake kingdom of Dzibanche and Calakmul, which built a network of vassals to encircle Tikal.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dzibanche"
+     },
+     "time": "c.400..c.635"
+    },
+    {
+     "value": {
+      "entry": "calakmul"
+     },
+     "time": "c.635.."
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "caracol-kingdom",
+  "type": "city-state",
+  "title": "Caracol",
+  "time": "c.330..c.900",
+  "summary": "Maya kingdom in the Maya Mountains of Belize.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "caracol"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "palenque-kingdom",
+  "type": "city-state",
+  "title": "Palenque (Baakal)",
+  "time": "431..c.800",
+  "summary": "Maya kingdom of Baakal in the western lowlands.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "palenque"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "copan-kingdom",
+  "type": "city-state",
+  "title": "Copan",
+  "time": "426..c.822",
+  "summary": "Maya kingdom in the south-east, founded by K'inich Yax K'uk' Mo'.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "copan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "teotihuacan-state",
+  "type": "city-state",
+  "title": "Teotihuacan",
+  "time": "c.-100..c.550",
+  "summary": "The city-state of Teotihuacan, dominant power of central Mexico.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "teotihuacan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "teotihuacan-cult"
+   }
+  }
+ },
+ {
+  "key": "tiwanaku-state",
+  "type": "state",
+  "title": "Tiwanaku",
+  "time": "c.500..c.1000",
+  "summary": "Andean state centred on the city of Tiwanaku by Lake Titicaca.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tiwanaku"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "tiwanaku-cult"
+   }
+  }
+ },
+ {
+  "key": "moche-state",
+  "type": "state",
+  "title": "Moche",
+  "time": "c.100..c.800",
+  "summary": "Society of the north coast of Peru, ruled by warrior-priests from great adobe pyramids.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "huacas-de-moche"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "andean-religion"
+   }
+  }
+ },
+ {
+  "key": "lakhmids",
+  "type": "state",
+  "title": "Lakhmid kingdom",
+  "time": "c.300..602",
+  "summary": "Arab kingdom of al-Hira on the Euphrates, ally of Persia.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "al-hira"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "arab-client-kingship"
+   },
+   "religion": {
+    "entry": "church-of-the-east"
+   }
+  }
+ },
+ {
+  "key": "ghassanids",
+  "type": "state",
+  "title": "Ghassanids",
+  "time": "c.470..638",
+  "summary": "Christian Arab kingdom of the Syrian desert, ally of Rome.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jabiya"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "arab-client-kingship"
+   },
+   "religion": {
+    "entry": "miaphysite-church"
+   }
+  }
+ },
+ {
+  "key": "himyar-kingdom",
+  "type": "state",
+  "title": "Himyar",
+  "time": "c.-110..c.570",
+  "summary": "Kingdom of south Arabia, whose kings converted to Judaism about 380; conquered by Aksum about 525.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "zafar"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "judaism"
+   }
+  }
+ },
+ {
+  "key": "nobadia",
+  "type": "state",
+  "title": "Nobadia",
+  "time": "c.400..c.650",
+  "summary": "Northernmost of the three Nubian kingdoms, converted in 543, later merged with Makuria.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "faras"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "miaphysite-church"
+   }
+  }
+ },
+ {
+  "key": "makuria",
+  "type": "state",
+  "title": "Makuria",
+  "time": "c.500..1276",
+  "summary": "Middle Nubian kingdom with its capital at Old Dongola, converted about 569.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "old-dongola"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "alodia",
+  "type": "state",
+  "title": "Alodia",
+  "time": "c.500..1504",
+  "summary": "Southernmost Nubian kingdom, with its capital at Soba, converted in 580.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "soba"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "miaphysite-church"
+   }
+  }
+ },
+ {
+  "key": "chalukya-kingdom",
+  "type": "state",
+  "title": "Chalukya kingdom",
+  "time": "543..753",
+  "summary": "Kingdom of the Chalukyas of Badami in the western Deccan.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "badami"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "pallava-kingdom",
+  "type": "state",
+  "title": "Pallava kingdom",
+  "time": "c.275..897",
+  "summary": "Tamil kingdom of Kanchipuram.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kanchipuram"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "maukhari-kingdom",
+  "type": "state",
+  "title": "Maukhari kingdom",
+  "time": "c.550..606",
+  "summary": "Kingdom of the Maukharis at Kannauj after the fall of the Guptas.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kannauj"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "vardhana-kingdom",
+  "type": "state",
+  "title": "Pushyabhuti (Vardhana) kingdom",
+  "time": "c.500..647",
+  "summary": "Kingdom of Thanesar, from which Harsha built an empire.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thanesar"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "aulikara-kingdom",
+  "type": "state",
+  "title": "Aulikaras of Dashapura",
+  "time": "c.400..c.545",
+  "summary": "Dynasty of Mandsaur, whose king Yashodharman briefly ruled much of north India.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mandsaur"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "maitraka-kingdom",
+  "type": "state",
+  "title": "Maitraka kingdom",
+  "time": "c.475..776",
+  "summary": "Kingdom of Valabhi in Saurashtra, founded by a Gupta general.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "valabhi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-kent",
+  "type": "state",
+  "title": "Kingdom of Kent",
+  "time": "c.455..871",
+  "summary": "Kingdom of the Jutes in south-east Britain, the first English kingdom to be converted.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "canterbury"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "anglo-saxon-kingship"
+   },
+   "religion": {
+    "entry": "anglo-saxon-paganism"
+   }
+  }
+ },
+ {
+  "key": "bernicia",
+  "type": "state",
+  "title": "Bernicia",
+  "time": "547..c.654",
+  "summary": "Anglian kingdom on the north-east coast of Britain, later the core of Northumbria.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bamburgh"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "anglo-saxon-kingship"
+   },
+   "religion": {
+    "entry": "anglo-saxon-paganism"
+   }
+  }
+ },
+ {
+  "key": "dal-riata",
+  "type": "state",
+  "title": "Dál Riata",
+  "time": "c.500..c.850",
+  "summary": "Gaelic kingdom of Argyll and north-east Ireland.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dunadd"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "gaya-confederacy",
+  "type": "state",
+  "title": "Gaya confederacy",
+  "time": "c.42..562",
+  "summary": "League of small kingdoms in the south of Korea, rich in iron, absorbed by Silla.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "funan",
+  "type": "state",
+  "title": "Funan",
+  "time": "c.50..c.630",
+  "summary": "Kingdom of the Mekong delta, a great port of the sea route between India and China.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "oc-eo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "chenla",
+  "type": "state",
+  "title": "Chenla",
+  "time": "c.550..c.802",
+  "summary": "Khmer kingdom of the middle Mekong that absorbed Funan.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "champa",
+  "type": "state",
+  "title": "Champa",
+  "time": "192..1832",
+  "summary": "Kingdoms of the Cham on the coast of central Vietnam.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
    }
   }
  }

@@ -1964,5 +1964,414 @@
   "fields": {
    "material": "Paint on plaster"
   }
+ },
+ {
+  "key": "corpus-juris-civilis",
+  "type": "thing",
+  "title": "Corpus Juris Civilis",
+  "time": "529..",
+  "summary": "Justinian's codification of Roman law: the Code (529, revised 534), the Digest (533), the Institutes (533) and the Novels.",
+  "importance": 9,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "consolation-of-philosophy",
+  "type": "thing",
+  "title": "Consolation of Philosophy",
+  "time": "c.524..",
+  "summary": "Prose and verse dialogue written by Boethius in prison, in which Lady Philosophy teaches him that true happiness lies in God.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "rule-of-saint-benedict",
+  "type": "thing",
+  "title": "Rule of Saint Benedict",
+  "time": "c.530..",
+  "summary": "Benedict's rule for monks: prayer, work and study under an abbot, in moderation; the basis of western monastic life.",
+  "importance": 9,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "wars-of-justinian",
+  "type": "thing",
+  "title": "Wars of Justinian",
+  "time": "c.551..",
+  "summary": "Procopius' history of the Persian, Vandal and Gothic wars.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "secret-history",
+  "type": "thing",
+  "title": "Secret History",
+  "time": "c.550..",
+  "summary": "Procopius' scandalous unpublished attack on Justinian, Theodora, Belisarius and Antonina.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "on-the-ruin-of-britain",
+  "type": "thing",
+  "title": "On the Ruin of Britain (De Excidio Britanniae)",
+  "time": "c.540..",
+  "summary": "Gildas' sermon against the British kings, the only near-contemporary account of the Saxon settlement.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "getica",
+  "type": "thing",
+  "title": "Getica",
+  "time": "551..",
+  "summary": "Jordanes' history of the origin and deeds of the Goths.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "history-of-the-franks",
+  "type": "thing",
+  "title": "Ten Books of Histories (History of the Franks)",
+  "time": "c.594..",
+  "summary": "Gregory of Tours' history of Gaul from the Creation to 591.",
+  "importance": 8,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "institutiones-cassiodorus",
+  "type": "thing",
+  "title": "Institutiones",
+  "time": "c.562..",
+  "summary": "Cassiodorus' guide for monks to sacred and secular reading.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "variae",
+  "type": "thing",
+  "title": "Variae",
+  "time": "537..",
+  "summary": "Collection of official letters Cassiodorus wrote for the Ostrogothic kings.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "wen-xuan",
+  "type": "thing",
+  "title": "Wen Xuan (Selections of Refined Literature)",
+  "time": "c.526..",
+  "summary": "Anthology of Chinese poetry and prose compiled by Xiao Tong.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "wenxin-diaolong",
+  "type": "thing",
+  "title": "Wenxin Diaolong",
+  "time": "c.501..",
+  "summary": "Liu Xie's 'The Literary Mind and the Carving of Dragons', on the principles of literature.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "qimin-yaoshu",
+  "type": "thing",
+  "title": "Qimin Yaoshu",
+  "time": "c.544..",
+  "summary": "Jia Sixie's 'Essential Techniques for the Welfare of the People', on farming, herding and food.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "shuijing-zhu",
+  "type": "thing",
+  "title": "Commentary on the Water Classic",
+  "time": "c.515..",
+  "summary": "Li Daoyuan's geography of the rivers of China.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "luoyang-qielan-ji",
+  "type": "thing",
+  "title": "Record of the Buddhist Monasteries of Luoyang",
+  "time": "547..",
+  "summary": "Yang Xuanzhi's memoir of Luoyang's temples before the city's ruin.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "family-instructions-yan",
+  "type": "thing",
+  "title": "Family Instructions of the Yan Clan",
+  "time": "c.589..",
+  "summary": "Yan Zhitui's advice to his sons on learning, conduct and survival.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "brihat-samhita",
+  "type": "thing",
+  "title": "Brihat Samhita",
+  "time": "c.550..",
+  "summary": "Varahamihira's encyclopedia of astrology, astronomy, architecture, gems and omens.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "pancha-siddhantika",
+  "type": "thing",
+  "title": "Pancha Siddhantika",
+  "time": "c.575..",
+  "summary": "Varahamihira's summary of five astronomical systems, including Greek ones.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "strategikon",
+  "type": "thing",
+  "title": "Strategikon",
+  "time": "c.595..",
+  "summary": "Military manual attributed to Emperor Maurice, describing the tactics of Persians, Avars, Slavs and Franks.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "christian-topography",
+  "type": "thing",
+  "title": "Christian Topography",
+  "time": "c.550..",
+  "summary": "Cosmas Indicopleustes' description of the world as a tabernacle, with accounts of India and Sri Lanka.",
+  "importance": 4,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "etymologiae",
+  "type": "thing",
+  "title": "Etymologiae",
+  "time": "c.600..",
+  "summary": "Isidore of Seville's encyclopedia in twenty books, the most read reference work of the Middle Ages.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "muallaqat",
+  "type": "thing",
+  "title": "Mu'allaqat (Suspended Odes)",
+  "time": "c.550..",
+  "summary": "Seven great odes of pre-Islamic Arabia, by Imru' al-Qais and others.",
+  "importance": 7,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "dialogues-of-gregory",
+  "type": "thing",
+  "title": "Dialogues",
+  "time": "593..",
+  "summary": "Gregory the Great's lives of Italian saints, including Benedict.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "pastoral-care",
+  "type": "thing",
+  "title": "Pastoral Care (Regula Pastoralis)",
+  "time": "c.590..",
+  "summary": "Gregory the Great's handbook for bishops.",
+  "importance": 6,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "kontakion-of-romanos",
+  "type": "thing",
+  "title": "Kontakia of Romanos",
+  "time": "c.530..",
+  "summary": "Sung verse sermons of Romanos the Melodist.",
+  "importance": 4,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "chronicle-of-john-of-ephesus",
+  "type": "thing",
+  "title": "Ecclesiastical History of John of Ephesus",
+  "time": "c.585..",
+  "summary": "Syriac church history of the miaphysites.",
+  "importance": 4,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "panchatantra-pahlavi",
+  "type": "thing",
+  "title": "Kalila wa-Dimna (Pahlavi Panchatantra)",
+  "time": "c.570..",
+  "summary": "Burzoy's Middle Persian translation of the Indian animal fables, ancestor of Kalila and Dimna.",
+  "importance": 5,
+  "tags": [
+   "work"
+  ]
+ },
+ {
+  "key": "ravenna-mosaics-of-justinian",
+  "type": "artifact",
+  "title": "Mosaic of Justinian and Theodora",
+  "time": "c.547..",
+  "summary": "Mosaics in San Vitale showing Justinian and Theodora with their courts bringing gifts to the altar.",
+  "importance": 7
+ },
+ {
+  "key": "sutton-hoo-helmet",
+  "type": "artifact",
+  "title": "Sutton Hoo helmet",
+  "time": "c.625..",
+  "summary": "Iron and bronze helmet from the ship burial at Sutton Hoo.",
+  "importance": 6
+ },
+ {
+  "key": "iron-crown-of-lombardy",
+  "type": "artifact",
+  "title": "Iron Crown of Lombardy",
+  "time": "c.600..",
+  "summary": "Gold and jewelled crown at Monza, by legend containing a nail of the Cross, associated with Theodelinda.",
+  "importance": 5
+ },
+ {
+  "key": "madaba-map",
+  "type": "artifact",
+  "title": "Madaba Map",
+  "time": "c.560..",
+  "summary": "Floor mosaic in a church at Madaba showing the Holy Land and Jerusalem.",
+  "importance": 5
+ },
+ {
+  "key": "muryeong-tomb-treasures",
+  "type": "artifact",
+  "title": "Treasures of King Muryeong's tomb",
+  "time": "523..",
+  "summary": "Gold diadem ornaments, shoes and an epitaph stone from the intact tomb of Muryeong of Baekje.",
+  "importance": 5
+ },
+ {
+  "key": "silla-gold-crown",
+  "type": "artifact",
+  "title": "Silla gold crowns",
+  "time": "c.450..",
+  "summary": "Gold crowns with tree and antler uprights and jade comma beads from the royal tombs of Gyeongju.",
+  "importance": 5
+ },
+ {
+  "key": "gateway-of-the-sun",
+  "type": "artifact",
+  "title": "Gateway of the Sun",
+  "time": "c.500..",
+  "summary": "Monolithic stone gate at Tiwanaku carved with the Staff God and winged attendants.",
+  "importance": 6
+ },
+ {
+  "key": "caracol-altar-21",
+  "type": "artifact",
+  "title": "Caracol Altar 21",
+  "time": "c.633..",
+  "summary": "Ball-court marker at Caracol recording the 'star war' defeat of Tikal in 562.",
+  "importance": 4
+ },
+ {
+  "key": "rabbula-gospels",
+  "type": "artifact",
+  "title": "Rabbula Gospels",
+  "time": "586..",
+  "summary": "Syriac Gospel book with some of the earliest Christian painted scenes of the Crucifixion.",
+  "importance": 5
+ },
+ {
+  "key": "vienna-genesis",
+  "type": "artifact",
+  "title": "Vienna Genesis",
+  "time": "c.550..",
+  "summary": "Purple parchment manuscript of Genesis with painted scenes.",
+  "importance": 4
+ },
+ {
+  "key": "cathach-of-st-columba",
+  "type": "artifact",
+  "title": "Cathach of Columba",
+  "time": "c.590..",
+  "summary": "The oldest Irish psalter, by tradition copied by Columba himself.",
+  "importance": 5
+ },
+ {
+  "key": "baekje-gilt-bronze-incense-burner",
+  "type": "artifact",
+  "title": "Gilt-bronze incense burner of Baekje",
+  "time": "c.567..",
+  "summary": "Masterpiece of Baekje metalwork with mountains, animals and musicians, found at Buyeo.",
+  "importance": 5
+ },
+ {
+  "key": "asuka-daibutsu",
+  "type": "artifact",
+  "title": "Asuka Great Buddha",
+  "time": "609..",
+  "summary": "Bronze Buddha of Asuka-dera by Tori Busshi, the oldest dated Buddha statue in Japan.",
+  "importance": 4
+ },
+ {
+  "key": "diptych-barberini",
+  "type": "artifact",
+  "title": "Barberini ivory",
+  "time": "c.525..",
+  "summary": "Ivory panel showing a triumphant emperor, probably Anastasius or Justinian.",
+  "importance": 4
  }
 ]

@@ -827,6 +827,9 @@
   "aliases": [
    {
     "name": "Brahmanism"
+   },
+   {
+    "name": "Hinduism"
    }
   ],
   "parents": [
@@ -1497,7 +1500,7 @@
   "key": "academy",
   "type": "group",
   "title": "Academy",
-  "time": "c.-386..",
+  "time": "c.-386..529",
   "summary": "Plato's school in the grove of Akademos outside Athens.",
   "importance": 8,
   "aliases": [
@@ -2165,9 +2168,10 @@
   "fields": {
    "adherents": "Christians",
    "deities": "One God; Jesus as Messiah and Lord",
-   "scriptures": "The Jewish scriptures in Greek; letters of Paul and Gospels in the making"
+   "scriptures": "The Jewish scriptures in Greek; letters of Paul and Gospels in the making",
+   "head_title": "Patriarchs; the bishop of Rome as first among them"
   },
-  "body": "Christianity began as a movement within Judaism among the followers of [[jesus]] after his crucifixion in Jerusalem about 30, who proclaimed that God had raised him from the dead. Missionaries such as [[paul-of-tarsus]] carried it to gentiles in the cities of Syria, Asia Minor, Greece and [[rome]], where by the 60s it was distinct enough for [[nero]] to blame the Christians for the Great Fire."
+  "body": "Christianity began as a movement within Judaism among the followers of [[jesus]] after his crucifixion in Jerusalem about 30, who proclaimed that God had raised him from the dead. Missionaries such as [[paul-of-tarsus]] carried it to gentiles in the cities of the Roman east and to [[rome]], where by the 60s it was distinct enough for [[nero]] to blame the Christians for the Great Fire.\n\nChristians worship one God as Father, Son and Holy Spirit, believe that Jesus Christ is the Son of God made man who died for the sins of the world and rose again, and await his return and the resurrection of the dead. The scriptures are the Jewish Bible (Old Testament) and the New Testament of Gospels and apostolic letters.\n\nWorship centres on baptism, which makes a Christian, and the eucharist, the shared bread and wine of the Lord's Supper. Bishops, priests and deacons led the churches; from the fourth century monks and nuns followed the example of [[anthony-the-great]] in the desert.\n\nPersecuted at times by the Roman state, the church grew steadily and was favoured from [[constantine-the-great]] and made the religion of the state by [[theodosius-i]] in 380. Councils at Nicaea (325), Constantinople (381), Ephesus (431) and Chalcedon (451) defined its doctrine and divided it: the Nicene-Chalcedonian church of Rome and Constantinople, the miaphysite churches of Egypt, Syria, Armenia and Ethiopia, and the Church of the East in Persia.\n\nBy 600 Christianity was the religion of the Roman Empire, of the Germanic kingdoms of the west, of Armenia, Georgia, Aksum and Nubia, and had communities from Ireland to India and Central Asia."
  },
  {
   "key": "early-christianity",
@@ -2438,7 +2442,7 @@
  {
   "key": "nicene-church",
   "type": "faith",
-  "title": "Nicene (Catholic) Church",
+  "title": "Catholic and Orthodox Church (Chalcedonian)",
   "time": "325..",
   "summary": "The church that held to the creed of Nicaea, that the Son is 'of one substance' with the Father; the state church of the empire from 380.",
   "importance": 9,
@@ -2447,7 +2451,7 @@
     "key": "christianity"
    }
   ],
-  "body": "After the [[council-of-nicaea|Council of Nicaea]] in 325 the bishops who accepted its creed formed the mainstream church. Emperors such as [[constantius-ii]] and [[valens]] favoured compromise or Arian bishops, but [[theodosius-i]] made Nicene Christianity the religion of the state in 380, and the [[first-council-of-constantinople|Council of Constantinople]] in 381 completed the creed."
+  "body": "After the [[council-of-nicaea|Council of Nicaea]] in 325 the bishops who accepted its creed formed the mainstream church. Emperors such as [[constantius-ii]] and [[valens]] favoured compromise or Arian bishops, but [[theodosius-i]] made Nicene Christianity the religion of the state in 380, and the [[first-council-of-constantinople|Council of Constantinople]] completed the creed in 381.\n\nIt holds that Christ is one person in two natures, divine and human, as defined at the [[council-of-chalcedon|Council of Chalcedon]] in 451, and venerates Mary as Mother of God (Theotokos), the saints and their relics, and increasingly icons.\n\nThe church was governed by bishops in every city under metropolitans and five patriarchs: Rome, Constantinople, Alexandria, Antioch and Jerusalem. The bishop of Rome claimed primacy as Peter's successor; the emperor called councils and appointed patriarchs of Constantinople. Monasteries multiplied, and in the west [[benedict-of-nursia]] wrote the rule that would govern them.\n\nIts scriptures were the Greek and Latin Bibles; the Latin west gradually adopted [[jerome]]'s Vulgate, while the east read the Septuagint and the Greek New Testament. Theologians such as [[augustine]] in the west and the Cappadocians in the east shaped its thought.\n\nBy 600 it was the faith of the eastern empire and, after the conversions of the Franks (c.496), Visigoths (589), and the mission to the English (597), of the whole Latin west. Later it would divide into Roman Catholic and Eastern Orthodox churches."
  },
  {
   "key": "arianism",
@@ -2460,7 +2464,8 @@
    {
     "key": "christianity"
    }
-  ]
+  ],
+  "body": "Arianism took its name from [[arius]], the Alexandrian priest who taught that the Son of God was created by the Father and was not eternal or equal with him. Condemned at Nicaea in 325, it was favoured by several emperors in the following decades in a compromise form (the Son 'like' the Father).\n\nThe Gothic bishop [[ulfilas]] converted the Goths to this faith in the 340s, with a Gothic Bible and liturgy. From them it spread to the Vandals, Burgundians, Suevi and Lombards.\n\nFor these peoples Arianism became a mark of identity distinct from the Catholic Romans they ruled. The Vandal kings persecuted Catholics, while Theodoric in Italy tolerated them.\n\nArian churches had their own bishops and clergy, but no central authority.\n\nArianism disappeared as the Germanic kingdoms fell or converted: the Burgundians c.516, the Suevi c.560, the Visigoths in 589 and the Lombards in the seventh century."
  },
  {
   "key": "donatism",
@@ -2499,7 +2504,8 @@
    {
     "key": "christianity"
    }
-  ]
+  ],
+  "body": "The Church of the East was the church of the Christians of the Sasanian Empire, organised at the [[synod-of-seleucia-ctesiphon|Synod of Seleucia-Ctesiphon]] in 410 under the catholicos of the capital, and independent of the Roman patriarchs from 424.\n\nIt followed the theology of Theodore of Mopsuestia, stressing the distinction of Christ's two natures, and honoured [[nestorius]] as a teacher; hence the name Nestorian given by its enemies.\n\nIt worshipped in Syriac, trained its clergy at the school of Nisibis, and, unlike the Roman church, allowed bishops to marry from 486.\n\nDespite persecutions by Zoroastrian priests it grew among Persians, Syrians and Arabs, with monasteries in Mesopotamia and missions along the Silk Road.\n\nIts monks reached India, Central Asia and, in 635, Tang China, where the Xi'an stele of 781 records their mission."
  },
  {
   "key": "miaphysite-church",
@@ -2512,7 +2518,12 @@
    {
     "key": "christianity"
    }
-  ]
+  ],
+  "body": "The miaphysite churches rejected the [[council-of-chalcedon|Council of Chalcedon]] (451), holding with [[cyril-of-alexandria]] that Christ has 'one incarnate nature' uniting divinity and humanity without confusion. Their opponents called them Monophysites.\n\nThey were strongest in Egypt, where the Coptic patriarch of Alexandria led the great majority, in Syria, Armenia, Nubia and Aksum. Emperors tried compromise formulas such as the [[henotikon]] and persecution by turns; the empress [[theodora]] protected them.\n\nFrom the 540s the bishop Jacob Baradaeus, secretly consecrated with Theodora's help, ordained a separate hierarchy in Syria, whence the name Jacobites. They worshipped in Coptic, Syriac and Ge'ez, kept the Alexandrian liturgy and honoured Severus of Antioch as their great theologian.\n\nMonasticism was central: the desert monasteries of Egypt and Syria trained their bishops.\n\nAfter the Arab conquests the miaphysite churches lived under Muslim rule, and are today the Oriental Orthodox churches: Coptic, Syriac, Armenian, Ethiopian and Eritrean.",
+  "fields": {
+   "adherents": "Copts, Syriac Jacobites, Nubians, Ethiopians",
+   "head_title": "Patriarch of Alexandria; Patriarch of Antioch"
+  }
  },
  {
   "key": "mazdakism",
@@ -2542,5 +2553,1107 @@
     "entry": "soissons"
    }
   }
+ },
+ {
+  "key": "romaioi",
+  "type": "group",
+  "title": "Romaioi (East Romans)",
+  "time": "c.330..",
+  "summary": "The Greek-speaking Romans of the eastern empire, Orthodox Christians ruled from Constantinople.",
+  "importance": 9,
+  "fields": {
+   "group_language": {
+    "entry": "medieval-greek"
+   }
+  },
+  "body": "The Romaioi were the people of the eastern Roman Empire, who never stopped calling themselves Romans even as Greek replaced Latin. They descended from the Greek-speaking cities of the east, Hellenised Anatolians, Syrians and Egyptians, bound together by Roman law, citizenship and, after Constantine, Christianity. Later historians call them Byzantines.\n\nSociety centred on the emperor and his capital, [[byzantium|Constantinople]], with its senate, court ritual and salaried bureaucracy. A landowning aristocracy, a large free peasantry, a thriving class of merchants and artisans, and a numerous clergy and monkhood made up the provinces. Women could own property and some, like [[theodora]], wielded great power.\n\nDaily life was steeped in the church: the liturgy, icons, relics, monasteries and passionate public argument about the nature of Christ. The Hippodrome, with its Blue and Green factions, was the other centre of city life. Classical education in grammar and rhetoric survived alongside Christian learning.\n\nTheir art is that of the mosaic, the icon, silk and the domed church, culminating in [[hagia-sophia]]. Law reached its classical form in the Corpus Juris Civilis. Architecture, enamel and ivory carving were admired from Ireland to China.\n\nThe armies were professional, with heavy cavalry, mercenaries and allied barbarians, and their generals wrote manuals of war such as Maurice's Strategikon. The empire preferred diplomacy, gold and marriage to battle, and faced Persia, the steppe peoples and later the Arabs on its long frontiers."
+ },
+ {
+  "key": "frankish-culture",
+  "type": "group",
+  "title": "Franks",
+  "time": "c.250..",
+  "summary": "The Germanic people of the lower Rhine who conquered Gaul under the Merovingians.",
+  "importance": 8,
+  "fields": {
+   "group_language": {
+    "entry": "frankish-language"
+   }
+  },
+  "body": "The Franks first appear in the third century as a confederation of Germanic peoples on the lower Rhine, among them the Salians and the Ripuarians. They served Rome as soldiers and settlers before [[clovis-i]] made them masters of almost all Gaul by 511.\n\nFrankish society rested on free warriors bound to their king by oath and gift; the king's household and his counts governed districts, and great landowners, Frankish and Gallo-Roman, grew into a new aristocracy. The kingdom was divided among a king's sons, so that Neustria, Austrasia and Burgundy were often ruled by brothers at war. Kings wore long hair as the sign of their royal blood.\n\nLaw was personal: the Salic law fixed the wergild for each injury and killing, and barred women from inheriting land. Feud, ordeal and oath-helping settled disputes. Kings and nobles kept several wives or concubines, a habit the bishops fought for centuries.\n\nFrankish craftsmen made fine garnet-inlaid brooches, pattern-welded swords and the throwing axe (francisca). After Clovis' baptism the Franks adopted Catholic Christianity and Latin culture; their Latin speech in Gaul became Old French, while the Frankish tongue survived in the east.\n\nThe Franks fought on foot with axe, spear and shield, and later as armoured horsemen. They absorbed or conquered their neighbours: the Alamanni, Thuringians, Burgundians and Bavarians, while fighting the Visigoths, Lombards, Saxons and Avars."
+ },
+ {
+  "key": "gothic-culture",
+  "type": "group",
+  "title": "Goths",
+  "time": "c.150..c.800",
+  "summary": "East Germanic people who split into Visigoths and Ostrogoths and founded kingdoms in Spain and Italy.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "gothic-language"
+   }
+  },
+  "body": "The Goths traced their origin, according to their historian Jordanes, to 'Scandza' in the north. Archaeologically they appear on the Vistula and then, by the third century, on the Black Sea steppe, where the Tervingi and Greuthungi built a powerful confederation until the Huns came.\n\nAs a people on the move inside the empire they formed armies more than tribes. Their kings, chosen from leading families such as the Balthi and the Amali, led warrior followings and, once settled, ruled as Roman officials over Roman subjects. Gothic and Roman law stood side by side, and intermarriage was at first forbidden.\n\nThe Goths had been converted by [[ulfilas]] to Arian Christianity, with a Gothic Bible and liturgy, which set them apart from the Catholic Romans they ruled. Their kings built Arian churches like [[sant-apollinare-nuovo]] and patronised Roman scholars such as [[boethius]] and [[cassiodorus]].\n\nGothic art shows the polychrome style of gold, garnets and eagle brooches learned on the steppe. Their epics of Ermanaric and Theodoric lived on in later Germanic legend.\n\nThey fought as heavy cavalry and spearmen; at [[battle-of-adrianople|Adrianople]] they destroyed a Roman army. The Ostrogoths were destroyed by Justinian's armies by 553; the Visigoths ruled Spain until 711, becoming Catholic in 589 and merging with the Hispano-Romans."
+ },
+ {
+  "key": "lombard-culture",
+  "type": "group",
+  "title": "Lombards",
+  "time": "c.100..",
+  "summary": "Germanic people who invaded Italy in 568 and ruled most of it for two centuries.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "lombardic"
+   }
+  },
+  "body": "The Lombards (Langobardi, 'long-beards') were known to Tacitus on the lower Elbe. In the fifth and sixth centuries they moved to the middle Danube, destroyed the Gepids with Avar help in 567, and in 568 under [[alboin]] crossed into Italy with Saxons and other allies.\n\nTheir kingdom was loose: thirty-odd dukes ruled from cities such as Spoleto and Benevento, and for ten years (574–584) they had no king at all. Free warrior-landowners (arimanni) formed the army, and Roman landowners were killed or reduced to paying a third of their produce.\n\nThe Lombards were at first pagans and Arians, but the Bavarian queen [[theodelinda]] brought them towards Catholicism, and they gradually took up Latin. King Rothari's Edict of 643 set down their law in Latin, with its tariffs of compensation for injuries.\n\nLombard goldsmiths made gold-foil crosses, brooches and the crown of Agilulf; later Lombard architecture, as at Cividale, mixed Roman and Germanic styles.\n\nThey fought as mounted warriors with lance and long sword. They warred with the Byzantines in Ravenna, Rome and the south, raided Frankish Gaul and allied or fought with the popes, until Charlemagne conquered them in 774."
+ },
+ {
+  "key": "anglo-saxons",
+  "type": "group",
+  "title": "Anglo-Saxons",
+  "time": "c.450..",
+  "summary": "Germanic settlers from northern Germany and Denmark who took over lowland Britain.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "old-english"
+   }
+  },
+  "body": "The Angles, Saxons and Jutes crossed the North Sea from the fifth century, first perhaps as hired soldiers of the Britons, then as settlers who took over the lowlands of Britain. Bede later named their kingdoms: Kent, Sussex, Wessex, Essex, East Anglia, Mercia and Northumbria.\n\nSociety was made up of kings, their warrior companions (gesiths), free farmers (ceorls) and slaves. A man's worth was measured in wergild, the price paid for his killing. Kings ruled from timber halls where they gave out rings and weapons and held feasts, as in the poem Beowulf.\n\nThe early Anglo-Saxons were pagans who worshipped Woden, Thunor and Frig and buried their great men with treasure, as at [[sutton-hoo]]. From 597 Roman missionaries and from 635 Irish monks converted them; within a century they had monasteries, libraries and scholars like Bede.\n\nTheir art is the gold and garnet jewellery of Sutton Hoo and the Staffordshire hoard, and later the interlace of illuminated Gospels and stone crosses. Their poetry, in alliterative verse, sang of heroes, exile and the transience of the world.\n\nThey fought on foot in the shield wall with spear, seax and, for the rich, sword and helmet. They fought the Britons to the west, the Picts in the north, and each other, until the Danish invasions of the ninth century."
+ },
+ {
+  "key": "britons",
+  "type": "group",
+  "title": "Britons",
+  "time": "c.-600..",
+  "summary": "The Celtic people of Roman Britain, who kept Wales, Cumbria and Cornwall against the Saxons.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "brittonic"
+   }
+  },
+  "body": "The Britons were the Celtic-speaking people of Britain, Romanised in the lowlands during four centuries of Roman rule. After 410 they governed themselves under local rulers and, according to [[gildas]], hired Saxon mercenaries who rebelled against them.\n\nTheir kingdoms in the west and north, Gwynedd, Powys, Dyfed, Dumnonia, Rheged, Strathclyde and Gododdin, were ruled by kings and warrior aristocracies from hill forts and Roman towns. Some Britons crossed to Armorica, which became Brittany.\n\nThe Britons were Christians from Roman times. Their church, led by monk-bishops like David, kept older customs, such as its own date of Easter, and resented the Saxons too much to try to convert them.\n\nTheir bards sang praise poems for their lords; the Gododdin, one of the oldest poems in a British language, mourns warriors who fell at Catraeth about 600. Legends of a war leader called Arthur grew from this age.\n\nThey fought with horse and spear from their hill forts and won victories like [[mount-badon|Mount Badon]] about 500, but slowly lost ground to the English, keeping only Wales, Cornwall and Strathclyde."
+ },
+ {
+  "key": "gaels",
+  "type": "group",
+  "title": "Gaels",
+  "time": "c.-500..",
+  "summary": "The Irish, who also settled western Scotland, famous for their monks and missionaries.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "old-irish"
+   }
+  },
+  "body": "The Gaels were the people of Ireland, never conquered by Rome. Irish raiders and settlers crossed to Britain in the late Roman period; the kingdom of Dál Riata in Argyll carried their language to Scotland.\n\nIreland was divided into some 150 small kingdoms (túatha) grouped under provincial kings, with dynasties such as the Uí Néill claiming the kingship of [[tara]]. Wealth was counted in cattle, and cattle raids were the stuff of war and legend. A learned class of brehons (judges), filid (poets) and, before Christianity, druids kept law and lore by memory.\n\nAfter [[patrick]] the Irish became Christian without martyrs. Their church was organised around great monasteries such as [[clonmacnoise]], [[armagh]] and [[iona]], whose abbots were often of royal kin. Monks practised strict penance and 'white martyrdom', leaving home for ever; [[columba]] and [[columbanus]] took Irish monasticism to Scotland, Gaul and Italy.\n\nIrish scribes developed the insular script and decorated Gospel books with spirals and interlace; metalworkers made brooches and chalices of great intricacy. Brehon law and the heroic tales of Cú Chulainn were written down in the seventh and eighth centuries.\n\nThey fought on foot with spear and shield in cattle raids and dynastic wars, raided Britain, and later fought the Vikings."
+ },
+ {
+  "key": "slavs",
+  "type": "group",
+  "title": "Slavs",
+  "time": "c.400..",
+  "summary": "Peoples who spread in the sixth and seventh centuries from eastern Europe over the Balkans, central Europe and Russia.",
+  "importance": 8,
+  "fields": {
+   "group_language": {
+    "entry": "common-slavic"
+   }
+  },
+  "body": "The Slavs (Sklaveni and Antes in Greek sources) appear in the sixth century north of the lower Danube. Their homeland probably lay between the Vistula and the Dnieper; from there they spread with astonishing speed over the Balkans, the Elbe lands and the Russian forests.\n\nProcopius says they 'are not ruled by one man, but have lived from of old under a democracy'. They lived in small villages of half-sunken houses, grew millet and wheat, kept cattle and pigs, and were led by local chiefs and assemblies. Larger unions formed only under pressure, often under Avar overlordship.\n\nThey worshipped gods of thunder (Perun), cattle and the underworld (Veles) and many spirits of forest and water, and burned their dead. Hospitality to strangers was a duty, and captives were freed after a time or allowed to stay as free men.\n\nTheir material culture was simple: handmade pottery of the Prague type, wooden fortresses and boats cut from tree trunks. They were skilled at ambush in forest and marsh, swimming and hiding under water with reeds.\n\nFrom 550 they crossed the Danube every year, and by 600 they had settled much of the Balkans and Greece, sometimes with the Avars. They would later found Bulgaria (with Turkic Bulgars), Great Moravia, Croatia, Serbia, Poland, Bohemia and Rus'."
+ },
+ {
+  "key": "avars",
+  "type": "group",
+  "title": "Avars",
+  "time": "c.550..c.830",
+  "summary": "Steppe nomads from Inner Asia who ruled the Pannonian basin and the Slavs for 250 years.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "old-turkic"
+   }
+  },
+  "body": "The Avars arrived on the Volga in 557, fleeing the Turks, who claimed they were runaway subjects. Many historians link them with the Rouran, whose empire the Turks destroyed in 552. Their language is unknown, probably Mongolic or Turkic.\n\nUnder their khagan [[bayan-i]] they settled in the Pannonian basin in 568 and ruled a mixed empire of their own horsemen, Slavs, Gepids and Bulgars. The khagan, his council and the tudun governed from ring-fortresses; the 'Ring' held the treasure of tribute paid by Constantinople.\n\nThey followed the steppe religion of Tengri and the shamans, and buried their warriors with horses, weapons and belt fittings decorated with griffins and tendrils, the main evidence of their culture.\n\nThey brought to Europe the iron stirrup and the heavy lance and armour of the steppe, and their siege engineers rivalled the Romans'. Maurice's Strategikon describes their tactics of feigned flight and ambush.\n\nThey extorted huge tributes from the eastern empire, besieged Constantinople in 626 with the Persians, and drove the Slavs into the Balkans. Charlemagne's armies destroyed their power in 791–796."
+ },
+ {
+  "key": "turks",
+  "type": "group",
+  "title": "Turks (Göktürks)",
+  "time": "c.540..",
+  "summary": "The 'Celestial Turks' of the Ashina clan, who built a steppe empire from Manchuria to the Black Sea.",
+  "importance": 8,
+  "fields": {
+   "group_language": {
+    "entry": "old-turkic"
+   }
+  },
+  "body": "According to Chinese legend the Turks descended from a boy raised by a she-wolf in the Altai. They first appear as iron-smiths for the Rouran; in 552 their chief [[bumin-qaghan]] overthrew his masters and founded the first Turkic khaganate.\n\nThe empire was ruled by the Ashina clan, with a supreme khagan in the east at [[otuken]] and a 'yabgu' khagan in the west, which soon became a separate state. Below them stood clan chiefs (begs), and subject peoples, Sogdian merchants and Chinese advisers served the court.\n\nThe Turks worshipped [[tengrism|Tengri]], the blue sky, and Umay, the earth goddess; they honoured their ancestors at mountain shrines and set up stone figures (balbals) for enemies killed by the dead. Shamans healed and divined.\n\nTheir art was in gold, horse harness and later the Orkhon inscriptions in their own runic script, the oldest Turkic texts. Sogdians handled their trade in silk, and Buddhism and Manichaeism reached their courts.\n\nThey fought as mounted archers, with armoured nobles, and could raise hundreds of thousands of riders. They destroyed the Hephthalites with Persia, sent embassies to Constantinople, and made the Chinese courts pay tribute until the Tang turned the tables in 630."
+ },
+ {
+  "key": "arabs",
+  "type": "group",
+  "title": "Arabs",
+  "time": "c.-900..",
+  "summary": "The Semitic peoples of Arabia, nomadic bedouin and oasis townsfolk, united by Islam in the seventh century.",
+  "importance": 9,
+  "fields": {
+   "group_language": {
+    "entry": "arabic"
+   }
+  },
+  "body": "Arabs are mentioned in Assyrian records from the ninth century BC. By the sixth century AD they lived across Arabia and the Syrian desert: camel-herding bedouin, farmers of the oases and Yemen, and townspeople in trading centres such as [[mecca]] and [[yathrib]].\n\nSociety was tribal. Every Arab belonged to a clan and tribe that protected him and avenged his blood; tribal chiefs (shaykhs) led by persuasion and generosity. Alliances, feuds and raids (ghazw) shaped politics. On the edges of the empires, client kings such as the Lakhmids and Ghassanids led Arab tribes for Persia and Rome.\n\nMost Arabs worshipped many gods and goddesses, al-Lat, al-Uzza, Manat and Hubal among them, at sanctuaries like the [[kaaba]]; holy months stopped fighting so that pilgrims and traders could travel to the great fairs. Jews and Christians also lived in Arabia, especially in Yemen and the north.\n\nThe Arabs' greatest art was poetry: odes (qasidas) recited at fairs, praising the poet's tribe, his camel and his lost love, and mocking enemies. The 'suspended odes' of poets such as [[imru-al-qais]] were the model of Arabic eloquence.\n\nThey fought on camel and horseback in raids and tribal wars, and served as allies in imperial armies. In the seventh century Islam united them and they conquered an empire from Spain to Central Asia."
+ },
+ {
+  "key": "armenians",
+  "type": "group",
+  "title": "Armenians",
+  "time": "c.-600..",
+  "summary": "The people of the Armenian highlands, the first nation to adopt Christianity.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "classical-armenian"
+   }
+  },
+  "body": "The Armenians emerged in the highlands around Lake Van and Mount Ararat in the sixth century BC, heirs of Urartu. Persian, Seleucid, Roman and Parthian powers fought over them; under Tigranes the Great their kingdom briefly ruled an empire.\n\nArmenian society was dominated by the nakharars, hereditary noble houses such as the Mamikonians and Bagratids, who held lands and offices by birth and could defy kings. After 428 there was no Armenian king, and the nobles served Persian governors or Roman emperors.\n\nThe Armenians became Christian under [[tiridates-iii-of-armenia]] and [[gregory-the-illuminator]], and in 405 [[mesrop-mashtots]] gave them their own alphabet and literature. Their church rejected Chalcedon and kept its own patriarch (catholicos), liturgy and calendar, which became the core of national identity.\n\nThey built stone churches with domes on cross-shaped plans and decorated manuscripts with rich colour. Historians such as Movses Khorenatsi and Yeghishe told their story.\n\nArmenian cavalry was famous, and Armenian generals and soldiers served the eastern empire in great numbers. At [[battle-of-avarayr|Avarayr]] in 451 they fought Persia for their faith."
+ },
+ {
+  "key": "habesha",
+  "type": "group",
+  "title": "Habesha (Aksumites)",
+  "time": "c.-500..",
+  "summary": "The Semitic-speaking people of the Ethiopian highlands and the kingdom of Aksum.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "geez"
+   }
+  },
+  "body": "The Habesha of the Tigray and Eritrean highlands grew out of a mixing of local Cushitic peoples with South Arabian settlers in the first millennium BC. The kingdom of [[kingdom-of-aksum|Aksum]] rose in the first centuries AD.\n\nAksum was ruled by a king of kings over many tributary kings. Its wealth came from farming the highlands with the plough, and from trade through the port of [[adulis]] in ivory, gold, incense and slaves to Rome, Arabia and India. It struck its own gold coins.\n\nThe Aksumites became Christian under [[ezana]] in the fourth century and followed the Alexandrian church; the Nine Saints from Syria spread monasticism in the late fifth century. The legend of Solomon and the Queen of Sheba later gave the monarchy its origin.\n\nTheir architecture is famous for the giant carved stelae of Aksum, imitating multi-storey houses, and for stone palaces. They wrote in Ge'ez, in a script derived from South Arabian.\n\nThe Aksumites fought across the Red Sea: King [[kaleb-of-aksum]] conquered Himyar about 525, and his general Abraha ruled Yemen. The rise of Islam later cut Aksum off from the Mediterranean."
+ },
+ {
+  "key": "nubians",
+  "type": "group",
+  "title": "Nubians",
+  "time": "c.-2000..",
+  "summary": "The people of the Nile valley south of Egypt, converted to Christianity in the sixth century.",
+  "importance": 5,
+  "fields": {
+   "group_language": {
+    "entry": "old-nubian"
+   }
+  },
+  "body": "The Nubians lived along the Nile between the first and sixth cataracts, heirs of the ancient kingdoms of Kush and Meroe. After Meroe declined in the fourth century, three kingdoms took shape: Nobadia in the north, Makuria in the middle and Alodia in the south.\n\nSociety was built on farming the narrow Nile floodplain with the waterwheel (saqiya), herding and trade with Egypt. Kings ruled with a court of officials, and succession often passed through the king's sister's son.\n\nMissionaries from Constantinople converted Nobadia from 543 and Alodia in 580: the miaphysite priest Julian, sent by [[theodora]], and the Chalcedonian mission of [[justinian-i]] competed. Churches and cathedrals such as that of [[faras]] were painted with frescoes.\n\nThe Nubians were famous archers; Arab writers called them 'the pupil-smiters'. In 652 they held off the Arab invaders, and the treaty called the baqt kept their independence for six centuries."
+ },
+ {
+  "key": "sogdians",
+  "type": "group",
+  "title": "Sogdians",
+  "time": "c.-600..",
+  "summary": "Iranian merchants of the oasis cities of Samarkand and Bukhara, traders of the Silk Road.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "sogdian"
+   }
+  },
+  "body": "The Sogdians lived in the oasis cities of the Zarafshan valley, [[maracanda|Samarkand]], [[bukhara]] and Panjikent, between the Oxus and the Jaxartes. Once a province of the Achaemenids, they were never long united.\n\nEach city had its own lord (ikhshid or afshin) and a powerful class of merchants. Sogdian traders formed colonies all along the Silk Road from the Crimea to China, with headmen (sabao) appointed by Chinese courts; their letters of about 313 found near Dunhuang are among the earliest records of this trade.\n\nMost Sogdians followed a local form of Zoroastrianism, with fire temples and ossuaries for the bones of the dead, but many became Manichaeans, Buddhists or Christians. They translated scriptures of all these faiths.\n\nTheir art survives in wall paintings at Panjikent and Afrasiab showing banquets, epics and embassies, and in silver vessels and textiles. Sogdian musicians and dancers, like the whirling dancers, were the rage of the Tang court.\n\nThey served the Turkic khagans as diplomats and administrators, and the Chinese as merchants and soldiers; the Tang rebel An Lushan was half Sogdian."
+ },
+ {
+  "key": "japanese",
+  "type": "group",
+  "title": "Japanese (Yamato)",
+  "time": "c.300..",
+  "summary": "The people of the Japanese islands under the Yamato kings.",
+  "importance": 8,
+  "fields": {
+   "group_language": {
+    "entry": "old-japanese"
+   }
+  },
+  "body": "The Japanese of the Kofun period descended from the Yayoi rice farmers who came from the mainland after about 900 BC and mixed with the earlier Jōmon people. From about 250 AD great keyhole-shaped mounds show the rise of powerful kings in the Yamato basin.\n\nSociety was organised in uji, clans claiming descent from a common ancestor or deity, each with its hereditary rank (kabane) and its office at court: the Mononobe as warriors, the Nakatomi as priests, the Soga as financiers. Below them stood occupational groups (be) and slaves.\n\nReligion was the worship of the kami, spirits of nature, ancestors and places, with rites of purification and offerings led by clan heads and the great king. Buddhism arrived from Baekje in 538 or 552 and, after a struggle, was adopted under the [[soga-no-umako|Soga]].\n\nKofun-age culture produced haniwa clay figures, bronze mirrors, iron armour and the tombs themselves. Chinese writing, Confucian ideas and continental crafts came through Korean immigrants.\n\nThe Yamato kings fought as armoured horsemen and archers, intervened in the wars of the Korean kingdoms on the side of Baekje and Gaya, and expanded over the islands."
+ },
+ {
+  "key": "korean-peoples",
+  "type": "group",
+  "title": "Koreans (Three Kingdoms)",
+  "time": "c.-100..",
+  "summary": "The peoples of Goguryeo, Baekje, Silla and Gaya in the Korean peninsula and Manchuria.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "old-korean"
+   }
+  },
+  "body": "The Koreans of the Three Kingdoms period were descended from the Ye-Maek and Han peoples of Manchuria and the peninsula. The kingdoms of Goguryeo in the north, Baekje in the south-west and Silla in the south-east, with the Gaya league between them, took shape in the first centuries AD.\n\nSociety was aristocratic. In Silla the 'bone rank' system fixed every family's rank by birth, from the sacred bone of the royal clan downwards, and decided who could hold which office. Goguryeo was ruled by five great clans and a warrior aristocracy.\n\nShamanism and the worship of heaven and ancestors were old; Buddhism arrived in Goguryeo in 372, Baekje in 384 and Silla in 527, where it became the faith of the state. Confucian learning and Chinese writing were adopted for government.\n\nGoguryeo tomb paintings show hunting, dancing and the cosmos; Baekje craftsmen were famed for gilt-bronze and temple building and taught Japan; Silla is known for its gold crowns and royal tumuli in [[gyeongju]].\n\nThe kingdoms fought each other constantly, with heavy armoured cavalry and fortresses on mountains; Goguryeo also faced the Sui and Tang armies, which it defeated several times before 668."
+ },
+ {
+  "key": "tamils",
+  "type": "group",
+  "title": "Tamils",
+  "time": "c.-300..",
+  "summary": "The Dravidian-speaking people of the far south of India.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "tamil"
+   }
+  },
+  "body": "The Tamils lived in Tamilakam, the land between the Venkata hills and Cape Comorin. Their early history is known from the Sangam poems of the first centuries AD and from Greek and Roman accounts of the pepper trade.\n\nThree crowned dynasties, the Cheras, Cholas and Pandyas, ruled with many chieftains; in the sixth century the Pallavas of [[kanchipuram]] and the Pandyas of [[madurai]] rose after the obscure Kalabhra interregnum. Brahmins, landowning farmers, merchants and artisan guilds formed society.\n\nThe Tamils followed Jainism and Buddhism widely, but from the sixth century the poet-saints of Shiva (Nayanars) and Vishnu (Alvars) led a Hindu devotional revival in Tamil hymns.\n\nTamil poetry divided life into akam (love) and puram (war and public life); later came the Tirukkural's aphorisms and the epic Silappatikaram. Temple building in stone began under the Pallavas.\n\nTamil kings fought with elephants and infantry, and Tamil merchants and fleets sailed to Sri Lanka and Southeast Asia."
+ },
+ {
+  "key": "norse",
+  "type": "group",
+  "title": "Norse",
+  "time": "c.500..",
+  "summary": "The North Germanic peoples of Scandinavia, ancestors of the Vikings.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "old-norse"
+   }
+  },
+  "body": "The Norse of the Migration and Vendel periods lived in Denmark, Sweden and Norway, farming, fishing and trading furs and amber. Their ancestors had served in Roman armies and brought home gold.\n\nSociety was made of jarls and petty kings, free farmers (karls) and slaves (thralls). Disputes went to the thing, an assembly of free men. Kings ruled from great halls such as [[uppsala]] and Gamla Uppsala's mounds, giving gold to their warriors.\n\nThey worshipped Odin, Thor, Freyr and the other Æsir and Vanir in groves and halls, with sacrifices of animals and sometimes men. Seeresses foretold the future. The dead were burned or buried in ships and mounds.\n\nTheir art used animal ornament on brooches, helmets and gold bracteates; runes were carved on stones. Poetry and genealogies were passed down by memory.\n\nThey fought with spear, sword and shield in shield walls and raided across the seas; in the late eighth century their raids began the Viking Age."
+ },
+ {
+  "key": "maya-people",
+  "type": "group",
+  "title": "Classic Maya",
+  "time": "c.250..",
+  "summary": "The Mayan-speaking peoples of the lowland city-states of Classic Mesoamerica.",
+  "importance": 8,
+  "fields": {
+   "group_language": {
+    "entry": "classic-maya"
+   }
+  },
+  "body": "The Maya had farmed the Yucatán peninsula and the highlands of Guatemala since the second millennium BC, and built their first great cities, such as El Mirador, before 100 BC. In the Classic period (c.250–900) dozens of city-states flourished in the lowland forests.\n\nEach state was ruled by a k'uhul ajaw, a 'holy lord', from a royal court of nobles, scribes and priests. Great kingdoms, above all [[tikal]] and [[calakmul]], made lesser kings their vassals. Most people were maize farmers living in households scattered around the centres.\n\nReligion and kingship were one. Kings performed bloodletting and offerings to the gods and ancestors, danced in the guise of gods, and timed rituals by the Long Count and the sacred 260-day and 365-day calendars. They were buried in pyramids under temples.\n\nThe Maya wrote in a full logo-syllabic script, carved stelae and lintels with the deeds of their kings, painted vases and murals, and computed the cycles of Venus. Their architecture of corbel vaults and roof combs rose high above the forest.\n\nWar was constant: kings captured rival lords for sacrifice and fought 'star wars' timed by Venus. In the sixth and seventh centuries the struggle between Tikal and Calakmul dominated the lowlands."
+ },
+ {
+  "key": "teotihuacanos",
+  "type": "group",
+  "title": "Teotihuacanos",
+  "time": "c.-100..c.650",
+  "summary": "The people of the great city of Teotihuacan in central Mexico.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "nahuatl-predecessors"
+   }
+  },
+  "body": "Teotihuacan grew from about 100 BC into the largest city of the Americas, with perhaps 100,000 people by 500. Who its people were, and what language they spoke, is unknown; later the Aztecs called it 'the place where the gods were born'.\n\nThe city was laid out on a grid around the Avenue of the Dead, with the Pyramids of the Sun and Moon and the Feathered Serpent temple. Most people lived in large walled apartment compounds, some of them foreign neighbourhoods of Zapotecs and Maya. No king is shown in its art, and rule may have been shared by a council.\n\nIts gods included the Storm God, the Great Goddess and the Feathered Serpent; mass human sacrifices were buried in its pyramids.\n\nTeotihuacan's craftsmen worked obsidian from nearby mines and made thin orange pottery and murals traded across Mesoamerica. Its style was copied far and wide.\n\nTeotihuacan warriors with spear-throwers and mirrors appear in Maya art; in 378 a Teotihuacan general installed a new dynasty at Tikal. The city's centre was burned about 550 and it declined."
+ },
+ {
+  "key": "andean-peoples",
+  "type": "group",
+  "title": "Andean peoples",
+  "time": "c.-3000..",
+  "summary": "The peoples of the Andes and the Pacific coast: Moche, Nazca, Tiwanaku and Wari.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "puquina-aymara"
+   }
+  },
+  "body": "Civilisation in the Andes is as old as in Egypt: Caral on the coast built pyramids about 2600 BC. In the first millennium AD regional cultures flourished: the Moche on the north coast, the Nazca in the south, and in the highlands Tiwanaku and Wari.\n\nAndean society rested on the ayllu, a kin group holding land in common and sharing labour, and on exchange between different altitudes, from coast to highland pasture. Rulers commanded labour rather than taxes in goods. Without writing, they kept records on knotted cords.\n\nThey worshipped mountains, ancestors and a creator, the 'Staff God' shown on the Gateway of the Sun at [[tiwanaku]]; the Moche practised human sacrifice of captives. Mummified ancestors were kept and consulted.\n\nMoche potters made portrait vessels and goldsmiths the treasures of the Lords of Sipán; Tiwanaku masons cut stone with great precision; weavers made fine textiles, the most valued goods.\n\nMoche warriors fought ritual battles to capture victims; Wari built roads and administrative centres that foreshadowed the Inca empire."
+ },
+ {
+  "key": "japanese-religions",
+  "type": "religion-family",
+  "title": "Japanese religions",
+  "time": "c.-300..",
+  "summary": "The native religions of the Japanese islands.",
+  "importance": 6
+ },
+ {
+  "key": "mesoamerican-religions",
+  "type": "religion-family",
+  "title": "Mesoamerican religions",
+  "time": "c.-1500..",
+  "summary": "The religions of Mesoamerica, sharing a sacred calendar, ball game and sacrifice.",
+  "importance": 7
+ },
+ {
+  "key": "andean-religions",
+  "type": "religion-family",
+  "title": "Andean religions",
+  "time": "c.-3000..",
+  "summary": "The religions of the Andes, centred on mountains, ancestors and a creator god.",
+  "importance": 5
+ },
+ {
+  "key": "turko-mongolic-religions",
+  "type": "religion-family",
+  "title": "Steppe religions",
+  "time": "c.-500..",
+  "summary": "The religions of the Turkic and Mongolic nomads, centred on the sky, the earth and the shamans.",
+  "importance": 6
+ },
+ {
+  "key": "shinto",
+  "type": "religion",
+  "title": "Shinto",
+  "time": "c.-300..",
+  "summary": "The worship of the kami, the spirits of nature, places and ancestors, in Japan.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "japanese-religions"
+   }
+  ],
+  "fields": {
+   "adherents": "Japanese",
+   "deities": "Amaterasu, Susanoo, Ōkuninushi and countless kami",
+   "scriptures": "None before the Kojiki and Nihon Shoki (712–720)"
+  },
+  "body": "Shinto, 'the way of the kami', is the native religion of Japan. Kami are the sacred powers in mountains, rivers, trees, rocks, the sun and the ancestors of clans; the greatest is the sun goddess Amaterasu, from whom the Yamato kings claimed descent.\n\nIt had no founder, scripture or fixed creed. The myths of creation by Izanagi and Izanami and of Amaterasu's descendants were written down only in the Kojiki (712) and Nihon Shoki (720), shaped to support the imperial line.\n\nWorship centred on purity and pollution. Death, blood and disease defiled; rites of purification (harae), washing and offerings of rice, sake and cloth restored harmony. Festivals marked planting and harvest and honoured the local kami of each community.\n\nRites were led by clan heads, the great king, and hereditary priestly clans such as the Nakatomi and Imbe; shrine maidens (miko) danced and gave oracles. Shrines were simple wooden buildings, the greatest at [[ise-shrine|Ise]] and [[izumo-taisha|Izumo]].\n\nAfter Buddhism arrived in the sixth century the two faiths blended, kami being seen as protectors or manifestations of Buddhas, while the court kept its own Shinto rites."
+ },
+ {
+  "key": "yamato-court-shinto",
+  "type": "faith",
+  "title": "Yamato court rites",
+  "time": "c.400..",
+  "summary": "The kami worship of the Yamato kings, centred on Amaterasu and the great king as her descendant.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "shinto"
+   }
+  ],
+  "body": "The Yamato court made the cult of its ancestral kami, above all the sun goddess Amaterasu, the centre of a national religion. The great king performed the harvest rites and offerings in which he shared food with the kami.\n\nThe hereditary priestly clans of the Nakatomi and Imbe and the court shrine maidens served the rites, while the princess-priestess (saiō) served at Ise.\n\nLocal clans kept their own kami, but by the seventh century these were being organised into a ranked system of shrines under the court.\n\nFrom the sixth century the court also patronised Buddhism, and the two systems coexisted in royal ritual."
+ },
+ {
+  "key": "maya-religion",
+  "type": "religion",
+  "title": "Maya religion",
+  "time": "c.-1000..",
+  "summary": "The religion of the Maya: many gods of maize, rain, sun and death, sacred calendars, and kings who served as mediators.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "mesoamerican-religions"
+   }
+  ],
+  "fields": {
+   "adherents": "Maya",
+   "deities": "Itzamnaaj, Chaahk, K'awiil, the maize god, K'inich Ajaw",
+   "scriptures": "Bark-paper books (codices); later the Popol Vuh"
+  },
+  "body": "The Maya believed that the world had been created and destroyed several times and that the present age began on a day in 3114 BC of our calendar. The cosmos had thirteen heavens and nine underworlds (Xibalba), joined by a world tree.\n\nTheir many gods included the maize god, whose death and rebirth mirrored the farming year; Chaahk the rain god; K'inich Ajaw the sun; Itzamnaaj the creator; and lords of death. The Hero Twins of the Popol Vuh story defeated the lords of the underworld in a ball game.\n\nRituals fed the gods with blood, incense, food and, on great occasions, human captives. Kings drew blood from tongue and penis, and queens from the tongue, to call up ancestors and gods in visions.\n\nPriests and scribes kept the 260-day sacred count (tzolk'in), the 365-day year (haab') and the Long Count, read omens and kept books of folded bark paper.\n\nThe kings were the chief priests and were deified after death; their temple-tombs became shrines. The religion was shared across Mesoamerica with variations."
+ },
+ {
+  "key": "classic-maya-royal-cult",
+  "type": "faith",
+  "title": "Classic Maya royal cult",
+  "time": "c.250..c.950",
+  "summary": "The state religion of the Classic Maya kings, centred on royal bloodletting, ancestor temples and the Long Count.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "maya-religion"
+   }
+  ],
+  "body": "In the Classic period every Maya kingdom had its patron gods and its dynasty of holy lords, who presided over rites on calendar endings, every 20 years (k'atun).\n\nKings raised stelae recording their accessions, period endings, captures and bloodlettings, and built temple pyramids over the tombs of their ancestors.\n\nBall games re-enacted the myth of the Hero Twins and could end in the sacrifice of captives.\n\nThe collapse of the lowland kingdoms in the ninth century ended this cult, though Maya religion lived on in the north and the highlands."
+ },
+ {
+  "key": "central-mexican-religion",
+  "type": "religion",
+  "title": "Central Mexican religion",
+  "time": "c.-500..",
+  "summary": "The religion of the peoples of central Mexico, with the Storm God, the Feathered Serpent and great pyramid temples.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mesoamerican-religions"
+   }
+  ],
+  "fields": {
+   "deities": "Storm God, Feathered Serpent, Great Goddess, Old Fire God"
+  },
+  "body": "The peoples of the Valley of Mexico worshipped a Storm God (later Tlaloc), a Feathered Serpent (later Quetzalcoatl), a Great Goddess and an old Fire God.\n\nAt [[teotihuacan]] the pyramids of the Sun and the Moon and the Feathered Serpent temple were built over mass burials of sacrificed warriors.\n\nPriests kept the same sacred calendar as the Maya and the Zapotecs, and offerings of blood, incense and precious objects sustained the gods.\n\nAfter Teotihuacan's fall its gods passed to Xochicalco, Tula and the Aztecs."
+ },
+ {
+  "key": "teotihuacan-cult",
+  "type": "faith",
+  "title": "Teotihuacan state cult",
+  "time": "c.-100..c.650",
+  "summary": "The temple cult of Teotihuacan.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "central-mexican-religion"
+   }
+  ],
+  "body": "The great pyramids of Teotihuacan were the stage of a state cult whose priests may also have governed the city.\n\nThe Feathered Serpent temple was consecrated with some 200 sacrificed warriors buried beneath it about 200 AD.\n\nMurals of the Great Goddess and of jaguars and priests scattering seeds adorned the apartment compounds.\n\nThe burning of the temples about 550 marked the city's decline."
+ },
+ {
+  "key": "andean-religion",
+  "type": "religion",
+  "title": "Andean religion",
+  "time": "c.-3000..",
+  "summary": "The worship of mountains (apus), the earth mother (Pachamama), ancestors and a creator god in the Andes.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "andean-religions"
+   }
+  ],
+  "body": "Andean peoples saw the world as alive with sacred powers (huacas): mountains, springs, rocks, and the mummified ancestors who protected their descendants.\n\nThe creator, shown as a Staff God with two staffs on the Gateway of the Sun at [[tiwanaku]] and on earlier Chavín carvings, was later known as Viracocha.\n\nOfferings of llamas, maize beer, coca and textiles, and sometimes of humans, renewed the bond between people, ancestors and the land.\n\nGreat pilgrimage centres such as Pachacamac and Tiwanaku drew worshippers from afar, and their priests were consulted as oracles.\n\nThe Inca inherited and organised these traditions centuries later."
+ },
+ {
+  "key": "tiwanaku-cult",
+  "type": "faith",
+  "title": "Tiwanaku cult",
+  "time": "c.200..c.1000",
+  "summary": "The religion of Tiwanaku, centred on the Staff God and the sacred Lake Titicaca.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "andean-religion"
+   }
+  ],
+  "body": "Tiwanaku's sunken courts, the Akapana pyramid and the Gateway of the Sun formed a pilgrimage centre near the lake where, in later myth, the sun was born.\n\nIts Staff God and winged attendants spread on textiles and pottery across the southern Andes.\n\nFeasts with maize beer bound distant communities to the city.\n\nThe cult faded when Tiwanaku declined about 1000."
+ },
+ {
+  "key": "tengrism",
+  "type": "religion",
+  "title": "Tengrism",
+  "time": "c.-500..",
+  "summary": "The religion of the steppe peoples, honouring Tengri, the eternal blue sky, the earth goddess and the ancestors, with shamans as healers.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "turko-mongolic-religions"
+   }
+  ],
+  "fields": {
+   "adherents": "Turks, Mongols and other nomads",
+   "deities": "Tengri, Umay, Yer-Sub"
+  },
+  "body": "Tengrism takes its name from Tengri, the sky, the supreme power of the Turkic and Mongolic peoples. Below the sky stood Umay, goddess of fertility and children, Yer-Sub, the holy earth and water, and the spirits of mountains, rivers and ancestors.\n\nA khagan ruled by the mandate of Tengri: the Orkhon inscriptions say that 'Tengri gave the khaganate'. Defeat was a sign that heaven had withdrawn its favour.\n\nWorship took place at sacred mountains and springs, with offerings of horses and kumis; the dead were buried with horses, and stone figures and balbals marked their graves.\n\nShamans (kam) healed the sick, divined the future by shoulder-blades and travelled in trance to the spirit world; they were not a priesthood but individual specialists.\n\nMany steppe peoples later adopted Buddhism, Manichaeism, Christianity, Judaism or Islam, but sky worship lived on beside them."
+ },
+ {
+  "key": "turkic-tengri-cult",
+  "type": "faith",
+  "title": "Old Turkic religion",
+  "time": "c.540..",
+  "summary": "The religion of the Göktürk khagans, with sacrifices to Tengri at Ötüken and ancestor rites at the cave of their origin.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "tengrism"
+   }
+  ],
+  "body": "Chinese sources say the Turkic khagans sacrificed every year to their ancestors at a cave and to the god of heaven on a sacred mountain at Ötüken.\n\nThe khagan was raised on a felt carpet and nearly strangled with a silk cord, then asked how long he would reign.\n\nFunerals included horse sacrifice, laceration of mourners' faces and the raising of stone figures.\n\nThe Avars and Bulgars followed similar rites."
+ },
+ {
+  "key": "arabian-religion",
+  "type": "religion",
+  "title": "Arabian polytheism",
+  "time": "c.-1000..",
+  "summary": "The worship of many gods and goddesses at tribal sanctuaries in pre-Islamic Arabia.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "near-eastern-religions"
+   }
+  ],
+  "fields": {
+   "deities": "Allah, Hubal, al-Lat, al-Uzza, Manat",
+   "scriptures": "None"
+  },
+  "body": "The Arabs before Islam worshipped many gods: Allah as a high god, Hubal at Mecca, and the three goddesses al-Lat, al-Uzza and Manat, honoured as Allah's daughters. Each tribe had its idols and sacred stones (ansab).\n\nSanctuaries (haram) were protected places where no blood could be shed; the greatest was the [[kaaba]] at Mecca, which by tradition held 360 idols and the Black Stone.\n\nPilgrimage and circumambulation of shrines, animal sacrifice and divination by arrows took place in the four holy months, when fighting stopped.\n\nHereditary guardians from leading clans, such as the Quraysh at Mecca, kept the shrines; soothsayers (kahin) spoke in rhymed prose for the jinn.\n\nSome Arabs, the hanifs, sought a purer worship of one God; Islam abolished the old gods in the seventh century."
+ },
+ {
+  "key": "hejazi-polytheism",
+  "type": "faith",
+  "title": "Meccan cult",
+  "time": "c.400..630",
+  "summary": "The worship of the gods of the Kaaba at Mecca, kept by the Quraysh.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "arabian-religion"
+   }
+  ],
+  "body": "The Quraysh tribe, led by [[abd-al-muttalib]] in the sixth century, controlled the Kaaba and fed and watered pilgrims.\n\nThe pilgrimage to Mecca coincided with the fair of Ukaz, where poets competed.\n\nHubal's statue of red carnelian stood inside the Kaaba and was consulted by arrows.\n\nIn 630 Muhammad destroyed the idols and the Kaaba became the centre of Islam."
+ },
+ {
+  "key": "germanic-religion",
+  "type": "religion",
+  "title": "Germanic religion",
+  "time": "c.-500..",
+  "summary": "The religion of the Germanic peoples: Woden/Odin, Thunor/Thor, Frig, Freyr and the other gods, worshipped in groves and halls.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "european-polytheisms"
+   }
+  ],
+  "fields": {
+   "deities": "Woden/Odin, Thunor/Thor, Tiw, Frig, Freyr, Freyja"
+  },
+  "body": "The Germanic peoples shared gods known under related names: Woden or Odin, god of war, poetry and the dead; Thunor or Thor, the thunderer; Tiw or Tyr; Frig; Freyr and Freyja, gods of fertility. Ancestors and land spirits were also honoured.\n\nMyths told of a world tree joining the worlds of gods, men, giants and the dead, and of a final battle at the end of the world; they survive mainly in later Icelandic texts.\n\nWorship took place in sacred groves, at springs and in the halls of chiefs, who led sacrifices and feasts (blót). Great sanctuaries such as [[uppsala]] held festivals every nine years.\n\nThere was no organised priesthood; chiefs and kings were priests, and seeresses and rune-masters read the future.\n\nThe Goths, Franks, Anglo-Saxons and Lombards converted to Christianity between the fourth and seventh centuries; the Scandinavians kept the old gods until about 1000."
+ },
+ {
+  "key": "norse-paganism",
+  "type": "faith",
+  "title": "Norse religion",
+  "time": "c.500..",
+  "summary": "The worship of the Æsir and Vanir in Scandinavia.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "germanic-religion"
+   }
+  ],
+  "body": "Scandinavian chiefs held seasonal sacrifices of horses and other animals in their halls, sharing the meat in feasts.\n\nOdin was patron of kings and poets, Thor of farmers and sailors, Freyr of the harvest.\n\nShip burials and mound burials honoured the dead with their goods.\n\nChristian missions began in the ninth century."
+ },
+ {
+  "key": "anglo-saxon-paganism",
+  "type": "faith",
+  "title": "Anglo-Saxon paganism",
+  "time": "c.450..c.690",
+  "summary": "The religion of the early English, who honoured Woden, Thunor and Frig.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "germanic-religion"
+   }
+  ],
+  "body": "The English days of the week preserve the names of Tiw, Woden, Thunor and Frig.\n\nKings claimed descent from Woden, and the pagan priest Coifi of Northumbria profaned his own temple when the king converted in 627.\n\nCremation and rich furnished graves, as at Sutton Hoo, marked the elite.\n\nBy about 690 all the English kingdoms were officially Christian."
+ },
+ {
+  "key": "slavic-religion",
+  "type": "religion",
+  "title": "Slavic religion",
+  "time": "c.400..",
+  "summary": "The religion of the early Slavs: Perun the thunderer, Veles, and spirits of forest, water and home.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "european-polytheisms"
+   }
+  ],
+  "fields": {
+   "deities": "Perun, Veles, Mokosh, Svarog, Dazhbog"
+  },
+  "body": "Procopius wrote that the Slavs believe that 'one god, the maker of lightning, is lord of all things', and sacrifice cattle to him: this was Perun. Veles was god of cattle and the underworld, and Mokosh a goddess of women and spinning.\n\nThey also honoured spirits of rivers, forests and the household, and the ancestors at feasts for the dead.\n\nWorship took place in groves and on hills; later the Baltic Slavs built temples with priests, as at Arkona.\n\nThe Slavs burned their dead and buried the ashes in urns or mounds.\n\nThe Slavs became Christian between the ninth and twelfth centuries."
+ },
+ {
+  "key": "slavic-paganism",
+  "type": "faith",
+  "title": "Early Slavic paganism",
+  "time": "c.400..",
+  "summary": "The household and village cults of the early Slavs.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "slavic-religion"
+   }
+  ],
+  "body": "Each village had its sacred grove, spring or stone.\n\nElders led sacrifices and feasts.\n\nBelief in household spirits survived long after conversion.\n\nRites followed the farming year."
+ },
+ {
+  "key": "shaivism",
+  "type": "faith",
+  "title": "Shaivism",
+  "time": "c.200..",
+  "summary": "Hindu devotion to Shiva as the supreme god, destroyer and renewer of the world.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "vedic-religion"
+   }
+  ],
+  "body": "Shaivism worships Shiva as the highest god: the ascetic of the Himalayas, the cosmic dancer, the destroyer and renewer of the world, worshipped in the form of the linga. His consort Parvati and his sons Ganesha and Skanda share his worship.\n\nIts roots lie in the Vedic god Rudra and in the Shvetashvatara Upanishad; the Puranas, composed from the Gupta period, tell Shiva's myths.\n\nDevotees worship at temples where Brahmin priests bathe and adorn the linga, and ascetic orders such as the Pashupatas smear themselves with ash and practise austerities.\n\nIn the south, the Tamil Nayanar poet-saints sang of loving devotion to Shiva from the sixth century, and kings such as the Pallavas built great Shiva temples.\n\nShaivism became the faith of many dynasties and spread to Southeast Asia, Cambodia and Java."
+ },
+ {
+  "key": "vaishnavism",
+  "type": "faith",
+  "title": "Vaishnavism",
+  "time": "c.200..",
+  "summary": "Hindu devotion to Vishnu and his incarnations, Krishna and Rama.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "vedic-religion"
+   }
+  ],
+  "body": "Vaishnavism worships Vishnu, the preserver, who descends to earth in avatars, above all Rama and Krishna, to restore righteousness (dharma). His consort is Lakshmi, goddess of fortune.\n\nIts scriptures include the Bhagavad Gita, in which Krishna teaches the warrior Arjuna, the epics, and the Vishnu and Bhagavata Puranas.\n\nThe Gupta emperors styled themselves devotees of Vishnu (paramabhagavata), and temples to his avatars spread across India.\n\nThe Tamil Alvar poet-saints, from the sixth century, preached passionate love (bhakti) for Vishnu open to all castes.\n\nVaishnava theology would be systematised by Ramanuja in the eleventh century."
+ },
+ {
+  "key": "mahayana",
+  "type": "faith",
+  "title": "Mahayana Buddhism",
+  "time": "c.0..",
+  "summary": "The 'Great Vehicle' of Buddhism, with the ideal of the bodhisattva who delays nirvana to save all beings.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "buddhism"
+   }
+  ],
+  "body": "Mahayana arose around the start of the common era in India, with new scriptures such as the Lotus Sutra and the Perfection of Wisdom sutras, which claimed to be the Buddha's deeper teaching.\n\nIts ideal is the bodhisattva, who vows to become a Buddha for the sake of all beings; celestial bodhisattvas such as Avalokiteshvara and Buddhas such as Amitabha in his Pure Land answer the prayers of the faithful.\n\nPhilosophers like [[nagarjuna]] taught that all things are empty of their own nature; later the Yogacara school taught that the world is mind only.\n\nMahayana monasteries such as [[nalanda]] became great universities; monks and pilgrims carried the faith along the Silk Road to China, Korea and Japan, where it became dominant.\n\nIn China it developed its own schools: Tiantai, Huayan, Pure Land and Chan (Zen)."
+ },
+ {
+  "key": "theravada",
+  "type": "faith",
+  "title": "Theravada Buddhism",
+  "time": "c.-250..",
+  "summary": "The 'Teaching of the Elders', the Buddhism of Sri Lanka, keeping the Pali canon.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "buddhism"
+   }
+  ],
+  "body": "Theravada descends from the Sthavira school brought to Sri Lanka by Mahinda in Ashoka's time. It holds to the Pali canon, written down at [[aluvihare]] in the first century BC.\n\nIts ideal is the arhat who reaches nirvana through moral discipline, meditation and wisdom. The Buddha is a teacher, not a god.\n\nThe commentaries of [[buddhaghosa]] in the fifth century fixed its orthodoxy; the Mahavihara of [[anuradhapura]] was its centre, rivalled by the Abhayagiri.\n\nKings protected the sangha, which in turn gave them legitimacy; relics of the Buddha were the palladium of the kingdom.\n\nIt spread to Burma, Thailand, Laos and Cambodia in later centuries."
+ },
+ {
+  "key": "tiantai",
+  "type": "faith",
+  "title": "Tiantai school",
+  "time": "575..",
+  "summary": "Chinese Buddhist school founded by Zhiyi on Mount Tiantai, based on the Lotus Sutra.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "buddhism"
+   }
+  ],
+  "body": "Zhiyi (538–597) organised all Buddhist teachings into a system of 'five periods and eight teachings', crowned by the Lotus Sutra.\n\nHe taught that all phenomena interpenetrate: 'three thousand worlds in a single thought'.\n\nTiantai combined meditation (zhi-guan) with study and became one of the main schools of Chinese Buddhism.\n\nIt passed to Japan as Tendai in 805."
+ },
+ {
+  "key": "justinian-dynasty",
+  "type": "group",
+  "title": "Justinian dynasty",
+  "time": "518..602",
+  "summary": "Family of Justin I, Justinian I and Justin II, emperors 518–578, with Tiberius II and Maurice as adopted successors.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "justin-i"
+   },
+   "seat": {
+    "entry": "byzantium"
+   }
+  }
+ },
+ {
+  "key": "amali",
+  "type": "group",
+  "title": "Amali",
+  "time": "c.350..c.552",
+  "summary": "Royal house of the Ostrogoths, to which Theodoric belonged.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "theodoric-the-great"
+   },
+   "seat": {
+    "entry": "ravenna"
+   }
+  }
+ },
+ {
+  "key": "lanling-xiao",
+  "type": "group",
+  "title": "Lanling Xiao clan",
+  "time": "c.300..",
+  "summary": "Family of the Southern Qi and Liang emperors.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "emperor-wu-of-liang"
+   },
+   "seat": {
+    "entry": "jianye"
+   }
+  }
+ },
+ {
+  "key": "chen-clan",
+  "type": "group",
+  "title": "Chen clan of Wuxing",
+  "time": "c.500..c.650",
+  "summary": "Family of the Chen emperors.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "chen-baxian"
+   },
+   "seat": {
+    "entry": "jianye"
+   }
+  }
+ },
+ {
+  "key": "gao-clan",
+  "type": "group",
+  "title": "Gao clan of Bohai",
+  "time": "c.500..577",
+  "summary": "Family of Gao Huan, rulers of Eastern Wei and emperors of Northern Qi.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "gao-huan"
+   },
+   "seat": {
+    "entry": "ye"
+   }
+  }
+ },
+ {
+  "key": "yuwen-clan",
+  "type": "group",
+  "title": "Yuwen clan",
+  "time": "c.300..581",
+  "summary": "Xianbei family of Yuwen Tai, rulers of Western Wei and emperors of Northern Zhou.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "yuwen-tai"
+   },
+   "seat": {
+    "entry": "chang-an"
+   }
+  }
+ },
+ {
+  "key": "yang-clan",
+  "type": "group",
+  "title": "Yang clan of Hongnong",
+  "time": "c.500..618",
+  "summary": "Family of the Sui emperors.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "yang-jian"
+   },
+   "seat": {
+    "entry": "daxing"
+   }
+  }
+ },
+ {
+  "key": "ashina",
+  "type": "group",
+  "title": "Ashina",
+  "time": "c.450..c.750",
+  "summary": "Royal clan of the Turks, descended in legend from a she-wolf.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "bumin-qaghan"
+   },
+   "seat": {
+    "entry": "otuken"
+   }
+  }
+ },
+ {
+  "key": "kaan-dynasty",
+  "type": "group",
+  "title": "Kaanul dynasty (Snake kings)",
+  "time": "c.400..c.900",
+  "summary": "The Snake dynasty of Dzibanche and later Calakmul, the great rival of Tikal.",
+  "importance": 6,
+  "fields": {
+   "seat": {
+    "entry": "dzibanche"
+   }
+  }
+ },
+ {
+  "key": "tikal-dynasty",
+  "type": "group",
+  "title": "Tikal dynasty",
+  "time": "c.90..c.869",
+  "summary": "The royal line of Tikal, founded by Yax Ehb Xook.",
+  "importance": 6,
+  "fields": {
+   "seat": {
+    "entry": "tikal"
+   }
+  }
+ },
+ {
+  "key": "baakal-dynasty",
+  "type": "group",
+  "title": "Baakal dynasty",
+  "time": "431..c.800",
+  "summary": "The royal line of Palenque, founded by K'uk' Bahlam I in 431.",
+  "importance": 5,
+  "fields": {
+   "seat": {
+    "entry": "palenque"
+   }
+  }
+ },
+ {
+  "key": "yax-kuk-mo-dynasty",
+  "type": "group",
+  "title": "Copan dynasty",
+  "time": "426..c.822",
+  "summary": "Line of sixteen kings of Copan founded by K'inich Yax K'uk' Mo' in 426.",
+  "importance": 5,
+  "fields": {
+   "seat": {
+    "entry": "copan"
+   }
+  }
+ },
+ {
+  "key": "chalukya-dynasty",
+  "type": "group",
+  "title": "Chalukyas of Badami",
+  "time": "543..753",
+  "summary": "Kannada dynasty founded by Pulakeshin I, rulers of the Deccan.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "pulakeshin-i"
+   },
+   "seat": {
+    "entry": "badami"
+   }
+  }
+ },
+ {
+  "key": "pallava-dynasty",
+  "type": "group",
+  "title": "Pallava dynasty",
+  "time": "c.275..897",
+  "summary": "Tamil dynasty of Kanchipuram.",
+  "importance": 6,
+  "fields": {
+   "seat": {
+    "entry": "kanchipuram"
+   }
+  }
+ },
+ {
+  "key": "gyeongju-kim",
+  "type": "group",
+  "title": "Gyeongju Kim clan",
+  "time": "c.262..935",
+  "summary": "Royal clan of Silla.",
+  "importance": 6,
+  "fields": {
+   "seat": {
+    "entry": "gyeongju"
+   }
+  }
+ },
+ {
+  "key": "yamato-dynasty",
+  "type": "group",
+  "title": "Yamato dynasty (imperial house)",
+  "time": "c.300..",
+  "summary": "The ruling house of Japan, claiming descent from Amaterasu; the line of Keitai continues to this day.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "keitai"
+   },
+   "seat": {
+    "entry": "asuka"
+   }
+  }
+ },
+ {
+  "key": "soga-clan",
+  "type": "group",
+  "title": "Soga clan",
+  "time": "c.500..645",
+  "summary": "Clan of great ministers who championed Buddhism and dominated the Yamato court.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "soga-no-iname"
+   },
+   "seat": {
+    "entry": "asuka"
+   }
+  }
+ },
+ {
+  "key": "lakhmid-dynasty",
+  "type": "group",
+  "title": "Lakhmid dynasty (Nasrids)",
+  "time": "c.268..602",
+  "summary": "Arab royal family of al-Hira, allies of Persia.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "al-mundhir-iii"
+   },
+   "seat": {
+    "entry": "al-hira"
+   }
+  }
+ },
+ {
+  "key": "ghassanids-dynasty",
+  "type": "group",
+  "title": "Jafnid dynasty",
+  "time": "c.470..638",
+  "summary": "Royal clan of the Ghassanids, Arab allies of Rome.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "al-harith-ibn-jabalah"
+   },
+   "seat": {
+    "entry": "jabiya"
+   }
+  }
+ },
+ {
+  "key": "banu-hashim",
+  "type": "group",
+  "title": "Banu Hashim",
+  "time": "c.500..",
+  "summary": "Clan of Quraysh named after Hashim ibn Abd Manaf, to which Muhammad belonged.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "abd-al-muttalib"
+   },
+   "seat": {
+    "entry": "mecca"
+   }
+  }
+ },
+ {
+  "key": "oiscingas",
+  "type": "group",
+  "title": "Oiscingas",
+  "time": "c.488..c.762",
+  "summary": "Royal house of Kent, descended from Oisc, son of Hengest.",
+  "importance": 4,
+  "fields": {
+   "seat": {
+    "entry": "canterbury"
+   }
+  }
+ },
+ {
+  "key": "benedictines",
+  "type": "group",
+  "title": "Benedictine monks",
+  "time": "c.529..",
+  "summary": "Monks living by the Rule of Benedict of Nursia, first at Monte Cassino; the model of western monasticism.",
+  "importance": 7
+ },
+ {
+  "key": "irish-monasticism",
+  "type": "group",
+  "title": "Irish monastic federations (paruchiae)",
+  "time": "c.520..",
+  "summary": "Networks of Irish monasteries under founder-abbots such as Columba's Iona, practising strict penance and missionary exile.",
+  "importance": 6
+ },
+ {
+  "key": "vivarium-community",
+  "type": "group",
+  "title": "Vivarium",
+  "time": "c.554..c.630",
+  "summary": "Cassiodorus' monastery in Calabria, where monks copied and corrected classical and Christian texts.",
+  "importance": 4
+ },
+ {
+  "key": "blues-and-greens",
+  "type": "group",
+  "title": "Blues and Greens",
+  "time": "c.400..c.700",
+  "summary": "The chariot-racing factions of the Hippodrome, organised fan clubs that also kept order, fought in the streets and voiced political demands.",
+  "importance": 6
+ },
+ {
+  "key": "hwarang",
+  "type": "group",
+  "title": "Hwarang",
+  "time": "c.576..c.935",
+  "summary": "'Flower boys' of Silla: bands of young aristocrats who trained in arms, poetry and Buddhist and Confucian virtue, and produced Silla's generals.",
+  "importance": 6
+ },
+ {
+  "key": "fubing",
+  "type": "group",
+  "title": "Fubing militia",
+  "time": "c.550..749",
+  "summary": "Territorial militia created by Yuwen Tai in Western Wei: farmer-soldiers serving in rotation, the backbone of Sui and Tang armies.",
+  "importance": 6
+ },
+ {
+  "key": "bucellarii-of-belisarius",
+  "type": "group",
+  "title": "Bucellarii of Belisarius",
+  "time": "c.527..565",
+  "summary": "The private household guard of Belisarius, some 7,000 armoured horse-archers and lancers, the core of his armies.",
+  "importance": 5
+ },
+ {
+  "key": "tagmata-foederati",
+  "type": "group",
+  "title": "Foederati",
+  "time": "c.400..c.650",
+  "summary": "Units of barbarian allies, Huns, Heruls, Lombards and Gepids, serving in Justinian's armies.",
+  "importance": 4
+ },
+ {
+  "key": "quraysh",
+  "type": "group",
+  "title": "Quraysh",
+  "time": "c.400..",
+  "summary": "Tribe of Mecca, keepers of the Kaaba and leaders of the caravan trade; Muhammad's tribe.",
+  "importance": 7
+ },
+ {
+  "key": "academy-of-gundeshapur",
+  "type": "group",
+  "title": "Academy of Gundeshapur",
+  "time": "c.531..c.900",
+  "summary": "Medical and philosophical centre of the Sasanian empire, where Greek, Syriac and Indian learning met.",
+  "importance": 5
+ },
+ {
+  "key": "school-of-nisibis",
+  "type": "group",
+  "title": "School of Nisibis",
+  "time": "489..c.650",
+  "summary": "Theological school of the Church of the East, with a written statute and hundreds of students.",
+  "importance": 5
+ },
+ {
+  "key": "chan-school",
+  "type": "group",
+  "title": "Chan Buddhism",
+  "time": "c.520..",
+  "summary": "Meditation school of Chinese Buddhism traced to Bodhidharma, later known in Japan as Zen.",
+  "importance": 7
+ },
+ {
+  "key": "three-stages-sect",
+  "type": "group",
+  "title": "Three Stages school",
+  "time": "c.575..c.725",
+  "summary": "Buddhist movement of Xinxing, teaching that the age of the decline of the Dharma had begun.",
+  "importance": 3
+ },
+ {
+  "key": "sogdian-merchant-network",
+  "type": "group",
+  "title": "Sogdian merchant network",
+  "time": "c.300..c.900",
+  "summary": "Colonies of Sogdian traders along the Silk Road from Samarkand to China, under headmen called sabao.",
+  "importance": 6
  }
 ]

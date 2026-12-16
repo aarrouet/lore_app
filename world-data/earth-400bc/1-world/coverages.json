@@ -2227,14 +2227,14 @@
   "place": "attica",
   "holder": "athens-state",
   "strength": "direct",
-  "time": "c.-999.."
+  "time": "c.-999..-145"
  },
  {
   "layer": "control",
   "place": "laconia",
   "holder": "sparta-state",
   "strength": "direct",
-  "time": "c.-899.."
+  "time": "c.-899..-145"
  },
  {
   "layer": "control",
@@ -2255,7 +2255,7 @@
   "place": "boeotia",
   "holder": "boeotian-league",
   "strength": "direct",
-  "time": "-377.."
+  "time": "-377..-145"
  },
  {
   "layer": "control",
@@ -2285,7 +2285,7 @@
   "place": "thebes",
   "holder": "thebes-state",
   "strength": "direct",
-  "time": "-315..",
+  "time": "-315..-145",
   "event": "refoundation-of-thebes"
  },
  {
@@ -3014,7 +3014,7 @@
   "place": "rhodes",
   "holder": "rhodes-state",
   "strength": "direct",
-  "time": "-407.."
+  "time": "-407..44"
  },
  {
   "layer": "control",
@@ -3819,7 +3819,7 @@
   "place": "ferghana",
   "holder": "dayuan",
   "strength": "direct",
-  "time": "c.-299.."
+  "time": "c.-299..c.200"
  },
  {
   "layer": "control",
@@ -4706,7 +4706,7 @@
   "place": "arachosia",
   "holder": "indo-parthian-kingdom",
   "strength": "direct",
-  "time": "c.20.."
+  "time": "c.20..c.230"
  },
  {
   "layer": "control",
@@ -5501,7 +5501,7 @@
   "place": "agri-decumates",
   "holder": "alamanni",
   "strength": "direct",
-  "time": "c.260.."
+  "time": "c.260..746"
  },
  {
   "layer": "control",
@@ -5547,7 +5547,7 @@
   "place": "deccan",
   "holder": "vakataka-kingdom",
   "strength": "direct",
-  "time": "c.250.."
+  "time": "c.250..c.500"
  },
  {
   "layer": "religion",
@@ -6289,14 +6289,14 @@
   "place": "magadha",
   "holder": "gupta-empire",
   "strength": "direct",
-  "time": "c.320.."
+  "time": "c.320..c.550"
  },
  {
   "layer": "control",
   "place": "madhyadesha",
   "holder": "gupta-empire",
   "strength": "direct",
-  "time": "c.335..",
+  "time": "c.335..c.550",
   "event": "conquests-of-samudragupta"
  },
  {
@@ -6563,14 +6563,14 @@
   "place": "ordos",
   "holder": "northern-wei",
   "strength": "direct",
-  "time": "386.."
+  "time": "386..535-01"
  },
  {
   "layer": "control",
   "place": "zhao-north",
   "holder": "northern-wei",
   "strength": "direct",
-  "time": "398..",
+  "time": "398..534-10",
   "event": "northern-wei-conquers-later-yan"
  },
  {
@@ -6578,7 +6578,7 @@
   "place": "hedong",
   "holder": "northern-wei",
   "strength": "direct",
-  "time": "398..",
+  "time": "398..534-10",
   "event": "northern-wei-conquers-later-yan"
  },
  {
@@ -6705,7 +6705,7 @@
   "place": "aquitaine",
   "holder": "visigothic-kingdom",
   "strength": "direct",
-  "time": "418.."
+  "time": "418..507"
  },
  {
   "layer": "control",
@@ -6745,21 +6745,21 @@
   "place": "gallaecia",
   "holder": "suebic-kingdom",
   "strength": "direct",
-  "time": "411.."
+  "time": "411..585"
  },
  {
   "layer": "control",
   "place": "sapaudia",
   "holder": "burgundian-kingdom",
   "strength": "direct",
-  "time": "443.."
+  "time": "443..534"
  },
  {
   "layer": "control",
   "place": "mauretania-region",
   "holder": "vandal-kingdom",
   "strength": "direct",
-  "time": "429..",
+  "time": "429..534-03",
   "event": "vandal-crossing-to-africa"
  },
  {
@@ -6767,7 +6767,7 @@
   "place": "numidia",
   "holder": "vandal-kingdom",
   "strength": "direct",
-  "time": "435..",
+  "time": "435..534-03",
   "event": "vandal-crossing-to-africa"
  },
  {
@@ -6775,7 +6775,7 @@
   "place": "carthaginian-africa",
   "holder": "vandal-kingdom",
   "strength": "direct",
-  "time": "439-10-20..",
+  "time": "439-10-20..534-03",
   "event": "vandal-capture-of-carthage"
  },
  {
@@ -6783,14 +6783,14 @@
   "place": "sardinia",
   "holder": "vandal-kingdom",
   "strength": "direct",
-  "time": "c.456.."
+  "time": "c.456..534-03"
  },
  {
   "layer": "control",
   "place": "corsica",
   "holder": "vandal-kingdom",
   "strength": "direct",
-  "time": "c.456.."
+  "time": "c.456..534-03"
  },
  {
   "layer": "control",
@@ -6950,7 +6950,7 @@
   "place": "latium",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..536-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -6958,7 +6958,7 @@
   "place": "rome",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..536-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -6966,7 +6966,7 @@
   "place": "campania",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..536-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -6974,7 +6974,7 @@
   "place": "samnium",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..536-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -6982,7 +6982,7 @@
   "place": "cisalpine-gaul",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..540-05",
   "zone": "Ager Gallicus",
   "event": "ostrogothic-conquest-of-italy"
  },
@@ -6991,7 +6991,7 @@
   "place": "magna-graecia",
   "holder": "ostrogothic-kingdom",
   "strength": "through a subject",
-  "time": "493-03-17..",
+  "time": "493-03-17..536-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -6999,7 +6999,7 @@
   "place": "apulia",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..536-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -7007,7 +7007,7 @@
   "place": "lucania",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..536-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -7015,7 +7015,7 @@
   "place": "umbria",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..540-05",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -7023,7 +7023,7 @@
   "place": "etruria",
   "holder": "ostrogothic-kingdom",
   "strength": "through a subject",
-  "time": "493-03-17..",
+  "time": "493-03-17..540-05",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -7031,7 +7031,7 @@
   "place": "messana",
   "holder": "ostrogothic-kingdom",
   "strength": "through a subject",
-  "time": "493-03-17..",
+  "time": "493-03-17..535-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -7039,7 +7039,7 @@
   "place": "western-sicily",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..535-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -7047,7 +7047,7 @@
   "place": "eastern-sicily",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..535-12",
   "event": "ostrogothic-conquest-of-italy"
  },
  {
@@ -7055,7 +7055,7 @@
   "place": "cisalpine-gaul",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..540-05",
   "zone": "Insubria",
   "event": "ostrogothic-conquest-of-italy"
  },
@@ -7064,7 +7064,7 @@
   "place": "cisalpine-gaul",
   "holder": "ostrogothic-kingdom",
   "strength": "direct",
-  "time": "493-03-17..",
+  "time": "493-03-17..540-05",
   "zone": "Boii lands",
   "event": "ostrogothic-conquest-of-italy"
  },
@@ -7073,7 +7073,7 @@
   "place": "dacia",
   "holder": "gepids",
   "strength": "direct",
-  "time": "455..",
+  "time": "455..567",
   "event": "battle-of-nedao"
  },
  {
@@ -7081,42 +7081,42 @@
   "place": "mongolian-steppe",
   "holder": "rouran-khaganate",
   "strength": "direct",
-  "time": "402.."
+  "time": "402..552"
  },
  {
   "layer": "control",
   "place": "bactria",
   "holder": "hephthalite-empire",
   "strength": "direct",
-  "time": "c.470.."
+  "time": "c.470..c.560"
  },
  {
   "layer": "control",
   "place": "sogdiana",
   "holder": "hephthalite-empire",
   "strength": "direct",
-  "time": "c.470.."
+  "time": "c.470..c.560"
  },
  {
   "layer": "control",
   "place": "punjab",
   "holder": "hephthalite-empire",
   "strength": "direct",
-  "time": "c.470.."
+  "time": "c.470..c.560"
  },
  {
   "layer": "control",
   "place": "gandhara",
   "holder": "hephthalite-empire",
   "strength": "direct",
-  "time": "c.470.."
+  "time": "c.470..c.560"
  },
  {
   "layer": "control",
   "place": "armenia",
   "holder": "sasanian-empire",
   "strength": "direct",
-  "time": "429..",
+  "time": "429..591",
   "note": "Persarmenia under a Persian marzban"
  },
  {
@@ -7124,7 +7124,7 @@
   "place": "western-india",
   "holder": "gupta-empire",
   "strength": "direct",
-  "time": "c.416..",
+  "time": "c.416..c.550",
   "event": "gupta-conquest-of-the-western-satraps"
  },
  {
@@ -7146,7 +7146,7 @@
   "place": "yan-land",
   "holder": "northern-wei",
   "strength": "direct",
-  "time": "436-05.."
+  "time": "436-05..534-10"
  },
  {
   "layer": "control",
@@ -7184,7 +7184,7 @@
   "place": "guanzhong",
   "holder": "northern-wei",
   "strength": "direct",
-  "time": "427.."
+  "time": "427..535-01"
  },
  {
   "layer": "control",
@@ -7198,7 +7198,7 @@
   "place": "hexi-corridor",
   "holder": "northern-wei",
   "strength": "direct",
-  "time": "439-10..",
+  "time": "439-10..535-01",
   "event": "northern-wei-unifies-the-north"
  },
  {
@@ -7262,21 +7262,21 @@
   "place": "central-plain",
   "holder": "northern-wei",
   "strength": "direct",
-  "time": "423.."
+  "time": "423..534-10"
  },
  {
   "layer": "control",
   "place": "shandong",
   "holder": "northern-wei",
   "strength": "direct",
-  "time": "469.."
+  "time": "469..534-10"
  },
  {
   "layer": "control",
   "place": "jingchu",
   "holder": "southern-qi",
   "strength": "direct",
-  "time": "479-06..",
+  "time": "479-06..502-04-29",
   "event": "founding-of-southern-qi"
  },
  {
@@ -7284,7 +7284,7 @@
   "place": "lingnan",
   "holder": "southern-qi",
   "strength": "direct",
-  "time": "479-06..",
+  "time": "479-06..502-04-29",
   "event": "founding-of-southern-qi"
  },
  {
@@ -7292,7 +7292,7 @@
   "place": "jiaozhi",
   "holder": "southern-qi",
   "strength": "direct",
-  "time": "479-06..",
+  "time": "479-06..502-04-29",
   "event": "founding-of-southern-qi"
  },
  {
@@ -7300,7 +7300,7 @@
   "place": "jiangdong",
   "holder": "southern-qi",
   "strength": "direct",
-  "time": "479-06..",
+  "time": "479-06..502-04-29",
   "event": "founding-of-southern-qi"
  },
  {
@@ -7308,7 +7308,1799 @@
   "place": "ba-shu",
   "holder": "southern-qi",
   "strength": "direct",
-  "time": "479-06..",
+  "time": "479-06..502-04-29",
   "event": "founding-of-southern-qi"
+ },
+ {
+  "layer": "culture",
+  "place": "anatolia",
+  "holder": "romaioi",
+  "strength": "dominant",
+  "time": "c.330.."
+ },
+ {
+  "layer": "culture",
+  "place": "greece",
+  "holder": "romaioi",
+  "strength": "dominant",
+  "time": "c.330.."
+ },
+ {
+  "layer": "culture",
+  "place": "thrace",
+  "holder": "romaioi",
+  "strength": "dominant",
+  "time": "c.330.."
+ },
+ {
+  "layer": "culture",
+  "place": "syria",
+  "holder": "romaioi",
+  "strength": "major",
+  "time": "c.330.."
+ },
+ {
+  "layer": "culture",
+  "place": "egypt",
+  "holder": "romaioi",
+  "strength": "minor",
+  "time": "c.330.."
+ },
+ {
+  "layer": "culture",
+  "place": "gaul",
+  "holder": "frankish-culture",
+  "strength": "dominant",
+  "time": "c.500.."
+ },
+ {
+  "layer": "culture",
+  "place": "belgica",
+  "holder": "frankish-culture",
+  "strength": "dominant",
+  "time": "c.450.."
+ },
+ {
+  "layer": "culture",
+  "place": "northern-gaul",
+  "holder": "frankish-culture",
+  "strength": "dominant",
+  "time": "487.."
+ },
+ {
+  "layer": "culture",
+  "place": "italy",
+  "holder": "gothic-culture",
+  "strength": "minor",
+  "time": "493..553"
+ },
+ {
+  "layer": "culture",
+  "place": "iberia",
+  "holder": "gothic-culture",
+  "strength": "minor",
+  "time": "c.470..c.720"
+ },
+ {
+  "layer": "culture",
+  "place": "aquitaine",
+  "holder": "gothic-culture",
+  "strength": "minor",
+  "time": "418..507"
+ },
+ {
+  "layer": "culture",
+  "place": "cisalpine-gaul",
+  "holder": "lombard-culture",
+  "strength": "dominant",
+  "time": "569.."
+ },
+ {
+  "layer": "culture",
+  "place": "umbria",
+  "holder": "lombard-culture",
+  "strength": "minor",
+  "time": "571.."
+ },
+ {
+  "layer": "culture",
+  "place": "samnium",
+  "holder": "lombard-culture",
+  "strength": "minor",
+  "time": "571.."
+ },
+ {
+  "layer": "culture",
+  "place": "britannia",
+  "holder": "anglo-saxons",
+  "strength": "major",
+  "time": "c.450.."
+ },
+ {
+  "layer": "culture",
+  "place": "frisia",
+  "holder": "anglo-saxons",
+  "strength": "minor",
+  "time": "c.450.."
+ },
+ {
+  "layer": "culture",
+  "place": "britannia",
+  "holder": "britons",
+  "strength": "major",
+  "time": "c.-600.."
+ },
+ {
+  "layer": "culture",
+  "place": "caledonia",
+  "holder": "britons",
+  "strength": "minor",
+  "time": "c.-600.."
+ },
+ {
+  "layer": "culture",
+  "place": "hibernia",
+  "holder": "gaels",
+  "strength": "dominant",
+  "time": "c.-500.."
+ },
+ {
+  "layer": "culture",
+  "place": "caledonia",
+  "holder": "gaels",
+  "strength": "minor",
+  "time": "c.500.."
+ },
+ {
+  "layer": "culture",
+  "place": "sclavinia",
+  "holder": "slavs",
+  "strength": "dominant",
+  "time": "c.500.."
+ },
+ {
+  "layer": "culture",
+  "place": "east-slav-lands",
+  "holder": "slavs",
+  "strength": "dominant",
+  "time": "c.550.."
+ },
+ {
+  "layer": "culture",
+  "place": "illyria",
+  "holder": "slavs",
+  "strength": "major",
+  "time": "c.580.."
+ },
+ {
+  "layer": "culture",
+  "place": "greece",
+  "holder": "slavs",
+  "strength": "minor",
+  "time": "c.580.."
+ },
+ {
+  "layer": "culture",
+  "place": "pannonian-basin",
+  "holder": "avars",
+  "strength": "major",
+  "time": "568..c.800"
+ },
+ {
+  "layer": "culture",
+  "place": "mongolian-steppe",
+  "holder": "turks",
+  "strength": "dominant",
+  "time": "552.."
+ },
+ {
+  "layer": "culture",
+  "place": "zhetysu",
+  "holder": "turks",
+  "strength": "dominant",
+  "time": "c.560.."
+ },
+ {
+  "layer": "culture",
+  "place": "altai",
+  "holder": "turks",
+  "strength": "dominant",
+  "time": "c.540.."
+ },
+ {
+  "layer": "culture",
+  "place": "arabia",
+  "holder": "arabs",
+  "strength": "dominant",
+  "time": "c.-900.."
+ },
+ {
+  "layer": "culture",
+  "place": "hejaz",
+  "holder": "arabs",
+  "strength": "dominant",
+  "time": "c.-900.."
+ },
+ {
+  "layer": "culture",
+  "place": "najd",
+  "holder": "arabs",
+  "strength": "dominant",
+  "time": "c.-900.."
+ },
+ {
+  "layer": "culture",
+  "place": "yemen",
+  "holder": "arabs",
+  "strength": "major",
+  "time": "c.300.."
+ },
+ {
+  "layer": "culture",
+  "place": "syria",
+  "holder": "arabs",
+  "strength": "minor",
+  "time": "c.200.."
+ },
+ {
+  "layer": "culture",
+  "place": "armenia",
+  "holder": "armenians",
+  "strength": "dominant",
+  "time": "c.-600.."
+ },
+ {
+  "layer": "culture",
+  "place": "aksum-highlands",
+  "holder": "habesha",
+  "strength": "dominant",
+  "time": "c.-500.."
+ },
+ {
+  "layer": "culture",
+  "place": "yemen",
+  "holder": "habesha",
+  "strength": "minor",
+  "time": "525..575"
+ },
+ {
+  "layer": "culture",
+  "place": "nubia",
+  "holder": "nubians",
+  "strength": "dominant",
+  "time": "c.-2000.."
+ },
+ {
+  "layer": "culture",
+  "place": "kush",
+  "holder": "nubians",
+  "strength": "dominant",
+  "time": "c.-2000.."
+ },
+ {
+  "layer": "culture",
+  "place": "sogdiana",
+  "holder": "sogdians",
+  "strength": "dominant",
+  "time": "c.-600.."
+ },
+ {
+  "layer": "culture",
+  "place": "zhetysu",
+  "holder": "sogdians",
+  "strength": "minor",
+  "time": "c.500.."
+ },
+ {
+  "layer": "culture",
+  "place": "japan",
+  "holder": "japanese",
+  "strength": "dominant",
+  "time": "c.300.."
+ },
+ {
+  "layer": "culture",
+  "place": "korea",
+  "holder": "korean-peoples",
+  "strength": "dominant",
+  "time": "c.-100.."
+ },
+ {
+  "layer": "culture",
+  "place": "baekje-region",
+  "holder": "korean-peoples",
+  "strength": "dominant",
+  "time": "c.-100.."
+ },
+ {
+  "layer": "culture",
+  "place": "silla-region",
+  "holder": "korean-peoples",
+  "strength": "dominant",
+  "time": "c.-100.."
+ },
+ {
+  "layer": "culture",
+  "place": "gaya-region",
+  "holder": "korean-peoples",
+  "strength": "dominant",
+  "time": "c.-100.."
+ },
+ {
+  "layer": "culture",
+  "place": "south-india",
+  "holder": "tamils",
+  "strength": "dominant",
+  "time": "c.-300.."
+ },
+ {
+  "layer": "culture",
+  "place": "lanka",
+  "holder": "tamils",
+  "strength": "minor",
+  "time": "c.-200.."
+ },
+ {
+  "layer": "culture",
+  "place": "scandinavia",
+  "holder": "norse",
+  "strength": "dominant",
+  "time": "c.500.."
+ },
+ {
+  "layer": "culture",
+  "place": "maya-lowlands",
+  "holder": "maya-people",
+  "strength": "dominant",
+  "time": "c.250.."
+ },
+ {
+  "layer": "culture",
+  "place": "maya-highlands",
+  "holder": "maya-people",
+  "strength": "major",
+  "time": "c.250.."
+ },
+ {
+  "layer": "culture",
+  "place": "valley-of-mexico",
+  "holder": "teotihuacanos",
+  "strength": "dominant",
+  "time": "c.-100..c.650"
+ },
+ {
+  "layer": "culture",
+  "place": "andes",
+  "holder": "andean-peoples",
+  "strength": "dominant",
+  "time": "c.-3000.."
+ },
+ {
+  "layer": "religion",
+  "place": "japan",
+  "holder": "yamato-court-shinto",
+  "strength": "state",
+  "time": "c.400.."
+ },
+ {
+  "layer": "religion",
+  "place": "yamato-basin",
+  "holder": "yamato-court-shinto",
+  "strength": "state",
+  "time": "c.400.."
+ },
+ {
+  "layer": "religion",
+  "place": "maya-lowlands",
+  "holder": "classic-maya-royal-cult",
+  "strength": "state",
+  "time": "c.250..c.950"
+ },
+ {
+  "layer": "religion",
+  "place": "valley-of-mexico",
+  "holder": "teotihuacan-cult",
+  "strength": "state",
+  "time": "c.-100..c.650"
+ },
+ {
+  "layer": "religion",
+  "place": "titicaca-basin",
+  "holder": "tiwanaku-cult",
+  "strength": "state",
+  "time": "c.200..c.1000"
+ },
+ {
+  "layer": "religion",
+  "place": "mongolian-steppe",
+  "holder": "turkic-tengri-cult",
+  "strength": "dominant",
+  "time": "552.."
+ },
+ {
+  "layer": "religion",
+  "place": "zhetysu",
+  "holder": "turkic-tengri-cult",
+  "strength": "dominant",
+  "time": "c.560.."
+ },
+ {
+  "layer": "religion",
+  "place": "pannonian-basin",
+  "holder": "turkic-tengri-cult",
+  "strength": "major",
+  "time": "568..c.800"
+ },
+ {
+  "layer": "religion",
+  "place": "hejaz",
+  "holder": "hejazi-polytheism",
+  "strength": "dominant",
+  "time": "c.400..630"
+ },
+ {
+  "layer": "religion",
+  "place": "najd",
+  "holder": "hejazi-polytheism",
+  "strength": "major",
+  "time": "c.400..630"
+ },
+ {
+  "layer": "religion",
+  "place": "scandinavia",
+  "holder": "norse-paganism",
+  "strength": "dominant",
+  "time": "c.500.."
+ },
+ {
+  "layer": "religion",
+  "place": "britannia",
+  "holder": "anglo-saxon-paganism",
+  "strength": "major",
+  "time": "c.450..c.690"
+ },
+ {
+  "layer": "religion",
+  "place": "sclavinia",
+  "holder": "slavic-religion",
+  "strength": "dominant",
+  "time": "c.500.."
+ },
+ {
+  "layer": "religion",
+  "place": "east-slav-lands",
+  "holder": "slavic-religion",
+  "strength": "dominant",
+  "time": "c.550.."
+ },
+ {
+  "layer": "religion",
+  "place": "illyria",
+  "holder": "slavic-paganism",
+  "strength": "major",
+  "time": "c.580.."
+ },
+ {
+  "layer": "religion",
+  "place": "south-india",
+  "holder": "shaivism",
+  "strength": "major",
+  "time": "c.500.."
+ },
+ {
+  "layer": "religion",
+  "place": "western-india",
+  "holder": "shaivism",
+  "strength": "major",
+  "time": "c.500.."
+ },
+ {
+  "layer": "religion",
+  "place": "madhyadesha",
+  "holder": "shaivism",
+  "strength": "major",
+  "time": "c.400.."
+ },
+ {
+  "layer": "religion",
+  "place": "madhyadesha",
+  "holder": "vaishnavism",
+  "strength": "major",
+  "time": "c.400.."
+ },
+ {
+  "layer": "religion",
+  "place": "south-india",
+  "holder": "vaishnavism",
+  "strength": "major",
+  "time": "c.550.."
+ },
+ {
+  "layer": "religion",
+  "place": "china-region",
+  "holder": "mahayana",
+  "strength": "major",
+  "time": "c.400.."
+ },
+ {
+  "layer": "religion",
+  "place": "korea",
+  "holder": "mahayana",
+  "strength": "state",
+  "time": "c.527.."
+ },
+ {
+  "layer": "religion",
+  "place": "central-asia",
+  "holder": "mahayana",
+  "strength": "major",
+  "time": "c.200.."
+ },
+ {
+  "layer": "religion",
+  "place": "japan",
+  "holder": "mahayana",
+  "strength": "minor",
+  "time": "c.552.."
+ },
+ {
+  "layer": "religion",
+  "place": "lanka",
+  "holder": "theravada",
+  "strength": "state",
+  "time": "c.-250.."
+ },
+ {
+  "layer": "religion",
+  "place": "jiangnan",
+  "holder": "tiantai",
+  "strength": "major",
+  "time": "575.."
+ },
+ {
+  "layer": "control",
+  "place": "attica",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "boeotia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "laconia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "messenia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "arcadia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "argolis",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "corinthia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "elis",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "euboea",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "crete",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "rhodes",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "cappadocia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "cilicia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "cyprus",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "395-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "aquitaine",
+  "holder": "franks",
+  "strength": "direct",
+  "time": "508..",
+  "event": "battle-of-vouille"
+ },
+ {
+  "layer": "control",
+  "place": "massalia",
+  "holder": "franks",
+  "strength": "direct",
+  "time": "537..",
+  "note": "Provence ceded by Witiges"
+ },
+ {
+  "layer": "control",
+  "place": "sapaudia",
+  "holder": "franks",
+  "strength": "direct",
+  "time": "535..",
+  "event": "frankish-conquest-of-burgundy"
+ },
+ {
+  "layer": "control",
+  "place": "agri-decumates",
+  "holder": "franks",
+  "strength": "through a subject",
+  "time": "506.."
+ },
+ {
+  "layer": "control",
+  "place": "gallaecia",
+  "holder": "visigothic-kingdom",
+  "strength": "direct",
+  "time": "586..",
+  "event": "leovigild-conquers-the-sueves"
+ },
+ {
+  "layer": "control",
+  "place": "carthago-nova",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "552..",
+  "note": "Byzantine province of Spania"
+ },
+ {
+  "layer": "control",
+  "place": "gades",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "552.."
+ },
+ {
+  "layer": "control",
+  "place": "mauretania-region",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "534-04..",
+  "event": "vandalic-war"
+ },
+ {
+  "layer": "control",
+  "place": "numidia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "534-04..",
+  "event": "vandalic-war"
+ },
+ {
+  "layer": "control",
+  "place": "carthaginian-africa",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "534-04..",
+  "event": "vandalic-war"
+ },
+ {
+  "layer": "control",
+  "place": "sardinia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "534-04..",
+  "event": "vandalic-war"
+ },
+ {
+  "layer": "control",
+  "place": "corsica",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "534-04..",
+  "event": "vandalic-war"
+ },
+ {
+  "layer": "control",
+  "place": "messana",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "536-01..",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "western-sicily",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "536-01..",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "eastern-sicily",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "536-01..",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "latium",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "537-01..",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "rome",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "537-01..",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "campania",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "537-01..",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "samnium",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "537-01..570",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "magna-graecia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "537-01..",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "apulia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "537-01..",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "lucania",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "537-01..",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "cisalpine-gaul",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "540-06..568-12",
+  "zone": "Ager Gallicus",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "umbria",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "540-06..570",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "etruria",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "540-06..c.574",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "cisalpine-gaul",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "540-06..568-12",
+  "zone": "Insubria",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "cisalpine-gaul",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "540-06..568-12",
+  "zone": "Boii lands",
+  "event": "gothic-war-535-554"
+ },
+ {
+  "layer": "control",
+  "place": "illyria",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "535.."
+ },
+ {
+  "layer": "control",
+  "place": "latium",
+  "holder": "ostrogothic-kingdom",
+  "strength": "contested",
+  "time": "542..552-10",
+  "note": "Totila's reconquest"
+ },
+ {
+  "layer": "control",
+  "place": "campania",
+  "holder": "ostrogothic-kingdom",
+  "strength": "contested",
+  "time": "542..552-10",
+  "note": "Totila's reconquest"
+ },
+ {
+  "layer": "control",
+  "place": "samnium",
+  "holder": "ostrogothic-kingdom",
+  "strength": "contested",
+  "time": "542..552-10",
+  "note": "Totila's reconquest"
+ },
+ {
+  "layer": "control",
+  "place": "apulia",
+  "holder": "ostrogothic-kingdom",
+  "strength": "contested",
+  "time": "542..552-10",
+  "note": "Totila's reconquest"
+ },
+ {
+  "layer": "control",
+  "place": "lucania",
+  "holder": "ostrogothic-kingdom",
+  "strength": "contested",
+  "time": "542..552-10",
+  "note": "Totila's reconquest"
+ },
+ {
+  "layer": "control",
+  "place": "magna-graecia",
+  "holder": "ostrogothic-kingdom",
+  "strength": "contested",
+  "time": "542..552-10",
+  "note": "Totila's reconquest"
+ },
+ {
+  "layer": "control",
+  "place": "umbria",
+  "holder": "ostrogothic-kingdom",
+  "strength": "contested",
+  "time": "542..552-10",
+  "note": "Totila's reconquest"
+ },
+ {
+  "layer": "control",
+  "place": "etruria",
+  "holder": "ostrogothic-kingdom",
+  "strength": "contested",
+  "time": "542..552-10",
+  "note": "Totila's reconquest"
+ },
+ {
+  "layer": "control",
+  "place": "cisalpine-gaul",
+  "holder": "ostrogothic-kingdom",
+  "strength": "contested",
+  "time": "542..552-10",
+  "note": "Totila's reconquest"
+ },
+ {
+  "layer": "control",
+  "place": "ravenna",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "540-05.."
+ },
+ {
+  "layer": "control",
+  "place": "cisalpine-gaul",
+  "holder": "lombard-kingdom",
+  "strength": "direct",
+  "time": "569-01..",
+  "zone": "Ager Gallicus",
+  "event": "lombard-invasion-of-italy"
+ },
+ {
+  "layer": "control",
+  "place": "cisalpine-gaul",
+  "holder": "lombard-kingdom",
+  "strength": "direct",
+  "time": "569-01..",
+  "zone": "Insubria",
+  "event": "lombard-invasion-of-italy"
+ },
+ {
+  "layer": "control",
+  "place": "cisalpine-gaul",
+  "holder": "lombard-kingdom",
+  "strength": "direct",
+  "time": "569-01..",
+  "zone": "Boii lands",
+  "event": "lombard-invasion-of-italy"
+ },
+ {
+  "layer": "control",
+  "place": "samnium",
+  "holder": "lombard-kingdom",
+  "strength": "direct",
+  "time": "571..",
+  "event": "lombard-invasion-of-italy"
+ },
+ {
+  "layer": "control",
+  "place": "umbria",
+  "holder": "lombard-kingdom",
+  "strength": "direct",
+  "time": "571..",
+  "event": "lombard-invasion-of-italy"
+ },
+ {
+  "layer": "control",
+  "place": "etruria",
+  "holder": "lombard-kingdom",
+  "strength": "direct",
+  "time": "c.575..",
+  "event": "lombard-invasion-of-italy"
+ },
+ {
+  "layer": "control",
+  "place": "dacia",
+  "holder": "avar-khaganate",
+  "strength": "direct",
+  "time": "568..",
+  "event": "lombard-avar-destruction-of-the-gepids"
+ },
+ {
+  "layer": "control",
+  "place": "pannonian-basin",
+  "holder": "avar-khaganate",
+  "strength": "direct",
+  "time": "568.."
+ },
+ {
+  "layer": "control",
+  "place": "sclavinia",
+  "holder": "avar-khaganate",
+  "strength": "nominal",
+  "time": "c.580.."
+ },
+ {
+  "layer": "control",
+  "place": "mongolian-steppe",
+  "holder": "first-turkic-khaganate",
+  "strength": "direct",
+  "time": "553..",
+  "event": "turkic-revolt-against-the-rouran"
+ },
+ {
+  "layer": "control",
+  "place": "altai",
+  "holder": "first-turkic-khaganate",
+  "strength": "direct",
+  "time": "552..581"
+ },
+ {
+  "layer": "control",
+  "place": "altai",
+  "holder": "western-turkic-khaganate",
+  "strength": "direct",
+  "time": "582.."
+ },
+ {
+  "layer": "control",
+  "place": "zhetysu",
+  "holder": "first-turkic-khaganate",
+  "strength": "direct",
+  "time": "c.555..581"
+ },
+ {
+  "layer": "control",
+  "place": "zhetysu",
+  "holder": "western-turkic-khaganate",
+  "strength": "direct",
+  "time": "582.."
+ },
+ {
+  "layer": "control",
+  "place": "sogdiana",
+  "holder": "first-turkic-khaganate",
+  "strength": "direct",
+  "time": "c.561..581",
+  "event": "destruction-of-the-hephthalites"
+ },
+ {
+  "layer": "control",
+  "place": "bactria",
+  "holder": "sasanian-empire",
+  "strength": "direct",
+  "time": "c.561..",
+  "event": "destruction-of-the-hephthalites"
+ },
+ {
+  "layer": "control",
+  "place": "sogdiana",
+  "holder": "western-turkic-khaganate",
+  "strength": "direct",
+  "time": "582.."
+ },
+ {
+  "layer": "control",
+  "place": "dara",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "505..573-11"
+ },
+ {
+  "layer": "control",
+  "place": "dara",
+  "holder": "sasanian-empire",
+  "strength": "direct",
+  "time": "573-12..591",
+  "event": "fall-of-dara-573"
+ },
+ {
+  "layer": "control",
+  "place": "dara",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "592.."
+ },
+ {
+  "layer": "control",
+  "place": "armenia",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "592..",
+  "event": "persian-civil-war-590-591"
+ },
+ {
+  "layer": "control",
+  "place": "al-hira",
+  "holder": "lakhmids",
+  "strength": "direct",
+  "time": "c.300..602"
+ },
+ {
+  "layer": "control",
+  "place": "jabiya",
+  "holder": "ghassanids",
+  "strength": "direct",
+  "time": "c.500.."
+ },
+ {
+  "layer": "control",
+  "place": "yemen",
+  "holder": "himyar-kingdom",
+  "strength": "direct",
+  "time": "c.-110..c.570"
+ },
+ {
+  "layer": "control",
+  "place": "yemen",
+  "holder": "kingdom-of-aksum",
+  "strength": "through a subject",
+  "time": "525..c.570"
+ },
+ {
+  "layer": "control",
+  "place": "yemen",
+  "holder": "sasanian-empire",
+  "strength": "direct",
+  "time": "c.571..",
+  "event": "persian-conquest-of-yemen"
+ },
+ {
+  "layer": "control",
+  "place": "nubia",
+  "holder": "nobadia",
+  "strength": "direct",
+  "time": "c.400..c.650"
+ },
+ {
+  "layer": "control",
+  "place": "old-dongola",
+  "holder": "makuria",
+  "strength": "direct",
+  "time": "c.500.."
+ },
+ {
+  "layer": "control",
+  "place": "soba",
+  "holder": "alodia",
+  "strength": "direct",
+  "time": "c.500.."
+ },
+ {
+  "layer": "control",
+  "place": "jingchu",
+  "holder": "liang-dynasty",
+  "strength": "direct",
+  "time": "502-04-30..555-01",
+  "event": "xiao-yan-founds-liang"
+ },
+ {
+  "layer": "control",
+  "place": "lingnan",
+  "holder": "liang-dynasty",
+  "strength": "direct",
+  "time": "502-04-30..557-11-15",
+  "event": "xiao-yan-founds-liang"
+ },
+ {
+  "layer": "control",
+  "place": "jiaozhi",
+  "holder": "liang-dynasty",
+  "strength": "direct",
+  "time": "502-04-30..557-11-15",
+  "event": "xiao-yan-founds-liang"
+ },
+ {
+  "layer": "control",
+  "place": "jiangdong",
+  "holder": "liang-dynasty",
+  "strength": "direct",
+  "time": "502-04-30..557-11-15",
+  "event": "xiao-yan-founds-liang"
+ },
+ {
+  "layer": "control",
+  "place": "ba-shu",
+  "holder": "liang-dynasty",
+  "strength": "direct",
+  "time": "502-04-30..553",
+  "event": "xiao-yan-founds-liang"
+ },
+ {
+  "layer": "control",
+  "place": "zhao-north",
+  "holder": "eastern-wei",
+  "strength": "direct",
+  "time": "534-11..550-05",
+  "event": "division-of-northern-wei"
+ },
+ {
+  "layer": "control",
+  "place": "hedong",
+  "holder": "eastern-wei",
+  "strength": "direct",
+  "time": "534-11..550-05",
+  "event": "division-of-northern-wei"
+ },
+ {
+  "layer": "control",
+  "place": "yan-land",
+  "holder": "eastern-wei",
+  "strength": "direct",
+  "time": "534-11..550-05",
+  "event": "division-of-northern-wei"
+ },
+ {
+  "layer": "control",
+  "place": "central-plain",
+  "holder": "eastern-wei",
+  "strength": "direct",
+  "time": "534-11..550-05",
+  "event": "division-of-northern-wei"
+ },
+ {
+  "layer": "control",
+  "place": "shandong",
+  "holder": "eastern-wei",
+  "strength": "direct",
+  "time": "534-11..550-05",
+  "event": "division-of-northern-wei"
+ },
+ {
+  "layer": "control",
+  "place": "ordos",
+  "holder": "western-wei",
+  "strength": "direct",
+  "time": "535-02..557-01",
+  "event": "division-of-northern-wei"
+ },
+ {
+  "layer": "control",
+  "place": "guanzhong",
+  "holder": "western-wei",
+  "strength": "direct",
+  "time": "535-02..557-01",
+  "event": "division-of-northern-wei"
+ },
+ {
+  "layer": "control",
+  "place": "hexi-corridor",
+  "holder": "western-wei",
+  "strength": "direct",
+  "time": "535-02..557-01",
+  "event": "division-of-northern-wei"
+ },
+ {
+  "layer": "control",
+  "place": "ba-shu",
+  "holder": "western-wei",
+  "strength": "direct",
+  "time": "554..557-01"
+ },
+ {
+  "layer": "control",
+  "place": "jingchu",
+  "holder": "western-liang",
+  "strength": "direct",
+  "time": "555-02..587",
+  "event": "sack-of-jiangling"
+ },
+ {
+  "layer": "control",
+  "place": "lingnan",
+  "holder": "chen-dynasty",
+  "strength": "direct",
+  "time": "557-11-16..589-02-12",
+  "event": "chen-baxian-founds-chen"
+ },
+ {
+  "layer": "control",
+  "place": "jiaozhi",
+  "holder": "chen-dynasty",
+  "strength": "direct",
+  "time": "557-11-16..589-02-12",
+  "event": "chen-baxian-founds-chen"
+ },
+ {
+  "layer": "control",
+  "place": "jiangdong",
+  "holder": "chen-dynasty",
+  "strength": "direct",
+  "time": "557-11-16..589-02-12",
+  "event": "chen-baxian-founds-chen"
+ },
+ {
+  "layer": "control",
+  "place": "zhao-north",
+  "holder": "northern-qi",
+  "strength": "direct",
+  "time": "550-06..577-01",
+  "event": "gao-yang-founds-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "hedong",
+  "holder": "northern-qi",
+  "strength": "direct",
+  "time": "550-06..577-01",
+  "event": "gao-yang-founds-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "yan-land",
+  "holder": "northern-qi",
+  "strength": "direct",
+  "time": "550-06..577-01",
+  "event": "gao-yang-founds-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "central-plain",
+  "holder": "northern-qi",
+  "strength": "direct",
+  "time": "550-06..577-01",
+  "event": "gao-yang-founds-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "shandong",
+  "holder": "northern-qi",
+  "strength": "direct",
+  "time": "550-06..577-01",
+  "event": "gao-yang-founds-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "ordos",
+  "holder": "northern-zhou",
+  "strength": "direct",
+  "time": "557-02..581-03-03",
+  "event": "yuwen-jue-founds-northern-zhou"
+ },
+ {
+  "layer": "control",
+  "place": "guanzhong",
+  "holder": "northern-zhou",
+  "strength": "direct",
+  "time": "557-02..581-03-03",
+  "event": "yuwen-jue-founds-northern-zhou"
+ },
+ {
+  "layer": "control",
+  "place": "hexi-corridor",
+  "holder": "northern-zhou",
+  "strength": "direct",
+  "time": "557-02..581-03-03",
+  "event": "yuwen-jue-founds-northern-zhou"
+ },
+ {
+  "layer": "control",
+  "place": "ba-shu",
+  "holder": "northern-zhou",
+  "strength": "direct",
+  "time": "557-02..581-03-03",
+  "event": "yuwen-jue-founds-northern-zhou"
+ },
+ {
+  "layer": "control",
+  "place": "zhao-north",
+  "holder": "northern-zhou",
+  "strength": "direct",
+  "time": "577-02..581-03-03",
+  "event": "northern-zhou-conquers-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "hedong",
+  "holder": "northern-zhou",
+  "strength": "direct",
+  "time": "577-02..581-03-03",
+  "event": "northern-zhou-conquers-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "yan-land",
+  "holder": "northern-zhou",
+  "strength": "direct",
+  "time": "577-02..581-03-03",
+  "event": "northern-zhou-conquers-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "central-plain",
+  "holder": "northern-zhou",
+  "strength": "direct",
+  "time": "577-02..581-03-03",
+  "event": "northern-zhou-conquers-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "shandong",
+  "holder": "northern-zhou",
+  "strength": "direct",
+  "time": "577-02..581-03-03",
+  "event": "northern-zhou-conquers-northern-qi"
+ },
+ {
+  "layer": "control",
+  "place": "ordos",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "581-03-04..",
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "layer": "control",
+  "place": "guanzhong",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "581-03-04..",
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "layer": "control",
+  "place": "hexi-corridor",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "581-03-04..",
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "layer": "control",
+  "place": "ba-shu",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "581-03-04..",
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "layer": "control",
+  "place": "zhao-north",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "581-03-04..",
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "layer": "control",
+  "place": "hedong",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "581-03-04..",
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "layer": "control",
+  "place": "yan-land",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "581-03-04..",
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "layer": "control",
+  "place": "central-plain",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "581-03-04..",
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "layer": "control",
+  "place": "shandong",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "581-03-04..",
+  "event": "yang-jian-founds-sui"
+ },
+ {
+  "layer": "control",
+  "place": "jingchu",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "588.."
+ },
+ {
+  "layer": "control",
+  "place": "lingnan",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "589-02-13..",
+  "event": "sui-conquest-of-chen"
+ },
+ {
+  "layer": "control",
+  "place": "jiaozhi",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "589-02-13..",
+  "event": "sui-conquest-of-chen"
+ },
+ {
+  "layer": "control",
+  "place": "jiangdong",
+  "holder": "sui-dynasty",
+  "strength": "direct",
+  "time": "589-02-13..",
+  "event": "sui-conquest-of-chen"
+ },
+ {
+  "layer": "control",
+  "place": "gaya-region",
+  "holder": "gaya-confederacy",
+  "strength": "direct",
+  "time": "c.42..562"
+ },
+ {
+  "layer": "control",
+  "place": "gaya-region",
+  "holder": "silla",
+  "strength": "direct",
+  "time": "563..",
+  "event": "silla-conquers-daegaya"
+ },
+ {
+  "layer": "control",
+  "place": "kyushu",
+  "holder": "yamato-kingdom",
+  "strength": "contested",
+  "time": "527..528",
+  "note": "Iwai rebellion"
+ },
+ {
+  "layer": "control",
+  "place": "madhyadesha",
+  "holder": "maukhari-kingdom",
+  "strength": "direct",
+  "time": "c.551.."
+ },
+ {
+  "layer": "control",
+  "place": "mandsaur",
+  "holder": "aulikara-kingdom",
+  "strength": "direct",
+  "time": "c.400..c.545"
+ },
+ {
+  "layer": "control",
+  "place": "valabhi",
+  "holder": "maitraka-kingdom",
+  "strength": "direct",
+  "time": "c.480.."
+ },
+ {
+  "layer": "control",
+  "place": "thanesar",
+  "holder": "vardhana-kingdom",
+  "strength": "direct",
+  "time": "c.500.."
+ },
+ {
+  "layer": "control",
+  "place": "deccan",
+  "holder": "chalukya-kingdom",
+  "strength": "direct",
+  "time": "543.."
+ },
+ {
+  "layer": "control",
+  "place": "kanchipuram",
+  "holder": "pallava-kingdom",
+  "strength": "direct",
+  "time": "c.275.."
+ },
+ {
+  "layer": "control",
+  "place": "mekong-delta",
+  "holder": "funan",
+  "strength": "direct",
+  "time": "c.50..c.630"
+ },
+ {
+  "layer": "control",
+  "place": "champa-coast",
+  "holder": "champa",
+  "strength": "direct",
+  "time": "192.."
+ },
+ {
+  "layer": "control",
+  "place": "tikal",
+  "holder": "tikal-kingdom",
+  "strength": "direct",
+  "time": "c.90.."
+ },
+ {
+  "layer": "control",
+  "place": "dzibanche",
+  "holder": "kaan-kingdom",
+  "strength": "direct",
+  "time": "c.400..c.635"
+ },
+ {
+  "layer": "control",
+  "place": "calakmul",
+  "holder": "kaan-kingdom",
+  "strength": "direct",
+  "time": "c.635.."
+ },
+ {
+  "layer": "control",
+  "place": "caracol",
+  "holder": "caracol-kingdom",
+  "strength": "direct",
+  "time": "c.330.."
+ },
+ {
+  "layer": "control",
+  "place": "palenque",
+  "holder": "palenque-kingdom",
+  "strength": "direct",
+  "time": "431.."
+ },
+ {
+  "layer": "control",
+  "place": "copan",
+  "holder": "copan-kingdom",
+  "strength": "direct",
+  "time": "426.."
+ },
+ {
+  "layer": "control",
+  "place": "valley-of-mexico",
+  "holder": "teotihuacan-state",
+  "strength": "direct",
+  "time": "c.-100..c.550"
+ },
+ {
+  "layer": "control",
+  "place": "titicaca-basin",
+  "holder": "tiwanaku-state",
+  "strength": "direct",
+  "time": "c.500.."
+ },
+ {
+  "layer": "control",
+  "place": "north-coast-peru",
+  "holder": "moche-state",
+  "strength": "direct",
+  "time": "c.100.."
+ },
+ {
+  "layer": "control",
+  "place": "canterbury",
+  "holder": "kingdom-of-kent",
+  "strength": "direct",
+  "time": "c.455.."
+ },
+ {
+  "layer": "control",
+  "place": "bamburgh",
+  "holder": "bernicia",
+  "strength": "direct",
+  "time": "547.."
+ },
+ {
+  "layer": "control",
+  "place": "dunadd",
+  "holder": "dal-riata",
+  "strength": "direct",
+  "time": "c.500.."
+ },
+ {
+  "layer": "control",
+  "place": "iona",
+  "holder": "dal-riata",
+  "strength": "direct",
+  "time": "c.563.."
+ },
+ {
+  "layer": "religion",
+  "place": "cisalpine-gaul",
+  "holder": "arianism",
+  "strength": "minor",
+  "time": "569..c.660"
+ },
+ {
+  "layer": "religion",
+  "place": "italy",
+  "holder": "arianism",
+  "strength": "minor",
+  "time": "493..553"
+ },
+ {
+  "layer": "religion",
+  "place": "north-coast-peru",
+  "holder": "andean-religion",
+  "strength": "dominant",
+  "time": "c.100.."
+ },
+ {
+  "layer": "religion",
+  "place": "yemen",
+  "holder": "judaism",
+  "strength": "major",
+  "time": "c.380..c.570"
+ },
+ {
+  "layer": "religion",
+  "place": "nubia",
+  "holder": "miaphysite-church",
+  "strength": "dominant",
+  "time": "543.."
+ },
+ {
+  "layer": "religion",
+  "place": "old-dongola",
+  "holder": "nicene-church",
+  "strength": "dominant",
+  "time": "c.569..c.710"
+ },
+ {
+  "layer": "religion",
+  "place": "soba",
+  "holder": "miaphysite-church",
+  "strength": "dominant",
+  "time": "580.."
+ },
+ {
+  "layer": "religion",
+  "place": "aksum-highlands",
+  "holder": "miaphysite-church",
+  "strength": "state",
+  "time": "451.."
+ },
+ {
+  "layer": "religion",
+  "place": "deccan",
+  "holder": "shaivism",
+  "strength": "major",
+  "time": "c.500.."
+ },
+ {
+  "layer": "religion",
+  "place": "mekong-delta",
+  "holder": "shaivism",
+  "strength": "major",
+  "time": "c.400.."
+ },
+ {
+  "layer": "religion",
+  "place": "champa-coast",
+  "holder": "shaivism",
+  "strength": "major",
+  "time": "c.400.."
+ },
+ {
+  "layer": "culture",
+  "place": "al-hira",
+  "holder": "arabs",
+  "strength": "dominant",
+  "time": "c.300.."
+ },
+ {
+  "layer": "culture",
+  "place": "western-india",
+  "holder": "indo-aryans",
+  "strength": "dominant",
+  "time": "c.-500.."
+ },
+ {
+  "layer": "culture",
+  "place": "nile",
+  "holder": "nubians",
+  "strength": "major",
+  "time": "c.-2000.."
  }
 ]

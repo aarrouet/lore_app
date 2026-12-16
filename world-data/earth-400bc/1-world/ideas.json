@@ -1541,5 +1541,569 @@
   "time": "c.480..",
   "summary": "Zu Chongzhi's value of pi as 355/113, correct to six decimal places, unequalled for 900 years.",
   "importance": 5
+ },
+ {
+  "key": "medieval-greek",
+  "type": "language",
+  "title": "Medieval Greek",
+  "time": "c.400..",
+  "summary": "Greek as spoken and written in the eastern Roman Empire, the language of state from the seventh century.",
+  "importance": 8
+ },
+ {
+  "key": "frankish-language",
+  "type": "language",
+  "title": "Frankish",
+  "time": "c.250..c.900",
+  "summary": "West Germanic speech of the Franks, ancestor of Dutch and a source of many French words.",
+  "importance": 5
+ },
+ {
+  "key": "gothic-language",
+  "type": "language",
+  "title": "Gothic",
+  "time": "c.200..c.800",
+  "summary": "East Germanic language of the Goths, known from Ulfilas' Bible.",
+  "importance": 5
+ },
+ {
+  "key": "lombardic",
+  "type": "language",
+  "title": "Lombardic",
+  "time": "c.400..c.1000",
+  "summary": "Germanic speech of the Lombards, which died out as they took up Latin.",
+  "importance": 3
+ },
+ {
+  "key": "old-english",
+  "type": "language",
+  "title": "Old English",
+  "time": "c.450..",
+  "summary": "The West Germanic speech of the Angles, Saxons and Jutes in Britain.",
+  "importance": 7
+ },
+ {
+  "key": "old-norse",
+  "type": "language",
+  "title": "Old Norse",
+  "time": "c.500..",
+  "summary": "North Germanic speech of Scandinavia.",
+  "importance": 6
+ },
+ {
+  "key": "brittonic",
+  "type": "language",
+  "title": "Brittonic",
+  "time": "c.-600..",
+  "summary": "Celtic speech of the Britons, ancestor of Welsh, Cornish and Breton.",
+  "importance": 5
+ },
+ {
+  "key": "old-irish",
+  "type": "language",
+  "title": "Old Irish",
+  "time": "c.400..",
+  "summary": "Goidelic Celtic speech of Ireland and of the Scots of Dál Riata.",
+  "importance": 6
+ },
+ {
+  "key": "common-slavic",
+  "type": "language",
+  "title": "Common Slavic",
+  "time": "c.500..",
+  "summary": "The still largely uniform speech of the early Slavs.",
+  "importance": 6
+ },
+ {
+  "key": "old-turkic",
+  "type": "language",
+  "title": "Old Turkic",
+  "time": "c.500..",
+  "summary": "Language of the Göktürks and Uyghurs.",
+  "importance": 6
+ },
+ {
+  "key": "arabic",
+  "type": "language",
+  "title": "Arabic",
+  "time": "c.300..",
+  "summary": "Semitic language of the Arabs, with a rich oral poetry before Islam.",
+  "importance": 9
+ },
+ {
+  "key": "classical-armenian",
+  "type": "language",
+  "title": "Classical Armenian",
+  "time": "c.400..",
+  "summary": "Literary Armenian (Grabar), written in Mesrop's alphabet.",
+  "importance": 5
+ },
+ {
+  "key": "geez",
+  "type": "language",
+  "title": "Ge'ez",
+  "time": "c.-500..",
+  "summary": "Semitic language of Aksum, the liturgical language of the Ethiopian church.",
+  "importance": 5
+ },
+ {
+  "key": "old-nubian",
+  "type": "language",
+  "title": "Old Nubian",
+  "time": "c.500..",
+  "summary": "Nilo-Saharan language of medieval Nubia, written in a Coptic-based alphabet.",
+  "importance": 3
+ },
+ {
+  "key": "sogdian",
+  "type": "language",
+  "title": "Sogdian",
+  "time": "c.-500..",
+  "summary": "East Iranian language of the Sogdian merchants, a lingua franca of the Silk Road.",
+  "importance": 5
+ },
+ {
+  "key": "middle-persian",
+  "type": "language",
+  "title": "Middle Persian",
+  "time": "c.-300..",
+  "summary": "Language of the Sasanian state and of Zoroastrian books (Pahlavi).",
+  "importance": 7
+ },
+ {
+  "key": "syriac",
+  "type": "language",
+  "title": "Syriac",
+  "time": "c.100..",
+  "summary": "Aramaic dialect of Edessa, the literary language of eastern Christians.",
+  "importance": 7
+ },
+ {
+  "key": "coptic",
+  "type": "language",
+  "title": "Coptic",
+  "time": "c.250..",
+  "summary": "The last stage of Egyptian, written in Greek letters, language of the Egyptian church.",
+  "importance": 5
+ },
+ {
+  "key": "old-japanese",
+  "type": "language",
+  "title": "Old Japanese",
+  "time": "c.400..",
+  "summary": "Language of the Yamato court, first written with Chinese characters.",
+  "importance": 6
+ },
+ {
+  "key": "old-korean",
+  "type": "language",
+  "title": "Old Korean",
+  "time": "c.300..",
+  "summary": "Languages of the Three Kingdoms of Korea, known from glosses and names.",
+  "importance": 5
+ },
+ {
+  "key": "tamil",
+  "type": "language",
+  "title": "Tamil",
+  "time": "c.-300..",
+  "summary": "Dravidian language of the far south of India, with a classical poetry of the Sangam.",
+  "importance": 7
+ },
+ {
+  "key": "middle-chinese",
+  "type": "language",
+  "title": "Middle Chinese",
+  "time": "c.400..",
+  "summary": "Chinese as spoken in the Northern and Southern Dynasties, Sui and Tang.",
+  "importance": 8
+ },
+ {
+  "key": "classic-maya",
+  "type": "language",
+  "title": "Classic Maya",
+  "time": "c.200..",
+  "summary": "Prestige language of the Maya inscriptions (Ch'olti'an).",
+  "importance": 6
+ },
+ {
+  "key": "nahuatl-predecessors",
+  "type": "language",
+  "title": "Teotihuacan language",
+  "time": "c.-100..c.650",
+  "summary": "Unknown language of Teotihuacan, perhaps Totonacan or an early Nahua tongue.",
+  "importance": 3,
+  "status": "draft"
+ },
+ {
+  "key": "puquina-aymara",
+  "type": "language",
+  "title": "Puquina and Aymara",
+  "time": "c.0..",
+  "summary": "Languages of the Titicaca basin; which one Tiwanaku spoke is debated.",
+  "importance": 3,
+  "status": "draft"
+ },
+ {
+  "key": "elder-futhark",
+  "type": "concept",
+  "title": "Elder Futhark",
+  "time": "c.150..c.800",
+  "summary": "The oldest runic alphabet of 24 letters, carved on stone, metal and wood.",
+  "importance": 5,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "ogham",
+  "type": "concept",
+  "title": "Ogham",
+  "time": "c.350..",
+  "summary": "Irish alphabet of notches along the edge of a stone.",
+  "importance": 4,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "geez-script",
+  "type": "concept",
+  "title": "Ge'ez script",
+  "time": "c.-500..",
+  "summary": "Abugida of Aksum, developed from South Arabian letters.",
+  "importance": 5,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "syriac-alphabet",
+  "type": "concept",
+  "title": "Syriac alphabet",
+  "time": "c.100..",
+  "summary": "Aramaic-derived script of the Syriac churches, carried to Central Asia.",
+  "importance": 5,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "maya-script",
+  "type": "concept",
+  "title": "Maya script",
+  "time": "c.-300..",
+  "summary": "Logo-syllabic writing of the Maya, carved on stelae and painted in books.",
+  "importance": 7,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "pahlavi-script",
+  "type": "concept",
+  "title": "Pahlavi script",
+  "time": "c.-200..",
+  "summary": "Aramaic-derived script of Middle Persian.",
+  "importance": 4,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "basileus",
+  "type": "title",
+  "title": "Basileus",
+  "time": "c.600..",
+  "summary": "Greek 'king', the title of the eastern Roman emperors from Heraclius.",
+  "importance": 7
+ },
+ {
+  "key": "khagan",
+  "type": "title",
+  "title": "Khagan",
+  "time": "402..",
+  "summary": "Title of the supreme ruler of a steppe empire, used by the Rouran, Turks and Avars.",
+  "importance": 8
+ },
+ {
+  "key": "negusa-nagast",
+  "type": "title",
+  "title": "Negusa nagast",
+  "time": "c.300..",
+  "summary": "'King of kings', title of the rulers of Aksum.",
+  "importance": 5
+ },
+ {
+  "key": "kuhul-ajaw",
+  "type": "title",
+  "title": "K'uhul ajaw",
+  "time": "c.250..",
+  "summary": "'Holy lord', title of a Maya king.",
+  "importance": 6
+ },
+ {
+  "key": "okimi",
+  "type": "title",
+  "title": "Ōkimi",
+  "time": "c.400..",
+  "summary": "'Great king', title of the Yamato rulers before 'tennō'.",
+  "importance": 5
+ },
+ {
+  "key": "maharaja",
+  "type": "title",
+  "title": "Maharaja",
+  "time": "c.-200..",
+  "summary": "'Great king', title of Indian kings.",
+  "importance": 5
+ },
+ {
+  "key": "dux",
+  "type": "title",
+  "title": "Dux",
+  "time": "c.300..",
+  "summary": "Duke: Roman frontier commander, then the title of Lombard and Frankish governors.",
+  "importance": 4
+ },
+ {
+  "key": "phylarch",
+  "type": "title",
+  "title": "Phylarch",
+  "time": "c.300..",
+  "summary": "Title given by Rome to the chiefs of allied Arab tribes.",
+  "importance": 4
+ },
+ {
+  "key": "pope",
+  "type": "title",
+  "title": "Pope",
+  "time": "c.400..",
+  "summary": "Title of the bishop of Rome (and of Alexandria), head of the western church.",
+  "importance": 7
+ },
+ {
+  "key": "malik",
+  "type": "title",
+  "title": "Malik",
+  "time": "c.200..",
+  "summary": "Arabic and Aramaic 'king', title of the Lakhmid, Ghassanid and Himyarite rulers.",
+  "importance": 5
+ },
+ {
+  "key": "yabgu",
+  "type": "title",
+  "title": "Yabgu",
+  "time": "c.100..",
+  "summary": "Steppe title below the khagan, held by the ruler of the western Turks.",
+  "importance": 4
+ },
+ {
+  "key": "germanic-kingship",
+  "type": "government",
+  "title": "Germanic kingship",
+  "time": "c.400..",
+  "summary": "A king of a royal kin leads a warrior people settled on Roman land, ruling Romans through Roman law and counts; the kingdom is shared among his sons.",
+  "importance": 6
+ },
+ {
+  "key": "khaganate",
+  "type": "government",
+  "title": "Khaganate",
+  "time": "402..",
+  "summary": "A khagan of a sacred royal clan rules subject tribes and peoples through kinsmen, tuduns and tribute.",
+  "importance": 6
+ },
+ {
+  "key": "maya-divine-kingship",
+  "type": "government",
+  "title": "Maya divine kingship",
+  "time": "c.250..",
+  "summary": "A holy lord (k'uhul ajaw) of a royal lineage rules a city-state as priest and war leader, often as vassal of a greater king.",
+  "importance": 5
+ },
+ {
+  "key": "uji-kingship",
+  "type": "government",
+  "title": "Uji kingship",
+  "time": "c.400..",
+  "summary": "A great king rules with the heads of hereditary clans (uji), each holding a rank and a court office.",
+  "importance": 5
+ },
+ {
+  "key": "bone-rank-monarchy",
+  "type": "government",
+  "title": "Bone-rank monarchy",
+  "time": "c.500..",
+  "summary": "A king of the sacred-bone clan rules with a council of nobles (Hwabaek), with offices fixed by hereditary bone rank.",
+  "importance": 5
+ },
+ {
+  "key": "arab-client-kingship",
+  "type": "government",
+  "title": "Arab client kingship",
+  "time": "c.300..",
+  "summary": "A royal clan leads Arab tribes as allies of an empire, receiving subsidies and titles.",
+  "importance": 5
+ },
+ {
+  "key": "anglo-saxon-kingship",
+  "type": "government",
+  "title": "Anglo-Saxon kingship",
+  "time": "c.450..",
+  "summary": "A king of a royal kin descended from Woden leads his household warriors and free farmers and takes tribute.",
+  "importance": 5
+ },
+ {
+  "key": "silkworm-smuggling",
+  "type": "technology",
+  "title": "Byzantine sericulture",
+  "time": "c.552..",
+  "summary": "Silk production brought to Constantinople when monks smuggled silkworm eggs from Central Asia in hollow canes.",
+  "importance": 6
+ },
+ {
+  "key": "heavy-plough",
+  "type": "technology",
+  "title": "Heavy mouldboard plough",
+  "time": "c.500..",
+  "summary": "Wheeled plough with a mouldboard that turned heavy clay soils, spreading in northern Europe.",
+  "importance": 6
+ },
+ {
+  "key": "anno-domini",
+  "type": "concept",
+  "title": "Anno Domini dating",
+  "time": "525..",
+  "summary": "The counting of years from the incarnation of Christ, devised by Dionysius Exiguus for his Easter tables.",
+  "importance": 7
+ },
+ {
+  "key": "chess",
+  "type": "technology",
+  "title": "Chess (chaturanga)",
+  "time": "c.550..",
+  "summary": "War game born in Gupta India as chaturanga and taken to Persia as chatrang under Khosrow I.",
+  "importance": 6
+ },
+ {
+  "key": "woodblock-seal-printing",
+  "type": "technology",
+  "title": "Seal and stamp printing",
+  "time": "c.500..",
+  "summary": "Carved seals and stamps used to print Buddhist images on cloth and paper, forerunner of woodblock printing.",
+  "importance": 4
+ },
+ {
+  "key": "decimal-place-value",
+  "type": "technology",
+  "title": "Decimal place-value numerals",
+  "time": "c.500..",
+  "summary": "Indian numerals with place value and zero, attested in Aryabhata and in inscriptions of the sixth century.",
+  "importance": 8
+ },
+ {
+  "key": "trebuchet-traction",
+  "type": "technology",
+  "title": "Traction trebuchet",
+  "time": "c.580..",
+  "summary": "Lever-arm stone thrower pulled by teams of men, brought from China across the steppe by the Avars.",
+  "importance": 5
+ },
+ {
+  "key": "cheonmachong-saddle",
+  "type": "technology",
+  "title": "Iron stirrup (pair)",
+  "time": "c.400..",
+  "summary": "Paired iron stirrups, invented in China and Korea and brought to Europe by the Avars.",
+  "importance": 5
+ },
+ {
+  "key": "salic-law",
+  "type": "law",
+  "title": "Salic law (Pactus Legis Salicae)",
+  "time": "c.507..",
+  "summary": "Law code of the Salian Franks issued under Clovis, fixing wergild and inheritance.",
+  "importance": 7
+ },
+ {
+  "key": "breviary-of-alaric",
+  "type": "law",
+  "title": "Breviary of Alaric",
+  "time": "506..",
+  "summary": "Roman law for the Roman subjects of the Visigoths, issued by Alaric II.",
+  "importance": 5
+ },
+ {
+  "key": "laws-of-aethelberht",
+  "type": "law",
+  "title": "Laws of Æthelberht",
+  "time": "c.602..",
+  "summary": "First law code in English, listing compensations for injuries.",
+  "importance": 5
+ },
+ {
+  "key": "liber-iudiciorum-codex-revisus",
+  "type": "law",
+  "title": "Codex Revisus of Leovigild",
+  "time": "c.580..",
+  "summary": "Leovigild's revision of Visigothic law, allowing marriage between Goths and Romans.",
+  "importance": 4
+ },
+ {
+  "key": "seventeen-article-constitution",
+  "type": "law",
+  "title": "Seventeen-Article Constitution",
+  "time": "604..",
+  "summary": "Moral precepts for officials attributed to Prince Shōtoku, stressing harmony, Buddhism and obedience.",
+  "importance": 6
+ },
+ {
+  "key": "silla-law-code-520",
+  "type": "law",
+  "title": "Silla law code of 520",
+  "time": "520..",
+  "summary": "Law code issued by King Beopheung, with official ranks and robes.",
+  "importance": 4
+ },
+ {
+  "key": "six-edicts-of-su-chuo",
+  "type": "law",
+  "title": "Six Edicts",
+  "time": "544..",
+  "summary": "Su Chuo's reform programme for Western Wei: cultivate the mind, educate, use land fully, select the able, judge justly, tax fairly.",
+  "importance": 4
+ },
+ {
+  "key": "kaihuang-code",
+  "type": "law",
+  "title": "Kaihuang Code",
+  "time": "581..",
+  "summary": "Sui law code of 581–583, basis of the Tang code.",
+  "importance": 6
+ },
+ {
+  "key": "khosrow-tax-reform",
+  "type": "law",
+  "title": "Tax reform of Khosrow I",
+  "time": "c.540..",
+  "summary": "Land survey and fixed land and poll taxes introduced by Khosrow I.",
+  "importance": 5
+ },
+ {
+  "key": "closure-of-the-athenian-schools",
+  "type": "law",
+  "title": "Ban on pagan teaching (529)",
+  "time": "529..",
+  "summary": "Justinian's law forbidding pagans to teach, which ended the Platonic Academy at Athens.",
+  "importance": 5
+ },
+ {
+  "key": "theotokos",
+  "type": "concept",
+  "title": "Three Chapters controversy",
+  "time": "543..",
+  "summary": "Dispute over Justinian's condemnation of writings of three theologians to win back the miaphysites.",
+  "importance": 4
  }
 ]

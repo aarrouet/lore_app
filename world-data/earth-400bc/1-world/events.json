@@ -24251,5 +24251,3793 @@
   "starts": [
    "rouran-khaganate"
   ]
+ },
+ {
+  "key": "sixth-century-ad",
+  "type": "era",
+  "title": "The Sixth Century AD",
+  "time": "501..600",
+  "summary": "The century of Justinian's reconquests and the plague, the Turkic empire, the Sui reunification of China, the birth of Muhammad and the coming of Buddhism to Japan.",
+  "importance": 10
+ },
+ {
+  "key": "age-of-justinian",
+  "type": "era",
+  "title": "Age of Justinian",
+  "time": "527..565",
+  "summary": "The reign of Justinian I: codified law, Hagia Sophia, the reconquest of Africa and Italy, and the first plague pandemic.",
+  "importance": 8
+ },
+ {
+  "key": "asuka-period",
+  "type": "era",
+  "title": "Asuka period",
+  "time": "538..710",
+  "summary": "Period of Japanese history from the arrival of Buddhism to the move to Nara, named after the royal seat at Asuka.",
+  "importance": 7
+ },
+ {
+  "key": "tikal-hiatus",
+  "type": "era",
+  "title": "Tikal hiatus",
+  "time": "562..692",
+  "summary": "Period after Tikal's defeat in 562 when its kings raised no dated monuments, while the Snake kingdom dominated the lowlands.",
+  "importance": 5
+ },
+ {
+  "key": "sui-reunification",
+  "type": "era",
+  "title": "Sui dynasty",
+  "time": "581..618",
+  "summary": "The short dynasty that reunited China after nearly three centuries of division.",
+  "importance": 7
+ },
+ {
+  "key": "battle-of-mount-badon",
+  "type": "event",
+  "title": "Battle of Mount Badon",
+  "time": "c.500",
+  "summary": "Victory of the Britons over the Saxons, which Gildas says began a generation of peace; later legend gave it to Arthur.",
+  "importance": 6,
+  "status": "draft",
+  "location": "mount-badon",
+  "sides": [
+   {
+    "name": "Britons",
+    "result": "won"
+   },
+   {
+    "name": "Saxons",
+    "result": "lost"
+   }
+  ],
+  "body": "Gildas, writing about forty years later, gives no general's name and no place. Dates proposed range from about 490 to 518, and the site is unknown."
+ },
+ {
+  "key": "battle-of-vouille",
+  "type": "event",
+  "title": "Battle of Vouillé",
+  "time": "507",
+  "summary": "Clovis defeated and killed the Visigothic king Alaric II near Poitiers, winning Aquitaine for the Franks.",
+  "importance": 8,
+  "location": "vouille",
+  "participants": [
+   {
+    "key": "clovis-i",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "alaric-ii",
+    "role": "commander",
+    "side": "Visigoths",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Visigoths",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "salic-law-issued",
+  "type": "event",
+  "title": "Clovis issues the Salic law",
+  "time": "c.507..511",
+  "summary": "The law of the Salian Franks was written down in Latin under Clovis.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "clovis-i",
+    "role": "ruler"
+   }
+  ],
+  "things": [
+   {
+    "key": "salic-law",
+    "role": "subject"
+   }
+  ]
+ },
+ {
+  "key": "death-of-clovis",
+  "type": "event",
+  "title": "Death of Clovis",
+  "time": "511-11-29",
+  "summary": "Clovis died at Paris and his four sons divided the Frankish kingdom among them.",
+  "importance": 7,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "clovis-i",
+    "role": "the person"
+   },
+   {
+    "key": "theuderic-i",
+    "role": "heir"
+   },
+   {
+    "key": "chlodomer",
+    "role": "heir"
+   },
+   {
+    "key": "childebert-i",
+    "role": "heir"
+   },
+   {
+    "key": "chlothar-i",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-vezeronce",
+  "type": "event",
+  "title": "Battle of Vézeronce",
+  "time": "524-06-25",
+  "summary": "The Burgundians under Godomar beat the Franks and killed King Chlodomer.",
+  "importance": 4,
+  "location": "sapaudia",
+  "participants": [
+   {
+    "key": "godomar",
+    "role": "commander",
+    "side": "Burgundians",
+    "outcome": "won"
+   },
+   {
+    "key": "chlodomer",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Burgundians",
+    "result": "won"
+   },
+   {
+    "name": "Franks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "frankish-conquest-of-thuringia",
+  "type": "event",
+  "title": "Frankish conquest of Thuringia",
+  "time": "531",
+  "summary": "Theuderic I and Chlothar I destroyed the Thuringian kingdom; Chlothar carried off the princess Radegund.",
+  "importance": 5,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "theuderic-i",
+    "role": "commander",
+    "side": "Franks"
+   },
+   {
+    "key": "chlothar-i",
+    "role": "commander",
+    "side": "Franks"
+   },
+   {
+    "key": "radegund",
+    "role": "captive"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Thuringians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "frankish-conquest-of-burgundy",
+  "type": "event",
+  "title": "Frankish war on the Burgundians",
+  "time": "532..534",
+  "summary": "The sons of Clovis conquered the Burgundian kingdom and divided it.",
+  "importance": 6,
+  "location": "sapaudia",
+  "participants": [
+   {
+    "key": "childebert-i",
+    "role": "commander",
+    "side": "Franks"
+   },
+   {
+    "key": "chlothar-i",
+    "role": "commander",
+    "side": "Franks"
+   },
+   {
+    "key": "theudebert-i",
+    "role": "commander",
+    "side": "Franks"
+   },
+   {
+    "key": "godomar",
+    "role": "commander",
+    "side": "Burgundians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Burgundians",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "burgundian-kingdom"
+  ]
+ },
+ {
+  "key": "murder-of-galswintha",
+  "type": "event",
+  "title": "Murder of Galswintha",
+  "time": "568",
+  "summary": "Queen Galswintha was strangled in bed, at Fredegund's instigation, and Chilperic married Fredegund; Brunhilda swore revenge.",
+  "importance": 5,
+  "location": "soissons",
+  "participants": [
+   {
+    "key": "galswintha",
+    "role": "victim"
+   },
+   {
+    "key": "chilperic-i",
+    "role": "accused"
+   },
+   {
+    "key": "fredegund",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "merovingian-civil-wars",
+  "type": "event",
+  "title": "War of Brunhilda and Fredegund",
+  "time": "568..613",
+  "summary": "Forty years of civil war among the Frankish kings, driven by the feud of the queens Brunhilda and Fredegund.",
+  "importance": 7,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "brunhilda",
+    "role": "leader",
+    "side": "Austrasia"
+   },
+   {
+    "key": "fredegund",
+    "role": "leader",
+    "side": "Neustria"
+   },
+   {
+    "key": "sigebert-i",
+    "role": "commander",
+    "side": "Austrasia"
+   },
+   {
+    "key": "chilperic-i",
+    "role": "commander",
+    "side": "Neustria"
+   },
+   {
+    "key": "guntram",
+    "role": "mediator"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Austrasia and Burgundy"
+   },
+   {
+    "name": "Neustria",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-sigebert",
+  "type": "event",
+  "title": "Murder of Sigebert I",
+  "time": "575",
+  "summary": "Sigebert, about to be raised on a shield as king of Neustria, was stabbed by two slaves sent by Fredegund.",
+  "importance": 5,
+  "location": "northern-gaul",
+  "parent": "merovingian-civil-wars",
+  "participants": [
+   {
+    "key": "sigebert-i",
+    "role": "victim"
+   },
+   {
+    "key": "fredegund",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-chilperic",
+  "type": "event",
+  "title": "Murder of Chilperic I",
+  "time": "584-09",
+  "summary": "Chilperic was stabbed returning from a hunt at Chelles; the killer was never found.",
+  "importance": 5,
+  "location": "northern-gaul",
+  "parent": "merovingian-civil-wars",
+  "participants": [
+   {
+    "key": "chilperic-i",
+    "role": "victim"
+   },
+   {
+    "key": "fredegund",
+    "role": "accused"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-andelot",
+  "type": "event",
+  "title": "Treaty of Andelot",
+  "time": "587-11-30",
+  "summary": "Guntram adopted his nephew Childebert II as heir and fixed the shares of the Frankish kingdoms with Brunhilda.",
+  "importance": 5,
+  "location": "gaul",
+  "parent": "merovingian-civil-wars",
+  "participants": [
+   {
+    "key": "guntram",
+    "role": "signatory"
+   },
+   {
+    "key": "childebert-ii",
+    "role": "signatory"
+   },
+   {
+    "key": "brunhilda",
+    "role": "signatory"
+   },
+   {
+    "key": "gregory-of-tours",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "columbanus-founds-luxeuil",
+  "type": "event",
+  "title": "Columbanus founds Luxeuil",
+  "time": "c.590",
+  "summary": "The Irish monk Columbanus founded the monastery of Luxeuil in the Vosges, source of dozens of later houses.",
+  "importance": 5,
+  "location": "luxeuil",
+  "participants": [
+   {
+    "key": "columbanus",
+    "role": "founder"
+   },
+   {
+    "key": "guntram",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "gregory-writes-the-histories",
+  "type": "event",
+  "title": "Gregory of Tours finishes his Histories",
+  "time": "c.594",
+  "summary": "Gregory completed his Ten Books of Histories shortly before his death.",
+  "importance": 5,
+  "location": "tours",
+  "participants": [
+   {
+    "key": "gregory-of-tours",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "history-of-the-franks",
+    "role": "subject"
+   }
+  ]
+ },
+ {
+  "key": "byzantine-expedition-to-spain",
+  "type": "event",
+  "title": "Byzantine expedition to Spain",
+  "time": "552..555",
+  "summary": "Justinian sent troops to help the rebel Athanagild against King Agila, and kept a province on the south-east coast.",
+  "importance": 5,
+  "location": "carthago-nova",
+  "participants": [
+   {
+    "key": "athanagild",
+    "role": "ally",
+    "side": "Rebels and Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "agila-i",
+    "role": "commander",
+    "side": "Agila",
+    "outcome": "lost"
+   },
+   {
+    "key": "justinian-i",
+    "role": "ruler",
+    "side": "Rebels and Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rebels and Rome",
+    "result": "won"
+   },
+   {
+    "name": "Agila",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-hermenegild",
+  "type": "event",
+  "title": "Revolt of Hermenegild",
+  "time": "579..584",
+  "summary": "Leovigild's Catholic son Hermenegild rebelled at Seville; his father besieged and captured him, and he was killed in 585.",
+  "importance": 6,
+  "location": "seville",
+  "participants": [
+   {
+    "key": "hermenegild",
+    "role": "leader",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "leovigild",
+    "role": "opponent",
+    "side": "King",
+    "outcome": "won"
+   },
+   {
+    "key": "leander-of-seville",
+    "role": "supporter",
+    "side": "Rebels"
+   }
+  ],
+  "sides": [
+   {
+    "name": "King",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "leovigild-conquers-the-sueves",
+  "type": "event",
+  "title": "Leovigild conquers the Sueves",
+  "time": "585",
+  "summary": "Leovigild deposed the usurper Andeca and annexed the Suebic kingdom of Galicia.",
+  "importance": 6,
+  "location": "gallaecia",
+  "participants": [
+   {
+    "key": "leovigild",
+    "role": "conqueror"
+   },
+   {
+    "key": "andeca",
+    "role": "deposed"
+   }
+  ],
+  "ends": [
+   "suebic-kingdom"
+  ]
+ },
+ {
+  "key": "third-council-of-toledo",
+  "type": "event",
+  "title": "Third Council of Toledo",
+  "time": "589-05-10",
+  "summary": "King Reccared and the Gothic nobles and bishops renounced Arianism and accepted the Catholic faith.",
+  "importance": 8,
+  "location": "toledo",
+  "participants": [
+   {
+    "key": "reccared-i",
+    "role": "convener"
+   },
+   {
+    "key": "leander-of-seville",
+    "role": "president"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-reccared",
+  "type": "event",
+  "title": "Conversion of the Visigoths",
+  "time": "587..589",
+  "summary": "Reccared was received into the Catholic church in 587, and the Visigothic people followed at Toledo in 589.",
+  "importance": 7,
+  "location": "toledo",
+  "participants": [
+   {
+    "key": "reccared-i",
+    "role": "convert"
+   },
+   {
+    "key": "leander-of-seville",
+    "role": "missionary"
+   }
+  ]
+ },
+ {
+  "key": "ida-takes-bamburgh",
+  "type": "event",
+  "title": "Ida takes Bamburgh",
+  "time": "547",
+  "summary": "According to Bede, Ida began to reign in 547 and fortified Bamburgh, founding Bernicia.",
+  "importance": 4,
+  "location": "bamburgh",
+  "participants": [
+   {
+    "key": "ida-of-bernicia",
+    "role": "ruler"
+   }
+  ],
+  "starts": [
+   "bernicia"
+  ]
+ },
+ {
+  "key": "columba-founds-iona",
+  "type": "event",
+  "title": "Columba founds Iona",
+  "time": "563",
+  "summary": "Columba sailed from Ireland with twelve companions and founded the monastery of Iona, from which the Picts and Northumbrians were converted.",
+  "importance": 7,
+  "location": "iona",
+  "participants": [
+   {
+    "key": "columba",
+    "role": "founder"
+   },
+   {
+    "key": "aedan-mac-gabrain",
+    "role": "patron"
+   }
+  ],
+  "body": "Later tradition said he left in penance for the battle of Cúl Dreimne (561), fought by his kin."
+ },
+ {
+  "key": "battle-of-dyrham",
+  "type": "event",
+  "title": "Battle of Dyrham",
+  "time": "577",
+  "summary": "The West Saxons under Ceawlin killed three British kings and took Gloucester, Cirencester and Bath, cutting off the Britons of Wales from Cornwall.",
+  "importance": 5,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "ceawlin-of-wessex",
+    "role": "commander",
+    "side": "West Saxons",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "West Saxons",
+    "result": "won"
+   },
+   {
+    "name": "Britons",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "gregorian-mission",
+  "type": "event",
+  "title": "Gregorian mission to England",
+  "time": "597..604",
+  "summary": "Pope Gregory sent Augustine and forty monks to Kent, where King Æthelberht was baptised and the see of Canterbury founded.",
+  "importance": 8,
+  "location": "canterbury",
+  "participants": [
+   {
+    "key": "augustine-of-canterbury",
+    "role": "missionary"
+   },
+   {
+    "key": "pope-gregory-i",
+    "role": "sponsor"
+   },
+   {
+    "key": "aethelberht-of-kent",
+    "role": "convert"
+   },
+   {
+    "key": "bertha-of-kent",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "death-of-columba",
+  "type": "event",
+  "title": "Death of Columba",
+  "time": "597-06-11",
+  "summary": "Columba died at Iona at the altar, in the year of Augustine's arrival.",
+  "importance": 5,
+  "location": "iona",
+  "participants": [
+   {
+    "key": "columba",
+    "role": "the person"
+   }
+  ]
+ },
+ {
+  "key": "anastasian-war",
+  "type": "event",
+  "title": "Anastasian War",
+  "time": "502..506",
+  "summary": "Kavad I invaded Roman Mesopotamia and took Amida; after four years a truce restored the frontier.",
+  "importance": 6,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "kavad-i",
+    "role": "commander",
+    "side": "Persia"
+   },
+   {
+    "key": "anastasius-i",
+    "role": "ruler",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia"
+   },
+   {
+    "name": "Rome"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-amida-502",
+  "type": "event",
+  "title": "Siege of Amida (502–503)",
+  "time": "502-10..503-01",
+  "summary": "Kavad took Amida after a three-month siege, massacring its people.",
+  "importance": 5,
+  "location": "amida",
+  "parent": "anastasian-war",
+  "participants": [
+   {
+    "key": "kavad-i",
+    "role": "commander",
+    "side": "Persia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-dara",
+  "type": "event",
+  "title": "Building of Dara",
+  "time": "505..507",
+  "summary": "Anastasius built the great fortress of Dara facing Nisibis to guard the frontier.",
+  "importance": 5,
+  "location": "dara",
+  "participants": [
+   {
+    "key": "anastasius-i",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-vitalian",
+  "type": "event",
+  "title": "Revolt of Vitalian",
+  "time": "513..515",
+  "summary": "The general Vitalian rose in Thrace for the Chalcedonian faith and three times marched on Constantinople; his fleet was burned in 515.",
+  "importance": 5,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "vitalian",
+    "role": "leader",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "anastasius-i",
+    "role": "opponent",
+    "side": "Empire",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Empire",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-justin-i",
+  "type": "event",
+  "title": "Accession of Justin I",
+  "time": "518-07-12",
+  "summary": "On Anastasius' death the guards proclaimed their commander Justin emperor.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "justin-i",
+    "role": "ruler"
+   },
+   {
+    "key": "justinian-i",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "end-of-the-acacian-schism",
+  "type": "event",
+  "title": "End of the Acacian schism",
+  "time": "519-03",
+  "summary": "Justin I and the patriarch of Constantinople accepted Pope Hormisdas' formula, ending a 35-year break with Rome.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "justin-i",
+    "role": "ruler"
+   },
+   {
+    "key": "justinian-i",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "iberian-war",
+  "type": "event",
+  "title": "Iberian War",
+  "time": "526..532",
+  "summary": "War over Lazica and Iberia in the Caucasus, in which Belisarius made his name.",
+  "importance": 6,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "ruler",
+    "side": "Rome"
+   },
+   {
+    "key": "kavad-i",
+    "role": "ruler",
+    "side": "Persia"
+   },
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome"
+   },
+   {
+    "name": "Persia"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-dara",
+  "type": "event",
+  "title": "Battle of Dara",
+  "time": "530-06",
+  "summary": "Belisarius, behind a ditch, defeated a larger Persian army under Perozes in front of Dara.",
+  "importance": 6,
+  "location": "dara",
+  "parent": "iberian-war",
+  "participants": [
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 25000
+   },
+   {
+    "name": "Persia",
+    "result": "lost",
+    "forces": 50000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-callinicum",
+  "type": "event",
+  "title": "Battle of Callinicum",
+  "time": "531-04-21",
+  "summary": "On Easter Day the Persians and their Lakhmid allies defeated Belisarius on the Euphrates.",
+  "importance": 5,
+  "location": "callinicum",
+  "parent": "iberian-war",
+  "participants": [
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "lost"
+   },
+   {
+    "key": "al-mundhir-iii",
+    "role": "commander",
+    "side": "Persia",
+    "outcome": "won"
+   },
+   {
+    "key": "al-harith-ibn-jabalah",
+    "role": "commander",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "eternal-peace",
+  "type": "event",
+  "title": "Eternal Peace",
+  "time": "532-09",
+  "summary": "Justinian paid Khosrow I 11,000 pounds of gold for a peace 'without end', freeing his armies for the west.",
+  "importance": 6,
+  "location": "mesopotamia",
+  "parent": "iberian-war",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "signatory"
+   },
+   {
+    "key": "khosrow-i",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "code-of-justinian",
+  "type": "event",
+  "title": "Code of Justinian published",
+  "time": "529-04-09",
+  "summary": "The first Code of Justinian, a collection of imperial laws, came into force; the Digest and Institutes followed in 533 and the revised Code in 534.",
+  "importance": 8,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "ruler"
+   },
+   {
+    "key": "tribonian",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "corpus-juris-civilis",
+    "role": "subject"
+   }
+  ]
+ },
+ {
+  "key": "justinian-bans-pagan-teaching",
+  "type": "event",
+  "title": "Justinian bans pagan teaching",
+  "time": "529",
+  "summary": "A law barred pagans from teaching; the Platonic Academy of Athens closed and its last philosophers left for Persia in 531.",
+  "importance": 6,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "ruler"
+   },
+   {
+    "key": "damascius",
+    "role": "victim"
+   },
+   {
+    "key": "simplicius",
+    "role": "victim"
+   }
+  ],
+  "things": [
+   {
+    "key": "closure-of-the-athenian-schools",
+    "role": "subject"
+   }
+  ],
+  "ends": [
+   "academy"
+  ]
+ },
+ {
+  "key": "nika-riot",
+  "type": "event",
+  "title": "Nika riot",
+  "time": "532-01-15..532-01-20",
+  "summary": "The Blue and Green factions united against Justinian, burned the city centre and crowned Hypatius; Belisarius and Narses massacred some 30,000 in the Hippodrome.",
+  "importance": 8,
+  "location": "hippodrome-of-constantinople",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "ruler",
+    "side": "Emperor",
+    "outcome": "won"
+   },
+   {
+    "key": "theodora",
+    "role": "supporter",
+    "side": "Emperor"
+   },
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Emperor"
+   },
+   {
+    "key": "narses",
+    "role": "commander",
+    "side": "Emperor"
+   },
+   {
+    "key": "hypatius",
+    "role": "figurehead",
+    "side": "Rioters",
+    "outcome": "executed"
+   },
+   {
+    "key": "john-the-cappadocian",
+    "role": "target"
+   },
+   {
+    "key": "tribonian",
+    "role": "target"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Emperor",
+    "result": "won"
+   },
+   {
+    "name": "Rioters",
+    "result": "lost"
+   }
+  ],
+  "body": "The riot began at the races when the emperor refused to pardon two murderers, one Blue and one Green. The crowds chanted 'Nika!' ('Conquer!') and set fire to the Chalke gate, the senate house and the first Hagia Sophia, and demanded the dismissal of [[john-the-cappadocian]] and [[tribonian]]. Justinian dismissed them in vain; on 18 January (Julian) the rioters crowned [[hypatius]] in the Hippodrome.\n\nAccording to [[procopius]], Justinian was ready to flee when [[theodora]] declared that she would not live to be called anything but empress. [[narses]] bribed the Blues to leave, and [[belisarius]] and Mundus led their troops into the Hippodrome and killed everyone left inside. Hypatius was executed the next day."
+ },
+ {
+  "key": "building-of-hagia-sophia",
+  "type": "event",
+  "title": "Building of Hagia Sophia",
+  "time": "532-02-25..537-12-29",
+  "summary": "Justinian rebuilt the burned cathedral on a revolutionary plan, a vast dome on pendentives designed by Anthemius and Isidore, consecrated in December 537.",
+  "importance": 9,
+  "location": "hagia-sophia",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "builder"
+   },
+   {
+    "key": "anthemius-of-tralles",
+    "role": "architect"
+   },
+   {
+    "key": "isidore-of-miletus",
+    "role": "architect"
+   }
+  ],
+  "body": "Ten thousand workers finished the church in under six years. At the consecration Justinian is said to have exclaimed, 'Solomon, I have outdone you!' The first dome collapsed after earthquakes in 558 and was rebuilt higher by Isidore the Younger in 562."
+ },
+ {
+  "key": "vandalic-war",
+  "type": "event",
+  "title": "Vandalic War",
+  "time": "533-06..534-03",
+  "summary": "Belisarius landed in Africa with 15,000 men, took Carthage and destroyed the Vandal kingdom in three months.",
+  "importance": 8,
+  "location": "carthaginian-africa",
+  "participants": [
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "gelimer",
+    "role": "ruler",
+    "side": "Vandals",
+    "outcome": "lost"
+   },
+   {
+    "key": "justinian-i",
+    "role": "ruler",
+    "side": "Rome"
+   },
+   {
+    "key": "procopius",
+    "role": "witness",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 15000
+   },
+   {
+    "name": "Vandals",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "vandal-kingdom"
+  ]
+ },
+ {
+  "key": "battle-of-ad-decimum",
+  "type": "event",
+  "title": "Battle of Ad Decimum",
+  "time": "533-09-15",
+  "summary": "At the tenth milestone from Carthage, Belisarius scattered Gelimer's converging columns and entered Carthage two days later.",
+  "importance": 6,
+  "location": "ad-decimum",
+  "parent": "vandalic-war",
+  "participants": [
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "gelimer",
+    "role": "commander",
+    "side": "Vandals",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Vandals",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tricamarum",
+  "type": "event",
+  "title": "Battle of Tricamarum",
+  "time": "533-12",
+  "summary": "Belisarius' cavalry broke the last Vandal army; Gelimer fled to the mountains and surrendered in March 534.",
+  "importance": 6,
+  "location": "tricamarum",
+  "parent": "vandalic-war",
+  "participants": [
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "gelimer",
+    "role": "commander",
+    "side": "Vandals",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Vandals",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-amalasuntha",
+  "type": "event",
+  "title": "Murder of Amalasuntha",
+  "time": "535-05-02",
+  "summary": "Theodahad had his cousin Amalasuntha strangled in her bath on an island in Lake Bolsena, giving Justinian his cause for war.",
+  "importance": 6,
+  "location": "etruria",
+  "participants": [
+   {
+    "key": "amalasuntha",
+    "role": "victim"
+   },
+   {
+    "key": "theodahad",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "gothic-war-535-554",
+  "type": "event",
+  "title": "Gothic War",
+  "time": "535..554",
+  "summary": "Justinian's twenty-year war to retake Italy from the Ostrogoths, which ruined the peninsula.",
+  "importance": 9,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "ruler",
+    "side": "Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "narses",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "witiges",
+    "role": "ruler",
+    "side": "Ostrogoths"
+   },
+   {
+    "key": "totila",
+    "role": "ruler",
+    "side": "Ostrogoths"
+   },
+   {
+    "key": "teia",
+    "role": "ruler",
+    "side": "Ostrogoths",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Ostrogoths",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "ostrogothic-kingdom"
+  ],
+  "causes": [
+   "murder-of-amalasuntha"
+  ],
+  "body": "[[belisarius]] took Sicily in 535 and Naples and [[rome]] in 536, held Rome against [[witiges]] through a year-long siege, and in 540 entered [[ravenna]] by a trick, the Goths having offered him the western throne. Recalled to face Persia, he left the war half finished.\n\nUnder [[totila]] the Goths reconquered almost all Italy in the 540s, taking Rome twice. The [[plague-of-justinian|plague]] and lack of money starved the imperial effort, until in 551 Justinian gave [[narses]] a great army of Lombards, Heruls and Huns. He destroyed Totila at [[battle-of-taginae|Taginae]] in 552 and [[teia]] at [[battle-of-mons-lactarius|Mons Lactarius]], and beat a Frankish and Alamannic invasion at Casilinum in 554. The Pragmatic Sanction of 554 restored Roman government, but Italy was exhausted, and the Lombards invaded fourteen years later."
+ },
+ {
+  "key": "siege-of-rome-537",
+  "type": "event",
+  "title": "Siege of Rome (537–538)",
+  "time": "537-03..538-03",
+  "summary": "Witiges besieged Belisarius in Rome for a year, cutting the aqueducts, and withdrew when Roman reinforcements arrived.",
+  "importance": 7,
+  "location": "rome",
+  "parent": "gothic-war-535-554",
+  "participants": [
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "witiges",
+    "role": "commander",
+    "side": "Ostrogoths",
+    "outcome": "lost"
+   },
+   {
+    "key": "procopius",
+    "role": "witness",
+    "side": "Rome"
+   },
+   {
+    "key": "antonina",
+    "role": "witness",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Ostrogoths",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "surrender-of-ravenna",
+  "type": "event",
+  "title": "Surrender of Ravenna",
+  "time": "540-05",
+  "summary": "Witiges surrendered Ravenna to Belisarius, whom the Goths believed would become their emperor.",
+  "importance": 6,
+  "location": "ravenna",
+  "parent": "gothic-war-535-554",
+  "participants": [
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "witiges",
+    "role": "commander",
+    "side": "Ostrogoths",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Ostrogoths",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "totila-takes-rome",
+  "type": "event",
+  "title": "Totila takes Rome (546)",
+  "time": "546-12-19",
+  "summary": "Totila entered starving Rome through a gate opened by Isaurian guards and stripped it of people.",
+  "importance": 6,
+  "location": "rome",
+  "parent": "gothic-war-535-554",
+  "participants": [
+   {
+    "key": "totila",
+    "role": "commander",
+    "side": "Ostrogoths",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ostrogoths",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-taginae",
+  "type": "event",
+  "title": "Battle of Taginae",
+  "time": "552-07-01",
+  "summary": "Narses' dismounted Lombards and Heruls and his archers destroyed Totila's army in the Apennines; Totila was mortally wounded.",
+  "importance": 7,
+  "location": "taginae",
+  "parent": "gothic-war-535-554",
+  "participants": [
+   {
+    "key": "narses",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "totila",
+    "role": "commander",
+    "side": "Ostrogoths",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won",
+    "forces": 30000
+   },
+   {
+    "name": "Ostrogoths",
+    "result": "lost",
+    "forces": 15000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mons-lactarius",
+  "type": "event",
+  "title": "Battle of Mons Lactarius",
+  "time": "552-10",
+  "summary": "The last Gothic king, Teia, fell after two days of fighting below Vesuvius; the Goths agreed to leave Italy.",
+  "importance": 6,
+  "location": "mons-lactarius",
+  "parent": "gothic-war-535-554",
+  "participants": [
+   {
+    "key": "narses",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "teia",
+    "role": "commander",
+    "side": "Ostrogoths",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Ostrogoths",
+    "result": "lost"
+   }
+  ],
+  "body": "Procopius dates the battle to 552; some historians prefer early 553."
+ },
+ {
+  "key": "plague-of-justinian",
+  "type": "event",
+  "title": "Plague of Justinian",
+  "time": "541..549",
+  "summary": "The first pandemic of bubonic plague reached Egypt in 541 and Constantinople in 542, killing perhaps a quarter of the Mediterranean population, and returned for two centuries.",
+  "importance": 10,
+  "location": "pelusium",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "victim"
+   },
+   {
+    "key": "procopius",
+    "role": "witness"
+   },
+   {
+    "key": "john-of-ephesus",
+    "role": "witness"
+   }
+  ],
+  "places": [
+   {
+    "key": "byzantium",
+    "role": "struck"
+   },
+   {
+    "key": "alexandria",
+    "role": "struck"
+   },
+   {
+    "key": "antioch",
+    "role": "struck"
+   },
+   {
+    "key": "rome",
+    "role": "struck"
+   }
+  ],
+  "body": "[[procopius]] saw it in Constantinople, where at its height he says 10,000 died a day; bodies were stacked in the towers of the walls. [[john-of-ephesus]] described empty villages and unharvested fields. [[justinian-i]] himself fell ill and recovered.\n\nAncient DNA from graves in Bavaria and elsewhere has confirmed that the bacterium was Yersinia pestis. The death toll is debated, from a few per cent to a third or more of the population."
+ },
+ {
+  "key": "persian-capture-of-antioch-540",
+  "type": "event",
+  "title": "Persian capture of Antioch (540)",
+  "time": "540-06",
+  "summary": "Khosrow I broke the Eternal Peace, stormed and burned Antioch and deported its people to a new city near Ctesiphon.",
+  "importance": 7,
+  "location": "antioch",
+  "parent": "lazic-war",
+  "participants": [
+   {
+    "key": "khosrow-i",
+    "role": "commander",
+    "side": "Persia",
+    "outcome": "won"
+   },
+   {
+    "key": "justinian-i",
+    "role": "ruler",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "lazic-war",
+  "type": "event",
+  "title": "Lazic War",
+  "time": "540..562",
+  "summary": "Twenty years of war between Rome and Persia, centred on Lazica on the Black Sea.",
+  "importance": 6,
+  "location": "caucasus",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "ruler",
+    "side": "Rome"
+   },
+   {
+    "key": "khosrow-i",
+    "role": "ruler",
+    "side": "Persia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome"
+   },
+   {
+    "name": "Persia"
+   }
+  ],
+  "body": "The raid on Antioch in 540 opened the war, which then moved to Lazica (Colchis)."
+ },
+ {
+  "key": "silkworms-reach-constantinople",
+  "type": "event",
+  "title": "Silkworms reach Constantinople",
+  "time": "c.552",
+  "summary": "Monks smuggled silkworm eggs from Central Asia to Justinian in hollow canes, founding Byzantine silk production.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "patron"
+   },
+   {
+    "key": "procopius",
+    "role": "witness"
+   }
+  ],
+  "things": [
+   {
+    "key": "silkworm-smuggling",
+    "role": "subject"
+   },
+   {
+    "key": "silkworm",
+    "role": "subject"
+   }
+  ]
+ },
+ {
+  "key": "second-council-of-constantinople",
+  "type": "event",
+  "title": "Second Council of Constantinople",
+  "time": "553-05-07..553-06-04",
+  "summary": "The fifth ecumenical council condemned the Three Chapters to conciliate the miaphysites; Pope Vigilius, detained in the city, gave in.",
+  "importance": 7,
+  "location": "hagia-sophia",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "convener"
+   },
+   {
+    "key": "pope-vigilius",
+    "role": "participant"
+   }
+  ],
+  "things": [
+   {
+    "key": "theotokos",
+    "role": "subject"
+   }
+  ]
+ },
+ {
+  "key": "fifty-years-peace",
+  "type": "event",
+  "title": "Fifty Years' Peace",
+  "time": "562",
+  "summary": "Rome agreed to pay Persia a yearly tribute and Persia left Lazica, in a peace meant to last fifty years.",
+  "importance": 6,
+  "location": "dara",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "signatory"
+   },
+   {
+    "key": "khosrow-i",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "kutrigur-invasion-559",
+  "type": "event",
+  "title": "Kutrigur invasion of 559",
+  "time": "559",
+  "summary": "Kutrigur Huns and Slavs crossed the frozen Danube and reached the walls of Constantinople; the aged Belisarius drove them off with 300 veterans.",
+  "importance": 5,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "belisarius",
+    "role": "commander",
+    "side": "Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "justinian-i",
+    "role": "ruler",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Kutrigurs",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-justinian",
+  "type": "event",
+  "title": "Death of Justinian",
+  "time": "565-11-16",
+  "summary": "Justinian died at about 83 and was succeeded by his nephew Justin II.",
+  "importance": 8,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "justinian-i",
+    "role": "the person"
+   },
+   {
+    "key": "justin-ii",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "turkic-embassy-568",
+  "type": "event",
+  "title": "Turkic embassy to Constantinople",
+  "time": "568",
+  "summary": "The Sogdian Maniakh came from Istämi to offer silk and an alliance against Persia; Zemarchus returned the embassy to the Altai in 569.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "maniakh",
+    "role": "envoy"
+   },
+   {
+    "key": "justin-ii",
+    "role": "ruler"
+   },
+   {
+    "key": "istami",
+    "role": "sender"
+   },
+   {
+    "key": "zemarchus",
+    "role": "envoy"
+   }
+  ]
+ },
+ {
+  "key": "roman-persian-war-572",
+  "type": "event",
+  "title": "Roman–Persian War of 572–591",
+  "time": "572..591",
+  "summary": "Justin II refused tribute and attacked Persia; the war dragged on for twenty years until Maurice restored Khosrow II.",
+  "importance": 7,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "justin-ii",
+    "role": "ruler",
+    "side": "Rome"
+   },
+   {
+    "key": "tiberius-ii",
+    "role": "ruler",
+    "side": "Rome"
+   },
+   {
+    "key": "maurice",
+    "role": "commander",
+    "side": "Rome"
+   },
+   {
+    "key": "khosrow-i",
+    "role": "ruler",
+    "side": "Persia"
+   },
+   {
+    "key": "hormizd-iv",
+    "role": "ruler",
+    "side": "Persia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome",
+    "result": "won"
+   },
+   {
+    "name": "Persia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-dara-573",
+  "type": "event",
+  "title": "Persian capture of Dara",
+  "time": "573-11",
+  "summary": "Khosrow I took Dara after a six-month siege; the news drove Justin II mad.",
+  "importance": 6,
+  "location": "dara",
+  "parent": "roman-persian-war-572",
+  "participants": [
+   {
+    "key": "khosrow-i",
+    "role": "commander",
+    "side": "Persia",
+    "outcome": "won"
+   },
+   {
+    "key": "justin-ii",
+    "role": "ruler",
+    "side": "Rome"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "avar-siege-of-sirmium",
+  "type": "event",
+  "title": "Avar siege of Sirmium",
+  "time": "580..582",
+  "summary": "Bayan besieged and starved Sirmium until Tiberius II surrendered it.",
+  "importance": 6,
+  "location": "sirmium",
+  "participants": [
+   {
+    "key": "bayan-i",
+    "role": "commander",
+    "side": "Avars",
+    "outcome": "won"
+   },
+   {
+    "key": "tiberius-ii",
+    "role": "ruler",
+    "side": "Rome",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Avars",
+    "result": "won"
+   },
+   {
+    "name": "Rome",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "slavic-settlement-of-the-balkans",
+  "type": "event",
+  "title": "Slavic settlement of the Balkans",
+  "time": "c.577..c.620",
+  "summary": "Slavs, often with the Avars, crossed the Danube in growing numbers and settled across the Balkans and Greece.",
+  "importance": 8,
+  "location": "illyria",
+  "participants": [
+   {
+    "key": "bayan-i",
+    "role": "overlord"
+   },
+   {
+    "key": "maurice",
+    "role": "opponent"
+   }
+  ],
+  "places": [
+   {
+    "key": "greece",
+    "role": "settled"
+   },
+   {
+    "key": "thrace",
+    "role": "raided"
+   },
+   {
+    "key": "sclavinia",
+    "role": "origin"
+   }
+  ]
+ },
+ {
+  "key": "persian-civil-war-590-591",
+  "type": "event",
+  "title": "Persian civil war (590–591)",
+  "time": "590..591",
+  "summary": "Bahram Chobin rebelled and seized the throne; Khosrow II fled to Roman territory and returned with Maurice's army.",
+  "importance": 6,
+  "location": "media",
+  "parent": "roman-persian-war-572",
+  "participants": [
+   {
+    "key": "bahram-chobin",
+    "role": "leader",
+    "side": "Bahram",
+    "outcome": "lost"
+   },
+   {
+    "key": "khosrow-ii",
+    "role": "leader",
+    "side": "Khosrow",
+    "outcome": "won"
+   },
+   {
+    "key": "maurice",
+    "role": "ally",
+    "side": "Khosrow"
+   },
+   {
+    "key": "hormizd-iv",
+    "role": "victim"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khosrow and Rome",
+    "result": "won"
+   },
+   {
+    "name": "Bahram",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-blarathon",
+  "type": "event",
+  "title": "Battle of Blarathon",
+  "time": "591",
+  "summary": "Roman and loyal Persian troops defeated Bahram Chobin near Ganzak, restoring Khosrow II.",
+  "importance": 5,
+  "location": "media",
+  "parent": "persian-civil-war-590-591",
+  "participants": [
+   {
+    "key": "khosrow-ii",
+    "role": "commander",
+    "side": "Khosrow and Rome",
+    "outcome": "won"
+   },
+   {
+    "key": "bahram-chobin",
+    "role": "commander",
+    "side": "Bahram",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khosrow and Rome",
+    "result": "won"
+   },
+   {
+    "name": "Bahram",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-591",
+  "type": "event",
+  "title": "Peace of 591",
+  "time": "591",
+  "summary": "Khosrow II ceded most of Armenia and Dara to Rome in thanks for his restoration.",
+  "importance": 6,
+  "location": "armenia",
+  "parent": "roman-persian-war-572",
+  "participants": [
+   {
+    "key": "maurice",
+    "role": "signatory"
+   },
+   {
+    "key": "khosrow-ii",
+    "role": "signatory"
+   }
+  ]
+ },
+ {
+  "key": "maurice-balkan-campaigns",
+  "type": "event",
+  "title": "Maurice's Balkan campaigns",
+  "time": "591..602",
+  "summary": "With Persia at peace, Maurice's armies fought the Avars and Slavs north of the Danube.",
+  "importance": 6,
+  "location": "danube",
+  "participants": [
+   {
+    "key": "maurice",
+    "role": "ruler",
+    "side": "Rome"
+   },
+   {
+    "key": "bayan-i",
+    "role": "ruler",
+    "side": "Avars"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rome"
+   },
+   {
+    "name": "Avars and Slavs"
+   }
+  ]
+ },
+ {
+  "key": "gregory-elected-pope",
+  "type": "event",
+  "title": "Gregory the Great becomes pope",
+  "time": "590-09-05",
+  "summary": "Gregory, a former prefect of Rome turned monk, was consecrated pope in a city struck by plague and floods.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-gregory-i",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "death-of-theodoric",
+  "type": "event",
+  "title": "Death of Theodoric the Great",
+  "time": "526-08-30",
+  "summary": "Theodoric died at Ravenna and was buried in his mausoleum; his grandson Athalaric succeeded under Amalasuntha's regency.",
+  "importance": 7,
+  "location": "ravenna",
+  "participants": [
+   {
+    "key": "theodoric-the-great",
+    "role": "the person"
+   },
+   {
+    "key": "athalaric",
+    "role": "heir"
+   },
+   {
+    "key": "amalasuntha",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-boethius",
+  "type": "event",
+  "title": "Execution of Boethius",
+  "time": "c.524",
+  "summary": "Accused of treason, Boethius was imprisoned near Pavia, wrote the Consolation of Philosophy, and was executed.",
+  "importance": 7,
+  "location": "pavia",
+  "participants": [
+   {
+    "key": "boethius",
+    "role": "the person"
+   },
+   {
+    "key": "theodoric-the-great",
+    "role": "executioner"
+   },
+   {
+    "key": "symmachus-senator",
+    "role": "relative"
+   }
+  ],
+  "things": [
+   {
+    "key": "consolation-of-philosophy",
+    "role": "result"
+   }
+  ]
+ },
+ {
+  "key": "benedict-founds-monte-cassino",
+  "type": "event",
+  "title": "Benedict founds Monte Cassino",
+  "time": "c.529",
+  "summary": "Benedict destroyed a temple of Apollo on Monte Cassino and founded the monastery for which he wrote his Rule.",
+  "importance": 8,
+  "location": "monte-cassino",
+  "participants": [
+   {
+    "key": "benedict-of-nursia",
+    "role": "founder"
+   },
+   {
+    "key": "scholastica",
+    "role": "supporter"
+   }
+  ],
+  "things": [
+   {
+    "key": "rule-of-saint-benedict",
+    "role": "result"
+   }
+  ]
+ },
+ {
+  "key": "dionysius-anno-domini",
+  "type": "event",
+  "title": "Dionysius introduces Anno Domini",
+  "time": "525",
+  "summary": "Dionysius Exiguus' Easter tables counted years from the incarnation of Christ, the origin of the AD era.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "dionysius-exiguus",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "anno-domini",
+    "role": "result"
+   }
+  ]
+ },
+ {
+  "key": "cassiodorus-founds-vivarium",
+  "type": "event",
+  "title": "Cassiodorus founds Vivarium",
+  "time": "c.554",
+  "summary": "Cassiodorus retired to his estate in Calabria and founded a monastery devoted to copying books.",
+  "importance": 5,
+  "location": "vivarium",
+  "participants": [
+   {
+    "key": "cassiodorus",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "lombard-avar-destruction-of-the-gepids",
+  "type": "event",
+  "title": "Lombard and Avar war on the Gepids",
+  "time": "567",
+  "summary": "Alboin's Lombards and Bayan's Avars destroyed the Gepid kingdom; Alboin killed King Cunimund and married his daughter Rosamund.",
+  "importance": 6,
+  "location": "dacia",
+  "participants": [
+   {
+    "key": "alboin",
+    "role": "commander",
+    "side": "Lombards and Avars",
+    "outcome": "won"
+   },
+   {
+    "key": "bayan-i",
+    "role": "ally",
+    "side": "Lombards and Avars",
+    "outcome": "won"
+   },
+   {
+    "key": "cunimund",
+    "role": "commander",
+    "side": "Gepids",
+    "outcome": "killed"
+   },
+   {
+    "key": "rosamund",
+    "role": "captive",
+    "side": "Gepids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Lombards and Avars",
+    "result": "won"
+   },
+   {
+    "name": "Gepids",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "gepids"
+  ]
+ },
+ {
+  "key": "lombard-invasion-of-italy",
+  "type": "event",
+  "title": "Lombard invasion of Italy",
+  "time": "568-04..572",
+  "summary": "Alboin led the Lombards, with Saxons and others, into Italy, taking the Po valley and much of the interior.",
+  "importance": 8,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "alboin",
+    "role": "leader"
+   },
+   {
+    "key": "narses",
+    "role": "opponent"
+   }
+  ],
+  "places": [
+   {
+    "key": "cisalpine-gaul",
+    "role": "conquered"
+   },
+   {
+    "key": "pavia",
+    "role": "besieged"
+   }
+  ],
+  "starts": [
+   "lombard-kingdom"
+  ]
+ },
+ {
+  "key": "siege-of-pavia",
+  "type": "event",
+  "title": "Siege of Pavia",
+  "time": "569..572",
+  "summary": "Pavia held out for three years against Alboin, then became the Lombard capital.",
+  "importance": 5,
+  "location": "pavia",
+  "parent": "lombard-invasion-of-italy",
+  "participants": [
+   {
+    "key": "alboin",
+    "role": "commander",
+    "side": "Lombards",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Lombards",
+    "result": "won"
+   },
+   {
+    "name": "Romans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-alboin",
+  "type": "event",
+  "title": "Murder of Alboin",
+  "time": "572-06-30",
+  "summary": "Alboin was murdered at Verona by his wife Rosamund's lover after forcing her, legend says, to drink from her father's skull.",
+  "importance": 6,
+  "location": "verona",
+  "participants": [
+   {
+    "key": "alboin",
+    "role": "victim"
+   },
+   {
+    "key": "rosamund",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "rule-of-the-dukes",
+  "type": "event",
+  "title": "Rule of the dukes",
+  "time": "574..584",
+  "summary": "After Cleph's murder the Lombard dukes ruled without a king for ten years, until Frankish and Byzantine attacks made them elect Authari.",
+  "importance": 5,
+  "location": "cisalpine-gaul",
+  "participants": [
+   {
+    "key": "cleph",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "massacre-of-najran",
+  "type": "event",
+  "title": "Massacre of Najran",
+  "time": "523",
+  "summary": "The Jewish king of Himyar, Yusuf Dhu Nuwas, took Christian Najran and put those who refused to convert to death.",
+  "importance": 7,
+  "location": "najran",
+  "participants": [
+   {
+    "key": "yusuf-dhu-nuwas",
+    "role": "persecutor"
+   }
+  ]
+ },
+ {
+  "key": "aksumite-conquest-of-himyar",
+  "type": "event",
+  "title": "Aksumite conquest of Himyar",
+  "time": "c.525",
+  "summary": "Kaleb of Aksum, with Roman ships, crossed the Red Sea, defeated and killed Dhu Nuwas and made Himyar a vassal.",
+  "importance": 7,
+  "location": "yemen",
+  "participants": [
+   {
+    "key": "kaleb-of-aksum",
+    "role": "commander",
+    "side": "Aksum",
+    "outcome": "won"
+   },
+   {
+    "key": "yusuf-dhu-nuwas",
+    "role": "commander",
+    "side": "Himyar",
+    "outcome": "killed"
+   },
+   {
+    "key": "justin-i",
+    "role": "ally",
+    "side": "Aksum"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aksum",
+    "result": "won"
+   },
+   {
+    "name": "Himyar",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "massacre-of-najran"
+  ]
+ },
+ {
+  "key": "abraha-seizes-yemen",
+  "type": "event",
+  "title": "Abraha seizes power in Yemen",
+  "time": "c.535",
+  "summary": "The Aksumite general Abraha overthrew the viceroy and ruled Yemen himself.",
+  "importance": 5,
+  "location": "sanaa",
+  "participants": [
+   {
+    "key": "abraha",
+    "role": "usurper"
+   },
+   {
+    "key": "sumyafa-ashwa",
+    "role": "deposed"
+   }
+  ]
+ },
+ {
+  "key": "day-of-halima",
+  "type": "event",
+  "title": "Day of Halima",
+  "time": "554-06",
+  "summary": "The Ghassanid al-Harith defeated and killed the Lakhmid al-Mundhir III near Chalcis.",
+  "importance": 6,
+  "location": "syria",
+  "participants": [
+   {
+    "key": "al-harith-ibn-jabalah",
+    "role": "commander",
+    "side": "Ghassanids",
+    "outcome": "won"
+   },
+   {
+    "key": "al-mundhir-iii",
+    "role": "commander",
+    "side": "Lakhmids",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghassanids",
+    "result": "won"
+   },
+   {
+    "name": "Lakhmids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "year-of-the-elephant",
+  "type": "event",
+  "title": "Year of the Elephant",
+  "time": "c.570",
+  "summary": "According to Muslim tradition Abraha marched on Mecca with an elephant to destroy the Kaaba and his army was destroyed; Muhammad was born that year.",
+  "importance": 7,
+  "status": "draft",
+  "location": "mecca",
+  "participants": [
+   {
+    "key": "abraha",
+    "role": "commander",
+    "side": "Yemen",
+    "outcome": "lost"
+   },
+   {
+    "key": "abd-al-muttalib",
+    "role": "defender",
+    "side": "Mecca"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mecca",
+    "result": "won"
+   },
+   {
+    "name": "Yemen",
+    "result": "lost"
+   }
+  ],
+  "body": "The story is told in the Qur'an (sura 105) and in later biographies. Inscriptions show Abraha campaigning in central Arabia in 552; many historians think the expedition took place earlier than 570."
+ },
+ {
+  "key": "birth-of-muhammad",
+  "type": "event",
+  "title": "Birth of Muhammad",
+  "time": "c.570",
+  "summary": "Muhammad was born at Mecca in the clan of Hashim of Quraysh.",
+  "importance": 9,
+  "location": "mecca",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "the person"
+   },
+   {
+    "key": "amina-bint-wahb",
+    "role": "parent"
+   },
+   {
+    "key": "abd-al-muttalib",
+    "role": "relative"
+   }
+  ],
+  "starts": [
+   "muhammad"
+  ]
+ },
+ {
+  "key": "persian-conquest-of-yemen",
+  "type": "event",
+  "title": "Persian conquest of Yemen",
+  "time": "c.570",
+  "summary": "Khosrow I sent Wahriz with a small army that drove the Aksumites from Yemen, which became a Persian province.",
+  "importance": 6,
+  "location": "yemen",
+  "participants": [
+   {
+    "key": "wahriz",
+    "role": "commander",
+    "side": "Persia",
+    "outcome": "won"
+   },
+   {
+    "key": "khosrow-i",
+    "role": "ruler",
+    "side": "Persia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Persia",
+    "result": "won"
+   },
+   {
+    "name": "Aksumites",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "himyar-kingdom"
+  ]
+ },
+ {
+  "key": "ghassanid-sack-of-al-hira",
+  "type": "event",
+  "title": "Ghassanid raid on al-Hira",
+  "time": "578",
+  "summary": "Al-Mundhir ibn al-Harith burned the Lakhmid capital.",
+  "importance": 4,
+  "location": "al-hira",
+  "participants": [
+   {
+    "key": "al-mundhir-ibn-al-harith",
+    "role": "commander",
+    "side": "Ghassanids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghassanids",
+    "result": "won"
+   },
+   {
+    "name": "Lakhmids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-muhammad-and-khadija",
+  "type": "event",
+  "title": "Marriage of Muhammad and Khadija",
+  "time": "c.595",
+  "summary": "Muhammad married his employer Khadija, a widow some years older than him.",
+  "importance": 6,
+  "location": "mecca",
+  "participants": [
+   {
+    "key": "muhammad",
+    "role": "spouse"
+   },
+   {
+    "key": "khadija",
+    "role": "spouse"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-nobadia",
+  "type": "event",
+  "title": "Conversion of Nobadia",
+  "time": "543",
+  "summary": "The miaphysite missionary Julian, sent by Theodora, baptised the king of Nobadia.",
+  "importance": 6,
+  "location": "faras",
+  "participants": [
+   {
+    "key": "julian-missionary",
+    "role": "missionary"
+   },
+   {
+    "key": "theodora",
+    "role": "sponsor"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-alodia",
+  "type": "event",
+  "title": "Conversion of Alodia",
+  "time": "580",
+  "summary": "Bishop Longinus travelled south through hostile Makuria and baptised the king of Alodia.",
+  "importance": 5,
+  "location": "soba",
+  "participants": [
+   {
+    "key": "longinus-of-nubia",
+    "role": "missionary"
+   }
+  ]
+ },
+ {
+  "key": "turkic-revolt-against-the-rouran",
+  "type": "event",
+  "title": "Turkic revolt against the Rouran",
+  "time": "552",
+  "summary": "Bumin's Turks, refused a Rouran bride, defeated the khagan Anagui, who killed himself; Bumin took the title of khagan.",
+  "importance": 8,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "bumin-qaghan",
+    "role": "leader",
+    "side": "Turks",
+    "outcome": "won"
+   },
+   {
+    "key": "anagui",
+    "role": "opponent",
+    "side": "Rouran",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Turks",
+    "result": "won"
+   },
+   {
+    "name": "Rouran",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "first-turkic-khaganate"
+  ],
+  "ends": [
+   "rouran-khaganate"
+  ]
+ },
+ {
+  "key": "destruction-of-the-hephthalites",
+  "type": "event",
+  "title": "Turco-Persian war on the Hephthalites",
+  "time": "c.557..c.563",
+  "summary": "Istämi's Turks and Khosrow's Persians crushed the Hephthalites near Bukhara and divided their lands at the Oxus.",
+  "importance": 7,
+  "location": "sogdiana",
+  "participants": [
+   {
+    "key": "istami",
+    "role": "commander",
+    "side": "Turks and Persia",
+    "outcome": "won"
+   },
+   {
+    "key": "khosrow-i",
+    "role": "ruler",
+    "side": "Turks and Persia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Turks and Persia",
+    "result": "won"
+   },
+   {
+    "name": "Hephthalites",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "hephthalite-empire"
+  ]
+ },
+ {
+  "key": "avars-settle-in-pannonia",
+  "type": "event",
+  "title": "Avars settle in Pannonia",
+  "time": "568",
+  "summary": "After the Lombards left for Italy, Bayan's Avars took the Pannonian basin, which they ruled for two centuries.",
+  "importance": 7,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "bayan-i",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "split-of-the-turkic-khaganate",
+  "type": "event",
+  "title": "Split of the Turkic khaganate",
+  "time": "581..603",
+  "summary": "Rivalry between Ishbara and Tardu, encouraged by Sui diplomacy, divided the Turks into eastern and western khaganates.",
+  "importance": 6,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "ishbara-qaghan",
+    "role": "ruler"
+   },
+   {
+    "key": "tardu",
+    "role": "leader"
+   },
+   {
+    "key": "yang-jian",
+    "role": "instigator"
+   }
+  ],
+  "starts": [
+   "western-turkic-khaganate"
+  ]
+ },
+ {
+  "key": "defeat-of-mihirakula",
+  "type": "event",
+  "title": "Defeat of Mihirakula",
+  "time": "c.528",
+  "summary": "Yashodharman of Mandsaur, and by another account the Gupta Narasimhagupta, defeated the Alchon Hun king Mihirakula.",
+  "importance": 6,
+  "location": "mandsaur",
+  "participants": [
+   {
+    "key": "yashodharman",
+    "role": "commander",
+    "side": "Indian kings",
+    "outcome": "won"
+   },
+   {
+    "key": "mihirakula",
+    "role": "commander",
+    "side": "Huns",
+    "outcome": "lost"
+   },
+   {
+    "key": "narasimhagupta",
+    "role": "ally",
+    "side": "Indian kings"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Indian kings",
+    "result": "won"
+   },
+   {
+    "name": "Huns",
+    "result": "lost"
+   }
+  ],
+  "body": "Yashodharman's victory pillars at Mandsaur (c.532) boast that Mihirakula bowed at his feet. The Chinese pilgrim Xuanzang tells instead that Baladitya captured and freed him."
+ },
+ {
+  "key": "pulakeshin-fortifies-badami",
+  "type": "event",
+  "title": "Pulakeshin I fortifies Badami",
+  "time": "543",
+  "summary": "Pulakeshin I fortified the hill of Vatapi (Badami) and founded the Chalukya kingdom.",
+  "importance": 5,
+  "location": "badami",
+  "participants": [
+   {
+    "key": "pulakeshin-i",
+    "role": "builder"
+   }
+  ],
+  "starts": [
+   "chalukya-kingdom"
+  ]
+ },
+ {
+  "key": "varahamihira-brihat-samhita",
+  "type": "event",
+  "title": "Varahamihira writes the Brihat Samhita",
+  "time": "c.550",
+  "summary": "Varahamihira of Ujjain compiled his encyclopedia of astrology, astronomy and natural knowledge.",
+  "importance": 5,
+  "location": "ujjain",
+  "participants": [
+   {
+    "key": "varahamihira",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "brihat-samhita",
+    "role": "result"
+   }
+  ]
+ },
+ {
+  "key": "burzoy-brings-the-panchatantra",
+  "type": "event",
+  "title": "Burzoy brings the Panchatantra to Persia",
+  "time": "c.570",
+  "summary": "Khosrow I's physician travelled to India and brought back the Panchatantra and, tradition says, the game of chess.",
+  "importance": 5,
+  "location": "gundeshapur",
+  "participants": [
+   {
+    "key": "burzoy",
+    "role": "author"
+   },
+   {
+    "key": "khosrow-i",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "panchatantra-pahlavi",
+    "role": "result"
+   },
+   {
+    "key": "chess",
+    "role": "subject"
+   }
+  ]
+ },
+ {
+  "key": "xiao-yan-founds-liang",
+  "type": "event",
+  "title": "Xiao Yan founds the Liang",
+  "time": "502-04-30",
+  "summary": "The general Xiao Yan deposed the Southern Qi and proclaimed himself emperor of Liang at Jiankang.",
+  "importance": 7,
+  "location": "jianye",
+  "participants": [
+   {
+    "key": "emperor-wu-of-liang",
+    "role": "usurper"
+   },
+   {
+    "key": "emperor-he-of-southern-qi",
+    "role": "deposed"
+   }
+  ],
+  "starts": [
+   "liang-dynasty"
+  ],
+  "ends": [
+   "southern-qi"
+  ]
+ },
+ {
+  "key": "heyin-massacre",
+  "type": "event",
+  "title": "Heyin massacre",
+  "time": "528-05",
+  "summary": "Erzhu Rong drowned Empress Dowager Hu and the boy emperor in the Yellow River and massacred some 2,000 officials at Heyin.",
+  "importance": 6,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "erzhu-rong",
+    "role": "instigator"
+   },
+   {
+    "key": "empress-dowager-hu",
+    "role": "victim"
+   },
+   {
+    "key": "emperor-xiaozhuang-of-northern-wei",
+    "role": "beneficiary"
+   }
+  ]
+ },
+ {
+  "key": "division-of-northern-wei",
+  "type": "event",
+  "title": "Division of Northern Wei",
+  "time": "534-08..535-02",
+  "summary": "Emperor Xiaowu fled from Gao Huan to Yuwen Tai; Gao set up a new emperor at Ye and Yuwen one at Chang'an, splitting the empire in two.",
+  "importance": 7,
+  "location": "luoyang",
+  "participants": [
+   {
+    "key": "gao-huan",
+    "role": "leader"
+   },
+   {
+    "key": "yuwen-tai",
+    "role": "leader"
+   },
+   {
+    "key": "emperor-xiaowu-of-northern-wei",
+    "role": "victim"
+   }
+  ],
+  "starts": [
+   "eastern-wei",
+   "western-wei"
+  ],
+  "ends": [
+   "northern-wei"
+  ]
+ },
+ {
+  "key": "battle-of-shayuan",
+  "type": "event",
+  "title": "Battle of Shayuan",
+  "time": "537",
+  "summary": "Yuwen Tai, outnumbered, ambushed and routed Gao Huan's army in a reed marsh.",
+  "importance": 5,
+  "location": "guanzhong",
+  "participants": [
+   {
+    "key": "yuwen-tai",
+    "role": "commander",
+    "side": "Western Wei",
+    "outcome": "won"
+   },
+   {
+    "key": "gao-huan",
+    "role": "commander",
+    "side": "Eastern Wei",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Western Wei",
+    "result": "won",
+    "forces": 10000
+   },
+   {
+    "name": "Eastern Wei",
+    "result": "lost",
+    "forces": 200000
+   }
+  ]
+ },
+ {
+  "key": "siege-of-yubi",
+  "type": "event",
+  "title": "Siege of Yubi",
+  "time": "546",
+  "summary": "Gao Huan besieged the Western Wei fortress of Yubi for fifty days with every engine and mine he had, and failed; he died soon after.",
+  "importance": 5,
+  "location": "hedong",
+  "participants": [
+   {
+    "key": "gao-huan",
+    "role": "commander",
+    "side": "Eastern Wei",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Western Wei",
+    "result": "won"
+   },
+   {
+    "name": "Eastern Wei",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "hou-jing-rebellion",
+  "type": "event",
+  "title": "Hou Jing rebellion",
+  "time": "548-09..552-05",
+  "summary": "The defector Hou Jing rebelled against Liang, starved Jiankang, let Emperor Wu die a prisoner and ravaged the Yangtze delta until Liang generals destroyed him.",
+  "importance": 8,
+  "location": "jianye",
+  "participants": [
+   {
+    "key": "hou-jing",
+    "role": "leader",
+    "side": "Rebels",
+    "outcome": "killed"
+   },
+   {
+    "key": "emperor-wu-of-liang",
+    "role": "ruler",
+    "side": "Liang"
+   },
+   {
+    "key": "emperor-jianwen-of-liang",
+    "role": "ruler",
+    "side": "Liang"
+   },
+   {
+    "key": "emperor-yuan-of-liang",
+    "role": "commander",
+    "side": "Liang",
+    "outcome": "won"
+   },
+   {
+    "key": "chen-baxian",
+    "role": "commander",
+    "side": "Liang",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Liang",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-taicheng",
+  "type": "event",
+  "title": "Siege of Taicheng",
+  "time": "548-12..549-04",
+  "summary": "Hou Jing besieged the palace city of Jiankang for four months; most of its defenders died of hunger and disease.",
+  "importance": 6,
+  "location": "jianye",
+  "parent": "hou-jing-rebellion",
+  "participants": [
+   {
+    "key": "hou-jing",
+    "role": "commander",
+    "side": "Rebels",
+    "outcome": "won"
+   },
+   {
+    "key": "emperor-wu-of-liang",
+    "role": "ruler",
+    "side": "Liang",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rebels",
+    "result": "won"
+   },
+   {
+    "name": "Liang",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "gao-yang-founds-northern-qi",
+  "type": "event",
+  "title": "Gao Yang founds Northern Qi",
+  "time": "550-06",
+  "summary": "Gao Huan's son forced the Eastern Wei emperor to abdicate and founded Northern Qi.",
+  "importance": 6,
+  "location": "ye",
+  "participants": [
+   {
+    "key": "emperor-wenxuan-of-northern-qi",
+    "role": "usurper"
+   },
+   {
+    "key": "emperor-xiaojing-of-eastern-wei",
+    "role": "deposed"
+   }
+  ],
+  "starts": [
+   "northern-qi"
+  ],
+  "ends": [
+   "eastern-wei"
+  ]
+ },
+ {
+  "key": "sack-of-jiangling",
+  "type": "event",
+  "title": "Western Wei capture of Jiangling",
+  "time": "554-12..555-01",
+  "summary": "Western Wei armies took Jiangling, killed Emperor Yuan of Liang and carried off 100,000 people as slaves; the emperor burned his 140,000 scrolls before surrender.",
+  "importance": 6,
+  "location": "jiangling",
+  "participants": [
+   {
+    "key": "emperor-yuan-of-liang",
+    "role": "ruler",
+    "side": "Liang",
+    "outcome": "killed"
+   },
+   {
+    "key": "yuwen-tai",
+    "role": "ruler",
+    "side": "Western Wei",
+    "outcome": "won"
+   },
+   {
+    "key": "yu-xin",
+    "role": "witness",
+    "side": "Liang"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Western Wei",
+    "result": "won"
+   },
+   {
+    "name": "Liang",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "western-liang"
+  ]
+ },
+ {
+  "key": "yuwen-jue-founds-northern-zhou",
+  "type": "event",
+  "title": "Yuwen Jue founds Northern Zhou",
+  "time": "557-02",
+  "summary": "Yuwen Hu had the last Western Wei emperor abdicate to his cousin Yuwen Jue.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "emperor-xiaomin-of-northern-zhou",
+    "role": "ruler"
+   },
+   {
+    "key": "yuwen-hu",
+    "role": "instigator"
+   }
+  ],
+  "starts": [
+   "northern-zhou"
+  ],
+  "ends": [
+   "western-wei"
+  ]
+ },
+ {
+  "key": "chen-baxian-founds-chen",
+  "type": "event",
+  "title": "Chen Baxian founds the Chen",
+  "time": "557-11-16",
+  "summary": "Chen Baxian deposed the last Liang emperor and founded the Chen dynasty.",
+  "importance": 6,
+  "location": "jianye",
+  "participants": [
+   {
+    "key": "chen-baxian",
+    "role": "usurper"
+   },
+   {
+    "key": "emperor-jing-of-liang",
+    "role": "deposed"
+   }
+  ],
+  "starts": [
+   "chen-dynasty"
+  ],
+  "ends": [
+   "liang-dynasty"
+  ]
+ },
+ {
+  "key": "northern-zhou-persecution",
+  "type": "event",
+  "title": "Northern Zhou ban on Buddhism and Taoism",
+  "time": "574",
+  "summary": "Emperor Wu of Northern Zhou abolished Buddhism and Taoism, secularising monks and seizing temple wealth for the army.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "emperor-wu-of-northern-zhou",
+    "role": "persecutor"
+   }
+  ]
+ },
+ {
+  "key": "zhiyi-founds-tiantai",
+  "type": "event",
+  "title": "Zhiyi founds the Tiantai school",
+  "time": "575",
+  "summary": "Zhiyi withdrew to Mount Tiantai, where he founded the monastery and school named after the mountain.",
+  "importance": 6,
+  "location": "mount-tiantai",
+  "participants": [
+   {
+    "key": "zhiyi",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "tiantai"
+  ]
+ },
+ {
+  "key": "northern-zhou-conquers-northern-qi",
+  "type": "event",
+  "title": "Northern Zhou conquest of Northern Qi",
+  "time": "576..577-02",
+  "summary": "Emperor Wu of Northern Zhou took Jinyang and Ye and captured Gao Wei, reuniting north China.",
+  "importance": 7,
+  "location": "ye",
+  "participants": [
+   {
+    "key": "emperor-wu-of-northern-zhou",
+    "role": "commander",
+    "side": "Northern Zhou",
+    "outcome": "won"
+   },
+   {
+    "key": "gao-wei",
+    "role": "ruler",
+    "side": "Northern Qi",
+    "outcome": "captured"
+   },
+   {
+    "key": "yang-jian",
+    "role": "commander",
+    "side": "Northern Zhou"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Northern Zhou",
+    "result": "won"
+   },
+   {
+    "name": "Northern Qi",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "northern-qi"
+  ]
+ },
+ {
+  "key": "yang-jian-founds-sui",
+  "type": "event",
+  "title": "Yang Jian founds the Sui",
+  "time": "581-03-04",
+  "summary": "Yang Jian, regent for his grandson, took the throne as Emperor Wen of Sui and killed the Yuwen princes.",
+  "importance": 9,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "yang-jian",
+    "role": "usurper"
+   },
+   {
+    "key": "emperor-jing-of-northern-zhou",
+    "role": "deposed"
+   },
+   {
+    "key": "empress-dugu",
+    "role": "supporter"
+   },
+   {
+    "key": "gao-jiong",
+    "role": "supporter"
+   }
+  ],
+  "starts": [
+   "sui-dynasty"
+  ],
+  "ends": [
+   "northern-zhou"
+  ]
+ },
+ {
+  "key": "kaihuang-code-issued",
+  "type": "event",
+  "title": "Kaihuang Code issued",
+  "time": "581..583",
+  "summary": "The Sui issued a simplified law code with five punishments, model of the Tang code.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "yang-jian",
+    "role": "ruler"
+   },
+   {
+    "key": "gao-jiong",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "kaihuang-code",
+    "role": "result"
+   }
+  ]
+ },
+ {
+  "key": "building-of-daxing",
+  "type": "event",
+  "title": "Building of Daxing",
+  "time": "582..583",
+  "summary": "Yuwen Kai laid out a vast new capital, Daxing, south-east of old Chang'an, on a grid of 108 wards.",
+  "importance": 7,
+  "location": "daxing",
+  "participants": [
+   {
+    "key": "yuwen-kai",
+    "role": "architect"
+   },
+   {
+    "key": "yang-jian",
+    "role": "founder"
+   },
+   {
+    "key": "gao-jiong",
+    "role": "supervisor"
+   }
+  ]
+ },
+ {
+  "key": "sui-conquest-of-chen",
+  "type": "event",
+  "title": "Sui conquest of Chen",
+  "time": "588-11..589-02-12",
+  "summary": "Half a million Sui troops under Yang Guang crossed the Yangtze and took Jiankang, capturing Chen Shubao and reuniting China.",
+  "importance": 9,
+  "location": "jianye",
+  "participants": [
+   {
+    "key": "yang-guang",
+    "role": "commander",
+    "side": "Sui",
+    "outcome": "won"
+   },
+   {
+    "key": "yang-su",
+    "role": "commander",
+    "side": "Sui"
+   },
+   {
+    "key": "gao-jiong",
+    "role": "commander",
+    "side": "Sui"
+   },
+   {
+    "key": "yang-jian",
+    "role": "ruler",
+    "side": "Sui"
+   },
+   {
+    "key": "chen-shubao",
+    "role": "ruler",
+    "side": "Chen",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sui",
+    "result": "won",
+    "forces": 518000
+   },
+   {
+    "name": "Chen",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "chen-dynasty"
+  ]
+ },
+ {
+  "key": "silla-conquers-usan",
+  "type": "event",
+  "title": "Silla conquers Usan",
+  "time": "512",
+  "summary": "Kim Isabu took the island of Ulleungdo by frightening its people with wooden lions.",
+  "importance": 4,
+  "location": "silla-region",
+  "participants": [
+   {
+    "key": "kim-isabu",
+    "role": "commander",
+    "side": "Silla",
+    "outcome": "won"
+   },
+   {
+    "key": "jijeung-of-silla",
+    "role": "ruler",
+    "side": "Silla"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Silla",
+    "result": "won"
+   },
+   {
+    "name": "Usan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "silla-adopts-buddhism",
+  "type": "event",
+  "title": "Silla adopts Buddhism",
+  "time": "527",
+  "summary": "The courtier Ichadon offered his life for the Buddha; when his execution was followed by marvels the nobles accepted Buddhism.",
+  "importance": 7,
+  "location": "gyeongju",
+  "participants": [
+   {
+    "key": "ichadon",
+    "role": "martyr"
+   },
+   {
+    "key": "beopheung-of-silla",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "iwai-rebellion",
+  "type": "event",
+  "title": "Iwai rebellion",
+  "time": "527..528",
+  "summary": "Iwai of Tsukushi, allied with Silla, blocked a Yamato army bound for Korea and was defeated after a year.",
+  "importance": 5,
+  "location": "kyushu",
+  "participants": [
+   {
+    "key": "iwai",
+    "role": "leader",
+    "side": "Tsukushi",
+    "outcome": "killed"
+   },
+   {
+    "key": "keitai",
+    "role": "ruler",
+    "side": "Yamato",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yamato",
+    "result": "won"
+   },
+   {
+    "name": "Tsukushi",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "silla-annexes-geumgwan-gaya",
+  "type": "event",
+  "title": "Silla annexes Geumgwan Gaya",
+  "time": "532",
+  "summary": "The last king of Geumgwan Gaya surrendered to Beopheung and was made a Silla noble.",
+  "importance": 5,
+  "location": "gaya-region",
+  "participants": [
+   {
+    "key": "beopheung-of-silla",
+    "role": "conqueror"
+   }
+  ]
+ },
+ {
+  "key": "baekje-moves-to-sabi",
+  "type": "event",
+  "title": "Baekje moves its capital to Sabi",
+  "time": "538",
+  "summary": "King Seong moved the court from Ungjin to Sabi and renamed the kingdom Nambuyeo.",
+  "importance": 5,
+  "location": "sabi",
+  "participants": [
+   {
+    "key": "seong-of-baekje",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "buddhism-reaches-japan",
+  "type": "event",
+  "title": "Buddhism reaches Japan",
+  "time": "538",
+  "summary": "King Seong of Baekje sent a gilt-bronze Buddha and sutras to Kinmei; Soga no Iname took up the faith while the Mononobe opposed it.",
+  "importance": 8,
+  "location": "asuka",
+  "participants": [
+   {
+    "key": "seong-of-baekje",
+    "role": "sender"
+   },
+   {
+    "key": "kinmei",
+    "role": "ruler"
+   },
+   {
+    "key": "soga-no-iname",
+    "role": "convert"
+   }
+  ],
+  "body": "The Nihon Shoki dates the gift to 552; the Gangōji and Shōtoku traditions give 538, which most historians prefer."
+ },
+ {
+  "key": "han-river-campaign",
+  "type": "event",
+  "title": "Han river campaign",
+  "time": "551..553",
+  "summary": "Baekje and Silla together took the Han valley from Goguryeo; then Silla turned on its ally and seized it all.",
+  "importance": 6,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "seong-of-baekje",
+    "role": "commander",
+    "side": "Baekje"
+   },
+   {
+    "key": "jinheung-of-silla",
+    "role": "commander",
+    "side": "Silla",
+    "outcome": "won"
+   },
+   {
+    "key": "yangwon-of-goguryeo",
+    "role": "ruler",
+    "side": "Goguryeo",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Silla",
+    "result": "won"
+   },
+   {
+    "name": "Baekje"
+   },
+   {
+    "name": "Goguryeo",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-gwansan",
+  "type": "event",
+  "title": "Battle of Gwansan Fortress",
+  "time": "554",
+  "summary": "King Seong of Baekje, attacking Silla, was ambushed and beheaded; Baekje lost some 30,000 men.",
+  "importance": 6,
+  "location": "silla-region",
+  "participants": [
+   {
+    "key": "seong-of-baekje",
+    "role": "commander",
+    "side": "Baekje",
+    "outcome": "killed"
+   },
+   {
+    "key": "jinheung-of-silla",
+    "role": "ruler",
+    "side": "Silla",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Silla",
+    "result": "won"
+   },
+   {
+    "name": "Baekje",
+    "result": "lost",
+    "forces": 30000
+   }
+  ]
+ },
+ {
+  "key": "silla-conquers-daegaya",
+  "type": "event",
+  "title": "Silla conquers Daegaya",
+  "time": "562",
+  "summary": "Jinheung's generals Kim Isabu and Sadaham destroyed Daegaya, the last Gaya kingdom.",
+  "importance": 6,
+  "location": "gaya-region",
+  "participants": [
+   {
+    "key": "jinheung-of-silla",
+    "role": "ruler",
+    "side": "Silla",
+    "outcome": "won"
+   },
+   {
+    "key": "kim-isabu",
+    "role": "commander",
+    "side": "Silla",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Silla",
+    "result": "won"
+   },
+   {
+    "name": "Gaya",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "gaya-confederacy"
+  ]
+ },
+ {
+  "key": "hwarang-organised",
+  "type": "event",
+  "title": "Jinheung organises the hwarang",
+  "time": "c.576",
+  "summary": "King Jinheung organised the hwarang bands of young aristocrats.",
+  "importance": 5,
+  "location": "gyeongju",
+  "participants": [
+   {
+    "key": "jinheung-of-silla",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "hwarang"
+  ]
+ },
+ {
+  "key": "battle-of-shigisan",
+  "type": "event",
+  "title": "Battle of Shigisan",
+  "time": "587",
+  "summary": "The Soga and the young Prince Shōtoku destroyed Mononobe no Moriya, opening the way for Buddhism in Japan.",
+  "importance": 6,
+  "location": "yamato-basin",
+  "participants": [
+   {
+    "key": "soga-no-umako",
+    "role": "commander",
+    "side": "Soga",
+    "outcome": "won"
+   },
+   {
+    "key": "prince-shotoku",
+    "role": "commander",
+    "side": "Soga"
+   },
+   {
+    "key": "mononobe-no-moriya",
+    "role": "commander",
+    "side": "Mononobe",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Soga",
+    "result": "won"
+   },
+   {
+    "name": "Mononobe",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "asuka-dera-built",
+  "type": "event",
+  "title": "Building of Asuka-dera",
+  "time": "588..596",
+  "summary": "Soga no Umako built Asuka-dera, Japan's first full Buddhist temple, with Baekje craftsmen.",
+  "importance": 5,
+  "location": "asuka-dera",
+  "participants": [
+   {
+    "key": "soga-no-umako",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-sushun",
+  "type": "event",
+  "title": "Murder of Sushun",
+  "time": "592-12",
+  "summary": "Soga no Umako had King Sushun assassinated after he spoke against him.",
+  "importance": 5,
+  "location": "yamato-basin",
+  "participants": [
+   {
+    "key": "sushun",
+    "role": "victim"
+   },
+   {
+    "key": "soga-no-umako",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-suiko",
+  "type": "event",
+  "title": "Accession of Suiko",
+  "time": "593-01",
+  "summary": "Suiko became the first reigning queen of Japan, with Prince Shōtoku as regent.",
+  "importance": 7,
+  "location": "asuka",
+  "participants": [
+   {
+    "key": "suiko",
+    "role": "ruler"
+   },
+   {
+    "key": "prince-shotoku",
+    "role": "regent"
+   },
+   {
+    "key": "soga-no-umako",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "lady-of-tikal-accession",
+  "type": "event",
+  "title": "Accession of the Lady of Tikal",
+  "time": "511",
+  "summary": "A six-year-old princess was crowned queen of Tikal, ruling with male partners.",
+  "importance": 5,
+  "location": "tikal",
+  "participants": [
+   {
+    "key": "lady-of-tikal",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-teotihuacan",
+  "type": "event",
+  "title": "Burning of central Teotihuacan",
+  "time": "c.550",
+  "summary": "The temples and palaces along the Avenue of the Dead were burned and their sculptures smashed, perhaps in a revolt; the city declined.",
+  "importance": 7,
+  "location": "teotihuacan",
+  "ends": [
+   "teotihuacan-state"
+  ],
+  "body": "The date and the cause are debated: dates range from about 550 to 650, and some archaeologists see an internal revolt, others an invasion."
+ },
+ {
+  "key": "star-war-against-tikal",
+  "type": "event",
+  "title": "Star war against Tikal",
+  "time": "562",
+  "summary": "Caracol and the Snake king Sky Witness defeated Wak Chan K'awiil of Tikal, beginning Tikal's long hiatus.",
+  "importance": 7,
+  "location": "tikal",
+  "participants": [
+   {
+    "key": "sky-witness",
+    "role": "commander",
+    "side": "Kaanul and Caracol",
+    "outcome": "won"
+   },
+   {
+    "key": "yajaw-te-kinich-ii",
+    "role": "commander",
+    "side": "Kaanul and Caracol",
+    "outcome": "won"
+   },
+   {
+    "key": "wak-chan-kawiil",
+    "role": "ruler",
+    "side": "Tikal",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Kaanul and Caracol",
+    "result": "won"
+   },
+   {
+    "name": "Tikal",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "caracol-altar-21",
+    "role": "record"
+   }
+  ]
+ },
+ {
+  "key": "kaanul-attack-on-palenque",
+  "type": "event",
+  "title": "Snake kingdom attack on Palenque",
+  "time": "599",
+  "summary": "Scroll Serpent of Kaanul sacked Palenque, then ruled by Lady Yohl Ik'nal.",
+  "importance": 5,
+  "location": "palenque",
+  "participants": [
+   {
+    "key": "scroll-serpent",
+    "role": "commander",
+    "side": "Kaanul",
+    "outcome": "won"
+   },
+   {
+    "key": "lady-yohl-iknal",
+    "role": "ruler",
+    "side": "Palenque",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Kaanul",
+    "result": "won"
+   },
+   {
+    "name": "Palenque",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "late-antique-little-ice-age",
+  "type": "event",
+  "title": "Volcanic winter of 536",
+  "time": "536..545",
+  "summary": "Huge volcanic eruptions in 536 and 540 veiled the sun; summers were cold for a decade, harvests failed from Ireland to China.",
+  "importance": 7,
+  "location": "earth",
+  "participants": [
+   {
+    "key": "procopius",
+    "role": "witness"
+   },
+   {
+    "key": "cassiodorus",
+    "role": "witness"
+   }
+  ],
+  "body": "Procopius wrote that 'the sun gave forth its light without brightness, like the moon, during this whole year'. Tree rings and ice cores show the coldest decade in two thousand years; the eruption of 536 may have been in Iceland, and that of 539/540 at Ilopango in El Salvador."
  }
 ]
