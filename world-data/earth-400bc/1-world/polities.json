@@ -2213,15 +2213,15 @@
    "government_type": [
     {
      "value": {
-      "entry": "tribal-confederation"
+      "entry": "germanic-kingship"
      },
-     "time": "c.257..481"
+     "time": "c.257..750"
     },
     {
      "value": {
-      "entry": "germanic-kingship"
+      "entry": "carolingian-kingship"
      },
-     "time": "481.."
+     "time": "751.."
     }
    ],
    "capital": [
@@ -2825,7 +2825,7 @@
   "key": "visigothic-kingdom",
   "type": "state",
   "title": "Visigothic kingdom",
-  "time": "418..",
+  "time": "418..721",
   "summary": "Kingdom of the Visigoths, first at Toulouse as Roman allies, then over southern Gaul and Spain.",
   "importance": 8,
   "fields": {
@@ -3134,7 +3134,7 @@
   "key": "lombard-kingdom",
   "type": "state",
   "title": "Kingdom of the Lombards",
-  "time": "568-04..774",
+  "time": "568-04..774-06",
   "summary": "Kingdom founded by Alboin's invasion of Italy in 568, with its capital at Pavia.",
   "importance": 7,
   "fields": {
@@ -3759,7 +3759,7 @@
   "key": "chalukya-kingdom",
   "type": "state",
   "title": "Chalukya kingdom",
-  "time": "543..753",
+  "time": "543..c.753",
   "summary": "Kingdom of the Chalukyas of Badami in the western Deccan.",
   "importance": 6,
   "fields": {
@@ -4005,7 +4005,7 @@
   "key": "chenla",
   "type": "state",
   "title": "Chenla",
-  "time": "c.550..c.802",
+  "time": "c.550..801",
   "summary": "Khmer kingdom of the middle Mekong that absorbed Funan.",
   "importance": 4,
   "fields": {
@@ -4090,7 +4090,7 @@
   "key": "umayyad-caliphate",
   "type": "state",
   "title": "Umayyad Caliphate",
-  "time": "661-08..750",
+  "time": "661-08..750-01",
   "summary": "Caliphate of the Umayyad clan from Damascus, which extended Islam from Spain to the Indus.",
   "importance": 9,
   "fields": {
@@ -4575,6 +4575,659 @@
    },
    "religion": {
     "entry": "andean-religion"
+   }
+  }
+ },
+ {
+  "key": "abbasid-caliphate",
+  "type": "state",
+  "title": "Abbasid Caliphate",
+  "time": "750-01..1258",
+  "summary": "Caliphate of the Prophet's uncle's descendants, who overthrew the Umayyads and ruled from Baghdad.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kufa"
+     },
+     "time": "750..762"
+    },
+    {
+     "value": {
+      "entry": "baghdad"
+     },
+     "time": "762..796"
+    },
+    {
+     "value": {
+      "entry": "raqqa"
+     },
+     "time": "796..808"
+    },
+    {
+     "value": {
+      "entry": "baghdad"
+     },
+     "time": "809.."
+    }
+   ],
+   "government_type": {
+    "entry": "abbasid-caliphate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "emirate-of-cordoba",
+  "type": "state",
+  "title": "Emirate of Córdoba",
+  "time": "756-05-19..929",
+  "summary": "Independent Umayyad emirate of al-Andalus founded by Abd al-Rahman I.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cordoba"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "idrisid-state",
+  "type": "state",
+  "title": "Idrisid state",
+  "time": "788..974",
+  "summary": "Shi'a-descended dynasty of Morocco, the first independent state there after the Arab conquest.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "fes"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imamate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "rustamid-imamate",
+  "type": "state",
+  "title": "Rustamid imamate",
+  "time": "777..909",
+  "summary": "Ibadi imamate of Tahert in central Algeria.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tahert"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "imamate-government"
+   },
+   "religion": {
+    "entry": "ibadism"
+   }
+  }
+ },
+ {
+  "key": "aghlabid-emirate",
+  "type": "state",
+  "title": "Aghlabid emirate",
+  "time": "800-07..909",
+  "summary": "Hereditary emirate of Ifriqiya under Abbasid suzerainty, later conqueror of Sicily.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kairouan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-asturias",
+  "type": "state",
+  "title": "Kingdom of Asturias",
+  "time": "c.718..924",
+  "summary": "Christian kingdom of the Cantabrian mountains founded by Pelagius, ancestor of León and Castile.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "oviedo"
+     },
+     "time": "c.791.."
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "yan-dynasty",
+  "type": "state",
+  "title": "Yan dynasty (An Lushan)",
+  "time": "756-02-09..763-02",
+  "summary": "Rebel dynasty proclaimed by An Lushan at Luoyang.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "luoyang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tang-imperial-state"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "nanzhao",
+  "type": "state",
+  "title": "Nanzhao",
+  "time": "738..902",
+  "summary": "Kingdom of the Erhai basin of Yunnan, alternately allied with the Tang and with Tibet.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "taihe-city"
+     },
+     "time": "739.."
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "vajrayana"
+   }
+  }
+ },
+ {
+  "key": "turgesh-khaganate",
+  "type": "state",
+  "title": "Turgesh khaganate",
+  "time": "c.699..766",
+  "summary": "Khaganate of the Turgesh tribe in Zhetysu, which fought the Arab advance into Transoxiana.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "suyab"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "tengrism"
+   }
+  }
+ },
+ {
+  "key": "uyghur-khaganate",
+  "type": "state",
+  "title": "Uyghur khaganate",
+  "time": "744..840",
+  "summary": "Steppe empire of the Uyghurs on the Orkhon, ally of the Tang, with Manichaeism as state religion.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ordu-baliq"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "khaganate"
+   },
+   "religion": {
+    "entry": "manichaeism"
+   }
+  }
+ },
+ {
+  "key": "brahman-dynasty-sindh",
+  "type": "state",
+  "title": "Kingdom of Sindh (Brahman dynasty)",
+  "time": "c.632..712",
+  "summary": "Kingdom of the lower Indus under the Brahman dynasty of Chach and Dahir.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "aror"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "karkota-kingdom",
+  "type": "state",
+  "title": "Karkota Kashmir",
+  "time": "625..855",
+  "summary": "Kingdom of Kashmir under the Karkota dynasty.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "parihasapura"
+     },
+     "time": "c.730.."
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-kannauj",
+  "type": "state",
+  "title": "Kingdom of Kannauj (Yashovarman)",
+  "time": "c.725..c.770",
+  "summary": "Kingdom of Yashovarman and his successors at Kannauj.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kannauj"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "vaishnavism"
+   }
+  }
+ },
+ {
+  "key": "gurjara-pratihara",
+  "type": "state",
+  "title": "Gurjara-Pratihara empire",
+  "time": "c.730..1036",
+  "summary": "Empire of western and northern India that held back the Arabs and later ruled from Kannauj.",
+  "importance": 7,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "vaishnavism"
+   }
+  }
+ },
+ {
+  "key": "rashtrakuta-empire",
+  "type": "state",
+  "title": "Rashtrakuta empire",
+  "time": "c.753..982",
+  "summary": "Deccan empire that overthrew the Chalukyas and raided as far as the Ganges.",
+  "importance": 8,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "pala-empire",
+  "type": "state",
+  "title": "Pala empire",
+  "time": "c.750..1161",
+  "summary": "Buddhist empire of Bengal and Bihar, patron of Nalanda and Vikramashila.",
+  "importance": 7,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "mahayana"
+   }
+  }
+ },
+ {
+  "key": "mataram-kingdom",
+  "type": "state",
+  "title": "Mataram kingdom",
+  "time": "c.716..1016",
+  "summary": "Hindu-Buddhist kingdom of Central and later East Java.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "sailendra-kingdom",
+  "type": "state",
+  "title": "Sailendra kingdom",
+  "time": "c.750..c.850",
+  "summary": "Buddhist kingdom of the Sailendras in Central Java, builders of Borobudur.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "vajrayana"
+   }
+  }
+ },
+ {
+  "key": "khmer-empire",
+  "type": "state",
+  "title": "Khmer Empire",
+  "time": "802..1431",
+  "summary": "Empire founded by Jayavarman II, later ruling from Angkor.",
+  "importance": 9,
+  "fields": {
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "quirigua-kingdom",
+  "type": "city-state",
+  "title": "Quiriguá",
+  "time": "c.426..c.810",
+  "summary": "Maya kingdom on the Motagua river, vassal of Copán until 738.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "quirigua"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "bonampak-kingdom",
+  "type": "city-state",
+  "title": "Bonampak",
+  "time": "c.600..c.800",
+  "summary": "Small Maya kingdom on the Lacanjá river, vassal of Yaxchilán.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bonampak"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "piedras-negras-kingdom",
+  "type": "city-state",
+  "title": "Piedras Negras (Yokib)",
+  "time": "c.400..c.810",
+  "summary": "Maya kingdom on the Usumacinta, rival of Yaxchilán.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "piedras-negras"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "maya-divine-kingship"
+   },
+   "religion": {
+    "entry": "classic-maya-royal-cult"
+   }
+  }
+ },
+ {
+  "key": "papal-states",
+  "type": "state",
+  "title": "Papal States",
+  "time": "756..1870",
+  "summary": "The lands of the bishop of Rome around Rome and Ravenna, granted by Pepin in 756.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "rome"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "papal-government"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-bavaria",
+  "type": "state",
+  "title": "Duchy of Bavaria",
+  "time": "c.555..788",
+  "summary": "Agilolfing duchy of the Bavarians, annexed by Charlemagne in 788.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "regensburg"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-aquitaine",
+  "type": "state",
+  "title": "Duchy of Aquitaine",
+  "time": "c.660..769",
+  "summary": "Duchy of Odo, Hunald and Waifer, conquered by Pepin and Charlemagne.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tolosa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-benevento",
+  "type": "state",
+  "title": "Duchy (Principality) of Benevento",
+  "time": "571..1077",
+  "summary": "Lombard duchy of southern Italy that survived Charlemagne's conquest.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "benevento"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-venice",
+  "type": "state",
+  "title": "Duchy of Venice",
+  "time": "c.697..1797",
+  "summary": "Lagoon communities under an elected doge, nominally Byzantine.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "venice"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "saxon-confederacy",
+  "type": "tribe",
+  "title": "Saxons",
+  "time": "c.200..804",
+  "summary": "The pagan Saxon tribes of Westphalia, Engern and Eastphalia, conquered by Charlemagne.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   },
+   "religion": {
+    "entry": "germanic-religion"
+   }
+  }
+ },
+ {
+  "key": "danish-kingdom",
+  "type": "state",
+  "title": "Kingdom of the Danes",
+  "time": "c.700..",
+  "summary": "Early kingdom of the Danes in Jutland, builders of the Danevirke.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "norse-paganism"
+   }
+  }
+ },
+ {
+  "key": "ghana-empire",
+  "type": "state",
+  "title": "Ghana Empire (Wagadu)",
+  "time": "c.300..c.1240",
+  "summary": "Soninke empire of the Sahel, controlling the gold trade across the Sahara.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "koumbi-saleh"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
    }
   }
  }

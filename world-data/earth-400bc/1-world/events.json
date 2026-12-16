@@ -32650,5 +32650,4053 @@
     "role": "settled"
    }
   ]
+ },
+ {
+  "key": "eighth-century-ad",
+  "type": "era",
+  "title": "The Eighth Century AD",
+  "time": "701..800",
+  "summary": "The century of the Umayyad climax and the Abbasid revolution, Iconoclasm, Charles Martel and Charlemagne, the High Tang and the An Lushan rebellion, Nara Japan and the first Viking raids.",
+  "importance": 10
+ },
+ {
+  "key": "first-iconoclasm",
+  "type": "era",
+  "title": "First Iconoclasm",
+  "time": "726..787",
+  "summary": "Period when the Byzantine emperors opposed the veneration of icons, from Leo III to the Second Council of Nicaea.",
+  "importance": 6
+ },
+ {
+  "key": "early-abbasid-era",
+  "type": "era",
+  "title": "Early Abbasid era",
+  "time": "750..861",
+  "summary": "The century of Abbasid power from Baghdad, from al-Saffah to the murder of al-Mutawakkil.",
+  "importance": 8
+ },
+ {
+  "key": "nara-period",
+  "type": "era",
+  "title": "Nara period",
+  "time": "710..794",
+  "summary": "Period of Japanese history when the capital was at Heijō-kyō (Nara).",
+  "importance": 7
+ },
+ {
+  "key": "heian-period",
+  "type": "era",
+  "title": "Heian period",
+  "time": "794..1185",
+  "summary": "Period of Japanese history when the capital was at Heian-kyō (Kyoto).",
+  "importance": 8
+ },
+ {
+  "key": "carolingian-era",
+  "type": "era",
+  "title": "Carolingian era",
+  "time": "751..888",
+  "summary": "The rule of the Carolingian dynasty over the Franks, from Pepin's coronation to the final division of the empire.",
+  "importance": 8
+ },
+ {
+  "key": "viking-age",
+  "type": "era",
+  "title": "Viking Age",
+  "time": "793..1066",
+  "summary": "The period of Scandinavian raids, trade and settlement from the attack on Lindisfarne to the battle of Stamford Bridge.",
+  "importance": 8
+ },
+ {
+  "key": "high-tang",
+  "type": "era",
+  "title": "High Tang",
+  "time": "713..755",
+  "summary": "The Kaiyuan and Tianbao eras of Xuanzong, the summit of Tang power and culture.",
+  "importance": 7
+ },
+ {
+  "key": "restoration-of-justinian-ii",
+  "type": "event",
+  "title": "Restoration of Justinian II",
+  "time": "705-08",
+  "summary": "With an army lent by Tervel of Bulgaria, Justinian II entered Constantinople through an aqueduct and took bloody revenge on his enemies.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "justinian-ii",
+    "role": "restored ruler",
+    "outcome": "won"
+   },
+   {
+    "key": "tervel",
+    "role": "ally"
+   },
+   {
+    "key": "tiberius-iii",
+    "role": "deposed ruler",
+    "outcome": "killed"
+   },
+   {
+    "key": "leontios",
+    "role": "former ruler",
+    "outcome": "killed"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-justinian-ii",
+  "type": "event",
+  "title": "Murder of Justinian II",
+  "time": "711-12-15",
+  "summary": "Justinian II was overthrown by Philippikos Bardanes and killed; his line ended with him.",
+  "importance": 5,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "justinian-ii",
+    "role": "deposed ruler",
+    "outcome": "killed"
+   },
+   {
+    "key": "philippikos",
+    "role": "usurper",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-leo-iii",
+  "type": "event",
+  "title": "Leo III seizes the throne",
+  "time": "717-03-29",
+  "summary": "The general Leo the Isaurian forced Theodosios III to abdicate and was crowned emperor.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "leo-iii-the-isaurian",
+    "role": "new ruler",
+    "outcome": "won"
+   },
+   {
+    "key": "theodosios-iii",
+    "role": "abdicating ruler"
+   }
+  ]
+ },
+ {
+  "key": "second-arab-siege-of-constantinople",
+  "type": "event",
+  "title": "Second Arab siege of Constantinople",
+  "time": "717-08-19..718-08-19",
+  "summary": "A huge Umayyad army and fleet under Maslama besieged Constantinople for a year; Greek fire, winter, famine and the Bulgars destroyed it.",
+  "importance": 10,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "leo-iii-the-isaurian",
+    "role": "defender",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "maslama-ibn-abd-al-malik",
+    "role": "attacker",
+    "side": "Arabs",
+    "outcome": "lost"
+   },
+   {
+    "key": "tervel",
+    "role": "ally",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "sulayman-ibn-abd-al-malik",
+    "role": "caliph",
+    "side": "Arabs"
+   },
+   {
+    "key": "umar-ii",
+    "role": "caliph who recalled the army",
+    "side": "Arabs"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Eastern Roman Empire and Bulgars",
+    "result": "won"
+   },
+   {
+    "name": "Umayyad Caliphate",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "greek-fire",
+    "role": "weapon"
+   }
+  ],
+  "body": "Caliph Sulayman sent his brother Maslama with an army said to number 120,000 and a fleet of 1,800 ships. Maslama crossed at Abydos in summer 717 and built siege lines by land, while the fleet tried to blockade the Bosporus.\n\nLeo III's ships burned part of the Arab fleet with Greek fire; the winter of 717–718 was unusually harsh and the besiegers starved. Reinforcements from Egypt arrived in spring 718, but their Christian crews deserted. Tervel's Bulgars attacked the Arab camp, and Umar II recalled the army in August 718. Storms and an eruption at sea sank much of the retreating fleet.\n\nThe failure ended the Umayyad attempt to take Constantinople and is often seen as a turning point that kept the Arabs out of south-eastern Europe."
+ },
+ {
+  "key": "eruption-of-thera-726",
+  "type": "event",
+  "title": "Eruption of Thera",
+  "time": "726",
+  "summary": "A submarine eruption near Thera covered the Aegean with pumice; Leo III took it as a sign of divine anger.",
+  "importance": 5,
+  "location": "aegean-sea"
+ },
+ {
+  "key": "beginning-of-iconoclasm",
+  "type": "event",
+  "title": "Beginning of Iconoclasm",
+  "time": "726..730",
+  "summary": "Leo III began acting against the veneration of icons; in 730 Patriarch Germanus resigned rather than accept the policy.",
+  "importance": 7,
+  "status": "draft",
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "leo-iii-the-isaurian",
+    "role": "instigator"
+   },
+   {
+    "key": "germanus-i",
+    "role": "opponent",
+    "outcome": "deposed"
+   },
+   {
+    "key": "john-of-damascus",
+    "role": "opponent"
+   },
+   {
+    "key": "pope-gregory-ii",
+    "role": "opponent"
+   }
+  ],
+  "places": [
+   {
+    "key": "chalke-gate",
+    "role": "icon removed"
+   }
+  ],
+  "things": [
+   {
+    "key": "iconoclasm",
+    "role": "subject"
+   }
+  ],
+  "body": "The story of the removal of the Chalke icon is told by later iconophile sources; how far Leo actually acted against images before 730 is debated."
+ },
+ {
+  "key": "battle-of-akroinon",
+  "type": "event",
+  "title": "Battle of Akroinon",
+  "time": "740",
+  "summary": "Leo III and Constantine V destroyed an Arab raiding army in Phrygia, the first great Byzantine field victory over the Arabs.",
+  "importance": 7,
+  "location": "akroinon",
+  "participants": [
+   {
+    "key": "leo-iii-the-isaurian",
+    "role": "commander",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "constantine-v",
+    "role": "commander",
+    "side": "Romans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Eastern Roman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Umayyad Caliphate",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ecloga-issued",
+  "type": "event",
+  "title": "Ecloga issued",
+  "time": "741-03",
+  "summary": "Leo III and Constantine V published a short Greek law book.",
+  "importance": 5,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "leo-iii-the-isaurian",
+    "role": "ruler"
+   },
+   {
+    "key": "constantine-v",
+    "role": "co-ruler"
+   }
+  ],
+  "things": [
+   {
+    "key": "ecloga",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-artabasdos",
+  "type": "event",
+  "title": "Usurpation of Artabasdos",
+  "time": "741-06..743-11",
+  "summary": "Artabasdos seized Constantinople from Constantine V and restored icons; Constantine besieged and took the city and blinded him.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "artabasdos",
+    "role": "usurper",
+    "side": "Artabasdos",
+    "outcome": "lost"
+   },
+   {
+    "key": "constantine-v",
+    "role": "emperor",
+    "side": "Constantine V",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Constantine V",
+    "result": "won"
+   },
+   {
+    "name": "Artabasdos",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "plague-of-746",
+  "type": "event",
+  "title": "Plague of 746–747",
+  "time": "746..747",
+  "summary": "The last major wave of the Justinianic plague struck Constantinople and the Near East; Constantine V repopulated the capital with settlers.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "constantine-v",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "council-of-hieria",
+  "type": "event",
+  "title": "Council of Hieria",
+  "time": "754-02-14..754-08-12",
+  "summary": "Constantine V's council of 338 bishops condemned the making and veneration of icons.",
+  "importance": 6,
+  "location": "chalcedon",
+  "participants": [
+   {
+    "key": "constantine-v",
+    "role": "convener"
+   }
+  ],
+  "things": [
+   {
+    "key": "iconoclasm",
+    "role": "subject"
+   }
+  ]
+ },
+ {
+  "key": "constantine-v-bulgar-wars",
+  "type": "event",
+  "title": "Constantine V's Bulgarian wars",
+  "time": "756..775",
+  "summary": "Nine campaigns of Constantine V against the Bulgars, with victories at Anchialus (763) and civil strife among the khans.",
+  "importance": 7,
+  "location": "moesia",
+  "participants": [
+   {
+    "key": "constantine-v",
+    "role": "leader",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "telets",
+    "role": "khan",
+    "side": "Bulgars",
+    "outcome": "lost"
+   },
+   {
+    "key": "telerig",
+    "role": "khan",
+    "side": "Bulgars"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Eastern Roman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Bulgarian Khanate",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-anchialus-763",
+  "type": "event",
+  "title": "Battle of Anchialus (763)",
+  "time": "763-07-04",
+  "summary": "Constantine V defeated Khan Telets near Anchialus on the Black Sea.",
+  "importance": 5,
+  "location": "thrace",
+  "parent": "constantine-v-bulgar-wars",
+  "participants": [
+   {
+    "key": "constantine-v",
+    "role": "commander",
+    "side": "Romans",
+    "outcome": "won"
+   },
+   {
+    "key": "telets",
+    "role": "commander",
+    "side": "Bulgars",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Romans",
+    "result": "won"
+   },
+   {
+    "name": "Bulgars",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "second-council-of-nicaea",
+  "type": "event",
+  "title": "Second Council of Nicaea",
+  "time": "787-09-28..787-10-27",
+  "summary": "The Seventh Ecumenical Council, summoned by Irene, restored the veneration of icons, distinguishing veneration from worship.",
+  "importance": 8,
+  "location": "nicaea",
+  "participants": [
+   {
+    "key": "irene-of-athens",
+    "role": "convener"
+   },
+   {
+    "key": "tarasios",
+    "role": "presiding"
+   },
+   {
+    "key": "constantine-vi",
+    "role": "emperor"
+   },
+   {
+    "key": "pope-hadrian-i",
+    "role": "represented by legates"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Iconodules",
+    "result": "won"
+   },
+   {
+    "name": "Iconoclasts",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-marcellae-792",
+  "type": "event",
+  "title": "Battle of Marcellae (792)",
+  "time": "792-07",
+  "summary": "Khan Kardam routed Constantine VI near Marcellae in Thrace.",
+  "importance": 4,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "kardam",
+    "role": "commander",
+    "side": "Bulgars",
+    "outcome": "won"
+   },
+   {
+    "key": "constantine-vi",
+    "role": "commander",
+    "side": "Romans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Bulgars",
+    "result": "won"
+   },
+   {
+    "name": "Romans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "blinding-of-constantine-vi",
+  "type": "event",
+  "title": "Blinding of Constantine VI",
+  "time": "797-08-19",
+  "summary": "Irene's supporters seized and blinded her son in the Porphyra where he was born; Irene ruled alone.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "irene-of-athens",
+    "role": "instigator",
+    "outcome": "won"
+   },
+   {
+    "key": "constantine-vi",
+    "role": "victim",
+    "outcome": "mutilated"
+   }
+  ]
+ },
+ {
+  "key": "umayyad-conquest-of-hispania",
+  "type": "event",
+  "title": "Umayyad conquest of Hispania",
+  "time": "711-04..718",
+  "summary": "Tariq ibn Ziyad and Musa ibn Nusayr destroyed the Visigothic kingdom; within seven years the Arabs and Berbers held almost all Iberia.",
+  "importance": 9,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "tariq-ibn-ziyad",
+    "role": "commander",
+    "side": "Arabs and Berbers",
+    "outcome": "won"
+   },
+   {
+    "key": "musa-ibn-nusayr",
+    "role": "commander",
+    "side": "Arabs and Berbers",
+    "outcome": "won"
+   },
+   {
+    "key": "roderic",
+    "role": "king",
+    "side": "Visigoths",
+    "outcome": "killed"
+   },
+   {
+    "key": "al-walid-i",
+    "role": "caliph",
+    "side": "Umayyads"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyad Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Visigothic kingdom",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "visigothic-kingdom"
+  ],
+  "body": "In April 711 Tariq, the Berber governor of Tangier, crossed the strait with about 7,000 men, mostly Berbers, landing at the rock that bears his name (Jabal Tariq, Gibraltar). King Roderic, who had seized the throne the year before and was fighting the Basques, hurried south and was defeated and killed at the Guadalete; the sons of his predecessor Witiza are said to have deserted him.\n\nTariq marched on Toledo, which fell almost without resistance. In 712 Musa came with an Arab army, took Seville and Mérida, and joined Tariq. By 714 they had reached Galicia and the Ebro, before both were recalled to Damascus.\n\nResistance survived only in the Asturian mountains, and the last Visigothic king in Septimania fell about 721. The new province, al-Andalus, was governed from Córdoba."
+ },
+ {
+  "key": "battle-of-guadalete",
+  "type": "event",
+  "title": "Battle of Guadalete",
+  "time": "711-07",
+  "summary": "Tariq ibn Ziyad defeated and killed King Roderic.",
+  "importance": 8,
+  "location": "guadalete",
+  "parent": "umayyad-conquest-of-hispania",
+  "participants": [
+   {
+    "key": "tariq-ibn-ziyad",
+    "role": "commander",
+    "side": "Arabs and Berbers",
+    "outcome": "won"
+   },
+   {
+    "key": "roderic",
+    "role": "commander",
+    "side": "Visigoths",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Arabs and Berbers",
+    "result": "won",
+    "forces": 12000
+   },
+   {
+    "name": "Visigoths",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-toledo-711",
+  "type": "event",
+  "title": "Capture of Toledo",
+  "time": "711-10",
+  "summary": "Tariq took the Visigothic capital.",
+  "importance": 6,
+  "location": "toledo",
+  "parent": "umayyad-conquest-of-hispania",
+  "participants": [
+   {
+    "key": "tariq-ibn-ziyad",
+    "role": "commander",
+    "side": "Arabs and Berbers",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-covadonga",
+  "type": "event",
+  "title": "Battle of Covadonga",
+  "time": "c.722",
+  "summary": "Pelagius defeated a small Arab force in the mountains of Asturias, the legendary start of the Reconquista.",
+  "importance": 6,
+  "status": "draft",
+  "location": "covadonga",
+  "participants": [
+   {
+    "key": "pelagius-of-asturias",
+    "role": "commander",
+    "side": "Asturians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Asturians",
+    "result": "won"
+   },
+   {
+    "name": "Umayyad forces",
+    "result": "lost"
+   }
+  ],
+  "body": "Dated between 718 and 722; the Christian chronicles of the ninth century greatly exaggerate the size of the Arab army."
+ },
+ {
+  "key": "umayyad-conquest-of-sindh",
+  "type": "event",
+  "title": "Umayyad conquest of Sindh",
+  "time": "711..714",
+  "summary": "Muhammad ibn al-Qasim took Debal, defeated Raja Dahir and conquered Sindh and Multan.",
+  "importance": 8,
+  "location": "sindh",
+  "participants": [
+   {
+    "key": "muhammad-ibn-qasim",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "dahir",
+    "role": "king",
+    "side": "Sindh",
+    "outcome": "killed"
+   },
+   {
+    "key": "al-hajjaj",
+    "role": "governor",
+    "side": "Arabs"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyad Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Kingdom of Sindh",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "debal",
+    "role": "taken"
+   },
+   {
+    "key": "multan",
+    "role": "taken"
+   }
+  ],
+  "ends": [
+   "brahman-dynasty-sindh"
+  ]
+ },
+ {
+  "key": "battle-of-aror",
+  "type": "event",
+  "title": "Battle of Aror",
+  "time": "712-06",
+  "summary": "Muhammad ibn al-Qasim defeated and killed Raja Dahir near the Indus.",
+  "importance": 6,
+  "location": "aror",
+  "parent": "umayyad-conquest-of-sindh",
+  "participants": [
+   {
+    "key": "muhammad-ibn-qasim",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "dahir",
+    "role": "commander",
+    "side": "Sindh",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Arabs",
+    "result": "won"
+   },
+   {
+    "name": "Sindh",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "conquest-of-transoxiana",
+  "type": "event",
+  "title": "Muslim conquest of Transoxiana",
+  "time": "705..715",
+  "summary": "Qutayba ibn Muslim took Bukhara (709), Samarkand (712) and Khwarazm, and raided as far as Ferghana.",
+  "importance": 8,
+  "location": "sogdiana",
+  "participants": [
+   {
+    "key": "qutayba-ibn-muslim",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   },
+   {
+    "key": "divashtich",
+    "role": "ruler",
+    "side": "Sogdians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyad Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Sogdian city-states",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "bukhara",
+    "role": "taken"
+   },
+   {
+    "key": "maracanda",
+    "role": "taken"
+   },
+   {
+    "key": "khwarazm",
+    "role": "taken"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-umayyad-mosque",
+  "type": "event",
+  "title": "Building of the Umayyad Mosque",
+  "time": "706..715",
+  "summary": "Al-Walid I replaced the cathedral of John the Baptist in Damascus with a great mosque decorated with gold mosaics.",
+  "importance": 7,
+  "location": "umayyad-mosque",
+  "participants": [
+   {
+    "key": "al-walid-i",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-toulouse",
+  "type": "event",
+  "title": "Battle of Toulouse",
+  "time": "721-06-13",
+  "summary": "Duke Odo of Aquitaine broke the Arab siege of Toulouse and killed the governor al-Samh.",
+  "importance": 6,
+  "location": "tolosa",
+  "participants": [
+   {
+    "key": "odo-of-aquitaine",
+    "role": "commander",
+    "side": "Aquitanians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aquitaine",
+    "result": "won"
+   },
+   {
+    "name": "Umayyad Caliphate",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "arab-khazar-wars",
+  "type": "event",
+  "title": "Second Arab–Khazar War",
+  "time": "722..737",
+  "summary": "Fifteen years of war in the Caucasus between the caliphate and the Khazars, ending with Marwan's invasion of Khazaria.",
+  "importance": 7,
+  "location": "caucasus",
+  "participants": [
+   {
+    "key": "al-jarrah-ibn-abdallah",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "killed"
+   },
+   {
+    "key": "maslama-ibn-abd-al-malik",
+    "role": "commander",
+    "side": "Arabs"
+   },
+   {
+    "key": "marwan-ii",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyad Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Khazar Khaganate",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "balanjar",
+    "role": "taken 722"
+   },
+   {
+    "key": "derbent",
+    "role": "base"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-marj-ardabil",
+  "type": "event",
+  "title": "Battle of Marj Ardabil",
+  "time": "730-12",
+  "summary": "The Khazars destroyed an Arab army and killed its general al-Jarrah, then raided as far as Mosul.",
+  "importance": 6,
+  "location": "caucasus",
+  "parent": "arab-khazar-wars",
+  "participants": [
+   {
+    "key": "al-jarrah-ibn-abdallah",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khazars",
+    "result": "won"
+   },
+   {
+    "name": "Arabs",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "marwan-invades-khazaria",
+  "type": "event",
+  "title": "Marwan's invasion of Khazaria",
+  "time": "737",
+  "summary": "Marwan ibn Muhammad marched through the Caucasus to the Volga and forced the khagan to promise to convert.",
+  "importance": 6,
+  "location": "lower-volga",
+  "parent": "arab-khazar-wars",
+  "participants": [
+   {
+    "key": "marwan-ii",
+    "role": "commander",
+    "side": "Arabs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Arabs",
+    "result": "won"
+   },
+   {
+    "name": "Khazars",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-the-khazars",
+  "type": "event",
+  "title": "Conversion of the Khazar elite to Judaism",
+  "time": "c.740..c.861",
+  "summary": "The khagan and nobility of the Khazars adopted Judaism; the date and details are uncertain.",
+  "importance": 5,
+  "status": "draft",
+  "location": "atil",
+  "starts": [
+   "khazar-judaism"
+  ],
+  "body": "The main sources are the tenth-century Khazar Correspondence and Arab geographers. Dates proposed range from about 740 to 861, and some historians think the conversion was gradual."
+ },
+ {
+  "key": "day-of-thirst",
+  "type": "event",
+  "title": "Day of Thirst",
+  "time": "724",
+  "summary": "The Turgesh under Suluk routed an Arab army crossing the Jaxartes; the survivors retreated without water.",
+  "importance": 5,
+  "location": "sogdiana",
+  "participants": [
+   {
+    "key": "suluk",
+    "role": "commander",
+    "side": "Turgesh",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Turgesh",
+    "result": "won"
+   },
+   {
+    "name": "Arabs",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-defile",
+  "type": "event",
+  "title": "Battle of the Defile",
+  "time": "731-07",
+  "summary": "A costly Arab victory over the Turgesh in a pass near Samarkand.",
+  "importance": 5,
+  "location": "maracanda",
+  "participants": [
+   {
+    "key": "suluk",
+    "role": "commander",
+    "side": "Turgesh",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Arabs",
+    "result": "won"
+   },
+   {
+    "name": "Turgesh",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tours",
+  "type": "event",
+  "title": "Battle of Tours",
+  "time": "732-10",
+  "summary": "Charles Martel's Frankish infantry defeated the army of Abd al-Rahman al-Ghafiqi between Tours and Poitiers; the Arab governor was killed.",
+  "importance": 9,
+  "location": "moussais",
+  "participants": [
+   {
+    "key": "charles-martel",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "odo-of-aquitaine",
+    "role": "ally",
+    "side": "Franks"
+   },
+   {
+    "key": "abd-al-rahman-al-ghafiqi",
+    "role": "commander",
+    "side": "Arabs and Berbers",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks and Aquitanians",
+    "result": "won"
+   },
+   {
+    "name": "Umayyad army of al-Andalus",
+    "result": "lost"
+   }
+  ],
+  "body": "After defeating Duke Odo on the Garonne and sacking Bordeaux, Abd al-Rahman marched north towards the rich abbey of Saint-Martin at Tours. Charles Martel met him on the old Roman road between Poitiers and Tours, probably near Moussais.\n\nAfter days of skirmishing the Arab cavalry attacked the Frankish infantry, which held 'like a wall of ice', as the Mozarabic Chronicle of 754 says. Abd al-Rahman was killed and his army withdrew during the night, leaving its camp.\n\nLater writers saw the battle as having saved Christian Europe; modern historians see it as a defeat of a large raid, but it established Charles Martel's power and Frankish leadership in the West. The date is given as October 732 (some argue for 733)."
+ },
+ {
+  "key": "charles-martel-provence-campaigns",
+  "type": "event",
+  "title": "Charles Martel's campaigns in Provence",
+  "time": "736..739",
+  "summary": "Charles Martel drove the Arabs from Provence, won at the river Berre and besieged Narbonne without taking it.",
+  "importance": 5,
+  "location": "septimania",
+  "participants": [
+   {
+    "key": "charles-martel",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Umayyad forces",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "berber-revolt",
+  "type": "event",
+  "title": "Great Berber Revolt",
+  "time": "740..743",
+  "summary": "Kharijite Berbers rose against Umayyad oppression, destroyed the Arab nobility at the Battle of the Nobles and ended caliphal rule in the western Maghreb.",
+  "importance": 7,
+  "location": "maghreb",
+  "participants": [
+   {
+    "key": "hisham-ibn-abd-al-malik",
+    "role": "caliph",
+    "side": "Umayyads",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Berber rebels",
+    "result": "won"
+   },
+   {
+    "name": "Umayyad Caliphate",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-zayd-ibn-ali",
+  "type": "event",
+  "title": "Revolt of Zayd ibn Ali",
+  "time": "740-01",
+  "summary": "Zayd ibn Ali rose at Kufa against Hisham; abandoned by most of his supporters, he was killed and crucified.",
+  "importance": 5,
+  "location": "kufa",
+  "participants": [
+   {
+    "key": "zayd-ibn-ali",
+    "role": "leader",
+    "side": "Zaydis",
+    "outcome": "killed"
+   },
+   {
+    "key": "hisham-ibn-abd-al-malik",
+    "role": "caliph",
+    "side": "Umayyads",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Umayyads",
+    "result": "won"
+   },
+   {
+    "name": "Zayd",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "third-fitna",
+  "type": "event",
+  "title": "Third Fitna",
+  "time": "744..747",
+  "summary": "Civil war among the Umayyads after the murder of al-Walid II, which brought Marwan II to power and weakened the dynasty.",
+  "importance": 7,
+  "location": "levant",
+  "participants": [
+   {
+    "key": "al-walid-ii",
+    "role": "caliph",
+    "outcome": "killed"
+   },
+   {
+    "key": "yazid-iii",
+    "role": "rebel caliph"
+   },
+   {
+    "key": "marwan-ii",
+    "role": "victor",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "abbasid-revolution",
+  "type": "event",
+  "title": "Abbasid revolution",
+  "time": "747-06..750-08",
+  "summary": "The Hashimiyya movement raised the black banners in Khurasan under Abu Muslim, overthrew the Umayyads and made the Abbasids caliphs.",
+  "importance": 9,
+  "location": "khorasan",
+  "participants": [
+   {
+    "key": "abu-muslim",
+    "role": "leader",
+    "side": "Abbasids",
+    "outcome": "won"
+   },
+   {
+    "key": "as-saffah",
+    "role": "caliph",
+    "side": "Abbasids",
+    "outcome": "won"
+   },
+   {
+    "key": "al-mansur",
+    "role": "commander",
+    "side": "Abbasids"
+   },
+   {
+    "key": "ibrahim-al-imam",
+    "role": "imam",
+    "side": "Abbasids",
+    "outcome": "killed"
+   },
+   {
+    "key": "marwan-ii",
+    "role": "caliph",
+    "side": "Umayyads",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Abbasids",
+    "result": "won"
+   },
+   {
+    "name": "Umayyads",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "abbasid-caliphate"
+  ],
+  "ends": [
+   "umayyad-caliphate"
+  ],
+  "body": "Since the 720s Abbasid missionaries had preached in Khurasan for 'the chosen one of the Prophet's family', drawing on Arab settlers and Persian converts (mawali) resentful of Umayyad rule. In June 747 Abu Muslim raised the black banners near Merv and took the city.\n\nThe Khurasani army marched west, took Kufa in 749, where Abu al-Abbas (al-Saffah) was proclaimed caliph in November, and in January 750 destroyed Marwan II's army on the Great Zab. Marwan fled to Egypt and was killed in August.\n\nThe Abbasids hunted down the Umayyad family; at Abu Futrus in Palestine some eighty were killed at a banquet. One prince, [[abd-al-rahman-i]], escaped to Spain. The capital moved east to Iraq, and Persians came to play a large part in government."
+ },
+ {
+  "key": "raising-of-the-black-banners",
+  "type": "event",
+  "title": "Raising of the black banners",
+  "time": "747-06-13",
+  "summary": "Abu Muslim proclaimed the revolution near Merv.",
+  "importance": 6,
+  "location": "merv",
+  "parent": "abbasid-revolution",
+  "participants": [
+   {
+    "key": "abu-muslim",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-zab",
+  "type": "event",
+  "title": "Battle of the Zab",
+  "time": "750-01-29",
+  "summary": "The Abbasid army destroyed Marwan II's forces on the Great Zab.",
+  "importance": 8,
+  "location": "great-zab",
+  "parent": "abbasid-revolution",
+  "participants": [
+   {
+    "key": "marwan-ii",
+    "role": "commander",
+    "side": "Umayyads",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Abbasids",
+    "result": "won"
+   },
+   {
+    "name": "Umayyads",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "massacre-at-abu-futrus",
+  "type": "event",
+  "title": "Massacre of the Umayyads at Abu Futrus",
+  "time": "750-06",
+  "summary": "Abbasid general Abd Allah ibn Ali invited Umayyad princes to a banquet and had them killed.",
+  "importance": 6,
+  "location": "levant",
+  "parent": "abbasid-revolution"
+ },
+ {
+  "key": "battle-of-talas",
+  "type": "event",
+  "title": "Battle of Talas",
+  "time": "751-07",
+  "summary": "An Abbasid army, joined by the Karluk Turks who deserted the Tang, defeated Gao Xianzhi near the Talas river.",
+  "importance": 8,
+  "location": "talas",
+  "participants": [
+   {
+    "key": "gao-xianzhi",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Abbasid Caliphate and Karluks",
+    "result": "won"
+   },
+   {
+    "name": "Tang dynasty",
+    "result": "lost"
+   }
+  ],
+  "body": "The battle grew from Gao Xianzhi's execution of the ruler of Chach (Tashkent) and the appeal of his son to the Arabs. After five days of fighting near the Talas river, the Karluk mercenaries in the Tang army changed sides and Gao's army was destroyed.\n\nThe battle did not end Tang power in Central Asia, which collapsed four years later because of the An Lushan rebellion. A later tradition says Chinese prisoners taught the Arabs to make paper at Samarkand; paper making certainly spread west around this time, but the link is uncertain."
+ },
+ {
+  "key": "abd-al-rahman-founds-the-emirate",
+  "type": "event",
+  "title": "Abd al-Rahman I takes Córdoba",
+  "time": "756-05-18",
+  "summary": "The Umayyad refugee Abd al-Rahman defeated Yusuf al-Fihri at al-Musara and was proclaimed emir of al-Andalus.",
+  "importance": 7,
+  "location": "cordoba",
+  "participants": [
+   {
+    "key": "abd-al-rahman-i",
+    "role": "commander",
+    "side": "Umayyads",
+    "outcome": "won"
+   },
+   {
+    "key": "yusuf-al-fihri",
+    "role": "governor",
+    "side": "Fihrids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Abd al-Rahman",
+    "result": "won"
+   },
+   {
+    "name": "Yusuf al-Fihri",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "emirate-of-cordoba"
+  ]
+ },
+ {
+  "key": "founding-of-baghdad",
+  "type": "event",
+  "title": "Founding of Baghdad",
+  "time": "762-08-03",
+  "summary": "Al-Mansur laid the first brick of his round city of peace on the Tigris, at a moment chosen by his astrologers.",
+  "importance": 9,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "al-mansur",
+    "role": "founder"
+   }
+  ],
+  "places": [
+   {
+    "key": "round-city-of-baghdad",
+    "role": "built 762–766"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-al-nafs-al-zakiyya",
+  "type": "event",
+  "title": "Revolt of Muhammad al-Nafs al-Zakiyya",
+  "time": "762..763",
+  "summary": "Alid revolt in Medina and Basra against al-Mansur, crushed with the death of its leaders.",
+  "importance": 5,
+  "location": "yathrib",
+  "participants": [
+   {
+    "key": "muhammad-al-nafs-al-zakiyya",
+    "role": "leader",
+    "side": "Alids",
+    "outcome": "killed"
+   },
+   {
+    "key": "al-mansur",
+    "role": "caliph",
+    "side": "Abbasids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Abbasids",
+    "result": "won"
+   },
+   {
+    "name": "Alids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-abu-muslim",
+  "type": "event",
+  "title": "Murder of Abu Muslim",
+  "time": "755-02",
+  "summary": "Al-Mansur summoned the over-mighty Abu Muslim and had him killed in his tent.",
+  "importance": 6,
+  "location": "mesopotamia",
+  "participants": [
+   {
+    "key": "abu-muslim",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "al-mansur",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "arab-sack-of-guangzhou",
+  "type": "event",
+  "title": "Arab and Persian raid on Guangzhou",
+  "time": "758",
+  "summary": "Arab and Persian merchants and sailors sacked and burned the port of Guangzhou.",
+  "importance": 5,
+  "location": "panyu"
+ },
+ {
+  "key": "founding-of-tahert",
+  "type": "event",
+  "title": "Rustamid imamate founded",
+  "time": "777",
+  "summary": "The Ibadi Berbers chose Abd al-Rahman ibn Rustam as imam at Tahert.",
+  "importance": 5,
+  "location": "tahert",
+  "participants": [
+   {
+    "key": "abd-al-rahman-ibn-rustam",
+    "role": "imam"
+   }
+  ],
+  "starts": [
+   "rustamid-imamate"
+  ]
+ },
+ {
+  "key": "revolt-of-al-muqanna",
+  "type": "event",
+  "title": "Revolt of al-Muqanna",
+  "time": "c.776..783",
+  "summary": "The 'veiled prophet' of Merv led a revolt in Sogdiana until besieged in his fortress, where he died.",
+  "importance": 5,
+  "status": "draft",
+  "location": "sogdiana",
+  "sides": [
+   {
+    "name": "Abbasids",
+    "result": "won"
+   },
+   {
+    "name": "al-Muqanna",
+    "result": "lost"
+   }
+  ],
+  "body": "Dates vary between 775 and 785."
+ },
+ {
+  "key": "idris-founds-the-idrisid-state",
+  "type": "event",
+  "title": "Idris I proclaimed imam",
+  "time": "788",
+  "summary": "The Berbers of Walila recognised the Alid refugee Idris as imam, founding the first independent Muslim state in Morocco.",
+  "importance": 6,
+  "location": "maghreb",
+  "participants": [
+   {
+    "key": "idris-i",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "idrisid-state"
+  ]
+ },
+ {
+  "key": "founding-of-fes",
+  "type": "event",
+  "title": "Founding of Fes",
+  "time": "789",
+  "summary": "Idris I founded Fes on the right bank of the river; his son built the left-bank town in 809.",
+  "importance": 6,
+  "location": "fes",
+  "participants": [
+   {
+    "key": "idris-i",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "great-mosque-of-cordoba-begun",
+  "type": "event",
+  "title": "Building of the Great Mosque of Córdoba",
+  "time": "785..787",
+  "summary": "Abd al-Rahman I built the first part of the Great Mosque on the site of the church of Saint Vincent.",
+  "importance": 6,
+  "location": "great-mosque-of-cordoba",
+  "participants": [
+   {
+    "key": "abd-al-rahman-i",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-harun-al-rashid",
+  "type": "event",
+  "title": "Accession of Harun al-Rashid",
+  "time": "786-09-18",
+  "summary": "On the 'night of three caliphs' al-Hadi died, Harun became caliph and his son al-Ma'mun was born.",
+  "importance": 7,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "harun-al-rashid",
+    "role": "new ruler"
+   },
+   {
+    "key": "al-hadi",
+    "role": "predecessor",
+    "outcome": "died"
+   },
+   {
+    "key": "al-khayzuran",
+    "role": "kingmaker"
+   },
+   {
+    "key": "yahya-the-barmakid",
+    "role": "vizier"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-fakhkh",
+  "type": "event",
+  "title": "Battle of Fakhkh",
+  "time": "786-06",
+  "summary": "An Alid revolt near Mecca was crushed; Idris escaped to the Maghreb.",
+  "importance": 4,
+  "location": "hejaz",
+  "participants": [
+   {
+    "key": "idris-i",
+    "role": "survivor",
+    "side": "Alids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Abbasids",
+    "result": "won"
+   },
+   {
+    "name": "Alids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "paper-mill-of-baghdad",
+  "type": "event",
+  "title": "First paper mill in Baghdad",
+  "time": "c.794",
+  "summary": "Paper production began in Baghdad under the Barmakid vizier al-Fadl, soon replacing papyrus and parchment in the caliphate.",
+  "importance": 6,
+  "status": "draft",
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "harun-al-rashid",
+    "role": "caliph"
+   }
+  ],
+  "things": [
+   {
+    "key": "paper-in-the-islamic-world",
+    "role": "spread"
+   }
+  ]
+ },
+ {
+  "key": "embassies-of-harun-and-charlemagne",
+  "type": "event",
+  "title": "Embassies between Charlemagne and Harun al-Rashid",
+  "time": "797..802",
+  "summary": "Charlemagne's envoys reached Baghdad; Harun sent back gifts including the elephant Abul-Abbas, which arrived at Aachen in 802.",
+  "importance": 6,
+  "location": "aachen",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "ruler"
+   },
+   {
+    "key": "harun-al-rashid",
+    "role": "ruler"
+   }
+  ],
+  "places": [
+   {
+    "key": "baghdad",
+    "role": "embassy"
+   }
+  ]
+ },
+ {
+  "key": "aghlabids-granted-ifriqiya",
+  "type": "event",
+  "title": "Aghlabids granted Ifriqiya",
+  "time": "800-07",
+  "summary": "Harun al-Rashid made Ibrahim ibn al-Aghlab hereditary emir of Ifriqiya in return for tribute.",
+  "importance": 5,
+  "location": "kairouan",
+  "participants": [
+   {
+    "key": "ibrahim-ibn-al-aghlab",
+    "role": "emir"
+   },
+   {
+    "key": "harun-al-rashid",
+    "role": "caliph"
+   }
+  ],
+  "starts": [
+   "aghlabid-emirate"
+  ]
+ },
+ {
+  "key": "frankish-civil-war-715",
+  "type": "event",
+  "title": "Frankish civil war of 715–718",
+  "time": "715..718",
+  "summary": "After Pepin of Herstal's death Charles Martel escaped from Plectrude and defeated the Neustrians at Amblève, Vinchy and Soissons.",
+  "importance": 6,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "charles-martel",
+    "role": "leader",
+    "side": "Austrasians",
+    "outcome": "won"
+   },
+   {
+    "key": "plectrude",
+    "role": "regent",
+    "side": "Plectrude",
+    "outcome": "lost"
+   },
+   {
+    "key": "chilperic-ii",
+    "role": "king",
+    "side": "Neustrians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Charles Martel",
+    "result": "won"
+   },
+   {
+    "name": "Neustrians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-vinchy",
+  "type": "event",
+  "title": "Battle of Vinchy",
+  "time": "717-03-25",
+  "summary": "Charles Martel defeated the Neustrian king Chilperic II and his mayor Ragenfrid.",
+  "importance": 5,
+  "location": "gaul",
+  "parent": "frankish-civil-war-715",
+  "participants": [
+   {
+    "key": "charles-martel",
+    "role": "commander",
+    "side": "Austrasians",
+    "outcome": "won"
+   },
+   {
+    "key": "chilperic-ii",
+    "role": "king",
+    "side": "Neustrians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Austrasians",
+    "result": "won"
+   },
+   {
+    "name": "Neustrians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "donar-oak-felled",
+  "type": "event",
+  "title": "Felling of Donar's Oak",
+  "time": "723",
+  "summary": "Boniface cut down the sacred oak of the thunder god at Geismar in Hesse and used its wood for a chapel.",
+  "importance": 6,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "boniface",
+    "role": "missionary"
+   }
+  ]
+ },
+ {
+  "key": "pepin-crowned-king",
+  "type": "event",
+  "title": "Pepin the Short becomes king",
+  "time": "751-11",
+  "summary": "With Pope Zachary's approval, the Frankish nobles elected Pepin king at Soissons; the last Merovingian was tonsured.",
+  "importance": 8,
+  "location": "soissons",
+  "participants": [
+   {
+    "key": "pepin-the-short",
+    "role": "new king",
+    "outcome": "won"
+   },
+   {
+    "key": "childeric-iii",
+    "role": "deposed king",
+    "outcome": "deposed"
+   },
+   {
+    "key": "pope-zachary",
+    "role": "approver"
+   }
+  ]
+ },
+ {
+  "key": "anointing-at-saint-denis",
+  "type": "event",
+  "title": "Anointing of Pepin at Saint-Denis",
+  "time": "754-08-01",
+  "summary": "Pope Stephen II anointed Pepin and his sons and named them patricians of the Romans.",
+  "importance": 6,
+  "location": "saint-denis",
+  "participants": [
+   {
+    "key": "pope-stephen-ii",
+    "role": "officiant"
+   },
+   {
+    "key": "pepin-the-short",
+    "role": "king"
+   },
+   {
+    "key": "charlemagne",
+    "role": "son"
+   },
+   {
+    "key": "carloman-i",
+    "role": "son"
+   }
+  ]
+ },
+ {
+  "key": "martyrdom-of-boniface",
+  "type": "event",
+  "title": "Martyrdom of Boniface",
+  "time": "754-06-09",
+  "summary": "Frisian robbers killed the old archbishop and his companions at Dokkum.",
+  "importance": 6,
+  "location": "frisia",
+  "participants": [
+   {
+    "key": "boniface",
+    "role": "victim",
+    "outcome": "killed"
+   }
+  ]
+ },
+ {
+  "key": "pepin-italian-campaigns",
+  "type": "event",
+  "title": "Pepin's Italian campaigns",
+  "time": "754..756",
+  "summary": "Pepin twice crossed the Alps, besieged Aistulf in Pavia and forced him to give the exarchate to the pope.",
+  "importance": 6,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "pepin-the-short",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "aistulf",
+    "role": "king",
+    "side": "Lombards",
+    "outcome": "lost"
+   },
+   {
+    "key": "pope-stephen-ii",
+    "role": "ally",
+    "side": "Franks"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Lombards",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "donation-of-pepin-granted",
+  "type": "event",
+  "title": "Donation of Pepin",
+  "time": "756",
+  "summary": "Pepin gave the pope the lands he had taken from the Lombards, founding the Papal States.",
+  "importance": 7,
+  "location": "ravenna",
+  "participants": [
+   {
+    "key": "pepin-the-short",
+    "role": "donor"
+   },
+   {
+    "key": "pope-stephen-ii",
+    "role": "recipient"
+   }
+  ],
+  "things": [
+   {
+    "key": "donation-of-pepin",
+    "role": "granted"
+   }
+  ],
+  "starts": [
+   "papal-states"
+  ]
+ },
+ {
+  "key": "lombard-capture-of-ravenna",
+  "type": "event",
+  "title": "Lombard capture of Ravenna",
+  "time": "751",
+  "summary": "Aistulf took Ravenna, ending the Byzantine exarchate.",
+  "importance": 6,
+  "location": "ravenna",
+  "participants": [
+   {
+    "key": "aistulf",
+    "role": "commander",
+    "side": "Lombards",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Lombards",
+    "result": "won"
+   },
+   {
+    "name": "Byzantine exarchate",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "frankish-capture-of-narbonne",
+  "type": "event",
+  "title": "Frankish capture of Narbonne",
+  "time": "759",
+  "summary": "The Goths of Narbonne killed the Muslim garrison and opened the gates to Pepin.",
+  "importance": 5,
+  "location": "narbonne",
+  "participants": [
+   {
+    "key": "pepin-the-short",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Andalusi garrison",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "aquitanian-war",
+  "type": "event",
+  "title": "Aquitanian war",
+  "time": "760..768",
+  "summary": "Pepin conquered Aquitaine; Duke Waifer was murdered in 768.",
+  "importance": 5,
+  "location": "aquitaine",
+  "participants": [
+   {
+    "key": "pepin-the-short",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Aquitaine",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "duchy-of-aquitaine"
+  ]
+ },
+ {
+  "key": "partition-of-768",
+  "type": "event",
+  "title": "Partition of the Frankish kingdom",
+  "time": "768-10-13",
+  "summary": "After Pepin's death Charlemagne and Carloman were crowned on the same day, at Noyon and Soissons.",
+  "importance": 6,
+  "location": "soissons",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "king"
+   },
+   {
+    "key": "carloman-i",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "saxon-wars",
+  "type": "event",
+  "title": "Saxon Wars",
+  "time": "772..804",
+  "summary": "Thirty-two years of war in which Charlemagne conquered and forcibly converted the pagan Saxons.",
+  "importance": 8,
+  "location": "saxony",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "leader",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "widukind",
+    "role": "leader",
+    "side": "Saxons",
+    "outcome": "submitted"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Saxons",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "saxon-confederacy"
+  ]
+ },
+ {
+  "key": "destruction-of-the-irminsul",
+  "type": "event",
+  "title": "Charlemagne destroys the Irminsul",
+  "time": "772",
+  "summary": "Charlemagne took the Eresburg and destroyed the sacred pillar of the Saxons.",
+  "importance": 6,
+  "location": "eresburg",
+  "parent": "saxon-wars",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "massacre-of-verden",
+  "type": "event",
+  "title": "Massacre of Verden",
+  "time": "782",
+  "summary": "After a Saxon victory over a Frankish army, Charlemagne had about 4,500 Saxons beheaded at Verden.",
+  "importance": 7,
+  "location": "verden",
+  "parent": "saxon-wars",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "ordered"
+   }
+  ],
+  "things": [
+   {
+    "key": "law-of-the-saxons",
+    "role": "context"
+   }
+  ]
+ },
+ {
+  "key": "baptism-of-widukind",
+  "type": "event",
+  "title": "Baptism of Widukind",
+  "time": "785",
+  "summary": "The Saxon leader submitted and was baptised at Attigny with Charlemagne as godfather.",
+  "importance": 6,
+  "location": "gaul",
+  "parent": "saxon-wars",
+  "participants": [
+   {
+    "key": "widukind",
+    "role": "convert"
+   },
+   {
+    "key": "charlemagne",
+    "role": "godfather"
+   }
+  ]
+ },
+ {
+  "key": "charlemagne-conquers-the-lombards",
+  "type": "event",
+  "title": "Charlemagne's conquest of the Lombard kingdom",
+  "time": "773..774-06",
+  "summary": "Answering Pope Hadrian, Charlemagne crossed the Alps, besieged Desiderius in Pavia and took the Lombard crown.",
+  "importance": 8,
+  "location": "pavia",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "desiderius",
+    "role": "king",
+    "side": "Lombards",
+    "outcome": "captured"
+   },
+   {
+    "key": "pope-hadrian-i",
+    "role": "ally",
+    "side": "Franks"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Lombards",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "lombard-kingdom"
+  ]
+ },
+ {
+  "key": "battle-of-roncevaux-pass",
+  "type": "event",
+  "title": "Battle of Roncevaux Pass",
+  "time": "778-08-19",
+  "summary": "Basques ambushed the rearguard of Charlemagne's army returning from Spain and killed the prefect Roland and other lords.",
+  "importance": 7,
+  "location": "roncevaux",
+  "participants": [
+   {
+    "key": "roland-of-the-breton-march",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "killed"
+   },
+   {
+    "key": "charlemagne",
+    "role": "king",
+    "side": "Franks"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Basques",
+    "result": "won"
+   },
+   {
+    "name": "Frankish rearguard",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "deposition-of-tassilo",
+  "type": "event",
+  "title": "Deposition of Tassilo III",
+  "time": "788",
+  "summary": "Accused of plotting with the Avars, Tassilo was condemned at Ingelheim and shut in a monastery; Bavaria was annexed.",
+  "importance": 6,
+  "location": "bavaria",
+  "participants": [
+   {
+    "key": "tassilo-iii",
+    "role": "deposed duke"
+   },
+   {
+    "key": "charlemagne",
+    "role": "king"
+   }
+  ],
+  "ends": [
+   "duchy-of-bavaria"
+  ]
+ },
+ {
+  "key": "admonitio-generalis-issued",
+  "type": "event",
+  "title": "Admonitio generalis",
+  "time": "789-03-27",
+  "summary": "Charlemagne's great capitulary on reform of the clergy, preaching and schools.",
+  "importance": 5,
+  "location": "aachen",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "ruler"
+   },
+   {
+    "key": "alcuin",
+    "role": "drafter"
+   }
+  ],
+  "things": [
+   {
+    "key": "admonitio-generalis",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "avar-wars",
+  "type": "event",
+  "title": "Charlemagne's Avar wars",
+  "time": "791..803",
+  "summary": "Frankish campaigns that destroyed the Avar khaganate; in 795–796 the 'ring' was stormed and its treasure taken.",
+  "importance": 7,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "leader",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "pepin-of-italy",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Avars",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "synod-of-frankfurt",
+  "type": "event",
+  "title": "Synod of Frankfurt",
+  "time": "794-06",
+  "summary": "Charlemagne's synod condemned Adoptionism and the decisions of Nicaea II as reported in the West.",
+  "importance": 5,
+  "location": "frankfurt",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "convener"
+   },
+   {
+    "key": "alcuin",
+    "role": "theologian"
+   },
+   {
+    "key": "elipandus",
+    "role": "condemned"
+   }
+  ],
+  "things": [
+   {
+    "key": "adoptionism",
+    "role": "condemned"
+   }
+  ]
+ },
+ {
+  "key": "attack-on-pope-leo-iii",
+  "type": "event",
+  "title": "Attack on Pope Leo III",
+  "time": "799-04-29",
+  "summary": "Roman nobles attacked Leo III during a procession; he escaped and went to Charlemagne at Paderborn.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-leo-iii",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-charlemagne",
+  "type": "event",
+  "title": "Coronation of Charlemagne",
+  "time": "800-12-29",
+  "summary": "During Christmas mass in Saint Peter's, Pope Leo III crowned Charlemagne emperor of the Romans.",
+  "importance": 10,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "charlemagne",
+    "role": "crowned"
+   },
+   {
+    "key": "pope-leo-iii",
+    "role": "officiant"
+   }
+  ],
+  "body": "Charlemagne had come to Rome to judge the charges against [[pope-leo-iii]], who cleared himself by oath on 23 December. Two days later, as Charlemagne rose from prayer at the tomb of Saint Peter, Leo placed a crown on his head and the Romans acclaimed him 'Augustus, crowned by God, great and peace-giving emperor of the Romans'.\n\n[[einhard]] wrote that Charlemagne would not have entered the church had he known what the pope intended; historians debate whether this was modesty or displeasure at receiving the crown from the pope. With [[irene-of-athens]] on the throne in Constantinople, the West could claim the imperial office was vacant.\n\nThe coronation created a Western empire claiming the Roman inheritance, which lasted in some form until 1806, and set a precedent for papal coronations of emperors."
+ },
+ {
+  "key": "bede-completes-history",
+  "type": "event",
+  "title": "Bede completes the Ecclesiastical History",
+  "time": "731",
+  "summary": "Bede finished his history of the English church and people at Jarrow.",
+  "importance": 7,
+  "location": "jarrow",
+  "participants": [
+   {
+    "key": "bede",
+    "role": "author"
+   },
+   {
+    "key": "ceolwulf-of-northumbria",
+    "role": "dedicatee"
+   }
+  ],
+  "things": [
+   {
+    "key": "historia-ecclesiastica-gentis-anglorum",
+    "role": "written"
+   }
+  ]
+ },
+ {
+  "key": "death-of-bede",
+  "type": "event",
+  "title": "Death of Bede",
+  "time": "735-05-29",
+  "summary": "Bede died at Jarrow, dictating a translation of the Gospel of John.",
+  "importance": 5,
+  "location": "jarrow",
+  "participants": [
+   {
+    "key": "bede",
+    "role": "the person",
+    "outcome": "died"
+   }
+  ]
+ },
+ {
+  "key": "lindisfarne-gospels-made",
+  "type": "event",
+  "title": "Making of the Lindisfarne Gospels",
+  "time": "c.715..c.720",
+  "summary": "The Lindisfarne Gospels were written and painted, by tradition by Bishop Eadfrith.",
+  "importance": 6,
+  "location": "lindisfarne",
+  "participants": [
+   {
+    "key": "eadfrith",
+    "role": "artist"
+   }
+  ],
+  "things": [
+   {
+    "key": "lindisfarne-gospels",
+    "role": "made"
+   }
+  ]
+ },
+ {
+  "key": "oengus-conquers-dal-riata",
+  "type": "event",
+  "title": "Óengus conquers Dál Riata",
+  "time": "741",
+  "summary": "The Pictish king Óengus son of Fergus 'smote' Dál Riata.",
+  "importance": 5,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "oengus-son-of-fergus",
+    "role": "commander",
+    "side": "Picts",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Picts",
+    "result": "won"
+   },
+   {
+    "name": "Dál Riata",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "synod-of-chelsea-787",
+  "type": "event",
+  "title": "Synod of Chelsea",
+  "time": "787",
+  "summary": "Offa had his son Ecgfrith anointed king and won papal approval for an archbishopric at Lichfield.",
+  "importance": 5,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "offa",
+    "role": "king"
+   }
+  ],
+  "places": [
+   {
+    "key": "lichfield",
+    "role": "archbishopric"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-aethelberht-of-east-anglia",
+  "type": "event",
+  "title": "Execution of Æthelberht of East Anglia",
+  "time": "794",
+  "summary": "Offa had the young king of the East Angles beheaded; he was venerated as a martyr at Hereford.",
+  "importance": 4,
+  "location": "mercia-region",
+  "participants": [
+   {
+    "key": "offa",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "raid-on-portland",
+  "type": "event",
+  "title": "Viking raid on Portland",
+  "time": "789",
+  "summary": "Three ships of Norwegians landed at Portland and killed the king's reeve, the first recorded Viking attack on England.",
+  "importance": 5,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "beorhtric",
+    "role": "king"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vikings",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "raid-on-lindisfarne",
+  "type": "event",
+  "title": "Viking raid on Lindisfarne",
+  "time": "793-06-12",
+  "summary": "Norse raiders sacked the monastery of Lindisfarne, killing monks and carrying off treasure; the event opened the Viking Age.",
+  "importance": 9,
+  "location": "lindisfarne",
+  "sides": [
+   {
+    "name": "Vikings",
+    "result": "won"
+   },
+   {
+    "name": "Monks of Lindisfarne",
+    "result": "lost"
+   }
+  ],
+  "places": [
+   {
+    "key": "lindisfarne",
+    "role": "sacked"
+   }
+  ],
+  "body": "The Anglo-Saxon Chronicle records dreadful portents over Northumbria, whirlwinds, lightning and fiery dragons, followed by famine, and on 8 June 'the harrying of the heathen miserably destroyed God's church on Lindisfarne by rapine and slaughter'.\n\n[[alcuin]], at Charlemagne's court, wrote to King Æthelred of Northumbria that 'never before has such terror appeared in Britain', and saw the attack as punishment for the sins of the people.\n\nAttacks on Jarrow (794), Iona (795) and Irish monasteries followed, and the raid is conventionally taken as the start of the Viking Age."
+ },
+ {
+  "key": "raid-on-iona",
+  "type": "event",
+  "title": "Viking raid on Iona",
+  "time": "795",
+  "summary": "Vikings sacked Iona; further raids in 802 and 806 drove the monks to found Kells.",
+  "importance": 6,
+  "location": "iona",
+  "sides": [
+   {
+    "name": "Vikings",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "offas-dyke-built",
+  "type": "event",
+  "title": "Building of Offa's Dyke",
+  "time": "c.785..c.796",
+  "summary": "A great earthwork was built along the Welsh border, attributed to Offa.",
+  "importance": 6,
+  "status": "draft",
+  "location": "offas-dyke",
+  "participants": [
+   {
+    "key": "offa",
+    "role": "patron"
+   }
+  ],
+  "body": "Asser credits Offa about a century later; radiocarbon dates suggest parts may be older."
+ },
+ {
+  "key": "tanglong-coup",
+  "type": "event",
+  "title": "Tanglong coup",
+  "time": "710-07-25",
+  "summary": "Li Longji and Princess Taiping killed Empress Wei and Princess Anle, who were suspected of poisoning Zhongzong, and restored Ruizong.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "xuanzong-of-tang",
+    "role": "leader",
+    "outcome": "won"
+   },
+   {
+    "key": "princess-taiping",
+    "role": "ally"
+   },
+   {
+    "key": "empress-wei",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "princess-anle",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "ruizong-of-tang",
+    "role": "restored"
+   }
+  ]
+ },
+ {
+  "key": "xuanzong-destroys-taiping",
+  "type": "event",
+  "title": "Xuanzong forces Princess Taiping's suicide",
+  "time": "713-07",
+  "summary": "Xuanzong forestalled his aunt Princess Taiping's coup and forced her to commit suicide.",
+  "importance": 5,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "xuanzong-of-tang",
+    "role": "ruler",
+    "outcome": "won"
+   },
+   {
+    "key": "princess-taiping",
+    "role": "victim",
+    "outcome": "killed"
+   }
+  ]
+ },
+ {
+  "key": "tang-tibetan-wars-8th",
+  "type": "event",
+  "title": "Tang–Tibetan wars",
+  "time": "700..822",
+  "summary": "A century of war between the Tang and the Tibetan empire for Kokonor, the Gansu corridor, the Tarim and Sichuan.",
+  "importance": 8,
+  "location": "tibetan-plateau",
+  "participants": [
+   {
+    "key": "tride-tsugtsen",
+    "role": "emperor",
+    "side": "Tibet"
+   },
+   {
+    "key": "trisong-detsen",
+    "role": "emperor",
+    "side": "Tibet",
+    "outcome": "won"
+   },
+   {
+    "key": "xuanzong-of-tang",
+    "role": "emperor",
+    "side": "Tang"
+   },
+   {
+    "key": "geshu-han",
+    "role": "commander",
+    "side": "Tang"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tibetan Empire",
+    "result": "won"
+   },
+   {
+    "name": "Tang dynasty",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "gao-xianzhi-pamir-expedition",
+  "type": "event",
+  "title": "Gao Xianzhi's Pamir expedition",
+  "time": "747",
+  "summary": "Gao Xianzhi led 10,000 men over the Pamirs and the Hindu Kush to take Gilgit from the Tibetans.",
+  "importance": 6,
+  "location": "hindu-kush",
+  "participants": [
+   {
+    "key": "gao-xianzhi",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tang",
+    "result": "won"
+   },
+   {
+    "name": "Tibetans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "nanzhao-unification",
+  "type": "event",
+  "title": "Unification of the six zhao",
+  "time": "738",
+  "summary": "Piluoge of Mengshe united the principalities of the Erhai basin with Tang support and was named King of Yunnan.",
+  "importance": 5,
+  "location": "yunnan",
+  "participants": [
+   {
+    "key": "piluoge",
+    "role": "unifier"
+   }
+  ],
+  "starts": [
+   "nanzhao"
+  ]
+ },
+ {
+  "key": "tang-nanzhao-war",
+  "type": "event",
+  "title": "Tang–Nanzhao war",
+  "time": "750..754",
+  "summary": "Nanzhao rebelled and destroyed two Tang armies, in 751 and at the Xi'er river in 754, then allied with Tibet.",
+  "importance": 6,
+  "location": "yunnan",
+  "participants": [
+   {
+    "key": "geluofeng",
+    "role": "king",
+    "side": "Nanzhao",
+    "outcome": "won"
+   },
+   {
+    "key": "yang-guozhong",
+    "role": "chancellor",
+    "side": "Tang",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Nanzhao",
+    "result": "won"
+   },
+   {
+    "name": "Tang",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-xier-river",
+  "type": "event",
+  "title": "Battle of the Xi'er River",
+  "time": "754",
+  "summary": "Nanzhao and the Tibetans destroyed a Tang army of 100,000 near the Erhai lake.",
+  "importance": 5,
+  "location": "xier-river",
+  "parent": "tang-nanzhao-war",
+  "participants": [
+   {
+    "key": "geluofeng",
+    "role": "commander",
+    "side": "Nanzhao",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Nanzhao",
+    "result": "won"
+   },
+   {
+    "name": "Tang",
+    "result": "lost",
+    "forces": 100000
+   }
+  ]
+ },
+ {
+  "key": "an-lushan-rebellion",
+  "type": "event",
+  "title": "An Lushan rebellion",
+  "time": "755-12-20..763-02-21",
+  "summary": "The rebellion of the frontier general An Lushan and his successors devastated northern China, cost millions of lives and broke the power of the Tang.",
+  "importance": 10,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "an-lushan",
+    "role": "rebel leader",
+    "side": "Yan",
+    "outcome": "killed"
+   },
+   {
+    "key": "shi-siming",
+    "role": "rebel leader",
+    "side": "Yan",
+    "outcome": "killed"
+   },
+   {
+    "key": "xuanzong-of-tang",
+    "role": "emperor",
+    "side": "Tang",
+    "outcome": "deposed"
+   },
+   {
+    "key": "suzong-of-tang",
+    "role": "emperor",
+    "side": "Tang"
+   },
+   {
+    "key": "guo-ziyi",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   },
+   {
+    "key": "li-guangbi",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   },
+   {
+    "key": "bayanchur",
+    "role": "ally",
+    "side": "Tang"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tang and Uyghurs",
+    "result": "won"
+   },
+   {
+    "name": "Yan rebels",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "yan-dynasty"
+  ],
+  "ends": [
+   "yan-dynasty"
+  ],
+  "body": "An Lushan, of Sogdian and Turkic origin, had risen to command three frontier provinces with nearly 200,000 men. Threatened by the chancellor [[yang-guozhong]], he rebelled at Fanyang in December 755, swept south, took Luoyang and proclaimed himself emperor of Yan.\n\nIn July 756 the Tang army at the Tong Pass was ordered out to fight and destroyed. [[xuanzong-of-tang|Xuanzong]] fled to Sichuan; at Mawei his guards killed Yang Guozhong and forced the death of [[yang-guifei]]. The crown prince proclaimed himself emperor at Lingwu.\n\nWith Uyghur cavalry, [[guo-ziyi]] and [[li-guangbi]] retook Chang'an and Luoyang in 757. An Lushan had been murdered by his son; [[shi-siming]] renewed the rebellion and retook Luoyang, before he too was killed by his son. The last Yan emperor killed himself in 763.\n\nThe census population fell from about 53 million to 17 million, partly through flight and lost records. To end the war the court pardoned rebel generals, leaving the north-east under semi-independent military governors, while Tibet seized the north-west. The Tang survived another 140 years, but never regained its old strength."
+ },
+ {
+  "key": "fall-of-luoyang-756",
+  "type": "event",
+  "title": "Rebel capture of Luoyang",
+  "time": "756-01",
+  "summary": "An Lushan took the eastern capital and proclaimed the Yan dynasty there.",
+  "importance": 6,
+  "location": "luoyang",
+  "parent": "an-lushan-rebellion",
+  "participants": [
+   {
+    "key": "an-lushan",
+    "role": "commander",
+    "side": "Yan",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yan",
+    "result": "won"
+   },
+   {
+    "name": "Tang",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tong-pass",
+  "type": "event",
+  "title": "Battle of the Tong Pass",
+  "time": "756-07",
+  "summary": "Forced by the court to attack, Geshu Han's army was destroyed and the road to Chang'an opened.",
+  "importance": 7,
+  "location": "tongguan",
+  "parent": "an-lushan-rebellion",
+  "participants": [
+   {
+    "key": "geshu-han",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yan",
+    "result": "won"
+   },
+   {
+    "name": "Tang",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "mawei-incident",
+  "type": "event",
+  "title": "Mawei incident",
+  "time": "756-07-19",
+  "summary": "Fleeing Chang'an, Xuanzong's guards killed Yang Guozhong and forced the emperor to have Yang Guifei strangled.",
+  "importance": 8,
+  "location": "mawei-station",
+  "parent": "an-lushan-rebellion",
+  "participants": [
+   {
+    "key": "xuanzong-of-tang",
+    "role": "emperor"
+   },
+   {
+    "key": "yang-guifei",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "yang-guozhong",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "gao-lishi",
+    "role": "carried out the order"
+   }
+  ]
+ },
+ {
+  "key": "suzong-proclaimed-at-lingwu",
+  "type": "event",
+  "title": "Suzong proclaimed emperor",
+  "time": "756-08-16",
+  "summary": "The crown prince took the throne at Lingwu; Xuanzong accepted the title of retired emperor.",
+  "importance": 6,
+  "location": "lingwu",
+  "parent": "an-lushan-rebellion",
+  "participants": [
+   {
+    "key": "suzong-of-tang",
+    "role": "new ruler"
+   },
+   {
+    "key": "xuanzong-of-tang",
+    "role": "retired ruler"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-suiyang",
+  "type": "event",
+  "title": "Siege of Suiyang",
+  "time": "757-01..757-11",
+  "summary": "Zhang Xun held Suiyang for ten months against vastly larger rebel forces, protecting the Yangzi region; the defenders ate their horses, birds and finally people.",
+  "importance": 6,
+  "location": "suiyang",
+  "parent": "an-lushan-rebellion",
+  "participants": [
+   {
+    "key": "zhang-xun",
+    "role": "defender",
+    "side": "Tang",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yan",
+    "result": "won"
+   },
+   {
+    "name": "Tang",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "recapture-of-changan-757",
+  "type": "event",
+  "title": "Recapture of Chang'an and Luoyang",
+  "time": "757-11",
+  "summary": "Guo Ziyi with Uyghur cavalry retook both capitals.",
+  "importance": 7,
+  "location": "chang-an",
+  "parent": "an-lushan-rebellion",
+  "participants": [
+   {
+    "key": "guo-ziyi",
+    "role": "commander",
+    "side": "Tang",
+    "outcome": "won"
+   },
+   {
+    "key": "bayanchur",
+    "role": "ally",
+    "side": "Uyghurs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tang and Uyghurs",
+    "result": "won"
+   },
+   {
+    "name": "Yan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "uyghur-sack-of-luoyang",
+  "type": "event",
+  "title": "Uyghur sack of Luoyang",
+  "time": "762-11",
+  "summary": "Uyghur troops who helped retake Luoyang plundered it for weeks.",
+  "importance": 5,
+  "location": "luoyang",
+  "parent": "an-lushan-rebellion",
+  "participants": [
+   {
+    "key": "bogu-qaghan",
+    "role": "commander",
+    "side": "Uyghurs"
+   }
+  ]
+ },
+ {
+  "key": "tibetan-capture-of-changan",
+  "type": "event",
+  "title": "Tibetan occupation of Chang'an",
+  "time": "763-11-22..763-12-06",
+  "summary": "A Tibetan army took Chang'an, installed a puppet emperor and withdrew after fifteen days.",
+  "importance": 7,
+  "location": "chang-an",
+  "parent": "tang-tibetan-wars-8th",
+  "participants": [
+   {
+    "key": "ngenlam-takdra-lukhong",
+    "role": "commander",
+    "side": "Tibet",
+    "outcome": "won"
+   },
+   {
+    "key": "trisong-detsen",
+    "role": "emperor",
+    "side": "Tibet"
+   },
+   {
+    "key": "daizong-of-tang",
+    "role": "emperor",
+    "side": "Tang",
+    "outcome": "fled"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tibet",
+    "result": "won"
+   },
+   {
+    "name": "Tang",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "zhol-pillar",
+    "role": "records"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-qingshui",
+  "type": "event",
+  "title": "Treaty of Qingshui",
+  "time": "783",
+  "summary": "The Tang and Tibet fixed a border recognising Tibetan control of the north-west.",
+  "importance": 5,
+  "location": "hexi-corridor",
+  "parent": "tang-tibetan-wars-8th",
+  "sides": [
+   {
+    "name": "Tang",
+    "result": "signed"
+   },
+   {
+    "name": "Tibet",
+    "result": "signed"
+   }
+  ]
+ },
+ {
+  "key": "jingyuan-mutiny",
+  "type": "event",
+  "title": "Jingyuan mutiny",
+  "time": "783-10..784-07",
+  "summary": "Unpaid troops mutinied in Chang'an and Dezong fled to Fengtian; the capital was retaken in 784.",
+  "importance": 5,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "dezong-of-tang",
+    "role": "emperor",
+    "side": "Tang",
+    "outcome": "fled"
+   }
+  ]
+ },
+ {
+  "key": "two-tax-reform",
+  "type": "event",
+  "title": "Two-Tax reform",
+  "time": "780",
+  "summary": "Yang Yan replaced the equal-field taxes with taxes on household property twice a year.",
+  "importance": 6,
+  "location": "chang-an",
+  "participants": [
+   {
+    "key": "yang-yan",
+    "role": "author"
+   },
+   {
+    "key": "dezong-of-tang",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "two-tax-law",
+    "role": "issued"
+   }
+  ]
+ },
+ {
+  "key": "tibetan-capture-of-dunhuang",
+  "type": "event",
+  "title": "Tibetan capture of Dunhuang",
+  "time": "786",
+  "summary": "After a long siege Dunhuang surrendered to the Tibetans, who held it until 848.",
+  "importance": 5,
+  "location": "dunhuang",
+  "parent": "tang-tibetan-wars-8th",
+  "sides": [
+   {
+    "name": "Tibet",
+    "result": "won"
+   },
+   {
+    "name": "Dunhuang",
+    "result": "surrendered"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-samye",
+  "type": "event",
+  "title": "Founding of Samye",
+  "time": "c.775..c.779",
+  "summary": "Trisong Detsen founded Samye, the first Buddhist monastery in Tibet, and the first Tibetan monks were ordained.",
+  "importance": 7,
+  "location": "samye",
+  "participants": [
+   {
+    "key": "trisong-detsen",
+    "role": "patron"
+   },
+   {
+    "key": "shantarakshita",
+    "role": "abbot"
+   },
+   {
+    "key": "padmasambhava",
+    "role": "tantric master"
+   }
+  ]
+ },
+ {
+  "key": "debate-of-samye",
+  "type": "event",
+  "title": "Debate of Samye",
+  "time": "c.792..c.794",
+  "summary": "Before Trisong Detsen, the Indian Kamalashila and the Chinese Moheyan debated gradual against sudden enlightenment; Tibetan sources say the Indians won.",
+  "importance": 6,
+  "status": "draft",
+  "location": "samye",
+  "participants": [
+   {
+    "key": "kamalashila",
+    "role": "debater",
+    "side": "Indian school",
+    "outcome": "won"
+   },
+   {
+    "key": "moheyan",
+    "role": "debater",
+    "side": "Chinese Chan",
+    "outcome": "lost"
+   },
+   {
+    "key": "trisong-detsen",
+    "role": "judge"
+   }
+  ],
+  "body": "Chinese sources from Dunhuang claim victory for Moheyan; the debate may have been a series of exchanges rather than one event."
+ },
+ {
+  "key": "death-of-kul-tegin",
+  "type": "event",
+  "title": "Death of Kül Tegin",
+  "time": "731",
+  "summary": "Bilge Qaghan's brother died; a memorial with the famous Old Turkic inscription was raised in 732.",
+  "importance": 4,
+  "location": "otuken",
+  "participants": [
+   {
+    "key": "kul-tegin",
+    "role": "the person",
+    "outcome": "died"
+   },
+   {
+    "key": "bilge-qaghan",
+    "role": "mourner"
+   }
+  ],
+  "things": [
+   {
+    "key": "kul-tegin-stele",
+    "role": "raised"
+   }
+  ]
+ },
+ {
+  "key": "uyghur-overthrow-of-the-turks",
+  "type": "event",
+  "title": "Uyghur revolt against the Turks",
+  "time": "742..744",
+  "summary": "The Basmyl, Uyghurs and Karluks rose against the Turks; in 744 the Uyghur chief Kutlug Bilge Kul took the title of khagan.",
+  "importance": 7,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "kutlug-bilge-kul",
+    "role": "leader",
+    "side": "Uyghurs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Uyghurs, Basmyl and Karluks",
+    "result": "won"
+   },
+   {
+    "name": "Turks",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "uyghur-khaganate"
+  ],
+  "ends": [
+   "second-turkic-khaganate"
+  ]
+ },
+ {
+  "key": "uyghur-conversion-to-manichaeism",
+  "type": "event",
+  "title": "Uyghur conversion to Manichaeism",
+  "time": "762..763",
+  "summary": "Bögü Qaghan, after meeting Manichaean priests at Luoyang, made Manichaeism the religion of the Uyghur state.",
+  "importance": 6,
+  "location": "ordu-baliq",
+  "participants": [
+   {
+    "key": "bogu-qaghan",
+    "role": "convert"
+   }
+  ]
+ },
+ {
+  "key": "move-to-heijo-kyo",
+  "type": "event",
+  "title": "Move to Heijō-kyō",
+  "time": "710",
+  "summary": "Empress Genmei moved the capital to Heijō-kyō (Nara), a grid city on the Chang'an model.",
+  "importance": 7,
+  "location": "heijo-kyo",
+  "participants": [
+   {
+    "key": "genmei",
+    "role": "ruler"
+   },
+   {
+    "key": "fujiwara-no-fuhito",
+    "role": "minister"
+   }
+  ]
+ },
+ {
+  "key": "kojiki-presented",
+  "type": "event",
+  "title": "Kojiki presented",
+  "time": "712-02-01",
+  "summary": "Ō no Yasumaro presented the Kojiki to Empress Genmei.",
+  "importance": 6,
+  "location": "heijo-kyo",
+  "participants": [
+   {
+    "key": "o-no-yasumaro",
+    "role": "author"
+   },
+   {
+    "key": "genmei",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "kojiki",
+    "role": "presented"
+   }
+  ]
+ },
+ {
+  "key": "nihon-shoki-completed",
+  "type": "event",
+  "title": "Nihon Shoki completed",
+  "time": "720",
+  "summary": "Prince Toneri presented the official history of Japan.",
+  "importance": 6,
+  "location": "heijo-kyo",
+  "participants": [
+   {
+    "key": "prince-toneri",
+    "role": "editor"
+   },
+   {
+    "key": "gensho",
+    "role": "ruler"
+   }
+  ],
+  "things": [
+   {
+    "key": "nihon-shoki",
+    "role": "presented"
+   }
+  ]
+ },
+ {
+  "key": "nagaya-incident",
+  "type": "event",
+  "title": "Nagaya incident",
+  "time": "729-03",
+  "summary": "Accused of black magic, Prince Nagaya and his family were forced to commit suicide, clearing the way for the Fujiwara brothers.",
+  "importance": 5,
+  "location": "heijo-kyo",
+  "participants": [
+   {
+    "key": "prince-nagaya",
+    "role": "victim",
+    "outcome": "killed"
+   },
+   {
+    "key": "shomu",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "japan-smallpox-epidemic",
+  "type": "event",
+  "title": "Japanese smallpox epidemic",
+  "time": "735..737",
+  "summary": "Smallpox from Kyushu killed perhaps a quarter to a third of Japan's population, including the four Fujiwara brothers.",
+  "importance": 7,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "shomu",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "rebellion-of-fujiwara-no-hirotsugu",
+  "type": "event",
+  "title": "Fujiwara no Hirotsugu rebellion",
+  "time": "740",
+  "summary": "Hirotsugu rebelled in Kyushu against the influence of Genbō and Kibi no Makibi and was defeated and executed.",
+  "importance": 4,
+  "location": "dazaifu",
+  "participants": [
+   {
+    "key": "fujiwara-no-hirotsugu",
+    "role": "rebel",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Court",
+    "result": "won"
+   },
+   {
+    "name": "Hirotsugu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "kokubunji-edict",
+  "type": "event",
+  "title": "Edict on provincial temples",
+  "time": "741",
+  "summary": "Shōmu ordered a Buddhist monastery and nunnery in every province.",
+  "importance": 6,
+  "location": "heijo-kyo",
+  "participants": [
+   {
+    "key": "shomu",
+    "role": "ruler"
+   },
+   {
+    "key": "komyo",
+    "role": "consort"
+   }
+  ]
+ },
+ {
+  "key": "eye-opening-of-the-great-buddha",
+  "type": "event",
+  "title": "Eye-opening of the Great Buddha",
+  "time": "752-05-30",
+  "summary": "The Great Buddha of Tōdai-ji was consecrated before 10,000 monks, with an Indian monk painting the eyes.",
+  "importance": 7,
+  "location": "todai-ji",
+  "participants": [
+   {
+    "key": "koken",
+    "role": "ruler"
+   },
+   {
+    "key": "shomu",
+    "role": "retired emperor"
+   },
+   {
+    "key": "roben",
+    "role": "abbot"
+   }
+  ],
+  "things": [
+   {
+    "key": "great-buddha-of-todai-ji",
+    "role": "consecrated"
+   }
+  ]
+ },
+ {
+  "key": "arrival-of-jianzhen",
+  "type": "event",
+  "title": "Arrival of Jianzhen in Japan",
+  "time": "754-01",
+  "summary": "On his sixth attempt the blind monk Jianzhen reached Japan and set up the first proper ordination platform at Tōdai-ji.",
+  "importance": 5,
+  "location": "heijo-kyo",
+  "participants": [
+   {
+    "key": "jianzhen",
+    "role": "monk"
+   }
+  ]
+ },
+ {
+  "key": "emi-rebellion",
+  "type": "event",
+  "title": "Fujiwara no Nakamaro rebellion",
+  "time": "764-10",
+  "summary": "Nakamaro rose against the retired empress Kōken and her monk Dōkyō and was killed by Lake Biwa; Kōken retook the throne.",
+  "importance": 5,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "fujiwara-no-nakamaro",
+    "role": "rebel",
+    "outcome": "killed"
+   },
+   {
+    "key": "koken",
+    "role": "ruler",
+    "outcome": "won"
+   },
+   {
+    "key": "junnin",
+    "role": "deposed emperor"
+   },
+   {
+    "key": "kibi-no-makibi",
+    "role": "commander",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Kōken",
+    "result": "won"
+   },
+   {
+    "name": "Nakamaro",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "usa-hachiman-incident",
+  "type": "event",
+  "title": "Dōkyō incident",
+  "time": "769",
+  "summary": "An oracle of Usa Hachiman said Dōkyō should become emperor; a second embassy brought the opposite oracle, and Dōkyō was exiled after Shōtoku's death.",
+  "importance": 5,
+  "location": "heijo-kyo",
+  "participants": [
+   {
+    "key": "dokyo",
+    "role": "claimant",
+    "outcome": "lost"
+   },
+   {
+    "key": "koken",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "hyakumanto-printed",
+  "type": "event",
+  "title": "Printing of the Hyakumantō Darani",
+  "time": "764..770",
+  "summary": "Empress Shōtoku had a million charms printed and placed in small pagodas.",
+  "importance": 6,
+  "location": "heijo-kyo",
+  "participants": [
+   {
+    "key": "koken",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "hyakumanto-darani",
+    "role": "printed"
+   }
+  ]
+ },
+ {
+  "key": "move-to-heian-kyo",
+  "type": "event",
+  "title": "Move to Heian-kyō",
+  "time": "794-11",
+  "summary": "Kanmu moved the court to Heian-kyō (Kyoto), which remained the capital until 1868.",
+  "importance": 8,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "kanmu",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-sufusegawa",
+  "type": "event",
+  "title": "Battle of Koromogawa (Sufusegawa)",
+  "time": "789",
+  "summary": "The Emishi leader Aterui defeated a large imperial army in Mutsu.",
+  "importance": 5,
+  "location": "mutsu",
+  "participants": [
+   {
+    "key": "aterui",
+    "role": "commander",
+    "side": "Emishi",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Emishi",
+    "result": "won"
+   },
+   {
+    "name": "Imperial army",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "thirty-eight-years-war",
+  "type": "event",
+  "title": "Thirty-Eight Years' War",
+  "time": "774..811",
+  "summary": "Long war of the Japanese court against the Emishi of the north-east, ended by Sakanoue no Tamuramaro.",
+  "importance": 6,
+  "location": "mutsu",
+  "participants": [
+   {
+    "key": "sakanoue-no-tamuramaro",
+    "role": "commander",
+    "side": "Court",
+    "outcome": "won"
+   },
+   {
+    "key": "aterui",
+    "role": "commander",
+    "side": "Emishi",
+    "outcome": "captured"
+   },
+   {
+    "key": "kanmu",
+    "role": "emperor",
+    "side": "Court"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Japanese court",
+    "result": "won"
+   },
+   {
+    "name": "Emishi",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "bulguksa-begun",
+  "type": "event",
+  "title": "Bulguksa and Seokguram begun",
+  "time": "751",
+  "summary": "Kim Daeseong began the temple of Bulguksa and the cave shrine of Seokguram at Gyeongju.",
+  "importance": 6,
+  "location": "bulguksa",
+  "participants": [
+   {
+    "key": "kim-daeseong",
+    "role": "patron"
+   },
+   {
+    "key": "gyeongdeok-of-silla",
+    "role": "king"
+   }
+  ],
+  "places": [
+   {
+    "key": "seokguram",
+    "role": "begun"
+   }
+  ]
+ },
+ {
+  "key": "emille-bell-cast",
+  "type": "event",
+  "title": "Casting of the Emille Bell",
+  "time": "771",
+  "summary": "The great bronze bell in memory of King Seongdeok was completed.",
+  "importance": 5,
+  "location": "gyeongju",
+  "participants": [
+   {
+    "key": "hyegong-of-silla",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "emille-bell",
+    "role": "cast"
+   }
+  ]
+ },
+ {
+  "key": "balhae-raid-on-dengzhou",
+  "type": "event",
+  "title": "Balhae raid on Dengzhou",
+  "time": "732",
+  "summary": "Balhae's fleet attacked the Tang port of Dengzhou in Shandong.",
+  "importance": 4,
+  "location": "china-region",
+  "participants": [
+   {
+    "key": "mu-of-balhae",
+    "role": "king",
+    "side": "Balhae",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "hyecho-journey",
+  "type": "event",
+  "title": "Hyecho's journey to India",
+  "time": "723..727",
+  "summary": "The Silla monk Hyecho sailed to India and returned overland through Central Asia.",
+  "importance": 5,
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "hyecho",
+    "role": "traveller"
+   }
+  ],
+  "things": [
+   {
+    "key": "memoir-of-hyecho",
+    "role": "result"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-daegong",
+  "type": "event",
+  "title": "Revolt of Daegong",
+  "time": "768",
+  "summary": "A great noble revolt in Silla, in which 96 aristocrats fought one another for three years.",
+  "importance": 4,
+  "location": "gyeongju"
+ },
+ {
+  "key": "battles-of-rajasthan",
+  "type": "event",
+  "title": "Arab invasions of India repulsed",
+  "time": "c.725..c.740",
+  "summary": "Arab raids from Sindh into Gujarat and Rajasthan were thrown back by the Pratiharas, the Chalukyas and others.",
+  "importance": 6,
+  "status": "draft",
+  "location": "western-india",
+  "participants": [
+   {
+    "key": "nagabhata-i",
+    "role": "defender",
+    "side": "Indian kingdoms",
+    "outcome": "won"
+   },
+   {
+    "key": "vikramaditya-ii",
+    "role": "defender",
+    "side": "Indian kingdoms",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Indian kingdoms",
+    "result": "won"
+   },
+   {
+    "name": "Umayyad governors of Sindh",
+    "result": "lost"
+   }
+  ],
+  "body": "Known from inscriptions of the Pratiharas and of Avanijanashraya Pulakeshin (739); the number and dates of the battles are uncertain."
+ },
+ {
+  "key": "lalitaditya-campaigns",
+  "type": "event",
+  "title": "Campaigns of Lalitaditya",
+  "time": "c.733..c.747",
+  "summary": "According to Kalhana's Rajatarangini, Lalitaditya defeated Yashovarman of Kannauj and campaigned far and wide.",
+  "importance": 5,
+  "status": "draft",
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "lalitaditya-muktapida",
+    "role": "commander",
+    "side": "Kashmir",
+    "outcome": "won"
+   },
+   {
+    "key": "yashovarman",
+    "role": "king",
+    "side": "Kannauj",
+    "outcome": "lost"
+   }
+  ],
+  "body": "The Rajatarangini was written in the twelfth century and exaggerates his conquests."
+ },
+ {
+  "key": "rise-of-the-rashtrakutas",
+  "type": "event",
+  "title": "Dantidurga overthrows the Chalukyas",
+  "time": "c.753",
+  "summary": "Dantidurga defeated Kirtivarman II and took the Chalukya kingdom.",
+  "importance": 6,
+  "location": "deccan",
+  "participants": [
+   {
+    "key": "dantidurga",
+    "role": "commander",
+    "side": "Rashtrakutas",
+    "outcome": "won"
+   },
+   {
+    "key": "kirtivarman-ii",
+    "role": "king",
+    "side": "Chalukyas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rashtrakutas",
+    "result": "won"
+   },
+   {
+    "name": "Chalukyas",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "rashtrakuta-empire"
+  ],
+  "ends": [
+   "chalukya-kingdom"
+  ]
+ },
+ {
+  "key": "election-of-gopala",
+  "type": "event",
+  "title": "Election of Gopala",
+  "time": "c.750",
+  "summary": "To end the anarchy of Bengal ('the law of the fishes'), the chiefs chose Gopala as king.",
+  "importance": 6,
+  "location": "bengal",
+  "participants": [
+   {
+    "key": "gopala-pala",
+    "role": "king"
+   }
+  ],
+  "starts": [
+   "pala-empire"
+  ]
+ },
+ {
+  "key": "tripartite-struggle",
+  "type": "event",
+  "title": "Tripartite struggle",
+  "time": "c.780..c.900",
+  "summary": "Century-long contest between the Pratiharas, Palas and Rashtrakutas for Kannauj and the Ganges plain.",
+  "importance": 7,
+  "location": "kannauj",
+  "participants": [
+   {
+    "key": "vatsaraja",
+    "role": "leader",
+    "side": "Pratiharas"
+   },
+   {
+    "key": "dharmapala",
+    "role": "leader",
+    "side": "Palas"
+   },
+   {
+    "key": "dhruva-dharavarsha",
+    "role": "leader",
+    "side": "Rashtrakutas",
+    "outcome": "won"
+   },
+   {
+    "key": "govinda-iii",
+    "role": "leader",
+    "side": "Rashtrakutas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Pratiharas",
+    "result": "won"
+   },
+   {
+    "name": "Palas",
+    "result": "lost"
+   },
+   {
+    "name": "Rashtrakutas",
+    "result": "raided"
+   }
+  ]
+ },
+ {
+  "key": "carving-of-the-kailasa-temple",
+  "type": "event",
+  "title": "Carving of the Kailasa temple",
+  "time": "c.756..c.773",
+  "summary": "Under Krishna I a whole temple was cut down into the basalt hillside at Ellora.",
+  "importance": 7,
+  "location": "kailasa-temple",
+  "participants": [
+   {
+    "key": "krishna-i-rashtrakuta",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "canggal-inscription",
+  "type": "event",
+  "title": "Canggal inscription",
+  "time": "732-10-10",
+  "summary": "King Sanjaya recorded the setting up of a lingam on a hill in Central Java.",
+  "importance": 4,
+  "location": "central-java",
+  "participants": [
+   {
+    "key": "sanjaya-of-mataram",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "javanese-raids-on-champa",
+  "type": "event",
+  "title": "Javanese raids on Champa",
+  "time": "767..787",
+  "summary": "Fleets from Java raided the coasts of Champa and Tonkin, burning temples.",
+  "importance": 5,
+  "location": "southeast-asia",
+  "sides": [
+   {
+    "name": "Javanese",
+    "result": "won"
+   },
+   {
+    "name": "Champa",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-borobudur",
+  "type": "event",
+  "title": "Building of Borobudur",
+  "time": "c.780..c.833",
+  "summary": "The Sailendras built Borobudur, the largest Buddhist monument in the world.",
+  "importance": 8,
+  "location": "borobudur",
+  "participants": [
+   {
+    "key": "panangkaran",
+    "role": "patron"
+   },
+   {
+    "key": "samaratungga",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "jayavarman-ii-proclaimed-chakravartin",
+  "type": "event",
+  "title": "Jayavarman II proclaimed universal monarch",
+  "time": "802",
+  "summary": "On Mount Kulen a Brahmin performed the rite making Jayavarman II chakravartin, freeing Cambodia from Java; the founding of the Khmer empire.",
+  "importance": 8,
+  "status": "draft",
+  "location": "cambodia-region",
+  "participants": [
+   {
+    "key": "jayavarman-ii",
+    "role": "new ruler"
+   }
+  ],
+  "starts": [
+   "khmer-empire"
+  ],
+  "body": "Known from the Sdok Kak Thom inscription of 1052; the date 802 is traditional."
+ },
+ {
+  "key": "tonina-captures-palenque-king",
+  "type": "event",
+  "title": "Toniná captures K'an Joy Chitam II",
+  "time": "711",
+  "summary": "Toniná took the king of Palenque captive and showed him bound on a relief.",
+  "importance": 5,
+  "location": "tonina",
+  "participants": [
+   {
+    "key": "kan-joy-chitam-ii",
+    "role": "captive",
+    "side": "Palenque",
+    "outcome": "captured"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Toniná",
+    "result": "won"
+   },
+   {
+    "name": "Palenque",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "quirigua-beheads-copan-king",
+  "type": "event",
+  "title": "Quiriguá captures the king of Copán",
+  "time": "738-05-01",
+  "summary": "K'ahk' Tiliw Chan Yopaat captured his overlord Waxaklajuun Ub'aah K'awiil and beheaded him six days later.",
+  "importance": 7,
+  "location": "copan",
+  "participants": [
+   {
+    "key": "kahk-tiliw-chan-yopaat",
+    "role": "commander",
+    "side": "Quiriguá",
+    "outcome": "won"
+   },
+   {
+    "key": "waxaklajuun-ubaah-kawiil",
+    "role": "king",
+    "side": "Copán",
+    "outcome": "killed"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Quiriguá",
+    "result": "won"
+   },
+   {
+    "name": "Copán",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "tikal-defeats-el-peru-and-naranjo",
+  "type": "event",
+  "title": "Yik'in Chan K'awiil's wars",
+  "time": "743..744",
+  "summary": "Tikal defeated El Perú and Naranjo, allies of Calakmul, and brought back their gods as trophies.",
+  "importance": 6,
+  "location": "maya-lowlands",
+  "participants": [
+   {
+    "key": "yikin-chan-kawiil",
+    "role": "commander",
+    "side": "Tikal",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tikal",
+    "result": "won"
+   },
+   {
+    "name": "El Perú and Naranjo",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "hieroglyphic-stairway-dedicated",
+  "type": "event",
+  "title": "Dedication of the Hieroglyphic Stairway",
+  "time": "755",
+  "summary": "K'ahk' Yipyaj Chan K'awiil rededicated Copán's stairway recording the dynasty's history.",
+  "importance": 5,
+  "location": "copan-hieroglyphic-stairway",
+  "participants": [
+   {
+    "key": "kahk-yipyaj-chan-kawiil",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "collapse-of-dos-pilas",
+  "type": "event",
+  "title": "Collapse of Dos Pilas",
+  "time": "c.761",
+  "summary": "Dos Pilas was besieged and abandoned; its king moved to Aguateca and the Petexbatún broke into warring towns.",
+  "importance": 6,
+  "location": "dos-pilas",
+  "participants": [
+   {
+    "key": "kawiil-chan-kinich",
+    "role": "king",
+    "outcome": "fled"
+   }
+  ],
+  "ends": [
+   "dos-pilas-kingdom"
+  ]
+ },
+ {
+  "key": "altar-q-dedicated",
+  "type": "event",
+  "title": "Dedication of Altar Q",
+  "time": "776",
+  "summary": "Yax Pasaj Chan Yopaat dedicated Altar Q showing his fifteen predecessors.",
+  "importance": 5,
+  "location": "copan",
+  "participants": [
+   {
+    "key": "yax-pasaj-chan-yopaat",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "altar-q",
+    "role": "dedicated"
+   }
+  ]
+ },
+ {
+  "key": "bonampak-murals-painted",
+  "type": "event",
+  "title": "Painting of the Bonampak murals",
+  "time": "c.790..c.792",
+  "summary": "The murals of Structure 1 at Bonampak were painted for Yajaw Chan Muwaan.",
+  "importance": 6,
+  "location": "bonampak",
+  "participants": [
+   {
+    "key": "yajaw-chan-muwaan",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "bonampak-murals",
+    "role": "painted"
+   }
+  ]
+ },
+ {
+  "key": "classic-maya-collapse",
+  "type": "event",
+  "title": "Classic Maya collapse",
+  "time": "c.750..c.950",
+  "summary": "The southern Maya lowland cities stopped raising monuments and were largely abandoned over two centuries, amid war, drought and political breakdown.",
+  "importance": 9,
+  "status": "draft",
+  "location": "maya-lowlands",
+  "body": "Proposed causes include endemic warfare, overpopulation, environmental damage, prolonged droughts recorded in lake sediments, and the loss of faith in divine kingship. The last Long Count date is 909 at Toniná."
  }
 ]

@@ -33625,5 +33625,5495 @@
     "entry": "human"
    }
   }
+ },
+ {
+  "key": "philippikos",
+  "type": "person",
+  "title": "Philippikos Bardanes",
+  "time": "c.660..c.714",
+  "summary": "Armenian general who overthrew Justinian II and revived monothelitism; blinded in 713.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "711-12-15..713-06-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "anastasios-ii",
+  "type": "person",
+  "title": "Anastasios II",
+  "time": "c.670..719-06",
+  "summary": "Civil servant made emperor in 713, who prepared Constantinople for the Arab siege.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "713-06-08..715-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theodosios-iii",
+  "type": "person",
+  "title": "Theodosios III",
+  "time": "c.670..c.754",
+  "summary": "Tax collector proclaimed emperor by the fleet, who abdicated to Leo III and became a bishop.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "715-11..717-03-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "leo-iii-the-isaurian",
+  "type": "person",
+  "title": "Leo III the Isaurian",
+  "time": "c.685..741-06-22",
+  "summary": "Syrian-born general who seized the throne in 717, broke the great Arab siege, won at Akroinon and began Iconoclasm.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "isaurian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "717-03-29..741-06-22"
+    }
+   ]
+  },
+  "body": "Leo was born in Germanikeia in northern Syria and rose as a soldier under Justinian II, who sent him on a mission to the Alans in the Caucasus. As general of the Anatolic theme he made himself emperor in March 717, a few months before the greatest Arab assault on the city.\n\nThe [[second-arab-siege-of-constantinople|siege of 717–718]] under Maslama ended in disaster for the Arabs, who lost most of their fleet to Greek fire and storms and their army to a hard winter and Bulgar attacks. Leo then rebuilt the empire's defences and in 740 won the battle of [[battle-of-akroinon|Akroinon]].\n\nIn 726, after a volcanic eruption at Thera, he began to act against the veneration of icons, which he blamed for divine anger; the removal of the icon of Christ over the Chalke Gate caused riots. In 730 he forced Patriarch Germanus to resign. Iconoclasm divided the empire and estranged Rome.\n\nHe issued the Ecloga (741), a short legal handbook in Greek. His dynasty, the Isaurian or Syrian, ruled until 802."
+ },
+ {
+  "key": "constantine-v",
+  "type": "person",
+  "title": "Constantine V",
+  "time": "718-07..775-09-18",
+  "summary": "Son of Leo III, a fierce iconoclast and successful general who crushed the Bulgars and held the Arabs at bay; called 'Copronymus' by his enemies.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Kopronymos"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "isaurian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "720-04-04..775-09-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "artabasdos",
+  "type": "person",
+  "title": "Artabasdos",
+  "time": "c.700..c.743",
+  "summary": "Son-in-law of Leo III who seized Constantinople in 741 and restored icons until Constantine V defeated him in 743.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "742-06..743-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "leo-iv",
+  "type": "person",
+  "title": "Leo IV the Khazar",
+  "time": "750-01-29..780-09-12",
+  "summary": "Son of Constantine V and the Khazar princess Tzitzak, a milder iconoclast.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "isaurian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "751-06-10..780-09-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tzitzak",
+  "type": "person",
+  "title": "Tzitzak (Irene of Khazaria)",
+  "time": "c.718..c.750",
+  "summary": "Khazar princess, daughter of the khagan, married to Constantine V; her wedding dress launched the fashion of the tzitzakion.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "isaurian-dynasty"
+   }
+  }
+ },
+ {
+  "key": "irene-of-athens",
+  "type": "person",
+  "title": "Irene of Athens",
+  "time": "c.752..803-08-13",
+  "summary": "Wife of Leo IV, regent for her son, who restored icons at the Second Council of Nicaea, blinded her son and ruled alone as emperor.",
+  "importance": 8,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "isaurian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "797-08-23..802-11-04"
+    }
+   ]
+  },
+  "body": "Irene came from a noble family of Athens and married [[leo-iv]] in 769. When he died in 780 she became regent for their nine-year-old son [[constantine-vi]].\n\nA devout venerator of icons, she had Tarasios made patriarch and summoned the [[second-council-of-nicaea|Second Council of Nicaea]] in 787, which restored the veneration of images. She broke off a planned marriage between her son and Charlemagne's daughter Rotrude.\n\nHer son grew up resentful of her power; the army supported him and exiled her in 790, but he took her back in 792. In 797 her supporters seized and blinded him, and she ruled alone, signing documents as 'basileus', emperor, not empress.\n\nIn the West, the pope treated the throne as vacant because a woman held it and crowned [[charlemagne]] in 800; a marriage between Irene and Charlemagne was reportedly discussed. In 802 her finance minister Nikephoros overthrew her and exiled her to Lesbos, where she died. The Orthodox Church venerates her as a saint."
+ },
+ {
+  "key": "constantine-vi",
+  "type": "person",
+  "title": "Constantine VI",
+  "time": "771-01-18..c.797",
+  "summary": "Son of Leo IV and Irene, emperor as a child, blinded by his mother's men in 797.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "isaurian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "776-04-18..797-08-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nikephoros-i",
+  "type": "person",
+  "title": "Nikephoros I",
+  "time": "c.750..811-07-30",
+  "summary": "Finance minister who overthrew Irene, reformed taxes and was killed by Krum of Bulgaria.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "roman-augustus"
+     },
+     "time": "802-11-04..811-07-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "germanus-i",
+  "type": "person",
+  "title": "Germanus I",
+  "time": "c.634..c.740",
+  "summary": "Patriarch of Constantinople who defended icons and was forced to resign by Leo III in 730.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tarasios",
+  "type": "person",
+  "title": "Tarasios",
+  "time": "c.730..806-03-01",
+  "summary": "Layman made patriarch by Irene, who presided over the Second Council of Nicaea.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-of-damascus",
+  "type": "person",
+  "title": "John of Damascus",
+  "time": "c.675..749-12-08",
+  "summary": "Arab Christian official of the caliphs turned monk at Mar Saba, the great defender of icons and author of the Fount of Knowledge.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theophanes-the-confessor",
+  "type": "person",
+  "title": "Theophanes the Confessor",
+  "time": "c.758..818-03-16",
+  "summary": "Monk and chronicler whose Chronography is the main source for Byzantium in the seventh and eighth centuries.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theodore-the-studite",
+  "type": "person",
+  "title": "Theodore the Studite",
+  "time": "759..826-11-15",
+  "summary": "Abbot of the Stoudios monastery, defender of icons and reformer of monastic life.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "maslama-ibn-abd-al-malik",
+  "type": "person",
+  "title": "Maslama ibn Abd al-Malik",
+  "time": "c.685..738",
+  "summary": "Umayyad prince and general who led the great siege of Constantinople in 717–718 and fought the Khazars.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   }
+  }
+ },
+ {
+  "key": "tervel",
+  "type": "person",
+  "title": "Tervel",
+  "time": "c.675..c.721",
+  "summary": "Khan of the Bulgars who restored Justinian II to the throne in 705, received the title of Caesar, and helped break the Arab siege of 717–718.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "dulo-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "c.700..c.721"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kormesiy",
+  "type": "person",
+  "title": "Kormesiy",
+  "time": "c.690..c.738",
+  "summary": "Khan of the Bulgars after Tervel.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "dulo-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "c.721..c.738"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sevar",
+  "type": "person",
+  "title": "Sevar",
+  "time": "c.700..c.753",
+  "summary": "Last khan of the Dulo clan in the Bulgar king list.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "dulo-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "c.738..c.753"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kormisosh",
+  "type": "person",
+  "title": "Kormisosh",
+  "time": "c.710..c.756",
+  "summary": "Khan of the Vokil clan, who began the long wars with Constantine V.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "c.753..c.756"
+    }
+   ]
+  }
+ },
+ {
+  "key": "telets",
+  "type": "person",
+  "title": "Telets",
+  "time": "c.725..765",
+  "summary": "Khan defeated by Constantine V at Anchialus in 763 and killed by his own nobles.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "762..765"
+    }
+   ]
+  }
+ },
+ {
+  "key": "telerig",
+  "type": "person",
+  "title": "Telerig",
+  "time": "c.735..c.777",
+  "summary": "Khan who tricked Constantine V into revealing his spies in Bulgaria, then fled to Constantinople.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "768..777"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kardam",
+  "type": "person",
+  "title": "Kardam",
+  "time": "c.750..c.803",
+  "summary": "Khan who defeated Constantine VI at Marcellae in 792.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "777..c.803"
+    }
+   ]
+  }
+ },
+ {
+  "key": "krum",
+  "type": "person",
+  "title": "Krum",
+  "time": "c.755..814-04-17",
+  "summary": "Khan who doubled Bulgaria's size, destroyed the Avar remnant and killed Emperor Nikephoros I, making a drinking cup of his skull.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "c.803..814-04-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-walid-i",
+  "type": "person",
+  "title": "al-Walid I",
+  "time": "c.668..715-02-27",
+  "summary": "Umayyad caliph under whom the empire reached Spain, Sindh and Transoxiana; builder of the Umayyad Mosque of Damascus.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "705-10-14..715-02-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sulayman-ibn-abd-al-malik",
+  "type": "person",
+  "title": "Sulayman ibn Abd al-Malik",
+  "time": "c.674..717-09-26",
+  "summary": "Caliph who launched the great siege of Constantinople and named Umar II as heir.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "715-02-28..717-09-26"
+    }
+   ]
+  }
+ },
+ {
+  "key": "umar-ii",
+  "type": "person",
+  "title": "Umar II (Umar ibn Abd al-Aziz)",
+  "time": "c.682..720-02-09",
+  "summary": "Pious Umayyad caliph who favoured converts, ended the cursing of Ali and is honoured as a fifth rightly guided caliph.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "717-09-27..720-02-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yazid-ii",
+  "type": "person",
+  "title": "Yazid II",
+  "time": "c.687..724-01-30",
+  "summary": "Caliph remembered for his love of singing girls and an edict against images in churches.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "720-02-10..724-01-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hisham-ibn-abd-al-malik",
+  "type": "person",
+  "title": "Hisham ibn Abd al-Malik",
+  "time": "691..743-02-10",
+  "summary": "Last great Umayyad caliph, a careful administrator under whom the conquests reached their limits at Tours and in the Caucasus.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "724-01-31..743-02-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-walid-ii",
+  "type": "person",
+  "title": "al-Walid II",
+  "time": "c.709..744-04-21",
+  "summary": "Poet and libertine caliph, murdered after a year.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "743-02-11..744-04-21"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yazid-iii",
+  "type": "person",
+  "title": "Yazid III",
+  "time": "c.701..744-10-08",
+  "summary": "Caliph who overthrew al-Walid II and died after six months.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "744-04-21..744-10-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "marwan-ii",
+  "type": "person",
+  "title": "Marwan II",
+  "time": "c.691..750-08-10",
+  "summary": "General of the Caucasus who became the last Umayyad caliph, defeated by the Abbasids on the Great Zab and killed in Egypt.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "744-12..750-08-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tariq-ibn-ziyad",
+  "type": "person",
+  "title": "Tariq ibn Ziyad",
+  "time": "c.670..c.720",
+  "summary": "Berber freedman and general who crossed to Spain in 711, gave his name to Gibraltar and destroyed the Visigothic kingdom.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "musa-ibn-nusayr",
+  "type": "person",
+  "title": "Musa ibn Nusayr",
+  "time": "640..c.716",
+  "summary": "Governor of Ifriqiya who completed the conquest of the Maghreb and of Spain, then fell from favour.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abd-al-aziz-ibn-musa",
+  "type": "person",
+  "title": "Abd al-Aziz ibn Musa",
+  "time": "c.680..716-03",
+  "summary": "First governor of al-Andalus, who married Roderic's widow and was murdered.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "muhammad-ibn-qasim",
+  "type": "person",
+  "title": "Muhammad ibn al-Qasim",
+  "time": "c.695..715",
+  "summary": "Young nephew of al-Hajjaj who conquered Sindh and Multan in 711–713 and was executed after his patron's death.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "qutayba-ibn-muslim",
+  "type": "person",
+  "title": "Qutayba ibn Muslim",
+  "time": "669..715",
+  "summary": "Governor of Khurasan who conquered Bukhara, Samarkand and Khwarazm, killed in a mutiny.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abd-al-rahman-al-ghafiqi",
+  "type": "person",
+  "title": "Abd al-Rahman al-Ghafiqi",
+  "time": "c.680..732-10",
+  "summary": "Governor of al-Andalus who invaded Gaul and was killed by Charles Martel's Franks near Tours.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-jarrah-ibn-abdallah",
+  "type": "person",
+  "title": "al-Jarrah ibn Abdallah",
+  "time": "c.670..730-12",
+  "summary": "Umayyad general killed by the Khazars at Ardabil.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hasan-al-basri",
+  "type": "person",
+  "title": "Hasan al-Basri",
+  "time": "642..728-10",
+  "summary": "Preacher of Basra, famed for asceticism and his teaching on free will, revered by Sufis and scholars alike.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wasil-ibn-ata",
+  "type": "person",
+  "title": "Wasil ibn Ata",
+  "time": "700..748",
+  "summary": "Disciple of Hasan al-Basri, founder of the rationalist Mu'tazila school.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ali-zayn-al-abidin",
+  "type": "person",
+  "title": "Ali Zayn al-Abidin",
+  "time": "659..713",
+  "summary": "Son of Husayn who survived Karbala; the fourth imam of the Shi'a, known for his prayers.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ahl-al-bayt"
+   }
+  }
+ },
+ {
+  "key": "muhammad-al-baqir",
+  "type": "person",
+  "title": "Muhammad al-Baqir",
+  "time": "677..733",
+  "summary": "Fifth Shi'a imam, a great scholar of the Prophet's family.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ahl-al-bayt"
+   }
+  }
+ },
+ {
+  "key": "jafar-al-sadiq",
+  "type": "person",
+  "title": "Ja'far al-Sadiq",
+  "time": "702..765-12",
+  "summary": "Sixth Shi'a imam, teacher of jurists and theologians, whose school of law is followed by Twelver Shi'a.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ahl-al-bayt"
+   }
+  }
+ },
+ {
+  "key": "zayd-ibn-ali",
+  "type": "person",
+  "title": "Zayd ibn Ali",
+  "time": "695..740-01",
+  "summary": "Grandson of Husayn who rose against the Umayyads at Kufa and was killed; founder figure of Zaydism.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ahl-al-bayt"
+   }
+  }
+ },
+ {
+  "key": "rabia-al-adawiyya",
+  "type": "person",
+  "title": "Rabi'a al-Adawiyya",
+  "time": "c.714..801",
+  "summary": "Basran mystic who taught pure love of God, one of the founders of Sufism.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abu-hanifa",
+  "type": "person",
+  "title": "Abu Hanifa",
+  "time": "699..767",
+  "summary": "Kufan jurist of Persian origin, founder of the Hanafi school of Islamic law.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "malik-ibn-anas",
+  "type": "person",
+  "title": "Malik ibn Anas",
+  "time": "c.711..795",
+  "summary": "Jurist of Medina, author of the Muwatta and founder of the Maliki school.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-ishaq",
+  "type": "person",
+  "title": "Ibn Ishaq",
+  "time": "c.704..767",
+  "summary": "Historian whose life of Muhammad is the earliest surviving biography of the Prophet, through Ibn Hisham.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-al-muqaffa",
+  "type": "person",
+  "title": "Ibn al-Muqaffa",
+  "time": "c.720..c.756",
+  "summary": "Persian secretary who translated the fables Kalila wa Dimna into Arabic, executed by al-Mansur's governor.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sibawayh",
+  "type": "person",
+  "title": "Sibawayh",
+  "time": "c.760..c.796",
+  "summary": "Persian grammarian whose 'Book' is the foundation of Arabic grammar.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-khalil-ibn-ahmad",
+  "type": "person",
+  "title": "al-Khalil ibn Ahmad al-Farahidi",
+  "time": "718..c.786",
+  "summary": "Basran scholar who devised the rules of Arabic prosody and wrote the first Arabic dictionary.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibrahim-al-imam",
+  "type": "person",
+  "title": "Ibrahim al-Imam",
+  "time": "701..749",
+  "summary": "Head of the Abbasid family who directed the Hashimiyya movement from Humayma and sent Abu Muslim to Khurasan; killed by Marwan II.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   }
+  }
+ },
+ {
+  "key": "abu-muslim",
+  "type": "person",
+  "title": "Abu Muslim",
+  "time": "c.718..755-02",
+  "summary": "Mysterious leader of the Abbasid revolution in Khurasan, raising the black banners in 747; murdered by al-Mansur.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "as-saffah",
+  "type": "person",
+  "title": "al-Saffah",
+  "time": "c.721..754-06-14",
+  "summary": "First Abbasid caliph, proclaimed at Kufa in 749, who had the Umayyad family massacred.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "749-12-02..754-06-14"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-mansur",
+  "type": "person",
+  "title": "al-Mansur",
+  "time": "c.714..775-10-11",
+  "summary": "Second Abbasid caliph, who consolidated the dynasty, killed Abu Muslim and founded Baghdad.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "754-06-14..775-10-11"
+    }
+   ]
+  },
+  "body": "Abu Ja'far, brother of [[as-saffah]], became caliph in 754 and spent his first years destroying rivals: his uncle Abd Allah, who claimed the throne in Syria, and the over-powerful [[abu-muslim]], whom he had killed in his tent in 755. He crushed the revolt of the Alid Muhammad al-Nafs al-Zakiyya in 762.\n\nIn 762 he founded a new capital, the round city of Madinat al-Salam, [[baghdad]], on the Tigris near the old Persian capital. Its position on the canals between the Tigris and Euphrates made it the centre of trade from India to the Mediterranean.\n\nHe built a centralised state: a bureaucracy headed by Persian secretaries such as the Barmakids, a postal and spy service, and a standing army of Khurasanis. He was famously careful with money and left a full treasury.\n\nUnder his patronage the translation of Persian, Indian and Greek works into Arabic began, including Indian astronomy brought to Baghdad about 771."
+ },
+ {
+  "key": "al-mahdi",
+  "type": "person",
+  "title": "al-Mahdi",
+  "time": "744..785-08-08",
+  "summary": "Abbasid caliph who persecuted the zindiqs, opened to Persians and reconciled with the Alids.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "775-10-12..785-08-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-hadi",
+  "type": "person",
+  "title": "al-Hadi",
+  "time": "c.764..786-09-18",
+  "summary": "Abbasid caliph for a year, opposed by his mother al-Khayzuran.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "785-08-09..786-09-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "harun-al-rashid",
+  "type": "person",
+  "title": "Harun al-Rashid",
+  "time": "763-03-21..809-03-28",
+  "summary": "Abbasid caliph whose court at Baghdad, with the Barmakid viziers, became the legend of the Thousand and One Nights.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "786-09-18..809-03-28"
+    }
+   ]
+  },
+  "body": "Harun, son of [[al-mahdi]] and [[al-khayzuran]], led raids against Byzantium as a young prince, reaching the Bosporus in 782. He became caliph in 786 after the sudden death of his brother [[al-hadi]].\n\nFor seventeen years the government was run by his tutor [[yahya-the-barmakid]] and his sons, above all [[jafar-the-barmakid]], Harun's intimate companion. In 803 Harun suddenly destroyed the Barmakids, executing Ja'far and imprisoning his father; the reasons remain a mystery.\n\nHe led yearly campaigns or pilgrimages, made Raqqa his residence from 796, and exchanged embassies with [[charlemagne]], to whom he sent an elephant, Abul-Abbas. His court patronised poets such as [[abu-nuwas]], musicians and scholars.\n\nHe divided the succession between his sons [[al-amin]] and [[al-mamun]], which led to civil war after his death in 809 at Tus. Later stories, especially the Thousand and One Nights, made him the image of the wise and splendid caliph."
+ },
+ {
+  "key": "al-khayzuran",
+  "type": "person",
+  "title": "al-Khayzuran",
+  "time": "c.739..789",
+  "summary": "Yemeni slave girl who married al-Mahdi and dominated the court as mother of al-Hadi and Harun.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   }
+  }
+ },
+ {
+  "key": "zubayda",
+  "type": "person",
+  "title": "Zubayda bint Ja'far",
+  "time": "c.766..831",
+  "summary": "Wife of Harun al-Rashid, builder of the pilgrim road from Kufa to Mecca with its wells.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   }
+  }
+ },
+ {
+  "key": "khalid-ibn-barmak",
+  "type": "person",
+  "title": "Khalid ibn Barmak",
+  "time": "705..782",
+  "summary": "Son of a Buddhist priest of Balkh, Abbasid revolutionary and vizier of al-Saffah and al-Mansur.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "barmakids"
+   }
+  }
+ },
+ {
+  "key": "yahya-the-barmakid",
+  "type": "person",
+  "title": "Yahya ibn Khalid",
+  "time": "c.738..805",
+  "summary": "Tutor and vizier of Harun al-Rashid who ran the empire for seventeen years.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "barmakids"
+   }
+  }
+ },
+ {
+  "key": "jafar-the-barmakid",
+  "type": "person",
+  "title": "Ja'far ibn Yahya",
+  "time": "767..803-02-02",
+  "summary": "Vizier and companion of Harun al-Rashid, executed when the caliph turned on the Barmakids.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "barmakids"
+   }
+  }
+ },
+ {
+  "key": "al-amin",
+  "type": "person",
+  "title": "al-Amin",
+  "time": "787-04..813-09-28",
+  "summary": "Son of Harun and Zubayda, caliph 809–813, killed in the civil war with al-Ma'mun.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   }
+  }
+ },
+ {
+  "key": "al-mamun",
+  "type": "person",
+  "title": "al-Ma'mun",
+  "time": "786-09-18..833-08-13",
+  "summary": "Son of Harun and a Persian concubine, caliph 813–833, patron of the House of Wisdom.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   }
+  }
+ },
+ {
+  "key": "abu-nuwas",
+  "type": "person",
+  "title": "Abu Nuwas",
+  "time": "c.756..c.814",
+  "summary": "Half-Persian poet of Basra and Baghdad, master of wine songs and love poetry.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bashshar-ibn-burd",
+  "type": "person",
+  "title": "Bashshar ibn Burd",
+  "time": "714..783",
+  "summary": "Blind Persian poet of Basra, executed for heresy.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "muhammad-al-fazari",
+  "type": "person",
+  "title": "Muhammad al-Fazari",
+  "time": "c.730..c.800",
+  "summary": "Astronomer of Baghdad who translated an Indian astronomical work about 771 and first mentioned Ghana as 'the land of gold'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jabir-ibn-hayyan",
+  "type": "person",
+  "title": "Jabir ibn Hayyan",
+  "time": "c.721..c.815",
+  "summary": "Alchemist to whom a large body of Arabic alchemical works is attributed; his historicity is debated.",
+  "importance": 5,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "musa-al-kadhim",
+  "type": "person",
+  "title": "Musa al-Kadhim",
+  "time": "745..799",
+  "summary": "Seventh imam of the Twelver Shi'a, imprisoned by Harun al-Rashid.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ahl-al-bayt"
+   }
+  }
+ },
+ {
+  "key": "ali-al-ridha",
+  "type": "person",
+  "title": "Ali al-Rida",
+  "time": "766..818",
+  "summary": "Eighth Shi'a imam, named heir by al-Ma'mun in 817 and buried at Mashhad.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ahl-al-bayt"
+   }
+  }
+ },
+ {
+  "key": "muhammad-al-nafs-al-zakiyya",
+  "type": "person",
+  "title": "Muhammad al-Nafs al-Zakiyya",
+  "time": "c.718..762-12",
+  "summary": "Alid descendant of Hasan who rose against al-Mansur in Medina and was killed.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ahl-al-bayt"
+   }
+  }
+ },
+ {
+  "key": "abd-al-rahman-i",
+  "type": "person",
+  "title": "Abd al-Rahman I",
+  "time": "731..788-10-10",
+  "summary": "Umayyad prince who escaped the Abbasid massacre, crossed Africa and founded the emirate of Córdoba in 756; 'the falcon of Quraysh'.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "756-05-19..788-10-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hisham-i-of-cordoba",
+  "type": "person",
+  "title": "Hisham I",
+  "time": "757..796-04-20",
+  "summary": "Emir of Córdoba, a pious ruler who favoured the Maliki school.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "788-10-11..796-04-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-hakam-i",
+  "type": "person",
+  "title": "al-Hakam I",
+  "time": "770..822-05-25",
+  "summary": "Emir of Córdoba who crushed revolts in Toledo and the suburb of Córdoba.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "umayyads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "796-04-21..822-05-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yusuf-al-fihri",
+  "type": "person",
+  "title": "Yusuf al-Fihri",
+  "time": "c.691..759",
+  "summary": "Last governor of al-Andalus before the Umayyad emirate, defeated by Abd al-Rahman I.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "idris-i",
+  "type": "person",
+  "title": "Idris I",
+  "time": "c.745..791-05",
+  "summary": "Descendant of Hasan who fled the Abbasids to Morocco and founded the Idrisid dynasty in 788.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "idrisids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "imam-title"
+     },
+     "time": "788..791-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "idris-ii",
+  "type": "person",
+  "title": "Idris II",
+  "time": "791-08..828",
+  "summary": "Posthumous son of Idris I, who made Fes his capital.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "idrisids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "imam-title"
+     },
+     "time": "803..828"
+    }
+   ]
+  }
+ },
+ {
+  "key": "abd-al-rahman-ibn-rustam",
+  "type": "person",
+  "title": "Abd al-Rahman ibn Rustam",
+  "time": "c.720..784",
+  "summary": "Persian-born Ibadi leader who founded the imamate of Tahert in 777.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rustamids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "imam-title"
+     },
+     "time": "777..784"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ibrahim-ibn-al-aghlab",
+  "type": "person",
+  "title": "Ibrahim ibn al-Aghlab",
+  "time": "756..812",
+  "summary": "Governor of Ifriqiya who received hereditary rule from Harun al-Rashid in 800, founding the Aghlabid dynasty.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emir"
+     },
+     "time": "800-07..812-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "roderic",
+  "type": "person",
+  "title": "Roderic",
+  "time": "c.680..711",
+  "summary": "Last Visigothic king, defeated and killed by Tariq at the Guadalete.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "710..711-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pelagius-of-asturias",
+  "type": "person",
+  "title": "Pelagius (Pelayo)",
+  "time": "c.685..737",
+  "summary": "Asturian noble who defeated an Arab force at Covadonga about 722 and founded the kingdom of Asturias.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.718..737"
+    }
+   ]
+  }
+ },
+ {
+  "key": "favila",
+  "type": "person",
+  "title": "Favila",
+  "time": "c.710..739",
+  "summary": "Son of Pelagius, killed by a bear while hunting.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "737..739"
+    }
+   ]
+  }
+ },
+ {
+  "key": "alfonso-i-of-asturias",
+  "type": "person",
+  "title": "Alfonso I",
+  "time": "c.693..757",
+  "summary": "King who raided the Duero valley and resettled its Christians in the north.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "739..757"
+    }
+   ]
+  }
+ },
+ {
+  "key": "fruela-i",
+  "type": "person",
+  "title": "Fruela I",
+  "time": "c.722..768",
+  "summary": "King of Asturias who founded Oviedo; murdered.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "757..768"
+    }
+   ]
+  }
+ },
+ {
+  "key": "alfonso-ii-of-asturias",
+  "type": "person",
+  "title": "Alfonso II the Chaste",
+  "time": "c.760..842-03-24",
+  "summary": "King of Asturias who made Oviedo his capital and under whom the tomb of Saint James was found at Compostela.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "astur-leonese-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "791-09-18..842-03-24"
+    }
+   ]
+  }
+ },
+ {
+  "key": "beatus-of-liebana",
+  "type": "person",
+  "title": "Beatus of Liébana",
+  "time": "c.730..c.800",
+  "summary": "Asturian monk who wrote a commentary on the Apocalypse and opposed Adoptionism.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "elipandus",
+  "type": "person",
+  "title": "Elipandus of Toledo",
+  "time": "717..c.808",
+  "summary": "Archbishop of Toledo under Muslim rule who taught Adoptionism.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "plectrude",
+  "type": "person",
+  "title": "Plectrude",
+  "time": "c.650..c.725",
+  "summary": "Wife of Pepin of Herstal who tried to rule for her grandson and imprisoned Charles Martel.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   }
+  }
+ },
+ {
+  "key": "charles-martel",
+  "type": "person",
+  "title": "Charles Martel",
+  "time": "c.688..741-10-26",
+  "summary": "Mayor of the palace who reunited the Franks, defeated the Arabs near Tours in 732 and ruled without a king from 737.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "mayor-of-the-palace"
+     },
+     "time": "718..741-10-26"
+    }
+   ]
+  },
+  "body": "Charles was the son of [[pepin-of-herstal]] and his second wife Alpaida. After Pepin's death in 714 his widow [[plectrude]] imprisoned Charles, but he escaped, rallied the Austrasians and defeated the Neustrians and their mayor Ragenfrid at Amblève (716), Vinchy (717) and Soissons (718).\n\nAs mayor of the palace he ruled through puppet Merovingian kings, and after Theuderic IV's death in 737 left the throne empty. He fought every year: against Frisians, Saxons, Alemanni, Bavarians and the duke of Aquitaine.\n\nIn October 732 he defeated the army of [[abd-al-rahman-al-ghafiqi]] between Tours and Poitiers, and later drove the Arabs from Provence and besieged Narbonne. Later chroniclers named him 'Martel', the hammer. To reward his warriors he took church lands, which earned him a bad name among clerics.\n\nHe supported [[boniface]]'s mission in Germany. Before his death in 741 he divided the realm between his sons [[carloman-mayor|Carloman]] and [[pepin-the-short|Pepin]]."
+ },
+ {
+  "key": "carloman-mayor",
+  "type": "person",
+  "title": "Carloman",
+  "time": "c.710..754-08-21",
+  "summary": "Elder son of Charles Martel, mayor of Austrasia, who massacred Alemannic nobles at Cannstatt and then became a monk at Monte Cassino.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "mayor-of-the-palace"
+     },
+     "time": "741-10..747-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pepin-the-short",
+  "type": "person",
+  "title": "Pepin the Short",
+  "time": "c.714..768-09-28",
+  "summary": "Mayor of the palace who deposed the last Merovingian and was crowned king in 751, protected the pope and founded the Papal States.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "mayor-of-the-palace"
+     },
+     "time": "741-10..751"
+    },
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "751..768-09-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bertrada-of-laon",
+  "type": "person",
+  "title": "Bertrada of Laon",
+  "time": "c.720..783-07-16",
+  "summary": "Wife of Pepin and mother of Charlemagne, who tried to reconcile her sons.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   }
+  }
+ },
+ {
+  "key": "charlemagne",
+  "type": "person",
+  "title": "Charlemagne",
+  "time": "c.747-04-06..814-02-01",
+  "summary": "King of the Franks from 768 and of the Lombards from 774, conqueror of the Saxons and Avars, crowned emperor in Rome on Christmas Day 800.",
+  "importance": 10,
+  "aliases": [
+   {
+    "name": "Charles the Great"
+   },
+   {
+    "name": "Karolus Magnus"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "768-10-13..800-12-28"
+    },
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "800-12-29..814-02-01"
+    }
+   ]
+  },
+  "body": "Charles, elder son of [[pepin-the-short]], shared the kingdom with his brother [[carloman-i]] from 768 until Carloman's death in 771, then ruled alone. Over forty-six years he fought more than fifty campaigns.\n\nIn 774 he conquered the Lombard kingdom of [[desiderius]] and took the iron crown. From 772 to 804 he fought the pagan [[old-saxons|Saxons]], destroying the Irminsul, executing thousands at Verden in 782 and forcing baptism. He deposed his cousin [[tassilo-iii]] of Bavaria in 788, destroyed the Avar ring in 795–796 and carried off its treasure, and set up the Spanish March after a failed expedition to Zaragoza in 778, when his rearguard was destroyed at [[roncevaux]].\n\nAt his court at [[aachen]] he gathered scholars, [[alcuin]], [[paul-the-deacon]], [[theodulf-of-orleans]] and later [[einhard]], who reformed schools, liturgy and handwriting: the Carolingian minuscule, in which much of Latin literature survived. His capitularies regulated government through counts and travelling envoys (missi dominici).\n\nOn Christmas Day 800 Pope [[pope-leo-iii]] crowned him emperor in Saint Peter's, reviving the Western empire. Constantinople recognised his title in 812. He died at Aachen in 814 and was buried in his chapel; his son [[louis-the-pious]] succeeded him."
+ },
+ {
+  "key": "carloman-i",
+  "type": "person",
+  "title": "Carloman I",
+  "time": "751..771-12-08",
+  "summary": "Younger son of Pepin, king of part of the Franks, whose early death left Charlemagne sole king.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "768-10-13..771-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hildegard",
+  "type": "person",
+  "title": "Hildegard",
+  "time": "c.758..783-05-04",
+  "summary": "Alemannic noblewoman, Charlemagne's wife, mother of Louis the Pious.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   }
+  }
+ },
+ {
+  "key": "louis-the-pious",
+  "type": "person",
+  "title": "Louis the Pious",
+  "time": "778-04-20..840-06-24",
+  "summary": "Son of Charlemagne, king of Aquitaine from 781 and emperor from 814.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "781..814"
+    }
+   ]
+  }
+ },
+ {
+  "key": "pepin-of-italy",
+  "type": "person",
+  "title": "Pepin of Italy",
+  "time": "777..810-07-12",
+  "summary": "Son of Charlemagne, king of Italy, who led the attack on the Avar ring.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pippinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "781..810-07-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "childeric-iii",
+  "type": "person",
+  "title": "Childeric III",
+  "time": "c.717..c.754",
+  "summary": "Last Merovingian king, deposed and tonsured in 751.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "743-03..751"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theuderic-iv",
+  "type": "person",
+  "title": "Theuderic IV",
+  "time": "c.712..737",
+  "summary": "Merovingian king under Charles Martel.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "721..737"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chilperic-ii",
+  "type": "person",
+  "title": "Chilperic II",
+  "time": "c.672..721",
+  "summary": "Merovingian king set up by the Neustrians against Charles Martel.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "715..721"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dagobert-iii",
+  "type": "person",
+  "title": "Dagobert III",
+  "time": "c.699..715",
+  "summary": "Merovingian king under Pepin of Herstal.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "merovingian-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "711..715"
+    }
+   ]
+  }
+ },
+ {
+  "key": "odo-of-aquitaine",
+  "type": "person",
+  "title": "Odo the Great",
+  "time": "c.660..735",
+  "summary": "Duke of Aquitaine who defeated the Arabs at Toulouse in 721 and was beaten by them in 732.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "c.700..735"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tassilo-iii",
+  "type": "person",
+  "title": "Tassilo III",
+  "time": "c.741..c.796",
+  "summary": "Agilolfing duke of Bavaria, deposed by his cousin Charlemagne in 788 and shut in a monastery.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "agilolfings"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "748..788"
+    }
+   ]
+  }
+ },
+ {
+  "key": "widukind",
+  "type": "person",
+  "title": "Widukind",
+  "time": "c.730..c.807",
+  "summary": "Westphalian noble who led the Saxon resistance to Charlemagne until his baptism in 785.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "liutprand",
+  "type": "person",
+  "title": "Liutprand",
+  "time": "c.680..744-01",
+  "summary": "Greatest Lombard king, who took Ravenna and gave the town of Sutri to the pope.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "712..744-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "aistulf",
+  "type": "person",
+  "title": "Aistulf",
+  "time": "c.700..756-12",
+  "summary": "Lombard king who took Ravenna in 751 and was defeated twice by Pepin.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "749..756-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "desiderius",
+  "type": "person",
+  "title": "Desiderius",
+  "time": "c.710..c.786",
+  "summary": "Last Lombard king, father-in-law and then prisoner of Charlemagne.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "757-03..774-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "arechis-ii",
+  "type": "person",
+  "title": "Arechis II",
+  "time": "c.734..787-08-30",
+  "summary": "Duke and then prince of Benevento, who kept the south of Italy independent after 774.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "dux"
+     },
+     "time": "758..787-08-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "boniface",
+  "type": "person",
+  "title": "Boniface",
+  "time": "c.675..754-06-09",
+  "summary": "English monk Wynfrith, 'apostle of the Germans', who felled the oak of Thor at Geismar, organised the German church and was killed by Frisians.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "willibrord",
+  "type": "person",
+  "title": "Willibrord",
+  "time": "c.658..739-11-11",
+  "summary": "Northumbrian missionary to the Frisians, first bishop of Utrecht.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pirmin",
+  "type": "person",
+  "title": "Pirmin",
+  "time": "c.670..753",
+  "summary": "Missionary abbot who founded Reichenau.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sturm",
+  "type": "person",
+  "title": "Sturm",
+  "time": "c.705..779-12-21",
+  "summary": "Bavarian disciple of Boniface and first abbot of Fulda.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chrodegang",
+  "type": "person",
+  "title": "Chrodegang of Metz",
+  "time": "c.712..766-03-10",
+  "summary": "Bishop of Metz who gave his canons a common rule and introduced Roman chant.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alcuin",
+  "type": "person",
+  "title": "Alcuin of York",
+  "time": "c.735..804-05-23",
+  "summary": "Northumbrian scholar who led Charlemagne's palace school and the reform of learning, later abbot of Tours.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "paul-the-deacon",
+  "type": "person",
+  "title": "Paul the Deacon",
+  "time": "c.720..c.799",
+  "summary": "Lombard monk of Monte Cassino, author of the History of the Lombards.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theodulf-of-orleans",
+  "type": "person",
+  "title": "Theodulf of Orléans",
+  "time": "c.750..821-12-22",
+  "summary": "Visigothic poet and bishop at Charlemagne's court, probable author of the Libri Carolini.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "einhard",
+  "type": "person",
+  "title": "Einhard",
+  "time": "c.775..840-03-18",
+  "summary": "Frankish courtier and builder, author of the Life of Charlemagne.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "angilbert",
+  "type": "person",
+  "title": "Angilbert",
+  "time": "c.760..814-02-22",
+  "summary": "Poet of Charlemagne's court, lover of his daughter Bertha, abbot of Saint-Riquier.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "roland-of-the-breton-march",
+  "type": "person",
+  "title": "Roland",
+  "time": "c.736..778-08-19",
+  "summary": "Prefect of the Breton March killed at Roncevaux, the hero of the later Song of Roland.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-gregory-ii",
+  "type": "person",
+  "title": "Gregory II",
+  "time": "669..731-02-15",
+  "summary": "Pope who sent Boniface to Germany and resisted Leo III's iconoclasm and taxes.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-gregory-iii",
+  "type": "person",
+  "title": "Gregory III",
+  "time": "c.690..741-12-02",
+  "summary": "Syrian pope who condemned iconoclasm and asked Charles Martel for help against the Lombards.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-zachary",
+  "type": "person",
+  "title": "Zachary",
+  "time": "679..752-03-19",
+  "summary": "Greek pope who approved Pepin's taking of the crown.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-stephen-ii",
+  "type": "person",
+  "title": "Stephen II",
+  "time": "715..757-04-30",
+  "summary": "Pope who crossed the Alps in 754 to anoint Pepin and receive the Donation of Pepin.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-hadrian-i",
+  "type": "person",
+  "title": "Hadrian I",
+  "time": "700..795-12-29",
+  "summary": "Roman noble pope, friend of Charlemagne, who restored the city's aqueducts.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-leo-iii",
+  "type": "person",
+  "title": "Leo III",
+  "time": "c.750..816-06-16",
+  "summary": "Pope attacked by Roman nobles in 799, who fled to Charlemagne and crowned him emperor in 800.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aethelbald-of-mercia",
+  "type": "person",
+  "title": "Æthelbald of Mercia",
+  "time": "c.690..757",
+  "summary": "King of Mercia who dominated southern England for forty years and was murdered by his bodyguard.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "716..757"
+    }
+   ]
+  }
+ },
+ {
+  "key": "offa",
+  "type": "person",
+  "title": "Offa",
+  "time": "c.730..796-08-02",
+  "summary": "King of Mercia, overlord of southern England, who built Offa's Dyke, struck the silver penny and treated with Charlemagne as an equal.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "757..796-08-02"
+    }
+   ]
+  },
+  "body": "Offa took the throne of Mercia in 757 after a civil war following the murder of [[aethelbald-of-mercia]]. Over the next twenty years he made himself master of southern England, annexing Sussex and Kent and making the kings of the East Angles and the West Saxons his clients; in 794 he had King Æthelberht of East Anglia beheaded.\n\nHe corresponded with [[charlemagne]] as an equal, and when Charlemagne proposed a marriage between his son and Offa's daughter, Offa demanded a Frankish princess for his own son in return, which led to a brief trade embargo.\n\nHe struck a new broad silver penny that became the standard English coin for five centuries, and persuaded the pope to create an archbishopric at Lichfield. To secure his succession he had his son Ecgfrith anointed king in 787, the first such anointing in England.\n\nThe great earthwork along the Welsh frontier, [[offas-dyke]], was attributed to him by Asser a century later. His son died within months of him and Mercian supremacy began to decline."
+ },
+ {
+  "key": "cynethryth",
+  "type": "person",
+  "title": "Cynethryth",
+  "time": "c.736..c.798",
+  "summary": "Wife of Offa, the only Anglo-Saxon queen whose name appears on coins.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cenwulf-of-mercia",
+  "type": "person",
+  "title": "Cenwulf",
+  "time": "c.750..821",
+  "summary": "King of Mercia who restored its power after Offa's dynasty ended.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "796-12..821"
+    }
+   ]
+  }
+ },
+ {
+  "key": "cynewulf-of-wessex",
+  "type": "person",
+  "title": "Cynewulf",
+  "time": "c.730..786",
+  "summary": "King of Wessex killed in a famous night attack by the exile Cyneheard.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "757..786"
+    }
+   ]
+  }
+ },
+ {
+  "key": "beorhtric",
+  "type": "person",
+  "title": "Beorhtric",
+  "time": "c.750..802",
+  "summary": "King of Wessex, son-in-law of Offa, in whose reign the first Viking ships came to Wessex.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "786..802"
+    }
+   ]
+  }
+ },
+ {
+  "key": "egbert-of-wessex",
+  "type": "person",
+  "title": "Egbert",
+  "time": "c.771..839",
+  "summary": "Exile at Charlemagne's court who became king of Wessex in 802 and defeated Mercia in 825.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "802..839"
+    }
+   ]
+  }
+ },
+ {
+  "key": "osred-i",
+  "type": "person",
+  "title": "Osred I",
+  "time": "c.697..716",
+  "summary": "Boy king of Northumbria, murdered.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "705-12..716"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ceolwulf-of-northumbria",
+  "type": "person",
+  "title": "Ceolwulf",
+  "time": "c.690..764",
+  "summary": "King of Northumbria to whom Bede dedicated his Ecclesiastical History; he became a monk at Lindisfarne.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "729..737"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eadberht-of-northumbria",
+  "type": "person",
+  "title": "Eadberht",
+  "time": "c.700..768",
+  "summary": "King of Northumbria whose brother Ecgbert was archbishop of York.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "737..758"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ecgbert-of-york",
+  "type": "person",
+  "title": "Ecgbert of York",
+  "time": "c.690..766-11-23",
+  "summary": "First archbishop of York, founder of the school where Alcuin studied.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ceolfrith",
+  "type": "person",
+  "title": "Ceolfrith",
+  "time": "c.642..716-09-29",
+  "summary": "Abbot of Wearmouth–Jarrow who had the Codex Amiatinus made and died taking it to Rome.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "eadfrith",
+  "type": "person",
+  "title": "Eadfrith",
+  "time": "c.660..721",
+  "summary": "Bishop of Lindisfarne, by tradition the scribe and artist of the Lindisfarne Gospels.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "nechtan-son-of-der-ilei",
+  "type": "person",
+  "title": "Nechtan son of Der-Ilei",
+  "time": "c.680..732",
+  "summary": "King of the Picts who adopted the Roman Easter about 710 and expelled the Columban monks.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "c.706..724"
+    }
+   ]
+  }
+ },
+ {
+  "key": "oengus-son-of-fergus",
+  "type": "person",
+  "title": "Óengus son of Fergus",
+  "time": "c.690..761",
+  "summary": "King of the Picts who conquered Dál Riata and for a time dominated northern Britain.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "732..761"
+    }
+   ]
+  }
+ },
+ {
+  "key": "empress-wei",
+  "type": "person",
+  "title": "Empress Wei",
+  "time": "c.664..710-07-25",
+  "summary": "Wife of Zhongzong, suspected of poisoning him to rule like Wu Zetian; killed in Li Longji's coup.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-of-longxi"
+   }
+  }
+ },
+ {
+  "key": "princess-anle",
+  "type": "person",
+  "title": "Princess Anle",
+  "time": "c.684..710-07-25",
+  "summary": "Daughter of Zhongzong who wanted to be named 'imperial crown daughter'; killed with her mother.",
+  "importance": 3,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-of-longxi"
+   }
+  }
+ },
+ {
+  "key": "xuanzong-of-tang",
+  "type": "person",
+  "title": "Emperor Xuanzong of Tang",
+  "time": "685-09-11..762-05-07",
+  "summary": "Emperor whose long reign was the golden age of the Tang, ended by the An Lushan rebellion and his passion for Yang Guifei.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Li Longji"
+   },
+   {
+    "name": "Minghuang"
+   }
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-of-longxi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "712-09-12..756-08-16"
+    }
+   ]
+  },
+  "body": "Li Longji, a grandson of [[wu-zetian]], led the coup of 710 that destroyed [[empress-wei]], and in 713 eliminated his aunt [[princess-taiping]]. Becoming emperor in 712, he restored the Tang after decades of palace intrigue.\n\nHis early reign, the Kaiyuan era (713–741), with ministers such as [[yao-chong]], [[song-jing]] and [[zhang-jiuling]], is remembered as a time of peace, prosperity and cultural brilliance. Chang'an was the greatest city in the world; poets such as [[li-bai]], [[du-fu]] and [[wang-wei]] wrote at or near his court, and he founded the Hanlin Academy and the Pear Garden school of music.\n\nIn later years he withdrew from government, leaving it to [[li-linfu]] and then [[yang-guozhong]], cousin of his beloved consort [[yang-guifei]], while frontier armies grew under jiedushi such as [[an-lushan]].\n\nWhen An Lushan rebelled in 755 and took Luoyang and the Tong Pass, Xuanzong fled to Sichuan. At [[mawei-station]] his guards killed Yang Guozhong and forced him to order Yang Guifei's death. His son [[suzong-of-tang]] took the throne at Lingwu, and Xuanzong returned to Chang'an as retired emperor, dying in 762."
+ },
+ {
+  "key": "yang-guifei",
+  "type": "person",
+  "title": "Yang Guifei",
+  "time": "719-06-30..756-07-19",
+  "summary": "Consort of Xuanzong, one of the Four Beauties of China, whose family's power helped bring on the An Lushan rebellion; strangled at Mawei.",
+  "importance": 8,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-of-longxi"
+   }
+  }
+ },
+ {
+  "key": "yang-guozhong",
+  "type": "person",
+  "title": "Yang Guozhong",
+  "time": "c.700..756-07-19",
+  "summary": "Cousin of Yang Guifei, chancellor whose rivalry with An Lushan provoked the rebellion; killed at Mawei.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-linfu",
+  "type": "person",
+  "title": "Li Linfu",
+  "time": "683..753-01-07",
+  "summary": "Chancellor for nineteen years who dominated Xuanzong's government and promoted foreign-born generals.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gao-lishi",
+  "type": "person",
+  "title": "Gao Lishi",
+  "time": "684..762",
+  "summary": "Eunuch confidant of Xuanzong.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-jiuling",
+  "type": "person",
+  "title": "Zhang Jiuling",
+  "time": "678..740",
+  "summary": "Poet and chancellor who warned Xuanzong against An Lushan.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yao-chong",
+  "type": "person",
+  "title": "Yao Chong",
+  "time": "650..721",
+  "summary": "Chancellor who guided the early Kaiyuan reforms.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "song-jing",
+  "type": "person",
+  "title": "Song Jing",
+  "time": "663..737",
+  "summary": "Upright chancellor of the Kaiyuan era.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "an-lushan",
+  "type": "person",
+  "title": "An Lushan",
+  "time": "703..757-02-02",
+  "summary": "Sogdian-Turkic general and jiedushi of three provinces who rebelled in 755, took both capitals and proclaimed the Yan dynasty; killed by his son.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "756-02-09..757-02-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "an-qingxu",
+  "type": "person",
+  "title": "An Qingxu",
+  "time": "723..759",
+  "summary": "Son of An Lushan who killed his father and was himself killed by Shi Siming.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "757-02-02..759"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shi-siming",
+  "type": "person",
+  "title": "Shi Siming",
+  "time": "703..761-04-22",
+  "summary": "Comrade of An Lushan who took over the rebellion and was murdered by his son Shi Chaoyi.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "759..761-04-22"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shi-chaoyi",
+  "type": "person",
+  "title": "Shi Chaoyi",
+  "time": "c.730..763-02",
+  "summary": "Last Yan emperor, who killed himself when his generals deserted.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "761-04..763-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "guo-ziyi",
+  "type": "person",
+  "title": "Guo Ziyi",
+  "time": "697..781-07-13",
+  "summary": "Tang general who recovered Chang'an and Luoyang from the rebels and saved the dynasty again in 765 by winning over the Uyghurs.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-guangbi",
+  "type": "person",
+  "title": "Li Guangbi",
+  "time": "708..764",
+  "summary": "Khitan-born Tang general who fought the rebels with Guo Ziyi.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-xun",
+  "type": "person",
+  "title": "Zhang Xun",
+  "time": "709..757-11",
+  "summary": "Official who defended Suiyang for months against the rebels until starvation; executed when it fell.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yan-zhenqing",
+  "type": "person",
+  "title": "Yan Zhenqing",
+  "time": "709..784-08-27",
+  "summary": "Loyal official who raised troops against An Lushan and became one of the greatest calligraphers of China.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gao-xianzhi",
+  "type": "person",
+  "title": "Gao Xianzhi",
+  "time": "c.700..756-01",
+  "summary": "Goguryeo-born Tang general who crossed the Pamirs in 747 and lost the battle of Talas in 751; executed after the fall of the Tong Pass.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "geshu-han",
+  "type": "person",
+  "title": "Geshu Han",
+  "time": "c.699..757",
+  "summary": "Turgesh-born general who held the Tong Pass until forced to attack and was captured.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "suzong-of-tang",
+  "type": "person",
+  "title": "Emperor Suzong of Tang",
+  "time": "711-02-23..762-05-20",
+  "summary": "Son of Xuanzong, proclaimed emperor at Lingwu in 756, who recovered the capitals with Uyghur help.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-of-longxi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "756-08-16..762-05-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "daizong-of-tang",
+  "type": "person",
+  "title": "Emperor Daizong of Tang",
+  "time": "726-11-15..779-06-14",
+  "summary": "Emperor who ended the An Lushan rebellion in 763 by pardoning its generals.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-of-longxi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "762-05-22..779-06-14"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dezong-of-tang",
+  "type": "person",
+  "title": "Emperor Dezong of Tang",
+  "time": "742-05-31..805-03-01",
+  "summary": "Emperor who introduced the Two-Tax law and fought the rebellious provinces, fleeing his capital in 783.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "li-clan-of-longxi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "779-06-16..805-03-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yang-yan",
+  "type": "person",
+  "title": "Yang Yan",
+  "time": "727..781",
+  "summary": "Chancellor who created the Two-Tax law of 780, taxing households by wealth twice a year.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-bai",
+  "type": "person",
+  "title": "Li Bai",
+  "time": "701..762",
+  "summary": "The 'immortal of poetry', a wandering, wine-loving poet of moonlight, rivers and friendship.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "du-fu",
+  "type": "person",
+  "title": "Du Fu",
+  "time": "712..770",
+  "summary": "The 'poet-historian', whose poems record the sufferings of the An Lushan rebellion with compassion and craft.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wang-wei",
+  "type": "person",
+  "title": "Wang Wei",
+  "time": "699..759",
+  "summary": "Poet, painter and musician, Buddhist master of quiet landscape poems.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "meng-haoran",
+  "type": "person",
+  "title": "Meng Haoran",
+  "time": "689..740",
+  "summary": "Poet of landscapes and recluse, friend of Li Bai and Wang Wei.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wu-daozi",
+  "type": "person",
+  "title": "Wu Daozi",
+  "time": "c.680..c.760",
+  "summary": "Court painter of Xuanzong, the 'sage of painting', famed for Buddhist murals.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "han-gan",
+  "type": "person",
+  "title": "Han Gan",
+  "time": "c.706..783",
+  "summary": "Painter of horses at Xuanzong's court.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-xu",
+  "type": "person",
+  "title": "Zhang Xu",
+  "time": "c.675..c.759",
+  "summary": "Calligrapher of the wild cursive script, said to write with his hair when drunk.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yixing",
+  "type": "person",
+  "title": "Yixing",
+  "time": "683..727",
+  "summary": "Buddhist monk, astronomer and mathematician who built an armillary sphere with a water-driven clock and measured the meridian.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "amoghavajra",
+  "type": "person",
+  "title": "Amoghavajra",
+  "time": "705..774-07-02",
+  "summary": "Indian-Sogdian monk who translated tantric texts and was the most powerful Buddhist in China under three emperors.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "vajrabodhi",
+  "type": "person",
+  "title": "Vajrabodhi",
+  "time": "671..741",
+  "summary": "South Indian monk who brought esoteric Buddhism to Tang China by sea.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "shubhakarasimha",
+  "type": "person",
+  "title": "Shubhakarasimha",
+  "time": "637..735",
+  "summary": "Indian prince turned monk who translated the Mahavairocana Sutra at Chang'an.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "shenhui",
+  "type": "person",
+  "title": "Shenhui",
+  "time": "684..758",
+  "summary": "Disciple of Huineng who championed the 'sudden' Southern school of Chan.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "mazu-daoyi",
+  "type": "person",
+  "title": "Mazu Daoyi",
+  "time": "709..788",
+  "summary": "Chan master of Jiangxi, known for shouts and blows to provoke awakening.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lu-yu",
+  "type": "person",
+  "title": "Lu Yu",
+  "time": "733..804",
+  "summary": "Orphan raised in a monastery who wrote the Classic of Tea.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "du-you",
+  "type": "person",
+  "title": "Du You",
+  "time": "735..812",
+  "summary": "Chancellor who compiled the Tongdian, an encyclopedia of institutions.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "han-yu",
+  "type": "person",
+  "title": "Han Yu",
+  "time": "768..824",
+  "summary": "Essayist and poet who attacked Buddhism and championed the 'ancient prose' style.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bai-juyi",
+  "type": "person",
+  "title": "Bai Juyi",
+  "time": "772..846",
+  "summary": "Poet of plain, popular verse, author of the Song of Everlasting Sorrow about Xuanzong and Yang Guifei.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jianzhen",
+  "type": "person",
+  "title": "Jianzhen (Ganjin)",
+  "time": "688..763-06-29",
+  "summary": "Chinese monk who after five failed voyages and blindness reached Japan in 754 to ordain monks, founder of Tōshōdai-ji.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "thrimalo",
+  "type": "person",
+  "title": "Thrimalo",
+  "time": "c.640..712",
+  "summary": "Empress dowager of Tibet who ruled as regent for her grandson.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yarlung-dynasty"
+   }
+  }
+ },
+ {
+  "key": "tride-tsugtsen",
+  "type": "person",
+  "title": "Tride Tsugtsen (Me Agtsom)",
+  "time": "704..755",
+  "summary": "Emperor of Tibet who married the Tang princess Jincheng and was murdered by his ministers.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yarlung-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsenpo"
+     },
+     "time": "705..755"
+    }
+   ]
+  }
+ },
+ {
+  "key": "princess-jincheng",
+  "type": "person",
+  "title": "Princess Jincheng",
+  "time": "c.698..739",
+  "summary": "Tang princess married to Tride Tsugtsen in 710, patron of Buddhism in Tibet.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "trisong-detsen",
+  "type": "person",
+  "title": "Trisong Detsen",
+  "time": "742..c.800",
+  "summary": "Emperor under whom Tibet reached its greatest extent, briefly took Chang'an in 763 and adopted Buddhism, founding Samye.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yarlung-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsenpo"
+     },
+     "time": "755..797"
+    }
+   ]
+  },
+  "body": "Trisong Detsen came to the throne as a boy in 755 after the murder of his father [[tride-tsugtsen]]. While the Tang were paralysed by the An Lushan rebellion, his armies took the Gansu corridor and the frontier prefectures, and in 763 they occupied [[chang-an]] for about two weeks and set up a puppet emperor.\n\nHe made Buddhism the state religion against the opposition of nobles who followed the old cults. He invited the Indian abbot [[shantarakshita]] and, according to tradition, the tantric master [[padmasambhava]], and about 779 founded [[samye]], the first monastery of Tibet, where the first Tibetan monks were ordained.\n\nA great debate at Samye, about 792–794, between the Indian [[kamalashila]] and the Chinese Chan master [[moheyan]] ended, in the Tibetan version, with victory for the Indian gradual path.\n\nHe abdicated about 797 in favour of his son [[mune-tsenpo]]. Later Tibetan tradition honours him as one of the three 'Dharma kings'."
+ },
+ {
+  "key": "mune-tsenpo",
+  "type": "person",
+  "title": "Mune Tsenpo",
+  "time": "c.775..c.799",
+  "summary": "Son of Trisong Detsen, emperor for a short time, said to have tried to equalise wealth; perhaps poisoned by his mother.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yarlung-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsenpo"
+     },
+     "time": "797..799"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tride-songtsen",
+  "type": "person",
+  "title": "Tride Songtsen (Sadnalegs)",
+  "time": "c.776..815",
+  "summary": "Emperor of Tibet who continued the patronage of Buddhism.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yarlung-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsenpo"
+     },
+     "time": "799..815"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ngenlam-takdra-lukhong",
+  "type": "person",
+  "title": "Ngenlam Takdra Lukhong",
+  "time": "c.720..c.790",
+  "summary": "Tibetan minister and general who led the capture of Chang'an in 763, honoured by the Zhol pillar in Lhasa.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "shantarakshita",
+  "type": "person",
+  "title": "Shantarakshita",
+  "time": "725..788",
+  "summary": "Abbot of Nalanda who brought monastic Buddhism to Tibet and ordained the first Tibetan monks at Samye.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "padmasambhava",
+  "type": "person",
+  "title": "Padmasambhava",
+  "time": "c.730..c.800",
+  "summary": "Tantric master from Oddiyana who, by Tibetan tradition, subdued the demons of Tibet and helped found Samye; revered as Guru Rinpoche.",
+  "importance": 7,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kamalashila",
+  "type": "person",
+  "title": "Kamalashila",
+  "time": "c.740..c.795",
+  "summary": "Indian philosopher, disciple of Shantarakshita, who defended the gradual path at the debate of Samye.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "moheyan",
+  "type": "person",
+  "title": "Moheyan",
+  "time": "c.730..c.800",
+  "summary": "Chinese Chan master who argued for sudden enlightenment at the debate of Samye.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "piluoge",
+  "type": "person",
+  "title": "Piluoge",
+  "time": "697..748",
+  "summary": "Ruler of the Mengshe principality who united the six zhao with Tang support and founded Nanzhao.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mengshe-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "728..748"
+    }
+   ]
+  }
+ },
+ {
+  "key": "geluofeng",
+  "type": "person",
+  "title": "Geluofeng",
+  "time": "712..779",
+  "summary": "King of Nanzhao who broke with the Tang, destroyed their armies in 751 and 754 and allied with Tibet.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mengshe-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "748..779"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yimouxun",
+  "type": "person",
+  "title": "Yimouxun",
+  "time": "754..808",
+  "summary": "King of Nanzhao who returned to Tang allegiance in 794 and defeated the Tibetans.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mengshe-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "779..808"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bilge-qaghan",
+  "type": "person",
+  "title": "Bilge Qaghan",
+  "time": "683..734",
+  "summary": "Khagan of the Second Turkic khaganate, poisoned by a minister; his inscription is one of the Orkhon texts.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ashina"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "716..734"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kul-tegin",
+  "type": "person",
+  "title": "Kül Tegin",
+  "time": "684..731",
+  "summary": "Brother of Bilge Qaghan and commander of his armies, whose memorial stele bears the most famous Orkhon inscription.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ashina"
+   }
+  }
+ },
+ {
+  "key": "suluk",
+  "type": "person",
+  "title": "Suluk",
+  "time": "c.680..738",
+  "summary": "Khagan of the Turgesh who fought the Arabs in Transoxiana for twenty years, defeating them at the 'Day of Thirst'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "716..738"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kutlug-bilge-kul",
+  "type": "person",
+  "title": "Kutlug Bilge Kül Qaghan",
+  "time": "c.700..747",
+  "summary": "First khagan of the Uyghurs, who destroyed the Second Turkic khaganate in 744.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yaghlakar-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "744..747"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bayanchur",
+  "type": "person",
+  "title": "Bayanchur Qaghan",
+  "time": "713..759",
+  "summary": "Uyghur khagan who built Ordu-Baliq and sent cavalry to help the Tang retake the capitals.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yaghlakar-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "747..759"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bogu-qaghan",
+  "type": "person",
+  "title": "Bögü Qaghan",
+  "time": "c.730..779",
+  "summary": "Uyghur khagan who helped retake Luoyang in 762, adopted Manichaeism as state religion and was killed by his cousin.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yaghlakar-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khagan"
+     },
+     "time": "759..779"
+    }
+   ]
+  }
+ },
+ {
+  "key": "divashtich",
+  "type": "person",
+  "title": "Devashtich",
+  "time": "c.680..722",
+  "summary": "Sogdian ruler of Panjikent who claimed Samarkand, fled to Mount Mugh and was crucified by the Arabs; his archive was found in 1933.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "malik"
+     },
+     "time": "c.706..722"
+    }
+   ]
+  }
+ },
+ {
+  "key": "seongdeok-of-silla",
+  "type": "person",
+  "title": "Seongdeok",
+  "time": "c.690..737",
+  "summary": "King of Silla in its golden age, who sent many embassies to the Tang.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "702..737"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hyoseong-of-silla",
+  "type": "person",
+  "title": "Hyoseong",
+  "time": "c.715..742",
+  "summary": "King of Silla.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "737..742"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gyeongdeok-of-silla",
+  "type": "person",
+  "title": "Gyeongdeok",
+  "time": "c.720..765",
+  "summary": "King under whom Bulguksa and Seokguram were begun and the Emille bell was planned.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "742..765"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hyegong-of-silla",
+  "type": "person",
+  "title": "Hyegong",
+  "time": "758..780",
+  "summary": "Boy king killed in a noble revolt, ending the line of King Muyeol.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "765..780"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wonseong-of-silla",
+  "type": "person",
+  "title": "Wonseong",
+  "time": "c.730..798",
+  "summary": "King who created the state examination (dokseo sampum) in 788.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "gyeongju-kim"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "785..798"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kim-daeseong",
+  "type": "person",
+  "title": "Kim Daeseong",
+  "time": "700..774",
+  "summary": "Chief minister of Silla who began Bulguksa and Seokguram.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hyecho",
+  "type": "person",
+  "title": "Hyecho",
+  "time": "704..787",
+  "summary": "Silla monk who sailed to India and returned overland, writing the Memoir of a Pilgrimage to the Five Kingdoms of India.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "mu-of-balhae",
+  "type": "person",
+  "title": "Mu of Balhae",
+  "time": "c.680..737",
+  "summary": "Second king of Balhae, who raided the Tang port of Dengzhou in 732.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "719..737"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mun-of-balhae",
+  "type": "person",
+  "title": "Mun of Balhae",
+  "time": "c.710..793",
+  "summary": "King of Balhae for 56 years, who adopted Tang institutions and moved his capital to Sanggyeong.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "737..793"
+    }
+   ]
+  }
+ },
+ {
+  "key": "genmei",
+  "type": "person",
+  "title": "Genmei",
+  "time": "661..722-01-02",
+  "summary": "Empress who moved the capital to Heijō-kyō (Nara) in 710 and ordered the Kojiki and the Fudoki.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "707-08-22..715-10-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gensho",
+  "type": "person",
+  "title": "Genshō",
+  "time": "680..748-05-26",
+  "summary": "Empress under whom the Nihon Shoki was completed in 720.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "715-10-07..724-03-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shomu",
+  "type": "person",
+  "title": "Shōmu",
+  "time": "701-09-26..756-06-12",
+  "summary": "Emperor who, after epidemics and revolts, built the network of provincial temples and the Great Buddha of Tōdai-ji.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "724-03-07..749-08-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "komyo",
+  "type": "person",
+  "title": "Empress Kōmyō",
+  "time": "701..760-07-27",
+  "summary": "Fujiwara daughter, Shōmu's consort and the first commoner empress, founder of hospitals and the Shōsōin.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fujiwara-clan"
+   }
+  }
+ },
+ {
+  "key": "koken",
+  "type": "person",
+  "title": "Kōken (Shōtoku)",
+  "time": "718..770-09-01",
+  "summary": "Empress who reigned twice, the second time as Shōtoku, and promoted the monk Dōkyō, which led to the end of female emperors for centuries.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "749-08-23..758-09-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "junnin",
+  "type": "person",
+  "title": "Junnin",
+  "time": "733..765-11-14",
+  "summary": "Emperor put on the throne by Fujiwara no Nakamaro and deposed by Kōken.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "758-09-11..764-11-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "konin",
+  "type": "person",
+  "title": "Kōnin",
+  "time": "709..782-01-15",
+  "summary": "Grandson of Tenji, chosen emperor at 61 after the Dōkyō affair.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "770-10-27..781-05-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kanmu",
+  "type": "person",
+  "title": "Kanmu",
+  "time": "737..806-04-13",
+  "summary": "Emperor who moved the capital to Nagaoka and then Heian-kyō (Kyoto) and conquered the north-east.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "781-05-04..806-04-13"
+    }
+   ]
+  }
+ },
+ {
+  "key": "fujiwara-no-fuhito",
+  "type": "person",
+  "title": "Fujiwara no Fuhito",
+  "time": "659..720-09-17",
+  "summary": "Son of Kamatari, who led the compilation of the Taihō and Yōrō codes and married his daughters into the imperial line.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fujiwara-clan"
+   }
+  }
+ },
+ {
+  "key": "prince-nagaya",
+  "type": "person",
+  "title": "Prince Nagaya",
+  "time": "684..729-03-20",
+  "summary": "Grandson of Tenmu and head of government, forced to suicide by the Fujiwara brothers.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   }
+  }
+ },
+ {
+  "key": "tachibana-no-moroe",
+  "type": "person",
+  "title": "Tachibana no Moroe",
+  "time": "684..757-02-07",
+  "summary": "Minister who led the government after the Fujiwara brothers died of smallpox in 737.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fujiwara-no-hirotsugu",
+  "type": "person",
+  "title": "Fujiwara no Hirotsugu",
+  "time": "c.715..740",
+  "summary": "Fujiwara who rebelled in Kyushu in 740 and was executed.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fujiwara-clan"
+   }
+  }
+ },
+ {
+  "key": "fujiwara-no-nakamaro",
+  "type": "person",
+  "title": "Fujiwara no Nakamaro",
+  "time": "706..764-10-22",
+  "summary": "All-powerful minister of the 750s who rebelled against Kōken in 764 and was killed.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fujiwara-clan"
+   }
+  }
+ },
+ {
+  "key": "dokyo",
+  "type": "person",
+  "title": "Dōkyō",
+  "time": "c.700..772-05-17",
+  "summary": "Monk who cured Empress Kōken and rose to Dharma King; an oracle that he should become emperor was rejected in 769.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kibi-no-makibi",
+  "type": "person",
+  "title": "Kibi no Makibi",
+  "time": "695..775-11-07",
+  "summary": "Scholar who studied 17 years in Chang'an and became Minister of the Right.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "genbo",
+  "type": "person",
+  "title": "Genbō",
+  "time": "c.690..746",
+  "summary": "Monk who brought 5,000 scrolls from China and gained influence at Shōmu's court.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gyoki",
+  "type": "person",
+  "title": "Gyōki",
+  "time": "668..749-02-27",
+  "summary": "Popular monk who built bridges and ponds among the people and led the fundraising for the Great Buddha.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "roben",
+  "type": "person",
+  "title": "Rōben",
+  "time": "689..774-01-05",
+  "summary": "Monk of Korean descent, first abbot of Tōdai-ji.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "o-no-yasumaro",
+  "type": "person",
+  "title": "Ō no Yasumaro",
+  "time": "c.660..723",
+  "summary": "Court official who wrote down the Kojiki in 712 from the recitation of Hieda no Are.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "prince-toneri",
+  "type": "person",
+  "title": "Prince Toneri",
+  "time": "676..735-12-06",
+  "summary": "Son of Tenmu who led the compilation of the Nihon Shoki.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   }
+  }
+ },
+ {
+  "key": "otomo-no-yakamochi",
+  "type": "person",
+  "title": "Ōtomo no Yakamochi",
+  "time": "c.718..785-10-09",
+  "summary": "Poet and official, probable final compiler of the Man'yōshū.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yamanoue-no-okura",
+  "type": "person",
+  "title": "Yamanoue no Okura",
+  "time": "660..733",
+  "summary": "Poet of the Man'yōshū, famous for his 'Dialogue on Poverty'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yamabe-no-akahito",
+  "type": "person",
+  "title": "Yamabe no Akahito",
+  "time": "c.690..c.740",
+  "summary": "Court poet of landscapes in the Man'yōshū.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abe-no-nakamaro",
+  "type": "person",
+  "title": "Abe no Nakamaro",
+  "time": "698..770",
+  "summary": "Japanese scholar who passed the Tang examinations, served Xuanzong and befriended Li Bai, never returning home.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sakanoue-no-tamuramaro",
+  "type": "person",
+  "title": "Sakanoue no Tamuramaro",
+  "time": "758..811-06-21",
+  "summary": "General appointed sei-i taishōgun in 797 who subdued the Emishi of Mutsu.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aterui",
+  "type": "person",
+  "title": "Aterui",
+  "time": "c.750..802-09",
+  "summary": "Emishi chief who defeated an imperial army in 789 and surrendered to Tamuramaro in 802; executed.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "saicho",
+  "type": "person",
+  "title": "Saichō",
+  "time": "767..822-06-30",
+  "summary": "Monk who studied in China and founded the Tendai school on Mount Hiei.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kukai",
+  "type": "person",
+  "title": "Kūkai",
+  "time": "774-07-31..835-04-26",
+  "summary": "Monk, poet and calligrapher who brought esoteric Buddhism from China and founded the Shingon school on Mount Kōya.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dahir",
+  "type": "person",
+  "title": "Raja Dahir",
+  "time": "c.663..712",
+  "summary": "Last Brahman king of Sindh, killed fighting Muhammad ibn Qasim near Aror.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.695..712"
+    }
+   ]
+  }
+ },
+ {
+  "key": "lalitaditya-muktapida",
+  "type": "person",
+  "title": "Lalitaditya Muktapida",
+  "time": "c.699..c.760",
+  "summary": "Karkota king of Kashmir, a great conqueror according to the Rajatarangini, builder of the Martand sun temple.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "karkota-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.724..c.760"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yashovarman",
+  "type": "person",
+  "title": "Yashovarman",
+  "time": "c.690..c.752",
+  "summary": "King of Kannauj, patron of the poets Bhavabhuti and Vakpati, defeated by Lalitaditya.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.725..c.752"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bhavabhuti",
+  "type": "person",
+  "title": "Bhavabhuti",
+  "time": "c.700..c.760",
+  "summary": "Sanskrit playwright of the Uttararamacharita and Malatimadhava.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "nagabhata-i",
+  "type": "person",
+  "title": "Nagabhata I",
+  "time": "c.700..c.760",
+  "summary": "Founder of the Gurjara-Pratihara dynasty, who repulsed the Arabs of Sindh.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pratihara-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.730..c.760"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vatsaraja",
+  "type": "person",
+  "title": "Vatsaraja",
+  "time": "c.740..c.805",
+  "summary": "Pratihara king defeated by the Rashtrakuta Dhruva in the struggle for Kannauj.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pratihara-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.775..c.805"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dantidurga",
+  "type": "person",
+  "title": "Dantidurga",
+  "time": "c.715..c.756",
+  "summary": "Founder of the Rashtrakuta empire, who overthrew his Chalukya overlords about 753.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rashtrakuta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.735..c.756"
+    }
+   ]
+  }
+ },
+ {
+  "key": "krishna-i-rashtrakuta",
+  "type": "person",
+  "title": "Krishna I",
+  "time": "c.720..c.774",
+  "summary": "Rashtrakuta king who completed the conquest of the Chalukyas and had the Kailasa temple carved at Ellora.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rashtrakuta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.756..c.774"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dhruva-dharavarsha",
+  "type": "person",
+  "title": "Dhruva Dharavarsha",
+  "time": "c.745..c.793",
+  "summary": "Rashtrakuta king who invaded the north and defeated both the Pratiharas and the Palas.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rashtrakuta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.780..c.793"
+    }
+   ]
+  }
+ },
+ {
+  "key": "govinda-iii",
+  "type": "person",
+  "title": "Govinda III",
+  "time": "c.765..814",
+  "summary": "Rashtrakuta emperor whose campaigns reached the Himalayas and Kanchi.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rashtrakuta-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.793..814"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vikramaditya-ii",
+  "type": "person",
+  "title": "Vikramaditya II",
+  "time": "c.700..744",
+  "summary": "Chalukya king who took Kanchi and protected the Deccan from the Arabs; his queens built the Pattadakal temples.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "733..744"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kirtivarman-ii",
+  "type": "person",
+  "title": "Kirtivarman II",
+  "time": "c.725..c.757",
+  "summary": "Last Chalukya king of Badami, overthrown by Dantidurga.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "744..c.753"
+    }
+   ]
+  }
+ },
+ {
+  "key": "narasimhavarman-ii",
+  "type": "person",
+  "title": "Narasimhavarman II (Rajasimha)",
+  "time": "c.680..728",
+  "summary": "Pallava king of peaceful prosperity who built the Shore Temple and the Kailasanathar temple.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.700..728"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nandivarman-ii",
+  "type": "person",
+  "title": "Nandivarman II",
+  "time": "c.718..796",
+  "summary": "Pallava king chosen from a collateral line as a boy, who reigned 65 years.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "731..796"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gopala-pala",
+  "type": "person",
+  "title": "Gopala",
+  "time": "c.720..c.770",
+  "summary": "Chief chosen king of Bengal about 750 to end anarchy, founder of the Pala dynasty.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pala-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.750..c.770"
+    }
+   ]
+  }
+ },
+ {
+  "key": "dharmapala",
+  "type": "person",
+  "title": "Dharmapala",
+  "time": "c.745..c.810",
+  "summary": "Pala emperor who fought for Kannauj and founded the Vikramashila and Somapura monasteries.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pala-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharajadhiraja"
+     },
+     "time": "c.770..c.810"
+    }
+   ]
+  }
+ },
+ {
+  "key": "adi-shankara",
+  "type": "person",
+  "title": "Adi Shankara",
+  "time": "c.700..c.750",
+  "summary": "Philosopher of Advaita Vedanta who wrote commentaries on the Upanishads and founded monasteries across India; his dates are disputed (c.700–750 or 788–820).",
+  "importance": 8,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kumarila-bhatta",
+  "type": "person",
+  "title": "Kumarila Bhatta",
+  "time": "c.660..c.720",
+  "summary": "Mimamsa philosopher who defended Vedic ritual against Buddhism.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "shantideva",
+  "type": "person",
+  "title": "Shantideva",
+  "time": "c.685..c.763",
+  "summary": "Nalanda monk, author of the Bodhicaryavatara (Way of the Bodhisattva).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "haribhadra",
+  "type": "person",
+  "title": "Haribhadra",
+  "time": "c.700..c.770",
+  "summary": "Jain philosopher and prolific author.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "andal",
+  "type": "person",
+  "title": "Andal",
+  "time": "c.720..c.760",
+  "summary": "Tamil poet-saint, the only woman among the Vaishnava Alvars, author of the Tiruppavai.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sanjaya-of-mataram",
+  "type": "person",
+  "title": "Sanjaya",
+  "time": "c.690..c.746",
+  "summary": "King of Mataram whose Canggal inscription of 732 records a lingam set up in Central Java.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.716..c.746"
+    }
+   ]
+  }
+ },
+ {
+  "key": "panangkaran",
+  "type": "person",
+  "title": "Panangkaran",
+  "time": "c.725..c.785",
+  "summary": "Sailendra king who built the Kalasan temple in 778.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sailendra-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.760..c.780"
+    }
+   ]
+  }
+ },
+ {
+  "key": "samaratungga",
+  "type": "person",
+  "title": "Samaratungga",
+  "time": "c.760..c.833",
+  "summary": "Sailendra king under whom Borobudur was completed.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "sailendra-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.792..c.833"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jayavarman-ii",
+  "type": "person",
+  "title": "Jayavarman II",
+  "time": "c.770..c.835",
+  "summary": "Khmer prince who returned from Java and in 802 proclaimed himself universal monarch on Mount Kulen, founding Angkor's empire.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "chakravartin-title"
+     },
+     "time": "802..c.835"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yikin-chan-kawiil",
+  "type": "person",
+  "title": "Yik'in Chan K'awiil",
+  "time": "c.700..766",
+  "summary": "Tikal king who defeated Calakmul's allies El Perú and Naranjo and built Temple IV.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tikal-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "734-12..766"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yax-nuun-ayiin-ii",
+  "type": "person",
+  "title": "Yax Nuun Ayiin II",
+  "time": "c.750..c.794",
+  "summary": "Tikal king who built twin-pyramid complexes.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tikal-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "768..c.794"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yuknoom-took-kawiil",
+  "type": "person",
+  "title": "Yuknoom Took' K'awiil",
+  "time": "c.680..c.736",
+  "summary": "Calakmul king who still claimed overlordship over Dos Pilas and Cancuén.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "kaan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "c.702..c.731"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kahk-joplaj-chan-kawiil",
+  "type": "person",
+  "title": "K'ahk' Joplaj Chan K'awiil",
+  "time": "c.700..749",
+  "summary": "Copan king after the beheading of Waxaklajuun Ub'aah K'awiil.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yax-kuk-mo-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "738-06..749-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kahk-yipyaj-chan-kawiil",
+  "type": "person",
+  "title": "K'ahk' Yipyaj Chan K'awiil",
+  "time": "c.720..763",
+  "summary": "Copan king who completed the Hieroglyphic Stairway.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yax-kuk-mo-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "749-02..763"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yax-pasaj-chan-yopaat",
+  "type": "person",
+  "title": "Yax Pasaj Chan Yopaat",
+  "time": "c.750..c.810",
+  "summary": "Sixteenth king of Copan, whose Altar Q shows all sixteen kings of the dynasty.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yax-kuk-mo-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "kuhul-ajaw"
+     },
+     "time": "763-07..c.810"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kahk-tiliw-chan-yopaat",
+  "type": "person",
+  "title": "K'ahk' Tiliw Chan Yopaat",
+  "time": "c.690..785",
+  "summary": "King of Quiriguá who captured and beheaded his overlord Waxaklajuun Ub'aah K'awiil of Copán in 738 and raised the tallest Maya stelae.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kan-joy-chitam-ii",
+  "type": "person",
+  "title": "K'inich K'an Joy Chitam II",
+  "time": "644..c.721",
+  "summary": "King of Palenque captured by Toniná in 711.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "baakal-dynasty"
+   }
+  }
+ },
+ {
+  "key": "ahkal-mo-nahb-iii",
+  "type": "person",
+  "title": "K'inich Ahkal Mo' Nahb III",
+  "time": "678..c.736",
+  "summary": "King of Palenque who built Temple XIX with its carved platform.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "baakal-dynasty"
+   }
+  }
+ },
+ {
+  "key": "yaxun-bahlam-iv",
+  "type": "person",
+  "title": "Yaxuun B'ahlam IV (Bird Jaguar IV)",
+  "time": "709..768",
+  "summary": "King of Yaxchilán, son of Itzamnaaj Bahlam III by a lesser wife, who took the throne after a ten-year interregnum.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "itzamnaaj-bahlam-iv",
+  "type": "person",
+  "title": "Itzamnaaj B'ahlam IV",
+  "time": "c.740..c.800",
+  "summary": "King of Yaxchilán, son of Bird Jaguar IV.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "itzamnaaj-kawiil",
+  "type": "person",
+  "title": "Itzamnaaj K'awiil",
+  "time": "c.673..726",
+  "summary": "King of Dos Pilas, son of Bajlaj Chan K'awiil.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tikal-dynasty"
+   }
+  }
+ },
+ {
+  "key": "kawiil-chan-kinich",
+  "type": "person",
+  "title": "K'awiil Chan K'inich",
+  "time": "c.715..c.761",
+  "summary": "Last king of Dos Pilas, who fled to Aguateca when his city was besieged about 761.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tikal-dynasty"
+   }
+  }
+ },
+ {
+  "key": "yajaw-chan-muwaan",
+  "type": "person",
+  "title": "Yajaw Chan Muwaan",
+  "time": "c.750..c.795",
+  "summary": "Lord of Bonampak whose victory and heir's presentation are painted in the Bonampak murals of 790.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yonal-ahk-ii",
+  "type": "person",
+  "title": "K'inich Yo'nal Ahk II",
+  "time": "c.700..757",
+  "summary": "King of Piedras Negras whose wife Lady K'atun Ajaw appears on its stelae.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "merkurios-of-makuria",
+  "type": "person",
+  "title": "Merkurios",
+  "time": "c.660..c.715",
+  "summary": "King of Makuria who united Nobadia and Makuria and was called 'the new Constantine'.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kyriakos-of-makuria",
+  "type": "person",
+  "title": "Kyriakos",
+  "time": "c.700..c.770",
+  "summary": "King of Makuria who, according to the Coptic chronicles, marched on Fustat about 747 to free the imprisoned patriarch.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
  }
 ]

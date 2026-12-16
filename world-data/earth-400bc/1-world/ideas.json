@@ -2410,5 +2410,302 @@
   "time": "c.640..",
   "summary": "Byzantine system of military provinces (themes) under generals, with soldiers settled on the land.",
   "importance": 6
+ },
+ {
+  "key": "old-javanese",
+  "type": "language",
+  "title": "Old Javanese (Kawi)",
+  "time": "c.700..",
+  "summary": "Austronesian language of Java, rich in Sanskrit words, first written in 804.",
+  "importance": 5
+ },
+ {
+  "key": "old-saxon",
+  "type": "language",
+  "title": "Old Saxon",
+  "time": "c.700..",
+  "summary": "West Germanic language of the continental Saxons, known from the Heliand.",
+  "importance": 4
+ },
+ {
+  "key": "basque-language",
+  "type": "language",
+  "title": "Basque",
+  "time": "c.-1000..",
+  "summary": "Language isolate of the western Pyrenees, older than the Indo-European languages of Europe.",
+  "importance": 4
+ },
+ {
+  "key": "soninke-language",
+  "type": "language",
+  "title": "Soninke",
+  "time": "c.500..",
+  "summary": "Mande language of the people of the Ghana empire.",
+  "importance": 4
+ },
+ {
+  "key": "bai-language",
+  "type": "language",
+  "title": "Bai",
+  "time": "c.700..",
+  "summary": "Sino-Tibetan language of the Bai people of Yunnan.",
+  "importance": 3
+ },
+ {
+  "key": "kawi-script",
+  "type": "concept",
+  "title": "Kawi script",
+  "time": "c.750..",
+  "summary": "Brahmic script of Java and Bali, derived from the Pallava script.",
+  "importance": 4,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "carolingian-minuscule",
+  "type": "concept",
+  "title": "Carolingian minuscule",
+  "time": "c.780..",
+  "summary": "Clear, rounded book hand developed in Charlemagne's scriptoria, ancestor of modern lowercase letters.",
+  "importance": 6,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "younger-futhark",
+  "type": "concept",
+  "title": "Younger Futhark",
+  "time": "c.750..",
+  "summary": "Sixteen-letter runic alphabet of the Viking age.",
+  "importance": 5,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "emir",
+  "type": "title",
+  "title": "Emir",
+  "time": "c.640..",
+  "summary": "'Commander': an Arab governor or independent Muslim prince.",
+  "importance": 7
+ },
+ {
+  "key": "imam-title",
+  "type": "title",
+  "title": "Imam",
+  "time": "c.700..",
+  "summary": "Leader of the Muslim community in Shi'a and Kharijite belief; also a prayer leader.",
+  "importance": 6
+ },
+ {
+  "key": "doge",
+  "type": "title",
+  "title": "Doge",
+  "time": "c.697..",
+  "summary": "Elected 'duke' of Venice.",
+  "importance": 5
+ },
+ {
+  "key": "jiedushi",
+  "type": "title",
+  "title": "Jiedushi",
+  "time": "710..",
+  "summary": "Tang military governor of a frontier region, with command of armies and later of taxes and civil government.",
+  "importance": 6
+ },
+ {
+  "key": "emperor-of-the-romans-west",
+  "type": "title",
+  "title": "Emperor (Imperator Augustus)",
+  "time": "800..",
+  "summary": "The imperial title revived in the West for Charlemagne in 800.",
+  "importance": 8
+ },
+ {
+  "key": "patrician-of-the-romans",
+  "type": "title",
+  "title": "Patrician of the Romans",
+  "time": "754..",
+  "summary": "Title given by the pope to the Frankish kings as protectors of Rome.",
+  "importance": 5
+ },
+ {
+  "key": "chakravartin-title",
+  "type": "title",
+  "title": "Chakravartin",
+  "time": "c.-300..",
+  "summary": "'Wheel-turning' universal monarch in Indian kingship; claimed by Jayavarman II in 802.",
+  "importance": 5
+ },
+ {
+  "key": "abbasid-caliphate-government",
+  "type": "government",
+  "title": "Abbasid caliphate",
+  "time": "750..",
+  "summary": "A caliph of the Prophet's family rules from Baghdad through viziers, diwans (ministries) staffed by Persian secretaries, provincial governors and a postal and intelligence service.",
+  "importance": 7
+ },
+ {
+  "key": "carolingian-kingship",
+  "type": "government",
+  "title": "Carolingian kingship",
+  "time": "751..",
+  "summary": "An anointed king, later emperor, rules through counts, bishops and abbots, issues capitularies at yearly assemblies and checks his officials through travelling envoys (missi dominici).",
+  "importance": 6
+ },
+ {
+  "key": "emirate-government",
+  "type": "government",
+  "title": "Emirate",
+  "time": "c.700..",
+  "summary": "An emir rules a Muslim province or state, in theory under the caliph or as an independent prince.",
+  "importance": 5
+ },
+ {
+  "key": "imamate-government",
+  "type": "government",
+  "title": "Imamate",
+  "time": "c.750..",
+  "summary": "An imam chosen for his piety and learning leads the community in prayer, law and war.",
+  "importance": 4
+ },
+ {
+  "key": "papal-government",
+  "type": "government",
+  "title": "Papal government",
+  "time": "756..",
+  "summary": "The bishop of Rome governs the lands of Saint Peter through the clergy and Roman nobility.",
+  "importance": 5
+ },
+ {
+  "key": "ecloga",
+  "type": "law",
+  "title": "Ecloga",
+  "time": "741..",
+  "summary": "Short Greek law code of Leo III and Constantine V, with mutilation replacing death for many crimes.",
+  "importance": 6
+ },
+ {
+  "key": "taiho-code",
+  "type": "law",
+  "title": "Taihō Code",
+  "time": "701..",
+  "summary": "Japanese administrative and penal code on the Tang model, the basis of the ritsuryō state.",
+  "importance": 7
+ },
+ {
+  "key": "yoro-code",
+  "type": "law",
+  "title": "Yōrō Code",
+  "time": "757..",
+  "summary": "Revision of the Taihō Code compiled in 718 and enforced in 757.",
+  "importance": 5
+ },
+ {
+  "key": "two-tax-law",
+  "type": "law",
+  "title": "Two-Tax law",
+  "time": "780..",
+  "summary": "Tang tax reform of Yang Yan, taxing households by property in summer and autumn, replacing the equal-field taxes.",
+  "importance": 6
+ },
+ {
+  "key": "donation-of-pepin",
+  "type": "law",
+  "title": "Donation of Pepin",
+  "time": "756..",
+  "summary": "Pepin's grant of the conquered lands of the exarchate of Ravenna to the pope, founding the Papal States.",
+  "importance": 6
+ },
+ {
+  "key": "admonitio-generalis",
+  "type": "law",
+  "title": "Admonitio generalis",
+  "time": "789..",
+  "summary": "Charlemagne's capitulary on church reform and schools.",
+  "importance": 5
+ },
+ {
+  "key": "capitulare-de-villis",
+  "type": "law",
+  "title": "Capitulare de villis",
+  "time": "c.800..",
+  "summary": "Ordinance on the management of the royal estates, listing crops and herbs to be grown.",
+  "importance": 4
+ },
+ {
+  "key": "law-of-the-saxons",
+  "type": "law",
+  "title": "Capitulatio de partibus Saxoniae",
+  "time": "c.782..",
+  "summary": "Charlemagne's decree imposing death for pagan practices and refusal of baptism in Saxony.",
+  "importance": 5
+ },
+ {
+  "key": "iconoclasm",
+  "type": "concept",
+  "title": "Iconoclasm",
+  "time": "726..843",
+  "summary": "Opposition to the veneration of religious images, imperial policy in Byzantium 726–787 and 815–843.",
+  "importance": 7
+ },
+ {
+  "key": "adoptionism",
+  "type": "concept",
+  "title": "Adoptionism",
+  "time": "c.780..",
+  "summary": "Spanish doctrine that Christ in his humanity was the adopted son of God, condemned at Frankfurt in 794.",
+  "importance": 3
+ },
+ {
+  "key": "filioque",
+  "type": "concept",
+  "title": "Filioque",
+  "time": "c.589..",
+  "summary": "The addition 'and the Son' to the Creed about the procession of the Holy Spirit, defended by Charlemagne's theologians.",
+  "importance": 5
+ },
+ {
+  "key": "donation-of-constantine",
+  "type": "concept",
+  "title": "Donation of Constantine",
+  "time": "c.760..",
+  "summary": "Forged decree in which Constantine supposedly gave the pope rule over the West, probably composed in the eighth century.",
+  "importance": 6
+ },
+ {
+  "key": "paper-in-the-islamic-world",
+  "type": "technology",
+  "title": "Paper making in the Islamic world",
+  "time": "c.751..",
+  "summary": "Paper production spread from China to Samarkand and Baghdad, where the first paper mill opened about 794.",
+  "importance": 7
+ },
+ {
+  "key": "carolingian-renaissance",
+  "type": "concept",
+  "title": "Carolingian renaissance",
+  "time": "c.780..",
+  "summary": "The revival of learning, script, art and Latin under Charlemagne and his successors.",
+  "importance": 7
+ },
+ {
+  "key": "jiedushi-system",
+  "type": "concept",
+  "title": "Jiedushi system",
+  "time": "710..",
+  "summary": "Tang frontier military governorships that grew into semi-independent provinces after 755.",
+  "importance": 6
+ },
+ {
+  "key": "ritsuryo-state",
+  "type": "concept",
+  "title": "Ritsuryō state",
+  "time": "701..",
+  "summary": "The Japanese system of government by penal (ritsu) and administrative (ryō) codes on the Chinese model.",
+  "importance": 5
  }
 ]

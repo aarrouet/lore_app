@@ -3941,7 +3941,7 @@
  {
   "key": "pippinids",
   "type": "group",
-  "title": "Pippinids (Arnulfings)",
+  "title": "Pippinids (Carolingians)",
   "time": "c.600..751",
   "summary": "Austrasian family of Pepin of Landen and Arnulf of Metz, mayors of the palace and ancestors of the Carolingians.",
   "importance": 7,
@@ -3952,7 +3952,12 @@
    "seat": {
     "entry": "metz"
    }
-  }
+  },
+  "aliases": [
+   {
+    "name": "Carolingians"
+   }
+  ]
  },
  {
   "key": "pushyabhuti-dynasty",
@@ -4049,5 +4054,508 @@
   "time": "635..",
   "summary": "The monks of Lindisfarne, keepers of Cuthbert's body.",
   "importance": 4
+ },
+ {
+  "key": "uyghurs",
+  "type": "group",
+  "title": "Uyghurs",
+  "time": "c.600..",
+  "summary": "Turkic people of the Orkhon who replaced the Göktürks in 744 and saved the Tang from An Lushan.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "old-turkic"
+   }
+  },
+  "body": "The Uyghurs were one of the Toquz Oghuz ('nine tribes'), Turkic nomads of the Selenga and Orkhon valleys who were subjects of the Göktürk khagans. In 744, allied with the Basmyl and Karluks, they overthrew the Second Turkic khaganate and their chief Kutlug Bilge Kul became khagan.\n\nLike the Turks before them, they were horse-riding herders organised in clans and tribes under the Yaghlakar royal clan. But the Uyghur khagans also built a walled capital, Ordu-Baliq, on the Orkhon, with palaces, temples and markets, and employed Sogdian merchants and scribes.\n\nIn 762 Bögü Qaghan met Manichaean priests in Luoyang and made Manichaeism the state religion, the only state ever to do so. The Uyghurs adopted a script derived from Sogdian and left inscriptions in Turkic, Sogdian and Chinese, such as the Karabalgasun inscription.\n\nThey were the most valuable allies of the Tang: Uyghur cavalry helped recapture Chang'an and Luoyang from An Lushan's rebels in 757 and 762, and plundered Luoyang in return. Afterwards they sold horses to China at high prices for silk.\n\nThe khaganate fell to the Yenisei Kyrgyz in 840. Its people fled south to Gansu and to Turfan, where they founded Buddhist and Manichaean kingdoms in the oases."
+ },
+ {
+  "key": "javanese",
+  "type": "group",
+  "title": "Javanese",
+  "time": "c.400..",
+  "summary": "The rice-growing people of central and eastern Java, builders of Borobudur and Prambanan.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "old-javanese"
+   }
+  },
+  "body": "The Javanese lived in the fertile volcanic plains of central and eastern Java, growing irrigated rice in villages governed by councils of elders. Indian religion, writing and statecraft reached them by sea in the first centuries AD through traders and Brahmins.\n\nBy the eighth century two dynasties ruled central Java: the Buddhist Sailendras and the Shaivite Sanjaya line of Mataram. Kings issued land grants in Sanskrit and Old Javanese inscriptions, freeing villages from taxes to support temples (sima).\n\nTheir temple architecture is among the greatest in Asia: the Dieng temples, Kalasan, Borobudur with its galleries of reliefs telling the life of the Buddha and the pilgrim Sudhana, and later Prambanan. Bronze and gold images were made in their workshops.\n\nSociety mixed Indian ideas of caste and kingship with Austronesian customs: bilateral kinship, a large role for women in trade and the veneration of ancestors and of mountains as seats of the gods.\n\nThey traded and intermarried with Srivijaya across the strait; the Sailendras held power in both, and Javanese fleets raided as far as Champa in the 770s."
+ },
+ {
+  "key": "yunnan-peoples",
+  "type": "group",
+  "title": "Bai and Yi peoples of Nanzhao",
+  "time": "c.600..",
+  "summary": "The peoples of the Erhai basin of Yunnan, ancestors of the Bai and Yi, who built the kingdom of Nanzhao.",
+  "importance": 5,
+  "fields": {
+   "group_language": {
+    "entry": "bai-language"
+   }
+  },
+  "body": "In the seventh century the Erhai lake basin in western Yunnan was divided among six 'zhao' (principalities). The Chinese sources distinguish the 'White barbarians' (Baiman), ancestors of the Bai, from the 'Black barbarians' (Wuman), ancestors of the Yi.\n\nThe southernmost principality, Mengshe, united the six with Tang support under Piluoge in 738, forming Nanzhao. Its rulers took the Chinese title of king but organised the state in their own way, with ministers called qingping, a census and a militia of farmers.\n\nNanzhao culture mixed Chinese writing and administration with Tibetan and Southeast Asian influences. Buddhism spread from India, Tibet and China; the Esoteric cult of Avalokiteshvara became the royal religion, alongside local mountain and ancestor cults.\n\nNanzhao armies were feared: they destroyed two Tang armies in 751 and 754, allied with Tibet, then turned back to the Tang in 794. In the ninth century they raided Sichuan, Annam and Burma, ending the Pyu cities.\n\nThey traded salt, horses, gold and silver with their neighbours, and controlled the road from Sichuan to Burma and India."
+ },
+ {
+  "key": "old-saxons",
+  "type": "group",
+  "title": "Saxons",
+  "time": "c.200..",
+  "summary": "The pagan Germanic people of north-west Germany who fought Charlemagne for thirty years.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "old-saxon"
+   }
+  },
+  "body": "The Saxons lived in the plains between the Rhine and the Elbe. Some of them had crossed to Britain in the fifth century with the Angles and Jutes; those who stayed on the continent kept their old gods and their old customs.\n\nThey had no king. Their society was divided into nobles (edhilingi), free men (frilingi) and half-free (lazzi), and in the three regions of Westphalia, Engern and Eastphalia. According to the Life of Lebuin, delegates of each estate met yearly at Marklo to decide on war and peace, and a war leader was chosen by lot only in war.\n\nThey worshipped Woden, Thunor and Saxnot and venerated the Irminsul, a great pillar or tree representing the pillar of the universe, at the Eresburg. Sacred groves and springs were their temples.\n\nFrom 772 to 804 Charlemagne waged war on them, destroying the Irminsul, forcing baptism on pain of death and beheading thousands at Verden in 782. Their leader Widukind submitted and was baptised in 785.\n\nChristian Saxony became the heart of the East Frankish kingdom, and in the tenth century its dukes, the Ottonians, became kings and emperors."
+ },
+ {
+  "key": "soninke",
+  "type": "group",
+  "title": "Soninke",
+  "time": "c.300..",
+  "summary": "The Mande-speaking people of the Sahel who founded the empire of Ghana, the 'land of gold'.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "soninke-language"
+   }
+  },
+  "body": "The Soninke farmed millet and sorghum in the dry savanna between the Senegal and Niger rivers, in a region called Wagadu. Iron working and towns appeared there early in the first millennium AD.\n\nThey built the empire the Arabs called Ghana after the title of its king. Its wealth came from controlling the trade in gold from the forests to the south and salt from the Sahara, carried by Berber camel caravans across the desert to Sijilmasa.\n\nRoyal succession passed to the son of the king's sister. The king held court in a walled town of stone and wood surrounded by sacred groves, guarded by priests, while Muslim merchants lived in a separate town nearby. Al-Fazari first mentioned Ghana in the 770s as 'the land of gold'.\n\nThe Soninke worshipped ancestral spirits and the serpent Bida, guardian of Wagadu, to whom by legend a virgin was sacrificed each year in return for rain and gold.\n\nTheir merchants, later called Wangara, spread across West Africa, carrying trade and eventually Islam."
+ },
+ {
+  "key": "basques",
+  "type": "group",
+  "title": "Basques",
+  "time": "c.-1000..",
+  "summary": "The people of the western Pyrenees, speaking a pre-Indo-European language, who were never fully subdued by Romans, Visigoths, Franks or Arabs.",
+  "importance": 5,
+  "fields": {
+   "group_language": {
+    "entry": "basque-language"
+   }
+  },
+  "body": "The Basques (Vascones) descend from the peoples who lived on both sides of the western Pyrenees before the Celts and Romans arrived. Their language, Euskara, is unrelated to any other living language.\n\nThey were herders and farmers of the mountains and valleys, organised in family houses (etxe) passed undivided to one heir and in valley communities that managed common pastures.\n\nChristianity spread slowly among them; many remained pagan into the early Middle Ages.\n\nThe Visigothic and Frankish kings campaigned against them almost every generation without lasting success. In 778 Basques destroyed the rearguard of Charlemagne's army at Roncevaux, the event later transformed into the Song of Roland.\n\nFrom their stronghold at Pamplona they founded the kingdom of Navarre in the ninth century, while Basques north of the mountains formed the duchy of Gascony."
+ },
+ {
+  "key": "ibadism",
+  "type": "faith",
+  "title": "Ibadism",
+  "time": "c.700..",
+  "summary": "The moderate branch of the Kharijites, founded in Basra, which survives today in Oman and the Maghreb.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "islam"
+   }
+  ],
+  "fields": {
+   "adherents": "Ibadis",
+   "deities": "Allah (God)",
+   "scriptures": "The Qur'an; Ibadi hadith",
+   "head_title": "Imam"
+  },
+  "body": "Ibadism takes its name from Abd Allah ibn Ibad, a Basran who broke with the militant Kharijites in the 680s. Its real organiser was the scholar Jabir ibn Zayd and then Abu Ubayda Muslim of Basra, who taught in secret under the Umayyads.\n\nIbadis believe that the leader of the community, the imam, should be the most pious and learned Muslim, whatever his tribe or family, chosen by the scholars and deposed if he sins. Unlike the extreme Kharijites, they do not treat other Muslims as unbelievers who may be killed, but as 'ungrateful' Muslims with whom they can live and marry.\n\nThey follow the Qur'an and the sunna through their own collections of hadith and legal tradition, with a strong emphasis on moral discipline and on 'association' with the pious and 'dissociation' from sinners.\n\nMissionaries trained in Basra, the 'bearers of knowledge', carried the doctrine to Oman, Yemen, Hadramawt and the Berbers of North Africa. Imamates were founded in Oman in 750 and among the Berbers at Tahert under the Rustamids from 777.\n\nThrough Berber trade networks Ibadi merchants were among the first to carry Islam across the Sahara."
+ },
+ {
+  "key": "zaydism",
+  "type": "faith",
+  "title": "Zaydism",
+  "time": "740..",
+  "summary": "Shi'a branch that follows Zayd ibn Ali, who rose against the Umayyads in 740, holding that any learned descendant of Ali who takes up arms can be imam.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "islam"
+   }
+  ],
+  "fields": {
+   "adherents": "Zaydis",
+   "deities": "Allah (God)",
+   "scriptures": "The Qur'an; the Majmu of Zayd",
+   "head_title": "Imam"
+  },
+  "body": "Zaydism is named after Zayd ibn Ali, grandson of Husayn, who led a revolt in Kufa in 740 against the Umayyad caliph Hisham and was killed and crucified.\n\nHis followers held that the imam must be a descendant of Ali and Fatima through Hasan or Husayn, but not by designation from father to son: any learned and pious member of the family who rises and claims the imamate with the sword can be imam. They also accepted the caliphates of Abu Bakr and Umar as legitimate, though Ali was more worthy.\n\nIn theology they drew close to the Mu'tazila, stressing reason and human free will, and in law they developed their own school close to that of Abu Hanifa.\n\nZaydism was the most activist form of early Shi'ism, and Zaydi imams led many revolts against the Abbasids. In the ninth century they founded states near the Caspian (Tabaristan, 864) and in Yemen (897), where Zaydi imams ruled until 1962."
+ },
+ {
+  "key": "huayan",
+  "type": "faith",
+  "title": "Huayan school",
+  "time": "c.660..",
+  "summary": "Chinese Buddhist school based on the Avatamsaka (Flower Garland) Sutra, systematised by Fazang under Wu Zetian.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "buddhism"
+   }
+  ],
+  "fields": {
+   "adherents": "Huayan monks and lay patrons",
+   "scriptures": "Avatamsaka Sutra",
+   "head_title": "Patriarch"
+  },
+  "body": "The Huayan school takes its name from the Avatamsaka or Flower Garland Sutra, a vast scripture describing the universe as seen by an enlightened Buddha. Its patriarchs were Dushun, Zhiyan and above all Fazang (643–712), who lectured on it to Wu Zetian.\n\nIts central teaching is the interpenetration of all phenomena: every thing contains and reflects every other thing, like the jewels of Indra's net, and the whole universe is present in each grain of dust. Fazang illustrated this to the empress with a golden lion and a hall of mirrors.\n\nHuayan classified all Buddhist teachings in five levels with its own as the 'round teaching' at the top. It had great influence on Chan and on Neo-Confucian philosophy.\n\nIt spread to Korea with Uisang, who founded the Hwaeom school at Buseoksa, and to Japan as Kegon, whose head temple was Tōdai-ji with its great Vairocana Buddha.\n\nThe persecution of 845 destroyed much of its monastic base in China, but its ideas lived on."
+ },
+ {
+  "key": "vajrayana",
+  "type": "faith",
+  "title": "Vajrayana (Esoteric Buddhism)",
+  "time": "c.600..",
+  "summary": "The 'Diamond Vehicle' of tantric Buddhism, with mantras, mandalas and initiation by a master, which spread from India to Tibet, China and Java.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "buddhism"
+   }
+  ],
+  "fields": {
+   "adherents": "Tantric Buddhists",
+   "scriptures": "The tantras; Mahavairocana Sutra; Vajrasekhara Sutra",
+   "afterlife": "Rebirth or Buddhahood in this life",
+   "head_title": "Vajra master"
+  },
+  "body": "Vajrayana, the 'Diamond' or 'Thunderbolt Vehicle', grew in India from the seventh century out of Mahayana Buddhism and the tantric movements shared with Hinduism. Its texts, the tantras, teach ways to reach Buddhahood in a single life.\n\nIts practice uses mantras (sacred syllables), mudras (hand gestures) and mandalas (diagrams of a Buddha's palace), visualisation of deities and secret rituals, all transmitted by a guru to a disciple through initiation. Wrathful protector deities and female Buddhas appear beside the peaceful ones.\n\nThe great monastic universities of Nalanda and later Vikramashila under the Palas taught it. The Indian masters Shubhakarasimha, Vajrabodhi and Amoghavajra brought it to Tang China in the eighth century, where it was patronised by the emperors; from China Kukai carried it to Japan as Shingon.\n\nIn Tibet King Trisong Detsen invited Shantarakshita and the tantric master Padmasambhava, who according to legend subdued the native demons, and founded Samye about 779. The debate of Samye (c.792–794) decided for the Indian gradual path over Chinese Chan.\n\nEsoteric Buddhism also shaped the monuments of Java such as Borobudur and the court religion of Nanzhao."
+ },
+ {
+  "key": "khazar-judaism",
+  "type": "faith",
+  "title": "Khazar Judaism",
+  "time": "c.740..c.969",
+  "summary": "The Judaism adopted by the khagan and nobility of the Khazars in the eighth or ninth century.",
+  "importance": 4,
+  "status": "draft",
+  "parents": [
+   {
+    "key": "judaism"
+   }
+  ],
+  "fields": {
+   "adherents": "Khazar rulers and nobles",
+   "scriptures": "Torah; Mishnah and Talmud",
+   "head_title": "Khagan Bek"
+  },
+  "body": "According to the Hebrew letter of King Joseph of the Khazars (tenth century), his ancestor Bulan, after a debate between a Christian, a Muslim and a Jew, chose Judaism for himself and his nobles. A later king, Obadiah, brought in rabbis, built synagogues and taught the Mishnah and Talmud.\n\nThe date is uncertain: Arab writers mention Jewish Khazar rulers in the ninth century, and estimates for the conversion range from about 740 to 861. Coins minted about 837 with the words 'Moses is the messenger of God' support a conversion by then.\n\nJudaism seems to have been the faith of the ruling class; the population included Muslims, Christians and pagans, each judged by their own judges in Atil.\n\nThe choice of Judaism allowed the Khazars to stay independent of both the Christian empire and the caliphate. Their state was broken by Sviatoslav of Kiev about 969, and Khazar Jews dispersed."
+ },
+ {
+  "key": "isaurian-dynasty",
+  "type": "group",
+  "title": "Isaurian dynasty",
+  "time": "717..802",
+  "summary": "Family of Leo III, rulers of Byzantium during the first Iconoclasm.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "leo-iii-the-isaurian"
+   },
+   "seat": {
+    "entry": "byzantium"
+   }
+  }
+ },
+ {
+  "key": "abbasids",
+  "type": "group",
+  "title": "Abbasids",
+  "time": "c.700..1258",
+  "summary": "Descendants of the Prophet's uncle al-Abbas, caliphs from 750.",
+  "importance": 9,
+  "fields": {
+   "founder": {
+    "entry": "as-saffah"
+   },
+   "seat": {
+    "entry": "baghdad"
+   }
+  }
+ },
+ {
+  "key": "barmakids",
+  "type": "group",
+  "title": "Barmakids",
+  "time": "c.700..803",
+  "summary": "Persian family from Balkh, viziers of the early Abbasids until their fall in 803.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "khalid-ibn-barmak"
+   },
+   "seat": {
+    "entry": "baghdad"
+   }
+  }
+ },
+ {
+  "key": "idrisids",
+  "type": "group",
+  "title": "Idrisids",
+  "time": "788..985",
+  "summary": "Hasanid dynasty of Morocco founded by Idris I.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "idris-i"
+   },
+   "seat": {
+    "entry": "fes"
+   }
+  }
+ },
+ {
+  "key": "rustamids",
+  "type": "group",
+  "title": "Rustamids",
+  "time": "777..909",
+  "summary": "Persian-descended Ibadi imams of Tahert.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "abd-al-rahman-ibn-rustam"
+   },
+   "seat": {
+    "entry": "tahert"
+   }
+  }
+ },
+ {
+  "key": "astur-leonese-dynasty",
+  "type": "group",
+  "title": "Astur-Leonese dynasty",
+  "time": "c.718..1037",
+  "summary": "Royal house of Asturias and León, descended from Pelagius.",
+  "importance": 5,
+  "fields": {
+   "founder": {
+    "entry": "pelagius-of-asturias"
+   },
+   "seat": {
+    "entry": "oviedo"
+   }
+  }
+ },
+ {
+  "key": "agilolfings",
+  "type": "group",
+  "title": "Agilolfings",
+  "time": "c.550..788",
+  "summary": "Ducal family of Bavaria.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "tassilo-iii"
+   },
+   "seat": {
+    "entry": "regensburg"
+   }
+  }
+ },
+ {
+  "key": "mengshe-clan",
+  "type": "group",
+  "title": "Meng clan of Mengshe",
+  "time": "c.650..902",
+  "summary": "Ruling family of Nanzhao.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "piluoge"
+   },
+   "seat": {
+    "entry": "taihe-city"
+   }
+  }
+ },
+ {
+  "key": "yaghlakar-clan",
+  "type": "group",
+  "title": "Yaghlakar clan",
+  "time": "c.700..c.800",
+  "summary": "Ruling clan of the Uyghur khaganate until 795.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "kutlug-bilge-kul"
+   },
+   "seat": {
+    "entry": "ordu-baliq"
+   }
+  }
+ },
+ {
+  "key": "karkota-dynasty",
+  "type": "group",
+  "title": "Karkota dynasty",
+  "time": "625..855",
+  "summary": "Kings of Kashmir.",
+  "importance": 4,
+  "fields": {
+   "founder": {
+    "entry": "lalitaditya-muktapida"
+   },
+   "seat": {
+    "entry": "parihasapura"
+   }
+  }
+ },
+ {
+  "key": "pratihara-dynasty",
+  "type": "group",
+  "title": "Gurjara-Pratihara dynasty",
+  "time": "c.730..1036",
+  "summary": "Rulers of western and northern India and later Kannauj.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "nagabhata-i"
+   },
+   "seat": {
+    "entry": "kannauj"
+   }
+  }
+ },
+ {
+  "key": "rashtrakuta-dynasty",
+  "type": "group",
+  "title": "Rashtrakuta dynasty",
+  "time": "c.735..982",
+  "summary": "Rulers of the Deccan from Manyakheta.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "dantidurga"
+   },
+   "seat": {
+    "entry": "manyakheta"
+   }
+  }
+ },
+ {
+  "key": "pala-dynasty",
+  "type": "group",
+  "title": "Pala dynasty",
+  "time": "c.750..1161",
+  "summary": "Buddhist kings of Bengal and Bihar.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "gopala-pala"
+   },
+   "seat": {
+    "entry": "pataliputra"
+   }
+  }
+ },
+ {
+  "key": "sailendra-dynasty",
+  "type": "group",
+  "title": "Sailendra dynasty",
+  "time": "c.750..c.1000",
+  "summary": "'Lords of the mountain', Buddhist kings of Java and later Srivijaya.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "panangkaran"
+   },
+   "seat": {
+    "entry": "central-java"
+   }
+  }
+ },
+ {
+  "key": "mutazila",
+  "type": "group",
+  "title": "Mu'tazila",
+  "time": "c.730..",
+  "summary": "Rationalist school of Islamic theology founded by Wasil ibn Ata, teaching God's absolute unity and justice, human free will and the createdness of the Qur'an.",
+  "importance": 6
+ },
+ {
+  "key": "hashimiyya",
+  "type": "group",
+  "title": "Hashimiyya",
+  "time": "c.718..750",
+  "summary": "Secret revolutionary movement for 'the chosen one of the Prophet's family', which brought the Abbasids to power.",
+  "importance": 6
+ },
+ {
+  "key": "hanafi-school",
+  "type": "group",
+  "title": "Hanafi school",
+  "time": "c.767..",
+  "summary": "School of Islamic law founded on the teaching of Abu Hanifa, favouring reasoned opinion.",
+  "importance": 7
+ },
+ {
+  "key": "maliki-school",
+  "type": "group",
+  "title": "Maliki school",
+  "time": "c.760..",
+  "summary": "School of Islamic law founded on the teaching of Malik ibn Anas and the practice of Medina.",
+  "importance": 7
+ },
+ {
+  "key": "house-of-wisdom",
+  "type": "group",
+  "title": "House of Wisdom (Bayt al-Hikma)",
+  "time": "c.790..",
+  "summary": "Library and translation centre of the Abbasid caliphs at Baghdad, begun under Harun al-Rashid and expanded by al-Ma'mun.",
+  "importance": 7
+ },
+ {
+  "key": "hanlin-academy",
+  "type": "group",
+  "title": "Hanlin Academy",
+  "time": "738..",
+  "summary": "Academy of scholars founded by Xuanzong to draft edicts and serve the emperor's literary needs.",
+  "importance": 6
+ },
+ {
+  "key": "pear-garden",
+  "type": "group",
+  "title": "Pear Garden",
+  "time": "714..",
+  "summary": "Xuanzong's royal academy of music and theatre.",
+  "importance": 5
+ },
+ {
+  "key": "shence-army",
+  "type": "group",
+  "title": "Shence Army",
+  "time": "763..",
+  "summary": "Palace army of the Tang, commanded by eunuchs after 783.",
+  "importance": 5
+ },
+ {
+  "key": "palace-school-of-aachen",
+  "type": "group",
+  "title": "Palace School of Charlemagne",
+  "time": "c.782..",
+  "summary": "Circle of scholars at Charlemagne's court led by Alcuin.",
+  "importance": 6
+ },
+ {
+  "key": "vikings",
+  "type": "group",
+  "title": "Vikings",
+  "time": "c.790..",
+  "summary": "Scandinavian sea raiders, traders and settlers who attacked the coasts of Europe from the 790s.",
+  "importance": 8
+ },
+ {
+  "key": "iconoclasts",
+  "type": "group",
+  "title": "Iconoclasts",
+  "time": "726..843",
+  "summary": "Party in the Byzantine empire, led by the Isaurian emperors, which rejected the veneration of icons.",
+  "importance": 6
+ },
+ {
+  "key": "iconodules",
+  "type": "group",
+  "title": "Iconodules",
+  "time": "726..",
+  "summary": "Defenders of the veneration of icons, led by monks such as John of Damascus and Theodore the Studite.",
+  "importance": 6
  }
 ]

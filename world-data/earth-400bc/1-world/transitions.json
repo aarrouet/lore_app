@@ -1352,5 +1352,133 @@
   "after": [
    "vardhana-kingdom"
   ]
+ },
+ {
+  "kind": "absorption",
+  "date": "721",
+  "before": [
+   "visigothic-kingdom"
+  ],
+  "after": [
+   "umayyad-caliphate"
+  ],
+  "event": "umayyad-conquest-of-hispania"
+ },
+ {
+  "kind": "succession",
+  "date": "750-01",
+  "before": [
+   "umayyad-caliphate"
+  ],
+  "after": [
+   "abbasid-caliphate"
+  ],
+  "event": "abbasid-revolution"
+ },
+ {
+  "kind": "breakaway",
+  "date": "756-05-19",
+  "before": [
+   "abbasid-caliphate"
+  ],
+  "after": [
+   "emirate-of-cordoba"
+  ],
+  "event": "abd-al-rahman-founds-the-emirate"
+ },
+ {
+  "kind": "breakaway",
+  "date": "777",
+  "before": [
+   "abbasid-caliphate"
+  ],
+  "after": [
+   "rustamid-imamate"
+  ]
+ },
+ {
+  "kind": "breakaway",
+  "date": "788",
+  "before": [
+   "abbasid-caliphate"
+  ],
+  "after": [
+   "idrisid-state"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "774-07",
+  "before": [
+   "lombard-kingdom"
+  ],
+  "after": [
+   "franks"
+  ],
+  "event": "charlemagne-conquers-the-lombards"
+ },
+ {
+  "kind": "absorption",
+  "date": "789",
+  "before": [
+   "duchy-of-bavaria"
+  ],
+  "after": [
+   "franks"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "805",
+  "before": [
+   "saxon-confederacy"
+  ],
+  "after": [
+   "franks"
+  ],
+  "event": "saxon-wars"
+ },
+ {
+  "kind": "succession",
+  "date": "744",
+  "before": [
+   "second-turkic-khaganate"
+  ],
+  "after": [
+   "uyghur-khaganate"
+  ],
+  "event": "uyghur-overthrow-of-the-turks"
+ },
+ {
+  "kind": "succession",
+  "date": "c.753",
+  "before": [
+   "chalukya-kingdom"
+  ],
+  "after": [
+   "rashtrakuta-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "712",
+  "before": [
+   "brahman-dynasty-sindh"
+  ],
+  "after": [
+   "umayyad-caliphate"
+  ],
+  "event": "umayyad-conquest-of-sindh"
+ },
+ {
+  "kind": "succession",
+  "date": "802",
+  "before": [
+   "chenla"
+  ],
+  "after": [
+   "khmer-empire"
+  ],
+  "event": "jayavarman-ii-proclaimed-chakravartin"
  }
 ]

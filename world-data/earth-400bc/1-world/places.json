@@ -11134,5 +11134,1695 @@
     "key": "india-north"
    }
   ]
+ },
+ {
+  "key": "sahel",
+  "type": "place",
+  "title": "Sahel",
+  "time": "-20000..",
+  "summary": "The 'shore' of the Sahara: the savanna belt south of the desert, land of Ghana, Gao and Kanem.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "saxony",
+  "type": "place",
+  "title": "Saxony",
+  "time": "-20000..",
+  "summary": "The land of the continental Saxons between the Rhine, the Elbe and the North Sea.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "bavaria",
+  "type": "place",
+  "title": "Bavaria",
+  "time": "-20000..",
+  "summary": "The duchy of the Bavarians between the Lech, the Alps and the Enns.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "asturias",
+  "type": "place",
+  "title": "Asturias",
+  "time": "-20000..",
+  "summary": "The mountains of the Cantabrian coast where a Christian kingdom survived the Arab conquest.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "septimania",
+  "type": "place",
+  "title": "Septimania",
+  "time": "-20000..",
+  "summary": "The coast of Languedoc between the Rhône and the Pyrenees, Visigothic until 720.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "central-java",
+  "type": "place",
+  "title": "Central Java",
+  "time": "-20000..",
+  "summary": "Volcanic plains of central Java, heart of the Sailendra and Mataram kingdoms.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "java"
+   }
+  ]
+ },
+ {
+  "key": "yunnan",
+  "type": "place",
+  "title": "Yunnan",
+  "time": "-20000..",
+  "summary": "Mountain plateau south-west of China, home of the kingdom of Nanzhao.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asia"
+   }
+  ]
+ },
+ {
+  "key": "kashmir",
+  "type": "place",
+  "title": "Kashmir",
+  "time": "-20000..",
+  "summary": "The valley of the upper Jhelum, ruled by the Karkota kings.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "mutsu",
+  "type": "place",
+  "title": "Mutsu",
+  "time": "-20000..",
+  "summary": "North-eastern Honshu, frontier land of the Emishi.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "barcelona",
+  "type": "place",
+  "title": "Barcelona",
+  "time": "-20000..",
+  "summary": "Port of Catalonia, taken by the Franks in 801.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Barcino"
+   }
+  ],
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "narbonne",
+  "type": "place",
+  "title": "Narbonne",
+  "time": "-20000..",
+  "summary": "Capital of Septimania, held by the Arabs 719–759.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Narbo"
+   }
+  ],
+  "parents": [
+   {
+    "key": "septimania"
+   }
+  ]
+ },
+ {
+  "key": "pamplona",
+  "type": "place",
+  "title": "Pamplona",
+  "time": "-20000..",
+  "summary": "Chief town of the Basques, whose walls Charlemagne destroyed in 778.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "oviedo",
+  "type": "place",
+  "title": "Oviedo",
+  "time": "c.761..",
+  "summary": "Capital of the Asturian kings from Alfonso II.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asturias"
+   }
+  ]
+ },
+ {
+  "key": "covadonga",
+  "type": "place",
+  "title": "Covadonga",
+  "time": "-20000..",
+  "summary": "Mountain valley where Pelagius defeated an Arab force about 722.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "asturias"
+   }
+  ]
+ },
+ {
+  "key": "guadalete",
+  "type": "place",
+  "title": "Guadalete",
+  "time": "-20000..",
+  "summary": "River in Andalusia near which Tariq ibn Ziyad defeated King Roderic in 711.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "roncevaux",
+  "type": "place",
+  "title": "Roncevaux Pass",
+  "time": "-20000..",
+  "summary": "Pyrenean pass where the Basques destroyed Charlemagne's rearguard in 778.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "great-mosque-of-cordoba",
+  "type": "place",
+  "title": "Great Mosque of Córdoba",
+  "time": "785..",
+  "summary": "Mosque begun by Abd al-Rahman I with its forest of double-arched columns.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "cordoba"
+   }
+  ]
+ },
+ {
+  "key": "moussais",
+  "type": "place",
+  "title": "Moussais (Battle of Tours)",
+  "time": "-20000..",
+  "summary": "Site between Tours and Poitiers where Charles Martel defeated Abd al-Rahman al-Ghafiqi in 732.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "aachen",
+  "type": "place",
+  "title": "Aachen",
+  "time": "-20000..",
+  "summary": "Spa town that became Charlemagne's favourite residence.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Aix-la-Chapelle"
+   }
+  ],
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "palatine-chapel-aachen",
+  "type": "place",
+  "title": "Palatine Chapel",
+  "time": "c.796..",
+  "summary": "Octagonal chapel of Charlemagne's palace, inspired by San Vitale.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "aachen"
+   }
+  ]
+ },
+ {
+  "key": "mainz",
+  "type": "place",
+  "title": "Mainz",
+  "time": "-20000..",
+  "summary": "Roman Mogontiacum on the Rhine, archbishopric of Boniface.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Mogontiacum"
+   }
+  ],
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "cologne",
+  "type": "place",
+  "title": "Cologne",
+  "time": "-20000..",
+  "summary": "Roman Colonia on the Rhine, an archbishopric from 795.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Colonia Agrippina"
+   }
+  ],
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "frankfurt",
+  "type": "place",
+  "title": "Frankfurt",
+  "time": "c.794..",
+  "summary": "Royal estate on the Main where Charlemagne held the synod of 794.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "fulda",
+  "type": "place",
+  "title": "Fulda",
+  "time": "744..",
+  "summary": "Abbey founded by Sturm for Boniface, who is buried there.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "lorsch",
+  "type": "place",
+  "title": "Lorsch Abbey",
+  "time": "764..",
+  "summary": "Royal abbey with a famous gatehouse and library.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "reichenau",
+  "type": "place",
+  "title": "Reichenau",
+  "time": "724..",
+  "summary": "Island abbey on Lake Constance founded by Pirmin.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "st-gallen",
+  "type": "place",
+  "title": "Abbey of St Gall",
+  "time": "719..",
+  "summary": "Abbey founded by Othmar on the hermitage of Gallus.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "regensburg",
+  "type": "place",
+  "title": "Regensburg",
+  "time": "-20000..",
+  "summary": "Seat of the Agilolfing dukes of Bavaria.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Castra Regina"
+   }
+  ],
+  "parents": [
+   {
+    "key": "bavaria"
+   }
+  ]
+ },
+ {
+  "key": "paderborn",
+  "type": "place",
+  "title": "Paderborn",
+  "time": "776..",
+  "summary": "Frankish fort and palace in Saxony, where Charlemagne met Pope Leo III in 799.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "eresburg",
+  "type": "place",
+  "title": "Eresburg",
+  "time": "-20000..",
+  "summary": "Saxon fortress near which stood the Irminsul, destroyed by Charlemagne in 772.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "verden",
+  "type": "place",
+  "title": "Verden",
+  "time": "-20000..",
+  "summary": "Town on the Aller where Charlemagne had some 4,500 Saxons executed in 782.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "utrecht",
+  "type": "place",
+  "title": "Utrecht",
+  "time": "-20000..",
+  "summary": "Seat of Willibrord's mission to the Frisians.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "frisia"
+   }
+  ]
+ },
+ {
+  "key": "dorestad",
+  "type": "place",
+  "title": "Dorestad",
+  "time": "c.630..c.870",
+  "summary": "Great Frisian trading town on the Rhine.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "frisia"
+   }
+  ]
+ },
+ {
+  "key": "venice",
+  "type": "place",
+  "title": "Venice",
+  "time": "c.697..",
+  "summary": "Lagoon communities under a doge, nominally Byzantine, which moved their seat to the Rialto in 811.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "hedeby",
+  "type": "place",
+  "title": "Hedeby",
+  "time": "c.770..",
+  "summary": "Danish trading town at the base of Jutland.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "ribe",
+  "type": "place",
+  "title": "Ribe",
+  "time": "c.705..",
+  "summary": "Market town on Jutland's west coast, the oldest town in Scandinavia.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "birka",
+  "type": "place",
+  "title": "Birka",
+  "time": "c.750..",
+  "summary": "Swedish trading town on an island in Lake Mälaren.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "danevirke",
+  "type": "place",
+  "title": "Danevirke",
+  "time": "c.737..",
+  "summary": "Earthwork across Jutland, first built about 737 and enlarged by King Godfred.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "staraya-ladoga",
+  "type": "place",
+  "title": "Staraya Ladoga",
+  "time": "c.753..",
+  "summary": "Trading settlement on the Volkhov, an early base of Scandinavians in the east.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "tamworth",
+  "type": "place",
+  "title": "Tamworth",
+  "time": "-20000..",
+  "summary": "Chief residence of the Mercian kings.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "offas-dyke",
+  "type": "place",
+  "title": "Offa's Dyke",
+  "time": "c.785..",
+  "summary": "Great earthwork along the Welsh border attributed to Offa of Mercia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "kells",
+  "type": "place",
+  "title": "Kells",
+  "time": "c.807..",
+  "summary": "Monastery founded by Columban monks fleeing Viking raids on Iona.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hibernia"
+   }
+  ]
+ },
+ {
+  "key": "akroinon",
+  "type": "place",
+  "title": "Akroinon",
+  "time": "-20000..",
+  "summary": "Town in Phrygia where Leo III defeated an Arab army in 740.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "amorium",
+  "type": "place",
+  "title": "Amorium",
+  "time": "-20000..",
+  "summary": "Fortress city of Phrygia, capital of the Anatolic theme.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "hagia-irene",
+  "type": "place",
+  "title": "Hagia Irene",
+  "time": "-20000..",
+  "summary": "Church in Constantinople, rebuilt after 740 with an iconoclast cross in its apse.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "byzantium"
+   }
+  ]
+ },
+ {
+  "key": "chalke-gate",
+  "type": "place",
+  "title": "Chalke Gate",
+  "time": "-20000..",
+  "summary": "Ceremonial entrance of the Great Palace, whose icon of Christ Leo III is said to have removed.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "byzantium"
+   }
+  ]
+ },
+ {
+  "key": "madara",
+  "type": "place",
+  "title": "Madara",
+  "time": "-20000..",
+  "summary": "Cliff with the Madara Rider relief, a Bulgar royal monument of the early eighth century.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "moesia"
+   }
+  ]
+ },
+ {
+  "key": "samandar",
+  "type": "place",
+  "title": "Samandar",
+  "time": "-20000..",
+  "summary": "Early Khazar capital on the Caspian coast.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "caucasus"
+   }
+  ]
+ },
+ {
+  "key": "balanjar",
+  "type": "place",
+  "title": "Balanjar",
+  "time": "-20000..",
+  "summary": "Khazar town north of Derbent, taken by the Arabs in 722.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "caucasus"
+   }
+  ]
+ },
+ {
+  "key": "tbilisi",
+  "type": "place",
+  "title": "Tbilisi",
+  "time": "-20000..",
+  "summary": "Capital of Iberia (eastern Georgia), seat of an Arab emir from 736.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "caucasus"
+   }
+  ]
+ },
+ {
+  "key": "baghdad",
+  "type": "place",
+  "title": "Baghdad",
+  "time": "762..",
+  "summary": "Capital founded by al-Mansur on the Tigris, which soon became the largest city in the world west of China.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Madinat al-Salam"
+   }
+  ],
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "round-city-of-baghdad",
+  "type": "place",
+  "title": "Round City of Baghdad",
+  "time": "762..",
+  "summary": "The circular walled palace city of al-Mansur with the caliph's palace and mosque at its centre.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "baghdad"
+   }
+  ]
+ },
+ {
+  "key": "raqqa",
+  "type": "place",
+  "title": "Raqqa",
+  "time": "-20000..",
+  "summary": "City on the Euphrates where Harun al-Rashid lived from 796.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Callinicum"
+   }
+  ],
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "harran",
+  "type": "place",
+  "title": "Harran",
+  "time": "-20000..",
+  "summary": "Ancient city of the moon god, capital of Marwan II.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "wasit",
+  "type": "place",
+  "title": "Wasit",
+  "time": "702..",
+  "summary": "Garrison city founded by al-Hajjaj between Kufa and Basra.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "mosul",
+  "type": "place",
+  "title": "Mosul",
+  "time": "-20000..",
+  "summary": "City on the Tigris opposite Nineveh.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "great-zab",
+  "type": "place",
+  "title": "Great Zab",
+  "time": "-20000..",
+  "summary": "Tributary of the Tigris where the Abbasids destroyed the Umayyad army in 750.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "resafa",
+  "type": "place",
+  "title": "Rusafa",
+  "time": "-20000..",
+  "summary": "Desert city of Saint Sergius where Caliph Hisham built his palaces.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "Sergiopolis"
+   }
+  ],
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "umayyad-mosque",
+  "type": "place",
+  "title": "Umayyad Mosque",
+  "time": "715..",
+  "summary": "Great Mosque of Damascus built by al-Walid I on the site of the church of John the Baptist, with famous mosaics.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "damascus"
+   }
+  ]
+ },
+ {
+  "key": "qusayr-amra",
+  "type": "place",
+  "title": "Qusayr Amra",
+  "time": "c.723..",
+  "summary": "Umayyad desert bath house with frescoes of hunting, bathing and rulers.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "khirbat-al-mafjar",
+  "type": "place",
+  "title": "Khirbat al-Mafjar",
+  "time": "c.740..",
+  "summary": "Umayyad palace near Jericho with a famous mosaic of the tree of life.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "mshatta",
+  "type": "place",
+  "title": "Mshatta",
+  "time": "c.743..",
+  "summary": "Unfinished Umayyad palace with a richly carved facade.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "rayy",
+  "type": "place",
+  "title": "Rayy",
+  "time": "-20000..",
+  "summary": "Great city of northern Iran, birthplace of Harun al-Rashid.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Rhagae"
+   }
+  ],
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "isfahan",
+  "type": "place",
+  "title": "Isfahan",
+  "time": "-20000..",
+  "summary": "City of central Iran.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iranian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "chach",
+  "type": "place",
+  "title": "Chach (Tashkent)",
+  "time": "-20000..",
+  "summary": "Oasis city on the Syr Darya, whose ruler's execution by the Tang provoked the war of 751.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-asia"
+   }
+  ]
+ },
+ {
+  "key": "kashgar",
+  "type": "place",
+  "title": "Kashgar",
+  "time": "-20000..",
+  "summary": "Oasis city at the western end of the Tarim basin, one of the Four Garrisons of Anxi.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "tarim-basin"
+   }
+  ]
+ },
+ {
+  "key": "kucha",
+  "type": "place",
+  "title": "Kucha",
+  "time": "-20000..",
+  "summary": "Oasis kingdom on the northern Silk Road, seat of the Tang Protectorate of Anxi.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "tarim-basin"
+   }
+  ]
+ },
+ {
+  "key": "khotan",
+  "type": "place",
+  "title": "Khotan",
+  "time": "-20000..",
+  "summary": "Buddhist oasis kingdom famous for jade.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "tarim-basin"
+   }
+  ]
+ },
+ {
+  "key": "turfan",
+  "type": "place",
+  "title": "Turfan (Gaochang)",
+  "time": "-20000..",
+  "summary": "Oasis city of the eastern Tarim, Tang Xizhou from 640.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "tarim-basin"
+   }
+  ]
+ },
+ {
+  "key": "talas",
+  "type": "place",
+  "title": "Talas",
+  "time": "-20000..",
+  "summary": "River valley where the Abbasids and their Karluk allies defeated a Tang army in 751.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "zhetysu"
+   }
+  ]
+ },
+ {
+  "key": "fes",
+  "type": "place",
+  "title": "Fes",
+  "time": "789..",
+  "summary": "City founded by Idris I and enlarged by Idris II, capital of the Idrisids.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "tahert",
+  "type": "place",
+  "title": "Tahert",
+  "time": "c.761..",
+  "summary": "Capital of the Ibadi Rustamid imams.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "sijilmasa",
+  "type": "place",
+  "title": "Sijilmasa",
+  "time": "757..",
+  "summary": "Oasis town at the northern end of the Sahara caravan route.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "tlemcen",
+  "type": "place",
+  "title": "Tlemcen",
+  "time": "-20000..",
+  "summary": "Berber town of western Algeria.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "koumbi-saleh",
+  "type": "place",
+  "title": "Koumbi Saleh",
+  "time": "c.700..",
+  "summary": "Probable capital of the empire of Ghana, with separate royal and Muslim merchant towns.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sahel"
+   }
+  ]
+ },
+ {
+  "key": "gao",
+  "type": "place",
+  "title": "Gao",
+  "time": "c.700..",
+  "summary": "Trading town on the Niger bend.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sahel"
+   }
+  ]
+ },
+ {
+  "key": "debal",
+  "type": "place",
+  "title": "Debal",
+  "time": "-20000..",
+  "summary": "Port at the mouth of the Indus, taken by Muhammad ibn Qasim in 711.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sindh"
+   }
+  ]
+ },
+ {
+  "key": "aror",
+  "type": "place",
+  "title": "Aror",
+  "time": "-20000..",
+  "summary": "Capital of the Brahman dynasty of Sindh.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sindh"
+   }
+  ]
+ },
+ {
+  "key": "brahmanabad",
+  "type": "place",
+  "title": "Brahmanabad",
+  "time": "-20000..",
+  "summary": "City of lower Sindh where Raja Dahir's son resisted.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sindh"
+   }
+  ]
+ },
+ {
+  "key": "multan",
+  "type": "place",
+  "title": "Multan",
+  "time": "-20000..",
+  "summary": "City of the Punjab with a famous sun temple, taken by the Arabs in 713.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "ellora",
+  "type": "place",
+  "title": "Ellora",
+  "time": "-20000..",
+  "summary": "Rock-cut cave temples, Buddhist, Hindu and Jain, near Aurangabad.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "kailasa-temple",
+  "type": "place",
+  "title": "Kailasa temple",
+  "time": "c.760..",
+  "summary": "Monolithic temple to Shiva carved down into the rock under the Rashtrakuta Krishna I.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "ellora"
+   }
+  ]
+ },
+ {
+  "key": "manyakheta",
+  "type": "place",
+  "title": "Manyakheta",
+  "time": "c.818..",
+  "summary": "Capital of the Rashtrakutas from Amoghavarsha I.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "somapura-mahavihara",
+  "type": "place",
+  "title": "Somapura Mahavihara",
+  "time": "c.780..",
+  "summary": "Huge Buddhist monastery built by the Pala king Dharmapala.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "bengal"
+   }
+  ]
+ },
+ {
+  "key": "vikramashila",
+  "type": "place",
+  "title": "Vikramashila",
+  "time": "c.800..",
+  "summary": "Buddhist university founded by Dharmapala.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "bengal"
+   }
+  ]
+ },
+ {
+  "key": "martand-sun-temple",
+  "type": "place",
+  "title": "Martand Sun Temple",
+  "time": "c.750..",
+  "summary": "Temple of the sun built by Lalitaditya Muktapida.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "kashmir"
+   }
+  ]
+ },
+ {
+  "key": "parihasapura",
+  "type": "place",
+  "title": "Parihasapura",
+  "time": "c.730..",
+  "summary": "Capital built by Lalitaditya.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "kashmir"
+   }
+  ]
+ },
+ {
+  "key": "kailasanathar-temple",
+  "type": "place",
+  "title": "Kailasanathar temple",
+  "time": "c.700..",
+  "summary": "Sandstone temple built by the Pallava Narasimhavarman II (Rajasimha).",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "kanchipuram"
+   }
+  ]
+ },
+ {
+  "key": "borobudur",
+  "type": "place",
+  "title": "Borobudur",
+  "time": "c.780..",
+  "summary": "Huge stepped Buddhist monument of the Sailendras, carved with 2,672 relief panels.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "central-java"
+   }
+  ]
+ },
+ {
+  "key": "kalasan-temple",
+  "type": "place",
+  "title": "Kalasan temple",
+  "time": "778..",
+  "summary": "Temple of Tara whose Sanskrit inscription of 778 names a Sailendra king.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-java"
+   }
+  ]
+ },
+ {
+  "key": "dieng-plateau",
+  "type": "place",
+  "title": "Dieng Plateau",
+  "time": "-20000..",
+  "summary": "Volcanic plateau with some of the oldest Hindu temples in Java.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-java"
+   }
+  ]
+ },
+ {
+  "key": "fanyang",
+  "type": "place",
+  "title": "Fanyang (Youzhou)",
+  "time": "-20000..",
+  "summary": "Frontier city near modern Beijing, base of An Lushan.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "huaqing-palace",
+  "type": "place",
+  "title": "Huaqing Palace",
+  "time": "-20000..",
+  "summary": "Hot-spring palace east of Chang'an where Xuanzong spent winters with Yang Guifei.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "mawei-station",
+  "type": "place",
+  "title": "Mawei Station",
+  "time": "-20000..",
+  "summary": "Post station west of Chang'an where the guards forced the death of Yang Guifei in 756.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "tongguan",
+  "type": "place",
+  "title": "Tong Pass",
+  "time": "-20000..",
+  "summary": "Pass at the bend of the Yellow River guarding the Wei valley.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "suiyang",
+  "type": "place",
+  "title": "Suiyang",
+  "time": "-20000..",
+  "summary": "City on the Grand Canal heroically defended against An Lushan's rebels in 757.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "lingwu",
+  "type": "place",
+  "title": "Lingwu",
+  "time": "-20000..",
+  "summary": "Frontier town where Suzong was proclaimed emperor in 756.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "mount-wutai",
+  "type": "place",
+  "title": "Mount Wutai",
+  "time": "-20000..",
+  "summary": "Mountain of the bodhisattva Manjushri, a pilgrimage centre for all East Asia.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "famen-temple",
+  "type": "place",
+  "title": "Famen Temple",
+  "time": "-20000..",
+  "summary": "Temple west of Chang'an holding a finger bone of the Buddha, displayed by the Tang emperors.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "guanzhong"
+   }
+  ]
+ },
+ {
+  "key": "samye",
+  "type": "place",
+  "title": "Samye",
+  "time": "c.779..",
+  "summary": "First Buddhist monastery of Tibet, founded by Trisong Detsen with Shantarakshita and Padmasambhava.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "yarlung-valley"
+   }
+  ]
+ },
+ {
+  "key": "taihe-city",
+  "type": "place",
+  "title": "Taihe",
+  "time": "739..",
+  "summary": "Capital of Nanzhao by the Erhai lake, near modern Dali.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "yunnan"
+   }
+  ]
+ },
+ {
+  "key": "xier-river",
+  "type": "place",
+  "title": "Xi'er river",
+  "time": "-20000..",
+  "summary": "River near the Erhai lake where Nanzhao destroyed a Tang army in 754.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "yunnan"
+   }
+  ]
+ },
+ {
+  "key": "bulguksa",
+  "type": "place",
+  "title": "Bulguksa",
+  "time": "751..",
+  "summary": "Temple of the Buddha Land, built by Kim Daeseong, with its stone pagodas.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "gyeongju"
+   }
+  ]
+ },
+ {
+  "key": "seokguram",
+  "type": "place",
+  "title": "Seokguram",
+  "time": "751..",
+  "summary": "Artificial cave temple with a great granite seated Buddha.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "gyeongju"
+   }
+  ]
+ },
+ {
+  "key": "heijo-kyo",
+  "type": "place",
+  "title": "Heijō-kyō (Nara)",
+  "time": "710..",
+  "summary": "Grid-planned capital of Japan from 710 to 784, modelled on Chang'an.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Nara"
+   }
+  ],
+  "parents": [
+   {
+    "key": "yamato-basin"
+   }
+  ]
+ },
+ {
+  "key": "todai-ji",
+  "type": "place",
+  "title": "Tōdai-ji",
+  "time": "c.745..",
+  "summary": "Great Eastern Temple of Emperor Shōmu with the bronze Great Buddha, dedicated in 752.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "heijo-kyo"
+   }
+  ]
+ },
+ {
+  "key": "shoso-in",
+  "type": "place",
+  "title": "Shōsōin",
+  "time": "756..",
+  "summary": "Treasury of Tōdai-ji holding the possessions of Emperor Shōmu.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "todai-ji"
+   }
+  ]
+ },
+ {
+  "key": "kofuku-ji",
+  "type": "place",
+  "title": "Kōfuku-ji",
+  "time": "710..",
+  "summary": "Family temple of the Fujiwara.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "heijo-kyo"
+   }
+  ]
+ },
+ {
+  "key": "toshodai-ji",
+  "type": "place",
+  "title": "Tōshōdai-ji",
+  "time": "759..",
+  "summary": "Temple founded by the Chinese monk Ganjin.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "heijo-kyo"
+   }
+  ]
+ },
+ {
+  "key": "kasuga-taisha",
+  "type": "place",
+  "title": "Kasuga Shrine",
+  "time": "768..",
+  "summary": "Shrine of the Fujiwara clan gods.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "heijo-kyo"
+   }
+  ]
+ },
+ {
+  "key": "nagaoka-kyo",
+  "type": "place",
+  "title": "Nagaoka-kyō",
+  "time": "784..794",
+  "summary": "Short-lived capital of Emperor Kanmu.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "heian-kyo",
+  "type": "place",
+  "title": "Heian-kyō",
+  "time": "794..",
+  "summary": "'Capital of peace and tranquillity', modern Kyoto, capital of Japan from 794.",
+  "importance": 9,
+  "aliases": [
+   {
+    "name": "Kyoto"
+   }
+  ],
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "taga-castle",
+  "type": "place",
+  "title": "Taga Castle",
+  "time": "724..",
+  "summary": "Headquarters of the Japanese government in the north-east.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mutsu"
+   }
+  ]
+ },
+ {
+  "key": "ordu-baliq",
+  "type": "place",
+  "title": "Ordu-Baliq",
+  "time": "c.744..840",
+  "summary": "Walled capital of the Uyghur khagans on the Orkhon.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Karabalgasun"
+   }
+  ],
+  "parents": [
+   {
+    "key": "mongolian-steppe"
+   }
+  ]
+ },
+ {
+  "key": "bonampak",
+  "type": "place",
+  "title": "Bonampak",
+  "time": "-20000..",
+  "summary": "Small Maya city whose temple murals of 790 show court, battle and sacrifice.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "ceibal",
+  "type": "place",
+  "title": "Ceibal",
+  "time": "-20000..",
+  "summary": "Maya city on the Pasión river.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "petexbatun"
+   }
+  ]
+ },
+ {
+  "key": "aguateca",
+  "type": "place",
+  "title": "Aguateca",
+  "time": "c.700..c.810",
+  "summary": "Fortified twin capital of Dos Pilas, abandoned suddenly about 810.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "petexbatun"
+   }
+  ]
+ },
+ {
+  "key": "cancuen",
+  "type": "place",
+  "title": "Cancuén",
+  "time": "-20000..",
+  "summary": "Maya palace city controlling the jade and obsidian trade, whose royal court was massacred about 800.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "copan-hieroglyphic-stairway",
+  "type": "place",
+  "title": "Hieroglyphic Stairway (Copán)",
+  "time": "755..",
+  "summary": "Stairway of about 2,200 glyphs, the longest Maya text, finished under K'ahk' Yipyaj Chan K'awiil.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "copan"
+   }
+  ]
+ },
+ {
+  "key": "chichen-itza",
+  "type": "place",
+  "title": "Chichén Itzá",
+  "time": "c.600..",
+  "summary": "City of northern Yucatán that became the great power of the region after 800.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "uxmal",
+  "type": "place",
+  "title": "Uxmal",
+  "time": "c.700..",
+  "summary": "Puuc city of Yucatán.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "maya-lowlands"
+   }
+  ]
+ },
+ {
+  "key": "xochicalco",
+  "type": "place",
+  "title": "Xochicalco",
+  "time": "c.650..c.900",
+  "summary": "Hilltop city of Morelos with the Temple of the Feathered Serpent.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
+ },
+ {
+  "key": "cacaxtla",
+  "type": "place",
+  "title": "Cacaxtla",
+  "time": "c.650..c.900",
+  "summary": "Hilltop palace of Tlaxcala with Maya-style battle murals.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
+ },
+ {
+  "key": "el-tajin",
+  "type": "place",
+  "title": "El Tajín",
+  "time": "c.600..c.1200",
+  "summary": "City of Veracruz with the Pyramid of the Niches and many ball courts.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
+ },
+ {
+  "key": "pachacamac",
+  "type": "place",
+  "title": "Pachacamac",
+  "time": "c.200..",
+  "summary": "Coastal oracle and pilgrimage city south of Lima.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "andes"
+   }
+  ]
  }
 ]
