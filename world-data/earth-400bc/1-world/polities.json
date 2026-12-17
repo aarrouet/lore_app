@@ -12568,7 +12568,7 @@
   "key": "kingdom-of-spain",
   "type": "state",
   "title": "Kingdom of Spain",
-  "time": "1707-06-29..",
+  "time": "1707-06-29..1931-04-14",
   "summary": "Union of the crowns of Castile and Aragon into a single centralised kingdom by the Nueva Planta decrees under the Bourbon Philip V.",
   "importance": 8,
   "fields": {
@@ -13482,7 +13482,7 @@
   "key": "british-raj",
   "type": "state",
   "title": "British Raj",
-  "time": "1858-08-02..1947-08-15",
+  "time": "1858-08-02..1947-08-13",
   "summary": "India under the British crown after the Company, ruled by a viceroy at Calcutta and Simla, with Victoria proclaimed empress in 1877.",
   "importance": 9,
   "fields": {
@@ -13927,7 +13927,7 @@
   "key": "cape-colony-british",
   "type": "state",
   "title": "British Cape Colony",
-  "time": "1806-01-19..1910-05-31",
+  "time": "1806-01-19..1910-05-30",
   "summary": "Cape of Good Hope, held by Britain after 1806, which got responsible government in 1872 and grew to the Orange River and beyond.",
   "importance": 6,
   "fields": {
@@ -13967,7 +13967,7 @@
   "key": "new-zealand-colony",
   "type": "state",
   "title": "Colony of New Zealand",
-  "time": "1841-05-03..1907-09-26",
+  "time": "1841-05-03..1907-09-25",
   "summary": "British colony, made after the Treaty of Waitangi of 1840, where a series of land wars with Māori was fought between 1845 and 1872.",
   "importance": 5,
   "fields": {
@@ -13988,7 +13988,7 @@
   "key": "french-algeria",
   "type": "state",
   "title": "French Algeria",
-  "time": "1830-07-05..1962-07-05",
+  "time": "1830-07-05..1962-07-04",
   "summary": "Territory conquered by France after the landing of 1830 and the wars with Abd el-Kader, held as three departments of France from 1848.",
   "importance": 6,
   "fields": {
@@ -14001,6 +14001,2482 @@
    ],
    "government_type": {
     "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "russian-provisional-republic",
+  "type": "state",
+  "title": "Russian Provisional Government",
+  "time": "1917-03-16..1917-11-07",
+  "summary": "Government set up by the Duma after Nicholas II abdicated on 15 March 1917, under Prince Lvov and then Kerensky, which kept Russia in the war and was overthrown by the Bolsheviks.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "saint-petersburg"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "russian-sfsr",
+  "type": "state",
+  "title": "Russian Soviet Federative Socialist Republic",
+  "time": "1917-11-08..1922-12-29",
+  "summary": "State of the Bolsheviks under Lenin, which fought the civil war of 1918-1921 and moved its capital to Moscow in March 1918.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "saint-petersburg"
+     },
+     "time": "1917-11-08..1918-03-11"
+    },
+    {
+     "value": {
+      "entry": "moscow"
+     },
+     "time": "1918-03-12..1922-12-29"
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "soviet-union",
+  "type": "state",
+  "title": "Union of Soviet Socialist Republics",
+  "time": "1922-12-30..1991-12-25",
+  "summary": "Federal communist state formed by Russia, Ukraine, Belarus and Transcaucasia, which became a superpower after 1945 and broke up in December 1991.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "moscow"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "russian-federation",
+  "type": "state",
+  "title": "Russian Federation",
+  "time": "1991-12-26..",
+  "summary": "State that succeeded the Soviet Union in the seat at the United Nations, led by Boris Yeltsin and then by Vladimir Putin.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "moscow"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "semi-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "ukraine",
+  "type": "state",
+  "title": "Ukraine",
+  "time": "1991-08-24..",
+  "summary": "State independent from the Soviet Union since August 1991, confirmed by referendum on 1 December 1991.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kiev"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "semi-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "belarus",
+  "type": "state",
+  "title": "Belarus",
+  "time": "1991-08-25..",
+  "summary": "State independent from the Soviet Union since 25 August 1991.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "minsk"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "semi-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "republic-of-finland",
+  "type": "state",
+  "title": "Republic of Finland",
+  "time": "1917-12-06..",
+  "summary": "Finland, independent from Russia since 6 December 1917, which fought the Soviet Union in 1939-1940 and 1941-1944.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "helsinki"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "weimar-republic",
+  "type": "state",
+  "title": "Weimar Republic",
+  "time": "1918-11-10..1933-01-30",
+  "summary": "German republic proclaimed on 9 November 1918, with a constitution passed at Weimar in 1919, which suffered the inflation of 1923 and the Depression and gave way to Hitler.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "berlin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "nazi-germany",
+  "type": "state",
+  "title": "Nazi Germany (Third Reich)",
+  "time": "1933-01-31..1945-05-08",
+  "summary": "German state under Hitler and the Nazi party, which rearmed, took Austria and Czechoslovakia, began the Second World War in 1939 and murdered six million Jews.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "berlin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "allied-occupied-germany",
+  "type": "state",
+  "title": "Allied-occupied Germany",
+  "time": "1945-05-09..1949-05-22",
+  "summary": "Germany held in four zones by the United States, Britain, France and the Soviet Union, with Berlin under joint rule.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "berlin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "mandate-administration"
+   }
+  }
+ },
+ {
+  "key": "west-germany",
+  "type": "state",
+  "title": "Federal Republic of Germany (West Germany)",
+  "time": "1949-05-23..1990-10-02",
+  "summary": "German state of the three western zones, built on the Basic Law of 1949, with the economic recovery under Adenauer and Erhard and membership in NATO and the European Community.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bonn"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "east-germany",
+  "type": "state",
+  "title": "German Democratic Republic (East Germany)",
+  "time": "1949-10-07..1990-10-02",
+  "summary": "German communist state of the Soviet zone, ruled by the Socialist Unity Party, which built the Berlin Wall in 1961 and fell in 1989-1990.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "berlin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "reunified-germany",
+  "type": "state",
+  "title": "Federal Republic of Germany (reunified)",
+  "time": "1990-10-03..",
+  "summary": "Germany after unification on 3 October 1990, when East Germany joined the Federal Republic.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "berlin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "first-austrian-republic",
+  "type": "state",
+  "title": "Republic of Austria (First Republic)",
+  "time": "1918-11-12..1938-03-12",
+  "summary": "Austrian republic proclaimed after the end of the monarchy, which turned into an authoritarian state in 1934 and was joined to Germany in March 1938.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vienna"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "second-austrian-republic",
+  "type": "state",
+  "title": "Republic of Austria (Second Republic)",
+  "time": "1945-04-27..",
+  "summary": "Austria restored after the Nazi period, occupied by the four powers until 1955, and neutral since the State Treaty.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vienna"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "czechoslovakia",
+  "type": "state",
+  "title": "Czechoslovakia",
+  "time": "1918-10-28..1992-12-31",
+  "summary": "State of Czechs and Slovaks founded in October 1918 under Masaryk, broken up by Germany in 1938-1939, restored in 1945, communist from 1948, and divided peacefully on 1 January 1993.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "prague"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1918-10-28..1948-02-24"
+    },
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1948-02-25..1989-11-28"
+    },
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1989-11-29..1992-12-31"
+    }
+   ]
+  }
+ },
+ {
+  "key": "czech-republic",
+  "type": "state",
+  "title": "Czech Republic",
+  "time": "1993-01-01..",
+  "summary": "State of Bohemia, Moravia and Czech Silesia since the division of Czechoslovakia.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "prague"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "slovakia",
+  "type": "state",
+  "title": "Slovakia",
+  "time": "1993-01-01..",
+  "summary": "State of the Slovaks since the division of Czechoslovakia.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bratislava"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "second-polish-republic",
+  "type": "state",
+  "title": "Second Polish Republic",
+  "time": "1918-11-11..1939-10-06",
+  "summary": "Poland restored after 123 years of partition, led by Józef Piłsudski, which beat the Red Army in 1920 and was shared out by Germany and the Soviet Union in September 1939.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "warsaw"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "polish-peoples-republic",
+  "type": "state",
+  "title": "Polish People's Republic",
+  "time": "1945-06-28..1989-12-30",
+  "summary": "Communist Poland, with new borders in the west moved to the Oder-Neisse line, in which Solidarity rose in 1980.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "warsaw"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "people-s-democracy"
+   }
+  }
+ },
+ {
+  "key": "third-polish-republic",
+  "type": "state",
+  "title": "Republic of Poland",
+  "time": "1989-12-31..",
+  "summary": "Poland after the end of communist rule, a member of NATO from 1999.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "warsaw"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "hungarian-peoples-republic",
+  "type": "state",
+  "title": "Hungarian People's Republic",
+  "time": "1949-08-20..1989-10-22",
+  "summary": "Communist Hungary, shaken by the rising of 1956.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "budapest"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "people-s-democracy"
+   }
+  }
+ },
+ {
+  "key": "republic-of-hungary",
+  "type": "state",
+  "title": "Republic of Hungary",
+  "time": "1989-10-23..",
+  "summary": "Hungary after the end of communist rule, in NATO from 1999.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "budapest"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-yugoslavia",
+  "type": "state",
+  "title": "Kingdom of Yugoslavia",
+  "time": "1918-12-01..1941-04-17",
+  "summary": "Kingdom of the Serbs, Croats and Slovenes, called Yugoslavia from 1929, under the Karađorđević kings.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "belgrade"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "socialist-yugoslavia",
+  "type": "state",
+  "title": "Socialist Federal Republic of Yugoslavia",
+  "time": "1945-11-29..1992-04-27",
+  "summary": "Communist federation of six republics under Tito, which broke with Stalin in 1948 and fell apart in the wars of 1991-1995.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "belgrade"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "fr-yugoslavia",
+  "type": "state",
+  "title": "Federal Republic of Yugoslavia",
+  "time": "1992-04-28..",
+  "summary": "Union of Serbia and Montenegro, formed in April 1992.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "belgrade"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "semi-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "republic-of-croatia",
+  "type": "state",
+  "title": "Republic of Croatia",
+  "time": "1991-06-25..",
+  "summary": "Croatia, which declared independence on 25 June 1991.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "zagreb"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "semi-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "republic-of-slovenia",
+  "type": "state",
+  "title": "Republic of Slovenia",
+  "time": "1991-06-25..",
+  "summary": "Slovenia, which declared independence on 25 June 1991.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ljubljana"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "bosnia-and-herzegovina",
+  "type": "state",
+  "title": "Bosnia and Herzegovina",
+  "time": "1992-03-03..",
+  "summary": "State independent since March 1992, whose war lasted until the Dayton agreement of December 1995.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sarajevo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-bulgaria",
+  "type": "state",
+  "title": "Kingdom of Bulgaria",
+  "time": "1908-10-05..1946-09-14",
+  "summary": "Kingdom proclaimed by Prince Ferdinand in October 1908, which took the Axis side in 1941.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sofia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "republic-of-bulgaria",
+  "type": "state",
+  "title": "Bulgaria (republic)",
+  "time": "1946-09-15..",
+  "summary": "Bulgaria since the abolition of the monarchy, communist from 1946 to 1989.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sofia"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "people-s-democracy"
+     },
+     "time": "1946-09-15..1989-11-09"
+    },
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1989-11-10.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "republic-of-romania",
+  "type": "state",
+  "title": "Romania (republic)",
+  "time": "1947-12-30..",
+  "summary": "Romania after the end of the kingdom, a communist state under Gheorghiu-Dej and Ceaușescu until December 1989.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bucharest"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "people-s-democracy"
+     },
+     "time": "1947-12-30..1989-12-22"
+    },
+    {
+     "value": {
+      "entry": "semi-presidential-republic"
+     },
+     "time": "1989-12-23.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "kingdom-of-albania",
+  "type": "state",
+  "title": "Albania",
+  "time": "1912-11-28..",
+  "summary": "Albania, independent from the Ottomans on 28 November 1912, a kingdom under Zog from 1928, and a communist state under Hoxha from 1944 to 1991.",
+  "importance": 3,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tirana"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "uk-gbni",
+  "type": "state",
+  "title": "United Kingdom of Great Britain and Northern Ireland",
+  "time": "1922-12-06..",
+  "summary": "The United Kingdom after the creation of the Irish Free State, which won two world wars, gave up its empire after 1945 and joined the European Community in 1973.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "london"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "irish-free-state",
+  "type": "state",
+  "title": "Irish Free State",
+  "time": "1922-12-06..1937-12-28",
+  "summary": "Dominion created by the Anglo-Irish Treaty, which had a civil war in 1922-1923.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dublin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "dominion-government"
+   }
+  }
+ },
+ {
+  "key": "ireland-eire",
+  "type": "state",
+  "title": "Ireland (Éire)",
+  "time": "1937-12-29..1949-04-17",
+  "summary": "State under the constitution of 1937, neutral in the Second World War.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dublin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "republic-of-ireland",
+  "type": "state",
+  "title": "Republic of Ireland",
+  "time": "1949-04-18..",
+  "summary": "Ireland after leaving the Commonwealth on 18 April 1949.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dublin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "vichy-france",
+  "type": "state",
+  "title": "Vichy France (French State)",
+  "time": "1940-07-11..1944-08-24",
+  "summary": "French regime under Marshal Pétain after the defeat of 1940, which collaborated with Germany.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vichy"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "provisional-government-of-france",
+  "type": "state",
+  "title": "Provisional Government of the French Republic",
+  "time": "1944-08-25..1946-10-26",
+  "summary": "Government of de Gaulle and then others after the liberation of Paris, which gave women the vote and drew the constitution of the Fourth Republic.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "fourth-french-republic",
+  "type": "state",
+  "title": "Fourth French Republic",
+  "time": "1946-10-27..1958-10-04",
+  "summary": "Republic of unstable cabinets, which lost Indochina and fought in Algeria.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "fifth-french-republic",
+  "type": "state",
+  "title": "Fifth French Republic",
+  "time": "1958-10-05..",
+  "summary": "French republic with a strong president, made by de Gaulle in 1958.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "semi-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "italian-republic",
+  "type": "state",
+  "title": "Italian Republic",
+  "time": "1946-06-19..",
+  "summary": "Republic chosen by referendum on 2 June 1946, with a constitution in force from 1948, a founder of the European Community.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "rome"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "second-spanish-republic",
+  "type": "state",
+  "title": "Second Spanish Republic",
+  "time": "1931-04-15..1939-04-01",
+  "summary": "Republic proclaimed after the municipal elections of April 1931, which fell in the civil war.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "madrid"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "spanish-state",
+  "type": "state",
+  "title": "Spanish State (Franco regime)",
+  "time": "1936-10-01..1975-11-21",
+  "summary": "Dictatorship of General Franco, who was named head of state in October 1936 and ruled until his death.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "madrid"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "military-dictatorship"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-spain-restored",
+  "type": "state",
+  "title": "Kingdom of Spain (restored)",
+  "time": "1975-11-22..",
+  "summary": "Spanish monarchy under Juan Carlos I, which became a parliamentary democracy under the constitution of 1978.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "madrid"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "portuguese-first-republic",
+  "type": "state",
+  "title": "Portuguese First Republic",
+  "time": "1910-10-05..1926-05-27",
+  "summary": "Republic proclaimed after the revolution of 5 October 1910, with some 45 governments in 16 years.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lisbon"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "estado-novo-portugal",
+  "type": "state",
+  "title": "Estado Novo of Portugal",
+  "time": "1926-05-28..1974-04-25",
+  "summary": "Military and then authoritarian regime, led by Salazar from 1932 to 1968, which held African colonies until 1974.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lisbon"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "military-dictatorship"
+   }
+  }
+ },
+ {
+  "key": "third-portuguese-republic",
+  "type": "state",
+  "title": "Third Portuguese Republic",
+  "time": "1974-04-26..",
+  "summary": "Portuguese democracy since the Carnation Revolution of 25 April 1974.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lisbon"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "semi-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "second-hellenic-republic",
+  "type": "state",
+  "title": "Second Hellenic Republic",
+  "time": "1924-03-26..1935-11-24",
+  "summary": "Greek republic proclaimed in March 1924, after the Asia Minor disaster.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "athens"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-greece-restored",
+  "type": "state",
+  "title": "Kingdom of Greece (restored)",
+  "time": "1935-11-25..1967-04-20",
+  "summary": "Monarchy restored by a plebiscite in 1935 under George II, with the Metaxas dictatorship from 1936.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "athens"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "greek-junta",
+  "type": "state",
+  "title": "Greek military junta",
+  "time": "1967-04-21..1974-07-23",
+  "summary": "Rule of the colonels, who seized power on 21 April 1967 and fell after the coup in Cyprus.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "athens"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "military-dictatorship"
+   }
+  }
+ },
+ {
+  "key": "third-hellenic-republic",
+  "type": "state",
+  "title": "Third Hellenic Republic",
+  "time": "1974-07-24..",
+  "summary": "Greek democracy restored under Karamanlis, with the monarchy abolished by referendum in December 1974.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "athens"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "republic-of-turkey",
+  "type": "state",
+  "title": "Republic of Turkey",
+  "time": "1923-10-29..",
+  "summary": "State proclaimed by Mustafa Kemal after the war of independence, which abolished the sultanate and the caliphate and made a secular republic.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ankara"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1923-10-29..1945-12-31"
+    },
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1946-01-01.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "sultanate-of-egypt",
+  "type": "state",
+  "title": "Sultanate of Egypt",
+  "time": "1914-12-19..1922-03-15",
+  "summary": "British protectorate over Egypt, set up on 18 December 1914 with a sultan in place of the khedive.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cairo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-egypt",
+  "type": "state",
+  "title": "Kingdom of Egypt",
+  "time": "1922-03-16..1953-06-17",
+  "summary": "Kingdom with nominal independence under Fuad I and Farouk, ended by the Free Officers' coup of July 1952.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cairo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "republic-of-egypt",
+  "type": "state",
+  "title": "Arab Republic of Egypt",
+  "time": "1953-06-18..",
+  "summary": "Republic led by Naguib, Nasser, Sadat and Mubarak.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cairo"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1953-06-18..1976-12-31"
+    },
+    {
+     "value": {
+      "entry": "semi-presidential-republic"
+     },
+     "time": "1977-01-01.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "anglo-egyptian-sudan",
+  "type": "state",
+  "title": "Anglo-Egyptian Sudan",
+  "time": "1899-01-19..1955-12-31",
+  "summary": "Condominium of Britain and Egypt over Sudan, ruled in fact by Britain.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "khartoum"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "republic-of-sudan",
+  "type": "state",
+  "title": "Republic of the Sudan",
+  "time": "1956-01-01..",
+  "summary": "Sudan since independence on 1 January 1956.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "khartoum"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1956-01-01..1958-11-16"
+    },
+    {
+     "value": {
+      "entry": "military-dictatorship"
+     },
+     "time": "1958-11-17.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "pahlavi-iran",
+  "type": "state",
+  "title": "Pahlavi Iran",
+  "time": "1925-12-15..1979-02-11",
+  "summary": "Iran under Reza Shah and Mohammad Reza Shah, which was modernised, occupied in 1941, and overthrown in the revolution of 1979.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tehran"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "islamic-republic-of-iran",
+  "type": "state",
+  "title": "Islamic Republic of Iran",
+  "time": "1979-04-01..",
+  "summary": "State founded after the revolution under Ayatollah Khomeini, with a supreme leader and an elected president and parliament.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tehran"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "theocratic-republic"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-saudi-arabia",
+  "type": "state",
+  "title": "Kingdom of Saudi Arabia",
+  "time": "1932-09-23..",
+  "summary": "Kingdom formed by Ibn Saud from the Hejaz and Najd, rich in oil since the 1930s.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "riyadh"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-iraq",
+  "type": "state",
+  "title": "Kingdom of Iraq",
+  "time": "1921-08-23..1958-07-14",
+  "summary": "Hashemite kingdom under a British mandate until 1932, ended by the coup of 14 July 1958.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "baghdad"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "republic-of-iraq",
+  "type": "state",
+  "title": "Republic of Iraq",
+  "time": "1958-07-14..",
+  "summary": "Iraq under officers and then under the Ba'ath party and Saddam Hussein.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "baghdad"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "military-dictatorship"
+     },
+     "time": "1958-07-14..1968-07-16"
+    },
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1968-07-17.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "kingdom-of-jordan",
+  "type": "state",
+  "title": "Hashemite Kingdom of Jordan",
+  "time": "1946-05-25..",
+  "summary": "Kingdom of Abdullah I, formed from Transjordan, under Hussein from 1952.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "amman"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "syrian-republic",
+  "type": "state",
+  "title": "Syrian Republic",
+  "time": "1946-04-17..",
+  "summary": "Syria since the end of the French mandate.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "damascus"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1946-04-17..1963-03-07"
+    },
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1963-03-08.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "republic-of-lebanon",
+  "type": "state",
+  "title": "Lebanese Republic",
+  "time": "1943-11-22..",
+  "summary": "State independent from the French mandate since November 1943, with a civil war from 1975 to 1990.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "beirut"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "british-mandate-of-palestine",
+  "type": "state",
+  "title": "British Mandate of Palestine",
+  "time": "1920-07-01..1948-05-14",
+  "summary": "British rule over Palestine, with the pledge of a Jewish national home in the Balfour Declaration, which ended with the war of 1948.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jerusalem"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "mandate-administration"
+   }
+  }
+ },
+ {
+  "key": "state-of-israel",
+  "type": "state",
+  "title": "State of Israel",
+  "time": "1948-05-14..",
+  "summary": "Jewish state proclaimed by Ben-Gurion on 14 May 1948, a parliamentary democracy.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tel-aviv"
+     },
+     "time": "1948-05-14..1949-12-12"
+    },
+    {
+     "value": {
+      "entry": "jerusalem"
+     },
+     "time": "1949-12-13.."
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-afghanistan",
+  "type": "state",
+  "title": "Kingdom of Afghanistan",
+  "time": "1926-06-10..1973-07-16",
+  "summary": "Afghan kingdom of Amanullah, Nadir Shah and Zahir Shah, which was neutral in both world wars.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kabul"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "republic-of-china",
+  "type": "state",
+  "title": "Republic of China",
+  "time": "1912-01-01..",
+  "summary": "Republic proclaimed by Sun Yat-sen on 1 January 1912, which ended 2,000 years of empire, was divided by warlords, ruled by the Kuomintang from 1927 and has governed Taiwan since 1949.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nanjing"
+     },
+     "time": "1912-01-01..1912-03-09"
+    },
+    {
+     "value": {
+      "entry": "beijing"
+     },
+     "time": "1912-03-10..1927-04-17"
+    },
+    {
+     "value": {
+      "entry": "nanjing"
+     },
+     "time": "1927-04-18..1937-11-19"
+    },
+    {
+     "value": {
+      "entry": "chongqing"
+     },
+     "time": "1937-11-20..1946-05-04"
+    },
+    {
+     "value": {
+      "entry": "nanjing"
+     },
+     "time": "1946-05-05..1949-12-06"
+    },
+    {
+     "value": {
+      "entry": "taipei"
+     },
+     "time": "1949-12-07.."
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "presidential-republic-latam"
+     },
+     "time": "1912-01-01..1927-04-17"
+    },
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1927-04-18..1987-07-14"
+    },
+    {
+     "value": {
+      "entry": "semi-presidential-republic"
+     },
+     "time": "1987-07-15.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "peoples-republic-of-china",
+  "type": "state",
+  "title": "People's Republic of China",
+  "time": "1949-10-01..",
+  "summary": "Communist state proclaimed by Mao Zedong in Tiananmen Square on 1 October 1949.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "beijing"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "manchukuo",
+  "type": "state",
+  "title": "Manchukuo",
+  "time": "1932-03-01..1945-08-18",
+  "summary": "Puppet state of Japan in Manchuria, with Puyi as head.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "changchun"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "japan-modern",
+  "type": "state",
+  "title": "State of Japan",
+  "time": "1947-05-03..",
+  "summary": "Japan under the constitution of 1947, with a symbolic emperor, a parliament and the renunciation of war in Article 9.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tokyo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "korea-under-japan",
+  "type": "state",
+  "title": "Korea under Japanese rule",
+  "time": "1910-08-30..1945-08-14",
+  "summary": "Japanese colony in Korea, run by a governor-general in Seoul.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hanyang-seoul"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "south-korea",
+  "type": "state",
+  "title": "Republic of Korea (South Korea)",
+  "time": "1948-08-15..",
+  "summary": "State of the south of Korea, led by Syngman Rhee, then by generals, and a democracy from 1987.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hanyang-seoul"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "presidential-republic-latam"
+     },
+     "time": "1948-08-15..1987-12-15"
+    },
+    {
+     "value": {
+      "entry": "semi-presidential-republic"
+     },
+     "time": "1987-12-16.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "north-korea",
+  "type": "state",
+  "title": "Democratic People's Republic of Korea (North Korea)",
+  "time": "1948-09-09..",
+  "summary": "Communist state of the north of Korea, ruled by Kim Il-sung from 1948 to 1994 and then by his son.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pyongyang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "dominion-of-india",
+  "type": "state",
+  "title": "India",
+  "time": "1947-08-15..",
+  "summary": "India since independence on 15 August 1947, a republic from 26 January 1950, with a federal parliamentary constitution.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "new-delhi"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "dominion-government"
+     },
+     "time": "1947-08-15..1950-01-25"
+    },
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1950-01-26.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "pakistan",
+  "type": "state",
+  "title": "Pakistan",
+  "time": "1947-08-14..",
+  "summary": "State of the Muslim-majority regions of British India, split in 1971 when East Pakistan became Bangladesh.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "karachi"
+     },
+     "time": "1947-08-14..1966-12-31"
+    },
+    {
+     "value": {
+      "entry": "islamabad"
+     },
+     "time": "1967-01-01.."
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "dominion-government"
+     },
+     "time": "1947-08-14..1956-03-22"
+    },
+    {
+     "value": {
+      "entry": "military-dictatorship"
+     },
+     "time": "1958-10-07..1971-12-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bangladesh",
+  "type": "state",
+  "title": "Bangladesh",
+  "time": "1971-12-16..",
+  "summary": "State of Bengali Muslims, independent from Pakistan after the war of 1971.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dhaka"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "sri-lanka",
+  "type": "state",
+  "title": "Ceylon and Sri Lanka",
+  "time": "1948-02-04..",
+  "summary": "Island state independent since 4 February 1948, called Sri Lanka from 1972.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "colombo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "union-of-burma",
+  "type": "state",
+  "title": "Union of Burma",
+  "time": "1948-01-04..",
+  "summary": "Burma since independence, under army rule from 1962.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "rangoon"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1948-01-04..1962-03-01"
+    },
+    {
+     "value": {
+      "entry": "military-dictatorship"
+     },
+     "time": "1962-03-02.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "republic-of-indonesia",
+  "type": "state",
+  "title": "Republic of Indonesia",
+  "time": "1945-08-17..",
+  "summary": "Archipelago state declared by Sukarno and Hatta on 17 August 1945 and recognised by the Netherlands on 27 December 1949.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jakarta"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "presidential-republic-latam"
+     },
+     "time": "1945-08-17..1998-05-20"
+    },
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1998-05-21.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "kingdom-of-thailand",
+  "type": "state",
+  "title": "Kingdom of Thailand",
+  "time": "1932-06-25..",
+  "summary": "Siam, a constitutional monarchy since the coup of 24 June 1932, renamed Thailand in 1939.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bangkok"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "french-indochina",
+  "type": "state",
+  "title": "French Indochina",
+  "time": "1887-10-17..1954-07-21",
+  "summary": "French colonial union of Cochinchina, Annam, Tonkin, Cambodia and Laos.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hanoi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "democratic-republic-of-vietnam",
+  "type": "state",
+  "title": "Democratic Republic of Vietnam (North Vietnam)",
+  "time": "1945-09-02..1976-07-01",
+  "summary": "State proclaimed by Ho Chi Minh at Hanoi on 2 September 1945 which, after 1954, ruled the north of Vietnam.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hanoi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "republic-of-vietnam",
+  "type": "state",
+  "title": "Republic of Vietnam (South Vietnam)",
+  "time": "1955-10-26..1975-04-30",
+  "summary": "State of the south of Vietnam, which fell to the northern army on 30 April 1975.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "saigon"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "presidential-republic-latam"
+   }
+  }
+ },
+ {
+  "key": "socialist-republic-of-vietnam",
+  "type": "state",
+  "title": "Socialist Republic of Vietnam",
+  "time": "1976-07-02..",
+  "summary": "Vietnam reunited under the communist party in July 1976.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hanoi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "republic-of-the-philippines",
+  "type": "state",
+  "title": "Republic of the Philippines",
+  "time": "1946-07-04..",
+  "summary": "Philippines independent from the United States on 4 July 1946.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "manila"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "federal-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "malaysia",
+  "type": "state",
+  "title": "Malaysia",
+  "time": "1963-09-16..",
+  "summary": "Federation of Malaya, Singapore, Sabah and Sarawak formed in 1963, without Singapore from 1965.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kuala-lumpur"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "dominion-government"
+   }
+  }
+ },
+ {
+  "key": "republic-of-singapore",
+  "type": "state",
+  "title": "Republic of Singapore",
+  "time": "1965-08-09..",
+  "summary": "City-state independent since 9 August 1965, ruled by Lee Kuan Yew until 1990.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "singapore"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "mongolian-peoples-republic",
+  "type": "state",
+  "title": "Mongolia (People's Republic)",
+  "time": "1924-11-26..",
+  "summary": "Mongolia, a communist state under Soviet influence until 1990.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ulaanbaatar"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1924-11-26..1990-03-10"
+    },
+    {
+     "value": {
+      "entry": "semi-presidential-republic"
+     },
+     "time": "1990-03-11.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "union-of-south-africa",
+  "type": "state",
+  "title": "Union of South Africa",
+  "time": "1910-05-31..1961-05-30",
+  "summary": "Dominion formed from the Cape, Natal, the Transvaal and the Orange River Colony, with a white franchise and apartheid after 1948.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pretoria"
+     }
+    },
+    {
+     "value": {
+      "entry": "cape-town"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "dominion-government"
+   }
+  }
+ },
+ {
+  "key": "republic-of-south-africa",
+  "type": "state",
+  "title": "Republic of South Africa",
+  "time": "1961-05-31..",
+  "summary": "Republic from 31 May 1961, ruled under apartheid until the elections of April 1994.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pretoria"
+     }
+    },
+    {
+     "value": {
+      "entry": "cape-town"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1961-05-31..1994-04-26"
+    },
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1994-04-27.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "belgian-congo",
+  "type": "state",
+  "title": "Belgian Congo",
+  "time": "1908-11-15..1960-06-29",
+  "summary": "Colony taken over by Belgium from Leopold II in 1908.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kinshasa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "congo-kinshasa",
+  "type": "state",
+  "title": "Republic of the Congo (Zaire)",
+  "time": "1960-06-30..",
+  "summary": "Congo after independence, in crisis from the first weeks, ruled by Mobutu from 1965 to 1997.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kinshasa"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1960-06-30..1965-11-24"
+    },
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1965-11-25..1997-05-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "republic-of-algeria",
+  "type": "state",
+  "title": "People's Democratic Republic of Algeria",
+  "time": "1962-07-05..",
+  "summary": "Algeria after the war of independence, a one-party state until 1989.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "algiers"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1962-07-05..1989-02-22"
+    },
+    {
+     "value": {
+      "entry": "semi-presidential-republic"
+     },
+     "time": "1989-02-23.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "republic-of-tunisia",
+  "type": "state",
+  "title": "Republic of Tunisia",
+  "time": "1956-03-20..",
+  "summary": "Tunisia independent from France on 20 March 1956, a republic from 1957.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tunis"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-libya",
+  "type": "state",
+  "title": "Kingdom of Libya",
+  "time": "1951-12-24..1969-08-31",
+  "summary": "Kingdom of Idris, overthrown by Qaddafi.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tripoli-libya"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "libyan-arab-republic",
+  "type": "state",
+  "title": "Libyan Arab Republic (Jamahiriya)",
+  "time": "1969-09-01..",
+  "summary": "Libya under Muammar Qaddafi.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tripoli-libya"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "military-dictatorship"
+   }
+  }
+ },
+ {
+  "key": "republic-of-ghana",
+  "type": "state",
+  "title": "Ghana",
+  "time": "1957-03-06..",
+  "summary": "First black African colony to become independent, under Kwame Nkrumah.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "accra"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1957-03-06..1966-02-23"
+    },
+    {
+     "value": {
+      "entry": "military-dictatorship"
+     },
+     "time": "1966-02-24.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "federal-republic-of-nigeria",
+  "type": "state",
+  "title": "Nigeria",
+  "time": "1960-10-01..",
+  "summary": "Africa's most populous state, independent since 1 October 1960.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lagos"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "parliamentary-republic"
+     },
+     "time": "1960-10-01..1966-01-14"
+    },
+    {
+     "value": {
+      "entry": "military-dictatorship"
+     },
+     "time": "1966-01-15.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "republic-of-kenya",
+  "type": "state",
+  "title": "Kenya",
+  "time": "1963-12-12..",
+  "summary": "Kenya independent from Britain on 12 December 1963, under Kenyatta.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nairobi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "derg-ethiopia",
+  "type": "state",
+  "title": "Ethiopia of the Derg",
+  "time": "1974-09-12..1991-05-28",
+  "summary": "Military council that deposed Haile Selassie and ruled Ethiopia as a communist state under Mengistu.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "addis-ababa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "one-party-state"
+   }
+  }
+ },
+ {
+  "key": "republic-of-cuba",
+  "type": "state",
+  "title": "Republic of Cuba",
+  "time": "1902-05-20..",
+  "summary": "Cuban republic, with American influence until 1959 and a communist state under Fidel Castro from 1959.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "havana"
+     }
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "presidential-republic-latam"
+     },
+     "time": "1902-05-20..1958-12-31"
+    },
+    {
+     "value": {
+      "entry": "one-party-state"
+     },
+     "time": "1959-01-01.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "republic-of-brazil",
+  "type": "state",
+  "title": "Federative Republic of Brazil",
+  "time": "1889-11-16..",
+  "summary": "Republic proclaimed on 15 November 1889, with a dictatorship under Vargas, military rule from 1964 to 1985 and a democracy after.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "rio-de-janeiro"
+     },
+     "time": "1889-11-16..1960-04-20"
+    },
+    {
+     "value": {
+      "entry": "brasilia"
+     },
+     "time": "1960-04-21.."
+    }
+   ],
+   "government_type": [
+    {
+     "value": {
+      "entry": "presidential-republic-latam"
+     },
+     "time": "1889-11-16..1964-03-31"
+    },
+    {
+     "value": {
+      "entry": "military-dictatorship"
+     },
+     "time": "1964-04-01..1985-03-14"
+    },
+    {
+     "value": {
+      "entry": "federal-presidential-republic"
+     },
+     "time": "1985-03-15.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "commonwealth-of-australia",
+  "type": "state",
+  "title": "Commonwealth of Australia",
+  "time": "1901-01-01..",
+  "summary": "Federation of six colonies, formed on 1 January 1901, a dominion within the British empire.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "melbourne"
+     },
+     "time": "1901-01-01..1927-05-08"
+    },
+    {
+     "value": {
+      "entry": "canberra"
+     },
+     "time": "1927-05-09.."
+    }
+   ],
+   "government_type": {
+    "entry": "dominion-government"
+   }
+  }
+ },
+ {
+  "key": "dominion-of-new-zealand",
+  "type": "state",
+  "title": "Dominion of New Zealand",
+  "time": "1907-09-26..",
+  "summary": "New Zealand as a dominion from 1907, which gave women the vote in 1893 and became fully independent in 1947.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "wellington-nz"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "dominion-government"
    }
   }
  }

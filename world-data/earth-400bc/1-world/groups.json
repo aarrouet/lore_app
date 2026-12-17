@@ -9818,5 +9818,224 @@
     "entry": "ulundi"
    }
   }
+ },
+ {
+  "key": "soviet-citizens",
+  "type": "group",
+  "title": "Soviet citizens",
+  "time": "1922-12-30..1991-12-26",
+  "summary": "The peoples of the Soviet Union, from Russians and Ukrainians to Kazakhs, Georgians and Uzbeks, who lived under one party, one planned economy and a state ideology of Marxism-Leninism.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "modern-russian"
+   }
+  },
+  "body": "The Soviet Union held some 147 million people in 1926 and 290 million in 1991, in fifteen union republics and more than a hundred nationalities. The Communist Party, the only legal party, ran factories, collective farms, schools, newspapers and the army, and Russian served as the common language, while each republic kept its own language in schools and its own cultural bodies.\n\nDaily life was shaped by the plan: five-year plans from 1928 built steel mills, tractor plants and new cities such as Magnitogorsk, while collectivisation of farming and the famine of 1932-1933 killed millions. The purges of 1936-1938 and the camps of the Gulag took some of the best-known and many ordinary people, and the Second World War cost some 27 million Soviet lives.\n\nAfter Stalin's death in 1953 life grew easier, with housing blocks, free schools and health care, and sputnik and Gagarin were national pride. Queues and shortages marked the late decades, as did a growth of private life, samizdat and jokes, until the reforms of Gorbachev, the national movements of the republics and the collapse of the union in 1991."
+ },
+ {
+  "key": "israeli-jews",
+  "type": "group",
+  "title": "Israeli Jews",
+  "time": "1948-05-14..",
+  "summary": "The Jewish citizens of Israel, who came as settlers from Europe before 1948 and as refugees and immigrants from Europe, the Middle East, North Africa, the Soviet Union and Ethiopia, and revived Hebrew as their common speech.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "modern-hebrew"
+   }
+  },
+  "body": "Zionist settlers began to come to Palestine in the 1880s and built farms, the kibbutz from 1909 and the city of Tel Aviv. After the Holocaust and the war of 1948, Israel took in some 700,000 Jews in its first three years, many from Arab countries, and the population grew from 650,000 Jews in 1948 to about five million in 2000.\n\nThe country was built on farming cooperatives, trade unions, a conscript army, a parliament called the Knesset and a mixture of secular and religious life; Hebrew was taught to all newcomers, and Jews from Europe (Ashkenazim) and from the East (Mizrahim and Sephardim) came together slowly. Wars of 1948, 1956, 1967, 1973 and 1982 marked its years, as did the conflict with the Palestinian Arabs, some 700,000 of whom fled or were driven out in 1948."
+ },
+ {
+  "key": "pentecostalism",
+  "type": "faith",
+  "title": "Pentecostalism",
+  "time": "1906-04-09..",
+  "summary": "Christian movement that stresses the gifts of the Holy Spirit, speaking in tongues and healing, which began at the Azusa Street mission in Los Angeles and grew to some 600 million followers by the end of the century.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ],
+  "body": "The movement came from the Holiness churches of the United States, where in 1901 Charles Parham and his students in Topeka, Kansas, spoke in tongues, and in 1906 the African American preacher William J. Seymour led revival meetings at 312 Azusa Street in Los Angeles that drew people of many races. Pilgrims carried it to Europe, Latin America, Africa and Korea within a few years.\n\nIts churches, such as the Assemblies of God, founded in 1914, hold that believers can be baptised in the Spirit and receive gifts of healing and prophecy, and they use loud music and lay preaching. By 2000 it was the fastest growing form of Christianity, strongest in Brazil, Nigeria, South Korea and the United States."
+ },
+ {
+  "key": "house-of-windsor",
+  "type": "group",
+  "title": "House of Windsor",
+  "time": "1917-07-17..",
+  "summary": "Name taken in 1917 by the British royal house, previously Saxe-Coburg and Gotha, in the First World War.",
+  "importance": 7,
+  "fields": {
+   "seat": {
+    "entry": "london"
+   }
+  }
+ },
+ {
+  "key": "house-of-pahlavi",
+  "type": "group",
+  "title": "Pahlavi dynasty",
+  "time": "1925-12-15..1979-02-11",
+  "summary": "Iranian dynasty of Reza Shah and his son Mohammad Reza, who ruled until the revolution of 1979.",
+  "importance": 6,
+  "fields": {
+   "seat": {
+    "entry": "tehran"
+   }
+  }
+ },
+ {
+  "key": "house-of-hashemite",
+  "type": "group",
+  "title": "Hashemite dynasty",
+  "time": "1916-06-10..",
+  "summary": "Family of the sharifs of Mecca, descended from the Prophet's clan, which gave kings to the Hejaz, Iraq and Jordan.",
+  "importance": 5,
+  "fields": {
+   "seat": {
+    "entry": "amman"
+   }
+  }
+ },
+ {
+  "key": "house-of-karadjordjevic",
+  "type": "group",
+  "title": "House of Karađorđević",
+  "time": "1842..1945",
+  "summary": "Serbian and Yugoslav royal house, descended from Karađorđe, the leader of the first Serb uprising.",
+  "importance": 4,
+  "fields": {
+   "seat": {
+    "entry": "belgrade"
+   }
+  }
+ },
+ {
+  "key": "house-of-puyi",
+  "type": "group",
+  "title": "Aisin Gioro of the last Qing",
+  "time": "1636..1967",
+  "summary": "Imperial clan of the Qing, whose last emperor Puyi reigned from 1908 to 1912 and was installed in Manchukuo.",
+  "importance": 3,
+  "fields": {
+   "seat": {
+    "entry": "beijing"
+   }
+  }
+ },
+ {
+  "key": "united-nations-org",
+  "type": "group",
+  "title": "United Nations",
+  "time": "1945-10-24..",
+  "summary": "World organisation of states, with 51 founding members and 189 members in 2000.",
+  "importance": 9
+ },
+ {
+  "key": "league-of-nations-org",
+  "type": "group",
+  "title": "League of Nations",
+  "time": "1920-01-10..1946-04-19",
+  "summary": "First world organisation of states for peace, which failed to stop the Japanese, Italian and German attacks of the 1930s.",
+  "importance": 6
+ },
+ {
+  "key": "nato-org",
+  "type": "group",
+  "title": "North Atlantic Treaty Organization",
+  "time": "1949-04-04..",
+  "summary": "Military alliance of North America and western Europe, with 12 founding members and 19 in 2000.",
+  "importance": 8
+ },
+ {
+  "key": "warsaw-pact-org",
+  "type": "group",
+  "title": "Warsaw Pact",
+  "time": "1955-05-14..1991-07-01",
+  "summary": "Military alliance of the Soviet Union and its east European allies.",
+  "importance": 7
+ },
+ {
+  "key": "european-union-org",
+  "type": "group",
+  "title": "European Union",
+  "time": "1993-11-01..",
+  "summary": "Union of European states that grew from the Coal and Steel Community of 1951 and the Common Market of 1958, with 15 members in 2000.",
+  "importance": 8
+ },
+ {
+  "key": "comintern-org",
+  "type": "group",
+  "title": "Communist International",
+  "time": "1919-03-02..1943-05-15",
+  "summary": "Moscow-led body of the communist parties of the world.",
+  "importance": 5
+ },
+ {
+  "key": "nazi-party-org",
+  "type": "group",
+  "title": "Nazi Party (NSDAP)",
+  "time": "1920-02-24..1945-05-08",
+  "summary": "German party of Adolf Hitler, which ruled Germany from 1933 to 1945.",
+  "importance": 8
+ },
+ {
+  "key": "communist-party-of-the-soviet-union",
+  "type": "group",
+  "title": "Communist Party of the Soviet Union",
+  "time": "1912-01-18..1991-08-29",
+  "summary": "Party of Lenin and his successors, which held all power in the Soviet Union until 1990.",
+  "importance": 9
+ },
+ {
+  "key": "chinese-communist-party",
+  "type": "group",
+  "title": "Chinese Communist Party",
+  "time": "1921-07-23..",
+  "summary": "Party founded at Shanghai in 1921, which has ruled mainland China since 1949 and had some 64 million members in 2000.",
+  "importance": 9
+ },
+ {
+  "key": "indian-national-congress-org",
+  "type": "group",
+  "title": "Indian National Congress (20th century)",
+  "time": "1885-12-28..",
+  "summary": "Party of the independence movement under Gandhi and Nehru, which ruled India for most of the years until 1989.",
+  "importance": 7
+ },
+ {
+  "key": "red-cross-org",
+  "type": "group",
+  "title": "Red Cross and Red Crescent",
+  "time": "1863-10-29..",
+  "summary": "Movement of aid to the wounded in war, founded in Geneva by Henri Dunant.",
+  "importance": 5
+ },
+ {
+  "key": "ira-org",
+  "type": "group",
+  "title": "Irish Republican Army",
+  "time": "1919-01-21..",
+  "summary": "Irish republican armed organisation, from the War of Independence to the Provisional IRA of 1969.",
+  "importance": 5
+ },
+ {
+  "key": "pla-org",
+  "type": "group",
+  "title": "Palestine Liberation Organization",
+  "time": "1964-05-28..",
+  "summary": "Umbrella body of Palestinian groups, led by Arafat from 1969.",
+  "importance": 5
+ },
+ {
+  "key": "opec-org",
+  "type": "group",
+  "title": "OPEC",
+  "time": "1960-09-14..",
+  "summary": "Organization of the Petroleum Exporting Countries, founded at Baghdad by five states.",
+  "importance": 5
  }
 ]

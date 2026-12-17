@@ -47743,6 +47743,1926 @@
   "block": "function-learning"
  },
  {
+  "entry": "ypres",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ypres",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ypres",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ypres",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ypres",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "somme",
+  "block": "form-landform"
+ },
+ {
+  "entry": "somme",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "somme",
+  "block": "shape-area"
+ },
+ {
+  "entry": "somme",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "tannenberg",
+  "block": "form-landform"
+ },
+ {
+  "entry": "tannenberg",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "tannenberg",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tannenberg",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "tannenberg",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "jutland-bank",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "jutland-bank",
+  "block": "water-salt"
+ },
+ {
+  "entry": "jutland-bank",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "jutland-bank",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "jutland-bank",
+  "block": "shape-area"
+ },
+ {
+  "entry": "passchendaele",
+  "block": "form-landform"
+ },
+ {
+  "entry": "passchendaele",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "passchendaele",
+  "block": "shape-point"
+ },
+ {
+  "entry": "passchendaele",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "passchendaele",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "sarajevo",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sarajevo",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sarajevo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sarajevo",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "sarajevo",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sarajevo",
+  "block": "function-seat"
+ },
+ {
+  "entry": "brest-litovsk",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "brest-litovsk",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "brest-litovsk",
+  "block": "shape-point"
+ },
+ {
+  "entry": "brest-litovsk",
+  "block": "marker-city"
+ },
+ {
+  "entry": "brest-litovsk",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "compiegne-clearing",
+  "block": "form-landform"
+ },
+ {
+  "entry": "compiegne-clearing",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "compiegne-clearing",
+  "block": "shape-point"
+ },
+ {
+  "entry": "compiegne-clearing",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "compiegne-clearing",
+  "block": "terrain-forest"
+ },
+ {
+  "entry": "versailles-palace",
+  "block": "form-structure"
+ },
+ {
+  "entry": "versailles-palace",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "versailles-palace",
+  "block": "shape-point"
+ },
+ {
+  "entry": "versailles-palace",
+  "block": "function-seat"
+ },
+ {
+  "entry": "petrograd-winter-palace",
+  "block": "form-structure"
+ },
+ {
+  "entry": "petrograd-winter-palace",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "petrograd-winter-palace",
+  "block": "shape-point"
+ },
+ {
+  "entry": "petrograd-winter-palace",
+  "block": "function-seat"
+ },
+ {
+  "entry": "stalingrad",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "stalingrad",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "stalingrad",
+  "block": "shape-point"
+ },
+ {
+  "entry": "stalingrad",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "stalingrad",
+  "block": "marker-city"
+ },
+ {
+  "entry": "stalingrad",
+  "block": "function-production"
+ },
+ {
+  "entry": "stalingrad",
+  "block": "function-port"
+ },
+ {
+  "entry": "kursk",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kursk",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kursk",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kursk",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kursk",
+  "block": "function-market"
+ },
+ {
+  "entry": "chernobyl",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "chernobyl",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "chernobyl",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chernobyl",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chernobyl",
+  "block": "function-production"
+ },
+ {
+  "entry": "kronstadt",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kronstadt",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kronstadt",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kronstadt",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kronstadt",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "kronstadt",
+  "block": "function-port"
+ },
+ {
+  "entry": "baikonur",
+  "block": "form-structure"
+ },
+ {
+  "entry": "baikonur",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "baikonur",
+  "block": "shape-point"
+ },
+ {
+  "entry": "baikonur",
+  "block": "function-learning"
+ },
+ {
+  "entry": "auschwitz",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "auschwitz",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "auschwitz",
+  "block": "shape-point"
+ },
+ {
+  "entry": "auschwitz",
+  "block": "marker-city"
+ },
+ {
+  "entry": "auschwitz",
+  "block": "function-justice"
+ },
+ {
+  "entry": "dunkirk",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "dunkirk",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "dunkirk",
+  "block": "shape-point"
+ },
+ {
+  "entry": "dunkirk",
+  "block": "marker-city"
+ },
+ {
+  "entry": "dunkirk",
+  "block": "function-port"
+ },
+ {
+  "entry": "normandy-beaches",
+  "block": "form-landform"
+ },
+ {
+  "entry": "normandy-beaches",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "normandy-beaches",
+  "block": "shape-area"
+ },
+ {
+  "entry": "normandy-beaches",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "el-alamein",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "el-alamein",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "el-alamein",
+  "block": "shape-point"
+ },
+ {
+  "entry": "el-alamein",
+  "block": "marker-city"
+ },
+ {
+  "entry": "el-alamein",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "pearl-harbor",
+  "block": "form-structure"
+ },
+ {
+  "entry": "pearl-harbor",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "pearl-harbor",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pearl-harbor",
+  "block": "function-port"
+ },
+ {
+  "entry": "pearl-harbor",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "midway-atoll",
+  "block": "form-landform"
+ },
+ {
+  "entry": "midway-atoll",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "midway-atoll",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "midway-atoll",
+  "block": "shape-area"
+ },
+ {
+  "entry": "iwo-jima",
+  "block": "form-landform"
+ },
+ {
+  "entry": "iwo-jima",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "iwo-jima",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "iwo-jima",
+  "block": "shape-area"
+ },
+ {
+  "entry": "iwo-jima",
+  "block": "terrain-volcanic"
+ },
+ {
+  "entry": "hiroshima",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "hiroshima",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "hiroshima",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hiroshima",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "hiroshima",
+  "block": "marker-city"
+ },
+ {
+  "entry": "hiroshima",
+  "block": "function-port"
+ },
+ {
+  "entry": "hiroshima",
+  "block": "function-market"
+ },
+ {
+  "entry": "yalta",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "yalta",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "yalta",
+  "block": "shape-point"
+ },
+ {
+  "entry": "yalta",
+  "block": "marker-city"
+ },
+ {
+  "entry": "yalta",
+  "block": "function-leisure"
+ },
+ {
+  "entry": "nuremberg-palace-of-justice",
+  "block": "form-structure"
+ },
+ {
+  "entry": "nuremberg-palace-of-justice",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "nuremberg-palace-of-justice",
+  "block": "shape-point"
+ },
+ {
+  "entry": "nuremberg-palace-of-justice",
+  "block": "function-justice"
+ },
+ {
+  "entry": "berlin-wall",
+  "block": "form-structure"
+ },
+ {
+  "entry": "berlin-wall",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "berlin-wall",
+  "block": "shape-point"
+ },
+ {
+  "entry": "berlin-wall",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "brandenburg-gate",
+  "block": "form-structure"
+ },
+ {
+  "entry": "brandenburg-gate",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "brandenburg-gate",
+  "block": "shape-point"
+ },
+ {
+  "entry": "brandenburg-gate",
+  "block": "function-seat"
+ },
+ {
+  "entry": "budapest",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "budapest",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "budapest",
+  "block": "shape-point"
+ },
+ {
+  "entry": "budapest",
+  "block": "size-metropolis"
+ },
+ {
+  "entry": "budapest",
+  "block": "marker-city"
+ },
+ {
+  "entry": "budapest",
+  "block": "function-seat"
+ },
+ {
+  "entry": "budapest",
+  "block": "function-port"
+ },
+ {
+  "entry": "katyn",
+  "block": "form-landform"
+ },
+ {
+  "entry": "katyn",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "katyn",
+  "block": "shape-point"
+ },
+ {
+  "entry": "katyn",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "katyn",
+  "block": "terrain-forest"
+ },
+ {
+  "entry": "srebrenica",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "srebrenica",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "srebrenica",
+  "block": "shape-point"
+ },
+ {
+  "entry": "srebrenica",
+  "block": "marker-city"
+ },
+ {
+  "entry": "srebrenica",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "chunnel-calais",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "chunnel-calais",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "chunnel-calais",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chunnel-calais",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chunnel-calais",
+  "block": "function-port"
+ },
+ {
+  "entry": "tel-aviv",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tel-aviv",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tel-aviv",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tel-aviv",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "tel-aviv",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tel-aviv",
+  "block": "function-port"
+ },
+ {
+  "entry": "tel-aviv",
+  "block": "function-market"
+ },
+ {
+  "entry": "ankara",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ankara",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ankara",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ankara",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ankara",
+  "block": "function-seat"
+ },
+ {
+  "entry": "riyadh",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "riyadh",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "riyadh",
+  "block": "shape-point"
+ },
+ {
+  "entry": "riyadh",
+  "block": "marker-city"
+ },
+ {
+  "entry": "riyadh",
+  "block": "function-seat"
+ },
+ {
+  "entry": "kuwait-city",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kuwait-city",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kuwait-city",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kuwait-city",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kuwait-city",
+  "block": "function-market"
+ },
+ {
+  "entry": "kuwait-city",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "baghdad-republic",
+  "block": "form-district"
+ },
+ {
+  "entry": "baghdad-republic",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "baghdad-republic",
+  "block": "shape-area"
+ },
+ {
+  "entry": "baghdad-republic",
+  "block": "function-seat"
+ },
+ {
+  "entry": "mecca-haram",
+  "block": "form-structure"
+ },
+ {
+  "entry": "mecca-haram",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "mecca-haram",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mecca-haram",
+  "block": "function-holy-site"
+ },
+ {
+  "entry": "amritsar-jallianwala",
+  "block": "form-structure"
+ },
+ {
+  "entry": "amritsar-jallianwala",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "amritsar-jallianwala",
+  "block": "shape-point"
+ },
+ {
+  "entry": "amritsar-jallianwala",
+  "block": "function-burial"
+ },
+ {
+  "entry": "new-delhi",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "new-delhi",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "new-delhi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "new-delhi",
+  "block": "size-metropolis"
+ },
+ {
+  "entry": "new-delhi",
+  "block": "marker-city"
+ },
+ {
+  "entry": "new-delhi",
+  "block": "function-seat"
+ },
+ {
+  "entry": "islamabad",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "islamabad",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "islamabad",
+  "block": "shape-point"
+ },
+ {
+  "entry": "islamabad",
+  "block": "size-metropolis"
+ },
+ {
+  "entry": "islamabad",
+  "block": "marker-city"
+ },
+ {
+  "entry": "islamabad",
+  "block": "function-seat"
+ },
+ {
+  "entry": "dhaka",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "dhaka",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "dhaka",
+  "block": "shape-point"
+ },
+ {
+  "entry": "dhaka",
+  "block": "marker-city"
+ },
+ {
+  "entry": "dhaka",
+  "block": "function-seat"
+ },
+ {
+  "entry": "dhaka",
+  "block": "function-market"
+ },
+ {
+  "entry": "yan-an",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "yan-an",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "yan-an",
+  "block": "shape-point"
+ },
+ {
+  "entry": "yan-an",
+  "block": "marker-city"
+ },
+ {
+  "entry": "yan-an",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tiananmen-square",
+  "block": "form-district"
+ },
+ {
+  "entry": "tiananmen-square",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "tiananmen-square",
+  "block": "shape-area"
+ },
+ {
+  "entry": "tiananmen-square",
+  "block": "function-seat"
+ },
+ {
+  "entry": "chongqing",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "chongqing",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "chongqing",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chongqing",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chongqing",
+  "block": "function-seat"
+ },
+ {
+  "entry": "chongqing",
+  "block": "function-port"
+ },
+ {
+  "entry": "seoul-modern",
+  "block": "form-district"
+ },
+ {
+  "entry": "seoul-modern",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "seoul-modern",
+  "block": "shape-area"
+ },
+ {
+  "entry": "seoul-modern",
+  "block": "function-market"
+ },
+ {
+  "entry": "dien-bien-phu",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "dien-bien-phu",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "dien-bien-phu",
+  "block": "shape-point"
+ },
+ {
+  "entry": "dien-bien-phu",
+  "block": "marker-city"
+ },
+ {
+  "entry": "dien-bien-phu",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "jakarta",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "jakarta",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "jakarta",
+  "block": "shape-point"
+ },
+ {
+  "entry": "jakarta",
+  "block": "marker-city"
+ },
+ {
+  "entry": "jakarta",
+  "block": "function-seat"
+ },
+ {
+  "entry": "jakarta",
+  "block": "function-port"
+ },
+ {
+  "entry": "manila-bay",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "manila-bay",
+  "block": "water-salt"
+ },
+ {
+  "entry": "manila-bay",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "manila-bay",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "manila-bay",
+  "block": "shape-area"
+ },
+ {
+  "entry": "taipei",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "taipei",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "taipei",
+  "block": "shape-point"
+ },
+ {
+  "entry": "taipei",
+  "block": "marker-city"
+ },
+ {
+  "entry": "taipei",
+  "block": "function-seat"
+ },
+ {
+  "entry": "nairobi",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "nairobi",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "nairobi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "nairobi",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "nairobi",
+  "block": "marker-city"
+ },
+ {
+  "entry": "nairobi",
+  "block": "function-market"
+ },
+ {
+  "entry": "soweto",
+  "block": "form-district"
+ },
+ {
+  "entry": "soweto",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "soweto",
+  "block": "shape-area"
+ },
+ {
+  "entry": "soweto",
+  "block": "function-dwelling"
+ },
+ {
+  "entry": "robben-island",
+  "block": "form-landform"
+ },
+ {
+  "entry": "robben-island",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "robben-island",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "robben-island",
+  "block": "shape-area"
+ },
+ {
+  "entry": "robben-island",
+  "block": "function-justice"
+ },
+ {
+  "entry": "lagos",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "lagos",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "lagos",
+  "block": "shape-point"
+ },
+ {
+  "entry": "lagos",
+  "block": "marker-city"
+ },
+ {
+  "entry": "lagos",
+  "block": "function-port"
+ },
+ {
+  "entry": "kigali",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kigali",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kigali",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kigali",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kigali",
+  "block": "function-seat"
+ },
+ {
+  "entry": "accra",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "accra",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "accra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "accra",
+  "block": "marker-city"
+ },
+ {
+  "entry": "accra",
+  "block": "function-seat"
+ },
+ {
+  "entry": "accra",
+  "block": "function-port"
+ },
+ {
+  "entry": "algiers-casbah",
+  "block": "form-district"
+ },
+ {
+  "entry": "algiers-casbah",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "algiers-casbah",
+  "block": "shape-area"
+ },
+ {
+  "entry": "algiers-casbah",
+  "block": "function-dwelling"
+ },
+ {
+  "entry": "panama-canal-zone",
+  "block": "form-structure"
+ },
+ {
+  "entry": "panama-canal-zone",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "panama-canal-zone",
+  "block": "shape-point"
+ },
+ {
+  "entry": "panama-canal-zone",
+  "block": "function-port"
+ },
+ {
+  "entry": "panama-canal-zone",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "central-america",
+  "block": "form-landform"
+ },
+ {
+  "entry": "central-america",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "central-america",
+  "block": "shape-area"
+ },
+ {
+  "entry": "central-america",
+  "block": "terrain-jungle"
+ },
+ {
+  "entry": "dallas-dealey-plaza",
+  "block": "form-structure"
+ },
+ {
+  "entry": "dallas-dealey-plaza",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "dallas-dealey-plaza",
+  "block": "shape-point"
+ },
+ {
+  "entry": "dallas-dealey-plaza",
+  "block": "function-burial"
+ },
+ {
+  "entry": "cape-canaveral",
+  "block": "form-structure"
+ },
+ {
+  "entry": "cape-canaveral",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "cape-canaveral",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cape-canaveral",
+  "block": "function-learning"
+ },
+ {
+  "entry": "cuban-missile-sites",
+  "block": "form-structure"
+ },
+ {
+  "entry": "cuban-missile-sites",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "cuban-missile-sites",
+  "block": "shape-point"
+ },
+ {
+  "entry": "cuban-missile-sites",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "selma-bridge",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "selma-bridge",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "selma-bridge",
+  "block": "shape-point"
+ },
+ {
+  "entry": "selma-bridge",
+  "block": "marker-city"
+ },
+ {
+  "entry": "selma-bridge",
+  "block": "function-market"
+ },
+ {
+  "entry": "los-angeles",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "los-angeles",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "los-angeles",
+  "block": "shape-point"
+ },
+ {
+  "entry": "los-angeles",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "los-angeles",
+  "block": "marker-city"
+ },
+ {
+  "entry": "los-angeles",
+  "block": "function-market"
+ },
+ {
+  "entry": "detroit",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "detroit",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "detroit",
+  "block": "shape-point"
+ },
+ {
+  "entry": "detroit",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "detroit",
+  "block": "marker-city"
+ },
+ {
+  "entry": "detroit",
+  "block": "function-production"
+ },
+ {
+  "entry": "hollywood",
+  "block": "form-district"
+ },
+ {
+  "entry": "hollywood",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "hollywood",
+  "block": "shape-area"
+ },
+ {
+  "entry": "hollywood",
+  "block": "function-production"
+ },
+ {
+  "entry": "alaska",
+  "block": "form-landform"
+ },
+ {
+  "entry": "alaska",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "alaska",
+  "block": "shape-area"
+ },
+ {
+  "entry": "alaska",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "canberra",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "canberra",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "canberra",
+  "block": "shape-point"
+ },
+ {
+  "entry": "canberra",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "canberra",
+  "block": "marker-city"
+ },
+ {
+  "entry": "canberra",
+  "block": "function-seat"
+ },
+ {
+  "entry": "antarctica",
+  "block": "form-landform"
+ },
+ {
+  "entry": "antarctica",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "antarctica",
+  "block": "shape-area"
+ },
+ {
+  "entry": "antarctica",
+  "block": "terrain-glacier"
+ },
+ {
+  "entry": "south-pole",
+  "block": "form-structure"
+ },
+ {
+  "entry": "south-pole",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "south-pole",
+  "block": "shape-point"
+ },
+ {
+  "entry": "south-pole",
+  "block": "terrain-glacier"
+ },
+ {
+  "entry": "sea-of-tranquility",
+  "block": "form-structure"
+ },
+ {
+  "entry": "sea-of-tranquility",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "sea-of-tranquility",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kitty-hawk",
+  "block": "form-structure"
+ },
+ {
+  "entry": "kitty-hawk",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "kitty-hawk",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kitty-hawk",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "bonn",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "bonn",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "bonn",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bonn",
+  "block": "marker-city"
+ },
+ {
+  "entry": "bonn",
+  "block": "function-seat"
+ },
+ {
+  "entry": "weimar",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "weimar",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "weimar",
+  "block": "shape-point"
+ },
+ {
+  "entry": "weimar",
+  "block": "marker-city"
+ },
+ {
+  "entry": "weimar",
+  "block": "function-seat"
+ },
+ {
+  "entry": "amman",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "amman",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "amman",
+  "block": "shape-point"
+ },
+ {
+  "entry": "amman",
+  "block": "marker-city"
+ },
+ {
+  "entry": "amman",
+  "block": "function-seat"
+ },
+ {
+  "entry": "beirut",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "beirut",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "beirut",
+  "block": "shape-point"
+ },
+ {
+  "entry": "beirut",
+  "block": "marker-city"
+ },
+ {
+  "entry": "beirut",
+  "block": "function-port"
+ },
+ {
+  "entry": "beirut",
+  "block": "function-seat"
+ },
+ {
+  "entry": "brasilia",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "brasilia",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "brasilia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "brasilia",
+  "block": "size-metropolis"
+ },
+ {
+  "entry": "brasilia",
+  "block": "marker-city"
+ },
+ {
+  "entry": "brasilia",
+  "block": "function-seat"
+ },
+ {
+  "entry": "rabat",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "rabat",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "rabat",
+  "block": "shape-point"
+ },
+ {
+  "entry": "rabat",
+  "block": "marker-city"
+ },
+ {
+  "entry": "rabat",
+  "block": "function-seat"
+ },
+ {
+  "entry": "rabat",
+  "block": "function-port"
+ },
+ {
+  "entry": "tripoli-libya",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tripoli-libya",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tripoli-libya",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tripoli-libya",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tripoli-libya",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tripoli-libya",
+  "block": "function-port"
+ },
+ {
+  "entry": "sofia",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sofia",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sofia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sofia",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sofia",
+  "block": "function-seat"
+ },
+ {
+  "entry": "helsinki",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "helsinki",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "helsinki",
+  "block": "shape-point"
+ },
+ {
+  "entry": "helsinki",
+  "block": "marker-city"
+ },
+ {
+  "entry": "helsinki",
+  "block": "function-seat"
+ },
+ {
+  "entry": "helsinki",
+  "block": "function-port"
+ },
+ {
+  "entry": "oslo",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "oslo",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "oslo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "oslo",
+  "block": "marker-city"
+ },
+ {
+  "entry": "oslo",
+  "block": "function-seat"
+ },
+ {
+  "entry": "oslo",
+  "block": "function-port"
+ },
+ {
+  "entry": "bern",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "bern",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "bern",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bern",
+  "block": "marker-city"
+ },
+ {
+  "entry": "bern",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tirana",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tirana",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tirana",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tirana",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tirana",
+  "block": "function-seat"
+ },
+ {
+  "entry": "zagreb",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "zagreb",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "zagreb",
+  "block": "shape-point"
+ },
+ {
+  "entry": "zagreb",
+  "block": "marker-city"
+ },
+ {
+  "entry": "zagreb",
+  "block": "function-seat"
+ },
+ {
+  "entry": "ljubljana",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ljubljana",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ljubljana",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ljubljana",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ljubljana",
+  "block": "function-seat"
+ },
+ {
+  "entry": "minsk",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "minsk",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "minsk",
+  "block": "shape-point"
+ },
+ {
+  "entry": "minsk",
+  "block": "marker-city"
+ },
+ {
+  "entry": "minsk",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tallinn",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tallinn",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tallinn",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tallinn",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tallinn",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tallinn",
+  "block": "function-port"
+ },
+ {
+  "entry": "baku",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "baku",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "baku",
+  "block": "shape-point"
+ },
+ {
+  "entry": "baku",
+  "block": "marker-city"
+ },
+ {
+  "entry": "baku",
+  "block": "function-seat"
+ },
+ {
+  "entry": "baku",
+  "block": "function-production"
+ },
+ {
+  "entry": "baku",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "yerevan",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "yerevan",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "yerevan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "yerevan",
+  "block": "marker-city"
+ },
+ {
+  "entry": "yerevan",
+  "block": "function-seat"
+ },
+ {
+  "entry": "ulaanbaatar",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ulaanbaatar",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ulaanbaatar",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ulaanbaatar",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ulaanbaatar",
+  "block": "function-seat"
+ },
+ {
+  "entry": "kuala-lumpur",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kuala-lumpur",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kuala-lumpur",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kuala-lumpur",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kuala-lumpur",
+  "block": "function-seat"
+ },
+ {
+  "entry": "bratislava",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "bratislava",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "bratislava",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bratislava",
+  "block": "marker-city"
+ },
+ {
+  "entry": "bratislava",
+  "block": "function-seat"
+ },
+ {
+  "entry": "bratislava",
+  "block": "function-port"
+ },
+ {
+  "entry": "vichy",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "vichy",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "vichy",
+  "block": "shape-point"
+ },
+ {
+  "entry": "vichy",
+  "block": "marker-city"
+ },
+ {
+  "entry": "vichy",
+  "block": "function-leisure"
+ },
+ {
+  "entry": "vichy",
+  "block": "function-seat"
+ },
+ {
+  "entry": "changchun",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "changchun",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "changchun",
+  "block": "shape-point"
+ },
+ {
+  "entry": "changchun",
+  "block": "marker-city"
+ },
+ {
+  "entry": "changchun",
+  "block": "function-seat"
+ },
+ {
+  "entry": "karachi-port",
+  "block": "form-district"
+ },
+ {
+  "entry": "karachi-port",
+  "block": "map-tier-district"
+ },
+ {
+  "entry": "karachi-port",
+  "block": "shape-area"
+ },
+ {
+  "entry": "karachi-port",
+  "block": "function-market"
+ },
+ {
+  "entry": "karachi-port",
+  "block": "terrain-coast"
+ },
+ {
   "entry": "seleucia-pieria",
   "block": "terrain-coast"
  },

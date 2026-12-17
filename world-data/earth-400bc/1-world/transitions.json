@@ -3587,5 +3587,480 @@
    "cape-colony-british"
   ],
   "event": "british-take-the-cape"
+ },
+ {
+  "kind": "succession",
+  "date": "1917-03-16",
+  "before": [
+   "russian-empire"
+  ],
+  "after": [
+   "russian-provisional-republic"
+  ],
+  "event": "february-revolution-russia"
+ },
+ {
+  "kind": "succession",
+  "date": "1917-11-08",
+  "before": [
+   "russian-provisional-republic"
+  ],
+  "after": [
+   "russian-sfsr"
+  ],
+  "event": "october-revolution"
+ },
+ {
+  "kind": "succession",
+  "date": "1922-12-30",
+  "before": [
+   "russian-sfsr"
+  ],
+  "after": [
+   "soviet-union"
+  ],
+  "event": "formation-of-the-ussr"
+ },
+ {
+  "kind": "succession",
+  "date": "1991-12-26",
+  "before": [
+   "soviet-union"
+  ],
+  "after": [
+   "russian-federation"
+  ],
+  "event": "dissolution-of-the-soviet-union"
+ },
+ {
+  "kind": "succession",
+  "date": "1918-11-10",
+  "before": [
+   "german-empire"
+  ],
+  "after": [
+   "weimar-republic"
+  ],
+  "event": "german-revolution-1918"
+ },
+ {
+  "kind": "succession",
+  "date": "1933-01-31",
+  "before": [
+   "weimar-republic"
+  ],
+  "after": [
+   "nazi-germany"
+  ],
+  "event": "hitler-appointed-chancellor"
+ },
+ {
+  "kind": "succession",
+  "date": "1945-05-09",
+  "before": [
+   "nazi-germany"
+  ],
+  "after": [
+   "allied-occupied-germany"
+  ],
+  "event": "german-surrender-1945"
+ },
+ {
+  "kind": "succession",
+  "date": "1949-05-23",
+  "before": [
+   "allied-occupied-germany"
+  ],
+  "after": [
+   "west-germany"
+  ],
+  "event": "basic-law-1949"
+ },
+ {
+  "kind": "merger",
+  "date": "1990-10-03",
+  "before": [
+   "west-germany",
+   "east-germany"
+  ],
+  "after": [
+   "reunified-germany"
+  ],
+  "event": "german-reunification"
+ },
+ {
+  "kind": "succession",
+  "date": "1922-12-06",
+  "before": [
+   "united-kingdom"
+  ],
+  "after": [
+   "uk-gbni"
+  ],
+  "event": "anglo-irish-treaty"
+ },
+ {
+  "kind": "succession",
+  "date": "1940-07-11",
+  "before": [
+   "third-french-republic"
+  ],
+  "after": [
+   "vichy-france"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1944-08-25",
+  "before": [
+   "vichy-france"
+  ],
+  "after": [
+   "provisional-government-of-france"
+  ],
+  "event": "liberation-of-paris"
+ },
+ {
+  "kind": "succession",
+  "date": "1946-10-27",
+  "before": [
+   "provisional-government-of-france"
+  ],
+  "after": [
+   "fourth-french-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1958-10-05",
+  "before": [
+   "fourth-french-republic"
+  ],
+  "after": [
+   "fifth-french-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1931-04-15",
+  "before": [
+   "kingdom-of-spain"
+  ],
+  "after": [
+   "second-spanish-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1975-11-22",
+  "before": [
+   "spanish-state"
+  ],
+  "after": [
+   "kingdom-of-spain-restored"
+  ],
+  "event": "death-of-franco"
+ },
+ {
+  "kind": "succession",
+  "date": "1926-05-28",
+  "before": [
+   "portuguese-first-republic"
+  ],
+  "after": [
+   "estado-novo-portugal"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1924-03-26",
+  "before": [
+   "kingdom-of-greece"
+  ],
+  "after": [
+   "second-hellenic-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1935-11-25",
+  "before": [
+   "second-hellenic-republic"
+  ],
+  "after": [
+   "kingdom-of-greece-restored"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1967-04-21",
+  "before": [
+   "kingdom-of-greece-restored"
+  ],
+  "after": [
+   "greek-junta"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1974-07-24",
+  "before": [
+   "greek-junta"
+  ],
+  "after": [
+   "third-hellenic-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1914-12-19",
+  "before": [
+   "khedivate-of-egypt"
+  ],
+  "after": [
+   "sultanate-of-egypt"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1922-03-16",
+  "before": [
+   "sultanate-of-egypt"
+  ],
+  "after": [
+   "kingdom-of-egypt"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1953-06-18",
+  "before": [
+   "kingdom-of-egypt"
+  ],
+  "after": [
+   "republic-of-egypt"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1947-08-14",
+  "before": [
+   "british-raj"
+  ],
+  "after": [
+   "pakistan"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1947-05-03",
+  "before": [
+   "empire-of-japan"
+  ],
+  "after": [
+   "japan-modern"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1908-11-15",
+  "before": [
+   "congo-free-state"
+  ],
+  "after": [
+   "belgian-congo"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1960-06-30",
+  "before": [
+   "belgian-congo"
+  ],
+  "after": [
+   "congo-kinshasa"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1910-05-31",
+  "before": [
+   "cape-colony-british"
+  ],
+  "after": [
+   "union-of-south-africa"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1961-05-31",
+  "before": [
+   "union-of-south-africa"
+  ],
+  "after": [
+   "republic-of-south-africa"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1962-07-05",
+  "before": [
+   "french-algeria"
+  ],
+  "after": [
+   "republic-of-algeria"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1907-09-26",
+  "before": [
+   "new-zealand-colony"
+  ],
+  "after": [
+   "dominion-of-new-zealand"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1956-01-01",
+  "before": [
+   "anglo-egyptian-sudan"
+  ],
+  "after": [
+   "republic-of-sudan"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1993-01-01",
+  "before": [
+   "czechoslovakia"
+  ],
+  "after": [
+   "czech-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1932-06-25",
+  "before": [
+   "rattanakosin-kingdom"
+  ],
+  "after": [
+   "kingdom-of-thailand"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1926-06-10",
+  "before": [
+   "emirate-of-afghanistan"
+  ],
+  "after": [
+   "kingdom-of-afghanistan"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1889-11-16",
+  "before": [
+   "empire-of-brazil"
+  ],
+  "after": [
+   "republic-of-brazil"
+  ],
+  "event": "proclamation-of-the-republic-of-brazil"
+ },
+ {
+  "kind": "succession",
+  "date": "1910-08-30",
+  "before": [
+   "korean-empire"
+  ],
+  "after": [
+   "korea-under-japan"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1992-04-28",
+  "before": [
+   "socialist-yugoslavia"
+  ],
+  "after": [
+   "fr-yugoslavia"
+  ],
+  "event": "breakup-of-yugoslavia"
+ },
+ {
+  "kind": "succession",
+  "date": "1989-12-31",
+  "before": [
+   "polish-peoples-republic"
+  ],
+  "after": [
+   "third-polish-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1989-10-23",
+  "before": [
+   "hungarian-peoples-republic"
+  ],
+  "after": [
+   "republic-of-hungary"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1969-09-01",
+  "before": [
+   "kingdom-of-libya"
+  ],
+  "after": [
+   "libyan-arab-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1946-09-15",
+  "before": [
+   "kingdom-of-bulgaria"
+  ],
+  "after": [
+   "republic-of-bulgaria"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1946-06-19",
+  "before": [
+   "kingdom-of-italy-1861"
+  ],
+  "after": [
+   "italian-republic"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1949-04-18",
+  "before": [
+   "ireland-eire"
+  ],
+  "after": [
+   "republic-of-ireland"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1937-12-29",
+  "before": [
+   "irish-free-state"
+  ],
+  "after": [
+   "ireland-eire"
+  ]
  }
 ]
