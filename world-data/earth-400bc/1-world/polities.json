@@ -12203,5 +12203,345 @@
     "entry": "pure-land-buddhism"
    }
   }
+ },
+ {
+  "key": "tokugawa-shogunate",
+  "type": "state",
+  "title": "Tokugawa Shogunate (Edo bakufu)",
+  "time": "1603-03-24..1867-11-09",
+  "summary": "Military government of the Tokugawa shoguns at Edo, which kept Japan at peace for over two and a half centuries, closed it to most foreign contact in the 1630s and kept the daimyo under control.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "edo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tokugawa-bakufu"
+   }
+  }
+ },
+ {
+  "key": "later-jin-state",
+  "type": "state",
+  "title": "Later Jin",
+  "time": "1616-02-17..1636-05-14",
+  "summary": "Jurchen state founded by Nurhaci in Manchuria, which took Liaodong from the Ming and became the Qing in 1636.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mukden"
+     },
+     "time": "1625.."
+    }
+   ],
+   "government_type": {
+    "entry": "banner-monarchy"
+   }
+  }
+ },
+ {
+  "key": "qing-dynasty",
+  "type": "state",
+  "title": "Great Qing",
+  "time": "1636-05-15..1912-02-12",
+  "summary": "Manchu dynasty that took Beijing in 1644, conquered China and Inner Asia, and ruled until the abdication of the last emperor in 1912.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mukden"
+     },
+     "time": "1636-05-15..1644-10-29"
+    },
+    {
+     "value": {
+      "entry": "dadu"
+     },
+     "time": "1644-10-30.."
+    }
+   ],
+   "government_type": {
+    "entry": "banner-monarchy"
+   }
+  }
+ },
+ {
+  "key": "shun-dynasty",
+  "type": "state",
+  "title": "Great Shun",
+  "time": "1644-04-26..1644-06-05",
+  "summary": "Short regime of the rebel Li Zicheng, who had proclaimed the Shun in Xi'an in February 1644, took Beijing in April 1644 and was beaten at Shanhai Pass by Wu Sangui and the Manchus.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dadu"
+     },
+     "time": "1644-04-26.."
+    }
+   ],
+   "government_type": {
+    "entry": "gunpowder-empire-rule"
+   }
+  }
+ },
+ {
+  "key": "southern-ming",
+  "type": "state",
+  "title": "Southern Ming",
+  "time": "1644-06-19..1662-06-01",
+  "summary": "Ming remnant regimes in the south under the princes Hongguang, Longwu and Yongli, which fell back before the Qing and ended with Yongli's death in Burma.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jinling"
+     },
+     "time": "1644-06-19..1645-06-16"
+    }
+   ],
+   "government_type": {
+    "entry": "gunpowder-empire-rule"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-tungning",
+  "type": "state",
+  "title": "Kingdom of Tungning",
+  "time": "1662-02-01..1683-08",
+  "summary": "Ming loyalist state of Zheng Chenggong and his heirs on Taiwan, which took the island from the Dutch and was taken by the Qing admiral Shi Lang.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "fort-zeelandia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "maratha-kingdom",
+  "type": "state",
+  "title": "Maratha Kingdom",
+  "time": "1674-06-06..1818-06-03",
+  "summary": "Hindu kingdom founded by Shivaji in the western Deccan, which became a great confederacy against the Mughals.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "raigad"
+     },
+     "time": "1674-06-06.."
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "alaouite-sultanate",
+  "type": "state",
+  "title": "Alaouite Sultanate of Morocco",
+  "time": "1666-06-06..",
+  "summary": "Sharifian state of the Alaouite dynasty, which took Fez in 1666 and has ruled Morocco since.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "meknes"
+     },
+     "time": "1672-04-10.."
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "sultanate-of-aceh",
+  "type": "state",
+  "title": "Sultanate of Aceh",
+  "time": "1496..1903",
+  "summary": "Muslim sultanate at the northern tip of Sumatra, a pepper power and a centre of Islamic learning that fought the Portuguese at Malacca.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "sultanate-of-mataram",
+  "type": "state",
+  "title": "Sultanate of Mataram",
+  "time": "1586..1755-02-13",
+  "summary": "Javanese Muslim kingdom of central Java, which under Sultan Agung ruled most of the island and fought the Dutch at Batavia.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-ndongo-and-matamba",
+  "type": "state",
+  "title": "Ndongo and Matamba",
+  "time": "c.1515..1744",
+  "summary": "Mbundu kingdom of central Angola, where Queen Nzinga resisted Portugal and built a new state at Matamba.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "cossack-hetmanate",
+  "type": "state",
+  "title": "Zaporozhian Host (Cossack Hetmanate)",
+  "time": "1648-05-16..1764-11-21",
+  "summary": "Cossack state of the Dnieper which Khmelnytsky founded in 1648, which accepted the tsar's protection in 1654 and was gradually absorbed by Russia.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chyhyryn"
+     },
+     "time": "1648-05-16..1668"
+    },
+    {
+     "value": {
+      "entry": "baturyn"
+     },
+     "time": "1669.."
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "new-france",
+  "type": "state",
+  "title": "New France",
+  "time": "1608-07-03..1763-02-10",
+  "summary": "French possessions on the St Lawrence, Great Lakes and Mississippi, founded by Champlain at Quebec.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "quebec"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "english-america",
+  "type": "state",
+  "title": "English colonies in America",
+  "time": "1607-05-14..1776-07-04",
+  "summary": "The English settlements on the Atlantic coast of North America and the Caribbean, from Jamestown and Plymouth to Pennsylvania and Barbados.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jamestown"
+     },
+     "time": "1607-05-14..1699"
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "new-netherland",
+  "type": "state",
+  "title": "New Netherland",
+  "time": "1624..1664-09-08",
+  "summary": "Dutch trading colony on the Hudson and Delaware, with New Amsterdam as its capital, taken by the English in 1664.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "new-amsterdam"
+     },
+     "time": "1625..1664-09-08"
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "dutch-cape-colony",
+  "type": "state",
+  "title": "Dutch Cape Colony",
+  "time": "1652-04-06..1806-01-18",
+  "summary": "Settlement of the Dutch East India Company at the Cape of Good Hope, which grew from a victualling station into a colony of farmers and slaves.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cape-town"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "dutch-east-indies-voc",
+  "type": "state",
+  "title": "Dutch East Indies of the VOC",
+  "time": "1619-05-30..1799-12-31",
+  "summary": "Possessions of the Dutch East India Company in the Indonesian archipelago and Ceylon, ruled from Batavia by a governor-general.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "batavia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
  }
 ]

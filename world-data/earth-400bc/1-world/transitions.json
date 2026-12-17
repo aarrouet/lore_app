@@ -3289,5 +3289,49 @@
    "principality-of-transylvania"
   ],
   "event": "treaty-of-speyer"
+ },
+ {
+  "kind": "succession",
+  "date": "1636-05-15",
+  "before": [
+   "later-jin-state"
+  ],
+  "after": [
+   "qing-dynasty"
+  ],
+  "event": "proclamation-of-the-qing"
+ },
+ {
+  "kind": "succession",
+  "date": "1644-04-26",
+  "before": [
+   "ming-dynasty"
+  ],
+  "after": [
+   "shun-dynasty"
+  ],
+  "event": "li-zicheng-takes-beijing"
+ },
+ {
+  "kind": "absorption",
+  "date": "1683-09-01",
+  "before": [
+   "kingdom-of-tungning"
+  ],
+  "after": [
+   "qing-dynasty"
+  ],
+  "event": "qing-conquest-of-taiwan"
+ },
+ {
+  "kind": "succession",
+  "date": "1603-03-24",
+  "before": [
+   "unification-regime-of-japan"
+  ],
+  "after": [
+   "tokugawa-shogunate"
+  ],
+  "event": "tokugawa-shogunate-founded"
  }
 ]

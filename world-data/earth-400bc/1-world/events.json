@@ -88317,5 +88317,4036 @@
     "result": "lost"
    }
   ]
+ },
+ {
+  "key": "seventeenth-century-ad",
+  "type": "era",
+  "title": "The Seventeenth Century AD",
+  "time": "1601..1700",
+  "summary": "The century of the Thirty Years' War and the English revolution, of Louis XIV, Rembrandt and Newton, of the Qing conquest of China and the Tokugawa peace in Japan, and of the Dutch and English colonies in North America.",
+  "importance": 10
+ },
+ {
+  "key": "scientific-revolution",
+  "type": "era",
+  "title": "Scientific Revolution",
+  "time": "1543..1687",
+  "summary": "Change in the study of nature from Copernicus's heliocentric theory and Vesalius's anatomy through Galileo, Kepler and Descartes to Newton's Principia.",
+  "importance": 9
+ },
+ {
+  "key": "general-crisis-of-the-seventeenth-century",
+  "type": "era",
+  "title": "General crisis of the seventeenth century",
+  "time": "1618..1680",
+  "summary": "Years of war, revolt, cold winters and falling population in much of Europe and Asia, from the Thirty Years' War to the English revolution and the fall of the Ming.",
+  "importance": 7
+ },
+ {
+  "key": "dutch-golden-age",
+  "type": "era",
+  "title": "Dutch Golden Age",
+  "time": "1581..1672",
+  "summary": "Century in which the Dutch Republic led Europe in trade, painting, science and tolerance, until the disaster year of 1672.",
+  "importance": 8
+ },
+ {
+  "key": "ming-qing-transition",
+  "type": "era",
+  "title": "Ming-Qing transition",
+  "time": "1618..1683",
+  "summary": "Wars of the Manchu conquest of China and the resistance of the Southern Ming, rebels and loyalists.",
+  "importance": 8
+ },
+ {
+  "key": "edo-period",
+  "type": "era",
+  "title": "Edo period",
+  "time": "1603-03-24..1868-10-23",
+  "summary": "Age of the Tokugawa shoguns at Edo, an era of peace, urban growth and a closed country in Japan.",
+  "importance": 8
+ },
+ {
+  "key": "age-of-louis-xiv",
+  "type": "era",
+  "title": "Age of Louis XIV",
+  "time": "1643-05-15..1715-09-01",
+  "summary": "Reign of the Sun King in France, the model of absolute monarchy and the leading power of Europe.",
+  "importance": 8
+ },
+ {
+  "key": "time-of-troubles-russia",
+  "type": "era",
+  "title": "Time of Troubles (Russia)",
+  "time": "1598-02-27..1613-03-03",
+  "summary": "Years of famine, pretenders and Polish and Swedish intervention in Russia between the end of the Rurikids and the election of Michael Romanov.",
+  "importance": 7
+ },
+ {
+  "key": "defenestration-of-prague",
+  "type": "event",
+  "title": "Defenestration of Prague",
+  "time": "1618-05-23",
+  "summary": "Bohemian Protestant nobles threw two imperial governors and their secretary out of a window of Prague Castle, which began the Bohemian revolt and the Thirty Years' War.",
+  "importance": 8,
+  "location": "prague-castle",
+  "sides": [
+   {
+    "name": "Bohemian estates",
+    "result": "won"
+   },
+   {
+    "name": "Imperial governors",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "thirty-years-war",
+  "type": "event",
+  "title": "Thirty Years' War",
+  "time": "1618-05-23..1648-10-24",
+  "summary": "Series of wars in the Empire, which began as the Bohemian revolt and widened into a general European struggle between the Habsburgs and their enemies, Sweden and France; some five to eight million people died, and the war ended with the peace of Westphalia.",
+  "importance": 10,
+  "location": "bohemia",
+  "participants": [
+   {
+    "key": "ferdinand-ii-hre",
+    "role": "emperor",
+    "side": "Habsburgs",
+    "outcome": "won"
+   },
+   {
+    "key": "ferdinand-iii-hre",
+    "role": "emperor",
+    "side": "Habsburgs"
+   },
+   {
+    "key": "gustavus-adolphus",
+    "role": "king",
+    "side": "Sweden"
+   },
+   {
+    "key": "richelieu",
+    "role": "minister",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "wallenstein",
+    "role": "general",
+    "side": "Habsburgs"
+   },
+   {
+    "key": "tilly",
+    "role": "general",
+    "side": "Catholic League"
+   },
+   {
+    "key": "maximilian-of-bavaria",
+    "role": "elector",
+    "side": "Catholic League"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Habsburgs and Catholic League",
+    "result": "lost"
+   },
+   {
+    "name": "Protestants, Sweden and France",
+    "result": "won"
+   }
+  ],
+  "causes": [
+   "defenestration-of-prague"
+  ]
+ },
+ {
+  "key": "battle-of-the-white-mountain",
+  "type": "event",
+  "title": "Battle of the White Mountain",
+  "time": "1620-11-08",
+  "summary": "The imperial and League army under Tilly and Bucquoy beat the Bohemian army outside Prague in about an hour, ending the revolt; the Protestant nobles were executed or exiled, and the Habsburgs took Bohemia.",
+  "importance": 8,
+  "location": "white-mountain",
+  "parent": "thirty-years-war",
+  "participants": [
+   {
+    "key": "tilly",
+    "role": "general",
+    "side": "Catholic League",
+    "outcome": "won"
+   },
+   {
+    "key": "frederick-v-palatine",
+    "role": "king of Bohemia",
+    "side": "Bohemians",
+    "outcome": "lost"
+   },
+   {
+    "key": "ferdinand-ii-hre",
+    "role": "emperor",
+    "side": "Habsburgs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Imperial and League army",
+    "result": "won",
+    "forces": 28000
+   },
+   {
+    "name": "Bohemian army",
+    "result": "lost",
+    "forces": 21000
+   }
+  ]
+ },
+ {
+  "key": "edict-of-restitution",
+  "type": "event",
+  "title": "Edict of Restitution",
+  "time": "1629-03-28",
+  "summary": "Ferdinand II ordered the return of all church lands taken by Protestants since 1555, which turned the German Protestants against him.",
+  "importance": 6,
+  "location": "vienna",
+  "parent": "thirty-years-war",
+  "participants": [
+   {
+    "key": "ferdinand-ii-hre",
+    "role": "emperor",
+    "side": "Habsburgs"
+   }
+  ]
+ },
+ {
+  "key": "magdeburg-massacre",
+  "type": "event",
+  "title": "Magdeburg massacre",
+  "time": "1631-05-20",
+  "summary": "Imperial and League troops under Tilly stormed Magdeburg, which had gone over to the Swedes; the city burned and most of its 25,000 people died, which became the great symbol of the war's horror.",
+  "importance": 7,
+  "location": "magdeburg",
+  "parent": "thirty-years-war",
+  "participants": [
+   {
+    "key": "tilly",
+    "role": "general",
+    "side": "Catholic League",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-breitenfeld-1631",
+  "type": "event",
+  "title": "Battle of Breitenfeld (1631)",
+  "time": "1631-09-17",
+  "summary": "Gustavus Adolphus and the Saxons beat Tilly's army with mobile field guns and flexible infantry columns, the first great Protestant victory of the war.",
+  "importance": 8,
+  "location": "breitenfeld",
+  "parent": "thirty-years-war",
+  "participants": [
+   {
+    "key": "gustavus-adolphus",
+    "role": "king",
+    "side": "Sweden",
+    "outcome": "won"
+   },
+   {
+    "key": "tilly",
+    "role": "general",
+    "side": "Catholic League",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Swedes and Saxons",
+    "result": "won",
+    "forces": 40000
+   },
+   {
+    "name": "Imperial and League army",
+    "result": "lost",
+    "forces": 35000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lutzen",
+  "type": "event",
+  "title": "Battle of Lützen",
+  "time": "1632-11-16",
+  "summary": "The Swedes beat Wallenstein's army in fog, but Gustavus Adolphus was killed leading a cavalry charge.",
+  "importance": 8,
+  "location": "lutzen",
+  "parent": "thirty-years-war",
+  "participants": [
+   {
+    "key": "gustavus-adolphus",
+    "role": "king",
+    "side": "Sweden",
+    "outcome": "won"
+   },
+   {
+    "key": "wallenstein",
+    "role": "general",
+    "side": "Habsburgs",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Swedes",
+    "result": "won",
+    "forces": 19000
+   },
+   {
+    "name": "Imperial army",
+    "result": "lost",
+    "forces": 19000
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-wallenstein",
+  "type": "event",
+  "title": "Murder of Wallenstein at Eger",
+  "time": "1634-02-25",
+  "summary": "Wallenstein, suspected of treason with the Swedes, was killed by Irish and Scottish officers of his own army at Eger.",
+  "importance": 6,
+  "location": "bohemia",
+  "parent": "thirty-years-war",
+  "participants": [
+   {
+    "key": "wallenstein",
+    "role": "victim",
+    "outcome": "lost"
+   },
+   {
+    "key": "ferdinand-ii-hre",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-rocroi",
+  "type": "event",
+  "title": "Battle of Rocroi",
+  "time": "1643-05-19",
+  "summary": "The young Duke of Enghien, the future Great Condé, beat the Spanish tercios in the Ardennes, five days after Louis XIII's death; it ended the myth of Spanish infantry.",
+  "importance": 7,
+  "location": "rocroi",
+  "parent": "thirty-years-war",
+  "participants": [
+   {
+    "key": "conde-grand",
+    "role": "commander",
+    "side": "France",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won",
+    "forces": 23000
+   },
+   {
+    "name": "Spain",
+    "result": "lost",
+    "forces": 27000
+   }
+  ]
+ },
+ {
+  "key": "peace-of-westphalia",
+  "type": "event",
+  "title": "Peace of Westphalia",
+  "time": "1648-10-24",
+  "summary": "Treaties signed at Münster and Osnabrück that ended the Thirty Years' War: Sweden and France took territory, the Dutch and Swiss independence was recognised, Calvinism was put on a level with Lutheranism and Catholicism, and the princes of the Empire gained near-sovereignty.",
+  "importance": 10,
+  "location": "osnabruck",
+  "parent": "thirty-years-war",
+  "participants": [
+   {
+    "key": "ferdinand-iii-hre",
+    "role": "emperor",
+    "side": "Habsburgs"
+   },
+   {
+    "key": "christina-of-sweden",
+    "role": "queen",
+    "side": "Sweden",
+    "outcome": "won"
+   },
+   {
+    "key": "axel-oxenstierna",
+    "role": "chancellor",
+    "side": "Sweden",
+    "outcome": "won"
+   },
+   {
+    "key": "mazarin",
+    "role": "minister",
+    "side": "France",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Habsburgs",
+    "result": "lost"
+   },
+   {
+    "name": "Sweden",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-munster-dutch",
+  "type": "event",
+  "title": "Peace of Münster between Spain and the Dutch",
+  "time": "1648-01-30",
+  "summary": "Spain recognised the independence of the Dutch Republic after eighty years of war.",
+  "importance": 8,
+  "location": "netherlands",
+  "participants": [
+   {
+    "key": "william-ii-of-orange",
+    "role": "stadtholder",
+    "side": "Dutch Republic",
+    "outcome": "won"
+   },
+   {
+    "key": "philip-iv-of-spain",
+    "role": "king",
+    "side": "Spain",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Dutch Republic",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "twelve-years-truce",
+  "type": "event",
+  "title": "Twelve Years' Truce",
+  "time": "1609-04-09",
+  "summary": "Spain and the Dutch Republic agreed a truce that gave the Dutch de facto recognition and let them trade in peace until 1621.",
+  "importance": 7,
+  "location": "netherlands",
+  "participants": [
+   {
+    "key": "maurice-of-nassau",
+    "role": "stadtholder",
+    "side": "Dutch Republic"
+   },
+   {
+    "key": "johan-van-oldenbarnevelt",
+    "role": "advocate",
+    "side": "Dutch Republic",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Dutch Republic",
+    "result": "won"
+   },
+   {
+    "name": "Spain"
+   }
+  ]
+ },
+ {
+  "key": "synod-of-dort",
+  "type": "event",
+  "title": "Synod of Dort",
+  "time": "1618-11-13..1619-05-09",
+  "summary": "Reformed church synod of the Dutch Republic with foreign delegates, which condemned the Remonstrants (Arminians) and set the five points of Calvinism.",
+  "importance": 6,
+  "location": "holland",
+  "participants": [
+   {
+    "key": "maurice-of-nassau",
+    "role": "stadtholder"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-oldenbarnevelt",
+  "type": "event",
+  "title": "Execution of Oldenbarnevelt",
+  "time": "1619-05-13",
+  "summary": "Maurice of Nassau had the Land's Advocate tried and beheaded at The Hague after the Remonstrant dispute.",
+  "importance": 6,
+  "location": "the-hague",
+  "participants": [
+   {
+    "key": "johan-van-oldenbarnevelt",
+    "role": "victim",
+    "outcome": "lost"
+   },
+   {
+    "key": "maurice-of-nassau",
+    "role": "stadtholder",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "lasting-peace-vienna-1606",
+  "type": "event",
+  "title": "Peace of Zsitvatorok",
+  "time": "1606-11-11",
+  "summary": "Treaty between the Habsburgs and Ottomans ending the Long Turkish War, which ended the yearly tribute to the sultan and recognised the emperor as his equal.",
+  "importance": 6,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "rudolf-ii-hre",
+    "role": "emperor",
+    "side": "Habsburgs"
+   },
+   {
+    "key": "ahmed-i",
+    "role": "sultan",
+    "side": "Ottomans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Habsburgs"
+   },
+   {
+    "name": "Ottomans"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-la-rochelle",
+  "type": "event",
+  "title": "Siege of La Rochelle",
+  "time": "1627-09-10..1628-10-28",
+  "summary": "Louis XIII and Richelieu besieged the Huguenot stronghold, closing the harbour with a mole, and starved the city into surrender; most of its people died.",
+  "importance": 7,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "louis-xiii",
+    "role": "king",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "richelieu",
+    "role": "minister",
+    "side": "France",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royal army",
+    "result": "won"
+   },
+   {
+    "name": "Huguenots of La Rochelle",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "day-of-the-dupes",
+  "type": "event",
+  "title": "Day of the Dupes",
+  "time": "1630-11-11",
+  "summary": "Marie de' Medici and her allies thought they had brought down Richelieu, but Louis XIII confirmed him and exiled the queen mother.",
+  "importance": 5,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "richelieu",
+    "role": "minister",
+    "outcome": "won"
+   },
+   {
+    "key": "marie-de-medici",
+    "role": "queen mother",
+    "outcome": "lost"
+   },
+   {
+    "key": "louis-xiii",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "the-fronde",
+  "type": "event",
+  "title": "The Fronde",
+  "time": "1648-08-26..1653-07-31",
+  "summary": "Series of revolts of the Parlement of Paris and the great nobles against Mazarin and the regency, in the minority of Louis XIV, which failed and strengthened absolute monarchy.",
+  "importance": 8,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "mazarin",
+    "role": "minister",
+    "side": "Crown",
+    "outcome": "won"
+   },
+   {
+    "key": "anne-of-austria",
+    "role": "regent",
+    "side": "Crown",
+    "outcome": "won"
+   },
+   {
+    "key": "conde-grand",
+    "role": "prince",
+    "side": "Frondeurs",
+    "outcome": "lost"
+   },
+   {
+    "key": "turenne",
+    "role": "marshal"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crown",
+    "result": "won"
+   },
+   {
+    "name": "Frondeurs",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-the-pyrenees",
+  "type": "event",
+  "title": "Peace of the Pyrenees",
+  "time": "1659-11-07",
+  "summary": "Treaty that ended the war between France and Spain, gave Roussillon and Artois to France and arranged the marriage of Louis XIV to the Spanish Infanta Maria Theresa.",
+  "importance": 7,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "mazarin",
+    "role": "minister",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "philip-iv-of-spain",
+    "role": "king",
+    "side": "Spain"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "louis-xiv-personal-rule",
+  "type": "event",
+  "title": "Louis XIV takes personal rule",
+  "time": "1661-03-10",
+  "summary": "On the death of Mazarin Louis XIV announced that he would be his own first minister, and began the personal rule that lasted 54 years.",
+  "importance": 7,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "louis-xiv",
+    "role": "king",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "building-of-versailles",
+  "type": "event",
+  "title": "Building of Versailles",
+  "time": "1661..1710",
+  "summary": "Louis XIV had the hunting lodge turned into the vast palace and gardens of Versailles by Le Vau, Le Brun and Le Nôtre, where the court lived from 1682.",
+  "importance": 7,
+  "location": "versailles",
+  "participants": [
+   {
+    "key": "louis-xiv",
+    "role": "patron"
+   },
+   {
+    "key": "le-brun",
+    "role": "decorator"
+   },
+   {
+    "key": "le-notre",
+    "role": "gardener"
+   }
+  ]
+ },
+ {
+  "key": "war-of-devolution",
+  "type": "event",
+  "title": "War of Devolution",
+  "time": "1667-05-24..1668-05-02",
+  "summary": "Louis XIV claimed the Spanish Netherlands in the name of his wife and took Lille and Flanders, until the Triple Alliance forced the Peace of Aix-la-Chapelle.",
+  "importance": 5,
+  "location": "netherlands",
+  "participants": [
+   {
+    "key": "louis-xiv",
+    "role": "king",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "turenne",
+    "role": "marshal",
+    "side": "France",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "franco-dutch-war",
+  "type": "event",
+  "title": "Franco-Dutch War",
+  "time": "1672-04-06..1678-08-10",
+  "summary": "Louis XIV invaded the Dutch Republic, whose land was saved by flooding the polders; the war made William of Orange stadtholder and spread across Europe until the treaties of Nijmegen.",
+  "importance": 8,
+  "location": "netherlands",
+  "participants": [
+   {
+    "key": "louis-xiv",
+    "role": "king",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "william-iii",
+    "role": "stadtholder",
+    "side": "Dutch Republic"
+   },
+   {
+    "key": "turenne",
+    "role": "marshal",
+    "side": "France"
+   },
+   {
+    "key": "michiel-de-ruyter",
+    "role": "admiral",
+    "side": "Dutch Republic"
+   },
+   {
+    "key": "johan-de-witt",
+    "role": "grand pensionary",
+    "side": "Dutch Republic",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France and England"
+   },
+   {
+    "name": "Dutch Republic and allies"
+   }
+  ]
+ },
+ {
+  "key": "rampjaar-murder-of-the-de-witts",
+  "type": "event",
+  "title": "Murder of the De Witt brothers",
+  "time": "1672-08-20",
+  "summary": "In the disaster year, a mob at The Hague lynched Johan de Witt and his brother Cornelis, after which William III held power for thirty years.",
+  "importance": 6,
+  "location": "the-hague",
+  "participants": [
+   {
+    "key": "johan-de-witt",
+    "role": "victim",
+    "outcome": "lost"
+   },
+   {
+    "key": "william-iii",
+    "role": "stadtholder",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "revocation-of-the-edict-of-nantes",
+  "type": "event",
+  "title": "Revocation of the Edict of Nantes",
+  "time": "1685-10-22",
+  "summary": "Louis XIV withdrew the toleration granted to Protestants in 1598 by the Edict of Fontainebleau; Huguenot churches were destroyed, and some 200,000 people fled to the Netherlands, England, Prussia and America.",
+  "importance": 8,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "louis-xiv",
+    "role": "king"
+   },
+   {
+    "key": "madame-de-maintenon",
+    "role": "adviser"
+   }
+  ]
+ },
+ {
+  "key": "nine-years-war",
+  "type": "event",
+  "title": "Nine Years' War",
+  "time": "1688-09-24..1697-09-20",
+  "summary": "War of the League of Augsburg: France fought England, the Dutch, the Empire and Spain over the Palatinate and the English succession, ending with the Peace of Ryswick.",
+  "importance": 7,
+  "location": "netherlands",
+  "participants": [
+   {
+    "key": "louis-xiv",
+    "role": "king",
+    "side": "France"
+   },
+   {
+    "key": "william-iii",
+    "role": "king",
+    "side": "Grand Alliance"
+   },
+   {
+    "key": "leopold-i-hre",
+    "role": "emperor",
+    "side": "Grand Alliance"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France"
+   },
+   {
+    "name": "Grand Alliance"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-james-i",
+  "type": "event",
+  "title": "Union of the Crowns",
+  "time": "1603-04-04",
+  "summary": "On the death of Elizabeth I the king of Scots James VI inherited the English crown as James I, joining the two kingdoms in one person while each kept its own parliament.",
+  "importance": 7,
+  "location": "london",
+  "participants": [
+   {
+    "key": "james-i-of-england",
+    "role": "king",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "gunpowder-plot",
+  "type": "event",
+  "title": "Gunpowder Plot",
+  "time": "1605-11-15",
+  "summary": "A group of Catholic conspirators planned to blow up Parliament and the king at its opening; the plot was found the night before and Guy Fawkes was arrested.",
+  "importance": 6,
+  "location": "whitehall",
+  "participants": [
+   {
+    "key": "james-i-of-england",
+    "role": "king",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "king-james-bible",
+  "type": "event",
+  "title": "King James Bible",
+  "time": "1611",
+  "summary": "Translation of the Bible into English made by about fifty scholars under James I, which shaped English prose.",
+  "importance": 7,
+  "location": "london",
+  "participants": [
+   {
+    "key": "james-i-of-england",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "english-civil-wars",
+  "type": "event",
+  "title": "English Civil Wars",
+  "time": "1642-09-01..1651-09-13",
+  "summary": "Three wars between King Charles I and then Charles II and the Parliament and Scots, over taxation, religion and sovereignty, in which the king was beaten and executed and a republic was set up.",
+  "importance": 10,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "charles-i-of-england",
+    "role": "king",
+    "side": "Royalists",
+    "outcome": "lost"
+   },
+   {
+    "key": "oliver-cromwell",
+    "role": "commander",
+    "side": "Parliament",
+    "outcome": "won"
+   },
+   {
+    "key": "thomas-fairfax",
+    "role": "commander",
+    "side": "Parliament",
+    "outcome": "won"
+   },
+   {
+    "key": "prince-rupert",
+    "role": "commander",
+    "side": "Royalists",
+    "outcome": "lost"
+   },
+   {
+    "key": "john-pym",
+    "role": "leader",
+    "side": "Parliament"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royalists",
+    "result": "lost"
+   },
+   {
+    "name": "Parliament",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-marston-moor",
+  "type": "event",
+  "title": "Battle of Marston Moor",
+  "time": "1644-07-12",
+  "summary": "Cromwell's cavalry and the Scots beat the Royalists under Rupert near York, the largest battle of the English Civil Wars.",
+  "importance": 7,
+  "location": "marston-moor",
+  "parent": "english-civil-wars",
+  "participants": [
+   {
+    "key": "oliver-cromwell",
+    "role": "cavalry commander",
+    "side": "Parliament",
+    "outcome": "won"
+   },
+   {
+    "key": "prince-rupert",
+    "role": "commander",
+    "side": "Royalists",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parliament and Scots",
+    "result": "won",
+    "forces": 27000
+   },
+   {
+    "name": "Royalists",
+    "result": "lost",
+    "forces": 18000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-naseby",
+  "type": "event",
+  "title": "Battle of Naseby",
+  "time": "1645-06-24",
+  "summary": "The New Model Army under Fairfax and Cromwell destroyed the king's field army in Northamptonshire.",
+  "importance": 8,
+  "location": "naseby",
+  "parent": "english-civil-wars",
+  "participants": [
+   {
+    "key": "thomas-fairfax",
+    "role": "commander",
+    "side": "Parliament",
+    "outcome": "won"
+   },
+   {
+    "key": "oliver-cromwell",
+    "role": "cavalry commander",
+    "side": "Parliament",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-i-of-england",
+    "role": "king",
+    "side": "Royalists",
+    "outcome": "lost"
+   },
+   {
+    "key": "prince-rupert",
+    "role": "commander",
+    "side": "Royalists",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "New Model Army",
+    "result": "won",
+    "forces": 14000
+   },
+   {
+    "name": "Royalists",
+    "result": "lost",
+    "forces": 9000
+   }
+  ]
+ },
+ {
+  "key": "execution-of-charles-i",
+  "type": "event",
+  "title": "Execution of Charles I",
+  "time": "1649-02-09",
+  "summary": "A high court of the Rump Parliament found the king guilty of treason and had him beheaded before the Banqueting House at Whitehall; England became a commonwealth.",
+  "importance": 9,
+  "location": "whitehall",
+  "parent": "english-civil-wars",
+  "participants": [
+   {
+    "key": "charles-i-of-england",
+    "role": "victim",
+    "outcome": "lost"
+   },
+   {
+    "key": "oliver-cromwell",
+    "role": "signatory",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "cromwellian-conquest-of-ireland",
+  "type": "event",
+  "title": "Cromwellian conquest of Ireland",
+  "time": "1649-08-25..1653-04-27",
+  "summary": "Cromwell landed at Dublin, stormed Drogheda and Wexford with great slaughter and his generals completed the conquest; Catholic land was confiscated on a large scale.",
+  "importance": 7,
+  "location": "ireland",
+  "participants": [
+   {
+    "key": "oliver-cromwell",
+    "role": "commander",
+    "side": "Parliament",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English Parliament",
+    "result": "won"
+   },
+   {
+    "name": "Irish Confederates and Royalists",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-worcester",
+  "type": "event",
+  "title": "Battle of Worcester",
+  "time": "1651-09-13",
+  "summary": "Cromwell beat Charles II and the Scottish army at Worcester; the king escaped to France, ending the Civil Wars.",
+  "importance": 6,
+  "location": "britannia",
+  "parent": "english-civil-wars",
+  "participants": [
+   {
+    "key": "oliver-cromwell",
+    "role": "commander",
+    "side": "Parliament",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-ii-of-england",
+    "role": "king",
+    "side": "Royalists",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parliament",
+    "result": "won"
+   },
+   {
+    "name": "Royalists and Scots",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "instrument-of-government",
+  "type": "event",
+  "title": "Cromwell becomes Lord Protector",
+  "time": "1653-12-26",
+  "summary": "Under the Instrument of Government, the first written constitution of England, Cromwell became Lord Protector for life.",
+  "importance": 7,
+  "location": "whitehall",
+  "participants": [
+   {
+    "key": "oliver-cromwell",
+    "role": "protector",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "english-restoration",
+  "type": "event",
+  "title": "Restoration of Charles II",
+  "time": "1660-05-18",
+  "summary": "After the fall of the Protectorate the Convention Parliament proclaimed Charles II king, and he entered London on his birthday, 8 June.",
+  "importance": 8,
+  "location": "london",
+  "participants": [
+   {
+    "key": "charles-ii-of-england",
+    "role": "king",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "great-plague-of-london",
+  "type": "event",
+  "title": "Great Plague of London",
+  "time": "1665-04..1665-12",
+  "summary": "Last great epidemic of plague in England, which killed about 70,000 of London's 460,000 people.",
+  "importance": 6,
+  "location": "london"
+ },
+ {
+  "key": "great-fire-of-london",
+  "type": "event",
+  "title": "Great Fire of London",
+  "time": "1666-09-12..1666-09-16",
+  "summary": "Fire that began in a bakery in Pudding Lane burnt about 13,000 houses and old St Paul's; Christopher Wren redesigned the city's churches afterwards.",
+  "importance": 7,
+  "location": "london",
+  "participants": [
+   {
+    "key": "charles-ii-of-england",
+    "role": "king"
+   },
+   {
+    "key": "christopher-wren",
+    "role": "architect"
+   }
+  ]
+ },
+ {
+  "key": "royal-society-founded",
+  "type": "event",
+  "title": "Royal Society founded",
+  "time": "1660-12",
+  "summary": "A group of natural philosophers at Gresham College set up the society that Charles II chartered in 1662, with Boyle and Hooke as early members.",
+  "importance": 7,
+  "location": "london",
+  "participants": [
+   {
+    "key": "robert-boyle",
+    "role": "member"
+   },
+   {
+    "key": "robert-hooke",
+    "role": "curator"
+   }
+  ]
+ },
+ {
+  "key": "newton-principia",
+  "type": "event",
+  "title": "Newton publishes the Principia",
+  "time": "1687-07",
+  "summary": "Isaac Newton's Mathematical Principles of Natural Philosophy, printed with Halley's help, stated the three laws of motion and universal gravitation.",
+  "importance": 10,
+  "location": "cambridge",
+  "participants": [
+   {
+    "key": "isaac-newton",
+    "role": "author"
+   },
+   {
+    "key": "edmond-halley",
+    "role": "editor"
+   }
+  ]
+ },
+ {
+  "key": "glorious-revolution",
+  "type": "event",
+  "title": "Glorious Revolution",
+  "time": "1688-11-05..1689-02-23",
+  "summary": "William of Orange landed at Torbay, James II's army melted away and the king fled; Parliament offered the crown to William and Mary with a Declaration of Rights.",
+  "importance": 9,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "william-iii",
+    "role": "prince",
+    "side": "Orangists",
+    "outcome": "won"
+   },
+   {
+    "key": "mary-ii",
+    "role": "queen",
+    "side": "Orangists",
+    "outcome": "won"
+   },
+   {
+    "key": "james-ii-of-england",
+    "role": "king",
+    "side": "Royalists",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "William's supporters",
+    "result": "won"
+   },
+   {
+    "name": "James II",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-boyne",
+  "type": "event",
+  "title": "Battle of the Boyne",
+  "time": "1690-07-11",
+  "summary": "William III beat James II's Irish and French army on the river Boyne, securing the Protestant succession and Irish Protestant ascendancy.",
+  "importance": 7,
+  "location": "boyne",
+  "participants": [
+   {
+    "key": "william-iii",
+    "role": "king",
+    "side": "Williamites",
+    "outcome": "won"
+   },
+   {
+    "key": "james-ii-of-england",
+    "role": "king",
+    "side": "Jacobites",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Williamites",
+    "result": "won",
+    "forces": 36000
+   },
+   {
+    "name": "Jacobites",
+    "result": "lost",
+    "forces": 25000
+   }
+  ]
+ },
+ {
+  "key": "act-of-toleration-1689",
+  "type": "event",
+  "title": "Toleration Act",
+  "time": "1689-06-03",
+  "summary": "Parliament granted freedom of worship to Protestant dissenters who took oaths of allegiance.",
+  "importance": 5,
+  "location": "london",
+  "participants": [
+   {
+    "key": "william-iii",
+    "role": "king"
+   },
+   {
+    "key": "mary-ii",
+    "role": "queen"
+   }
+  ]
+ },
+ {
+  "key": "massacre-of-glencoe",
+  "type": "event",
+  "title": "Massacre of Glencoe",
+  "time": "1692-02-23",
+  "summary": "Soldiers billeted with the MacDonalds of Glencoe killed about 38 of their hosts at dawn for being late to swear allegiance to William.",
+  "importance": 4,
+  "location": "britannia"
+ },
+ {
+  "key": "founding-of-the-voc",
+  "type": "event",
+  "title": "Dutch East India Company founded",
+  "time": "1602-03-20",
+  "summary": "The States General chartered the United East India Company, with a monopoly of trade east of the Cape and powers to make war and treaties; its shares were traded at the Amsterdam exchange.",
+  "importance": 8,
+  "location": "amsterdam",
+  "participants": [
+   {
+    "key": "johan-van-oldenbarnevelt",
+    "role": "advocate"
+   }
+  ]
+ },
+ {
+  "key": "english-east-india-company-chartered",
+  "type": "event",
+  "title": "English East India Company chartered",
+  "time": "1601-01-10",
+  "summary": "Elizabeth I granted a charter to the Governor and Company of Merchants of London trading to the East Indies, on 31 December 1600 by the Julian calendar.",
+  "importance": 6,
+  "location": "london"
+ },
+ {
+  "key": "dutch-tulip-mania",
+  "type": "event",
+  "title": "Tulip mania",
+  "time": "1636-11..1637-02",
+  "summary": "Price of tulip bulbs in Dutch towns rose steeply in speculation and then collapsed in February 1637.",
+  "importance": 5,
+  "location": "amsterdam"
+ },
+ {
+  "key": "first-anglo-dutch-war",
+  "type": "event",
+  "title": "First Anglo-Dutch War",
+  "time": "1652-07-08..1654-04-15",
+  "summary": "Naval war between the English Commonwealth and the Dutch Republic over the Navigation Act and trade, fought in the Channel and North Sea under Blake and Tromp.",
+  "importance": 6,
+  "location": "north-sea",
+  "participants": [
+   {
+    "key": "maarten-tromp",
+    "role": "admiral",
+    "side": "Dutch Republic"
+   },
+   {
+    "key": "oliver-cromwell",
+    "role": "lord protector",
+    "side": "England"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "Dutch Republic",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "raid-on-the-medway",
+  "type": "event",
+  "title": "Dutch raid on the Medway",
+  "time": "1667-06-19..1667-06-24",
+  "summary": "A Dutch fleet under de Ruyter sailed up the Thames estuary and Medway, burned English ships at Chatham and towed away the flagship Royal Charles.",
+  "importance": 6,
+  "location": "north-sea",
+  "participants": [
+   {
+    "key": "michiel-de-ruyter",
+    "role": "admiral",
+    "side": "Dutch Republic",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-ii-of-england",
+    "role": "king",
+    "side": "England",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Dutch Republic",
+    "result": "won"
+   },
+   {
+    "name": "England",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "second-anglo-dutch-war",
+  "type": "event",
+  "title": "Second Anglo-Dutch War",
+  "time": "1665-03-04..1667-07-31",
+  "summary": "Naval war between England and the Dutch Republic, ended by the Peace of Breda, in which the Dutch gave up New Amsterdam.",
+  "importance": 6,
+  "location": "north-sea",
+  "participants": [
+   {
+    "key": "michiel-de-ruyter",
+    "role": "admiral",
+    "side": "Dutch Republic"
+   },
+   {
+    "key": "charles-ii-of-england",
+    "role": "king",
+    "side": "England"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England"
+   },
+   {
+    "name": "Dutch Republic"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-batavia",
+  "type": "event",
+  "title": "Founding of Batavia",
+  "time": "1619-05-30",
+  "summary": "Jan Pieterszoon Coen took Jayakarta on Java, burned it and built the Dutch fort and city of Batavia as the VOC's headquarters in Asia.",
+  "importance": 7,
+  "location": "batavia",
+  "participants": [
+   {
+    "key": "jan-pieterszoon-coen",
+    "role": "governor-general",
+    "side": "VOC",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "amboyna-massacre",
+  "type": "event",
+  "title": "Amboyna massacre",
+  "time": "1623-02-27",
+  "summary": "The Dutch governor of Ambon tortured and beheaded ten Englishmen, ten Japanese and a Portuguese for an alleged plot, a cause of English hostility to the Dutch.",
+  "importance": 5,
+  "location": "moluccas"
+ },
+ {
+  "key": "founding-of-cape-colony",
+  "type": "event",
+  "title": "Dutch settlement at the Cape",
+  "time": "1652-04-06",
+  "summary": "Jan van Riebeeck landed at Table Bay with the VOC to found a supply station of fort, garden and hospital for the ships sailing to Asia.",
+  "importance": 6,
+  "location": "cape-town",
+  "participants": [
+   {
+    "key": "jan-van-riebeeck",
+    "role": "commander",
+    "side": "VOC",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-new-amsterdam",
+  "type": "event",
+  "title": "New Amsterdam settled",
+  "time": "1625",
+  "summary": "The Dutch West India Company built Fort Amsterdam on Manhattan; Peter Minuit bought the island from the Lenape in 1626.",
+  "importance": 5,
+  "location": "new-amsterdam"
+ },
+ {
+  "key": "english-take-new-amsterdam",
+  "type": "event",
+  "title": "English take New Amsterdam",
+  "time": "1664-09-08",
+  "summary": "Four English warships anchored off the town and Peter Stuyvesant surrendered without a shot; it was renamed New York for the Duke of York.",
+  "importance": 5,
+  "location": "new-amsterdam",
+  "participants": [
+   {
+    "key": "peter-stuyvesant",
+    "role": "director-general",
+    "side": "Dutch",
+    "outcome": "lost"
+   },
+   {
+    "key": "charles-ii-of-england",
+    "role": "king",
+    "side": "England",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "Dutch",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-roskilde",
+  "type": "event",
+  "title": "Treaty of Roskilde",
+  "time": "1658-03-08",
+  "summary": "After Charles X Gustav's army crossed the frozen Belts, Denmark gave Sweden Scania, Halland, Blekinge and Bohuslän.",
+  "importance": 5,
+  "location": "copenhagen",
+  "participants": [
+   {
+    "key": "charles-x-gustav",
+    "role": "king",
+    "side": "Sweden",
+    "outcome": "won"
+   },
+   {
+    "key": "frederick-iii-of-denmark",
+    "role": "king",
+    "side": "Denmark",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sweden",
+    "result": "won"
+   },
+   {
+    "name": "Denmark",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "great-northern-war",
+  "type": "event",
+  "title": "Great Northern War",
+  "time": "1700-02-12..1721-09-10",
+  "summary": "War of Russia, Denmark and Saxony-Poland against Sweden, in which Charles XII won at Narva but lost at Poltava, and Russia became the leading power of the Baltic.",
+  "importance": 9,
+  "location": "baltic-sea",
+  "participants": [
+   {
+    "key": "charles-xii-of-sweden",
+    "role": "king",
+    "side": "Sweden"
+   },
+   {
+    "key": "peter-i-of-russia",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "augustus-ii-the-strong",
+    "role": "king",
+    "side": "Saxony-Poland"
+   },
+   {
+    "key": "frederick-iv-of-denmark",
+    "role": "king",
+    "side": "Denmark"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sweden",
+    "result": "lost"
+   },
+   {
+    "name": "Russia, Denmark and Saxony-Poland",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-narva-1700",
+  "type": "event",
+  "title": "Battle of Narva (1700)",
+  "time": "1700-11-30",
+  "summary": "Charles XII with 8,000 Swedes beat a Russian army of about 35,000 besieging Narva, in a snowstorm.",
+  "importance": 7,
+  "location": "narva",
+  "parent": "great-northern-war",
+  "participants": [
+   {
+    "key": "charles-xii-of-sweden",
+    "role": "king",
+    "side": "Sweden",
+    "outcome": "won"
+   },
+   {
+    "key": "peter-i-of-russia",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sweden",
+    "result": "won",
+    "forces": 8000
+   },
+   {
+    "name": "Russia",
+    "result": "lost",
+    "forces": 35000
+   }
+  ]
+ },
+ {
+  "key": "false-dmitry-enters-moscow",
+  "type": "event",
+  "title": "False Dmitry takes Moscow",
+  "time": "1605-06-11",
+  "summary": "The pretender who claimed to be Ivan the Terrible's son entered Moscow after Boris Godunov's death and Feodor II's overthrow, and was crowned.",
+  "importance": 6,
+  "location": "moscow",
+  "parent": "time-of-troubles-russia",
+  "participants": [
+   {
+    "key": "false-dmitry-i",
+    "role": "pretender",
+    "outcome": "won"
+   },
+   {
+    "key": "feodor-ii-of-russia",
+    "role": "tsar",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-klushino",
+  "type": "event",
+  "title": "Battle of Klushino",
+  "time": "1610-07-04",
+  "summary": "A Polish army under Żółkiewski and its hussars beat a much larger Russian and Swedish force, which led the boyars to depose Shuisky and offer the throne to Władysław.",
+  "importance": 6,
+  "location": "east-slav-lands",
+  "parent": "time-of-troubles-russia",
+  "participants": [
+   {
+    "key": "vasily-shuisky",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "lost"
+   },
+   {
+    "key": "sigismund-iii-vasa",
+    "role": "king",
+    "side": "Poland",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Poland",
+    "result": "won",
+    "forces": 6800
+   },
+   {
+    "name": "Russia and Sweden",
+    "result": "lost",
+    "forces": 30000
+   }
+  ]
+ },
+ {
+  "key": "liberation-of-moscow-1612",
+  "type": "event",
+  "title": "Liberation of Moscow",
+  "time": "1612-11-05",
+  "summary": "The militia of Minin and Pozharsky stormed the Kitai-gorod and the Polish garrison in the Kremlin surrendered, ending the occupation.",
+  "importance": 7,
+  "location": "moscow",
+  "parent": "time-of-troubles-russia",
+  "participants": [
+   {
+    "key": "prince-pozharsky",
+    "role": "commander",
+    "side": "Militia",
+    "outcome": "won"
+   },
+   {
+    "key": "kuzma-minin",
+    "role": "organiser",
+    "side": "Militia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "National militia",
+    "result": "won"
+   },
+   {
+    "name": "Polish garrison",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "election-of-michael-romanov",
+  "type": "event",
+  "title": "Election of Michael Romanov",
+  "time": "1613-03-03",
+  "summary": "An Assembly of the Land chose the sixteen-year-old Michael Romanov as tsar, founding the dynasty that ruled until 1917.",
+  "importance": 8,
+  "location": "moscow",
+  "parent": "time-of-troubles-russia",
+  "participants": [
+   {
+    "key": "michael-of-russia",
+    "role": "tsar",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "law-code-of-1649",
+  "type": "event",
+  "title": "Sobornoye Ulozhenie",
+  "time": "1649-01-29",
+  "summary": "Law code of Tsar Alexis, adopted by an Assembly of the Land, which bound the peasants to the land for ever and gave the state a legal system.",
+  "importance": 6,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "alexis-of-russia",
+    "role": "tsar"
+   }
+  ]
+ },
+ {
+  "key": "khmelnytsky-uprising",
+  "type": "event",
+  "title": "Khmelnytsky Uprising",
+  "time": "1648-01..1657-08-06",
+  "summary": "Cossack uprising against the Polish-Lithuanian Commonwealth led by Bohdan Khmelnytsky, joined by peasants, with massacres of Jews and Poles; it set up the Cossack Hetmanate and began the long decline of Poland.",
+  "importance": 9,
+  "location": "east-slav-lands",
+  "participants": [
+   {
+    "key": "bohdan-khmelnytsky",
+    "role": "hetman",
+    "side": "Cossacks",
+    "outcome": "won"
+   },
+   {
+    "key": "john-ii-casimir",
+    "role": "king",
+    "side": "Commonwealth",
+    "outcome": "lost"
+   },
+   {
+    "key": "wladyslaw-iv-vasa",
+    "role": "king",
+    "side": "Commonwealth"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Cossacks and Crimean Tatars",
+    "result": "won"
+   },
+   {
+    "name": "Commonwealth",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "pereiaslav-agreement",
+  "type": "event",
+  "title": "Pereiaslav Agreement",
+  "time": "1654-01-18",
+  "summary": "A Cossack council at Pereiaslav swore loyalty to Tsar Alexis, putting the Hetmanate under Russian protection and starting the war with Poland.",
+  "importance": 7,
+  "location": "pereiaslav",
+  "participants": [
+   {
+    "key": "bohdan-khmelnytsky",
+    "role": "hetman",
+    "side": "Cossacks"
+   },
+   {
+    "key": "alexis-of-russia",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "the-deluge",
+  "type": "event",
+  "title": "The Deluge",
+  "time": "1655-07-21..1660-05-03",
+  "summary": "Swedish and Russian invasions of the Polish-Lithuanian Commonwealth, which lost a third of its population; the war ended with the Treaty of Oliva.",
+  "importance": 7,
+  "location": "poland-region",
+  "participants": [
+   {
+    "key": "charles-x-gustav",
+    "role": "king",
+    "side": "Sweden"
+   },
+   {
+    "key": "john-ii-casimir",
+    "role": "king",
+    "side": "Commonwealth"
+   },
+   {
+    "key": "alexis-of-russia",
+    "role": "tsar",
+    "side": "Russia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sweden and Russia"
+   },
+   {
+    "name": "Commonwealth"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-andrusovo",
+  "type": "event",
+  "title": "Truce of Andrusovo",
+  "time": "1667-02-09",
+  "summary": "Russia and Poland divided Ukraine along the Dnieper and Russia kept Smolensk and Kyiv.",
+  "importance": 6,
+  "location": "east-slav-lands",
+  "participants": [
+   {
+    "key": "alexis-of-russia",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "john-ii-casimir",
+    "role": "king",
+    "side": "Commonwealth",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Russia",
+    "result": "won"
+   },
+   {
+    "name": "Commonwealth",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "church-reform-and-schism",
+  "type": "event",
+  "title": "Russian church schism",
+  "time": "1666..1667",
+  "summary": "A council at Moscow deposed Nikon and condemned the Old Believers, who refused his reform of the rites, after which the old ritualists were persecuted and many burnt themselves in protest.",
+  "importance": 7,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "patriarch-nikon",
+    "role": "patriarch",
+    "outcome": "lost"
+   },
+   {
+    "key": "archpriest-avvakum",
+    "role": "leader",
+    "side": "Old Believers"
+   },
+   {
+    "key": "alexis-of-russia",
+    "role": "tsar"
+   }
+  ]
+ },
+ {
+  "key": "razin-revolt",
+  "type": "event",
+  "title": "Razin's Revolt",
+  "time": "1670-03..1671-06-16",
+  "summary": "Don Cossack Stenka Razin led a huge rising of Cossacks, peasants and Volga peoples that took Astrakhan, Tsaritsyn and Samara before being crushed.",
+  "importance": 7,
+  "location": "volga",
+  "participants": [
+   {
+    "key": "stenka-razin",
+    "role": "leader",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "alexis-of-russia",
+    "role": "tsar",
+    "side": "Crown",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rebels",
+    "result": "lost"
+   },
+   {
+    "name": "Crown",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "streltsy-uprising-1682",
+  "type": "event",
+  "title": "Moscow uprising of 1682",
+  "time": "1682-05-25",
+  "summary": "The streltsy musketeers of Moscow rose, killed boyars and the tsar's uncles and forced the joint rule of Ivan V and Peter I with Sophia as regent.",
+  "importance": 6,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "sophia-alekseyevna",
+    "role": "regent",
+    "outcome": "won"
+   },
+   {
+    "key": "peter-i-of-russia",
+    "role": "tsar"
+   },
+   {
+    "key": "ivan-v-of-russia",
+    "role": "tsar"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-nerchinsk",
+  "type": "event",
+  "title": "Treaty of Nerchinsk",
+  "time": "1689-09-06",
+  "summary": "First treaty between Russia and China, fixing the Amur border and giving the Qing the Amur valley; negotiated through Jesuit interpreters.",
+  "importance": 7,
+  "location": "nerchinsk",
+  "participants": [
+   {
+    "key": "kangxi-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   },
+   {
+    "key": "sophia-alekseyevna",
+    "role": "regent",
+    "side": "Russia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qing",
+    "result": "won"
+   },
+   {
+    "name": "Russia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "peter-takes-azov",
+  "type": "event",
+  "title": "Peter I takes Azov",
+  "time": "1696-07-28",
+  "summary": "After a failed siege in 1695, Peter built a river fleet at Voronezh and the Russians took the Ottoman fortress of Azov, their first access to the Black Sea.",
+  "importance": 6,
+  "location": "azov",
+  "participants": [
+   {
+    "key": "peter-i-of-russia",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Russia",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "great-embassy",
+  "type": "event",
+  "title": "Great Embassy of Peter I",
+  "time": "1697-03..1698-08",
+  "summary": "Peter travelled incognito through Livonia, Brandenburg, the Netherlands, England and Vienna to study shipbuilding and recruit experts, and returned when the streltsy rose.",
+  "importance": 7,
+  "location": "europe",
+  "participants": [
+   {
+    "key": "peter-i-of-russia",
+    "role": "tsar"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-vienna-1683",
+  "type": "event",
+  "title": "Battle of Vienna",
+  "time": "1683-09-12",
+  "summary": "A relief army of Poles, Germans and Austrians under John III Sobieski charged down the Kahlenberg and broke the Ottoman siege army of Kara Mustafa in a single day.",
+  "importance": 9,
+  "location": "kahlenberg",
+  "parent": "great-turkish-war",
+  "participants": [
+   {
+    "key": "john-iii-sobieski",
+    "role": "king",
+    "side": "Holy League",
+    "outcome": "won"
+   },
+   {
+    "key": "leopold-i-hre",
+    "role": "emperor",
+    "side": "Holy League",
+    "outcome": "won"
+   },
+   {
+    "key": "kara-mustafa-pasha",
+    "role": "grand vizier",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Relief army",
+    "result": "won",
+    "forces": 70000
+   },
+   {
+    "name": "Ottoman army",
+    "result": "lost",
+    "forces": 140000
+   }
+  ]
+ },
+ {
+  "key": "siege-of-vienna-1683",
+  "type": "event",
+  "title": "Ottoman siege of Vienna (1683)",
+  "time": "1683-07-14..1683-09-12",
+  "summary": "Kara Mustafa Pasha besieged Vienna for two months while Leopold I fled to Passau, until the relief army arrived.",
+  "importance": 8,
+  "location": "vienna",
+  "parent": "great-turkish-war",
+  "participants": [
+   {
+    "key": "kara-mustafa-pasha",
+    "role": "grand vizier",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "leopold-i-hre",
+    "role": "emperor",
+    "side": "Habsburgs",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "lost",
+    "forces": 140000
+   },
+   {
+    "name": "Vienna garrison",
+    "result": "won",
+    "forces": 11000
+   }
+  ]
+ },
+ {
+  "key": "great-turkish-war",
+  "type": "event",
+  "title": "Great Turkish War",
+  "time": "1683-03-31..1699-01-26",
+  "summary": "War of the Holy League of the Habsburgs, Poland, Venice and later Russia against the Ottomans, who lost Hungary, Transylvania, the Morea and Podolia; it ended with the treaties of Karlowitz.",
+  "importance": 8,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "leopold-i-hre",
+    "role": "emperor",
+    "side": "Holy League",
+    "outcome": "won"
+   },
+   {
+    "key": "john-iii-sobieski",
+    "role": "king",
+    "side": "Holy League",
+    "outcome": "won"
+   },
+   {
+    "key": "mehmed-iv",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "prince-eugene-of-savoy",
+    "role": "general",
+    "side": "Holy League",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Holy League",
+    "result": "won"
+   },
+   {
+    "name": "Ottoman Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-zenta",
+  "type": "event",
+  "title": "Battle of Zenta",
+  "time": "1697-09-11",
+  "summary": "Prince Eugene of Savoy caught the Ottoman army as it crossed the Tisza at Zenta and destroyed it, ending the war.",
+  "importance": 7,
+  "location": "pannonian-basin",
+  "parent": "great-turkish-war",
+  "participants": [
+   {
+    "key": "prince-eugene-of-savoy",
+    "role": "commander",
+    "side": "Habsburgs",
+    "outcome": "won"
+   },
+   {
+    "key": "mustafa-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Habsburgs",
+    "result": "won",
+    "forces": 50000
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost",
+    "forces": 80000
+   }
+  ]
+ },
+ {
+  "key": "peace-of-karlowitz",
+  "type": "event",
+  "title": "Peace of Karlowitz",
+  "time": "1699-01-26",
+  "summary": "Treaty by which the Ottomans gave Hungary and Transylvania to the Habsburgs, Podolia to Poland and the Morea to Venice, the first great loss of the empire.",
+  "importance": 8,
+  "location": "karlowitz",
+  "parent": "great-turkish-war",
+  "participants": [
+   {
+    "key": "leopold-i-hre",
+    "role": "emperor",
+    "side": "Habsburgs",
+    "outcome": "won"
+   },
+   {
+    "key": "mustafa-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Holy League",
+    "result": "won"
+   },
+   {
+    "name": "Ottoman Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "expulsion-of-the-moriscos",
+  "type": "event",
+  "title": "Expulsion of the Moriscos",
+  "time": "1609-04-09..1614",
+  "summary": "Philip III ordered the expulsion of the baptised descendants of the Muslims of Spain, some 300,000 people, who left for North Africa; Valencia and Aragon lost much of their farming population.",
+  "importance": 6,
+  "location": "madrid",
+  "participants": [
+   {
+    "key": "philip-iii-of-spain",
+    "role": "king",
+    "side": "Spain"
+   }
+  ]
+ },
+ {
+  "key": "catalan-revolt",
+  "type": "event",
+  "title": "Catalan Revolt",
+  "time": "1640-05-22..1652-10-11",
+  "summary": "Catalans rose against the soldiers and taxes of Olivares's Spain, put themselves under French protection and were reconquered by Philip IV.",
+  "importance": 7,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "olivares",
+    "role": "minister",
+    "side": "Spain",
+    "outcome": "lost"
+   },
+   {
+    "key": "philip-iv-of-spain",
+    "role": "king",
+    "side": "Spain",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spanish crown",
+    "result": "won"
+   },
+   {
+    "name": "Catalan rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "portuguese-restoration",
+  "type": "event",
+  "title": "Portuguese Restoration",
+  "time": "1640-12-01",
+  "summary": "Conspirators seized the palace at Lisbon and acclaimed the Duke of Braganza as King John IV, ending sixty years of union with Spain; Spain only recognised independence in 1668.",
+  "importance": 8,
+  "location": "lisbon",
+  "participants": [
+   {
+    "key": "john-iv-of-portugal",
+    "role": "king",
+    "side": "Portugal",
+    "outcome": "won"
+   },
+   {
+    "key": "philip-iv-of-spain",
+    "role": "king",
+    "side": "Spain",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portugal",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-lisbon-1668",
+  "type": "event",
+  "title": "Treaty of Lisbon",
+  "time": "1668-02-13",
+  "summary": "Spain recognised the independence of Portugal under the house of Braganza after the war of restoration.",
+  "importance": 5,
+  "location": "lisbon",
+  "participants": [
+   {
+    "key": "peter-ii-of-portugal",
+    "role": "regent",
+    "side": "Portugal",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-ii-of-spain",
+    "role": "king",
+    "side": "Spain",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portugal",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-charles-ii-of-spain",
+  "type": "event",
+  "title": "Death of Charles II of Spain",
+  "time": "1700-11-01",
+  "summary": "The last Habsburg king of Spain died childless after naming the French Philip of Anjou as heir, which led to the War of the Spanish Succession.",
+  "importance": 8,
+  "location": "madrid",
+  "participants": [
+   {
+    "key": "charles-ii-of-spain",
+    "role": "king",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "trial-of-galileo",
+  "type": "event",
+  "title": "Condemnation of Galileo",
+  "time": "1633-06-22",
+  "summary": "The Roman Inquisition found Galileo suspect of heresy for defending the Copernican system in the Dialogue Concerning the Two Chief World Systems, forced him to recant and put him under house arrest.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "galileo-galilei",
+    "role": "defendant",
+    "outcome": "lost"
+   },
+   {
+    "key": "pope-urban-viii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "galileo-moons-of-jupiter",
+  "type": "event",
+  "title": "Galileo sees the moons of Jupiter",
+  "time": "1610-01-07",
+  "summary": "With a telescope he had built, Galileo saw four moons around Jupiter, mountains on the moon and the phases of Venus, and published them in the Starry Messenger in March 1610.",
+  "importance": 8,
+  "location": "florence",
+  "participants": [
+   {
+    "key": "galileo-galilei",
+    "role": "observer"
+   }
+  ]
+ },
+ {
+  "key": "kepler-astronomia-nova",
+  "type": "event",
+  "title": "Kepler publishes Astronomia nova",
+  "time": "1609",
+  "summary": "Kepler published his first two laws, that planets move in ellipses and sweep equal areas in equal times, from Tycho Brahe's observations of Mars.",
+  "importance": 7,
+  "location": "prague",
+  "participants": [
+   {
+    "key": "johannes-kepler",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "key": "harvey-circulation-of-the-blood",
+  "type": "event",
+  "title": "Harvey describes the circulation of the blood",
+  "time": "1628",
+  "summary": "William Harvey's De Motu Cordis showed that the heart pumps the blood round the body in a circuit.",
+  "importance": 6,
+  "location": "london",
+  "participants": [
+   {
+    "key": "william-harvey",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "key": "descartes-discourse-on-method",
+  "type": "event",
+  "title": "Descartes publishes the Discourse on Method",
+  "time": "1637-06",
+  "summary": "Descartes published in French his Discourse on Method with his rules of reasoning, the 'I think, therefore I am', and essays on optics, geometry and meteorology.",
+  "importance": 8,
+  "location": "amsterdam",
+  "participants": [
+   {
+    "key": "descartes",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "key": "leviathan-published",
+  "type": "event",
+  "title": "Hobbes publishes Leviathan",
+  "time": "1651",
+  "summary": "Thomas Hobbes argued that people give up their freedom to a sovereign in return for peace and security.",
+  "importance": 6,
+  "location": "london",
+  "participants": [
+   {
+    "key": "thomas-hobbes",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "key": "leeuwenhoek-microbes",
+  "type": "event",
+  "title": "Leeuwenhoek sees microorganisms",
+  "time": "1676-10-09",
+  "summary": "The Delft draper Leeuwenhoek described tiny living animals in rain water, with a microscope of his own making, and reported it to the Royal Society.",
+  "importance": 6,
+  "location": "delft",
+  "participants": [
+   {
+    "key": "antonie-van-leeuwenhoek",
+    "role": "observer"
+   }
+  ]
+ },
+ {
+  "key": "don-quixote-published",
+  "type": "event",
+  "title": "Don Quixote published",
+  "time": "1605-01-16",
+  "summary": "Cervantes published the first part of Don Quixote in Madrid; the second part followed in 1615.",
+  "importance": 8,
+  "location": "madrid",
+  "participants": [
+   {
+    "key": "miguel-de-cervantes",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "key": "first-folio",
+  "type": "event",
+  "title": "Shakespeare's First Folio",
+  "time": "1623",
+  "summary": "Seven years after his death, Shakespeare's fellow actors printed thirty-six of his plays in a single volume, without which half of them would have been lost.",
+  "importance": 7,
+  "location": "london"
+ },
+ {
+  "key": "monteverdi-orfeo",
+  "type": "event",
+  "title": "Monteverdi's L'Orfeo",
+  "time": "1607-02-24",
+  "summary": "Performed at the court of Mantua, L'Orfeo is the first opera still performed.",
+  "importance": 6,
+  "location": "venice",
+  "participants": [
+   {
+    "key": "monteverdi",
+    "role": "composer"
+   }
+  ]
+ },
+ {
+  "key": "rembrandt-night-watch",
+  "type": "event",
+  "title": "Rembrandt paints The Night Watch",
+  "time": "1642",
+  "summary": "Group portrait of the Amsterdam militia company of Captain Banninck Cocq, Rembrandt's most famous work.",
+  "importance": 6,
+  "location": "amsterdam",
+  "participants": [
+   {
+    "key": "rembrandt",
+    "role": "painter"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-taj-mahal",
+  "type": "event",
+  "title": "Building of the Taj Mahal",
+  "time": "1632..1653",
+  "summary": "Shah Jahan built the white marble tomb of Mumtaz Mahal by the Yamuna at Agra with some twenty thousand workers and the architect Ustad Ahmad Lahori.",
+  "importance": 8,
+  "location": "taj-mahal",
+  "participants": [
+   {
+    "key": "shah-jahan",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-jamestown",
+  "type": "event",
+  "title": "Jamestown settled",
+  "time": "1607-05-14",
+  "summary": "A hundred and four English settlers of the Virginia Company built a fort on the James River, the first lasting English colony in America; they almost died of hunger and disease before tobacco farming saved the colony.",
+  "importance": 8,
+  "location": "jamestown",
+  "participants": [
+   {
+    "key": "john-smith",
+    "role": "leader",
+    "side": "Virginia Company",
+    "outcome": "won"
+   },
+   {
+    "key": "powhatan",
+    "role": "chief",
+    "side": "Powhatan"
+   },
+   {
+    "key": "pocahontas",
+    "role": "go-between",
+    "side": "Powhatan"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English settlers",
+    "result": "won"
+   },
+   {
+    "name": "Powhatan confederacy"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-quebec",
+  "type": "event",
+  "title": "Champlain settles Quebec",
+  "time": "1608-07-03",
+  "summary": "Samuel de Champlain built a trading post at the narrows of the St Lawrence, the first lasting French settlement in Canada.",
+  "importance": 7,
+  "location": "quebec",
+  "participants": [
+   {
+    "key": "champlain",
+    "role": "founder",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "first-african-slaves-in-virginia",
+  "type": "event",
+  "title": "First Africans arrive in Virginia",
+  "time": "1619-08",
+  "summary": "About twenty Africans taken from a Portuguese slave ship by English privateers were sold at Point Comfort, the start of slavery in English North America.",
+  "importance": 6,
+  "location": "jamestown"
+ },
+ {
+  "key": "voyage-of-the-mayflower",
+  "type": "event",
+  "title": "Voyage of the Mayflower",
+  "time": "1620-09-16..1620-12-21",
+  "summary": "The Pilgrims, English Separatists, crossed the Atlantic and signed the Mayflower Compact before landing at Plymouth.",
+  "importance": 7,
+  "location": "plymouth-colony",
+  "participants": [
+   {
+    "key": "william-bradford",
+    "role": "leader",
+    "side": "Pilgrims",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-boston",
+  "type": "event",
+  "title": "Boston settled by the Puritans",
+  "time": "1630-09-17",
+  "summary": "John Winthrop's Puritan fleet of eleven ships founded the capital of the Massachusetts Bay Colony.",
+  "importance": 7,
+  "location": "boston",
+  "participants": [
+   {
+    "key": "john-winthrop",
+    "role": "governor",
+    "side": "Puritans",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "pequot-war",
+  "type": "event",
+  "title": "Pequot War",
+  "time": "1636-05..1638-09-21",
+  "summary": "War of New England settlers and their Narragansett and Mohegan allies against the Pequot, who were nearly wiped out in the burning of their fort on the Mystic River in 1637.",
+  "importance": 5,
+  "location": "north-america",
+  "participants": [
+   {
+    "key": "john-winthrop",
+    "role": "governor",
+    "side": "English",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English and allies",
+    "result": "won"
+   },
+   {
+    "name": "Pequot",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-providence",
+  "type": "event",
+  "title": "Roger Williams founds Providence",
+  "time": "1636-06",
+  "summary": "Banished from Massachusetts, Roger Williams founded a settlement on Narragansett Bay on liberty of conscience.",
+  "importance": 5,
+  "location": "north-america",
+  "participants": [
+   {
+    "key": "roger-williams",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "king-philips-war",
+  "type": "event",
+  "title": "King Philip's War",
+  "time": "1675-06-20..1676-08-12",
+  "summary": "Wampanoag, Nipmuck and Narragansett warriors under Metacomet rose against the settlers of New England, in proportion the bloodiest war in American history.",
+  "importance": 7,
+  "location": "north-america",
+  "participants": [
+   {
+    "key": "metacomet",
+    "role": "sachem",
+    "side": "Wampanoag",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "New England colonies",
+    "result": "won"
+   },
+   {
+    "name": "Native alliance",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "pueblo-revolt",
+  "type": "event",
+  "title": "Pueblo Revolt",
+  "time": "1680-08-10",
+  "summary": "The Pueblo peoples of New Mexico under Popé rose together, killed some 400 Spaniards and drove the rest out of Santa Fe, which they held for twelve years.",
+  "importance": 7,
+  "location": "new-mexico-pueblos",
+  "participants": [
+   {
+    "key": "pope-po-pay",
+    "role": "leader",
+    "side": "Pueblos",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Pueblo peoples",
+    "result": "won"
+   },
+   {
+    "name": "Spanish colonists",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-pennsylvania",
+  "type": "event",
+  "title": "Pennsylvania granted to Penn",
+  "time": "1681-03-04",
+  "summary": "Charles II granted William Penn the land west of the Delaware to settle his Quakers, and Penn made treaties with the Lenape and founded Philadelphia in 1682.",
+  "importance": 6,
+  "location": "philadelphia",
+  "participants": [
+   {
+    "key": "william-penn",
+    "role": "proprietor",
+    "side": "Quakers",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-ii-of-england",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "la-salle-claims-louisiana",
+  "type": "event",
+  "title": "La Salle claims Louisiana",
+  "time": "1682-04-09",
+  "summary": "La Salle reached the mouth of the Mississippi and claimed the whole river basin for Louis XIV.",
+  "importance": 6,
+  "location": "north-america",
+  "participants": [
+   {
+    "key": "la-salle",
+    "role": "explorer",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "louis-xiv",
+    "role": "king",
+    "side": "France"
+   }
+  ]
+ },
+ {
+  "key": "salem-witch-trials",
+  "type": "event",
+  "title": "Salem witch trials",
+  "time": "1692-02..1693-05",
+  "summary": "Accusations of witchcraft by girls of Salem Village led to the hanging of nineteen people and the death of others in prison, before the governor stopped the trials.",
+  "importance": 6,
+  "location": "salem-ma"
+ },
+ {
+  "key": "dutch-conquest-of-pernambuco",
+  "type": "event",
+  "title": "Dutch take Pernambuco",
+  "time": "1630-02-16",
+  "summary": "A Dutch West India Company fleet took Olinda and Recife, the centre of Brazilian sugar, and held north-eastern Brazil until 1654.",
+  "importance": 6,
+  "location": "brazil",
+  "sides": [
+   {
+    "name": "Dutch West India Company",
+    "result": "won"
+   },
+   {
+    "name": "Portuguese Brazil",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "pernambucan-insurrection",
+  "type": "event",
+  "title": "Pernambucan Insurrection",
+  "time": "1645-06-13..1654-01-26",
+  "summary": "Portuguese Brazilians of all races rose against Dutch rule and beat them at the Guararapes hills in 1648 and 1649, until the Dutch surrendered Recife.",
+  "importance": 6,
+  "location": "brazil",
+  "sides": [
+   {
+    "name": "Pernambuco rebels",
+    "result": "won"
+   },
+   {
+    "name": "Dutch West India Company",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "assault-on-palmares",
+  "type": "event",
+  "title": "Assault on Palmares",
+  "time": "1694-02-06",
+  "summary": "A force of bandeirantes with cannon stormed the main fort of Palmares, the largest community of escaped slaves in Brazil, which fell after a siege of two weeks.",
+  "importance": 6,
+  "location": "palmares",
+  "participants": [
+   {
+    "key": "zumbi",
+    "role": "leader",
+    "side": "Palmares",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Colonial force",
+    "result": "won"
+   },
+   {
+    "name": "Palmares",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "blue-mosque-built",
+  "type": "event",
+  "title": "Building of the Sultan Ahmed Mosque",
+  "time": "1609..1616",
+  "summary": "Ahmed I had the Blue Mosque built by the architect Mehmed Ağa beside the Hagia Sophia, with six minarets and 20,000 blue tiles.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "ahmed-i",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-osman-ii",
+  "type": "event",
+  "title": "Murder of Osman II",
+  "time": "1622-05-20",
+  "summary": "The janissaries rose against the young sultan's plan to disband them and killed him in the Yedikule fortress, the first regicide of the Ottoman dynasty.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "osman-ii",
+    "role": "victim",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murad-iv-takes-baghdad",
+  "type": "event",
+  "title": "Murad IV takes Baghdad",
+  "time": "1638-12-25",
+  "summary": "Murad IV in person led an army that took Baghdad from the Safavids after a siege of forty days, and made peace by the Treaty of Zuhab in 1639, which fixed the border.",
+  "importance": 7,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "murad-iv",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "safi-of-persia",
+    "role": "shah",
+    "side": "Safavids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Safavids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-zuhab",
+  "type": "event",
+  "title": "Treaty of Zuhab",
+  "time": "1639-05-17",
+  "summary": "Peace between the Ottomans and Safavids that fixed a boundary lasting almost to the present, leaving Iraq to the Ottomans.",
+  "importance": 6,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "murad-iv",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "safi-of-persia",
+    "role": "shah",
+    "side": "Safavids"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Safavids"
+   }
+  ]
+ },
+ {
+  "key": "war-of-candia",
+  "type": "event",
+  "title": "Cretan War and siege of Candia",
+  "time": "1645-08-24..1669-09-27",
+  "summary": "Twenty-four year war in which the Ottomans took Crete from Venice, after the longest siege in history at Candia, which fell in 1669.",
+  "importance": 6,
+  "location": "mediterranean-sea",
+  "participants": [
+   {
+    "key": "ibrahim-ottoman",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "mehmed-iv",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "koprulu-mehmed-pasha",
+    "role": "grand vizier",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Venice",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "abbas-i-takes-hormuz",
+  "type": "event",
+  "title": "Abbas I takes Hormuz",
+  "time": "1622-05-03",
+  "summary": "Shah Abbas I took the Portuguese island fortress of Hormuz with English ships, the end of Portuguese control of the Gulf trade.",
+  "importance": 5,
+  "location": "persian-gulf",
+  "participants": [
+   {
+    "key": "shah-abbas-i",
+    "role": "shah",
+    "side": "Safavids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Safavids and English",
+    "result": "won"
+   },
+   {
+    "name": "Portuguese",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-shah-mosque",
+  "type": "event",
+  "title": "Building of the Naqsh-e Jahan Square",
+  "time": "1598..1629",
+  "summary": "Abbas I laid out the great square of Isfahan with the Shah Mosque, the Sheikh Lotfollah Mosque, the palace and the bazaar.",
+  "importance": 6,
+  "location": "naqsh-e-jahan",
+  "participants": [
+   {
+    "key": "shah-abbas-i",
+    "role": "patron"
+   },
+   {
+    "key": "shaykh-baha-i",
+    "role": "planner"
+   }
+  ]
+ },
+ {
+  "key": "shah-jahan-accession",
+  "type": "event",
+  "title": "Accession of Shah Jahan",
+  "time": "1628-02-04",
+  "summary": "After Jahangir's death, Shah Jahan won the throne by killing his brothers and rivals, and was crowned at Agra.",
+  "importance": 6,
+  "location": "agra",
+  "participants": [
+   {
+    "key": "shah-jahan",
+    "role": "emperor",
+    "outcome": "won"
+   },
+   {
+    "key": "nur-jahan",
+    "role": "queen",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-red-fort",
+  "type": "event",
+  "title": "Building of the Red Fort and Shahjahanabad",
+  "time": "1638-05-12..1648-04-18",
+  "summary": "Shah Jahan moved the capital to a new walled city at Delhi, with the Red Fort and the Jama Masjid.",
+  "importance": 6,
+  "location": "red-fort-delhi",
+  "participants": [
+   {
+    "key": "shah-jahan",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "mughal-war-of-succession",
+  "type": "event",
+  "title": "Mughal war of succession",
+  "time": "1657-09-06..1659-08-30",
+  "summary": "When Shah Jahan fell ill, his four sons fought for the throne; Aurangzeb beat Dara Shikoh at Samugarh, imprisoned his father in Agra and killed his brothers.",
+  "importance": 7,
+  "location": "agra",
+  "participants": [
+   {
+    "key": "aurangzeb",
+    "role": "prince",
+    "side": "Aurangzeb",
+    "outcome": "won"
+   },
+   {
+    "key": "dara-shikoh",
+    "role": "prince",
+    "side": "Dara",
+    "outcome": "lost"
+   },
+   {
+    "key": "shah-jahan",
+    "role": "emperor",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aurangzeb",
+    "result": "won"
+   },
+   {
+    "name": "Dara Shikoh",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "shivaji-crowned",
+  "type": "event",
+  "title": "Coronation of Shivaji",
+  "time": "1674-06-06",
+  "summary": "Shivaji was crowned Chhatrapati at Raigad with Vedic rites performed by the Brahmin Gaga Bhatta, to give his kingdom legal standing.",
+  "importance": 8,
+  "location": "raigad",
+  "participants": [
+   {
+    "key": "shivaji",
+    "role": "king",
+    "side": "Marathas",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-guru-tegh-bahadur",
+  "type": "event",
+  "title": "Execution of Guru Tegh Bahadur",
+  "time": "1675-11-24",
+  "summary": "At Aurangzeb's order the ninth Sikh guru was beheaded at Delhi, after he had stood for the right of Kashmiri Hindus to practise their religion.",
+  "importance": 6,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "guru-tegh-bahadur",
+    "role": "victim",
+    "outcome": "lost"
+   },
+   {
+    "key": "aurangzeb",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-khalsa",
+  "type": "event",
+  "title": "Formation of the Khalsa",
+  "time": "1699-04-13",
+  "summary": "On the day of Baisakhi at Anandpur Guru Gobind Singh baptised the Panj Pyare and founded the order of the Khalsa, with its five symbols and its name Singh.",
+  "importance": 8,
+  "location": "anandpur",
+  "participants": [
+   {
+    "key": "guru-gobind-singh",
+    "role": "guru",
+    "side": "Sikhs",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "aurangzeb-conquers-golconda",
+  "type": "event",
+  "title": "Aurangzeb takes Golconda",
+  "time": "1687-09-22",
+  "summary": "After a siege of eight months, the Mughals took the fortress of Golconda, the last Deccan sultanate with Bijapur, and Aurangzeb carried Abul Hasan off to prison.",
+  "importance": 7,
+  "location": "golconda",
+  "participants": [
+   {
+    "key": "aurangzeb",
+    "role": "emperor",
+    "side": "Mughals",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mughals",
+    "result": "won"
+   },
+   {
+    "name": "Golconda",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "mughal-maratha-wars",
+  "type": "event",
+  "title": "Mughal-Maratha wars",
+  "time": "1681..1707",
+  "summary": "Aurangzeb moved his court to the Deccan in 1681 and fought the Marathas for twenty-six years, took Bijapur and Golconda but could not end their guerrilla warfare; the empire was exhausted by it.",
+  "importance": 8,
+  "location": "deccan",
+  "participants": [
+   {
+    "key": "aurangzeb",
+    "role": "emperor",
+    "side": "Mughals"
+   },
+   {
+    "key": "sambhaji",
+    "role": "king",
+    "side": "Marathas"
+   },
+   {
+    "key": "rajaram-maratha",
+    "role": "king",
+    "side": "Marathas"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mughals"
+   },
+   {
+    "name": "Marathas"
+   }
+  ]
+ },
+ {
+  "key": "compiling-of-the-adi-granth",
+  "type": "event",
+  "title": "Compilation of the Adi Granth",
+  "time": "1604-09-01",
+  "summary": "Guru Arjan compiled the hymns of the first five gurus and of saints of other traditions in the Adi Granth and installed it in the Harmandir Sahib at Amritsar.",
+  "importance": 6,
+  "location": "amritsar",
+  "participants": [
+   {
+    "key": "guru-arjan",
+    "role": "compiler",
+    "side": "Sikhs"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-guru-arjan",
+  "type": "event",
+  "title": "Martyrdom of Guru Arjan",
+  "time": "1606-05-30",
+  "summary": "The fifth Sikh guru died in Mughal custody at Lahore under torture on the order of Jahangir, after which his son Hargobind armed the Sikhs.",
+  "importance": 6,
+  "location": "lahore",
+  "participants": [
+   {
+    "key": "guru-arjan",
+    "role": "victim",
+    "outcome": "lost"
+   },
+   {
+    "key": "jahangir",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-sarhu",
+  "type": "event",
+  "title": "Battle of Sarhu",
+  "time": "1619-04-14..1619-04-18",
+  "summary": "Nurhaci's banner army destroyed a larger four-pronged Ming army in separate engagements near Fushun, giving the Jurchen Liaodong.",
+  "importance": 7,
+  "location": "manchuria",
+  "participants": [
+   {
+    "key": "nurhaci",
+    "role": "khan",
+    "side": "Later Jin",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Later Jin",
+    "result": "won",
+    "forces": 60000
+   },
+   {
+    "name": "Ming",
+    "result": "lost",
+    "forces": 90000
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-later-jin",
+  "type": "event",
+  "title": "Nurhaci proclaims the Later Jin",
+  "time": "1616-02-17",
+  "summary": "At Hetu Ala Nurhaci was proclaimed khan of the Jurchen with the title 'Brilliant Khan', founding the state that became the Qing.",
+  "importance": 7,
+  "location": "manchuria",
+  "participants": [
+   {
+    "key": "nurhaci",
+    "role": "khan",
+    "side": "Later Jin",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "proclamation-of-the-qing",
+  "type": "event",
+  "title": "Hong Taiji proclaims the Qing",
+  "time": "1636-05-15",
+  "summary": "Hong Taiji took the title of emperor at Mukden, renamed the Jurchen as Manchu and the dynasty as Great Qing.",
+  "importance": 8,
+  "location": "mukden",
+  "participants": [
+   {
+    "key": "hong-taiji",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "li-zicheng-takes-beijing",
+  "type": "event",
+  "title": "Li Zicheng takes Beijing",
+  "time": "1644-04-25",
+  "summary": "Rebel armies entered the capital; the Chongzhen Emperor hanged himself on Coal Hill, ending the Ming dynasty.",
+  "importance": 9,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "li-zicheng",
+    "role": "leader",
+    "side": "Shun",
+    "outcome": "won"
+   },
+   {
+    "key": "chongzhen-emperor",
+    "role": "emperor",
+    "side": "Ming",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Shun rebels",
+    "result": "won"
+   },
+   {
+    "name": "Ming",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-shanhai-pass",
+  "type": "event",
+  "title": "Battle of Shanhai Pass",
+  "time": "1644-05-27",
+  "summary": "Wu Sangui, who held the Great Wall pass for the Ming, joined the Manchus; Dorgon's bannermen and Wu's troops beat Li Zicheng's army.",
+  "importance": 8,
+  "location": "shanhai-pass",
+  "participants": [
+   {
+    "key": "wu-sangui",
+    "role": "general",
+    "side": "Ming and Qing",
+    "outcome": "won"
+   },
+   {
+    "key": "dorgon",
+    "role": "regent",
+    "side": "Qing",
+    "outcome": "won"
+   },
+   {
+    "key": "li-zicheng",
+    "role": "leader",
+    "side": "Shun",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qing and Wu Sangui",
+    "result": "won",
+    "forces": 140000
+   },
+   {
+    "name": "Shun",
+    "result": "lost",
+    "forces": 60000
+   }
+  ]
+ },
+ {
+  "key": "qing-conquest-of-beijing",
+  "type": "event",
+  "title": "Qing enter Beijing",
+  "time": "1644-06-06",
+  "summary": "Dorgon led the bannermen into Beijing, where the Shunzhi Emperor was enthroned in October; the Manchus then took the rest of China over the following decades.",
+  "importance": 9,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "dorgon",
+    "role": "regent",
+    "side": "Qing",
+    "outcome": "won"
+   },
+   {
+    "key": "shunzhi-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qing",
+    "result": "won"
+   },
+   {
+    "name": "Shun",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "hongguang-regime",
+  "type": "event",
+  "title": "Hongguang regime at Nanjing",
+  "time": "1644-06-19",
+  "summary": "Zhu Yousong, Prince of Fu, was proclaimed emperor at Nanjing, the first Southern Ming regime.",
+  "importance": 5,
+  "location": "jinling",
+  "participants": [
+   {
+    "key": "hongguang-emperor",
+    "role": "emperor",
+    "side": "Southern Ming",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "yangzhou-massacre",
+  "type": "event",
+  "title": "Yangzhou massacre",
+  "time": "1645-05-20..1645-05-25",
+  "summary": "After Yangzhou's defenders under Shi Kefa refused to surrender, Manchu troops killed the people of the city for ten days by tradition; tens of thousands died.",
+  "importance": 6,
+  "location": "jiangdong",
+  "participants": [
+   {
+    "key": "dorgon",
+    "role": "regent",
+    "side": "Qing"
+   }
+  ]
+ },
+ {
+  "key": "queue-order",
+  "type": "event",
+  "title": "Queue order",
+  "time": "1645-07",
+  "summary": "The Qing ordered all Han men to shave the front of their heads and wear the queue as a sign of submission, on pain of death, which set off revolts in Jiangnan.",
+  "importance": 6,
+  "location": "china-region",
+  "participants": [
+   {
+    "key": "dorgon",
+    "role": "regent",
+    "side": "Qing"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-fort-zeelandia",
+  "type": "event",
+  "title": "Koxinga drives the Dutch from Taiwan",
+  "time": "1661-04-30..1662-02-01",
+  "summary": "Zheng Chenggong crossed the strait with 25,000 men and besieged Fort Zeelandia for nine months until its Dutch governor surrendered.",
+  "importance": 7,
+  "location": "fort-zeelandia",
+  "participants": [
+   {
+    "key": "zheng-chenggong",
+    "role": "commander",
+    "side": "Zheng",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Zheng forces",
+    "result": "won",
+    "forces": 25000
+   },
+   {
+    "name": "Dutch East India Company",
+    "result": "lost",
+    "forces": 1000
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-the-three-feudatories",
+  "type": "event",
+  "title": "Revolt of the Three Feudatories",
+  "time": "1673-12-28..1681-11-28",
+  "summary": "Wu Sangui, Shang Zhixin and Geng Jingzhong, who ruled the south for the Qing, rose when Kangxi ordered their domains abolished; the emperor beat them after eight years.",
+  "importance": 7,
+  "location": "yunnan",
+  "participants": [
+   {
+    "key": "wu-sangui",
+    "role": "rebel",
+    "side": "Feudatories",
+    "outcome": "lost"
+   },
+   {
+    "key": "kangxi-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qing",
+    "result": "won"
+   },
+   {
+    "name": "Three Feudatories",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "qing-conquest-of-taiwan",
+  "type": "event",
+  "title": "Qing conquest of Taiwan",
+  "time": "1683-07-16..1683-09",
+  "summary": "Admiral Shi Lang beat the fleet of Zheng Keshuang at the Pescadores and Zheng surrendered Taiwan, the last Ming loyalist state.",
+  "importance": 6,
+  "location": "taiwan",
+  "participants": [
+   {
+    "key": "shi-lang",
+    "role": "admiral",
+    "side": "Qing",
+    "outcome": "won"
+   },
+   {
+    "key": "zheng-keshuang",
+    "role": "ruler",
+    "side": "Tungning",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qing",
+    "result": "won"
+   },
+   {
+    "name": "Tungning",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "kangxi-edict-of-toleration",
+  "type": "event",
+  "title": "Kangxi Edict of Toleration",
+  "time": "1692-03-22",
+  "summary": "The Kangxi Emperor allowed Catholic missions and worship in China, in thanks for the Jesuits' services.",
+  "importance": 4,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "kangxi-emperor",
+    "role": "emperor",
+    "side": "Qing"
+   }
+  ]
+ },
+ {
+  "key": "qing-invasion-of-joseon",
+  "type": "event",
+  "title": "Second Manchu invasion of Korea",
+  "time": "1636-12-28..1637-01-30",
+  "summary": "Hong Taiji led 120,000 men into Korea; King Injo held Namhansanseong for forty-five days and then bowed to him at Samjeondo, becoming a tributary of the Qing.",
+  "importance": 6,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "hong-taiji",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   },
+   {
+    "key": "injo-of-joseon",
+    "role": "king",
+    "side": "Joseon",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qing",
+    "result": "won"
+   },
+   {
+    "name": "Joseon",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "injo-restoration",
+  "type": "event",
+  "title": "Injo Restoration",
+  "time": "1623-04-12",
+  "summary": "Western faction officials deposed Gwanghaegun in a coup and put his nephew Injo on the throne.",
+  "importance": 4,
+  "location": "hanyang-seoul",
+  "participants": [
+   {
+    "key": "injo-of-joseon",
+    "role": "king",
+    "outcome": "won"
+   },
+   {
+    "key": "gwanghaegun",
+    "role": "king",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-sekigahara",
+  "type": "event",
+  "title": "Battle of Sekigahara",
+  "time": "1600-10-21",
+  "summary": "Tokugawa Ieyasu beat the Western army of Ishida Mitsunari in a day, after Kobayakawa Hideaki changed sides, and became master of Japan.",
+  "importance": 9,
+  "location": "honshu",
+  "participants": [
+   {
+    "key": "tokugawa-ieyasu",
+    "role": "commander",
+    "side": "Eastern army",
+    "outcome": "won"
+   },
+   {
+    "key": "ishida-mitsunari",
+    "role": "commander",
+    "side": "Western army",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Eastern army",
+    "result": "won",
+    "forces": 75000
+   },
+   {
+    "name": "Western army",
+    "result": "lost",
+    "forces": 80000
+   }
+  ]
+ },
+ {
+  "key": "tokugawa-shogunate-founded",
+  "type": "event",
+  "title": "Ieyasu becomes shogun",
+  "time": "1603-03-24",
+  "summary": "The emperor appointed Tokugawa Ieyasu seii taishōgun, which began the Edo shogunate; Ieyasu abdicated in 1605 to his son Hidetada but kept power.",
+  "importance": 9,
+  "location": "edo",
+  "participants": [
+   {
+    "key": "tokugawa-ieyasu",
+    "role": "shogun",
+    "side": "Tokugawa",
+    "outcome": "won"
+   },
+   {
+    "key": "emperor-go-yozei",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "sieges-of-osaka",
+  "type": "event",
+  "title": "Sieges of Osaka Castle",
+  "time": "1614-11-08..1615-06-04",
+  "summary": "The Tokugawa army under Ieyasu and Hidetada besieged Hideyori's stronghold twice; in the summer campaign the castle fell and Hideyori killed himself, which ended the Toyotomi.",
+  "importance": 8,
+  "location": "osaka-castle",
+  "participants": [
+   {
+    "key": "tokugawa-ieyasu",
+    "role": "commander",
+    "side": "Tokugawa",
+    "outcome": "won"
+   },
+   {
+    "key": "hidetada",
+    "role": "commander",
+    "side": "Tokugawa",
+    "outcome": "won"
+   },
+   {
+    "key": "toyotomi-hideyori",
+    "role": "lord",
+    "side": "Toyotomi",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tokugawa",
+    "result": "won",
+    "forces": 200000
+   },
+   {
+    "name": "Toyotomi",
+    "result": "lost",
+    "forces": 90000
+   }
+  ]
+ },
+ {
+  "key": "shimabara-rebellion",
+  "type": "event",
+  "title": "Shimabara Rebellion",
+  "time": "1637-12-17..1638-04-15",
+  "summary": "Peasants and masterless samurai, many of them Christians, rose against heavy taxes and persecution in Kyushu under the young Amakusa Shirō and held Hara Castle for months before being slaughtered; it led to the ban on the Portuguese.",
+  "importance": 7,
+  "location": "nagasaki",
+  "participants": [
+   {
+    "key": "amakusa-shiro",
+    "role": "leader",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "iemitsu",
+    "role": "shogun",
+    "side": "Bakufu",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Bakufu",
+    "result": "won",
+    "forces": 125000
+   },
+   {
+    "name": "Rebels",
+    "result": "lost",
+    "forces": 37000
+   }
+  ]
+ },
+ {
+  "key": "closing-of-japan",
+  "type": "event",
+  "title": "Sakoku edicts",
+  "time": "1633..1639",
+  "summary": "A series of edicts of the shogunate forbade Japanese to leave the country, banned the Portuguese in 1639 and confined the Dutch to Dejima, so that only China, Korea, the Ryukyu and the Dutch traded with Japan.",
+  "importance": 8,
+  "location": "dejima",
+  "participants": [
+   {
+    "key": "iemitsu",
+    "role": "shogun",
+    "side": "Bakufu"
+   }
+  ]
+ },
+ {
+  "key": "expulsion-of-christians-from-japan",
+  "type": "event",
+  "title": "Ban on Christianity in Japan",
+  "time": "1614-01-27",
+  "summary": "The shogunate banned Christianity and ordered the missionaries expelled; thousands of Japanese Christians were killed or went underground over the next decades.",
+  "importance": 6,
+  "location": "nagasaki",
+  "participants": [
+   {
+    "key": "hidetada",
+    "role": "shogun",
+    "side": "Bakufu"
+   },
+   {
+    "key": "tokugawa-ieyasu",
+    "role": "retired shogun",
+    "side": "Bakufu"
+   }
+  ]
+ },
+ {
+  "key": "meireki-fire",
+  "type": "event",
+  "title": "Great Fire of Meireki",
+  "time": "1657-03-02..1657-03-04",
+  "summary": "Fire destroyed about two-thirds of Edo, including the castle keep, and killed up to 100,000 people.",
+  "importance": 6,
+  "location": "edo",
+  "participants": [
+   {
+    "key": "ietsuna",
+    "role": "shogun"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-batavia",
+  "type": "event",
+  "title": "Mataram sieges Batavia",
+  "time": "1628-08-22..1629-12",
+  "summary": "Sultan Agung of Mataram sent two armies against the Dutch capital Batavia; both failed after hunger and disease killed many besiegers.",
+  "importance": 6,
+  "location": "batavia",
+  "participants": [
+   {
+    "key": "sultan-agung-mataram",
+    "role": "sultan",
+    "side": "Mataram",
+    "outcome": "lost"
+   },
+   {
+    "key": "jan-pieterszoon-coen",
+    "role": "governor-general",
+    "side": "VOC",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "VOC",
+    "result": "won"
+   },
+   {
+    "name": "Mataram",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "dutch-take-malacca",
+  "type": "event",
+  "title": "Dutch take Malacca",
+  "time": "1641-01-14",
+  "summary": "The VOC and the Sultan of Johor took the Portuguese fortress of Malacca after a six-month siege, ending Portugal's hold of the strait.",
+  "importance": 6,
+  "location": "malay-peninsula",
+  "sides": [
+   {
+    "name": "VOC and Johor",
+    "result": "won"
+   },
+   {
+    "name": "Portuguese",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siamese-revolution-1688",
+  "type": "event",
+  "title": "Phetracha's coup at Ayutthaya",
+  "time": "1688-05..1688-07-12",
+  "summary": "General Phetracha seized Ayutthaya while King Narai lay dying, executed the Greek minister Phaulkon and expelled the French garrisons.",
+  "importance": 6,
+  "location": "ayutthaya",
+  "participants": [
+   {
+    "key": "phetracha",
+    "role": "general",
+    "side": "Siam",
+    "outcome": "won"
+   },
+   {
+    "key": "narai-the-great",
+    "role": "king",
+    "side": "Siam",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "iskandar-muda-aceh-peak",
+  "type": "event",
+  "title": "Iskandar Muda's attack on Malacca",
+  "time": "1629",
+  "summary": "Aceh's sultan led a great fleet and army against Portuguese Malacca and lost most of it in a failed attack.",
+  "importance": 5,
+  "location": "malay-peninsula",
+  "participants": [
+   {
+    "key": "iskandar-muda",
+    "role": "sultan",
+    "side": "Aceh",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aceh",
+    "result": "lost"
+   },
+   {
+    "name": "Portuguese Malacca",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-gondar",
+  "type": "event",
+  "title": "Fasilides founds Gondar",
+  "time": "1636",
+  "summary": "The emperor made Gondar his fixed capital, where he built a stone castle; it was the capital of Ethiopia for two centuries.",
+  "importance": 6,
+  "location": "gondar",
+  "participants": [
+   {
+    "key": "fasilides",
+    "role": "emperor",
+    "side": "Ethiopia"
+   }
+  ]
+ },
+ {
+  "key": "expulsion-of-the-jesuits-from-ethiopia",
+  "type": "event",
+  "title": "Fasilides expels the Jesuits",
+  "time": "1633",
+  "summary": "After Susenyos had accepted Catholicism, his son Fasilides restored the Orthodox church and sent away the Jesuits and the patriarch Mendes.",
+  "importance": 5,
+  "location": "aksum-highlands",
+  "participants": [
+   {
+    "key": "fasilides",
+    "role": "emperor",
+    "side": "Ethiopia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mbwila",
+  "type": "event",
+  "title": "Battle of Mbwila",
+  "time": "1665-10-29",
+  "summary": "A Portuguese army from Luanda beat the army of Kongo; King António I was killed and Kongo broke into warring parts.",
+  "importance": 6,
+  "location": "mbwila",
+  "participants": [
+   {
+    "key": "antonio-i-of-kongo",
+    "role": "king",
+    "side": "Kongo",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portuguese Angola",
+    "result": "won"
+   },
+   {
+    "name": "Kongo",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "moulay-ismail-takes-tangier",
+  "type": "event",
+  "title": "Moulay Ismail takes Tangier",
+  "time": "1684-02",
+  "summary": "After a siege by Moroccan troops the English abandoned and blew up Tangier, which they had held since 1661.",
+  "importance": 5,
+  "location": "maghreb",
+  "participants": [
+   {
+    "key": "moulay-ismail",
+    "role": "sultan",
+    "side": "Morocco",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Morocco",
+    "result": "won"
+   },
+   {
+    "name": "England",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-meknes-capital",
+  "type": "event",
+  "title": "Moulay Ismail builds Meknes",
+  "time": "1672..1727",
+  "summary": "The sultan built a vast walled imperial city of palaces, stables and granaries at Meknes with captive and slave labour.",
+  "importance": 5,
+  "location": "meknes",
+  "participants": [
+   {
+    "key": "moulay-ismail",
+    "role": "sultan",
+    "side": "Morocco"
+   }
+  ]
  }
 ]

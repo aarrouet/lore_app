@@ -9149,5 +9149,159 @@
     "entry": "osaka-castle"
    }
   }
+ },
+ {
+  "key": "cossacks",
+  "type": "group",
+  "title": "Cossacks",
+  "time": "c.1450..",
+  "summary": "Free horsemen and river-fighters of the Dnieper and Don steppe, who served the Polish, Russian and Ottoman rulers and rose against them.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "old-east-slavic"
+   }
+  },
+  "body": "The Cossacks were bands of runaway peasants, townsmen and adventurers who settled the steppe frontier along the Dnieper, the Don and the Yaik. They lived by hunting, fishing, raiding and mercenary service, and chose their leaders, the hetmans and atamans, at an open council (rada).\n\nThe Zaporozhian Cossacks of the Dnieper rapids kept a fortified camp, the Sich. The Polish crown registered some of them for pay, and from 1648 the Cossacks under Bohdan Khmelnytsky rose against Poland and founded a Hetmanate. The Don Cossacks served the tsars on the southern frontier and in the conquest of Siberia.\n\nOrthodox faith, free election of chiefs and a freedom from serfdom shaped Cossack identity, and the great revolts of Stenka Razin in 1670 and later drew on their discontent."
+ },
+ {
+  "key": "marathas",
+  "type": "group",
+  "title": "Marathas",
+  "time": "c.1300..",
+  "summary": "Marathi-speaking warriors and farmers of the western Deccan, who under Shivaji built a kingdom against the Mughals.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "marathi"
+   }
+  },
+  "body": "The Marathas were the farmers and soldiers of the hills and forts of the western Deccan, who served the Deccan sultanates as cavalry and garrison commanders. Their saints of the Bhakti tradition, such as Tukaram, taught devotion to Vithoba in the Marathi language.\n\nShivaji Bhonsle, born in 1630 at Shivneri, took hill forts from Bijapur from 1646, and was crowned king at Raigad in 1674. His light cavalry, forts and navy outlasted the efforts of Aurangzeb, who fought the Marathas in the Deccan from 1681 until his death in 1707."
+ },
+ {
+  "key": "puritanism",
+  "type": "faith",
+  "title": "Puritans",
+  "time": "1559..",
+  "summary": "English and New English Calvinists who wanted to purify the Church of England of the remains of popery and to live under scripture.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ],
+  "body": "The Puritans were English Protestants of the Reformed tradition who thought the Elizabethan settlement had stopped halfway. They wished for plain worship, a preaching ministry, strict Sunday and godly discipline, and some wished to leave the national church.\n\nUnder Charles I and Archbishop Laud many emigrated: the Pilgrims at Plymouth in 1620 and then the Massachusetts Bay Company under John Winthrop from 1630, who founded Boston as a godly commonwealth. In England they were the core of the Parliamentary army and, under Oliver Cromwell, ruled the Commonwealth after 1649."
+ },
+ {
+  "key": "quakerism",
+  "type": "faith",
+  "title": "Society of Friends (Quakers)",
+  "time": "1652..",
+  "summary": "Religious movement begun by George Fox in England, which taught the Inner Light in each person and refused oaths, tithes and war.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ],
+  "body": "George Fox, a shoemaker's son of Leicestershire, began to preach in 1647 that Christ spoke directly to every person, and the Friends grew in the north of England from 1652. They met in silence without clergy, refused to doff the hat to superiors or swear oaths, and were whipped and jailed under the Restoration.\n\nWilliam Penn, a Quaker, received Pennsylvania from Charles II in 1681 and founded a colony of liberty of conscience, with Philadelphia as its city."
+ },
+ {
+  "key": "house-of-bourbon",
+  "type": "group",
+  "title": "House of Bourbon",
+  "time": "1272..",
+  "summary": "French royal house, which came to the throne with Henry IV in 1589 and also ruled Spain and Naples later.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "henry-of-navarre"
+   },
+   "seat": {
+    "entry": "versailles"
+   }
+  }
+ },
+ {
+  "key": "house-of-braganza",
+  "type": "group",
+  "title": "House of Braganza",
+  "time": "1442..1910",
+  "summary": "Portuguese ducal house, which became the royal house of Portugal in 1640 and of Brazil later.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "john-iv-of-portugal"
+   }
+  }
+ },
+ {
+  "key": "house-of-romanov",
+  "type": "group",
+  "title": "House of Romanov",
+  "time": "c.1350..1917",
+  "summary": "Russian boyar family, which gave the tsars from Michael in 1613 until 1917.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "michael-of-russia"
+   },
+   "seat": {
+    "entry": "moscow"
+   }
+  }
+ },
+ {
+  "key": "aisin-gioro",
+  "type": "group",
+  "title": "Aisin Gioro",
+  "time": "c.1580..1912",
+  "summary": "Manchu clan of Nurhaci, which ruled China as the Qing dynasty.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "nurhaci"
+   },
+   "seat": {
+    "entry": "mukden"
+   }
+  }
+ },
+ {
+  "key": "alaouite-dynasty",
+  "type": "group",
+  "title": "Alaouite dynasty",
+  "time": "1631..",
+  "summary": "Sharifian dynasty of Tafilalt, which has ruled Morocco since 1666.",
+  "importance": 7,
+  "fields": {
+   "founder": {
+    "entry": "moulay-rashid"
+   },
+   "seat": {
+    "entry": "meknes"
+   }
+  }
+ },
+ {
+  "key": "house-of-hohenzollern",
+  "type": "group",
+  "title": "House of Hohenzollern",
+  "time": "c.1061..1918",
+  "summary": "German dynasty of Swabia, Franconia and Brandenburg, which built the state of Prussia.",
+  "importance": 8,
+  "fields": {
+   "founder": {
+    "entry": "frederick-william-great-elector"
+   }
+  }
+ },
+ {
+  "key": "voc",
+  "type": "group",
+  "title": "Dutch East India Company (VOC)",
+  "time": "1602-03-20..1799-12-31",
+  "summary": "Chartered company of the Dutch Republic founded in 1602, which held a monopoly of Dutch trade east of the Cape, fielded its own fleets and armies, and founded Batavia.",
+  "importance": 8
  }
 ]
