@@ -12628,7 +12628,7 @@
   "key": "kingdom-of-sardinia",
   "type": "state",
   "title": "Kingdom of Sardinia",
-  "time": "1720-08-24..1861-03-17",
+  "time": "1720-08-24..1861-03-16",
   "summary": "Kingdom of the house of Savoy, made of Piedmont, Savoy and Sardinia, which led the Italian unification.",
   "importance": 6,
   "fields": {
@@ -12789,7 +12789,7 @@
   "key": "company-raj",
   "type": "state",
   "title": "Company Raj (British East India Company in India)",
-  "time": "1757-06-23..1858-08-02",
+  "time": "1757-06-23..1858-08-01",
   "summary": "Territories ruled by the English East India Company, which began with Bengal after Plassey and grew into the largest state in India.",
   "importance": 8,
   "fields": {
@@ -13077,6 +13077,925 @@
     {
      "value": {
       "entry": "sydney"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "french-empire",
+  "type": "state",
+  "title": "First French Empire",
+  "time": "1804-05-18..1814-04-11",
+  "summary": "The empire of Napoleon Bonaparte, who made himself emperor in 1804, ruled most of western Europe through relatives and allies, and fell in 1814 and finally in 1815 after the Hundred Days.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "napoleonic-empire"
+   }
+  }
+ },
+ {
+  "key": "bourbon-restoration",
+  "type": "state",
+  "title": "Bourbon Restoration in France",
+  "time": "1814-04-12..1830-08-08",
+  "summary": "Kingdom of Louis XVIII and Charles X, with a charter of 1814 and a chamber of peers and deputies, ended by the July Revolution.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "july-monarchy",
+  "type": "state",
+  "title": "July Monarchy",
+  "time": "1830-08-09..1848-02-24",
+  "summary": "Liberal monarchy of Louis-Philippe of Orléans, 'king of the French', the bourgeois kingdom of Guizot and the railway.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "second-french-republic",
+  "type": "state",
+  "title": "Second French Republic",
+  "time": "1848-02-25..1852-12-01",
+  "summary": "Republic born of the revolution of February 1848, with universal male suffrage, which elected Louis-Napoleon Bonaparte president in December.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "second-french-empire",
+  "type": "state",
+  "title": "Second French Empire",
+  "time": "1852-12-02..1870-09-04",
+  "summary": "Empire of Napoleon III, which rebuilt Paris under Haussmann, built railways and banks, took part in the Crimean and Italian wars, and fell after Sedan.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "napoleonic-empire"
+   }
+  }
+ },
+ {
+  "key": "third-french-republic",
+  "type": "state",
+  "title": "Third French Republic",
+  "time": "1870-09-05..1940-07-10",
+  "summary": "Republic that began in the defeat of 1870 and the Paris Commune and became the longest-lasting French regime since 1789.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "parliamentary-republic"
+   }
+  }
+ },
+ {
+  "key": "united-kingdom",
+  "type": "state",
+  "title": "United Kingdom of Great Britain and Ireland",
+  "time": "1801-01-01..1922-12-05",
+  "summary": "State formed by the union of Great Britain and Ireland, which won the Napoleonic wars, was the first industrial nation, ruled the largest empire in history and was governed by Parliament.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "london"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "german-confederation",
+  "type": "state",
+  "title": "German Confederation",
+  "time": "1815-06-08..1866-08-23",
+  "summary": "Loose union of 39 German states and free cities under Austrian presidency, with a Federal Diet at Frankfurt.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "frankfurt"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "dual-monarchy"
+   }
+  }
+ },
+ {
+  "key": "north-german-confederation",
+  "type": "state",
+  "title": "North German Confederation",
+  "time": "1867-07-01..1871-01-17",
+  "summary": "Federation of the twenty-two states north of the Main under Prussian leadership, set up by Bismarck after the war of 1866.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "berlin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "german-federal-empire"
+   }
+  }
+ },
+ {
+  "key": "german-empire",
+  "type": "state",
+  "title": "German Empire",
+  "time": "1871-01-18..1918-11-09",
+  "summary": "Federal empire proclaimed at Versailles on 18 January 1871, with the king of Prussia as emperor and Bismarck as chancellor, that became the leading industrial power of Europe.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "berlin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "german-federal-empire"
+   }
+  }
+ },
+ {
+  "key": "austrian-empire",
+  "type": "state",
+  "title": "Austrian Empire",
+  "time": "1804-08-11..1867-03-29",
+  "summary": "Empire proclaimed by Francis II as Francis I of Austria in 1804 to keep his imperial rank, which held the Habsburg lands until the compromise with Hungary.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vienna"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "austria-hungary",
+  "type": "state",
+  "title": "Austria-Hungary",
+  "time": "1867-03-30..1918-11-11",
+  "summary": "Dual monarchy of the Austrian empire and the kingdom of Hungary under Franz Joseph, a multi-national state of some fifty million people.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vienna"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "dual-monarchy"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-italy-1861",
+  "type": "state",
+  "title": "Kingdom of Italy",
+  "time": "1861-03-17..1946-06-18",
+  "summary": "Kingdom proclaimed after Garibaldi's conquest of the south, ruled by the house of Savoy, with Rome as its capital from 1871.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "turin"
+     },
+     "time": "1861-03-17..1865-06-30"
+    },
+    {
+     "value": {
+      "entry": "florence"
+     },
+     "time": "1865-07-01..1871-06-30"
+    },
+    {
+     "value": {
+      "entry": "rome"
+     },
+     "time": "1871-07-01.."
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-belgium",
+  "type": "state",
+  "title": "Kingdom of Belgium",
+  "time": "1830-10-04..",
+  "summary": "Kingdom formed by the Belgian revolution against the Dutch, with Leopold of Saxe-Coburg as its first king.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "brussels"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-the-netherlands",
+  "type": "state",
+  "title": "Kingdom of the Netherlands",
+  "time": "1815-03-16..",
+  "summary": "Kingdom set up at the Congress of Vienna under William I of Orange, which became a constitutional monarchy in 1848.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "amsterdam"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-greece",
+  "type": "state",
+  "title": "Kingdom of Greece",
+  "time": "1832-02-06..1924-03-25",
+  "summary": "Kingdom set up under Bavarian prince Otto after the Greek war of independence, which grew by the Ionian Islands in 1864 and Thessaly in 1881.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "athens"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-romania",
+  "type": "state",
+  "title": "Romania (principality and kingdom)",
+  "time": "1866-05-22..1947-12-30",
+  "summary": "State formed by the union of Wallachia and Moldavia under Carol of Hohenzollern, independent in 1878 and a kingdom in 1881.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bucharest"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "khedivate-of-egypt",
+  "type": "state",
+  "title": "Egypt of Muhammad Ali and the khedives",
+  "time": "1805-07-09..1914-12-18",
+  "summary": "Ottoman province ruled by the family of Muhammad Ali, which conquered the Sudan, built the Suez Canal, went bankrupt in 1876 and came under British control in 1882.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cairo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "emirate-of-afghanistan",
+  "type": "state",
+  "title": "Emirate of Afghanistan",
+  "time": "1827-01-01..1926-06-09",
+  "summary": "Barakzai state of Afghanistan, a buffer between Russian Central Asia and British India, which fought three Anglo-Afghan wars.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kabul"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "british-raj",
+  "type": "state",
+  "title": "British Raj",
+  "time": "1858-08-02..1947-08-15",
+  "summary": "India under the British crown after the Company, ruled by a viceroy at Calcutta and Simla, with Victoria proclaimed empress in 1877.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "calcutta"
+     },
+     "time": "1858-08-02..1911-12-11"
+    }
+   ],
+   "government_type": {
+    "entry": "raj-government"
+   }
+  }
+ },
+ {
+  "key": "taiping-heavenly-kingdom",
+  "type": "state",
+  "title": "Taiping Heavenly Kingdom",
+  "time": "1851-01-11..1864-07-19",
+  "summary": "Rebel state of the God Worshippers under Hong Xiuquan, which held Nanjing and much of the Yangtze from 1853 and cost some twenty million lives in the war that ended it.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nanjing"
+     },
+     "time": "1853-03-19.."
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "empire-of-japan",
+  "type": "state",
+  "title": "Empire of Japan",
+  "time": "1867-11-10..1947-05-02",
+  "summary": "State of the Meiji emperor after the end of the shogunate, which built a modern army, navy and industry and took Taiwan in 1895.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kyoto-gosho"
+     },
+     "time": "1867-11-10..1868-10-22"
+    },
+    {
+     "value": {
+      "entry": "tokyo"
+     },
+     "time": "1868-10-23.."
+    }
+   ],
+   "government_type": {
+    "entry": "meiji-oligarchy"
+   }
+  }
+ },
+ {
+  "key": "korean-empire",
+  "type": "state",
+  "title": "Korean Empire",
+  "time": "1897-10-14..1910-08-29",
+  "summary": "State proclaimed by King Gojong, who took the title of emperor in 1897 to show Korea's independence of China, Russia and Japan.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hanseong"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "nguyen-dynasty",
+  "type": "state",
+  "title": "Nguyễn dynasty of Vietnam",
+  "time": "1802-07-21..1945-08-25",
+  "summary": "Last dynasty of Vietnam, founded by Gia Long with its capital at Huế, which came under French rule from 1884.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hue"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "empire-of-brazil",
+  "type": "state",
+  "title": "Empire of Brazil",
+  "time": "1822-09-07..1889-11-15",
+  "summary": "Constitutional monarchy of Pedro I and Pedro II, which kept slavery until 1888 and ended in a military coup.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "rio-de-janeiro"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "republic-of-mexico",
+  "type": "state",
+  "title": "Mexican Republic",
+  "time": "1824-10-04..",
+  "summary": "Federal republic of Mexico, which lost Texas in 1836 and half its territory to the United States in 1848.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mexico-city"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "presidential-republic-latam"
+   }
+  }
+ },
+ {
+  "key": "second-mexican-empire",
+  "type": "state",
+  "title": "Second Mexican Empire",
+  "time": "1864-04-10..1867-06-19",
+  "summary": "Short empire of the Habsburg archduke Maximilian, set up by Napoleon III and conservative Mexicans, which fell with Maximilian's execution.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mexico-city"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "napoleonic-empire"
+   }
+  }
+ },
+ {
+  "key": "gran-colombia",
+  "type": "state",
+  "title": "Gran Colombia",
+  "time": "1819-12-17..1831-11-19",
+  "summary": "Republic of Bolívar, made of today's Colombia, Venezuela, Ecuador and Panama, which broke up into its parts.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bogota"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "presidential-republic-latam"
+   }
+  }
+ },
+ {
+  "key": "republic-of-argentina",
+  "type": "state",
+  "title": "United Provinces of the Río de la Plata (Argentina)",
+  "time": "1816-07-09..",
+  "summary": "Republic formed from the viceroyalty of the Río de la Plata, whose provinces fought civil wars until the constitution of 1853.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "buenos-aires"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "presidential-republic-latam"
+   }
+  }
+ },
+ {
+  "key": "republic-of-chile",
+  "type": "state",
+  "title": "Republic of Chile",
+  "time": "1818-02-12..",
+  "summary": "Republic founded by O'Higgins and San Martín after the victory at Maipú, which beat Peru and Bolivia in 1839 and in the War of the Pacific of 1879-1884 won the nitrate lands.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "santiago-de-chile"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "presidential-republic-latam"
+   }
+  }
+ },
+ {
+  "key": "republic-of-peru",
+  "type": "state",
+  "title": "Republic of Peru",
+  "time": "1821-07-28..",
+  "summary": "Republic proclaimed by San Martín at Lima, whose independence was secured at Ayacucho in 1824.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lima"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "presidential-republic-latam"
+   }
+  }
+ },
+ {
+  "key": "republic-of-haiti",
+  "type": "state",
+  "title": "Haiti",
+  "time": "1804-01-01..",
+  "summary": "First Black republic and the second independent state of the Americas, founded on 1 January 1804 by Dessalines after the defeat of the French.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "port-au-prince"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "presidential-republic-latam"
+   }
+  }
+ },
+ {
+  "key": "confederate-states",
+  "type": "state",
+  "title": "Confederate States of America",
+  "time": "1861-02-08..1865-05-10",
+  "summary": "Union of eleven southern states that left the United States to keep slavery and fought the Civil War, with Jefferson Davis as president.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "richmond-va"
+     },
+     "time": "1861-05-29..1865-04-02"
+    }
+   ],
+   "government_type": {
+    "entry": "federal-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "dominion-of-canada",
+  "type": "state",
+  "title": "Dominion of Canada",
+  "time": "1867-07-01..",
+  "summary": "Federation of Ontario, Quebec, New Brunswick and Nova Scotia under the British North America Act, which grew west to the Pacific by 1871.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ottawa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "republic-of-texas",
+  "type": "state",
+  "title": "Republic of Texas",
+  "time": "1836-03-02..1846-02-19",
+  "summary": "Independent state of the Texan settlers, which was annexed to the United States in 1845-1846.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "federal-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "zulu-kingdom",
+  "type": "state",
+  "title": "Zulu Kingdom",
+  "time": "1816..1897-12-31",
+  "summary": "Kingdom of the Zulu in south-east Africa, built by Shaka into a great military power, which beat the British at Isandlwana in 1879 and was ended by them.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ulundi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "sokoto-caliphate",
+  "type": "state",
+  "title": "Sokoto Caliphate",
+  "time": "1804-02-21..1903-03-15",
+  "summary": "Islamic state of Hausaland and its neighbours, founded by the jihad of Usman dan Fodio, the biggest state of West Africa in the century.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sokoto"
+     },
+     "time": "1809.."
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "mahdist-state",
+  "type": "state",
+  "title": "Mahdist state",
+  "time": "1881-08-12..1899-11-24",
+  "summary": "Islamic state of Sudan, founded by Muhammad Ahmad the Mahdi, which took Khartoum in 1885 and was beaten at Omdurman in 1898.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "omdurman"
+     },
+     "time": "1885-01-26.."
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "congo-free-state",
+  "type": "state",
+  "title": "Congo Free State",
+  "time": "1885-05-29..1908-11-14",
+  "summary": "Personal possession of King Leopold II of the Belgians, recognised at the Berlin conference, in which rubber quotas and forced labour caused millions of deaths.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kinshasa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "orange-free-state",
+  "type": "state",
+  "title": "Orange Free State",
+  "time": "1854-02-23..1902-05-31",
+  "summary": "Boer republic between the Orange and Vaal rivers, with Bloemfontein as its capital.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bloemfontein"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "federal-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "south-african-republic",
+  "type": "state",
+  "title": "South African Republic (Transvaal)",
+  "time": "1852-01-17..1902-05-31",
+  "summary": "Boer republic of the Transvaal, which beat Britain in 1881 and lost to it in 1902 after the gold rush of the Rand.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pretoria"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "federal-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "cape-colony-british",
+  "type": "state",
+  "title": "British Cape Colony",
+  "time": "1806-01-19..1910-05-31",
+  "summary": "Cape of Good Hope, held by Britain after 1806, which got responsible government in 1872 and grew to the Orange River and beyond.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cape-town"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "republic-of-liberia",
+  "type": "state",
+  "title": "Liberia",
+  "time": "1847-07-26..",
+  "summary": "African republic founded by freed American slaves, independent in 1847.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "monrovia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "federal-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "new-zealand-colony",
+  "type": "state",
+  "title": "Colony of New Zealand",
+  "time": "1841-05-03..1907-09-26",
+  "summary": "British colony, made after the Treaty of Waitangi of 1840, where a series of land wars with Māori was fought between 1845 and 1872.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "wellington-nz"
+     },
+     "time": "1865.."
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "french-algeria",
+  "type": "state",
+  "title": "French Algeria",
+  "time": "1830-07-05..1962-07-05",
+  "summary": "Territory conquered by France after the landing of 1830 and the wars with Abd el-Kader, held as three departments of France from 1848.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "algiers"
      }
     }
    ],

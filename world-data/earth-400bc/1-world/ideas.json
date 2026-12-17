@@ -5828,5 +5828,413 @@
   "time": "1765..",
   "summary": "Full-colour woodblock prints (nishiki-e), first made by Suzuki Harunobu in 1765.",
   "importance": 5
+ },
+ {
+  "key": "kaiser",
+  "type": "title",
+  "title": "Kaiser (German Emperor)",
+  "time": "1871-01-18..1918-11-09",
+  "summary": "Title of the German emperor, held by Wilhelm I, Frederick III and Wilhelm II.",
+  "importance": 6
+ },
+ {
+  "key": "chancellor-of-germany",
+  "type": "title",
+  "title": "Chancellor of the German Empire",
+  "time": "1867-07-01..",
+  "summary": "Chief minister of the North German Confederation and then the German Empire, first held by Bismarck.",
+  "importance": 6
+ },
+ {
+  "key": "emperor-of-the-french",
+  "type": "title",
+  "title": "Emperor of the French",
+  "time": "1804-05-18..1870-09-04",
+  "summary": "Title of Napoleon I and Napoleon III.",
+  "importance": 7
+ },
+ {
+  "key": "khedive",
+  "type": "title",
+  "title": "Khedive of Egypt",
+  "time": "1867-06-08..1914-12-19",
+  "summary": "Title of the viceroy of Egypt, taken by Ismail Pasha in 1867 with the sultan's permission.",
+  "importance": 4
+ },
+ {
+  "key": "empress-of-india",
+  "type": "title",
+  "title": "Empress of India",
+  "time": "1877-01-01..1947-08-15",
+  "summary": "Title taken by Queen Victoria at the Delhi Durbar of 1877.",
+  "importance": 5
+ },
+ {
+  "key": "governor-general-of-india",
+  "type": "title",
+  "title": "Governor-General of India",
+  "time": "1833-08-28..1947",
+  "summary": "Head of the British government in India, with the title of Viceroy from 1858.",
+  "importance": 5
+ },
+ {
+  "key": "mahdi",
+  "type": "title",
+  "title": "Mahdi",
+  "time": "1881-08-12..1885-06-22",
+  "summary": "Title of the Sudanese leader Muhammad Ahmad, the awaited guide of the end of time.",
+  "importance": 5
+ },
+ {
+  "key": "emperor-of-austria",
+  "type": "title",
+  "title": "Emperor of Austria",
+  "time": "1804-08-11..1918-11-11",
+  "summary": "Title of the Habsburg ruler of the Austrian empire, taken by Francis II in 1804.",
+  "importance": 6
+ },
+ {
+  "key": "emperor-of-brazil",
+  "type": "title",
+  "title": "Emperor of Brazil",
+  "time": "1822-10-12..1889-11-15",
+  "summary": "Title of Pedro I and Pedro II.",
+  "importance": 5
+ },
+ {
+  "key": "emperor-of-mexico",
+  "type": "title",
+  "title": "Emperor of Mexico",
+  "time": "1864-04-10..1867-06-19",
+  "summary": "Title of Maximilian of Habsburg.",
+  "importance": 3
+ },
+ {
+  "key": "daijo-daijin",
+  "type": "title",
+  "title": "Chancellor of the Council of State (Daijō-daijin)",
+  "time": "1868-02-03..1885-12-22",
+  "summary": "Head of the Meiji state council before the cabinet system of 1885.",
+  "importance": 3
+ },
+ {
+  "key": "afrikaans",
+  "type": "language",
+  "title": "Afrikaans",
+  "time": "c.1800..",
+  "summary": "Language of the Dutch-descended farmers of the Cape, simplified from Dutch with words from Malay, Portuguese and the Khoikhoi, which became a written language in the late century.",
+  "importance": 3
+ },
+ {
+  "key": "modern-german",
+  "type": "language",
+  "title": "German (standard)",
+  "time": "c.1800..",
+  "summary": "Standard written German, shaped by Luther's Bible and by the classics of Goethe and Schiller, and spread by the schools of the new German states.",
+  "importance": 4
+ },
+ {
+  "key": "modern-russian",
+  "type": "language",
+  "title": "Russian (literary)",
+  "time": "c.1800..",
+  "summary": "Russian literary language shaped by Pushkin, Gogol and Tolstoy.",
+  "importance": 4
+ },
+ {
+  "key": "parliamentary-republic",
+  "type": "government",
+  "title": "Parliamentary republic",
+  "time": "1870-09-05..",
+  "summary": "A republic whose head of state is an elected president with little power, while a cabinet answers to two elected chambers, as in France from 1870.",
+  "importance": 6
+ },
+ {
+  "key": "napoleonic-empire",
+  "type": "government",
+  "title": "Napoleonic empire",
+  "time": "1804-05-18..1870-09-04",
+  "summary": "An emperor, confirmed by plebiscite, governs through appointed prefects, a Council of State and codes of law, with a chamber that has little power.",
+  "importance": 6
+ },
+ {
+  "key": "german-federal-empire",
+  "type": "government",
+  "title": "German federal empire",
+  "time": "1871-01-18..1918-11-09",
+  "summary": "A federation of twenty-five states under the hereditary German emperor, who is also king of Prussia, with a chancellor answering to the emperor and a Reichstag elected by all men.",
+  "importance": 6
+ },
+ {
+  "key": "dual-monarchy",
+  "type": "government",
+  "title": "Dual monarchy",
+  "time": "1867-03-30..1918-11-11",
+  "summary": "The emperor of Austria and king of Hungary rules two states with separate parliaments and joint ministries of foreign affairs, war and finance.",
+  "importance": 6
+ },
+ {
+  "key": "meiji-oligarchy",
+  "type": "government",
+  "title": "Meiji oligarchy and constitutional monarchy",
+  "time": "1868-01-03..1947-05-02",
+  "summary": "The emperor is sacred and sovereign, but government is run by a small group of former Satsuma and Chōshū samurai, until the constitution of 1889 set up a Diet with a House of Peers and an elected House of Representatives.",
+  "importance": 6
+ },
+ {
+  "key": "presidential-republic-latam",
+  "type": "government",
+  "title": "Caudillo republic",
+  "time": "1810..",
+  "summary": "A republic with a written constitution, in which a president, often a general, governs with the army and landowners, and elections are often rigged or set aside.",
+  "importance": 5
+ },
+ {
+  "key": "raj-government",
+  "type": "government",
+  "title": "British Raj",
+  "time": "1858-08-02..1947-08-15",
+  "summary": "India governed by a viceroy and council responsible to the Secretary of State for India in London, with provincial governors, an Indian Civil Service and princely states ruled indirectly.",
+  "importance": 7
+ },
+ {
+  "key": "napoleonic-code",
+  "type": "law",
+  "title": "Napoleonic Code (Code civil)",
+  "time": "1804-03-21..",
+  "summary": "French civil code of 2,281 articles, which gave equality before the law, secured property and the family under the father, and has shaped the law of much of Europe and Latin America.",
+  "importance": 9
+ },
+ {
+  "key": "constitution-of-cadiz",
+  "type": "law",
+  "title": "Constitution of Cádiz (1812)",
+  "time": "1812-03-19..",
+  "summary": "Liberal constitution drawn by the Cortes of Cádiz, with a single chamber and national sovereignty, a model for later liberals.",
+  "importance": 6
+ },
+ {
+  "key": "us-thirteenth-amendment-text",
+  "type": "law",
+  "title": "Thirteenth, Fourteenth and Fifteenth Amendments",
+  "time": "1865-12-06..",
+  "summary": "Amendments that ended slavery, gave citizenship and equal protection, and forbade race to bar the vote.",
+  "importance": 6
+ },
+ {
+  "key": "meiji-constitution-text",
+  "type": "law",
+  "title": "Constitution of the Empire of Japan (text)",
+  "time": "1889-02-11..1947-05-02",
+  "summary": "Constitution of seven chapters in which the emperor was sacred and sovereign and the Diet of two houses had a limited say.",
+  "importance": 6
+ },
+ {
+  "key": "german-civil-code",
+  "type": "law",
+  "title": "German Civil Code (Bürgerliches Gesetzbuch)",
+  "time": "1896-08-18..",
+  "summary": "Code adopted in 1896 and in force from 1900, which unified private law in the German empire.",
+  "importance": 5
+ },
+ {
+  "key": "factory-acts-britain",
+  "type": "law",
+  "title": "British Factory Acts",
+  "time": "1833-08-29..",
+  "summary": "Series of acts, from 1833 to 1878, that limited the hours of children and women in factories and set up inspectors.",
+  "importance": 5
+ },
+ {
+  "key": "poor-law-amendment-act",
+  "type": "law",
+  "title": "Poor Law Amendment Act 1834",
+  "time": "1834-08-14..",
+  "summary": "British act that set up workhouses under unions of parishes and ended outdoor relief for the able-bodied.",
+  "importance": 5
+ },
+ {
+  "key": "code-of-meiji-civil",
+  "type": "law",
+  "title": "Meiji civil code",
+  "time": "1898-07-16..",
+  "summary": "Japanese civil code adopted in 1896 and 1898, based on German and French models.",
+  "importance": 4
+ },
+ {
+  "key": "treaty-of-nanjing-text",
+  "type": "law",
+  "title": "Treaty of Nanjing (text)",
+  "time": "1842-08-29..1943",
+  "summary": "First of the unequal treaties between China and Britain.",
+  "importance": 5
+ },
+ {
+  "key": "steam-locomotive",
+  "type": "technology",
+  "title": "Steam locomotive and railway",
+  "time": "1804-02-21..",
+  "summary": "Trevithick's locomotive ran in Wales in 1804 and Stephenson's Rocket won at Rainhill in 1829; by 1900 there were some 800,000 kilometres of railway in the world.",
+  "importance": 9
+ },
+ {
+  "key": "steamship",
+  "type": "technology",
+  "title": "Steamship",
+  "time": "1807-08-17..",
+  "summary": "Fulton's Clermont steamed up the Hudson in 1807; screw propellers and iron hulls made steamers the carriers of the world's goods and emigrants.",
+  "importance": 8
+ },
+ {
+  "key": "electric-telegraph",
+  "type": "technology",
+  "title": "Electric telegraph",
+  "time": "1837..",
+  "summary": "Cooke and Wheatstone's telegraph of 1837 and Morse's code of 1844, with undersea cables from 1851.",
+  "importance": 8
+ },
+ {
+  "key": "telephone",
+  "type": "technology",
+  "title": "Telephone",
+  "time": "1876-03-07..",
+  "summary": "Speech carried by electric current, patented by Alexander Graham Bell.",
+  "importance": 7
+ },
+ {
+  "key": "electric-light-and-power",
+  "type": "technology",
+  "title": "Electric light and power",
+  "time": "1879..",
+  "summary": "Edison's lamp and power stations, Westinghouse and Tesla's alternating current, and the Niagara plant of 1895.",
+  "importance": 8
+ },
+ {
+  "key": "internal-combustion-engine",
+  "type": "technology",
+  "title": "Internal combustion engine",
+  "time": "1876..",
+  "summary": "Otto's four-stroke gas engine of 1876, then Benz and Daimler's petrol engines, and Diesel's compression engine of 1892.",
+  "importance": 7
+ },
+ {
+  "key": "bessemer-process",
+  "type": "technology",
+  "title": "Bessemer process",
+  "time": "1856..",
+  "summary": "Henry Bessemer's converter, which made steel in tons by blowing air through molten iron.",
+  "importance": 7
+ },
+ {
+  "key": "photography",
+  "type": "technology",
+  "title": "Photography",
+  "time": "1839-08-19..",
+  "summary": "Daguerre's daguerreotype and Talbot's calotype, announced in 1839; roll film came in 1888.",
+  "importance": 7
+ },
+ {
+  "key": "anaesthesia",
+  "type": "technology",
+  "title": "Surgical anaesthesia",
+  "time": "1846-10-16..",
+  "summary": "Ether was first shown to put a patient to sleep in an operation at Boston by Morton in 1846.",
+  "importance": 7
+ },
+ {
+  "key": "germ-theory",
+  "type": "technology",
+  "title": "Germ theory of disease",
+  "time": "1861..",
+  "summary": "Pasteur's and Koch's proofs that microbes cause infections, which led to antiseptic surgery and vaccines.",
+  "importance": 8
+ },
+ {
+  "key": "evolution-by-natural-selection",
+  "type": "technology",
+  "title": "Evolution by natural selection",
+  "time": "1858-07-01..",
+  "summary": "Darwin and Wallace's theory that species change by the survival of the better-fitted.",
+  "importance": 9
+ },
+ {
+  "key": "electromagnetism-theory",
+  "type": "technology",
+  "title": "Electromagnetic theory",
+  "time": "1831..",
+  "summary": "Faraday's induction of 1831 and Maxwell's equations of 1865, which showed light as an electromagnetic wave.",
+  "importance": 8
+ },
+ {
+  "key": "periodic-table",
+  "type": "technology",
+  "title": "Periodic table",
+  "time": "1869-03-06..",
+  "summary": "Mendeleev's table of the elements by atomic weight, with gaps for elements not yet found.",
+  "importance": 7
+ },
+ {
+  "key": "dynamite",
+  "type": "technology",
+  "title": "Dynamite",
+  "time": "1867..",
+  "summary": "Alfred Nobel's safe explosive of nitroglycerine in kieselguhr.",
+  "importance": 5
+ },
+ {
+  "key": "sewing-machine-and-reaper",
+  "type": "technology",
+  "title": "Sewing machine and mechanical reaper",
+  "time": "1830..",
+  "summary": "McCormick's reaper of 1831 and Singer's sewing machine of 1851 brought machines to farm and home.",
+  "importance": 5
+ },
+ {
+  "key": "repeating-rifle-and-machine-gun",
+  "type": "technology",
+  "title": "Breech-loading rifle and machine gun",
+  "time": "1836..",
+  "summary": "Dreyse's needle gun of 1836, the Gatling gun of 1862 and Maxim's gun of 1884 made war deadlier.",
+  "importance": 6
+ },
+ {
+  "key": "ironclad-warship",
+  "type": "technology",
+  "title": "Ironclad warship",
+  "time": "1859..",
+  "summary": "La Gloire of 1859 and the duel of the Monitor and Virginia in 1862 ended the wooden ship of the line.",
+  "importance": 6
+ },
+ {
+  "key": "suez-and-panama-canals",
+  "type": "technology",
+  "title": "Great ship canals",
+  "time": "1869-11-17..",
+  "summary": "The Suez Canal of 1869 and the failed French attempt at Panama of 1881 to 1889.",
+  "importance": 6
+ },
+ {
+  "key": "bicycle",
+  "type": "technology",
+  "title": "Bicycle",
+  "time": "1885..",
+  "summary": "Starley's safety bicycle of 1885 with equal wheels, and the pneumatic tyre of Dunlop in 1888.",
+  "importance": 4
+ },
+ {
+  "key": "cinema",
+  "type": "technology",
+  "title": "Motion pictures",
+  "time": "1895-12-28..",
+  "summary": "The Lumière brothers showed films to a paying audience at the Grand Café in Paris.",
+  "importance": 6
+ },
+ {
+  "key": "psychoanalysis",
+  "type": "technology",
+  "title": "Psychoanalysis",
+  "time": "1895..",
+  "summary": "Freud and Breuer's Studies on Hysteria of 1895 began the talking cure.",
+  "importance": 6
  }
 ]

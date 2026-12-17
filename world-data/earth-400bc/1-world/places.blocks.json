@@ -44827,6 +44827,2922 @@
   "block": "terrain-forest"
  },
  {
+  "entry": "austerlitz",
+  "block": "form-landform"
+ },
+ {
+  "entry": "austerlitz",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "austerlitz",
+  "block": "shape-point"
+ },
+ {
+  "entry": "austerlitz",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "austerlitz",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "jena-auerstedt",
+  "block": "form-landform"
+ },
+ {
+  "entry": "jena-auerstedt",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "jena-auerstedt",
+  "block": "shape-point"
+ },
+ {
+  "entry": "jena-auerstedt",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "jena-auerstedt",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "borodino",
+  "block": "form-landform"
+ },
+ {
+  "entry": "borodino",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "borodino",
+  "block": "shape-point"
+ },
+ {
+  "entry": "borodino",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "borodino",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "leipzig-battlefield",
+  "block": "form-landform"
+ },
+ {
+  "entry": "leipzig-battlefield",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "leipzig-battlefield",
+  "block": "shape-point"
+ },
+ {
+  "entry": "leipzig-battlefield",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "leipzig-battlefield",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "waterloo",
+  "block": "form-landform"
+ },
+ {
+  "entry": "waterloo",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "waterloo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "waterloo",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "waterloo",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "saint-helena",
+  "block": "form-landform"
+ },
+ {
+  "entry": "saint-helena",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "saint-helena",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "saint-helena",
+  "block": "shape-area"
+ },
+ {
+  "entry": "saint-helena",
+  "block": "terrain-volcanic"
+ },
+ {
+  "entry": "elba",
+  "block": "form-landform"
+ },
+ {
+  "entry": "elba",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "elba",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "elba",
+  "block": "shape-area"
+ },
+ {
+  "entry": "elba",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "vienna-hofburg",
+  "block": "form-structure"
+ },
+ {
+  "entry": "vienna-hofburg",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "vienna-hofburg",
+  "block": "shape-point"
+ },
+ {
+  "entry": "vienna-hofburg",
+  "block": "function-seat"
+ },
+ {
+  "entry": "vienna-hofburg",
+  "block": "structure-palace"
+ },
+ {
+  "entry": "sedan",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sedan",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sedan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sedan",
+  "block": "size-town"
+ },
+ {
+  "entry": "sedan",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sedan",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "hall-of-mirrors",
+  "block": "form-structure"
+ },
+ {
+  "entry": "hall-of-mirrors",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "hall-of-mirrors",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hall-of-mirrors",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "paris-commune-hill",
+  "block": "form-structure"
+ },
+ {
+  "entry": "paris-commune-hill",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "paris-commune-hill",
+  "block": "shape-point"
+ },
+ {
+  "entry": "paris-commune-hill",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "eiffel-tower",
+  "block": "form-structure"
+ },
+ {
+  "entry": "eiffel-tower",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "eiffel-tower",
+  "block": "shape-point"
+ },
+ {
+  "entry": "eiffel-tower",
+  "block": "structure-tower"
+ },
+ {
+  "entry": "munich-residenz",
+  "block": "form-structure"
+ },
+ {
+  "entry": "munich-residenz",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "munich-residenz",
+  "block": "shape-point"
+ },
+ {
+  "entry": "munich-residenz",
+  "block": "structure-palace"
+ },
+ {
+  "entry": "sebastopol",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sebastopol",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sebastopol",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sebastopol",
+  "block": "size-city"
+ },
+ {
+  "entry": "sebastopol",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sebastopol",
+  "block": "function-port"
+ },
+ {
+  "entry": "sebastopol",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "balaclava",
+  "block": "form-structure"
+ },
+ {
+  "entry": "balaclava",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "balaclava",
+  "block": "shape-point"
+ },
+ {
+  "entry": "balaclava",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "navarino",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "navarino",
+  "block": "water-salt"
+ },
+ {
+  "entry": "navarino",
+  "block": "navigable-coastal-only"
+ },
+ {
+  "entry": "navarino",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "navarino",
+  "block": "shape-area"
+ },
+ {
+  "entry": "navarino",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "solferino",
+  "block": "form-landform"
+ },
+ {
+  "entry": "solferino",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "solferino",
+  "block": "shape-point"
+ },
+ {
+  "entry": "solferino",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "solferino",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "custoza",
+  "block": "form-landform"
+ },
+ {
+  "entry": "custoza",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "custoza",
+  "block": "shape-point"
+ },
+ {
+  "entry": "custoza",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "custoza",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "koniggratz",
+  "block": "form-landform"
+ },
+ {
+  "entry": "koniggratz",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "koniggratz",
+  "block": "shape-point"
+ },
+ {
+  "entry": "koniggratz",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "koniggratz",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "peterloo",
+  "block": "form-structure"
+ },
+ {
+  "entry": "peterloo",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "peterloo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "peterloo",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "manchester",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "manchester",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "manchester",
+  "block": "shape-point"
+ },
+ {
+  "entry": "manchester",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "manchester",
+  "block": "marker-city"
+ },
+ {
+  "entry": "manchester",
+  "block": "function-market"
+ },
+ {
+  "entry": "manchester",
+  "block": "function-production"
+ },
+ {
+  "entry": "birmingham",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "birmingham",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "birmingham",
+  "block": "shape-point"
+ },
+ {
+  "entry": "birmingham",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "birmingham",
+  "block": "marker-city"
+ },
+ {
+  "entry": "birmingham",
+  "block": "function-production"
+ },
+ {
+  "entry": "liverpool",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "liverpool",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "liverpool",
+  "block": "shape-point"
+ },
+ {
+  "entry": "liverpool",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "liverpool",
+  "block": "marker-city"
+ },
+ {
+  "entry": "liverpool",
+  "block": "function-port"
+ },
+ {
+  "entry": "crystal-palace",
+  "block": "form-structure"
+ },
+ {
+  "entry": "crystal-palace",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "crystal-palace",
+  "block": "shape-point"
+ },
+ {
+  "entry": "crystal-palace",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "great-famine-ireland-site",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "great-famine-ireland-site",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "great-famine-ireland-site",
+  "block": "shape-point"
+ },
+ {
+  "entry": "great-famine-ireland-site",
+  "block": "marker-city"
+ },
+ {
+  "entry": "trieste",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "trieste",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "trieste",
+  "block": "shape-point"
+ },
+ {
+  "entry": "trieste",
+  "block": "size-city"
+ },
+ {
+  "entry": "trieste",
+  "block": "marker-city"
+ },
+ {
+  "entry": "trieste",
+  "block": "function-port"
+ },
+ {
+  "entry": "brussels-grand-place",
+  "block": "form-structure"
+ },
+ {
+  "entry": "brussels-grand-place",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "brussels-grand-place",
+  "block": "shape-point"
+ },
+ {
+  "entry": "brussels-grand-place",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "bucharest",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "bucharest",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "bucharest",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bucharest",
+  "block": "size-city"
+ },
+ {
+  "entry": "bucharest",
+  "block": "marker-city"
+ },
+ {
+  "entry": "bucharest",
+  "block": "function-seat"
+ },
+ {
+  "entry": "belgrade-kalemegdan",
+  "block": "form-structure"
+ },
+ {
+  "entry": "belgrade-kalemegdan",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "belgrade-kalemegdan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "belgrade-kalemegdan",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "plovdiv",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "plovdiv",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "plovdiv",
+  "block": "shape-point"
+ },
+ {
+  "entry": "plovdiv",
+  "block": "size-city"
+ },
+ {
+  "entry": "plovdiv",
+  "block": "marker-city"
+ },
+ {
+  "entry": "plovdiv",
+  "block": "function-market"
+ },
+ {
+  "entry": "hong-kong",
+  "block": "form-landform"
+ },
+ {
+  "entry": "hong-kong",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "hong-kong",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "hong-kong",
+  "block": "shape-area"
+ },
+ {
+  "entry": "hong-kong",
+  "block": "function-port"
+ },
+ {
+  "entry": "shanghai",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "shanghai",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "shanghai",
+  "block": "shape-point"
+ },
+ {
+  "entry": "shanghai",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "shanghai",
+  "block": "marker-city"
+ },
+ {
+  "entry": "shanghai",
+  "block": "function-port"
+ },
+ {
+  "entry": "shanghai",
+  "block": "function-market"
+ },
+ {
+  "entry": "nanjing",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "nanjing",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "nanjing",
+  "block": "shape-point"
+ },
+ {
+  "entry": "nanjing",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "nanjing",
+  "block": "marker-city"
+ },
+ {
+  "entry": "nanjing",
+  "block": "function-seat"
+ },
+ {
+  "entry": "nanjing",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "tianjin",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tianjin",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tianjin",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tianjin",
+  "block": "size-city"
+ },
+ {
+  "entry": "tianjin",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tianjin",
+  "block": "function-port"
+ },
+ {
+  "entry": "macau",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "macau",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "macau",
+  "block": "shape-point"
+ },
+ {
+  "entry": "macau",
+  "block": "size-town"
+ },
+ {
+  "entry": "macau",
+  "block": "marker-city"
+ },
+ {
+  "entry": "macau",
+  "block": "function-port"
+ },
+ {
+  "entry": "summer-palace-beijing",
+  "block": "form-structure"
+ },
+ {
+  "entry": "summer-palace-beijing",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "summer-palace-beijing",
+  "block": "shape-point"
+ },
+ {
+  "entry": "summer-palace-beijing",
+  "block": "structure-palace"
+ },
+ {
+  "entry": "tokyo",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tokyo",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tokyo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tokyo",
+  "block": "size-metropolis"
+ },
+ {
+  "entry": "tokyo",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tokyo",
+  "block": "function-seat"
+ },
+ {
+  "entry": "tokyo",
+  "block": "function-port"
+ },
+ {
+  "entry": "yokohama",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "yokohama",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "yokohama",
+  "block": "shape-point"
+ },
+ {
+  "entry": "yokohama",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "yokohama",
+  "block": "marker-city"
+ },
+ {
+  "entry": "yokohama",
+  "block": "function-port"
+ },
+ {
+  "entry": "satsuma",
+  "block": "form-landform"
+ },
+ {
+  "entry": "satsuma",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "satsuma",
+  "block": "shape-area"
+ },
+ {
+  "entry": "satsuma",
+  "block": "terrain-volcanic"
+ },
+ {
+  "entry": "choshu",
+  "block": "form-landform"
+ },
+ {
+  "entry": "choshu",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "choshu",
+  "block": "shape-area"
+ },
+ {
+  "entry": "choshu",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "shimoda",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "shimoda",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "shimoda",
+  "block": "shape-point"
+ },
+ {
+  "entry": "shimoda",
+  "block": "marker-city"
+ },
+ {
+  "entry": "shimoda",
+  "block": "function-port"
+ },
+ {
+  "entry": "incheon",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "incheon",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "incheon",
+  "block": "shape-point"
+ },
+ {
+  "entry": "incheon",
+  "block": "marker-city"
+ },
+ {
+  "entry": "incheon",
+  "block": "function-port"
+ },
+ {
+  "entry": "singapore",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "singapore",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "singapore",
+  "block": "shape-point"
+ },
+ {
+  "entry": "singapore",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "singapore",
+  "block": "marker-city"
+ },
+ {
+  "entry": "singapore",
+  "block": "function-port"
+ },
+ {
+  "entry": "singapore",
+  "block": "function-market"
+ },
+ {
+  "entry": "penang",
+  "block": "form-landform"
+ },
+ {
+  "entry": "penang",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "penang",
+  "block": "map-tier-locality"
+ },
+ {
+  "entry": "penang",
+  "block": "shape-area"
+ },
+ {
+  "entry": "penang",
+  "block": "function-port"
+ },
+ {
+  "entry": "mandalay",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "mandalay",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "mandalay",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mandalay",
+  "block": "size-city"
+ },
+ {
+  "entry": "mandalay",
+  "block": "marker-city"
+ },
+ {
+  "entry": "mandalay",
+  "block": "function-seat"
+ },
+ {
+  "entry": "hanoi",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "hanoi",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "hanoi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hanoi",
+  "block": "size-city"
+ },
+ {
+  "entry": "hanoi",
+  "block": "marker-city"
+ },
+ {
+  "entry": "hanoi",
+  "block": "function-seat"
+ },
+ {
+  "entry": "lucknow",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "lucknow",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "lucknow",
+  "block": "shape-point"
+ },
+ {
+  "entry": "lucknow",
+  "block": "size-city"
+ },
+ {
+  "entry": "lucknow",
+  "block": "marker-city"
+ },
+ {
+  "entry": "lucknow",
+  "block": "function-seat"
+ },
+ {
+  "entry": "kanpur",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kanpur",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kanpur",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kanpur",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kanpur",
+  "block": "function-market"
+ },
+ {
+  "entry": "jhansi",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "jhansi",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "jhansi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "jhansi",
+  "block": "size-town"
+ },
+ {
+  "entry": "jhansi",
+  "block": "marker-city"
+ },
+ {
+  "entry": "jhansi",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "simla",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "simla",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "simla",
+  "block": "shape-point"
+ },
+ {
+  "entry": "simla",
+  "block": "size-town"
+ },
+ {
+  "entry": "simla",
+  "block": "marker-city"
+ },
+ {
+  "entry": "simla",
+  "block": "function-seat"
+ },
+ {
+  "entry": "amritsar-golden-temple",
+  "block": "form-structure"
+ },
+ {
+  "entry": "amritsar-golden-temple",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "amritsar-golden-temple",
+  "block": "shape-point"
+ },
+ {
+  "entry": "amritsar-golden-temple",
+  "block": "structure-temple"
+ },
+ {
+  "entry": "karachi",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "karachi",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "karachi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "karachi",
+  "block": "size-city"
+ },
+ {
+  "entry": "karachi",
+  "block": "marker-city"
+ },
+ {
+  "entry": "karachi",
+  "block": "function-port"
+ },
+ {
+  "entry": "khartoum",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "khartoum",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "khartoum",
+  "block": "shape-point"
+ },
+ {
+  "entry": "khartoum",
+  "block": "size-city"
+ },
+ {
+  "entry": "khartoum",
+  "block": "marker-city"
+ },
+ {
+  "entry": "khartoum",
+  "block": "function-seat"
+ },
+ {
+  "entry": "khartoum",
+  "block": "function-market"
+ },
+ {
+  "entry": "omdurman",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "omdurman",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "omdurman",
+  "block": "shape-point"
+ },
+ {
+  "entry": "omdurman",
+  "block": "size-city"
+ },
+ {
+  "entry": "omdurman",
+  "block": "marker-city"
+ },
+ {
+  "entry": "omdurman",
+  "block": "function-seat"
+ },
+ {
+  "entry": "kabul-bala-hisar",
+  "block": "form-structure"
+ },
+ {
+  "entry": "kabul-bala-hisar",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "kabul-bala-hisar",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kabul-bala-hisar",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "tashkent",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "tashkent",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "tashkent",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tashkent",
+  "block": "size-city"
+ },
+ {
+  "entry": "tashkent",
+  "block": "marker-city"
+ },
+ {
+  "entry": "tashkent",
+  "block": "function-market"
+ },
+ {
+  "entry": "samarkand-reg",
+  "block": "form-structure"
+ },
+ {
+  "entry": "samarkand-reg",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "samarkand-reg",
+  "block": "shape-point"
+ },
+ {
+  "entry": "samarkand-reg",
+  "block": "structure-monument"
+ },
+ {
+  "entry": "suez-canal",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "suez-canal",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "suez-canal",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "suez-canal",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "suez-canal",
+  "block": "shape-line"
+ },
+ {
+  "entry": "suez-canal",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "port-said",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "port-said",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "port-said",
+  "block": "shape-point"
+ },
+ {
+  "entry": "port-said",
+  "block": "size-city"
+ },
+ {
+  "entry": "port-said",
+  "block": "marker-city"
+ },
+ {
+  "entry": "port-said",
+  "block": "function-port"
+ },
+ {
+  "entry": "tehran-golestan",
+  "block": "form-structure"
+ },
+ {
+  "entry": "tehran-golestan",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "tehran-golestan",
+  "block": "shape-point"
+ },
+ {
+  "entry": "tehran-golestan",
+  "block": "structure-palace"
+ },
+ {
+  "entry": "jedda",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "jedda",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "jedda",
+  "block": "shape-point"
+ },
+ {
+  "entry": "jedda",
+  "block": "size-city"
+ },
+ {
+  "entry": "jedda",
+  "block": "marker-city"
+ },
+ {
+  "entry": "jedda",
+  "block": "function-port"
+ },
+ {
+  "entry": "jedda",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "johannesburg",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "johannesburg",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "johannesburg",
+  "block": "shape-point"
+ },
+ {
+  "entry": "johannesburg",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "johannesburg",
+  "block": "marker-city"
+ },
+ {
+  "entry": "johannesburg",
+  "block": "function-production"
+ },
+ {
+  "entry": "kimberley",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kimberley",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kimberley",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kimberley",
+  "block": "size-city"
+ },
+ {
+  "entry": "kimberley",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kimberley",
+  "block": "function-production"
+ },
+ {
+  "entry": "pretoria",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "pretoria",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "pretoria",
+  "block": "shape-point"
+ },
+ {
+  "entry": "pretoria",
+  "block": "size-city"
+ },
+ {
+  "entry": "pretoria",
+  "block": "marker-city"
+ },
+ {
+  "entry": "pretoria",
+  "block": "function-seat"
+ },
+ {
+  "entry": "bloemfontein",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "bloemfontein",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "bloemfontein",
+  "block": "shape-point"
+ },
+ {
+  "entry": "bloemfontein",
+  "block": "size-town"
+ },
+ {
+  "entry": "bloemfontein",
+  "block": "marker-city"
+ },
+ {
+  "entry": "bloemfontein",
+  "block": "function-seat"
+ },
+ {
+  "entry": "isandlwana",
+  "block": "form-landform"
+ },
+ {
+  "entry": "isandlwana",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "isandlwana",
+  "block": "shape-point"
+ },
+ {
+  "entry": "isandlwana",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "isandlwana",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "rorkes-drift",
+  "block": "form-structure"
+ },
+ {
+  "entry": "rorkes-drift",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "rorkes-drift",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ulundi",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ulundi",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ulundi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ulundi",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ulundi",
+  "block": "function-seat"
+ },
+ {
+  "entry": "adwa",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "adwa",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "adwa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "adwa",
+  "block": "marker-city"
+ },
+ {
+  "entry": "adwa",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "magdala",
+  "block": "form-structure"
+ },
+ {
+  "entry": "magdala",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "magdala",
+  "block": "shape-point"
+ },
+ {
+  "entry": "magdala",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "magdala",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "addis-ababa",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "addis-ababa",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "addis-ababa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "addis-ababa",
+  "block": "size-city"
+ },
+ {
+  "entry": "addis-ababa",
+  "block": "marker-city"
+ },
+ {
+  "entry": "addis-ababa",
+  "block": "function-seat"
+ },
+ {
+  "entry": "monrovia",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "monrovia",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "monrovia",
+  "block": "shape-point"
+ },
+ {
+  "entry": "monrovia",
+  "block": "size-town"
+ },
+ {
+  "entry": "monrovia",
+  "block": "marker-city"
+ },
+ {
+  "entry": "monrovia",
+  "block": "function-port"
+ },
+ {
+  "entry": "fashoda",
+  "block": "form-structure"
+ },
+ {
+  "entry": "fashoda",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "fashoda",
+  "block": "shape-point"
+ },
+ {
+  "entry": "berlin-conference-hall",
+  "block": "form-structure"
+ },
+ {
+  "entry": "berlin-conference-hall",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "berlin-conference-hall",
+  "block": "shape-point"
+ },
+ {
+  "entry": "berlin-conference-hall",
+  "block": "structure-hall"
+ },
+ {
+  "entry": "kinshasa",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kinshasa",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kinshasa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kinshasa",
+  "block": "size-town"
+ },
+ {
+  "entry": "kinshasa",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kinshasa",
+  "block": "function-port"
+ },
+ {
+  "entry": "sokoto",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sokoto",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sokoto",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sokoto",
+  "block": "size-city"
+ },
+ {
+  "entry": "sokoto",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sokoto",
+  "block": "function-seat"
+ },
+ {
+  "entry": "zimbabwe-matabeleland",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "zimbabwe-matabeleland",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "zimbabwe-matabeleland",
+  "block": "shape-point"
+ },
+ {
+  "entry": "zimbabwe-matabeleland",
+  "block": "size-town"
+ },
+ {
+  "entry": "zimbabwe-matabeleland",
+  "block": "marker-city"
+ },
+ {
+  "entry": "zimbabwe-matabeleland",
+  "block": "function-seat"
+ },
+ {
+  "entry": "alamo",
+  "block": "form-structure"
+ },
+ {
+  "entry": "alamo",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "alamo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "alamo",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "san-jacinto",
+  "block": "form-landform"
+ },
+ {
+  "entry": "san-jacinto",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "san-jacinto",
+  "block": "shape-point"
+ },
+ {
+  "entry": "san-jacinto",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "san-jacinto",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "texas",
+  "block": "form-landform"
+ },
+ {
+  "entry": "texas",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "texas",
+  "block": "shape-area"
+ },
+ {
+  "entry": "texas",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "california",
+  "block": "form-landform"
+ },
+ {
+  "entry": "california",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "california",
+  "block": "shape-area"
+ },
+ {
+  "entry": "california",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "sutters-fort",
+  "block": "form-structure"
+ },
+ {
+  "entry": "sutters-fort",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "sutters-fort",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sutters-fort",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "san-francisco",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "san-francisco",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "san-francisco",
+  "block": "shape-point"
+ },
+ {
+  "entry": "san-francisco",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "san-francisco",
+  "block": "marker-city"
+ },
+ {
+  "entry": "san-francisco",
+  "block": "function-port"
+ },
+ {
+  "entry": "san-francisco",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "oregon-country",
+  "block": "form-landform"
+ },
+ {
+  "entry": "oregon-country",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "oregon-country",
+  "block": "shape-area"
+ },
+ {
+  "entry": "oregon-country",
+  "block": "terrain-forest"
+ },
+ {
+  "entry": "chicago",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "chicago",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "chicago",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chicago",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "chicago",
+  "block": "marker-city"
+ },
+ {
+  "entry": "chicago",
+  "block": "function-market"
+ },
+ {
+  "entry": "chicago",
+  "block": "function-port"
+ },
+ {
+  "entry": "gettysburg",
+  "block": "form-landform"
+ },
+ {
+  "entry": "gettysburg",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "gettysburg",
+  "block": "shape-point"
+ },
+ {
+  "entry": "gettysburg",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "gettysburg",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "antietam",
+  "block": "form-landform"
+ },
+ {
+  "entry": "antietam",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "antietam",
+  "block": "shape-point"
+ },
+ {
+  "entry": "antietam",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "antietam",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "fort-sumter",
+  "block": "form-structure"
+ },
+ {
+  "entry": "fort-sumter",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "fort-sumter",
+  "block": "shape-point"
+ },
+ {
+  "entry": "fort-sumter",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "richmond-va",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "richmond-va",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "richmond-va",
+  "block": "shape-point"
+ },
+ {
+  "entry": "richmond-va",
+  "block": "size-city"
+ },
+ {
+  "entry": "richmond-va",
+  "block": "marker-city"
+ },
+ {
+  "entry": "richmond-va",
+  "block": "function-seat"
+ },
+ {
+  "entry": "appomattox",
+  "block": "form-structure"
+ },
+ {
+  "entry": "appomattox",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "appomattox",
+  "block": "shape-point"
+ },
+ {
+  "entry": "vicksburg",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "vicksburg",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "vicksburg",
+  "block": "shape-point"
+ },
+ {
+  "entry": "vicksburg",
+  "block": "size-town"
+ },
+ {
+  "entry": "vicksburg",
+  "block": "marker-city"
+ },
+ {
+  "entry": "vicksburg",
+  "block": "function-fortification"
+ },
+ {
+  "entry": "vicksburg",
+  "block": "function-port"
+ },
+ {
+  "entry": "promontory-summit",
+  "block": "form-structure"
+ },
+ {
+  "entry": "promontory-summit",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "promontory-summit",
+  "block": "shape-point"
+ },
+ {
+  "entry": "wounded-knee",
+  "block": "form-structure"
+ },
+ {
+  "entry": "wounded-knee",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "wounded-knee",
+  "block": "shape-point"
+ },
+ {
+  "entry": "wounded-knee",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "little-bighorn",
+  "block": "form-landform"
+ },
+ {
+  "entry": "little-bighorn",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "little-bighorn",
+  "block": "shape-point"
+ },
+ {
+  "entry": "little-bighorn",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "little-bighorn",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "salt-lake-city",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "salt-lake-city",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "salt-lake-city",
+  "block": "shape-point"
+ },
+ {
+  "entry": "salt-lake-city",
+  "block": "size-city"
+ },
+ {
+  "entry": "salt-lake-city",
+  "block": "marker-city"
+ },
+ {
+  "entry": "salt-lake-city",
+  "block": "function-seat"
+ },
+ {
+  "entry": "ottawa",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "ottawa",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "ottawa",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ottawa",
+  "block": "size-city"
+ },
+ {
+  "entry": "ottawa",
+  "block": "marker-city"
+ },
+ {
+  "entry": "ottawa",
+  "block": "function-seat"
+ },
+ {
+  "entry": "toronto",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "toronto",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "toronto",
+  "block": "shape-point"
+ },
+ {
+  "entry": "toronto",
+  "block": "size-city"
+ },
+ {
+  "entry": "toronto",
+  "block": "marker-city"
+ },
+ {
+  "entry": "toronto",
+  "block": "function-port"
+ },
+ {
+  "entry": "chapultepec-castle",
+  "block": "form-structure"
+ },
+ {
+  "entry": "chapultepec-castle",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "chapultepec-castle",
+  "block": "shape-point"
+ },
+ {
+  "entry": "chapultepec-castle",
+  "block": "structure-castle"
+ },
+ {
+  "entry": "queretaro",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "queretaro",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "queretaro",
+  "block": "shape-point"
+ },
+ {
+  "entry": "queretaro",
+  "block": "marker-city"
+ },
+ {
+  "entry": "queretaro",
+  "block": "function-seat"
+ },
+ {
+  "entry": "ayacucho",
+  "block": "form-landform"
+ },
+ {
+  "entry": "ayacucho",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "ayacucho",
+  "block": "shape-point"
+ },
+ {
+  "entry": "ayacucho",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "ayacucho",
+  "block": "terrain-mountains"
+ },
+ {
+  "entry": "boyaca",
+  "block": "form-landform"
+ },
+ {
+  "entry": "boyaca",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "boyaca",
+  "block": "shape-point"
+ },
+ {
+  "entry": "boyaca",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "boyaca",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "carabobo",
+  "block": "form-landform"
+ },
+ {
+  "entry": "carabobo",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "carabobo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "carabobo",
+  "block": "marker-battlefield"
+ },
+ {
+  "entry": "carabobo",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "caracas",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "caracas",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "caracas",
+  "block": "shape-point"
+ },
+ {
+  "entry": "caracas",
+  "block": "size-city"
+ },
+ {
+  "entry": "caracas",
+  "block": "marker-city"
+ },
+ {
+  "entry": "caracas",
+  "block": "function-seat"
+ },
+ {
+  "entry": "santiago-de-chile",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "santiago-de-chile",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "santiago-de-chile",
+  "block": "shape-point"
+ },
+ {
+  "entry": "santiago-de-chile",
+  "block": "size-city"
+ },
+ {
+  "entry": "santiago-de-chile",
+  "block": "marker-city"
+ },
+ {
+  "entry": "santiago-de-chile",
+  "block": "function-seat"
+ },
+ {
+  "entry": "montevideo",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "montevideo",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "montevideo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "montevideo",
+  "block": "size-city"
+ },
+ {
+  "entry": "montevideo",
+  "block": "marker-city"
+ },
+ {
+  "entry": "montevideo",
+  "block": "function-port"
+ },
+ {
+  "entry": "guayaquil",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "guayaquil",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "guayaquil",
+  "block": "shape-point"
+ },
+ {
+  "entry": "guayaquil",
+  "block": "size-city"
+ },
+ {
+  "entry": "guayaquil",
+  "block": "marker-city"
+ },
+ {
+  "entry": "guayaquil",
+  "block": "function-port"
+ },
+ {
+  "entry": "panama-city",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "panama-city",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "panama-city",
+  "block": "shape-point"
+ },
+ {
+  "entry": "panama-city",
+  "block": "size-city"
+ },
+ {
+  "entry": "panama-city",
+  "block": "marker-city"
+ },
+ {
+  "entry": "panama-city",
+  "block": "function-port"
+ },
+ {
+  "entry": "melbourne",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "melbourne",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "melbourne",
+  "block": "shape-point"
+ },
+ {
+  "entry": "melbourne",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "melbourne",
+  "block": "marker-city"
+ },
+ {
+  "entry": "melbourne",
+  "block": "function-port"
+ },
+ {
+  "entry": "adelaide",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "adelaide",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "adelaide",
+  "block": "shape-point"
+ },
+ {
+  "entry": "adelaide",
+  "block": "size-city"
+ },
+ {
+  "entry": "adelaide",
+  "block": "marker-city"
+ },
+ {
+  "entry": "adelaide",
+  "block": "function-port"
+ },
+ {
+  "entry": "perth",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "perth",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "perth",
+  "block": "shape-point"
+ },
+ {
+  "entry": "perth",
+  "block": "size-town"
+ },
+ {
+  "entry": "perth",
+  "block": "marker-city"
+ },
+ {
+  "entry": "perth",
+  "block": "function-port"
+ },
+ {
+  "entry": "hobart",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "hobart",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "hobart",
+  "block": "shape-point"
+ },
+ {
+  "entry": "hobart",
+  "block": "size-town"
+ },
+ {
+  "entry": "hobart",
+  "block": "marker-city"
+ },
+ {
+  "entry": "hobart",
+  "block": "function-port"
+ },
+ {
+  "entry": "wellington-nz",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "wellington-nz",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "wellington-nz",
+  "block": "shape-point"
+ },
+ {
+  "entry": "wellington-nz",
+  "block": "size-city"
+ },
+ {
+  "entry": "wellington-nz",
+  "block": "marker-city"
+ },
+ {
+  "entry": "wellington-nz",
+  "block": "function-port"
+ },
+ {
+  "entry": "wellington-nz",
+  "block": "function-seat"
+ },
+ {
+  "entry": "waitangi",
+  "block": "form-structure"
+ },
+ {
+  "entry": "waitangi",
+  "block": "map-tier-site"
+ },
+ {
+  "entry": "waitangi",
+  "block": "shape-point"
+ },
+ {
+  "entry": "waitangi",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "honolulu",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "honolulu",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "honolulu",
+  "block": "shape-point"
+ },
+ {
+  "entry": "honolulu",
+  "block": "size-city"
+ },
+ {
+  "entry": "honolulu",
+  "block": "marker-city"
+ },
+ {
+  "entry": "honolulu",
+  "block": "function-seat"
+ },
+ {
+  "entry": "honolulu",
+  "block": "function-port"
+ },
+ {
+  "entry": "beijing",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "beijing",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "beijing",
+  "block": "shape-point"
+ },
+ {
+  "entry": "beijing",
+  "block": "size-metropolis"
+ },
+ {
+  "entry": "beijing",
+  "block": "marker-city"
+ },
+ {
+  "entry": "beijing",
+  "block": "function-seat"
+ },
+ {
+  "entry": "burma",
+  "block": "form-landform"
+ },
+ {
+  "entry": "burma",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "burma",
+  "block": "shape-area"
+ },
+ {
+  "entry": "burma",
+  "block": "terrain-jungle"
+ },
+ {
+  "entry": "vietnam",
+  "block": "form-landform"
+ },
+ {
+  "entry": "vietnam",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "vietnam",
+  "block": "shape-area"
+ },
+ {
+  "entry": "vietnam",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "kyoto",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "kyoto",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "kyoto",
+  "block": "shape-point"
+ },
+ {
+  "entry": "kyoto",
+  "block": "size-metropolis"
+ },
+ {
+  "entry": "kyoto",
+  "block": "marker-city"
+ },
+ {
+  "entry": "kyoto",
+  "block": "function-seat"
+ },
+ {
+  "entry": "shimonoseki",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "shimonoseki",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "shimonoseki",
+  "block": "shape-point"
+ },
+ {
+  "entry": "shimonoseki",
+  "block": "marker-city"
+ },
+ {
+  "entry": "shimonoseki",
+  "block": "function-port"
+ },
+ {
+  "entry": "edo-bay",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "edo-bay",
+  "block": "water-salt"
+ },
+ {
+  "entry": "edo-bay",
+  "block": "navigable-deep-sea"
+ },
+ {
+  "entry": "edo-bay",
+  "block": "map-tier-continent"
+ },
+ {
+  "entry": "edo-bay",
+  "block": "shape-area"
+ },
+ {
+  "entry": "algeria",
+  "block": "form-landform"
+ },
+ {
+  "entry": "algeria",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "algeria",
+  "block": "shape-area"
+ },
+ {
+  "entry": "algeria",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "southern-africa",
+  "block": "form-landform"
+ },
+ {
+  "entry": "southern-africa",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "southern-africa",
+  "block": "shape-area"
+ },
+ {
+  "entry": "southern-africa",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "natal",
+  "block": "form-landform"
+ },
+ {
+  "entry": "natal",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "natal",
+  "block": "shape-area"
+ },
+ {
+  "entry": "natal",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "zululand",
+  "block": "form-landform"
+ },
+ {
+  "entry": "zululand",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "zululand",
+  "block": "shape-area"
+ },
+ {
+  "entry": "zululand",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "transvaal",
+  "block": "form-landform"
+ },
+ {
+  "entry": "transvaal",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "transvaal",
+  "block": "shape-area"
+ },
+ {
+  "entry": "transvaal",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "sudan",
+  "block": "form-landform"
+ },
+ {
+  "entry": "sudan",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "sudan",
+  "block": "shape-area"
+ },
+ {
+  "entry": "sudan",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "congo",
+  "block": "form-landform"
+ },
+ {
+  "entry": "congo",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "congo",
+  "block": "shape-area"
+ },
+ {
+  "entry": "congo",
+  "block": "terrain-jungle"
+ },
+ {
+  "entry": "suez-isthmus",
+  "block": "form-landform"
+ },
+ {
+  "entry": "suez-isthmus",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "suez-isthmus",
+  "block": "shape-area"
+ },
+ {
+  "entry": "suez-isthmus",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "suez-isthmus",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "india-central",
+  "block": "form-landform"
+ },
+ {
+  "entry": "india-central",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "india-central",
+  "block": "shape-area"
+ },
+ {
+  "entry": "india-central",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "latin-america",
+  "block": "form-landform"
+ },
+ {
+  "entry": "latin-america",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "latin-america",
+  "block": "shape-area"
+ },
+ {
+  "entry": "haiti",
+  "block": "form-landform"
+ },
+ {
+  "entry": "haiti",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "haiti",
+  "block": "shape-area"
+ },
+ {
+  "entry": "haiti",
+  "block": "terrain-jungle"
+ },
+ {
+  "entry": "haiti",
+  "block": "terrain-coast"
+ },
+ {
+  "entry": "paraguay",
+  "block": "form-landform"
+ },
+ {
+  "entry": "paraguay",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "paraguay",
+  "block": "shape-area"
+ },
+ {
+  "entry": "paraguay",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "sao-paulo",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "sao-paulo",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "sao-paulo",
+  "block": "shape-point"
+ },
+ {
+  "entry": "sao-paulo",
+  "block": "size-great-city"
+ },
+ {
+  "entry": "sao-paulo",
+  "block": "marker-city"
+ },
+ {
+  "entry": "sao-paulo",
+  "block": "function-market"
+ },
+ {
+  "entry": "georgia-us",
+  "block": "form-landform"
+ },
+ {
+  "entry": "georgia-us",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "georgia-us",
+  "block": "shape-area"
+ },
+ {
+  "entry": "georgia-us",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "new-york-state",
+  "block": "form-landform"
+ },
+ {
+  "entry": "new-york-state",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "new-york-state",
+  "block": "shape-area"
+ },
+ {
+  "entry": "new-york-state",
+  "block": "terrain-hills"
+ },
+ {
+  "entry": "montana",
+  "block": "form-landform"
+ },
+ {
+  "entry": "montana",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "montana",
+  "block": "shape-area"
+ },
+ {
+  "entry": "montana",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "south-dakota",
+  "block": "form-landform"
+ },
+ {
+  "entry": "south-dakota",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "south-dakota",
+  "block": "shape-area"
+ },
+ {
+  "entry": "south-dakota",
+  "block": "terrain-plains"
+ },
+ {
+  "entry": "utah",
+  "block": "form-landform"
+ },
+ {
+  "entry": "utah",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "utah",
+  "block": "shape-area"
+ },
+ {
+  "entry": "utah",
+  "block": "terrain-desert"
+ },
+ {
+  "entry": "missouri-river",
+  "block": "form-waterbody"
+ },
+ {
+  "entry": "missouri-river",
+  "block": "water-fresh"
+ },
+ {
+  "entry": "missouri-river",
+  "block": "navigable-navigable-river"
+ },
+ {
+  "entry": "missouri-river",
+  "block": "map-tier-region"
+ },
+ {
+  "entry": "missouri-river",
+  "block": "shape-line"
+ },
+ {
+  "entry": "menlo-park",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "menlo-park",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "menlo-park",
+  "block": "shape-point"
+ },
+ {
+  "entry": "menlo-park",
+  "block": "size-town"
+ },
+ {
+  "entry": "menlo-park",
+  "block": "marker-city"
+ },
+ {
+  "entry": "menlo-park",
+  "block": "function-learning"
+ },
+ {
+  "entry": "mannheim",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "mannheim",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "mannheim",
+  "block": "shape-point"
+ },
+ {
+  "entry": "mannheim",
+  "block": "marker-city"
+ },
+ {
+  "entry": "mannheim",
+  "block": "function-market"
+ },
+ {
+  "entry": "wurzburg",
+  "block": "form-settlement"
+ },
+ {
+  "entry": "wurzburg",
+  "block": "map-tier-settlement"
+ },
+ {
+  "entry": "wurzburg",
+  "block": "shape-point"
+ },
+ {
+  "entry": "wurzburg",
+  "block": "marker-city"
+ },
+ {
+  "entry": "wurzburg",
+  "block": "function-learning"
+ },
+ {
   "entry": "seleucia-pieria",
   "block": "terrain-coast"
  },

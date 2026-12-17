@@ -95851,5 +95851,4331 @@
     "side": "France"
    }
   ]
+ },
+ {
+  "key": "nineteenth-century-ad",
+  "type": "era",
+  "title": "The Nineteenth Century AD",
+  "time": "1801..1900",
+  "summary": "The century of the Napoleonic wars and the Congress of Vienna, of railways, steamships and the telegraph, of the unification of Italy and Germany, the American Civil War and the Meiji Restoration, of the Opium Wars and the Taiping Rebellion, the Indian rebellion, the scramble for Africa and the great empires of Britain, Russia and France.",
+  "importance": 10
+ },
+ {
+  "key": "napoleonic-era",
+  "type": "era",
+  "title": "Napoleonic Wars",
+  "time": "1803-05-18..1815-07-08",
+  "summary": "Wars between France under Napoleon and shifting coalitions of European states, from the end of the peace of Amiens to Waterloo.",
+  "importance": 9
+ },
+ {
+  "key": "victorian-era",
+  "type": "era",
+  "title": "Victorian era",
+  "time": "1837-06-20..1901-01-22",
+  "summary": "The reign of Queen Victoria, a time of British industry, empire and reform.",
+  "importance": 8
+ },
+ {
+  "key": "meiji-era",
+  "type": "era",
+  "title": "Meiji era",
+  "time": "1868-01-03..1912-07-30",
+  "summary": "Reign of the Meiji emperor, when Japan became an industrial and imperial power.",
+  "importance": 8
+ },
+ {
+  "key": "age-of-nationalism",
+  "type": "era",
+  "title": "Age of nationalism",
+  "time": "1815..1914",
+  "summary": "Century in which peoples in Europe and beyond claimed states of their own, from the Greeks and Belgians to Italians and Germans.",
+  "importance": 7
+ },
+ {
+  "key": "scramble-for-africa",
+  "type": "era",
+  "title": "Scramble for Africa",
+  "time": "1881..1914",
+  "summary": "The partition of Africa among European powers, from the French and British occupation of Tunisia and Egypt to the end of the Congo and Morocco crises.",
+  "importance": 8
+ },
+ {
+  "key": "napoleon-crowned-emperor",
+  "type": "event",
+  "title": "Napoleon crowns himself emperor",
+  "time": "1804-12-02",
+  "summary": "In the presence of Pope Pius VII at Notre-Dame, Napoleon took the crown from the altar and crowned himself and Josephine.",
+  "importance": 8,
+  "location": "notre-dame-de-paris",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "empress-josephine",
+    "role": "empress",
+    "side": "France"
+   }
+  ]
+ },
+ {
+  "key": "napoleonic-wars",
+  "type": "event",
+  "title": "Napoleonic Wars",
+  "time": "1803-05-18..1815-07-08",
+  "summary": "Wars between France and coalitions of Britain, Austria, Prussia, Russia and others, in which Napoleon beat most of Europe, set up client states and was undone by Russia in 1812, Leipzig in 1813 and Waterloo in 1815.",
+  "importance": 10,
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "wellington",
+    "role": "general",
+    "side": "Allies",
+    "outcome": "won"
+   },
+   {
+    "key": "alexander-i-of-russia",
+    "role": "emperor",
+    "side": "Allies",
+    "outcome": "won"
+   },
+   {
+    "key": "metternich",
+    "role": "minister",
+    "side": "Allies",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France and its allies",
+    "result": "lost"
+   },
+   {
+    "name": "Britain, Russia, Austria and Prussia",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-trafalgar",
+  "type": "event",
+  "title": "Battle of Trafalgar",
+  "time": "1805-10-21",
+  "summary": "Nelson's 27 ships of the line beat the 33 of the combined French and Spanish fleet off Cape Trafalgar; Nelson was killed, and Britain's control of the sea was secure for a century.",
+  "importance": 8,
+  "location": "trafalgar-coast",
+  "parent": "napoleonic-wars",
+  "participants": [
+   {
+    "key": "horatio-nelson",
+    "role": "admiral",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "British fleet",
+    "result": "won",
+    "forces": 27
+   },
+   {
+    "name": "French and Spanish fleet",
+    "result": "lost",
+    "forces": 33
+   }
+  ]
+ },
+ {
+  "key": "battle-of-austerlitz",
+  "type": "event",
+  "title": "Battle of Austerlitz",
+  "time": "1805-12-02",
+  "summary": "Napoleon beat the Russian and Austrian armies of Alexander I and Francis II in Moravia, with his finest plan of battle, and ended the Third Coalition.",
+  "importance": 8,
+  "location": "austerlitz",
+  "parent": "napoleonic-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "alexander-i-of-russia",
+    "role": "emperor",
+    "side": "Russia",
+    "outcome": "lost"
+   },
+   {
+    "key": "francis-ii-hre",
+    "role": "emperor",
+    "side": "Austria",
+    "outcome": "lost"
+   },
+   {
+    "key": "kutuzov",
+    "role": "general",
+    "side": "Russia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won",
+    "forces": 73000
+   },
+   {
+    "name": "Russia and Austria",
+    "result": "lost",
+    "forces": 85000
+   }
+  ]
+ },
+ {
+  "key": "end-of-the-holy-roman-empire",
+  "type": "event",
+  "title": "Francis II lays down the imperial crown",
+  "time": "1806-08-06",
+  "summary": "After the formation of the Confederation of the Rhine under Napoleon, Francis II declared the Holy Roman Empire ended, and remained emperor of Austria.",
+  "importance": 8,
+  "location": "vienna",
+  "participants": [
+   {
+    "key": "francis-ii-hre",
+    "role": "emperor",
+    "side": "Habsburgs",
+    "outcome": "lost"
+   },
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-jena-auerstedt",
+  "type": "event",
+  "title": "Battles of Jena and Auerstedt",
+  "time": "1806-10-14",
+  "summary": "Napoleon beat part of the Prussian army at Jena and Davout beat the main body at Auerstedt on the same day; Prussia lost half its land by the treaty of Tilsit in 1807.",
+  "importance": 7,
+  "location": "jena-auerstedt",
+  "parent": "napoleonic-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "marshal-davout",
+    "role": "marshal",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "frederick-william-iii-of-prussia",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won",
+    "forces": 120000
+   },
+   {
+    "name": "Prussia and Saxony",
+    "result": "lost",
+    "forces": 130000
+   }
+  ]
+ },
+ {
+  "key": "continental-system",
+  "type": "event",
+  "title": "Continental System",
+  "time": "1806-11-21..1814",
+  "summary": "Napoleon's Berlin decree closed the continent to British goods, which hurt the British less than the countries that had to enforce it, and led to the wars in Spain and Russia.",
+  "importance": 6,
+  "location": "berlin",
+  "parent": "napoleonic-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France"
+   }
+  ]
+ },
+ {
+  "key": "peninsular-war",
+  "type": "event",
+  "title": "Peninsular War",
+  "time": "1808-05-02..1814-04-17",
+  "summary": "War in Spain and Portugal, in which the Spanish and Portuguese, helped by Wellington's army, wore down Napoleon's armies in a bitter war of guerrillas, sieges and a few set battles.",
+  "importance": 8,
+  "location": "iberia",
+  "parent": "napoleonic-wars",
+  "participants": [
+   {
+    "key": "wellington",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "joseph-bonaparte",
+    "role": "king",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spain, Portugal and Britain",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "dos-de-mayo",
+  "type": "event",
+  "title": "Dos de Mayo uprising in Madrid",
+  "time": "1808-05-02",
+  "summary": "The people of Madrid rose against French troops and were shot down by Murat's cavalry the next day, as shown in Goya's Third of May; the rising set off the Spanish war of independence.",
+  "importance": 6,
+  "location": "madrid",
+  "parent": "peninsular-war",
+  "participants": [
+   {
+    "key": "joachim-murat",
+    "role": "general",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "goya",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "french-invasion-of-russia",
+  "type": "event",
+  "title": "Napoleon's invasion of Russia",
+  "time": "1812-06-24..1812-12-14",
+  "summary": "Napoleon crossed the Niemen with some 600,000 men from many nations, took Moscow and was forced by fire, cold, hunger and Cossacks to retreat; fewer than 100,000 returned.",
+  "importance": 9,
+  "location": "east-slav-lands",
+  "parent": "napoleonic-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "alexander-i-of-russia",
+    "role": "emperor",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "kutuzov",
+    "role": "general",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "marshal-ney",
+    "role": "marshal",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Russia",
+    "result": "won"
+   },
+   {
+    "name": "Grande Armée",
+    "result": "lost",
+    "forces": 600000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-borodino",
+  "type": "event",
+  "title": "Battle of Borodino",
+  "time": "1812-09-07",
+  "summary": "Napoleon and Kutuzov fought the bloodiest day of the Napoleonic wars, with some 70,000 dead and wounded; Napoleon held the field and Kutuzov saved his army, and the French entered Moscow a week later.",
+  "importance": 7,
+  "location": "borodino",
+  "parent": "french-invasion-of-russia",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "kutuzov",
+    "role": "general",
+    "side": "Russia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won",
+    "forces": 130000
+   },
+   {
+    "name": "Russia",
+    "result": "lost",
+    "forces": 120000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-leipzig",
+  "type": "event",
+  "title": "Battle of Leipzig (Battle of the Nations)",
+  "time": "1813-10-16..1813-10-19",
+  "summary": "The armies of Russia, Austria, Prussia and Sweden, some 360,000 men, beat Napoleon's 200,000 outside Leipzig in the biggest battle in Europe before 1914, and drove the French back over the Rhine.",
+  "importance": 8,
+  "location": "leipzig-battlefield",
+  "parent": "napoleonic-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "gebhard-von-blucher",
+    "role": "general",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "alexander-i-of-russia",
+    "role": "emperor",
+    "side": "Allies",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-xiv-john",
+    "role": "crown prince",
+    "side": "Sweden",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Allies",
+    "result": "won",
+    "forces": 360000
+   },
+   {
+    "name": "France",
+    "result": "lost",
+    "forces": 200000
+   }
+  ]
+ },
+ {
+  "key": "abdication-of-napoleon-1814",
+  "type": "event",
+  "title": "Napoleon abdicates and goes to Elba",
+  "time": "1814-04-06",
+  "summary": "After the allies entered Paris at the end of March, Napoleon gave up his throne, and by the treaty of Fontainebleau of 11 April got the island of Elba as a sovereign principality.",
+  "importance": 8,
+  "location": "elba",
+  "parent": "napoleonic-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "louis-xviii",
+    "role": "king",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "congress-of-vienna",
+  "type": "event",
+  "title": "Congress of Vienna",
+  "time": "1814-09-18..1815-06-09",
+  "summary": "Meeting of the great powers at Vienna under Metternich, which redrew the map of Europe after Napoleon, set up the German Confederation, gave Norway to Sweden and Belgium to the Netherlands, and tried to keep the peace by a balance of powers.",
+  "importance": 9,
+  "location": "vienna-hofburg",
+  "participants": [
+   {
+    "key": "metternich",
+    "role": "chair",
+    "side": "Austria"
+   },
+   {
+    "key": "castlereagh",
+    "role": "delegate",
+    "side": "Britain"
+   },
+   {
+    "key": "talleyrand",
+    "role": "delegate",
+    "side": "France"
+   },
+   {
+    "key": "alexander-i-of-russia",
+    "role": "emperor",
+    "side": "Russia"
+   },
+   {
+    "key": "karl-vom-stein",
+    "role": "adviser",
+    "side": "Prussia"
+   }
+  ]
+ },
+ {
+  "key": "hundred-days",
+  "type": "event",
+  "title": "The Hundred Days",
+  "time": "1815-03-20..1815-07-08",
+  "summary": "Napoleon landed from Elba on 1 March, was joined by the army and entered Paris on 20 March; the allies declared him an outlaw, and he lost at Waterloo and abdicated a second time.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "napoleonic-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "louis-xviii",
+    "role": "king",
+    "side": "France"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-waterloo",
+  "type": "event",
+  "title": "Battle of Waterloo",
+  "time": "1815-06-18",
+  "summary": "Wellington's Anglo-Allied army held the ridge of Mont-Saint-Jean through the day and Blücher's Prussians came in on Napoleon's flank in the evening; the Imperial Guard broke and the French army fled.",
+  "importance": 9,
+  "location": "waterloo",
+  "parent": "hundred-days",
+  "participants": [
+   {
+    "key": "wellington",
+    "role": "commander",
+    "side": "Allies",
+    "outcome": "won"
+   },
+   {
+    "key": "gebhard-von-blucher",
+    "role": "commander",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "marshal-ney",
+    "role": "marshal",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Allies",
+    "result": "won",
+    "forces": 118000
+   },
+   {
+    "name": "France",
+    "result": "lost",
+    "forces": 72000
+   }
+  ]
+ },
+ {
+  "key": "napoleon-on-saint-helena",
+  "type": "event",
+  "title": "Napoleon exiled to Saint Helena",
+  "time": "1815-10-17..1821-05-05",
+  "summary": "The British held Napoleon on a remote volcanic island of the South Atlantic under Hudson Lowe until his death.",
+  "importance": 6,
+  "location": "saint-helena",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "exile",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-napoleon",
+  "type": "event",
+  "title": "Death of Napoleon",
+  "time": "1821-05-05",
+  "summary": "Napoleon died at Longwood on Saint Helena, probably of stomach cancer; his body was returned to Paris in 1840.",
+  "importance": 7,
+  "location": "saint-helena",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "deceased",
+    "side": "France"
+   }
+  ]
+ },
+ {
+  "key": "act-of-union-1800",
+  "type": "event",
+  "title": "Act of Union between Great Britain and Ireland",
+  "time": "1801-01-01",
+  "summary": "The British and Irish Parliaments joined the kingdoms as the United Kingdom, which put the Irish members in Westminster and ended the Irish Parliament; Catholic emancipation, which Pitt wanted, was held back by the king.",
+  "importance": 7,
+  "location": "london",
+  "participants": [
+   {
+    "key": "george-iii",
+    "role": "king",
+    "side": "United Kingdom"
+   },
+   {
+    "key": "william-pitt-the-younger",
+    "role": "minister",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "peterloo-massacre",
+  "type": "event",
+  "title": "Peterloo Massacre",
+  "time": "1819-08-16",
+  "summary": "Yeomanry and hussars charged a crowd of some 60,000 at St Peter's Field, Manchester, which had come to hear a speech on parliamentary reform; eleven or more died and hundreds were hurt.",
+  "importance": 6,
+  "location": "peterloo",
+  "participants": [
+   {
+    "key": "george-iv",
+    "role": "regent",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "catholic-emancipation",
+  "type": "event",
+  "title": "Catholic Emancipation",
+  "time": "1829-04-13",
+  "summary": "Wellington and Peel, under the threat of unrest in Ireland after O'Connell's election, let Catholics sit in Parliament.",
+  "importance": 6,
+  "location": "london",
+  "participants": [
+   {
+    "key": "wellington",
+    "role": "prime minister",
+    "side": "United Kingdom"
+   },
+   {
+    "key": "robert-peel",
+    "role": "minister",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "great-reform-act",
+  "type": "event",
+  "title": "Great Reform Act",
+  "time": "1832-06-07",
+  "summary": "Act of Parliament that did away with the rotten boroughs, gave seats to new cities such as Manchester and Birmingham, and widened the vote from about 400,000 to 650,000 men.",
+  "importance": 7,
+  "location": "london",
+  "participants": [
+   {
+    "key": "william-iv",
+    "role": "king",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "slavery-abolition-act",
+  "type": "event",
+  "title": "Slavery Abolition Act",
+  "time": "1833-08-28",
+  "summary": "The British Parliament freed the enslaved in most of the empire from 1 August 1834, with 20 million pounds to the owners; the freed had to serve as apprentices.",
+  "importance": 7,
+  "location": "london",
+  "participants": [
+   {
+    "key": "william-iv",
+    "role": "king",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "repeal-of-the-corn-laws",
+  "type": "event",
+  "title": "Repeal of the Corn Laws",
+  "time": "1846-06-26",
+  "summary": "Peel ended the duties on imported grain, which split the Conservative Party and opened the way for free trade.",
+  "importance": 6,
+  "location": "london",
+  "participants": [
+   {
+    "key": "robert-peel",
+    "role": "prime minister",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "great-irish-famine",
+  "type": "event",
+  "title": "Great Famine in Ireland",
+  "time": "1845-09..1852",
+  "summary": "Potato blight destroyed the crop of a people who depended on it; about a million died and another million left, and the population of Ireland fell by a quarter.",
+  "importance": 8,
+  "location": "hibernia",
+  "participants": [
+   {
+    "key": "robert-peel",
+    "role": "prime minister",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "great-exhibition",
+  "type": "event",
+  "title": "Great Exhibition",
+  "time": "1851-05-01..1851-10-15",
+  "summary": "Prince Albert's world's fair of industry in the Crystal Palace in Hyde Park drew six million visitors to see British and foreign machines, goods and arts.",
+  "importance": 7,
+  "location": "crystal-palace",
+  "participants": [
+   {
+    "key": "prince-albert",
+    "role": "organiser",
+    "side": "United Kingdom"
+   },
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "second-reform-act",
+  "type": "event",
+  "title": "Second Reform Act",
+  "time": "1867-08-15",
+  "summary": "Disraeli's act doubled the voters of Britain by giving the vote to many working-class men of the towns.",
+  "importance": 5,
+  "location": "london",
+  "participants": [
+   {
+    "key": "disraeli",
+    "role": "minister",
+    "side": "United Kingdom"
+   },
+   {
+    "key": "gladstone",
+    "role": "opposition leader",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "elementary-education-act",
+  "type": "event",
+  "title": "Elementary Education Act",
+  "time": "1870-08-09",
+  "summary": "Forster's act set up school boards to provide primary schools where church schools did not.",
+  "importance": 5,
+  "location": "london",
+  "participants": [
+   {
+    "key": "gladstone",
+    "role": "prime minister",
+    "side": "United Kingdom"
+   }
+  ]
+ },
+ {
+  "key": "queen-victoria-empress-of-india",
+  "type": "event",
+  "title": "Victoria proclaimed Empress of India",
+  "time": "1877-01-01",
+  "summary": "At the Delhi Durbar the viceroy Lytton announced Victoria's new title before princes and officials.",
+  "importance": 5,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "queen-victoria",
+    "role": "empress",
+    "side": "British Raj"
+   }
+  ]
+ },
+ {
+  "key": "irish-home-rule-bill-1886",
+  "type": "event",
+  "title": "First Irish Home Rule Bill",
+  "time": "1886-04-08",
+  "summary": "Gladstone's bill to give Ireland its own parliament was beaten in the Commons, split the Liberals and began a generation of Unionist politics.",
+  "importance": 5,
+  "location": "london",
+  "participants": [
+   {
+    "key": "gladstone",
+    "role": "prime minister",
+    "side": "United Kingdom",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "greek-war-of-independence",
+  "type": "event",
+  "title": "Greek War of Independence",
+  "time": "1821-03-06..1830-02-03",
+  "summary": "Greek revolt against Ottoman rule, which began in Moldavia and the Peloponnese in 1821, was marked by massacres on both sides, won the sympathy of Europe and ended with a Greek kingdom guaranteed by Britain, France and Russia.",
+  "importance": 8,
+  "location": "balkans",
+  "participants": [
+   {
+    "key": "alexander-ypsilantis",
+    "role": "leader",
+    "side": "Greeks",
+    "outcome": "won"
+   },
+   {
+    "key": "lord-byron",
+    "role": "volunteer",
+    "side": "Greeks"
+   },
+   {
+    "key": "mahmud-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "kapodistrias",
+    "role": "governor",
+    "side": "Greeks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Greek rebels and the powers",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans and Egyptians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-navarino",
+  "type": "event",
+  "title": "Battle of Navarino",
+  "time": "1827-10-20",
+  "summary": "A British, French and Russian fleet destroyed the Ottoman and Egyptian fleet in Navarino Bay, which decided the Greek war.",
+  "importance": 7,
+  "location": "navarino",
+  "parent": "greek-war-of-independence",
+  "sides": [
+   {
+    "name": "Allied fleet",
+    "result": "won",
+    "forces": 27
+   },
+   {
+    "name": "Ottoman and Egyptian fleet",
+    "result": "lost",
+    "forces": 78
+   }
+  ]
+ },
+ {
+  "key": "auspicious-incident",
+  "type": "event",
+  "title": "Auspicious Incident",
+  "time": "1826-06-15",
+  "summary": "Sultan Mahmud II had the Janissaries, who had mutinied against his new army, bombarded in their barracks in Istanbul and the corps abolished.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "mahmud-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "july-revolution",
+  "type": "event",
+  "title": "July Revolution",
+  "time": "1830-07-27..1830-07-29",
+  "summary": "Three days of fighting in Paris after Charles X's ordinances of 25 July against the press and the electorate, which drove him from the throne and put Louis-Philippe in his place.",
+  "importance": 8,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "charles-x",
+    "role": "king",
+    "side": "Bourbons",
+    "outcome": "lost"
+   },
+   {
+    "key": "louis-philippe",
+    "role": "king",
+    "side": "Orléans",
+    "outcome": "won"
+   },
+   {
+    "key": "lafayette",
+    "role": "commander of the National Guard",
+    "side": "Revolutionaries",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "belgian-revolution",
+  "type": "event",
+  "title": "Belgian Revolution",
+  "time": "1830-08-25..1831-07-21",
+  "summary": "After a riot at the opera in Brussels, Belgians rose against Dutch rule, declared independence on 4 October 1830 and chose Leopold of Saxe-Coburg as king.",
+  "importance": 7,
+  "location": "brussels",
+  "participants": [
+   {
+    "key": "leopold-i-of-belgium",
+    "role": "king",
+    "side": "Belgium",
+    "outcome": "won"
+   },
+   {
+    "key": "william-i-of-netherlands",
+    "role": "king",
+    "side": "Netherlands",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "november-uprising",
+  "type": "event",
+  "title": "November Uprising in Poland",
+  "time": "1830-11-29..1831-10-21",
+  "summary": "Polish cadets and officers of Congress Poland rose against Russian rule, held out for ten months and were beaten; the constitution was withdrawn and thousands fled.",
+  "importance": 6,
+  "location": "warsaw",
+  "participants": [
+   {
+    "key": "nicholas-i-of-russia",
+    "role": "emperor",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "decembrist-revolt",
+  "type": "event",
+  "title": "Decembrist revolt",
+  "time": "1825-12-26",
+  "summary": "Liberal officers and some 3,000 soldiers refused the oath to Nicholas I in Senate Square, St Petersburg, and were shot down with cannon; five leaders were hanged.",
+  "importance": 6,
+  "location": "saint-petersburg",
+  "participants": [
+   {
+    "key": "nicholas-i-of-russia",
+    "role": "emperor",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "revolutions-of-1848",
+  "type": "event",
+  "title": "Revolutions of 1848",
+  "time": "1848-01-12..1849-08-13",
+  "summary": "Wave of risings across Europe, from Palermo and Paris to Vienna, Berlin, Budapest and Milan, for constitutions, national rights and social reform, most of which were put down within a year.",
+  "importance": 9,
+  "location": "europe",
+  "participants": [
+   {
+    "key": "louis-philippe",
+    "role": "king",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "metternich",
+    "role": "minister",
+    "side": "Austria",
+    "outcome": "lost"
+   },
+   {
+    "key": "kossuth",
+    "role": "leader",
+    "side": "Hungary",
+    "outcome": "lost"
+   },
+   {
+    "key": "franz-joseph-i",
+    "role": "emperor",
+    "side": "Austria",
+    "outcome": "won"
+   },
+   {
+    "key": "giuseppe-mazzini",
+    "role": "republican",
+    "side": "Italy",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Revolutionaries",
+    "result": "lost"
+   },
+   {
+    "name": "Old regimes",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "february-revolution-1848",
+  "type": "event",
+  "title": "February Revolution",
+  "time": "1848-02-22..1848-02-24",
+  "summary": "Banquet campaign for the vote, led to barricades in Paris; Louis-Philippe abdicated on the 24th, and a republic was proclaimed.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "revolutions-of-1848",
+  "participants": [
+   {
+    "key": "louis-philippe",
+    "role": "king",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "vienna-revolution-1848",
+  "type": "event",
+  "title": "Vienna uprising of March 1848",
+  "time": "1848-03-13",
+  "summary": "Students and workers rose in Vienna; Metternich resigned and fled to England, and the emperor promised a constitution.",
+  "importance": 6,
+  "location": "vienna",
+  "parent": "revolutions-of-1848",
+  "participants": [
+   {
+    "key": "metternich",
+    "role": "chancellor",
+    "side": "Austria",
+    "outcome": "lost"
+   },
+   {
+    "key": "ferdinand-i-austria",
+    "role": "emperor",
+    "side": "Austria",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "hungarian-revolution-1848",
+  "type": "event",
+  "title": "Hungarian revolution of 1848-1849",
+  "time": "1848-03-15..1849-08-13",
+  "summary": "Hungarians under Kossuth won a constitution and then fought Austria, which had the help of a Russian army; Görgey surrendered at Világos.",
+  "importance": 7,
+  "location": "vienna",
+  "parent": "revolutions-of-1848",
+  "participants": [
+   {
+    "key": "kossuth",
+    "role": "governor",
+    "side": "Hungary",
+    "outcome": "lost"
+   },
+   {
+    "key": "franz-joseph-i",
+    "role": "emperor",
+    "side": "Austria",
+    "outcome": "won"
+   },
+   {
+    "key": "nicholas-i-of-russia",
+    "role": "emperor",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "frankfurt-parliament",
+  "type": "event",
+  "title": "Frankfurt Parliament",
+  "time": "1848-05-18..1849-05-31",
+  "summary": "The first elected all-German assembly met in St Paul's Church and drew a constitution for a united Germany; Frederick William IV refused its crown in April 1849.",
+  "importance": 7,
+  "location": "frankfurt",
+  "parent": "revolutions-of-1848",
+  "participants": [
+   {
+    "key": "frederick-william-iv",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "proclamation-of-the-second-empire",
+  "type": "event",
+  "title": "Louis-Napoleon proclaimed emperor",
+  "time": "1852-12-02",
+  "summary": "After a coup on 2 December 1851 and a plebiscite, the prince-president took the title of Napoleon III, emperor of the French.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "crimean-war",
+  "type": "event",
+  "title": "Crimean War",
+  "time": "1853-10-16..1856-03-30",
+  "summary": "War between Russia and the Ottoman Empire, Britain, France and later Sardinia, over Russian claims in the Black Sea and over the Holy Places; most of the fighting was in the Crimea, with more men dying of disease than of wounds.",
+  "importance": 8,
+  "location": "crimea",
+  "participants": [
+   {
+    "key": "nicholas-i-of-russia",
+    "role": "emperor",
+    "side": "Russia",
+    "outcome": "lost"
+   },
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "abdulmejid-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "florence-nightingale",
+    "role": "nurse",
+    "side": "Britain"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Britain, France, Ottomans and Sardinia",
+    "result": "won"
+   },
+   {
+    "name": "Russia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-sevastopol",
+  "type": "event",
+  "title": "Siege of Sevastopol",
+  "time": "1854-10-17..1855-09-11",
+  "summary": "The allies besieged the Russian naval base for eleven months, with huge losses, until the French took the Malakoff redoubt.",
+  "importance": 7,
+  "location": "sebastopol",
+  "parent": "crimean-war",
+  "participants": [
+   {
+    "key": "florence-nightingale",
+    "role": "nurse",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "charge-of-the-light-brigade",
+  "type": "event",
+  "title": "Charge of the Light Brigade",
+  "time": "1854-10-25",
+  "summary": "Through a muddle of orders, the British light cavalry brigade rode a mile down a valley into Russian guns at Balaclava, and 110 of 670 men were killed.",
+  "importance": 5,
+  "location": "balaclava",
+  "parent": "siege-of-sevastopol",
+  "participants": [
+   {
+    "key": "alfred-tennyson",
+    "role": "poet of the charge"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-paris-1856",
+  "type": "event",
+  "title": "Treaty of Paris (1856)",
+  "time": "1856-03-30",
+  "summary": "Russia gave up the mouth of the Danube and southern Bessarabia, agreed to keep no fleet in the Black Sea, and the Ottoman Empire entered the concert of Europe.",
+  "importance": 6,
+  "location": "lutetia",
+  "parent": "crimean-war",
+  "participants": [
+   {
+    "key": "alexander-ii-of-russia",
+    "role": "emperor",
+    "side": "Russia",
+    "outcome": "lost"
+   },
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "emancipation-of-the-serfs",
+  "type": "event",
+  "title": "Emancipation of the serfs in Russia",
+  "time": "1861-03-03",
+  "summary": "Alexander II's manifesto freed some 23 million serfs, who got land through redemption payments to the nobles, and were bound to village communes.",
+  "importance": 8,
+  "location": "saint-petersburg",
+  "participants": [
+   {
+    "key": "alexander-ii-of-russia",
+    "role": "emperor",
+    "side": "Russia"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-alexander-ii",
+  "type": "event",
+  "title": "Assassination of Alexander II",
+  "time": "1881-03-13",
+  "summary": "The People's Will group threw bombs at the emperor's carriage in St Petersburg; the tsar died within hours, hours after he had approved a plan for consultation.",
+  "importance": 6,
+  "location": "saint-petersburg",
+  "participants": [
+   {
+    "key": "alexander-ii-of-russia",
+    "role": "victim",
+    "side": "Russia",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "second-italian-war",
+  "type": "event",
+  "title": "Franco-Austrian War of 1859",
+  "time": "1859-04-29..1859-07-11",
+  "summary": "Sardinia and France beat Austria at Magenta and Solferino and took Lombardy; Napoleon III made peace at Villafranca, and Savoy and Nice went to France.",
+  "importance": 7,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "victor-emmanuel-ii",
+    "role": "king",
+    "side": "Sardinia",
+    "outcome": "won"
+   },
+   {
+    "key": "cavour",
+    "role": "minister",
+    "side": "Sardinia",
+    "outcome": "won"
+   },
+   {
+    "key": "franz-joseph-i",
+    "role": "emperor",
+    "side": "Austria",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France and Sardinia",
+    "result": "won"
+   },
+   {
+    "name": "Austria",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-solferino",
+  "type": "event",
+  "title": "Battle of Solferino",
+  "time": "1859-06-24",
+  "summary": "The French and Sardinians beat the Austrians in one of the last battles with the emperors at the head; the 40,000 dead and wounded led Henri Dunant to found the Red Cross.",
+  "importance": 6,
+  "location": "solferino",
+  "parent": "second-italian-war",
+  "participants": [
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "franz-joseph-i",
+    "role": "emperor",
+    "side": "Austria",
+    "outcome": "lost"
+   },
+   {
+    "key": "victor-emmanuel-ii",
+    "role": "king",
+    "side": "Sardinia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France and Sardinia",
+    "result": "won",
+    "forces": 150000
+   },
+   {
+    "name": "Austria",
+    "result": "lost",
+    "forces": 120000
+   }
+  ]
+ },
+ {
+  "key": "expedition-of-the-thousand",
+  "type": "event",
+  "title": "Expedition of the Thousand",
+  "time": "1860-05-05..1860-11-07",
+  "summary": "Garibaldi sailed from Quarto with about a thousand volunteers, the Redshirts, took Sicily and then Naples, and handed the south to Victor Emmanuel II at Teano.",
+  "importance": 7,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "garibaldi",
+    "role": "leader",
+    "side": "Redshirts",
+    "outcome": "won"
+   },
+   {
+    "key": "victor-emmanuel-ii",
+    "role": "king",
+    "side": "Sardinia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "proclamation-of-the-kingdom-of-italy",
+  "type": "event",
+  "title": "Kingdom of Italy proclaimed",
+  "time": "1861-03-17",
+  "summary": "The new parliament at Turin named Victor Emmanuel II king of Italy by the grace of God and the will of the nation.",
+  "importance": 8,
+  "location": "turin",
+  "participants": [
+   {
+    "key": "victor-emmanuel-ii",
+    "role": "king",
+    "side": "Italy",
+    "outcome": "won"
+   },
+   {
+    "key": "cavour",
+    "role": "prime minister",
+    "side": "Italy",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-rome-1870",
+  "type": "event",
+  "title": "Italian army takes Rome",
+  "time": "1870-09-20",
+  "summary": "As the French garrison left for the war with Prussia, Italian troops breached the Porta Pia and took Rome, which the pope had held; Rome became the capital in 1871.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pius-ix",
+    "role": "pope",
+    "side": "Papal States",
+    "outcome": "lost"
+   },
+   {
+    "key": "victor-emmanuel-ii",
+    "role": "king",
+    "side": "Italy",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "second-schleswig-war",
+  "type": "event",
+  "title": "Second Schleswig War",
+  "time": "1864-02-01..1864-10-30",
+  "summary": "Prussia and Austria beat Denmark over Schleswig and Holstein, and took them under joint rule.",
+  "importance": 6,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "bismarck",
+    "role": "minister",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "christian-ix-of-denmark",
+    "role": "king",
+    "side": "Denmark",
+    "outcome": "lost"
+   },
+   {
+    "key": "wilhelm-i",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Prussia and Austria",
+    "result": "won"
+   },
+   {
+    "name": "Denmark",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "austro-prussian-war",
+  "type": "event",
+  "title": "Austro-Prussian War",
+  "time": "1866-06-14..1866-08-23",
+  "summary": "Seven Weeks' War, in which Prussia beat Austria and its German allies, with railways and breech-loading needle guns; Austria left the German Confederation, and Prussia took Hanover and other lands.",
+  "importance": 8,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "wilhelm-i",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "bismarck",
+    "role": "minister",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "helmuth-von-moltke",
+    "role": "chief of staff",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "franz-joseph-i",
+    "role": "emperor",
+    "side": "Austria",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Prussia and Italy",
+    "result": "won"
+   },
+   {
+    "name": "Austria and German states",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-koniggratz",
+  "type": "event",
+  "title": "Battle of Königgrätz (Sadowa)",
+  "time": "1866-07-03",
+  "summary": "Moltke's three Prussian armies converged on the Austrians in Bohemia and decided the war in a day.",
+  "importance": 8,
+  "location": "koniggratz",
+  "parent": "austro-prussian-war",
+  "participants": [
+   {
+    "key": "helmuth-von-moltke",
+    "role": "chief of staff",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "wilhelm-i",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Prussia",
+    "result": "won",
+    "forces": 220000
+   },
+   {
+    "name": "Austria and Saxony",
+    "result": "lost",
+    "forces": 215000
+   }
+  ]
+ },
+ {
+  "key": "austro-hungarian-compromise",
+  "type": "event",
+  "title": "Austro-Hungarian Compromise",
+  "time": "1867-03-30",
+  "summary": "After the defeat at Königgrätz, Franz Joseph agreed with the Hungarian leaders to share the monarchy, and was crowned king of Hungary in June.",
+  "importance": 7,
+  "location": "vienna",
+  "participants": [
+   {
+    "key": "franz-joseph-i",
+    "role": "emperor",
+    "side": "Austria"
+   }
+  ]
+ },
+ {
+  "key": "franco-prussian-war",
+  "type": "event",
+  "title": "Franco-Prussian War",
+  "time": "1870-07-19..1871-05-10",
+  "summary": "War begun after the Ems telegram and the Hohenzollern candidature to the Spanish throne, in which German armies beat the French army in six weeks, took Napoleon III at Sedan and besieged Paris; it ended with the treaty of Frankfurt and the loss of Alsace and Lorraine.",
+  "importance": 9,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "bismarck",
+    "role": "minister",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "wilhelm-i",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "helmuth-von-moltke",
+    "role": "chief of staff",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "adolphe-thiers",
+    "role": "head of government",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "North German Confederation and South German states",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-sedan",
+  "type": "event",
+  "title": "Battle of Sedan",
+  "time": "1870-09-01..1870-09-02",
+  "summary": "The German armies surrounded the French Army of Châlons at Sedan; Napoleon III and 104,000 men surrendered.",
+  "importance": 7,
+  "location": "sedan",
+  "parent": "franco-prussian-war",
+  "participants": [
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "helmuth-von-moltke",
+    "role": "chief of staff",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "wilhelm-i",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Germany",
+    "result": "won",
+    "forces": 200000
+   },
+   {
+    "name": "France",
+    "result": "lost",
+    "forces": 120000
+   }
+  ]
+ },
+ {
+  "key": "fall-of-napoleon-iii",
+  "type": "event",
+  "title": "Republic proclaimed at Paris",
+  "time": "1870-09-04",
+  "summary": "Two days after the news of Sedan, the crowd invaded the Chamber and Gambetta announced the fall of the empire and a government of national defence.",
+  "importance": 6,
+  "location": "lutetia",
+  "parent": "franco-prussian-war",
+  "participants": [
+   {
+    "key": "leon-gambetta",
+    "role": "deputy",
+    "side": "Republicans",
+    "outcome": "won"
+   },
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-paris-1870",
+  "type": "event",
+  "title": "Siege of Paris (1870-1871)",
+  "time": "1870-09-19..1871-01-28",
+  "summary": "German armies besieged Paris for four months; its people ate zoo animals and rats, and Gambetta left by balloon to raise new armies.",
+  "importance": 7,
+  "location": "lutetia",
+  "parent": "franco-prussian-war",
+  "participants": [
+   {
+    "key": "leon-gambetta",
+    "role": "minister",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "bismarck",
+    "role": "chancellor",
+    "side": "Germany",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "proclamation-of-the-german-empire",
+  "type": "event",
+  "title": "German Empire proclaimed at Versailles",
+  "time": "1871-01-18",
+  "summary": "In the Hall of Mirrors, the princes and generals of Germany hailed Wilhelm I as German emperor, on the anniversary of the crowning of the first king in Prussia.",
+  "importance": 9,
+  "location": "hall-of-mirrors",
+  "parent": "franco-prussian-war",
+  "participants": [
+   {
+    "key": "wilhelm-i",
+    "role": "emperor",
+    "side": "Germany",
+    "outcome": "won"
+   },
+   {
+    "key": "bismarck",
+    "role": "chancellor",
+    "side": "Germany",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "paris-commune",
+  "type": "event",
+  "title": "Paris Commune",
+  "time": "1871-03-18..1871-05-28",
+  "summary": "Revolutionary government of Paris, set up when the National Guard rose against the Thiers government at Versailles; it ended in the Bloody Week, in which some 20,000 Communards were killed.",
+  "importance": 7,
+  "location": "paris-commune-hill",
+  "participants": [
+   {
+    "key": "adolphe-thiers",
+    "role": "head of government",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-frankfurt-1871",
+  "type": "event",
+  "title": "Treaty of Frankfurt",
+  "time": "1871-05-10",
+  "summary": "France gave up Alsace and most of Lorraine to Germany and paid five billion francs.",
+  "importance": 6,
+  "location": "frankfurt",
+  "parent": "franco-prussian-war",
+  "participants": [
+   {
+    "key": "bismarck",
+    "role": "chancellor",
+    "side": "Germany",
+    "outcome": "won"
+   },
+   {
+    "key": "adolphe-thiers",
+    "role": "head of government",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "kulturkampf",
+  "type": "event",
+  "title": "Kulturkampf",
+  "time": "1871..1887",
+  "summary": "Bismarck's struggle with the Catholic church in Prussia and Germany, with laws on schools, clergy and civil marriage, which strengthened the Centre Party.",
+  "importance": 5,
+  "location": "berlin",
+  "participants": [
+   {
+    "key": "bismarck",
+    "role": "chancellor",
+    "side": "Germany"
+   },
+   {
+    "key": "pius-ix",
+    "role": "pope",
+    "side": "Papal States"
+   }
+  ]
+ },
+ {
+  "key": "russo-turkish-war-1877",
+  "type": "event",
+  "title": "Russo-Turkish War of 1877-1878",
+  "time": "1877-04-24..1878-03-03",
+  "summary": "Russia, with Romania, Serbia and Bulgarian volunteers, beat the Ottomans in the Balkans and the Caucasus and came to the gates of Istanbul; the treaty of San Stefano made a large Bulgaria.",
+  "importance": 7,
+  "location": "balkans",
+  "participants": [
+   {
+    "key": "alexander-ii-of-russia",
+    "role": "emperor",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "abdul-hamid-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "carol-i-of-romania",
+    "role": "prince",
+    "side": "Romania",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Russia and Balkan allies",
+    "result": "won"
+   },
+   {
+    "name": "Ottoman Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "congress-of-berlin",
+  "type": "event",
+  "title": "Congress of Berlin",
+  "time": "1878-06-13..1878-07-13",
+  "summary": "Bismarck chaired the powers, who cut back San Stefano's Bulgaria, gave Bosnia to Austrian administration and Cyprus to Britain, and gave independence to Romania, Serbia and Montenegro.",
+  "importance": 7,
+  "location": "berlin",
+  "participants": [
+   {
+    "key": "bismarck",
+    "role": "chair",
+    "side": "Germany"
+   },
+   {
+    "key": "disraeli",
+    "role": "delegate",
+    "side": "Britain"
+   },
+   {
+    "key": "abdul-hamid-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "dismissal-of-bismarck",
+  "type": "event",
+  "title": "Bismarck dismissed",
+  "time": "1890-03-20",
+  "summary": "The young Wilhelm II, who wished to rule himself, forced the chancellor's resignation after a quarrel over the anti-socialist laws and relations with workers.",
+  "importance": 6,
+  "location": "berlin",
+  "participants": [
+   {
+    "key": "wilhelm-ii",
+    "role": "emperor",
+    "side": "Germany",
+    "outcome": "won"
+   },
+   {
+    "key": "bismarck",
+    "role": "chancellor",
+    "side": "Germany",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "dreyfus-affair",
+  "type": "event",
+  "title": "Dreyfus affair",
+  "time": "1894-12-22..1906-07-12",
+  "summary": "The conviction of the Jewish captain Alfred Dreyfus for treason on forged evidence divided France into Dreyfusards and anti-Dreyfusards, and ended in his exoneration; Zola's open letter J'accuse of January 1898 was a turning point.",
+  "importance": 7,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "alfred-dreyfus",
+    "role": "accused",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "emile-zola",
+    "role": "writer",
+    "side": "Dreyfusards",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "first-hague-peace-conference",
+  "type": "event",
+  "title": "First Hague Peace Conference",
+  "time": "1899-05-18..1899-07-29",
+  "summary": "Twenty-six states, called by Nicholas II, met at The Hague and set up the Permanent Court of Arbitration and rules for land war.",
+  "importance": 5,
+  "location": "the-hague",
+  "participants": [
+   {
+    "key": "nicholas-ii-of-russia",
+    "role": "emperor",
+    "side": "Russia"
+   }
+  ]
+ },
+ {
+  "key": "first-opium-war",
+  "type": "event",
+  "title": "First Opium War",
+  "time": "1839-09-04..1842-08-29",
+  "summary": "War between Britain and Qing China, begun over the confiscation of opium at Canton by Lin Zexu; British steamships and guns beat the Qing forts and armies, and the treaty of Nanjing opened five ports and ceded Hong Kong.",
+  "importance": 8,
+  "location": "china-region",
+  "participants": [
+   {
+    "key": "lin-zexu",
+    "role": "commissioner",
+    "side": "Qing",
+    "outcome": "lost"
+   },
+   {
+    "key": "daoguang-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "lost"
+   },
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "palmerston",
+    "role": "foreign secretary",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Britain",
+    "result": "won"
+   },
+   {
+    "name": "Qing China",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-nanjing",
+  "type": "event",
+  "title": "Treaty of Nanjing",
+  "time": "1842-08-29",
+  "summary": "First of the unequal treaties: China paid 21 million dollars, opened Canton, Amoy, Foochow, Ningbo and Shanghai to trade and ceded Hong Kong island to Britain.",
+  "importance": 8,
+  "location": "nanjing",
+  "parent": "first-opium-war",
+  "participants": [
+   {
+    "key": "daoguang-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "lost"
+   },
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "taiping-rebellion",
+  "type": "event",
+  "title": "Taiping Rebellion",
+  "time": "1850-12-11..1864-07-19",
+  "summary": "Civil war led by Hong Xiuquan, who believed himself the younger brother of Jesus; the Taiping Heavenly Kingdom held Nanjing from 1853 until Qing and provincial armies took it in 1864, and some 20 million died.",
+  "importance": 10,
+  "location": "china-region",
+  "participants": [
+   {
+    "key": "hong-xiuquan",
+    "role": "heavenly king",
+    "side": "Taiping",
+    "outcome": "lost"
+   },
+   {
+    "key": "xianfeng-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   },
+   {
+    "key": "zeng-guofan",
+    "role": "commander",
+    "side": "Qing",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qing and provincial armies",
+    "result": "won"
+   },
+   {
+    "name": "Taiping Heavenly Kingdom",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-nanjing-1853",
+  "type": "event",
+  "title": "Taiping capture of Nanjing",
+  "time": "1853-03-19..1853-03-20",
+  "summary": "The Taiping took the city, made it their capital under the name Tianjing, and killed its Manchu garrison.",
+  "importance": 6,
+  "location": "nanjing",
+  "parent": "taiping-rebellion",
+  "participants": [
+   {
+    "key": "hong-xiuquan",
+    "role": "heavenly king",
+    "side": "Taiping",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "second-opium-war",
+  "type": "event",
+  "title": "Second Opium War (Arrow War)",
+  "time": "1856-10-08..1860-10-25",
+  "summary": "War of Britain and France against Qing China, in which an Anglo-French force took Tianjin and Beijing and burned the Old Summer Palace; the Peking conventions opened more ports and gave Kowloon to Britain.",
+  "importance": 7,
+  "location": "china-region",
+  "participants": [
+   {
+    "key": "xianfeng-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "lost"
+   },
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Britain and France",
+    "result": "won"
+   },
+   {
+    "name": "Qing China",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "self-strengthening-movement",
+  "type": "event",
+  "title": "Self-Strengthening Movement",
+  "time": "1861..1895",
+  "summary": "Qing effort led by Zeng Guofan, Li Hongzhang and Zuo Zongtang to build arsenals, shipyards and a navy on western models.",
+  "importance": 6,
+  "location": "china-region",
+  "participants": [
+   {
+    "key": "li-hongzhang",
+    "role": "statesman",
+    "side": "Qing"
+   },
+   {
+    "key": "zeng-guofan",
+    "role": "statesman",
+    "side": "Qing"
+   }
+  ]
+ },
+ {
+  "key": "first-sino-japanese-war",
+  "type": "event",
+  "title": "First Sino-Japanese War",
+  "time": "1894-08-01..1895-04-17",
+  "summary": "War over Korea in which Japan's new army and fleet beat China's by land at Pyongyang and by sea at the Yalu and Weihaiwei; the treaty of Shimonoseki gave Japan Taiwan.",
+  "importance": 8,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "emperor-meiji",
+    "role": "emperor",
+    "side": "Japan",
+    "outcome": "won"
+   },
+   {
+    "key": "li-hongzhang",
+    "role": "statesman",
+    "side": "Qing",
+    "outcome": "lost"
+   },
+   {
+    "key": "guangxu-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Japan",
+    "result": "won"
+   },
+   {
+    "name": "Qing China",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-shimonoseki",
+  "type": "event",
+  "title": "Treaty of Shimonoseki",
+  "time": "1895-04-17",
+  "summary": "China recognised the independence of Korea, ceded Taiwan, the Pescadores and the Liaodong peninsula (later given back under pressure from Russia, Germany and France) and paid 200 million taels.",
+  "importance": 7,
+  "location": "shimonoseki",
+  "parent": "first-sino-japanese-war",
+  "participants": [
+   {
+    "key": "li-hongzhang",
+    "role": "envoy",
+    "side": "Qing",
+    "outcome": "lost"
+   },
+   {
+    "key": "emperor-meiji",
+    "role": "emperor",
+    "side": "Japan",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "hundred-days-reform",
+  "type": "event",
+  "title": "Hundred Days' Reform",
+  "time": "1898-06-11..1898-09-21",
+  "summary": "The Guangxu Emperor, advised by Kang Youwei, issued edicts for a modern state; the Empress Dowager Cixi ended them in a coup and kept the emperor a prisoner.",
+  "importance": 6,
+  "location": "beijing",
+  "participants": [
+   {
+    "key": "guangxu-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "lost"
+   },
+   {
+    "key": "cixi",
+    "role": "regent",
+    "side": "Qing",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "boxer-rebellion",
+  "type": "event",
+  "title": "Boxer Rebellion",
+  "time": "1899-11..1901-09-07",
+  "summary": "Rising of the Society of Righteous and Harmonious Fists against foreigners and Christians; the legations in Beijing were besieged for 55 days and relieved by an eight-nation army.",
+  "importance": 7,
+  "location": "beijing",
+  "participants": [
+   {
+    "key": "cixi",
+    "role": "regent",
+    "side": "Qing",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "perry-expedition",
+  "type": "event",
+  "title": "Perry expedition to Japan",
+  "time": "1853-07-08..1854-03-31",
+  "summary": "Commodore Perry's four black ships entered Edo Bay, with a letter from President Fillmore; the treaty of Kanagawa opened Shimoda and Hakodate to American ships.",
+  "importance": 8,
+  "location": "edo-bay",
+  "participants": [
+   {
+    "key": "matthew-perry",
+    "role": "commodore",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "tokugawa-iesada",
+    "role": "shogun",
+    "side": "Tokugawa shogunate",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "meiji-restoration",
+  "type": "event",
+  "title": "Meiji Restoration",
+  "time": "1868-01-03",
+  "summary": "Samurai of Satsuma and Chōshū, with court nobles, proclaimed the return of rule to the young Emperor Meiji; the shogun Yoshinobu surrendered Edo in the spring, and the capital moved to Tokyo.",
+  "importance": 9,
+  "location": "kyoto",
+  "participants": [
+   {
+    "key": "emperor-meiji",
+    "role": "emperor",
+    "side": "Japan",
+    "outcome": "won"
+   },
+   {
+    "key": "tokugawa-yoshinobu",
+    "role": "shogun",
+    "side": "Tokugawa shogunate",
+    "outcome": "lost"
+   },
+   {
+    "key": "saigo-takamori",
+    "role": "commander",
+    "side": "Imperial forces",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "boshin-war",
+  "type": "event",
+  "title": "Boshin War",
+  "time": "1868-01-27..1869-06-27",
+  "summary": "Civil war between the new imperial government and forces loyal to the shogun, from Toba-Fushimi to Hakodate.",
+  "importance": 7,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "saigo-takamori",
+    "role": "commander",
+    "side": "Imperial forces",
+    "outcome": "won"
+   },
+   {
+    "key": "tokugawa-yoshinobu",
+    "role": "shogun",
+    "side": "Tokugawa shogunate",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Imperial government",
+    "result": "won"
+   },
+   {
+    "name": "Shogunate loyalists",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "abolition-of-han",
+  "type": "event",
+  "title": "Abolition of the domains in Japan",
+  "time": "1871-08-29",
+  "summary": "The Meiji government replaced the 261 domains with prefectures, ending the daimyo.",
+  "importance": 7,
+  "location": "tokyo",
+  "participants": [
+   {
+    "key": "emperor-meiji",
+    "role": "emperor",
+    "side": "Japan"
+   }
+  ]
+ },
+ {
+  "key": "satsuma-rebellion",
+  "type": "event",
+  "title": "Satsuma Rebellion",
+  "time": "1877-01-29..1877-09-24",
+  "summary": "Rising of former samurai led by Saigō Takamori against the conscript army of the new state; it ended with his death at Shiroyama.",
+  "importance": 7,
+  "location": "kyushu",
+  "participants": [
+   {
+    "key": "saigo-takamori",
+    "role": "leader",
+    "side": "Satsuma",
+    "outcome": "lost"
+   },
+   {
+    "key": "emperor-meiji",
+    "role": "emperor",
+    "side": "Japan",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "meiji-constitution",
+  "type": "event",
+  "title": "Meiji Constitution",
+  "time": "1889-02-11",
+  "summary": "Constitution given by the emperor, with a Diet of two houses and ministers answering to the throne; it took effect in 1890.",
+  "importance": 8,
+  "location": "tokyo",
+  "participants": [
+   {
+    "key": "emperor-meiji",
+    "role": "emperor",
+    "side": "Japan"
+   },
+   {
+    "key": "ito-hirobumi",
+    "role": "author",
+    "side": "Japan"
+   }
+  ]
+ },
+ {
+  "key": "ganghwa-treaty",
+  "type": "event",
+  "title": "Treaty of Ganghwa",
+  "time": "1876-02-27",
+  "summary": "Japan used a gunboat to force Korea to open three ports and recognise it as independent of China.",
+  "importance": 5,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "emperor-meiji",
+    "role": "emperor",
+    "side": "Japan",
+    "outcome": "won"
+   },
+   {
+    "key": "gojong-of-joseon",
+    "role": "king",
+    "side": "Korea",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "donghak-peasant-revolution",
+  "type": "event",
+  "title": "Donghak Peasant Revolution",
+  "time": "1894-03..1895-04",
+  "summary": "Rising of Korean peasants under the Donghak teaching against corrupt officials and foreign influence; it brought in Chinese and Japanese troops.",
+  "importance": 6,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "gojong-of-joseon",
+    "role": "king",
+    "side": "Korea"
+   }
+  ]
+ },
+ {
+  "key": "gojong-proclaimed-emperor",
+  "type": "event",
+  "title": "Gojong proclaims the Korean Empire",
+  "time": "1897-10-12",
+  "summary": "After a year in the Russian legation, the king returned to Gyeongun palace, took the title of emperor and named the state the Korean Empire.",
+  "importance": 6,
+  "location": "hanyang-seoul",
+  "participants": [
+   {
+    "key": "gojong-of-joseon",
+    "role": "emperor",
+    "side": "Korea"
+   }
+  ]
+ },
+ {
+  "key": "nguyen-anh-takes-hanoi",
+  "type": "event",
+  "title": "Nguyen Anh unifies Vietnam",
+  "time": "1802-07-20",
+  "summary": "Nguyen Anh took Hanoi from the Tay Son, and as Gia Long took the throne at Hue, ruling a single Vietnam from the Chinese border to the Gulf of Siam.",
+  "importance": 7,
+  "location": "hanoi",
+  "participants": [
+   {
+    "key": "nguyen-anh",
+    "role": "emperor",
+    "side": "Nguyen",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "bowring-treaty",
+  "type": "event",
+  "title": "Bowring Treaty with Siam",
+  "time": "1855-04-18",
+  "summary": "King Mongkut let Britain trade freely at Bangkok at low duties, and Siam kept its independence by yielding such rights.",
+  "importance": 5,
+  "location": "bangkok",
+  "participants": [
+   {
+    "key": "mongkut",
+    "role": "king",
+    "side": "Siam"
+   },
+   {
+    "key": "john-bowring",
+    "role": "envoy",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "french-conquest-of-indochina",
+  "type": "event",
+  "title": "French conquest of Indochina",
+  "time": "1858-09-01..1893-10-03",
+  "summary": "France took Saigon in 1859, Cochinchina in 1862, protectorates over Cambodia in 1863 and Annam and Tonkin in 1883–84, and Laos from Siam in 1893.",
+  "importance": 7,
+  "location": "vietnam",
+  "participants": [
+   {
+    "key": "tu-duc",
+    "role": "emperor",
+    "side": "Nguyen",
+    "outcome": "lost"
+   },
+   {
+    "key": "napoleon-iii",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "third-anglo-burmese-war",
+  "type": "event",
+  "title": "Third Anglo-Burmese War",
+  "time": "1885-11-07..1885-11-29",
+  "summary": "British forces went up the Irrawaddy, took Mandalay in a fortnight and deposed Thibaw; Burma was joined to British India.",
+  "importance": 5,
+  "location": "burma",
+  "participants": [
+   {
+    "key": "thibaw",
+    "role": "king",
+    "side": "Burma",
+    "outcome": "lost"
+   },
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "second-anglo-maratha-war",
+  "type": "event",
+  "title": "Second Anglo-Maratha War",
+  "time": "1803-08-07..1805-01-05",
+  "summary": "Arthur Wellesley's victories at Assaye and Argaon and Lake's at Delhi and Laswari broke the Maratha chiefs and gave the Company Delhi and the Mughal emperor.",
+  "importance": 6,
+  "location": "india-central",
+  "participants": [
+   {
+    "key": "wellington",
+    "role": "general",
+    "side": "East India Company",
+    "outcome": "won"
+   },
+   {
+    "key": "lord-wellesley",
+    "role": "governor-general",
+    "side": "East India Company",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "first-anglo-afghan-war",
+  "type": "event",
+  "title": "First Anglo-Afghan War",
+  "time": "1839-03..1842-10",
+  "summary": "The British put Shah Shuja on the throne in Kabul, and in January 1842 their column of 16,000 was destroyed in the retreat to Jalalabad.",
+  "importance": 7,
+  "location": "afghanistan",
+  "participants": [
+   {
+    "key": "dost-mohammad-khan",
+    "role": "emir",
+    "side": "Afghans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Afghans",
+    "result": "won"
+   },
+   {
+    "name": "British India",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "anglo-sikh-wars",
+  "type": "event",
+  "title": "Anglo-Sikh Wars",
+  "time": "1845-12-11..1849-03-29",
+  "summary": "Two wars in which the Company beat the Sikh Khalsa army and annexed the Punjab in 1849.",
+  "importance": 6,
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "lord-dalhousie",
+    "role": "governor-general",
+    "side": "East India Company",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "East India Company",
+    "result": "won"
+   },
+   {
+    "name": "Sikh Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "indian-rebellion-1857",
+  "type": "event",
+  "title": "Indian Rebellion of 1857",
+  "time": "1857-05-10..1858-11-01",
+  "summary": "Rising that began with the sepoys at Meerut and spread through the north, when Bahadur Shah II was proclaimed emperor at Delhi; Lucknow, Kanpur and Jhansi were fought for before the Company regained control.",
+  "importance": 9,
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "bahadur-shah-ii",
+    "role": "emperor",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "rani-lakshmibai",
+    "role": "rani of Jhansi",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "tantia-tope",
+    "role": "commander",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "lord-canning",
+    "role": "governor-general",
+    "side": "East India Company",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "East India Company and loyal princes",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-delhi-1857",
+  "type": "event",
+  "title": "Siege and fall of Delhi",
+  "time": "1857-09-08..1857-09-21",
+  "summary": "British and Indian troops stormed the city after four months of siege, and Bahadur Shah was captured; he was exiled to Rangoon in 1858.",
+  "importance": 6,
+  "location": "delhi",
+  "parent": "indian-rebellion-1857",
+  "participants": [
+   {
+    "key": "bahadur-shah-ii",
+    "role": "emperor",
+    "side": "Rebels",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "government-of-india-act-1858",
+  "type": "event",
+  "title": "Government of India Act 1858",
+  "time": "1858-08-02",
+  "summary": "Parliament ended the East India Company and gave its rule to the Crown, with a Secretary of State for India and a viceroy.",
+  "importance": 8,
+  "location": "london",
+  "participants": [
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "United Kingdom"
+   },
+   {
+    "key": "lord-canning",
+    "role": "first viceroy",
+    "side": "British Raj"
+   }
+  ]
+ },
+ {
+  "key": "indian-national-congress-founded",
+  "type": "event",
+  "title": "Indian National Congress founded",
+  "time": "1885-12-28",
+  "summary": "A. O. Hume and Indian leaders met at Bombay to found a body to voice Indian opinion.",
+  "importance": 6,
+  "location": "bombay",
+  "participants": [
+   {
+    "key": "dadabhai-naoroji",
+    "role": "leader",
+    "side": "Congress"
+   }
+  ]
+ },
+ {
+  "key": "great-bengal-famine-1876",
+  "type": "event",
+  "title": "Great Famine of 1876-1878",
+  "time": "1876..1878",
+  "summary": "Drought and a poor response of the government killed millions in southern and western India.",
+  "importance": 5,
+  "location": "india-central",
+  "participants": [
+   {
+    "key": "lord-lytton",
+    "role": "viceroy",
+    "side": "British Raj"
+   }
+  ]
+ },
+ {
+  "key": "tanzimat-edict",
+  "type": "event",
+  "title": "Edict of Gülhane",
+  "time": "1839-11-03",
+  "summary": "Abdulmejid I proclaimed security of life and property and equal taxes for all subjects, beginning the Tanzimat reforms.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "abdulmejid-i",
+    "role": "sultan",
+    "side": "Ottomans"
+   }
+  ]
+ },
+ {
+  "key": "ottoman-constitution-1876",
+  "type": "event",
+  "title": "Ottoman Constitution of 1876",
+  "time": "1876-12-23",
+  "summary": "Abdul Hamid II promulgated the first constitution and parliament, and suspended them in February 1878.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "abdul-hamid-ii",
+    "role": "sultan",
+    "side": "Ottomans"
+   }
+  ]
+ },
+ {
+  "key": "suez-canal-opening",
+  "type": "event",
+  "title": "Opening of the Suez Canal",
+  "time": "1869-11-17",
+  "summary": "Ferdinand de Lesseps's canal, 164 kilometres long, joined the Mediterranean and the Red Sea and cut the sea route to India by some 7,000 kilometres.",
+  "importance": 8,
+  "location": "suez-isthmus",
+  "participants": [
+   {
+    "key": "ferdinand-de-lesseps",
+    "role": "builder",
+    "side": "France"
+   },
+   {
+    "key": "ismail-pasha",
+    "role": "khedive",
+    "side": "Egypt"
+   }
+  ]
+ },
+ {
+  "key": "british-occupation-of-egypt",
+  "type": "event",
+  "title": "British occupation of Egypt",
+  "time": "1882-07-11..1882-09-15",
+  "summary": "A British fleet shelled Alexandria, and Wolseley beat Urabi at Tel el-Kebir; the khedive stayed on his throne with British advisers.",
+  "importance": 7,
+  "location": "alexandria",
+  "participants": [
+   {
+    "key": "urabi-pasha",
+    "role": "colonel",
+    "side": "Egypt",
+    "outcome": "lost"
+   },
+   {
+    "key": "tewfik-pasha",
+    "role": "khedive",
+    "side": "Egypt"
+   }
+  ]
+ },
+ {
+  "key": "bahai-faith-founded",
+  "type": "event",
+  "title": "The Báb declares his mission",
+  "time": "1844-05-23",
+  "summary": "Siyyid Ali Muhammad of Shiraz announced himself as the Báb to Mulla Husayn, which began the Bábí movement; he was shot at Tabriz in 1850.",
+  "importance": 6,
+  "location": "persia-region",
+  "participants": [
+   {
+    "key": "the-bab",
+    "role": "founder",
+    "side": "Babis"
+   }
+  ]
+ },
+ {
+  "key": "louisiana-purchase",
+  "type": "event",
+  "title": "Louisiana Purchase",
+  "time": "1803-04-30",
+  "summary": "Napoleon sold the French claim to Louisiana, some 2 million square kilometres, to the United States for 15 million dollars, which doubled its size.",
+  "importance": 8,
+  "location": "new-orleans",
+  "participants": [
+   {
+    "key": "thomas-jefferson",
+    "role": "president",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "napoleon-bonaparte",
+    "role": "emperor",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "lewis-and-clark-expedition",
+  "type": "event",
+  "title": "Lewis and Clark expedition",
+  "time": "1804-05-14..1806-09-23",
+  "summary": "Expedition of the Corps of Discovery up the Missouri and down the Columbia, with the help of Sacagawea.",
+  "importance": 6,
+  "location": "missouri-river",
+  "participants": [
+   {
+    "key": "meriwether-lewis",
+    "role": "leader",
+    "side": "United States"
+   },
+   {
+    "key": "william-clark",
+    "role": "leader",
+    "side": "United States"
+   }
+  ]
+ },
+ {
+  "key": "war-of-1812",
+  "type": "event",
+  "title": "War of 1812",
+  "time": "1812-06-18..1815-02-17",
+  "summary": "War between the United States and Britain over trade at sea, impressment and the Canadian border; the British burned Washington in 1814 and were beaten at New Orleans after the peace was signed at Ghent.",
+  "importance": 7,
+  "location": "north-america",
+  "participants": [
+   {
+    "key": "james-madison",
+    "role": "president",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "andrew-jackson",
+    "role": "general",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "tecumseh",
+    "role": "chief",
+    "side": "Native confederacy",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "United States",
+    "result": "won"
+   },
+   {
+    "name": "Britain and Canada",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-new-orleans",
+  "type": "event",
+  "title": "Battle of New Orleans",
+  "time": "1815-01-08",
+  "summary": "Jackson's American force beat Pakenham's British army in a frontal assault, two weeks after the treaty of Ghent.",
+  "importance": 6,
+  "location": "new-orleans",
+  "parent": "war-of-1812",
+  "participants": [
+   {
+    "key": "andrew-jackson",
+    "role": "general",
+    "side": "United States",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "monroe-doctrine",
+  "type": "event",
+  "title": "Monroe Doctrine",
+  "time": "1823-12-02",
+  "summary": "President Monroe warned the powers of Europe not to colonise the Americas, and promised not to meddle in Europe.",
+  "importance": 6,
+  "location": "washington-dc",
+  "participants": [
+   {
+    "key": "james-monroe",
+    "role": "president",
+    "side": "United States"
+   }
+  ]
+ },
+ {
+  "key": "indian-removal-act",
+  "type": "event",
+  "title": "Indian Removal Act and the Trail of Tears",
+  "time": "1830-05-28..1838",
+  "summary": "Jackson's law led to the removal of the Cherokee, Choctaw, Creek, Chickasaw and Seminole peoples to land west of the Mississippi; thousands of Cherokee died on the march of 1838–39.",
+  "importance": 7,
+  "location": "north-america",
+  "participants": [
+   {
+    "key": "andrew-jackson",
+    "role": "president",
+    "side": "United States"
+   }
+  ]
+ },
+ {
+  "key": "texas-revolution",
+  "type": "event",
+  "title": "Texas Revolution",
+  "time": "1835-10-02..1836-04-21",
+  "summary": "Texans, with American settlers, fought Mexican rule; the Alamo fell on 6 March and Houston beat Santa Anna at San Jacinto.",
+  "importance": 6,
+  "location": "texas",
+  "participants": [
+   {
+    "key": "sam-houston",
+    "role": "commander",
+    "side": "Texas",
+    "outcome": "won"
+   },
+   {
+    "key": "santa-anna",
+    "role": "president",
+    "side": "Mexico",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "mexican-american-war",
+  "type": "event",
+  "title": "Mexican-American War",
+  "time": "1846-04-25..1848-02-02",
+  "summary": "War in which American armies took northern Mexico, California and Mexico City; by the treaty of Guadalupe Hidalgo Mexico ceded the land from Texas to California for 15 million dollars.",
+  "importance": 8,
+  "location": "mexico-city",
+  "participants": [
+   {
+    "key": "james-k-polk",
+    "role": "president",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "santa-anna",
+    "role": "president",
+    "side": "Mexico",
+    "outcome": "lost"
+   },
+   {
+    "key": "zachary-taylor",
+    "role": "general",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "winfield-scott",
+    "role": "general",
+    "side": "United States",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "United States",
+    "result": "won"
+   },
+   {
+    "name": "Mexico",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "california-gold-rush",
+  "type": "event",
+  "title": "California Gold Rush",
+  "time": "1848-01-24..1855",
+  "summary": "Gold found at Sutter's Mill drew some 300,000 people to California, which became a state in 1850.",
+  "importance": 7,
+  "location": "california",
+  "participants": [
+   {
+    "key": "james-marshall",
+    "role": "discoverer",
+    "side": "California"
+   }
+  ]
+ },
+ {
+  "key": "seneca-falls-convention",
+  "type": "event",
+  "title": "Seneca Falls Convention",
+  "time": "1848-07-19..1848-07-20",
+  "summary": "First convention on women's rights in the United States, which issued the Declaration of Sentiments.",
+  "importance": 5,
+  "location": "new-york-state",
+  "participants": [
+   {
+    "key": "elizabeth-cady-stanton",
+    "role": "organiser",
+    "side": "Suffragists"
+   }
+  ]
+ },
+ {
+  "key": "american-civil-war",
+  "type": "event",
+  "title": "American Civil War",
+  "time": "1861-04-12..1865-05-26",
+  "summary": "War between the United States and eleven southern states that seceded to keep slavery as the Confederacy; about 620,000 soldiers died, and slavery was ended in all the country.",
+  "importance": 10,
+  "location": "north-america",
+  "participants": [
+   {
+    "key": "abraham-lincoln",
+    "role": "president",
+    "side": "Union",
+    "outcome": "won"
+   },
+   {
+    "key": "ulysses-s-grant",
+    "role": "general",
+    "side": "Union",
+    "outcome": "won"
+   },
+   {
+    "key": "jefferson-davis",
+    "role": "president",
+    "side": "Confederacy",
+    "outcome": "lost"
+   },
+   {
+    "key": "robert-e-lee",
+    "role": "general",
+    "side": "Confederacy",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Union",
+    "result": "won"
+   },
+   {
+    "name": "Confederate States",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "attack-on-fort-sumter",
+  "type": "event",
+  "title": "Attack on Fort Sumter",
+  "time": "1861-04-12..1861-04-13",
+  "summary": "Confederate guns at Charleston fired on the federal fort and began the war.",
+  "importance": 6,
+  "location": "charleston",
+  "parent": "american-civil-war",
+  "participants": [
+   {
+    "key": "jefferson-davis",
+    "role": "president",
+    "side": "Confederacy",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-antietam",
+  "type": "event",
+  "title": "Battle of Antietam",
+  "time": "1862-09-17",
+  "summary": "Bloodiest day of the war, with some 23,000 casualties; Lee's invasion of Maryland was turned back, and Lincoln used the moment to announce emancipation.",
+  "importance": 7,
+  "location": "antietam",
+  "parent": "american-civil-war",
+  "participants": [
+   {
+    "key": "robert-e-lee",
+    "role": "general",
+    "side": "Confederacy",
+    "outcome": "lost"
+   },
+   {
+    "key": "george-mcclellan",
+    "role": "general",
+    "side": "Union",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "emancipation-proclamation",
+  "type": "event",
+  "title": "Emancipation Proclamation",
+  "time": "1863-01-01",
+  "summary": "Lincoln declared the enslaved in the states in rebellion free, and opened the army to Black soldiers.",
+  "importance": 8,
+  "location": "washington-dc",
+  "parent": "american-civil-war",
+  "participants": [
+   {
+    "key": "ulysses-s-grant",
+    "role": "general",
+    "side": "Union",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-gettysburg",
+  "type": "event",
+  "title": "Battle of Gettysburg",
+  "time": "1863-07-01..1863-07-03",
+  "summary": "Three days of fighting in Pennsylvania ended with the failure of Pickett's charge; Lee's army lost 28,000 men and never invaded the North again.",
+  "importance": 8,
+  "location": "gettysburg",
+  "parent": "american-civil-war",
+  "participants": [
+   {
+    "key": "robert-e-lee",
+    "role": "general",
+    "side": "Confederacy",
+    "outcome": "lost"
+   },
+   {
+    "key": "george-meade",
+    "role": "general",
+    "side": "Union",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Union",
+    "result": "won",
+    "forces": 94000
+   },
+   {
+    "name": "Confederacy",
+    "result": "lost",
+    "forces": 72000
+   }
+  ]
+ },
+ {
+  "key": "fall-of-vicksburg",
+  "type": "event",
+  "title": "Vicksburg surrenders",
+  "time": "1863-07-04",
+  "summary": "Grant's siege of 47 days won the fortress on the Mississippi and cut the Confederacy in two.",
+  "importance": 6,
+  "location": "vicksburg",
+  "parent": "american-civil-war",
+  "participants": [
+   {
+    "key": "ulysses-s-grant",
+    "role": "general",
+    "side": "Union",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "sherman-march-to-the-sea",
+  "type": "event",
+  "title": "Sherman's March to the Sea",
+  "time": "1864-11-15..1864-12-21",
+  "summary": "Sherman's army went from Atlanta to Savannah destroying railways and stores.",
+  "importance": 6,
+  "location": "georgia-us",
+  "parent": "american-civil-war",
+  "participants": [
+   {
+    "key": "william-t-sherman",
+    "role": "general",
+    "side": "Union",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "surrender-at-appomattox",
+  "type": "event",
+  "title": "Lee surrenders at Appomattox",
+  "time": "1865-04-09",
+  "summary": "Lee surrendered the Army of Northern Virginia to Grant at Appomattox Court House.",
+  "importance": 7,
+  "location": "appomattox",
+  "parent": "american-civil-war",
+  "participants": [
+   {
+    "key": "robert-e-lee",
+    "role": "general",
+    "side": "Confederacy",
+    "outcome": "lost"
+   },
+   {
+    "key": "ulysses-s-grant",
+    "role": "general",
+    "side": "Union",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-lincoln",
+  "type": "event",
+  "title": "Assassination of Abraham Lincoln",
+  "time": "1865-04-14",
+  "summary": "John Wilkes Booth shot the president at Ford's Theatre in Washington; he died the next morning.",
+  "importance": 8,
+  "location": "washington-dc",
+  "participants": [
+   {
+    "key": "abraham-lincoln",
+    "role": "victim",
+    "side": "Union",
+    "outcome": "lost"
+   },
+   {
+    "key": "john-wilkes-booth",
+    "role": "assassin",
+    "side": "Confederacy"
+   }
+  ]
+ },
+ {
+  "key": "thirteenth-amendment",
+  "type": "event",
+  "title": "Thirteenth Amendment",
+  "time": "1865-12-06",
+  "summary": "Amendment to the Constitution ending slavery in the United States.",
+  "importance": 7,
+  "location": "washington-dc",
+  "participants": [
+   {
+    "key": "ulysses-s-grant",
+    "role": "general",
+    "side": "Union"
+   }
+  ]
+ },
+ {
+  "key": "transcontinental-railroad",
+  "type": "event",
+  "title": "Transcontinental Railroad completed",
+  "time": "1869-05-10",
+  "summary": "The Central Pacific and Union Pacific lines met at Promontory Summit, Utah, which joined the coasts by rail.",
+  "importance": 7,
+  "location": "utah",
+  "participants": [
+   {
+    "key": "leland-stanford",
+    "role": "railroad president",
+    "side": "United States"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-little-bighorn",
+  "type": "event",
+  "title": "Battle of the Little Bighorn",
+  "time": "1876-06-25..1876-06-26",
+  "summary": "Lakota and Cheyenne warriors under Sitting Bull and Crazy Horse killed Custer and over 260 men of the 7th Cavalry.",
+  "importance": 6,
+  "location": "montana",
+  "participants": [
+   {
+    "key": "sitting-bull",
+    "role": "chief",
+    "side": "Lakota",
+    "outcome": "won"
+   },
+   {
+    "key": "crazy-horse",
+    "role": "war leader",
+    "side": "Lakota",
+    "outcome": "won"
+   },
+   {
+    "key": "george-armstrong-custer",
+    "role": "colonel",
+    "side": "United States",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "wounded-knee-massacre",
+  "type": "event",
+  "title": "Wounded Knee Massacre",
+  "time": "1890-12-29",
+  "summary": "Soldiers of the 7th Cavalry killed some 250 Lakota men, women and children at Wounded Knee Creek in South Dakota.",
+  "importance": 6,
+  "location": "south-dakota"
+ },
+ {
+  "key": "spanish-american-war",
+  "type": "event",
+  "title": "Spanish-American War",
+  "time": "1898-04-21..1898-12-10",
+  "summary": "War begun after the sinking of the Maine at Havana; the United States beat Spain in Cuba and the Philippines and took Puerto Rico, Guam and the Philippines.",
+  "importance": 7,
+  "location": "caribbean-sea",
+  "participants": [
+   {
+    "key": "william-mckinley",
+    "role": "president",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "theodore-roosevelt",
+    "role": "colonel",
+    "side": "United States",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "United States",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "canadian-confederation",
+  "type": "event",
+  "title": "Canadian Confederation",
+  "time": "1867-07-01",
+  "summary": "Ontario, Quebec, Nova Scotia and New Brunswick joined as the Dominion of Canada, under John A. Macdonald.",
+  "importance": 7,
+  "location": "ottawa",
+  "participants": [
+   {
+    "key": "john-a-macdonald",
+    "role": "prime minister",
+    "side": "Canada"
+   },
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Canada"
+   }
+  ]
+ },
+ {
+  "key": "haitian-independence",
+  "type": "event",
+  "title": "Haiti declares independence",
+  "time": "1804-01-01",
+  "summary": "Dessalines proclaimed Haiti free at Gonaïves, the first state to be born from a slave revolt.",
+  "importance": 8,
+  "location": "haiti",
+  "participants": [
+   {
+    "key": "jean-jacques-dessalines",
+    "role": "emperor",
+    "side": "Haiti",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-boyaca",
+  "type": "event",
+  "title": "Battle of Boyacá",
+  "time": "1819-08-07",
+  "summary": "Bolívar's army, which had crossed the Andes, beat the Spanish and freed New Granada.",
+  "importance": 6,
+  "location": "boyaca",
+  "parent": "spanish-american-wars-of-independence",
+  "participants": [
+   {
+    "key": "simon-bolivar",
+    "role": "commander",
+    "side": "Patriots",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "spanish-american-wars-of-independence",
+  "type": "event",
+  "title": "Spanish American wars of independence",
+  "time": "1808..1826-01-23",
+  "summary": "Wars in which the Spanish colonies of the Americas became republics, from Mexico and Venezuela to Chile, Peru and Bolivia.",
+  "importance": 9,
+  "location": "latin-america",
+  "participants": [
+   {
+    "key": "simon-bolivar",
+    "role": "liberator",
+    "side": "Patriots",
+    "outcome": "won"
+   },
+   {
+    "key": "jose-de-san-martin",
+    "role": "liberator",
+    "side": "Patriots",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Patriots",
+    "result": "won"
+   },
+   {
+    "name": "Royalists",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-carabobo",
+  "type": "event",
+  "title": "Battle of Carabobo",
+  "time": "1821-06-24",
+  "summary": "Bolívar's victory ended Spanish rule in Venezuela.",
+  "importance": 6,
+  "location": "carabobo",
+  "parent": "spanish-american-wars-of-independence",
+  "participants": [
+   {
+    "key": "simon-bolivar",
+    "role": "commander",
+    "side": "Patriots",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ayacucho",
+  "type": "event",
+  "title": "Battle of Ayacucho",
+  "time": "1824-12-09",
+  "summary": "Sucre's army beat the Spanish viceroy's and ended Spanish rule in South America.",
+  "importance": 7,
+  "location": "ayacucho",
+  "parent": "spanish-american-wars-of-independence",
+  "participants": [
+   {
+    "key": "antonio-jose-de-sucre",
+    "role": "commander",
+    "side": "Patriots",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "independence-of-brazil",
+  "type": "event",
+  "title": "Independence of Brazil",
+  "time": "1822-09-07",
+  "summary": "Prince Pedro declared independence from Portugal on the Ipiranga river and was acclaimed emperor on 12 October.",
+  "importance": 7,
+  "location": "sao-paulo",
+  "participants": [
+   {
+    "key": "pedro-i-of-brazil",
+    "role": "emperor",
+    "side": "Brazil",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "paraguayan-war",
+  "type": "event",
+  "title": "War of the Triple Alliance",
+  "time": "1864-12-13..1870-03-01",
+  "summary": "War between Paraguay and Brazil, Argentina and Uruguay, in which Paraguay lost much of its men and land.",
+  "importance": 6,
+  "location": "paraguay",
+  "participants": [
+   {
+    "key": "francisco-solano-lopez",
+    "role": "president",
+    "side": "Paraguay",
+    "outcome": "lost"
+   },
+   {
+    "key": "pedro-ii-of-brazil",
+    "role": "emperor",
+    "side": "Brazil",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "war-of-the-pacific",
+  "type": "event",
+  "title": "War of the Pacific",
+  "time": "1879-04-05..1884-04-04",
+  "summary": "War in which Chile beat Peru and Bolivia and took the nitrate lands of Atacama, leaving Bolivia without a coast.",
+  "importance": 6,
+  "location": "santiago-de-chile",
+  "participants": [
+   {
+    "key": "anibal-pinto",
+    "role": "president",
+    "side": "Chile",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "abolition-of-slavery-in-brazil",
+  "type": "event",
+  "title": "Golden Law abolishing slavery in Brazil",
+  "time": "1888-05-13",
+  "summary": "Princess Isabel signed the law, which freed some 700,000 enslaved people and made Brazil the last country in the Americas to end slavery.",
+  "importance": 7,
+  "location": "rio-de-janeiro",
+  "participants": [
+   {
+    "key": "pedro-ii-of-brazil",
+    "role": "emperor",
+    "side": "Brazil"
+   }
+  ]
+ },
+ {
+  "key": "proclamation-of-the-republic-of-brazil",
+  "type": "event",
+  "title": "Brazil becomes a republic",
+  "time": "1889-11-15",
+  "summary": "Army officers under Marshal Deodoro da Fonseca deposed Pedro II, who left for Europe.",
+  "importance": 7,
+  "location": "rio-de-janeiro",
+  "participants": [
+   {
+    "key": "pedro-ii-of-brazil",
+    "role": "emperor",
+    "side": "Brazil",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "maximilian-executed",
+  "type": "event",
+  "title": "Execution of Maximilian of Mexico",
+  "time": "1867-06-19",
+  "summary": "After French troops withdrew, Juárez's army took Querétaro, and the emperor was shot with two generals.",
+  "importance": 6,
+  "location": "mexico-city",
+  "participants": [
+   {
+    "key": "maximilian-i-of-mexico",
+    "role": "emperor",
+    "side": "Mexico",
+    "outcome": "lost"
+   },
+   {
+    "key": "benito-juarez",
+    "role": "president",
+    "side": "Mexico",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "british-take-the-cape",
+  "type": "event",
+  "title": "British take the Cape",
+  "time": "1806-01-08",
+  "summary": "A British force beat the Dutch at Blaauwberg and took Cape Town; the Cape was formally ceded in 1814.",
+  "importance": 5,
+  "location": "cape-town",
+  "participants": [
+   {
+    "key": "david-baird",
+    "role": "commander",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "mfecane",
+  "type": "event",
+  "title": "Mfecane",
+  "time": "1815..1840",
+  "summary": "Period of wars and migrations in southern Africa after the rise of Shaka's Zulu kingdom, which spread the Ndebele, Sotho and other peoples.",
+  "importance": 7,
+  "location": "southern-africa",
+  "participants": [
+   {
+    "key": "shaka-zulu",
+    "role": "king",
+    "side": "Zulu"
+   }
+  ]
+ },
+ {
+  "key": "great-trek",
+  "type": "event",
+  "title": "Great Trek",
+  "time": "1835..1846",
+  "summary": "Migration of some 15,000 Boers out of the Cape Colony into the interior, which founded Natal, the Orange Free State and the Transvaal.",
+  "importance": 7,
+  "location": "southern-africa",
+  "participants": [
+   {
+    "key": "andries-pretorius",
+    "role": "leader",
+    "side": "Boers"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-blood-river",
+  "type": "event",
+  "title": "Battle of Blood River",
+  "time": "1838-12-16",
+  "summary": "Pretorius's laager of some 470 Boers beat a Zulu army of 10,000 or more on the Ncome river.",
+  "importance": 6,
+  "location": "natal",
+  "participants": [
+   {
+    "key": "dingane",
+    "role": "king",
+    "side": "Zulu",
+    "outcome": "lost"
+   },
+   {
+    "key": "andries-pretorius",
+    "role": "leader",
+    "side": "Boers",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "anglo-zulu-war",
+  "type": "event",
+  "title": "Anglo-Zulu War",
+  "time": "1879-01-11..1879-07-04",
+  "summary": "British invasion of Zululand: Cetshwayo's impi destroyed a British column at Isandlwana, and Chelmsford's army won at Ulundi.",
+  "importance": 7,
+  "location": "zululand",
+  "participants": [
+   {
+    "key": "cetshwayo",
+    "role": "king",
+    "side": "Zulu",
+    "outcome": "lost"
+   },
+   {
+    "key": "lord-chelmsford",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-isandlwana",
+  "type": "event",
+  "title": "Battle of Isandlwana",
+  "time": "1879-01-22",
+  "summary": "A Zulu army of 20,000 killed some 1,300 men of a British column in a day.",
+  "importance": 6,
+  "location": "isandlwana",
+  "parent": "anglo-zulu-war",
+  "participants": [
+   {
+    "key": "cetshwayo",
+    "role": "king",
+    "side": "Zulu",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "first-boer-war",
+  "type": "event",
+  "title": "First Boer War",
+  "time": "1880-12-16..1881-03-23",
+  "summary": "Boers of the Transvaal rose against British annexation and won at Majuba Hill, and the Transvaal regained self-government.",
+  "importance": 5,
+  "location": "transvaal",
+  "participants": [
+   {
+    "key": "paul-kruger",
+    "role": "leader",
+    "side": "Boers",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "discovery-of-gold-on-the-witwatersrand",
+  "type": "event",
+  "title": "Gold found on the Witwatersrand",
+  "time": "1886",
+  "summary": "Gold found on the Witwatersrand ridge led to the founding of Johannesburg and drew thousands of miners.",
+  "importance": 7,
+  "location": "johannesburg",
+  "participants": [
+   {
+    "key": "paul-kruger",
+    "role": "president",
+    "side": "South African Republic"
+   }
+  ]
+ },
+ {
+  "key": "second-boer-war",
+  "type": "event",
+  "title": "Second Boer War",
+  "time": "1899-10-11..1902-05-31",
+  "summary": "War between Britain and the Transvaal and Orange Free State, with sieges at Ladysmith, Kimberley and Mafeking, a guerrilla phase and British camps in which some 28,000 Boer civilians died.",
+  "importance": 8,
+  "location": "southern-africa",
+  "participants": [
+   {
+    "key": "paul-kruger",
+    "role": "president",
+    "side": "South African Republic",
+    "outcome": "lost"
+   },
+   {
+    "key": "cecil-rhodes",
+    "role": "politician",
+    "side": "Cape Colony"
+   },
+   {
+    "key": "lord-kitchener",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Britain",
+    "result": "won"
+   },
+   {
+    "name": "Boer republics",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "berlin-conference",
+  "type": "event",
+  "title": "Berlin Conference",
+  "time": "1884-11-15..1885-02-26",
+  "summary": "Conference of fourteen states called by Bismarck, which set the rules of claiming African land by 'effective occupation' and recognised the Congo Free State of Leopold II.",
+  "importance": 8,
+  "location": "berlin",
+  "participants": [
+   {
+    "key": "bismarck",
+    "role": "chair",
+    "side": "Germany"
+   },
+   {
+    "key": "leopold-ii-of-belgium",
+    "role": "king",
+    "side": "Belgium",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "congo-free-state-atrocities",
+  "type": "event",
+  "title": "Atrocities in the Congo Free State",
+  "time": "1885-02-05..1908-11-15",
+  "summary": "Leopold II's private colony forced Congolese to gather rubber and ivory by the whip and by taking hostages; millions died, and public outcry made Belgium take it over in 1908.",
+  "importance": 7,
+  "location": "congo",
+  "participants": [
+   {
+    "key": "leopold-ii-of-belgium",
+    "role": "king",
+    "side": "Belgium"
+   }
+  ]
+ },
+ {
+  "key": "scramble-for-africa-event",
+  "type": "event",
+  "title": "Scramble for Africa",
+  "time": "1881..1914",
+  "summary": "European powers took nearly all of Africa within thirty years, with only Ethiopia and Liberia keeping their independence.",
+  "importance": 9,
+  "location": "libya-africa",
+  "participants": [
+   {
+    "key": "leopold-ii-of-belgium",
+    "role": "king",
+    "side": "Belgium"
+   },
+   {
+    "key": "cecil-rhodes",
+    "role": "empire builder",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "mahdist-war",
+  "type": "event",
+  "title": "Mahdist War",
+  "time": "1881..1899-11-25",
+  "summary": "Revolt of the Mahdi Muhammad Ahmad against Egyptian rule in Sudan; Khartoum fell in January 1885 and Gordon was killed, and Kitchener destroyed the Mahdist state at Omdurman.",
+  "importance": 7,
+  "location": "sudan",
+  "participants": [
+   {
+    "key": "muhammad-ahmad-mahdi",
+    "role": "mahdi",
+    "side": "Mahdists",
+    "outcome": "lost"
+   },
+   {
+    "key": "charles-gordon",
+    "role": "governor-general",
+    "side": "Egypt",
+    "outcome": "lost"
+   },
+   {
+    "key": "lord-kitchener",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-khartoum",
+  "type": "event",
+  "title": "Mahdists take Khartoum",
+  "time": "1885-01-26",
+  "summary": "Mahdist forces took Khartoum after a siege of ten months and killed Gordon two days before a relief force arrived.",
+  "importance": 6,
+  "location": "khartoum",
+  "parent": "mahdist-war",
+  "participants": [
+   {
+    "key": "charles-gordon",
+    "role": "governor-general",
+    "side": "Egypt",
+    "outcome": "lost"
+   },
+   {
+    "key": "muhammad-ahmad-mahdi",
+    "role": "mahdi",
+    "side": "Mahdists",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-omdurman",
+  "type": "event",
+  "title": "Battle of Omdurman",
+  "time": "1898-09-02",
+  "summary": "Kitchener's Anglo-Egyptian army with Maxim guns killed some 10,000 Mahdist warriors for the loss of under 50 of their own.",
+  "importance": 6,
+  "location": "omdurman",
+  "parent": "mahdist-war",
+  "participants": [
+   {
+    "key": "lord-kitchener",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "khalifa-abdallahi",
+    "role": "khalifa",
+    "side": "Mahdists",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "fashoda-incident",
+  "type": "event",
+  "title": "Fashoda incident",
+  "time": "1898-07-10..1898-11-03",
+  "summary": "A French column under Marchand and Kitchener's force met at Fashoda on the Nile; France withdrew and the two states settled their claims.",
+  "importance": 5,
+  "location": "sudan",
+  "participants": [
+   {
+    "key": "lord-kitchener",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-adwa",
+  "type": "event",
+  "title": "Battle of Adwa",
+  "time": "1896-03-01",
+  "summary": "Menelik II's army of over 100,000 beat an Italian force of about 17,000, and Italy accepted Ethiopia's independence in the treaty of Addis Ababa.",
+  "importance": 8,
+  "location": "adwa",
+  "participants": [
+   {
+    "key": "menelik-ii",
+    "role": "emperor",
+    "side": "Ethiopia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ethiopia",
+    "result": "won",
+    "forces": 100000
+   },
+   {
+    "name": "Italy",
+    "result": "lost",
+    "forces": 17000
+   }
+  ]
+ },
+ {
+  "key": "french-conquest-of-algeria",
+  "type": "event",
+  "title": "French conquest of Algeria",
+  "time": "1830-06-14..1847-12-23",
+  "summary": "France landed at Sidi Ferruch, took Algiers and fought Abd al-Qadir for seventeen years; he surrendered in 1847.",
+  "importance": 7,
+  "location": "algeria",
+  "participants": [
+   {
+    "key": "charles-x",
+    "role": "king",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "abd-al-qadir",
+    "role": "emir",
+    "side": "Algerian resistance",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-waitangi",
+  "type": "event",
+  "title": "Treaty of Waitangi",
+  "time": "1840-02-06",
+  "summary": "Britain and some 500 Māori chiefs signed the treaty in two texts, which gave Britain sovereignty and the Māori their lands and rights, and which was disputed ever after.",
+  "importance": 7,
+  "location": "new-zealand",
+  "participants": [
+   {
+    "key": "william-hobson",
+    "role": "governor",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "new-zealand-wars",
+  "type": "event",
+  "title": "New Zealand Wars",
+  "time": "1845-03-11..1872-05",
+  "summary": "Wars between the British colonial government and Māori over land, in the north, Taranaki and Waikato.",
+  "importance": 6,
+  "location": "new-zealand",
+  "participants": [
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "australian-gold-rushes",
+  "type": "event",
+  "title": "Australian gold rushes",
+  "time": "1851-05..1860",
+  "summary": "Gold found in New South Wales and Victoria drew migrants, doubled the population and made Melbourne a great city; the Eureka Stockade of 1854 was a miners' rising.",
+  "importance": 6,
+  "location": "australia",
+  "participants": [
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "federation-of-australia",
+  "type": "event",
+  "title": "Federation of Australia",
+  "time": "1901-01-01",
+  "summary": "Six colonies joined as the Commonwealth of Australia.",
+  "importance": 6,
+  "location": "australia",
+  "participants": [
+   {
+    "key": "queen-victoria",
+    "role": "queen",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "overthrow-of-the-hawaiian-kingdom",
+  "type": "event",
+  "title": "Overthrow of the Kingdom of Hawaii",
+  "time": "1893-01-17",
+  "summary": "A committee of American and European businessmen, backed by US Marines, deposed Queen Liliʻuokalani; the United States annexed the islands in 1898.",
+  "importance": 7,
+  "location": "honolulu",
+  "participants": [
+   {
+    "key": "liliuokalani",
+    "role": "queen",
+    "side": "Hawaii",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "publication-of-origin-of-species",
+  "type": "event",
+  "title": "On the Origin of Species published",
+  "time": "1859-11-24",
+  "summary": "Darwin's book set out evolution by natural selection, drawing also on Wallace's independent work of 1858; the first printing of 1,250 copies sold out in a day.",
+  "importance": 9,
+  "location": "london",
+  "participants": [
+   {
+    "key": "charles-darwin",
+    "role": "author",
+    "side": "Science"
+   },
+   {
+    "key": "alfred-russel-wallace",
+    "role": "co-discoverer",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "communist-manifesto-published",
+  "type": "event",
+  "title": "The Communist Manifesto published",
+  "time": "1848-02-21",
+  "summary": "Pamphlet by Marx and Engels for the Communist League, with its opening that the history of all society is a history of class struggles.",
+  "importance": 7,
+  "location": "london",
+  "participants": [
+   {
+    "key": "karl-marx",
+    "role": "author",
+    "side": "Socialists"
+   },
+   {
+    "key": "friedrich-engels",
+    "role": "author",
+    "side": "Socialists"
+   }
+  ]
+ },
+ {
+  "key": "first-electric-telegraph-line",
+  "type": "event",
+  "title": "First public electric telegraph",
+  "time": "1844-05-24",
+  "summary": "Morse sent 'What hath God wrought' from Washington to Baltimore, which began a telegraph network that spanned the world, with the first lasting transatlantic cable in 1866.",
+  "importance": 7,
+  "location": "washington-dc",
+  "participants": [
+   {
+    "key": "samuel-morse",
+    "role": "inventor",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "liverpool-manchester-railway",
+  "type": "event",
+  "title": "Liverpool and Manchester Railway opens",
+  "time": "1830-09-15",
+  "summary": "First railway to run steam locomotives on a timetable between two cities, with Stephenson's Rocket; the Liverpool MP William Huskisson was killed on opening day.",
+  "importance": 7,
+  "location": "manchester",
+  "participants": [
+   {
+    "key": "george-stephenson",
+    "role": "engineer",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "invention-of-the-telephone",
+  "type": "event",
+  "title": "Bell patents the telephone",
+  "time": "1876-03-07",
+  "summary": "Alexander Graham Bell's patent for the telephone, with the first call to his assistant Watson three days later.",
+  "importance": 7,
+  "location": "boston",
+  "participants": [
+   {
+    "key": "alexander-graham-bell",
+    "role": "inventor",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "edison-electric-light",
+  "type": "event",
+  "title": "Edison's incandescent lamp",
+  "time": "1879-10-22",
+  "summary": "Thomas Edison's laboratory at Menlo Park made a carbon-filament bulb that burned for some 13 hours, and in 1882 his Pearl Street station lit lower Manhattan.",
+  "importance": 6,
+  "location": "menlo-park",
+  "participants": [
+   {
+    "key": "thomas-edison",
+    "role": "inventor",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "benz-motor-car",
+  "type": "event",
+  "title": "Benz Patent-Motorwagen",
+  "time": "1886-01-29",
+  "summary": "Karl Benz patented a three-wheeled car with a petrol engine, the first practical motor car.",
+  "importance": 6,
+  "location": "mannheim",
+  "participants": [
+   {
+    "key": "karl-benz",
+    "role": "inventor",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "discovery-of-x-rays",
+  "type": "event",
+  "title": "Röntgen discovers X-rays",
+  "time": "1895-11-08",
+  "summary": "Wilhelm Röntgen noticed rays from a vacuum tube that passed through flesh, and made an image of his wife's hand.",
+  "importance": 6,
+  "location": "wurzburg",
+  "participants": [
+   {
+    "key": "wilhelm-rontgen",
+    "role": "discoverer",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "marconi-wireless",
+  "type": "event",
+  "title": "Marconi's wireless telegraphy",
+  "time": "1895..1901-12-12",
+  "summary": "Marconi sent signals by radio, over a mile in 1895 and across the Atlantic in 1901.",
+  "importance": 6,
+  "location": "london",
+  "participants": [
+   {
+    "key": "guglielmo-marconi",
+    "role": "inventor",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "germ-theory-and-pasteurisation",
+  "type": "event",
+  "title": "Pasteur's germ theory",
+  "time": "1857..1885-07-06",
+  "summary": "Pasteur showed that fermentation and disease come from living microbes, devised pasteurisation, and in 1885 gave his first rabies vaccine.",
+  "importance": 7,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "louis-pasteur",
+    "role": "scientist",
+    "side": "Science"
+   },
+   {
+    "key": "robert-koch",
+    "role": "scientist",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "discovery-of-radium",
+  "type": "event",
+  "title": "Curies isolate radium",
+  "time": "1898-12-26",
+  "summary": "Marie and Pierre Curie announced radium, after their work on polonium in July, from tons of pitchblende.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "marie-curie",
+    "role": "scientist",
+    "side": "Science"
+   },
+   {
+    "key": "pierre-curie",
+    "role": "scientist",
+    "side": "Science"
+   }
+  ]
+ },
+ {
+  "key": "first-modern-olympic-games",
+  "type": "event",
+  "title": "First modern Olympic Games",
+  "time": "1896-04-06..1896-04-15",
+  "summary": "Revival of the games at Athens, planned by Pierre de Coubertin, with 241 athletes from 14 nations.",
+  "importance": 6,
+  "location": "athens",
+  "participants": [
+   {
+    "key": "pierre-de-coubertin",
+    "role": "founder",
+    "side": "Olympism"
+   }
+  ]
+ },
+ {
+  "key": "eiffel-tower-built",
+  "type": "event",
+  "title": "Eiffel Tower completed",
+  "time": "1889-03-31",
+  "summary": "Wrought-iron tower, 300 metres high, built for the Paris world's fair of 1889, the tallest structure in the world until 1930.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "gustave-eiffel",
+    "role": "builder",
+    "side": "France"
+   }
+  ]
+ },
+ {
+  "key": "congress-of-vienna-music",
+  "type": "event",
+  "title": "Beethoven's Ninth Symphony premiere",
+  "time": "1824-05-07",
+  "summary": "Beethoven's Ninth, with the choral finale on Schiller's Ode to Joy, was first played in Vienna with the composer on stage, though deaf.",
+  "importance": 5,
+  "location": "vienna"
  }
 ]
