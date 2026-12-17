@@ -4700,5 +4700,517 @@
   "time": "1441..",
   "summary": "Standard bronze rain gauge set up across Joseon under Sejong to measure rainfall for the tax.",
   "importance": 5
+ },
+ {
+  "key": "early-modern-english",
+  "type": "language",
+  "title": "Early Modern English",
+  "time": "1500..1700",
+  "summary": "English of Shakespeare and the King James Bible, after the Great Vowel Shift.",
+  "importance": 6
+ },
+ {
+  "key": "early-modern-french",
+  "type": "language",
+  "title": "Early Modern French",
+  "time": "1500..1700",
+  "summary": "French made the language of the law in the kingdom by the Edict of Villers-Cotterêts (1539).",
+  "importance": 5
+ },
+ {
+  "key": "early-new-high-german",
+  "type": "language",
+  "title": "Early New High German",
+  "time": "1350..1650",
+  "summary": "Written German of the chancery and of Luther's Bible.",
+  "importance": 5
+ },
+ {
+  "key": "persian-safavid",
+  "type": "language",
+  "title": "Safavid Persian",
+  "time": "1501..1736",
+  "summary": "Persian of the Safavid court, with a dominant Azeri-Turkic military elite.",
+  "importance": 4
+ },
+ {
+  "key": "chaghatai",
+  "type": "language",
+  "title": "Chagatai Turkic",
+  "time": "c.1300..1921",
+  "summary": "Literary Turkic of Central Asia, used by Navai and by Babur in his memoirs.",
+  "importance": 5
+ },
+ {
+  "key": "ottoman-turkish",
+  "type": "language",
+  "title": "Ottoman Turkish",
+  "time": "c.1300..1928",
+  "summary": "Turkic written with Persian and Arabic words, the language of the Ottoman court.",
+  "importance": 6
+ },
+ {
+  "key": "urdu",
+  "type": "language",
+  "title": "Hindustani (Urdu)",
+  "time": "c.1200..",
+  "summary": "Language of the army camps and bazaars of north India, formed from local speech and Persian.",
+  "importance": 5
+ },
+ {
+  "key": "tupi-guarani",
+  "type": "language",
+  "title": "Tupi",
+  "time": "c.500..",
+  "summary": "Language of the coastal peoples of Brazil, used as a trade language by the Portuguese.",
+  "importance": 4
+ },
+ {
+  "key": "shah",
+  "type": "title",
+  "title": "Shah",
+  "time": "c.-500..",
+  "summary": "Persian title of kings, used by Shah Ismail and his successors as shahanshah.",
+  "importance": 6
+ },
+ {
+  "key": "governor-general",
+  "type": "title",
+  "title": "Governor of the Indies",
+  "time": "1505..",
+  "summary": "Title of the viceroys and governors of Portuguese India.",
+  "importance": 4
+ },
+ {
+  "key": "viceroy",
+  "type": "title",
+  "title": "Viceroy",
+  "time": "1535..",
+  "summary": "Representative of the Spanish king in New Spain and Peru.",
+  "importance": 6
+ },
+ {
+  "key": "padishah",
+  "type": "title",
+  "title": "Padishah",
+  "time": "1517..",
+  "summary": "Persian 'great king', title of the Ottoman sultans and Mughal emperors.",
+  "importance": 4
+ },
+ {
+  "key": "stadtholder",
+  "type": "title",
+  "title": "Stadtholder",
+  "time": "1528..",
+  "summary": "Governor of a province of the Netherlands, held by William of Orange.",
+  "importance": 5
+ },
+ {
+  "key": "conquistador",
+  "type": "title",
+  "title": "Conquistador",
+  "time": "1492..",
+  "summary": "Spanish conqueror of the Americas.",
+  "importance": 5
+ },
+ {
+  "key": "daimyo",
+  "type": "title",
+  "title": "Daimyō",
+  "time": "c.1400..",
+  "summary": "Warlord ruling a domain in Japan.",
+  "importance": 6
+ },
+ {
+  "key": "kampaku-toyotomi",
+  "type": "title",
+  "title": "Taikō",
+  "time": "1591..",
+  "summary": "Title of a retired kampaku, taken by Toyotomi Hideyoshi.",
+  "importance": 3
+ },
+ {
+  "key": "mansabdar",
+  "type": "title",
+  "title": "Mansabdar",
+  "time": "1560..",
+  "summary": "Rank in the Mughal service, which fixed pay and the number of horsemen a noble owed.",
+  "importance": 4
+ },
+ {
+  "key": "absolute-monarchy",
+  "type": "government",
+  "title": "Early modern monarchy",
+  "time": "1500..",
+  "summary": "A crowned king rules through a council of ministers, salaried officials, standing troops and courts that serve the crown, taxing by the royal edict rather than by the consent of the estates alone.",
+  "importance": 6
+ },
+ {
+  "key": "gunpowder-empire-rule",
+  "type": "government",
+  "title": "Gunpowder empire",
+  "time": "1501..",
+  "summary": "A hereditary emperor commands armies of musketeers and cannon paid out of land assigned to a salaried nobility, and governs the provinces through appointed officials and the religious law of the court.",
+  "importance": 6
+ },
+ {
+  "key": "dutch-confederal-republic",
+  "type": "government",
+  "title": "Dutch confederal republic",
+  "time": "1579..",
+  "summary": "Seven sovereign provinces send deputies to a States General, with stadtholders as military leaders and a grand pensionary of Holland as chief adviser; towns are governed by regent oligarchies.",
+  "importance": 6
+ },
+ {
+  "key": "colonial-viceroyalty",
+  "type": "government",
+  "title": "Colonial viceroyalty",
+  "time": "1535..",
+  "summary": "A viceroy or governor appointed by the crown governs in its name, assisted by a high court (audiencia), royal officials and local councils, and answers to a council of the Indies at court.",
+  "importance": 5
+ },
+ {
+  "key": "elective-nobles-monarchy",
+  "type": "government",
+  "title": "Noble commonwealth",
+  "time": "1569..",
+  "summary": "A king elected by the nobility rules with a diet in which every nobleman has a vote, so that laws can be blocked by a single veto in the later era.",
+  "importance": 6
+ },
+ {
+  "key": "ninety-five-theses",
+  "type": "law",
+  "title": "Ninety-five Theses",
+  "time": "1517-11-10..",
+  "summary": "Luther's propositions against the sale of indulgences, said to have been posted at Wittenberg on All Saints' Eve and printed within weeks across Germany.",
+  "importance": 9
+ },
+ {
+  "key": "edict-of-worms",
+  "type": "law",
+  "title": "Edict of Worms",
+  "time": "1521-06-04..",
+  "summary": "Charles V's decree putting Luther under the imperial ban and forbidding his books.",
+  "importance": 7
+ },
+ {
+  "key": "act-of-supremacy-1534",
+  "type": "law",
+  "title": "Act of Supremacy",
+  "time": "1534-11-13..1554",
+  "summary": "English statute making Henry VIII 'Supreme Head of the Church of England' and ending papal authority in the realm; repealed under Mary and restored by the Act of Supremacy of 1559.",
+  "importance": 8
+ },
+ {
+  "key": "augsburg-confession",
+  "type": "law",
+  "title": "Augsburg Confession",
+  "time": "1530-07-05..",
+  "summary": "Lutheran statement of faith written by Melanchthon and presented to Charles V at the Diet of Augsburg.",
+  "importance": 8
+ },
+ {
+  "key": "peace-of-augsburg",
+  "type": "law",
+  "title": "Peace of Augsburg",
+  "time": "1555-10-05..",
+  "summary": "Settlement allowing the princes of the Empire to choose Lutheranism or Catholicism for their lands: 'cuius regio, eius religio'.",
+  "importance": 8
+ },
+ {
+  "key": "edict-of-nantes",
+  "type": "law",
+  "title": "Edict of Nantes",
+  "time": "1598-04-13..1685-10-22",
+  "summary": "Henry IV's edict giving the Huguenots freedom of conscience, civil rights and places of refuge in France; revoked by Louis XIV.",
+  "importance": 8
+ },
+ {
+  "key": "treaty-of-cateau-cambresis",
+  "type": "law",
+  "title": "Peace of Cateau-Cambrésis",
+  "time": "1559-04-13..",
+  "summary": "Treaty that ended sixty years of Habsburg-Valois war in Italy and left Spain the master of Milan, Naples, Sicily and Sardinia.",
+  "importance": 6
+ },
+ {
+  "key": "treaty-of-madrid-1526",
+  "type": "law",
+  "title": "Treaty of Madrid",
+  "time": "1526-01-24..1526-06-01",
+  "summary": "Treaty forced on the captive Francis I by Charles V, which he repudiated on his release.",
+  "importance": 5
+ },
+ {
+  "key": "treaty-of-zaragoza",
+  "type": "law",
+  "title": "Treaty of Zaragoza",
+  "time": "1529-05-02..",
+  "summary": "Agreement between Spain and Portugal fixing the antimeridian of the Tordesillas line in the Pacific, at the Moluccas.",
+  "importance": 5
+ },
+ {
+  "key": "treaty-of-speyer-1570",
+  "type": "law",
+  "title": "Treaty of Speyer",
+  "time": "1570-08-26..",
+  "summary": "Agreement under which John Sigismund Zápolya gave up the title of king of Hungary and took that of prince of Transylvania.",
+  "importance": 5
+ },
+ {
+  "key": "treaty-of-amasya",
+  "type": "law",
+  "title": "Peace of Amasya",
+  "time": "1555-06-08..",
+  "summary": "Treaty ending the first Ottoman-Safavid war, which gave Baghdad and Iraq to the sultan and Tabriz and the Caucasus to the shah.",
+  "importance": 6
+ },
+ {
+  "key": "union-of-lublin-act",
+  "type": "law",
+  "title": "Union of Lublin",
+  "time": "1569-07-14..",
+  "summary": "Act joining the kingdom of Poland and the grand duchy of Lithuania in one commonwealth with a common king and diet.",
+  "importance": 8
+ },
+ {
+  "key": "union-of-utrecht",
+  "type": "law",
+  "title": "Union of Utrecht",
+  "time": "1579-02-02..",
+  "summary": "Treaty of the northern provinces of the Netherlands to fight Spain together, the founding charter of the Dutch Republic.",
+  "importance": 8
+ },
+ {
+  "key": "act-of-abjuration-1581",
+  "type": "law",
+  "title": "Act of Abjuration",
+  "time": "1581-08-05..",
+  "summary": "Declaration of the States General deposing Philip II as sovereign of the Netherlands.",
+  "importance": 8
+ },
+ {
+  "key": "new-laws-of-the-indies",
+  "type": "law",
+  "title": "New Laws of the Indies",
+  "time": "1542-11-30..",
+  "summary": "Laws of Charles V, drawn up after Las Casas's protests, which forbade the enslavement of Indians and tried to end the encomienda; the colonists forced the repeal of the main clauses.",
+  "importance": 7
+ },
+ {
+  "key": "valladolid-debate",
+  "type": "law",
+  "title": "Valladolid debate",
+  "time": "1550-08..1551-05",
+  "summary": "Debate before a royal commission, in which Las Casas argued the Indians were rational and free and Juan Ginés de Sepúlveda that they were natural slaves.",
+  "importance": 6
+ },
+ {
+  "key": "ordinance-of-villers-cotterets",
+  "type": "law",
+  "title": "Ordinance of Villers-Cotterêts",
+  "time": "1539-08-20..",
+  "summary": "Edict of Francis I making French the language of law and of the parish registers of baptisms and deaths.",
+  "importance": 6
+ },
+ {
+  "key": "statute-of-artificers",
+  "type": "law",
+  "title": "Statute of Artificers",
+  "time": "1563..",
+  "summary": "English act regulating wages, apprenticeship and labour.",
+  "importance": 4
+ },
+ {
+  "key": "elizabethan-poor-law",
+  "type": "law",
+  "title": "Elizabethan Poor Law",
+  "time": "1601-12-19..",
+  "summary": "English statute making each parish responsible for its poor, paid by a local rate.",
+  "importance": 5
+ },
+ {
+  "key": "act-of-uniformity-1559",
+  "type": "law",
+  "title": "Act of Uniformity",
+  "time": "1559-05-09..",
+  "summary": "English act requiring the use of the Book of Common Prayer in all churches.",
+  "importance": 6
+ },
+ {
+  "key": "council-of-trent-decrees",
+  "type": "law",
+  "title": "Decrees of the Council of Trent",
+  "time": "1545-12-23..1563-12-14",
+  "summary": "Doctrinal and disciplinary decrees that set Catholic teaching on scripture, justification and the sacraments and founded seminaries to train priests.",
+  "importance": 8
+ },
+ {
+  "key": "gregorian-calendar-bull",
+  "type": "law",
+  "title": "Inter gravissimas",
+  "time": "1582-03-06..",
+  "summary": "Bull of Gregory XIII that reformed the Julian calendar by dropping ten days (4 October was followed by 15 October 1582) and adjusting leap years.",
+  "importance": 9
+ },
+ {
+  "key": "kanunname-of-suleiman",
+  "type": "law",
+  "title": "Kanun of Suleiman",
+  "time": "c.1530..",
+  "summary": "Suleiman's codification of the secular law of the Ottoman Empire, which earned him the title Kanuni, 'the Lawgiver'.",
+  "importance": 6
+ },
+ {
+  "key": "din-i-ilahi",
+  "type": "law",
+  "title": "Din-i Ilahi",
+  "time": "1582..",
+  "summary": "Akbar's syncretic court cult, a circle of followers who pledged personal loyalty to the emperor, and a mix of Islamic, Hindu, Zoroastrian and Christian elements; it had few members.",
+  "importance": 5
+ },
+ {
+  "key": "jizya-abolition-akbar",
+  "type": "law",
+  "title": "Abolition of the jizya",
+  "time": "1564..",
+  "summary": "Akbar's abolition of the poll tax on non-Muslims in 1564, after he had already stopped the pilgrim tax.",
+  "importance": 5
+ },
+ {
+  "key": "sword-hunt",
+  "type": "law",
+  "title": "Sword Hunt",
+  "time": "1588-08-29..",
+  "summary": "Hideyoshi's order to the farmers of Japan to give up their swords and arms, which fixed the line between warrior and peasant.",
+  "importance": 6
+ },
+ {
+  "key": "taiko-kenchi",
+  "type": "law",
+  "title": "Taikō land survey",
+  "time": "1582..1598",
+  "summary": "Hideyoshi's cadastral survey of the whole of Japan, which measured the rice yield (kokudaka) of every village.",
+  "importance": 6
+ },
+ {
+  "key": "pragmatic-sanction-1549",
+  "type": "law",
+  "title": "Pragmatic Sanction of 1549",
+  "time": "1549-11-14..",
+  "summary": "Decree of Charles V that united the seventeen provinces of the Netherlands under one line of succession.",
+  "importance": 5
+ },
+ {
+  "key": "peace-of-passau",
+  "type": "law",
+  "title": "Peace of Passau",
+  "time": "1552-08-12..",
+  "summary": "Agreement under which Charles V gave the Lutheran princes freedom of worship.",
+  "importance": 5
+ },
+ {
+  "key": "statute-of-labourers-russia-1597",
+  "type": "law",
+  "title": "Decree on fugitive peasants",
+  "time": "1597-11-24..",
+  "summary": "Tsar Feodor's decree allowing landlords five years to recover runaway peasants, a step to serfdom.",
+  "importance": 5
+ },
+ {
+  "key": "galleon",
+  "type": "technology",
+  "title": "Galleon",
+  "time": "c.1520..",
+  "summary": "Large, high-sided ship with several masts and guns on its decks, developed from the carrack by Portuguese and Spanish shipwrights for the Atlantic and Pacific trade.",
+  "importance": 8
+ },
+ {
+  "key": "bastion-fort",
+  "type": "technology",
+  "title": "Bastion fortress (trace italienne)",
+  "time": "c.1500..",
+  "summary": "Artillery fortification with angled bastions and low thick earth-backed walls, which came from Italy and made sieges longer and costlier.",
+  "importance": 8
+ },
+ {
+  "key": "matchlock-musket",
+  "type": "technology",
+  "title": "Matchlock musket",
+  "time": "c.1520..",
+  "summary": "Heavy smoothbore long gun fired from a rest, which made massed infantry fire possible in Europe, the Ottoman empire, India and Japan.",
+  "importance": 7
+ },
+ {
+  "key": "pike-and-shot",
+  "type": "technology",
+  "title": "Pike and shot",
+  "time": "c.1500..",
+  "summary": "Infantry system that covered musketeers with blocks of pikemen, as in the Spanish tercio.",
+  "importance": 7
+ },
+ {
+  "key": "pencil-graphite",
+  "type": "technology",
+  "title": "Pencil",
+  "time": "c.1560..",
+  "summary": "Rod of graphite in a wooden holder, first used after the discovery of graphite at Borrowdale in England.",
+  "importance": 4
+ },
+ {
+  "key": "wheel-lock",
+  "type": "technology",
+  "title": "Wheel-lock pistol",
+  "time": "c.1500..",
+  "summary": "Gun with a spring-driven steel wheel for the spark, which could be carried loaded and fired with one hand.",
+  "importance": 5
+ },
+ {
+  "key": "telescope-invention",
+  "type": "technology",
+  "title": "Refracting telescope",
+  "time": "1608..",
+  "summary": "Instrument of two lenses first shown in the Netherlands in 1608 and used by Galileo from 1609.",
+  "importance": 8
+ },
+ {
+  "key": "silver-amalgamation-patio",
+  "type": "technology",
+  "title": "Patio process of silver refining",
+  "time": "1554..",
+  "summary": "Method of extracting silver from ore with mercury, brought from Spain to Mexico by Bartolomé de Medina, which raised silver output of Mexico and Peru.",
+  "importance": 6
+ },
+ {
+  "key": "modern-bookkeeping-and-banks",
+  "type": "technology",
+  "title": "Bills of exchange and exchange banks",
+  "time": "c.1500..",
+  "summary": "System of bills and public banks (Antwerp, Amsterdam, Genoa) that carried the credit of Habsburg wars.",
+  "importance": 5
+ },
+ {
+  "key": "sericulture-japan-silver-trade",
+  "type": "technology",
+  "title": "Nanban trade",
+  "time": "1543..",
+  "summary": "Trade in which Portuguese ships carried Chinese silk to Japan for Japanese silver, and guns and Christianity to the Japanese ports.",
+  "importance": 5
+ },
+ {
+  "key": "movable-type-korea-japan",
+  "type": "technology",
+  "title": "Metal type in Japan",
+  "time": "1593..",
+  "summary": "Printing with movable type, brought from Korea by Hideyoshi's army and from Europe by the Jesuits.",
+  "importance": 4
+ },
+ {
+  "key": "moka-coffee",
+  "type": "technology",
+  "title": "Coffeehouse",
+  "time": "c.1554..",
+  "summary": "Public house for drinking coffee, which spread from Mecca and Cairo to Constantinople by 1554 and became a place for talk.",
+  "importance": 5
  }
 ]

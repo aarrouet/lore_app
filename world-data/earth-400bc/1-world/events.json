@@ -82598,5 +82598,5724 @@
     "role": "captor"
    }
   ]
+ },
+ {
+  "key": "sixteenth-century-ad",
+  "type": "era",
+  "title": "The Sixteenth Century AD",
+  "time": "1501..1600",
+  "summary": "The century of the Reformation and the wars of religion, of the Spanish and Portuguese empires in the Americas and Asia, of Suleiman, Akbar and Abbas, of the unification of Japan, of Shakespeare and of Copernicus.",
+  "importance": 10
+ },
+ {
+  "key": "protestant-reformation",
+  "type": "era",
+  "title": "Protestant Reformation",
+  "time": "1517-11-10..1648-10-24",
+  "summary": "Division of western Christianity after Luther's protest against indulgences, into Lutheran, Reformed, Anglican and radical churches and the reformed Catholic Church of the Counter-Reformation.",
+  "importance": 10
+ },
+ {
+  "key": "european-wars-of-religion",
+  "type": "era",
+  "title": "European wars of religion",
+  "time": "1524..1648",
+  "summary": "Series of wars in the Empire, France, the Netherlands, England and Central Europe fought between Catholics and Protestants and mixed with dynastic rivalry.",
+  "importance": 9
+ },
+ {
+  "key": "high-renaissance",
+  "type": "era",
+  "title": "High Renaissance",
+  "time": "c.1490..1527",
+  "summary": "Climax of Italian art in the work of Leonardo, Michelangelo and Raphael, ended by the Sack of Rome.",
+  "importance": 8
+ },
+ {
+  "key": "tudor-period",
+  "type": "era",
+  "title": "Tudor period",
+  "time": "1485-08-31..1603-04-03",
+  "summary": "The age of the five Tudor monarchs of England and Wales, from Henry VII to Elizabeth I.",
+  "importance": 7
+ },
+ {
+  "key": "elizabethan-era",
+  "type": "era",
+  "title": "Elizabethan era",
+  "time": "1558-11-27..1603-04-03",
+  "summary": "Reign of Elizabeth I, the age of the Armada, Drake and Shakespeare.",
+  "importance": 8
+ },
+ {
+  "key": "safavid-period",
+  "type": "era",
+  "title": "Safavid period",
+  "time": "1501-07..1736-03-08",
+  "summary": "Age of the Safavid shahs of Iran, from Ismail I to Nader.",
+  "importance": 8
+ },
+ {
+  "key": "classical-age-of-the-ottomans",
+  "type": "era",
+  "title": "Classical age of the Ottoman Empire",
+  "time": "1512..1600",
+  "summary": "The empire of Selim I and Suleiman the Magnificent, at its height in the sixteenth century.",
+  "importance": 8
+ },
+ {
+  "key": "mughal-period",
+  "type": "era",
+  "title": "Mughal period",
+  "time": "1526-05-02..1857-09-21",
+  "summary": "Age of the Mughal emperors in India.",
+  "importance": 9
+ },
+ {
+  "key": "azuchi-momoyama-period",
+  "type": "era",
+  "title": "Azuchi–Momoyama period",
+  "time": "1573-08-29..1603-03-23",
+  "summary": "Short age of the unification of Japan under Nobunaga and Hideyoshi.",
+  "importance": 8
+ },
+ {
+  "key": "spanish-golden-age",
+  "type": "era",
+  "title": "Spanish Golden Age",
+  "time": "c.1500..c.1660",
+  "summary": "Age of Spanish power in Europe and the Americas, and of Cervantes, Lope de Vega, El Greco and Velázquez.",
+  "importance": 8
+ },
+ {
+  "key": "german-reformation-era",
+  "type": "era",
+  "title": "Age of Confessions",
+  "time": "1555-10-05..1648-10-24",
+  "summary": "The age of Lutheran, Reformed and Catholic confessional states in the Empire, from the Peace of Augsburg to Westphalia.",
+  "importance": 6
+ },
+ {
+  "key": "battle-of-agnadello",
+  "type": "event",
+  "title": "Battle of Agnadello",
+  "time": "1509-05-24",
+  "summary": "A French army beat the Venetians in the war of the League of Cambrai, which cost Venice most of her mainland.",
+  "importance": 6,
+  "location": "mediolanum",
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "Venice",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ravenna-1512",
+  "type": "event",
+  "title": "Battle of Ravenna",
+  "time": "1512-04-21",
+  "summary": "Gaston de Foix beat the Spanish and papal army but was killed in the pursuit.",
+  "importance": 6,
+  "location": "rome",
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "Holy League",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-marignano",
+  "type": "event",
+  "title": "Battle of Marignano",
+  "time": "1515-09-23..1515-09-24",
+  "summary": "Francis I beat the Swiss pikemen at Melegnano with artillery and cavalry, and won Milan; the Swiss gave up their policy of conquest.",
+  "importance": 7,
+  "location": "mediolanum",
+  "participants": [
+   {
+    "key": "francis-i-of-france",
+    "role": "king",
+    "side": "France",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "Swiss Confederacy",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-pavia",
+  "type": "event",
+  "title": "Battle of Pavia",
+  "time": "1525-03-06",
+  "summary": "Imperial and Spanish troops with arquebuses destroyed the French army and captured Francis I.",
+  "importance": 8,
+  "location": "pavia",
+  "participants": [
+   {
+    "key": "francis-i-of-france",
+    "role": "king",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "charles-v-hre",
+    "role": "emperor",
+    "side": "Empire",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Empire and Spain",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "sack-of-rome-1527",
+  "type": "event",
+  "title": "Imperial troops plunder Rome",
+  "time": "1527-05-16",
+  "summary": "Unpaid imperial troops, many of them German Lutherans, stormed Rome, killed thousands, looted the churches and imprisoned Pope Clement VII in Castel Sant'Angelo; the sack is taken as the end of the High Renaissance.",
+  "importance": 9,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-clement-vii",
+    "role": "pope",
+    "side": "Papal States",
+    "outcome": "lost"
+   },
+   {
+    "key": "charles-v-hre",
+    "role": "emperor",
+    "side": "Empire"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Empire",
+    "result": "won"
+   },
+   {
+    "name": "Papal States",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "sistine-ceiling-fresco",
+    "role": "damaged city"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-cateau-cambresis",
+  "type": "event",
+  "title": "Peace of Cateau-Cambrésis",
+  "time": "1559-04-13",
+  "summary": "Peace between France, Spain and England, which ended the Italian Wars and made Spain the dominant power in Italy.",
+  "importance": 6,
+  "location": "calais",
+  "participants": [
+   {
+    "key": "henry-ii-of-france",
+    "role": "king"
+   },
+   {
+    "key": "philip-ii-of-spain",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "treaty-of-cateau-cambresis",
+    "role": "treaty"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-st-quentin",
+  "type": "event",
+  "title": "Battle of St Quentin",
+  "time": "1557-08-20",
+  "summary": "Philip II's army under Emmanuel Philibert of Savoy destroyed the French army, though Philip's war chest ran short.",
+  "importance": 6,
+  "location": "saint-quentin",
+  "participants": [
+   {
+    "key": "philip-ii-of-spain",
+    "role": "king",
+    "side": "Spain",
+    "outcome": "won"
+   },
+   {
+    "key": "anne-de-montmorency",
+    "role": "constable",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spain",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-gravelines",
+  "type": "event",
+  "title": "Battle of Gravelines",
+  "time": "1558-07-23",
+  "summary": "Egmont's cavalry defeated a French army on the coast, after which France agreed to the peace.",
+  "importance": 5,
+  "location": "gravelines",
+  "participants": [
+   {
+    "key": "lamoral-egmont",
+    "role": "commander",
+    "side": "Spain",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spain",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "french-capture-of-calais",
+  "type": "event",
+  "title": "French capture of Calais",
+  "time": "1558-01-11..1558-01-18",
+  "summary": "The duke of Guise took Calais in a week, the last English possession on the continent, which cost Mary I the town.",
+  "importance": 6,
+  "location": "calais",
+  "participants": [
+   {
+    "key": "francois-de-guise",
+    "role": "commander",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "mary-i-of-england",
+    "role": "queen",
+    "side": "England",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "England",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ninety-five-theses-posted",
+  "type": "event",
+  "title": "Luther's Ninety-five Theses",
+  "time": "1517-11-10",
+  "summary": "Martin Luther sent his theses against indulgences to the archbishop of Mainz and, by tradition, posted them at the Castle Church in Wittenberg; printed, they spread over Germany within weeks. The posting itself is not documented by Luther.",
+  "importance": 10,
+  "location": "wittenberg",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "martin-luther",
+    "role": "author"
+   },
+   {
+    "key": "frederick-the-wise",
+    "role": "elector"
+   }
+  ],
+  "things": [
+   {
+    "key": "ninety-five-theses",
+    "role": "theses"
+   }
+  ]
+ },
+ {
+  "key": "leipzig-disputation",
+  "type": "event",
+  "title": "Leipzig Disputation",
+  "time": "1519-07-07..1519-07-26",
+  "summary": "In a public debate Johann Eck led Luther to say that councils, too, could err, so that he was a follower of Hus.",
+  "importance": 6,
+  "location": "wittenberg",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "martin-luther",
+    "role": "debater"
+   },
+   {
+    "key": "johann-eck",
+    "role": "debater"
+   },
+   {
+    "key": "philip-melanchthon",
+    "role": "observer"
+   }
+  ]
+ },
+ {
+  "key": "diet-of-worms-1521",
+  "type": "event",
+  "title": "Diet of Worms",
+  "time": "1521-02-06..1521-06-04",
+  "summary": "Summoned before the emperor and the Estates, Luther refused to take back his books; Charles V put him under the imperial ban. Luther's words 'Here I stand' are probably a later addition.",
+  "importance": 9,
+  "location": "worms-diet-site",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "martin-luther",
+    "role": "accused"
+   },
+   {
+    "key": "charles-v-hre",
+    "role": "emperor"
+   },
+   {
+    "key": "frederick-the-wise",
+    "role": "protector"
+   }
+  ],
+  "things": [
+   {
+    "key": "edict-of-worms",
+    "role": "edict"
+   }
+  ]
+ },
+ {
+  "key": "luther-at-the-wartburg",
+  "type": "event",
+  "title": "Luther at the Wartburg",
+  "time": "1521-05-14..1522-03-11",
+  "summary": "Frederick the Wise had Luther seized on the road and hidden at the Wartburg castle, where he translated the New Testament into German in eleven weeks.",
+  "importance": 6,
+  "location": "wartburg",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "martin-luther",
+    "role": "exile"
+   },
+   {
+    "key": "frederick-the-wise",
+    "role": "protector"
+   }
+  ],
+  "things": [
+   {
+    "key": "luthers-bible",
+    "role": "translation"
+   }
+  ]
+ },
+ {
+  "key": "german-peasants-war",
+  "type": "event",
+  "title": "German Peasants' War",
+  "time": "1524-06..1525-07",
+  "summary": "Peasants of southern and central Germany rose against their lords in the name of the 'Twelve Articles', in the largest popular rising before the French Revolution; perhaps 100,000 were killed.",
+  "importance": 8,
+  "location": "saxony",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "thomas-muntzer",
+    "role": "leader",
+    "side": "Peasants",
+    "outcome": "lost"
+   },
+   {
+    "key": "martin-luther",
+    "role": "critic"
+   },
+   {
+    "key": "philip-of-hesse",
+    "role": "commander",
+    "side": "Princes",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Princes",
+    "result": "won"
+   },
+   {
+    "name": "Peasants",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-frankenhausen",
+  "type": "event",
+  "title": "Battle of Frankenhausen",
+  "time": "1525-05-25",
+  "summary": "The army of the princes of Hesse and Saxony killed some 5,000 peasants; Müntzer was captured and later beheaded.",
+  "importance": 6,
+  "location": "saxony",
+  "parent": "german-peasants-war",
+  "participants": [
+   {
+    "key": "thomas-muntzer",
+    "role": "leader",
+    "side": "Peasants",
+    "outcome": "lost"
+   },
+   {
+    "key": "philip-of-hesse",
+    "role": "commander",
+    "side": "Princes",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Princes",
+    "result": "won"
+   },
+   {
+    "name": "Peasants",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "zurich-reformation",
+  "type": "event",
+  "title": "Reformation at Zürich",
+  "time": "1519-01-11..1525-04-22",
+  "summary": "Zwingli's sermons led the town council to end the Mass and the images of the churches.",
+  "importance": 7,
+  "location": "zurich",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "ulrich-zwingli",
+    "role": "reformer"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-kappel",
+  "type": "event",
+  "title": "Battle of Kappel",
+  "time": "1531-10-21",
+  "summary": "The Catholic cantons beat the army of Zürich, and Zwingli was killed.",
+  "importance": 5,
+  "location": "zurich",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "ulrich-zwingli",
+    "role": "chaplain",
+    "side": "Zürich",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Catholic cantons",
+    "result": "won"
+   },
+   {
+    "name": "Zürich",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "diet-of-augsburg-1530",
+  "type": "event",
+  "title": "Diet of Augsburg",
+  "time": "1530-04-30..1530-11-29",
+  "summary": "The Lutheran princes presented the Augsburg Confession to Charles V, who ordered them to return to the old faith.",
+  "importance": 7,
+  "location": "augsburg-fuggerei",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "philip-melanchthon",
+    "role": "author"
+   },
+   {
+    "key": "charles-v-hre",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "augsburg-confession",
+    "role": "confession"
+   }
+  ]
+ },
+ {
+  "key": "schmalkaldic-war",
+  "type": "event",
+  "title": "Schmalkaldic War",
+  "time": "1546-07..1547-05-29",
+  "summary": "Charles V beat the Lutheran Schmalkaldic League at Mühlberg and held its leaders prisoner, but could not bring the Empire back to the Catholic faith.",
+  "importance": 7,
+  "location": "saxony",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "charles-v-hre",
+    "role": "emperor",
+    "side": "Emperor",
+    "outcome": "won"
+   },
+   {
+    "key": "philip-of-hesse",
+    "role": "leader",
+    "side": "League",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Emperor",
+    "result": "won"
+   },
+   {
+    "name": "Schmalkaldic League",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-augsburg-1555",
+  "type": "event",
+  "title": "Peace of Augsburg",
+  "time": "1555-10-05",
+  "summary": "The Diet of Augsburg allowed each prince to choose Lutheranism or Catholicism for his lands.",
+  "importance": 8,
+  "location": "augsburg-fuggerei",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "ferdinand-i-hre",
+    "role": "king of the Romans"
+   }
+  ],
+  "things": [
+   {
+    "key": "peace-of-augsburg",
+    "role": "treaty"
+   }
+  ]
+ },
+ {
+  "key": "anabaptist-kingdom-of-munster",
+  "type": "event",
+  "title": "Anabaptist rule at Münster",
+  "time": "1534-03-05..1535-07-05",
+  "summary": "Radical Anabaptists took the city of Münster, had John of Leiden proclaimed king, practised community of goods and polygamy, and were crushed after a siege by the bishop and the princes.",
+  "importance": 7,
+  "location": "munster-city",
+  "parent": "protestant-reformation",
+  "sides": [
+   {
+    "name": "Anabaptists",
+    "result": "lost"
+   },
+   {
+    "name": "Bishop and princes",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "calvin-in-geneva",
+  "type": "event",
+  "title": "Calvin's Geneva",
+  "time": "1541-09-23..1564-06-06",
+  "summary": "Recalled to Geneva after exile in Strasbourg, Calvin built a church order with a consistory that oversaw morals, and made the city a refuge and training place for Reformed pastors from all Europe.",
+  "importance": 8,
+  "location": "geneva",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "jean-calvin",
+    "role": "reformer"
+   }
+  ],
+  "things": [
+   {
+    "key": "institutes-of-christian-religion",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-jesuits",
+  "type": "event",
+  "title": "Founding of the Society of Jesus",
+  "time": "1540-10-07",
+  "summary": "Paul III approved Ignatius of Loyola's company of priests under a vow of obedience to the pope, which became the main teaching and missionary order of the Counter-Reformation.",
+  "importance": 7,
+  "location": "rome",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "ignatius-of-loyola",
+    "role": "founder"
+   },
+   {
+    "key": "pope-paul-iii",
+    "role": "pope"
+   },
+   {
+    "key": "francis-xavier",
+    "role": "founder member"
+   }
+  ]
+ },
+ {
+  "key": "council-of-trent",
+  "type": "event",
+  "title": "Council of Trent",
+  "time": "1545-12-23..1563-12-14",
+  "summary": "General council that met in three periods at Trent, defined Catholic doctrine against the Protestants, and reformed discipline with seminaries and the residence of bishops.",
+  "importance": 9,
+  "location": "trent",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "pope-paul-iii",
+    "role": "pope"
+   },
+   {
+    "key": "pope-julius-iii",
+    "role": "pope"
+   },
+   {
+    "key": "pope-pius-iv",
+    "role": "pope"
+   },
+   {
+    "key": "charles-v-hre",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "council-of-trent-decrees",
+    "role": "decrees"
+   }
+  ]
+ },
+ {
+  "key": "gregorian-calendar-reform",
+  "type": "event",
+  "title": "Calendar reform of Gregory XIII",
+  "time": "1582-03-06..1582-10",
+  "summary": "Gregory XIII ordered ten days dropped, so that 4 October was followed by 15 October 1582, to bring Easter back to the spring equinox; Catholic countries followed at once and Protestant ones much later.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-gregory-xiii",
+    "role": "pope"
+   }
+  ],
+  "things": [
+   {
+    "key": "gregorian-calendar-bull",
+    "role": "bull"
+   },
+   {
+    "key": "gregorian-calendar",
+    "role": "calendar"
+   }
+  ]
+ },
+ {
+  "key": "german-bible-printed",
+  "type": "event",
+  "title": "Luther's whole Bible printed",
+  "time": "1534",
+  "summary": "The whole German Bible, translated by Luther and his helpers, was printed at Wittenberg.",
+  "importance": 6,
+  "location": "wittenberg",
+  "participants": [
+   {
+    "key": "martin-luther",
+    "role": "translator"
+   },
+   {
+    "key": "lucas-cranach",
+    "role": "illustrator"
+   }
+  ],
+  "things": [
+   {
+    "key": "luthers-bible",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-flodden",
+  "type": "event",
+  "title": "Battle of Flodden",
+  "time": "1513-09-19",
+  "summary": "James IV invaded England while Henry VIII was in France and was killed with his nobles and perhaps 10,000 Scots at Flodden Edge.",
+  "importance": 7,
+  "location": "flodden",
+  "participants": [
+   {
+    "key": "james-iv-of-scotland",
+    "role": "king",
+    "side": "Scotland",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "Scotland",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "henry-viii-accession",
+  "type": "event",
+  "title": "Accession of Henry VIII",
+  "time": "1509-05-02",
+  "summary": "Henry VIII came to the throne at seventeen and soon married his brother's widow, Catherine of Aragon.",
+  "importance": 6,
+  "location": "london",
+  "participants": [
+   {
+    "key": "henry-viii-of-england",
+    "role": "king"
+   },
+   {
+    "key": "catherine-of-aragon",
+    "role": "queen"
+   }
+  ]
+ },
+ {
+  "key": "field-of-the-cloth-of-gold",
+  "type": "event",
+  "title": "Field of the Cloth of Gold",
+  "time": "1520-06-17..1520-07-04",
+  "summary": "Henry VIII and Francis I met near Calais with great pageantry in a failed attempt to make an alliance.",
+  "importance": 6,
+  "location": "calais",
+  "participants": [
+   {
+    "key": "henry-viii-of-england",
+    "role": "king"
+   },
+   {
+    "key": "francis-i-of-france",
+    "role": "king"
+   },
+   {
+    "key": "thomas-wolsey",
+    "role": "organiser"
+   }
+  ]
+ },
+ {
+  "key": "henry-viii-annulment-crisis",
+  "type": "event",
+  "title": "The King's Great Matter",
+  "time": "1527..1534-11-13",
+  "summary": "Henry VIII sought the annulment of his marriage to Catherine of Aragon to marry Anne Boleyn; when Clement VII, in the power of Charles V, refused, Henry turned to the break with Rome and Cranmer annulled the marriage.",
+  "importance": 8,
+  "location": "london",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "henry-viii-of-england",
+    "role": "king"
+   },
+   {
+    "key": "catherine-of-aragon",
+    "role": "queen"
+   },
+   {
+    "key": "anne-boleyn",
+    "role": "wife"
+   },
+   {
+    "key": "thomas-wolsey",
+    "role": "chancellor"
+   },
+   {
+    "key": "thomas-cranmer",
+    "role": "archbishop"
+   },
+   {
+    "key": "pope-clement-vii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "act-of-supremacy-passed",
+  "type": "event",
+  "title": "Act of Supremacy",
+  "time": "1534-11-13",
+  "summary": "Parliament made Henry VIII Supreme Head of the Church of England.",
+  "importance": 9,
+  "location": "london",
+  "parent": "henry-viii-annulment-crisis",
+  "participants": [
+   {
+    "key": "henry-viii-of-england",
+    "role": "king"
+   },
+   {
+    "key": "thomas-cromwell",
+    "role": "minister"
+   }
+  ],
+  "things": [
+   {
+    "key": "act-of-supremacy-1534",
+    "role": "act"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-thomas-more",
+  "type": "event",
+  "title": "Execution of Thomas More",
+  "time": "1535-07-16",
+  "summary": "More was beheaded on Tower Hill for refusing to accept the king's supremacy over the Church.",
+  "importance": 7,
+  "location": "london",
+  "participants": [
+   {
+    "key": "thomas-more",
+    "role": "victim"
+   },
+   {
+    "key": "henry-viii-of-england",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-anne-boleyn",
+  "type": "event",
+  "title": "Execution of Anne Boleyn",
+  "time": "1536-05-29",
+  "summary": "The queen was beheaded in the Tower after a trial for adultery and incest that was probably a fabrication of Thomas Cromwell.",
+  "importance": 6,
+  "location": "london",
+  "participants": [
+   {
+    "key": "anne-boleyn",
+    "role": "victim"
+   },
+   {
+    "key": "thomas-cromwell",
+    "role": "minister"
+   },
+   {
+    "key": "henry-viii-of-england",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "dissolution-of-the-monasteries",
+  "type": "event",
+  "title": "Dissolution of the monasteries",
+  "time": "1536-03..1541",
+  "summary": "Cromwell's commissioners closed some 800 monasteries, convents and friaries, and the crown took their land and wealth, much of which it sold to the gentry.",
+  "importance": 8,
+  "location": "london",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "thomas-cromwell",
+    "role": "minister"
+   },
+   {
+    "key": "henry-viii-of-england",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "pilgrimage-of-grace",
+  "type": "event",
+  "title": "Pilgrimage of Grace",
+  "time": "1536-10..1537-02",
+  "summary": "Rising of the northern counties against the dissolution of the monasteries and the king's advisers, put down by promises and then by executions.",
+  "importance": 6,
+  "location": "britannia",
+  "parent": "dissolution-of-the-monasteries",
+  "participants": [
+   {
+    "key": "henry-viii-of-england",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-thomas-cromwell",
+  "type": "event",
+  "title": "Execution of Thomas Cromwell",
+  "time": "1540-08-07",
+  "summary": "Cromwell was beheaded after the failure of the king's marriage to Anne of Cleves.",
+  "importance": 5,
+  "location": "london",
+  "participants": [
+   {
+    "key": "thomas-cromwell",
+    "role": "victim"
+   },
+   {
+    "key": "henry-viii-of-england",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "book-of-common-prayer-1549",
+  "type": "event",
+  "title": "First Book of Common Prayer",
+  "time": "1549-06-19",
+  "summary": "Edward VI's Act of Uniformity introduced Cranmer's English liturgy, which was revised in a more Protestant form in 1552.",
+  "importance": 8,
+  "location": "london",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "thomas-cranmer",
+    "role": "author"
+   },
+   {
+    "key": "edward-vi-of-england",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "book-of-common-prayer",
+    "role": "liturgy"
+   }
+  ]
+ },
+ {
+  "key": "marian-persecution",
+  "type": "event",
+  "title": "Marian persecutions",
+  "time": "1555-02-14..1558-11-27",
+  "summary": "Mary I restored obedience to Rome and had some 280 Protestants burnt for heresy, including Cranmer, Latimer and Ridley.",
+  "importance": 7,
+  "location": "london",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "mary-i-of-england",
+    "role": "queen"
+   },
+   {
+    "key": "thomas-cranmer",
+    "role": "victim"
+   },
+   {
+    "key": "pope-paul-iv",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "elizabethan-settlement",
+  "type": "event",
+  "title": "Elizabethan Religious Settlement",
+  "time": "1559-05-09",
+  "summary": "Elizabeth's acts of Supremacy and Uniformity made her Supreme Governor of a Protestant Church of England with a Prayer Book that was acceptable to many Catholics.",
+  "importance": 7,
+  "location": "london",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "elizabeth-i-of-england",
+    "role": "queen"
+   },
+   {
+    "key": "william-cecil",
+    "role": "minister"
+   }
+  ],
+  "things": [
+   {
+    "key": "act-of-uniformity-1559",
+    "role": "act"
+   }
+  ]
+ },
+ {
+  "key": "scottish-reformation",
+  "type": "event",
+  "title": "Scottish Reformation",
+  "time": "1560-08",
+  "summary": "The Scottish Parliament abolished the Mass and the pope's authority and adopted John Knox's Confession of Faith, in the name of the young Mary, who was in France.",
+  "importance": 7,
+  "location": "edinburgh",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "john-knox",
+    "role": "reformer"
+   },
+   {
+    "key": "mary-queen-of-scots",
+    "role": "queen"
+   }
+  ]
+ },
+ {
+  "key": "mary-queen-of-scots-returns",
+  "type": "event",
+  "title": "Mary returns to Scotland",
+  "time": "1561-08-29",
+  "summary": "Mary, widowed queen of France, came back to Scotland to rule a country that had become Protestant.",
+  "importance": 6,
+  "location": "edinburgh",
+  "participants": [
+   {
+    "key": "mary-queen-of-scots",
+    "role": "queen"
+   },
+   {
+    "key": "john-knox",
+    "role": "preacher"
+   }
+  ]
+ },
+ {
+  "key": "mary-queen-of-scots-imprisoned",
+  "type": "event",
+  "title": "Mary flees to England",
+  "time": "1568-05-26",
+  "summary": "After her defeat at Langside Mary crossed into England, where Elizabeth held her for nineteen years.",
+  "importance": 6,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "mary-queen-of-scots",
+    "role": "exile"
+   },
+   {
+    "key": "elizabeth-i-of-england",
+    "role": "queen"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-mary-queen-of-scots",
+  "type": "event",
+  "title": "Execution of Mary, Queen of Scots",
+  "time": "1587-02-18",
+  "summary": "After the Babington plot, Elizabeth signed the warrant and Mary was beheaded at Fotheringhay castle.",
+  "importance": 8,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "mary-queen-of-scots",
+    "role": "victim"
+   },
+   {
+    "key": "elizabeth-i-of-england",
+    "role": "queen"
+   },
+   {
+    "key": "william-cecil",
+    "role": "minister"
+   }
+  ]
+ },
+ {
+  "key": "drake-circumnavigation",
+  "type": "event",
+  "title": "Drake's circumnavigation",
+  "time": "1577-12-23..1580-10-06",
+  "summary": "Francis Drake sailed the Golden Hind through the Strait of Magellan, raided Spanish ports on the Pacific coast, crossed the Pacific and Indian oceans and came home with a rich cargo; Elizabeth knighted him.",
+  "importance": 8,
+  "location": "plymouth",
+  "participants": [
+   {
+    "key": "francis-drake",
+    "role": "captain"
+   },
+   {
+    "key": "elizabeth-i-of-england",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "roanoke-colony",
+  "type": "event",
+  "title": "Roanoke colony",
+  "time": "1585-08..1590-08-18",
+  "summary": "English settlers sent by Walter Raleigh settled on Roanoke Island; the second group of 1587 was found gone in 1590.",
+  "importance": 6,
+  "location": "roanoke",
+  "participants": [
+   {
+    "key": "walter-raleigh",
+    "role": "sponsor"
+   },
+   {
+    "key": "elizabeth-i-of-england",
+    "role": "queen"
+   }
+  ]
+ },
+ {
+  "key": "spanish-armada",
+  "type": "event",
+  "title": "Spanish Armada",
+  "time": "1588-07-29..1588-08-12",
+  "summary": "Philip II's fleet of some 130 ships sailed to take the army of Parma from the Netherlands to England; the English harried it up the Channel, scattered it with fireships at Calais and at Gravelines, and storms wrecked it on the Atlantic coast of Scotland and Ireland.",
+  "importance": 10,
+  "location": "gravelines",
+  "participants": [
+   {
+    "key": "philip-ii-of-spain",
+    "role": "king",
+    "side": "Spain",
+    "outcome": "lost"
+   },
+   {
+    "key": "elizabeth-i-of-england",
+    "role": "queen",
+    "side": "England",
+    "outcome": "won"
+   },
+   {
+    "key": "francis-drake",
+    "role": "vice-admiral",
+    "side": "England",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-performances-of-shakespeare",
+  "type": "event",
+  "title": "Shakespeare's plays in London",
+  "time": "c.1589..1613",
+  "summary": "Shakespeare wrote and acted for the Lord Chamberlain's Men in London, at the Theatre and the Globe, with plays in comedy, history and tragedy.",
+  "importance": 8,
+  "location": "london",
+  "participants": [
+   {
+    "key": "william-shakespeare",
+    "role": "playwright"
+   },
+   {
+    "key": "christopher-marlowe",
+    "role": "rival"
+   }
+  ],
+  "things": [
+   {
+    "key": "shakespeare-first-folio-plays",
+    "role": "plays"
+   }
+  ]
+ },
+ {
+  "key": "francis-i-accession",
+  "type": "event",
+  "title": "Accession of Francis I",
+  "time": "1515-01-12",
+  "summary": "Francis I succeeded his cousin Louis XII at twenty.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "francis-i-of-france",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "concordat-of-bologna",
+  "type": "event",
+  "title": "Concordat of Bologna",
+  "time": "1516-08-28",
+  "summary": "Francis I and Leo X agreed that the king would name the French bishops, which kept France in the Church.",
+  "importance": 5,
+  "location": "bologna",
+  "participants": [
+   {
+    "key": "francis-i-of-france",
+    "role": "king"
+   },
+   {
+    "key": "pope-leo-x",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "leonardo-in-france",
+  "type": "event",
+  "title": "Leonardo da Vinci in France",
+  "time": "1516..1519-05-12",
+  "summary": "Leonardo moved to Amboise at Francis I's invitation, took the Mona Lisa, and died there.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "leonardo-da-vinci",
+    "role": "painter"
+   },
+   {
+    "key": "francis-i-of-france",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "mona-lisa",
+    "role": "painting"
+   }
+  ]
+ },
+ {
+  "key": "affair-of-the-placards",
+  "type": "event",
+  "title": "Affair of the Placards",
+  "time": "1534-10-28",
+  "summary": "Protestant broadsheets against the Mass were pinned up in Paris and on the king's bedroom door, after which Francis I began to persecute the reformers.",
+  "importance": 5,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "francis-i-of-france",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "massacre-of-vassy",
+  "type": "event",
+  "title": "Massacre of Vassy",
+  "time": "1562-03-11",
+  "summary": "Soldiers of the duke of Guise killed some 60 Protestants at worship at Vassy; this set off the first war of religion.",
+  "importance": 6,
+  "location": "reims",
+  "parent": "french-wars-of-religion",
+  "participants": [
+   {
+    "key": "francois-de-guise",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "french-wars-of-religion",
+  "type": "event",
+  "title": "French Wars of Religion",
+  "time": "1562-03-11..1598-04-13",
+  "summary": "Eight civil wars between Catholics and Huguenots, joined by the Guise, Valois, Bourbon and foreign powers.",
+  "importance": 9,
+  "location": "lutetia",
+  "parent": "european-wars-of-religion",
+  "participants": [
+   {
+    "key": "catherine-de-medici",
+    "role": "regent"
+   },
+   {
+    "key": "gaspard-de-coligny",
+    "role": "leader",
+    "side": "Huguenots"
+   },
+   {
+    "key": "francois-de-guise",
+    "role": "leader",
+    "side": "Catholics"
+   },
+   {
+    "key": "henry-of-navarre",
+    "role": "leader",
+    "side": "Huguenots",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "st-bartholomews-day-massacre",
+  "type": "event",
+  "title": "St Bartholomew's Day Massacre",
+  "time": "1572-09-03",
+  "summary": "Days after the wedding of Henry of Navarre and Margaret of Valois in Paris, the king's guards killed Coligny and the Catholic mob killed Huguenots in Paris and the provinces; thousands died, perhaps 10,000 or more across France.",
+  "importance": 9,
+  "location": "lutetia",
+  "parent": "french-wars-of-religion",
+  "participants": [
+   {
+    "key": "charles-ix-of-france",
+    "role": "king"
+   },
+   {
+    "key": "catherine-de-medici",
+    "role": "queen mother"
+   },
+   {
+    "key": "gaspard-de-coligny",
+    "role": "victim"
+   },
+   {
+    "key": "henry-of-navarre",
+    "role": "survivor"
+   }
+  ]
+ },
+ {
+  "key": "war-of-the-three-henrys",
+  "type": "event",
+  "title": "War of the Three Henrys",
+  "time": "1587..1589-08-01",
+  "summary": "Henry III, Henry of Guise and Henry of Navarre fought for power; Henry III had Guise murdered at Blois in 1588 and was stabbed by a friar of the League the next year.",
+  "importance": 7,
+  "location": "lutetia",
+  "parent": "french-wars-of-religion",
+  "participants": [
+   {
+    "key": "henry-iii-of-france",
+    "role": "king"
+   },
+   {
+    "key": "henry-of-navarre",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ivry",
+  "type": "event",
+  "title": "Battle of Ivry",
+  "time": "1590-03-14",
+  "summary": "Henry IV beat the army of the Catholic League with a cavalry charge led by his white plume.",
+  "importance": 6,
+  "location": "normandy",
+  "parent": "french-wars-of-religion",
+  "participants": [
+   {
+    "key": "henry-of-navarre",
+    "role": "king",
+    "side": "Royalists",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royalists",
+    "result": "won"
+   },
+   {
+    "name": "Catholic League",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "henry-iv-conversion",
+  "type": "event",
+  "title": "Henry IV becomes a Catholic",
+  "time": "1593-07-25",
+  "summary": "Henry of Navarre abjured Protestantism at Saint-Denis, said to have remarked that Paris was worth a Mass, a remark that is probably not authentic.",
+  "importance": 7,
+  "location": "lutetia",
+  "parent": "french-wars-of-religion",
+  "participants": [
+   {
+    "key": "henry-of-navarre",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "henry-iv-enters-paris",
+  "type": "event",
+  "title": "Henry IV enters Paris",
+  "time": "1594-03-22",
+  "summary": "The governor opened the gates, and Henry IV took his capital without a fight.",
+  "importance": 6,
+  "location": "lutetia",
+  "parent": "french-wars-of-religion",
+  "participants": [
+   {
+    "key": "henry-of-navarre",
+    "role": "king",
+    "side": "Royalists",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royalists",
+    "result": "won"
+   },
+   {
+    "name": "Catholic League",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "edict-of-nantes-issued",
+  "type": "event",
+  "title": "Edict of Nantes",
+  "time": "1598-04-13",
+  "summary": "Henry IV granted the Huguenots freedom of conscience, equal civil rights and some fortified towns, ending the wars of religion.",
+  "importance": 9,
+  "location": "northern-gaul",
+  "parent": "french-wars-of-religion",
+  "participants": [
+   {
+    "key": "henry-of-navarre",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "edict-of-nantes",
+    "role": "edict"
+   }
+  ]
+ },
+ {
+  "key": "ordinance-of-villers-cotterets-issued",
+  "type": "event",
+  "title": "Ordinance of Villers-Cotterêts",
+  "time": "1539-08-20",
+  "summary": "Francis I's decree ordered all legal acts to be written in French and the births and deaths of the parishes to be recorded.",
+  "importance": 5,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "francis-i-of-france",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "ordinance-of-villers-cotterets",
+    "role": "ordinance"
+   }
+  ]
+ },
+ {
+  "key": "building-of-chambord",
+  "type": "event",
+  "title": "Building of Chambord",
+  "time": "1519..1547",
+  "summary": "Francis I's hunting château in the Loire marshes, with its double-spiral stair, perhaps designed with the advice of Leonardo.",
+  "importance": 5,
+  "location": "chambord",
+  "participants": [
+   {
+    "key": "francis-i-of-france",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "castilian-comuneros-revolt",
+  "type": "event",
+  "title": "Revolt of the Comuneros",
+  "time": "1520-04..1521-05-03",
+  "summary": "Castilian towns rose against Charles V's Flemish advisers and taxes, and were beaten at Villalar.",
+  "importance": 6,
+  "location": "valladolid",
+  "participants": [
+   {
+    "key": "charles-v-hre",
+    "role": "king",
+    "side": "Crown",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crown",
+    "result": "won"
+   },
+   {
+    "name": "Comuneros",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "abdication-of-charles-v",
+  "type": "event",
+  "title": "Abdication of Charles V",
+  "time": "1555-11-04..1556-09-06",
+  "summary": "Charles V gave up the Netherlands in 1555, Spain in January 1556 and the imperial title in August 1556 and retired to the monastery of Yuste.",
+  "importance": 8,
+  "location": "brussels",
+  "participants": [
+   {
+    "key": "charles-v-hre",
+    "role": "emperor"
+   },
+   {
+    "key": "philip-ii-of-spain",
+    "role": "heir"
+   },
+   {
+    "key": "ferdinand-i-hre",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-alcazarquivir",
+  "type": "event",
+  "title": "Battle of Alcácer Quibir",
+  "time": "1578-08-14",
+  "summary": "Sebastian of Portugal marched into Morocco and was defeated by Abd al-Malik, who died of illness during the fight; the 'Battle of the Three Kings' killed three kings and cost Portugal her king and nobles.",
+  "importance": 8,
+  "location": "alcazarquivir",
+  "participants": [
+   {
+    "key": "sebastian-of-portugal",
+    "role": "king",
+    "side": "Portugal",
+    "outcome": "lost"
+   },
+   {
+    "key": "abd-al-malik-saadi",
+    "role": "sultan",
+    "side": "Morocco",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Morocco",
+    "result": "won"
+   },
+   {
+    "name": "Portugal",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "union-of-the-iberian-crowns",
+  "type": "event",
+  "title": "Philip II becomes king of Portugal",
+  "time": "1580-06..1581-04-26",
+  "summary": "After the death of the Cardinal-King Henry, Philip II of Spain claimed the Portuguese throne, beat the prior of Crato at Alcântara and was accepted by the Cortes at Tomar.",
+  "importance": 8,
+  "location": "lisbon",
+  "participants": [
+   {
+    "key": "philip-ii-of-spain",
+    "role": "king"
+   },
+   {
+    "key": "duke-of-alba",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-the-alpujarras",
+  "type": "event",
+  "title": "Revolt of the Alpujarras",
+  "time": "1569-01-03..1571-03",
+  "summary": "The Moriscos of Granada rose against the ban on their customs and were put down by John of Austria, and many were scattered through Castile.",
+  "importance": 5,
+  "location": "granada",
+  "participants": [
+   {
+    "key": "don-john-of-austria",
+    "role": "commander",
+    "side": "Crown",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crown",
+    "result": "won"
+   },
+   {
+    "name": "Moriscos",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "escorial-built",
+  "type": "event",
+  "title": "Building of El Escorial",
+  "time": "1563..1584",
+  "summary": "Philip II's palace, monastery and royal tomb north-west of Madrid, designed by Juan de Toledo and finished by Juan de Herrera.",
+  "importance": 6,
+  "location": "escorial",
+  "participants": [
+   {
+    "key": "philip-ii-of-spain",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "el-escorial-monastery",
+    "role": "monument"
+   }
+  ]
+ },
+ {
+  "key": "spanish-inquisition-autos",
+  "type": "event",
+  "title": "Autos de fe against Protestants in Spain",
+  "time": "1559..1562",
+  "summary": "The Inquisition burnt the Protestant groups of Valladolid and Seville.",
+  "importance": 5,
+  "location": "valladolid",
+  "participants": [
+   {
+    "key": "philip-ii-of-spain",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "dutch-iconoclastic-fury",
+  "type": "event",
+  "title": "Iconoclastic Fury",
+  "time": "1566-08-20..1566-10",
+  "summary": "Calvinist mobs broke the images in hundreds of churches of the Low Countries, which brought the heavy hand of Philip II.",
+  "importance": 6,
+  "location": "antwerp",
+  "parent": "dutch-revolt",
+  "participants": [
+   {
+    "key": "margaret-of-parma",
+    "role": "governor"
+   }
+  ]
+ },
+ {
+  "key": "dutch-revolt",
+  "type": "event",
+  "title": "Dutch Revolt",
+  "time": "1566-08-20..1648-01-30",
+  "summary": "Revolt of the Low Countries against Philip II's rule, which divided them into a Protestant Dutch Republic in the north and the Catholic Spanish Netherlands in the south.",
+  "importance": 10,
+  "location": "netherlands",
+  "participants": [
+   {
+    "key": "william-the-silent",
+    "role": "leader",
+    "side": "Dutch",
+    "outcome": "won"
+   },
+   {
+    "key": "philip-ii-of-spain",
+    "role": "king",
+    "side": "Spain",
+    "outcome": "lost"
+   },
+   {
+    "key": "duke-of-alba",
+    "role": "governor",
+    "side": "Spain"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Dutch",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-egmont",
+  "type": "event",
+  "title": "Execution of Egmont and Horn",
+  "time": "1568-06-15",
+  "summary": "Alba had the counts of Egmont and Horn beheaded at Brussels; their deaths hardened the revolt.",
+  "importance": 6,
+  "location": "brussels",
+  "parent": "dutch-revolt",
+  "participants": [
+   {
+    "key": "lamoral-egmont",
+    "role": "victim"
+   },
+   {
+    "key": "duke-of-alba",
+    "role": "governor"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-brielle",
+  "type": "event",
+  "title": "Capture of Brielle",
+  "time": "1572-04-11",
+  "summary": "The Sea Beggars took the port of Brielle, and Holland and Zeeland rose against Alba.",
+  "importance": 6,
+  "location": "holland",
+  "parent": "dutch-revolt",
+  "participants": [
+   {
+    "key": "william-the-silent",
+    "role": "leader",
+    "side": "Dutch",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sea Beggars",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-leiden",
+  "type": "event",
+  "title": "Siege of Leiden",
+  "time": "1573-11-10..1574-10-13",
+  "summary": "Spanish troops besieged Leiden for 130 days; the Dutch broke the dikes and the Sea Beggars sailed to the relief. William founded the university of Leiden in thanks.",
+  "importance": 7,
+  "location": "leiden",
+  "parent": "dutch-revolt",
+  "participants": [
+   {
+    "key": "william-the-silent",
+    "role": "prince",
+    "side": "Dutch",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Dutch",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "spanish-fury-of-antwerp",
+  "type": "event",
+  "title": "Spanish Fury",
+  "time": "1576-11-14",
+  "summary": "Unpaid Spanish troops sacked Antwerp and killed some 7,000, which united the provinces in the Pacification of Ghent.",
+  "importance": 6,
+  "location": "antwerp",
+  "parent": "dutch-revolt",
+  "sides": [
+   {
+    "name": "Spanish troops",
+    "result": "won"
+   },
+   {
+    "name": "Antwerp",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "pacification-of-ghent",
+  "type": "event",
+  "title": "Pacification of Ghent",
+  "time": "1576-11-18",
+  "summary": "The provinces agreed to expel the Spanish troops and stop persecuting the Protestants.",
+  "importance": 5,
+  "location": "ghent",
+  "parent": "dutch-revolt",
+  "participants": [
+   {
+    "key": "william-the-silent",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "union-of-utrecht-signed",
+  "type": "event",
+  "title": "Union of Utrecht",
+  "time": "1579-02-02",
+  "summary": "Holland, Zeeland, Utrecht, Gelderland and Groningen made a union to fight Spain together, the foundation of the Dutch Republic.",
+  "importance": 8,
+  "location": "netherlands",
+  "parent": "dutch-revolt",
+  "participants": [
+   {
+    "key": "william-the-silent",
+    "role": "leader"
+   }
+  ],
+  "things": [
+   {
+    "key": "union-of-utrecht",
+    "role": "union"
+   }
+  ]
+ },
+ {
+  "key": "act-of-abjuration",
+  "type": "event",
+  "title": "Act of Abjuration",
+  "time": "1581-08-05",
+  "summary": "The States General declared that Philip II had forfeited his rights as sovereign of the Netherlands.",
+  "importance": 9,
+  "location": "netherlands",
+  "parent": "dutch-revolt",
+  "participants": [
+   {
+    "key": "william-the-silent",
+    "role": "leader"
+   },
+   {
+    "key": "philip-ii-of-spain",
+    "role": "deposed"
+   }
+  ],
+  "things": [
+   {
+    "key": "act-of-abjuration-1581",
+    "role": "act"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-william-the-silent",
+  "type": "event",
+  "title": "Assassination of William the Silent",
+  "time": "1584-07-10",
+  "summary": "A French Catholic, Balthasar Gérard, shot William in his house at Delft.",
+  "importance": 7,
+  "location": "holland",
+  "parent": "dutch-revolt",
+  "participants": [
+   {
+    "key": "william-the-silent",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-antwerp-1585",
+  "type": "event",
+  "title": "Parma takes Antwerp",
+  "time": "1585-08-17",
+  "summary": "After a siege of over a year, Parma took Antwerp; many Protestant merchants moved north to Amsterdam, which took Antwerp's place.",
+  "importance": 7,
+  "location": "antwerp",
+  "parent": "dutch-revolt",
+  "sides": [
+   {
+    "name": "Spain",
+    "result": "won"
+   },
+   {
+    "name": "Dutch",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-dutch-voyage-to-the-east",
+  "type": "event",
+  "title": "First Dutch voyage to the East Indies",
+  "time": "1595-04-02..1597-08-14",
+  "summary": "Cornelis de Houtman's four ships sailed to Bantam in Java and back, opening the route to the spice trade for the Dutch.",
+  "importance": 6,
+  "location": "bantam",
+  "participants": [
+   {
+    "key": "willem-barentsz",
+    "role": "navigator"
+   }
+  ]
+ },
+ {
+  "key": "election-of-charles-v",
+  "type": "event",
+  "title": "Election of Charles V as emperor",
+  "time": "1519-07-08",
+  "summary": "Seven electors chose the Habsburg king of Spain over Francis I, after bribes of some 850,000 florins, much of which was lent by the Fuggers.",
+  "importance": 8,
+  "location": "augsburg-fuggerei",
+  "participants": [
+   {
+    "key": "charles-v-hre",
+    "role": "emperor"
+   },
+   {
+    "key": "francis-i-of-france",
+    "role": "rival"
+   },
+   {
+    "key": "frederick-the-wise",
+    "role": "elector"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mohacs",
+  "type": "event",
+  "title": "Battle of Mohács",
+  "time": "1526-09-08",
+  "summary": "Suleiman destroyed the Hungarian army in about two hours, killing the young king Louis II; the kingdom of Hungary was split into three parts.",
+  "importance": 9,
+  "location": "mohacs",
+  "parent": "ottoman-hungarian-wars",
+  "participants": [
+   {
+    "key": "suleiman-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "louis-ii-of-hungary",
+    "role": "king",
+    "side": "Hungary",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won",
+    "forces": 60000
+   },
+   {
+    "name": "Hungary",
+    "result": "lost",
+    "forces": 25000
+   }
+  ]
+ },
+ {
+  "key": "ottoman-hungarian-wars",
+  "type": "event",
+  "title": "Ottoman–Hungarian wars of the sixteenth century",
+  "time": "1521..1568-02-27",
+  "summary": "Conquest of Hungary by Suleiman, in which Belgrade, Mohács and Buda fell and the land was split among the Ottomans, the Habsburgs and Transylvania.",
+  "importance": 8,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "suleiman-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "ferdinand-i-hre",
+    "role": "king",
+    "side": "Habsburgs"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Habsburgs",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "election-of-john-zapolya",
+  "type": "event",
+  "title": "Election of John Zápolya",
+  "time": "1526-11-21",
+  "summary": "A diet at Székesfehérvár elected Zápolya as king of Hungary, and Ferdinand of Habsburg was elected by another diet a month later.",
+  "importance": 6,
+  "location": "buda",
+  "parent": "ottoman-hungarian-wars",
+  "participants": [
+   {
+    "key": "john-zapolya",
+    "role": "king"
+   },
+   {
+    "key": "ferdinand-i-hre",
+    "role": "rival"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-belgrade-1521",
+  "type": "event",
+  "title": "Siege of Belgrade",
+  "time": "1521-07..1521-09-08",
+  "summary": "Suleiman took the frontier fortress that had stopped Mehmed II in 1456, opening the way into Hungary.",
+  "importance": 7,
+  "location": "belgrade",
+  "parent": "ottoman-hungarian-wars",
+  "participants": [
+   {
+    "key": "suleiman-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Hungary",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-vienna-1529",
+  "type": "event",
+  "title": "First Siege of Vienna",
+  "time": "1529-10-07..1529-10-25",
+  "summary": "Suleiman's army marched on Vienna and, held by rain, short supplies and a garrison of some 20,000, retired after three weeks.",
+  "importance": 8,
+  "location": "vienna-walls",
+  "parent": "ottoman-hungarian-wars",
+  "participants": [
+   {
+    "key": "suleiman-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "ferdinand-i-hre",
+    "role": "king",
+    "side": "Habsburgs",
+    "outcome": "won"
+   },
+   {
+    "key": "ibrahim-pasha",
+    "role": "grand vizier",
+    "side": "Ottomans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Habsburgs",
+    "result": "won"
+   },
+   {
+    "name": "Ottoman Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ottoman-capture-of-buda",
+  "type": "event",
+  "title": "Ottoman occupation of Buda",
+  "time": "1541-09-08",
+  "summary": "On the pretext of protecting John Sigismund, Suleiman entered Buda and made central Hungary an Ottoman province.",
+  "importance": 7,
+  "location": "buda",
+  "parent": "ottoman-hungarian-wars",
+  "participants": [
+   {
+    "key": "suleiman-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-szigetvar",
+  "type": "event",
+  "title": "Siege of Szigetvár",
+  "time": "1566-08-16..1566-09-18",
+  "summary": "Miklós Zrínyi held the fortress for a month with 2,300 men and died in a last sortie; Suleiman died in his camp.",
+  "importance": 7,
+  "location": "szigetvar",
+  "parent": "ottoman-hungarian-wars",
+  "participants": [
+   {
+    "key": "suleiman-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Habsburgs",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-speyer",
+  "type": "event",
+  "title": "Treaty of Speyer (1570)",
+  "time": "1570-08-26",
+  "summary": "John Sigismund renounced the royal title and became prince of Transylvania.",
+  "importance": 5,
+  "location": "transylvania",
+  "participants": [
+   {
+    "key": "john-sigismund-zapolya",
+    "role": "prince"
+   },
+   {
+    "key": "maximilian-ii-hre",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "treaty-of-speyer-1570",
+    "role": "treaty"
+   }
+  ]
+ },
+ {
+  "key": "long-turkish-war-begins",
+  "type": "event",
+  "title": "Long Turkish War",
+  "time": "1593-07-29..1606-11-11",
+  "summary": "Fifteen-year war between the Habsburgs, with Transylvania, Wallachia and Moldavia, and the Ottomans, ended by the Peace of Zsitvatorok.",
+  "importance": 7,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "rudolf-ii-hre",
+    "role": "emperor",
+    "side": "Habsburgs"
+   },
+   {
+    "key": "mehmed-iii",
+    "role": "sultan",
+    "side": "Ottomans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Habsburgs",
+    "result": "draw"
+   },
+   {
+    "name": "Ottoman Empire",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "stockholm-bloodbath",
+  "type": "event",
+  "title": "Stockholm Bloodbath",
+  "time": "1520-11-18..1520-11-20",
+  "summary": "After he took Stockholm, Christian II had some 80 Swedish nobles and burghers beheaded or hanged, which made Sweden rise under Gustav Vasa.",
+  "importance": 7,
+  "location": "stockholm",
+  "participants": [
+   {
+    "key": "christian-ii-of-denmark",
+    "role": "king"
+   },
+   {
+    "key": "gustav-vasa",
+    "role": "survivor"
+   }
+  ]
+ },
+ {
+  "key": "election-of-gustav-vasa",
+  "type": "event",
+  "title": "Election of Gustav Vasa",
+  "time": "1523-06-16",
+  "summary": "The Riksdag at Strängnäs chose Gustav Vasa king of Sweden, which ended the Kalmar Union.",
+  "importance": 7,
+  "location": "stockholm",
+  "participants": [
+   {
+    "key": "gustav-vasa",
+    "role": "king"
+   },
+   {
+    "key": "christian-ii-of-denmark",
+    "role": "deposed"
+   }
+  ]
+ },
+ {
+  "key": "danish-reformation",
+  "type": "event",
+  "title": "Reformation in Denmark-Norway",
+  "time": "1536-11-09",
+  "summary": "The Estates at Copenhagen made Lutheranism the state religion and took over the bishops' lands.",
+  "importance": 6,
+  "location": "copenhagen",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "christian-iii-of-denmark",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "swedish-reformation",
+  "type": "event",
+  "title": "Swedish Reformation",
+  "time": "1527-07-04",
+  "summary": "At Västerås the Riksdag gave Gustav Vasa the church's lands and the right to appoint bishops.",
+  "importance": 6,
+  "location": "uppsala",
+  "parent": "protestant-reformation",
+  "participants": [
+   {
+    "key": "gustav-vasa",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "union-of-lublin",
+  "type": "event",
+  "title": "Union of Lublin",
+  "time": "1569-07-14",
+  "summary": "The Polish and Lithuanian nobles at Lublin united the two states in a commonwealth under one elected king and one diet, after Lithuania gave up Podlasie and Ukraine to Poland.",
+  "importance": 8,
+  "location": "krakow",
+  "participants": [
+   {
+    "key": "sigismund-ii-augustus",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "union-of-lublin-act",
+    "role": "act"
+   }
+  ]
+ },
+ {
+  "key": "prussian-homage",
+  "type": "event",
+  "title": "Prussian Homage",
+  "time": "1525-04-20",
+  "summary": "Albert of Brandenburg-Ansbach, grand master of the Teutonic Order, did homage at Kraków to his uncle Sigismund I as duke of Prussia, and made his land a Lutheran duchy.",
+  "importance": 6,
+  "location": "krakow",
+  "participants": [
+   {
+    "key": "albert-of-prussia",
+    "role": "duke"
+   },
+   {
+    "key": "sigismund-i-of-poland",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "election-of-stephen-bathory",
+  "type": "event",
+  "title": "Election of Stephen Báthory",
+  "time": "1575-12-24",
+  "summary": "After Henry of Valois fled Poland to become king of France, the nobles chose the prince of Transylvania, who married Anna Jagiellon.",
+  "importance": 6,
+  "location": "krakow",
+  "participants": [
+   {
+    "key": "stephen-bathory",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "henry-of-valois-king-of-poland",
+  "type": "event",
+  "title": "Henry of Valois in Poland",
+  "time": "1573-05-26..1574-06-28",
+  "summary": "The first elected king of Poland signed the Henrician Articles guaranteeing the nobles' rights, and left for France when his brother Charles IX died.",
+  "importance": 5,
+  "location": "krakow",
+  "participants": [
+   {
+    "key": "henry-iii-of-france",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "livonian-war",
+  "type": "event",
+  "title": "Livonian War",
+  "time": "1558-02-01..1583-08-05",
+  "summary": "Ivan IV's invasion of Livonia drew in Poland-Lithuania, Sweden and Denmark; Stephen Báthory took back Polotsk and besieged Pskov, and Russia lost its gains on the Baltic.",
+  "importance": 8,
+  "location": "narva",
+  "participants": [
+   {
+    "key": "ivan-iv-the-terrible",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "lost"
+   },
+   {
+    "key": "stephen-bathory",
+    "role": "king",
+    "side": "Poland-Lithuania",
+    "outcome": "won"
+   },
+   {
+    "key": "eric-xiv-of-sweden",
+    "role": "king",
+    "side": "Sweden"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Poland-Lithuania and Sweden",
+    "result": "won"
+   },
+   {
+    "name": "Russia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "northern-seven-years-war",
+  "type": "event",
+  "title": "Northern Seven Years' War",
+  "time": "1563-08-23..1570-12-23",
+  "summary": "War of Denmark and Lübeck against Sweden, ended by the Peace of Stettin without change of borders.",
+  "importance": 5,
+  "location": "stockholm",
+  "participants": [
+   {
+    "key": "frederick-ii-of-denmark",
+    "role": "king",
+    "side": "Denmark"
+   },
+   {
+    "key": "eric-xiv-of-sweden",
+    "role": "king",
+    "side": "Sweden"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Denmark",
+    "result": "draw"
+   },
+   {
+    "name": "Sweden",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "tycho-brahe-hven-observatory",
+  "type": "event",
+  "title": "Tycho's Uraniborg",
+  "time": "1576..1597",
+  "summary": "Frederick II gave Tycho Brahe the island of Hven, where he built Uraniborg and made the most exact observations of the stars and planets before the telescope.",
+  "importance": 6,
+  "location": "copenhagen",
+  "participants": [
+   {
+    "key": "tycho-brahe",
+    "role": "astronomer"
+   },
+   {
+    "key": "frederick-ii-of-denmark",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-kazan",
+  "type": "event",
+  "title": "Siege and storming of Kazan",
+  "time": "1552-08-30..1552-10-12",
+  "summary": "Ivan IV took the capital of the khanate of Kazan with an army of some 150,000 and mines under the walls; the khanate was annexed, and St Basil's was built to celebrate the victory.",
+  "importance": 8,
+  "location": "kazan",
+  "participants": [
+   {
+    "key": "ivan-iv-the-terrible",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Russia",
+    "result": "won"
+   },
+   {
+    "name": "Kazan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-ivan-iv",
+  "type": "event",
+  "title": "Coronation of Ivan IV as tsar",
+  "time": "1547-01-26",
+  "summary": "Metropolitan Macarius crowned the sixteen-year-old Ivan 'tsar of all Russia', the first to take the title.",
+  "importance": 8,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "ivan-iv-the-terrible",
+    "role": "tsar"
+   },
+   {
+    "key": "macarius-of-moscow",
+    "role": "metropolitan"
+   }
+  ]
+ },
+ {
+  "key": "oprichnina",
+  "type": "event",
+  "title": "The Oprichnina",
+  "time": "1565-12-13..1572",
+  "summary": "Ivan IV divided Russia into a part of his own, ruled by his black-clad guards, and a part of the boyars; the guards killed and plundered the nobles and towns, and the policy ended with the Crimean Tatars burning Moscow.",
+  "importance": 8,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "ivan-iv-the-terrible",
+    "role": "tsar"
+   },
+   {
+    "key": "andrey-kurbsky",
+    "role": "exile"
+   }
+  ]
+ },
+ {
+  "key": "sack-of-novgorod-1570",
+  "type": "event",
+  "title": "Ivan IV's massacre at Novgorod",
+  "time": "1570-01",
+  "summary": "Ivan IV's guards looted Novgorod for five weeks and killed thousands in the town on a suspicion that it would go over to Lithuania.",
+  "importance": 6,
+  "location": "novgorod",
+  "parent": "oprichnina",
+  "participants": [
+   {
+    "key": "ivan-iv-the-terrible",
+    "role": "tsar"
+   }
+  ]
+ },
+ {
+  "key": "crimean-tatars-burn-moscow",
+  "type": "event",
+  "title": "Crimean Tatar burning of Moscow",
+  "time": "1571-06-03",
+  "summary": "Devlet I Giray's army burned Moscow outside the Kremlin, and the next year was beaten at Molodi.",
+  "importance": 6,
+  "location": "moscow",
+  "parent": "oprichnina",
+  "participants": [
+   {
+    "key": "devlet-i-giray",
+    "role": "khan",
+    "side": "Crimea",
+    "outcome": "won"
+   },
+   {
+    "key": "ivan-iv-the-terrible",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crimean Khanate",
+    "result": "won"
+   },
+   {
+    "name": "Russia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "yermaks-conquest-of-sibir",
+  "type": "event",
+  "title": "Yermak's conquest of Sibir",
+  "time": "1582..1585-08-06",
+  "summary": "Yermak and his Cossacks, hired by the Stroganov merchants, defeated Khan Kuchum on the Irtysh and began the Russian conquest of Siberia.",
+  "importance": 7,
+  "location": "siberia",
+  "participants": [
+   {
+    "key": "ermak-timofeyevich",
+    "role": "leader",
+    "side": "Cossacks",
+    "outcome": "won"
+   },
+   {
+    "key": "ivan-iv-the-terrible",
+    "role": "tsar"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Cossacks",
+    "result": "won"
+   },
+   {
+    "name": "Khanate of Sibir",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-printed-book-in-russia",
+  "type": "event",
+  "title": "First dated Russian printed book",
+  "time": "1564-03-11..1564-04-29",
+  "summary": "Ivan Fyodorov and Pyotr Mstislavets printed the Apostol in Moscow.",
+  "importance": 5,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "ivan-fyodorov",
+    "role": "printer"
+   },
+   {
+    "key": "ivan-iv-the-terrible",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "accession-of-boris-godunov",
+  "type": "event",
+  "title": "Boris Godunov elected tsar",
+  "time": "1598-02-27",
+  "summary": "After the death of Feodor I, the last Rurikid, an assembly of the land elected Boris Godunov tsar.",
+  "importance": 6,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "boris-godunov",
+    "role": "tsar"
+   }
+  ]
+ },
+ {
+  "key": "establishment-of-the-patriarchate-of-moscow",
+  "type": "event",
+  "title": "Patriarchate of Moscow",
+  "time": "1589-01-26",
+  "summary": "Jeremias II of Constantinople raised the metropolitan of Moscow to a patriarch, giving the Russian church independence.",
+  "importance": 6,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "boris-godunov",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "safavid-conquest-of-tabriz",
+  "type": "event",
+  "title": "Ismail takes Tabriz and is crowned shah",
+  "time": "1501-07",
+  "summary": "The fourteen-year-old Ismail, leader of the Qizilbash Turkmen of the Safavid order, took Tabriz from the Aq Qoyunlu and proclaimed himself shah and Twelver Shi'ism the religion of the state; the date of the coronation is not exactly known.",
+  "importance": 8,
+  "location": "tabriz",
+  "participants": [
+   {
+    "key": "shah-ismail-i",
+    "role": "shah",
+    "side": "Safavids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Safavids",
+    "result": "won"
+   },
+   {
+    "name": "Aq Qoyunlu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-chaldiran",
+  "type": "event",
+  "title": "Battle of Chaldiran",
+  "time": "1514-09-02",
+  "summary": "Selim I's army of janissary musketeers and guns beat Ismail's Qizilbash cavalry in eastern Anatolia and took Tabriz for a few days; the defeat shook Ismail's claim to divinity.",
+  "importance": 9,
+  "location": "chaldiran",
+  "participants": [
+   {
+    "key": "selim-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "shah-ismail-i",
+    "role": "shah",
+    "side": "Safavids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won",
+    "forces": 60000
+   },
+   {
+    "name": "Safavids",
+    "result": "lost",
+    "forces": 40000
+   }
+  ]
+ },
+ {
+  "key": "ottoman-conquest-of-egypt",
+  "type": "event",
+  "title": "Ottoman conquest of Syria and Egypt",
+  "time": "1516-09-03..1517-04-23",
+  "summary": "Selim I beat the Mamluks at Marj Dabiq (1516) and at Ridaniyya (1517) with guns and took Syria, Egypt and the holy cities of Arabia; the last Mamluk sultan was hanged.",
+  "importance": 9,
+  "location": "cairo",
+  "participants": [
+   {
+    "key": "selim-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "qansuh-al-ghawri",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "lost"
+   },
+   {
+    "key": "tuman-bay-ii",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Mamluk Sultanate",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-marj-dabiq",
+  "type": "event",
+  "title": "Battle of Marj Dabiq",
+  "time": "1516-09-03",
+  "summary": "Selim's artillery and janissary muskets broke the Mamluk cavalry; al-Ghawri died on the field.",
+  "importance": 7,
+  "location": "marj-dabiq",
+  "parent": "ottoman-conquest-of-egypt",
+  "participants": [
+   {
+    "key": "selim-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "qansuh-al-ghawri",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Mamluk Sultanate",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ridaniyya",
+  "type": "event",
+  "title": "Battle of Ridaniyya",
+  "time": "1517-02-01",
+  "summary": "Selim defeated Tuman Bay II outside Cairo; the sultan fled and was hanged in April.",
+  "importance": 7,
+  "location": "ridaniya",
+  "parent": "ottoman-conquest-of-egypt",
+  "participants": [
+   {
+    "key": "selim-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "tuman-bay-ii",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Mamluk Sultanate",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-rhodes-1522",
+  "type": "event",
+  "title": "Siege of Rhodes (1522)",
+  "time": "1522-07-06..1523-01-01",
+  "summary": "Suleiman besieged the Hospitallers' island with some 100,000 men for six months; the Knights surrendered on terms and left for Crete, Sicily and finally Malta.",
+  "importance": 7,
+  "location": "rhodes",
+  "participants": [
+   {
+    "key": "suleiman-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Knights Hospitaller",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-preveza",
+  "type": "event",
+  "title": "Battle of Preveza",
+  "time": "1538-10-08",
+  "summary": "Barbarossa's fleet beat the Holy League fleet of Andrea Doria off western Greece and gave the Ottomans command of the Mediterranean for three decades.",
+  "importance": 7,
+  "location": "preveza",
+  "participants": [
+   {
+    "key": "hayreddin-barbarossa",
+    "role": "admiral",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "andrea-doria",
+    "role": "admiral",
+    "side": "Holy League",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Holy League",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "great-siege-of-malta",
+  "type": "event",
+  "title": "Great Siege of Malta",
+  "time": "1565-05-28..1565-09-18",
+  "summary": "Some 30,000 Ottoman soldiers besieged the Knights of St John and their 9,000 men on Malta for nearly four months; reinforcements from Sicily forced them to leave, and Valletta was founded in 1566.",
+  "importance": 8,
+  "location": "malta",
+  "participants": [
+   {
+    "key": "jean-de-valette",
+    "role": "grand master",
+    "side": "Knights",
+    "outcome": "won"
+   },
+   {
+    "key": "turgut-reis",
+    "role": "commander",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "suleiman-i",
+    "role": "sultan",
+    "side": "Ottomans"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Knights of St John",
+    "result": "won",
+    "forces": 9000
+   },
+   {
+    "name": "Ottoman Empire",
+    "result": "lost",
+    "forces": 30000
+   }
+  ]
+ },
+ {
+  "key": "ottoman-conquest-of-cyprus",
+  "type": "event",
+  "title": "Ottoman conquest of Cyprus",
+  "time": "1570-07-11..1571-08-11",
+  "summary": "Selim II took Nicosia and, after a long siege, Famagusta from the Venetians, who were skinned and beheaded in violation of the surrender terms.",
+  "importance": 7,
+  "location": "cyprus",
+  "participants": [
+   {
+    "key": "selim-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "sokollu-mehmed-pasha",
+    "role": "grand vizier",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Venice",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lepanto",
+  "type": "event",
+  "title": "Battle of Lepanto",
+  "time": "1571-10-17",
+  "summary": "The Holy League fleet of Spain, Venice and the pope under John of Austria destroyed the Ottoman fleet in the Gulf of Patras, with galleasses and arquebuses; some 8,000 Christians and 25,000 Ottomans died, and the Ottomans rebuilt their fleet in a year.",
+  "importance": 9,
+  "location": "lepanto",
+  "participants": [
+   {
+    "key": "don-john-of-austria",
+    "role": "commander",
+    "side": "Holy League",
+    "outcome": "won"
+   },
+   {
+    "key": "pope-pius-v",
+    "role": "pope",
+    "side": "Holy League"
+   },
+   {
+    "key": "miguel-de-cervantes",
+    "role": "soldier",
+    "side": "Holy League",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Holy League",
+    "result": "won",
+    "forces": 200
+   },
+   {
+    "name": "Ottoman Empire",
+    "result": "lost",
+    "forces": 280
+   }
+  ]
+ },
+ {
+  "key": "ottoman-capture-of-tunis-1574",
+  "type": "event",
+  "title": "Ottoman capture of Tunis",
+  "time": "1574-09-23",
+  "summary": "Ottoman forces took Tunis and its fort of La Goletta from Spain, and ended the Hafsid line.",
+  "importance": 5,
+  "location": "tunis",
+  "participants": [
+   {
+    "key": "selim-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Spain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-amasya",
+  "type": "event",
+  "title": "Peace of Amasya",
+  "time": "1555-06-08",
+  "summary": "The first peace between the Ottomans and the Safavids, which gave Baghdad and Iraq to the sultan and the Caucasus to the shah.",
+  "importance": 6,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "suleiman-i",
+    "role": "sultan"
+   },
+   {
+    "key": "shah-tahmasp-i",
+    "role": "shah"
+   }
+  ],
+  "things": [
+   {
+    "key": "treaty-of-amasya",
+    "role": "treaty"
+   }
+  ]
+ },
+ {
+  "key": "building-of-suleymaniye",
+  "type": "event",
+  "title": "Building of the Süleymaniye",
+  "time": "1550..1557-11-09",
+  "summary": "Mimar Sinan built Suleiman's mosque and its schools, hospital and baths on the third hill of Istanbul.",
+  "importance": 7,
+  "location": "istanbul-suleymaniye",
+  "participants": [
+   {
+    "key": "mimar-sinan",
+    "role": "architect"
+   },
+   {
+    "key": "suleiman-i",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "suleymaniye-mosque",
+    "role": "mosque"
+   }
+  ]
+ },
+ {
+  "key": "kanun-of-suleiman",
+  "type": "event",
+  "title": "Suleiman's law code",
+  "time": "c.1530..1566",
+  "summary": "Suleiman, with the mufti Ebussuud, brought together the sultan's secular law (kanun) and the sharia.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "suleiman-i",
+    "role": "sultan"
+   },
+   {
+    "key": "ebussuud-efendi",
+    "role": "mufti"
+   }
+  ],
+  "things": [
+   {
+    "key": "kanunname-of-suleiman",
+    "role": "code"
+   }
+  ]
+ },
+ {
+  "key": "abbas-moves-capital-to-isfahan",
+  "type": "event",
+  "title": "Abbas I moves the capital to Isfahan",
+  "time": "1598",
+  "summary": "Shah Abbas moved the Safavid court from Qazvin to Isfahan and began to rebuild it with its Maidan, mosques and bridges.",
+  "importance": 7,
+  "location": "isfahan",
+  "participants": [
+   {
+    "key": "shah-abbas-i",
+    "role": "shah"
+   }
+  ]
+ },
+ {
+  "key": "ottoman-safavid-war-1578",
+  "type": "event",
+  "title": "Ottoman–Safavid war of 1578–1590",
+  "time": "1578..1590-03-21",
+  "summary": "Long war in the Caucasus and Azerbaijan in which the Ottomans took Tabriz and Georgia; Abbas gave up the gains in the Peace of Constantinople to deal with the Uzbeks.",
+  "importance": 6,
+  "location": "persia-region",
+  "participants": [
+   {
+    "key": "murad-iii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "mohammad-khodabanda",
+    "role": "shah",
+    "side": "Safavids"
+   },
+   {
+    "key": "shah-abbas-i",
+    "role": "shah",
+    "side": "Safavids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottoman Empire",
+    "result": "won"
+   },
+   {
+    "name": "Safavids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-diu-1509",
+  "type": "event",
+  "title": "Battle of Diu (1509)",
+  "time": "1509-02-13",
+  "summary": "A Portuguese fleet of 18 ships under Francisco de Almeida beat the combined fleet of the Mamluks, Gujarat and Calicut off Diu, and gave Portugal control of the Indian Ocean for a century.",
+  "importance": 7,
+  "location": "diu",
+  "participants": [
+   {
+    "key": "francisco-de-almeida",
+    "role": "viceroy",
+    "side": "Portugal",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portugal",
+    "result": "won"
+   },
+   {
+    "name": "Mamluks, Gujarat and Calicut",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "portuguese-capture-of-goa",
+  "type": "event",
+  "title": "Portuguese capture of Goa",
+  "time": "1510-12-05",
+  "summary": "Afonso de Albuquerque took Goa from the sultan of Bijapur after two attempts, and made it the capital of the Estado da Índia; he killed most of the Muslim men.",
+  "importance": 7,
+  "location": "goa",
+  "participants": [
+   {
+    "key": "afonso-de-albuquerque",
+    "role": "governor",
+    "side": "Portugal",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portugal",
+    "result": "won"
+   },
+   {
+    "name": "Bijapur",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "portuguese-capture-of-malacca",
+  "type": "event",
+  "title": "Portuguese capture of Malacca",
+  "time": "1511-08-20",
+  "summary": "Albuquerque took the great entrepôt of the Malay world with some 1,200 men, and built the fortress A Famosa.",
+  "importance": 7,
+  "location": "malacca",
+  "participants": [
+   {
+    "key": "afonso-de-albuquerque",
+    "role": "governor",
+    "side": "Portugal",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portugal",
+    "result": "won"
+   },
+   {
+    "name": "Malacca",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "portuguese-capture-of-hormuz",
+  "type": "event",
+  "title": "Portuguese capture of Hormuz",
+  "time": "1515",
+  "summary": "Albuquerque made the island kingdom of Hormuz a Portuguese vassal and built a fortress on it.",
+  "importance": 6,
+  "location": "hormuz-fort",
+  "participants": [
+   {
+    "key": "afonso-de-albuquerque",
+    "role": "governor",
+    "side": "Portugal",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portugal",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "first-battle-of-panipat",
+  "type": "event",
+  "title": "First Battle of Panipat",
+  "time": "1526-05-01",
+  "summary": "Babur's army of some 15,000 with guns and field fortifications beat Ibrahim Lodi's army, many times larger, north of Delhi; the sultan was killed and the Mughal empire began.",
+  "importance": 9,
+  "location": "panipat",
+  "participants": [
+   {
+    "key": "babur",
+    "role": "commander",
+    "side": "Mughals",
+    "outcome": "won"
+   },
+   {
+    "key": "ibrahim-lodi",
+    "role": "sultan",
+    "side": "Delhi",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mughals",
+    "result": "won",
+    "forces": 15000
+   },
+   {
+    "name": "Delhi Sultanate",
+    "result": "lost",
+    "forces": 40000
+   }
+  ],
+  "things": [
+   {
+    "key": "baburnama",
+    "role": "memoirs"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-khanwa",
+  "type": "event",
+  "title": "Battle of Khanwa",
+  "time": "1527-03-26",
+  "summary": "Babur beat the Rajput confederation led by Rana Sanga near Agra, securing north India for the Mughals.",
+  "importance": 7,
+  "location": "khanwa",
+  "participants": [
+   {
+    "key": "babur",
+    "role": "commander",
+    "side": "Mughals",
+    "outcome": "won"
+   },
+   {
+    "key": "rana-sanga",
+    "role": "commander",
+    "side": "Rajputs",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mughals",
+    "result": "won"
+   },
+   {
+    "name": "Rajput confederacy",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "sher-shah-defeats-humayun",
+  "type": "event",
+  "title": "Sher Shah defeats Humayun",
+  "time": "1539-07-06..1540-05-27",
+  "summary": "Sher Shah Suri beat Humayun at Chausa and Kannauj and made himself ruler of Delhi; Humayun fled to Sindh and Persia.",
+  "importance": 7,
+  "location": "sasaram",
+  "participants": [
+   {
+    "key": "sher-shah-suri",
+    "role": "commander",
+    "side": "Suris",
+    "outcome": "won"
+   },
+   {
+    "key": "humayun-mughal",
+    "role": "emperor",
+    "side": "Mughals",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Suris",
+    "result": "won"
+   },
+   {
+    "name": "Mughals",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "humayun-recovers-delhi",
+  "type": "event",
+  "title": "Humayun recovers Delhi",
+  "time": "1555-08-02",
+  "summary": "With a Safavid army, Humayun took Delhi from the Suri successors; he died after a fall six months later.",
+  "importance": 6,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "humayun-mughal",
+    "role": "emperor",
+    "side": "Mughals",
+    "outcome": "won"
+   },
+   {
+    "key": "bairam-khan",
+    "role": "general",
+    "side": "Mughals",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mughals",
+    "result": "won"
+   },
+   {
+    "name": "Suris",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "second-battle-of-panipat",
+  "type": "event",
+  "title": "Second Battle of Panipat",
+  "time": "1556-11-15",
+  "summary": "Bairam Khan beat the Hindu general Hemu for the boy Akbar, who thereby kept the Mughal throne.",
+  "importance": 7,
+  "location": "panipat",
+  "participants": [
+   {
+    "key": "akbar",
+    "role": "emperor",
+    "side": "Mughals",
+    "outcome": "won"
+   },
+   {
+    "key": "bairam-khan",
+    "role": "regent",
+    "side": "Mughals",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mughals",
+    "result": "won"
+   },
+   {
+    "name": "Hemu's army",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-chittorgarh-1567",
+  "type": "event",
+  "title": "Siege of Chittorgarh",
+  "time": "1567-10-30..1568-03-04",
+  "summary": "Akbar took the great Rajput fortress of Mewar after four months; Udai Singh had fled and the defenders died in a last sortie while the women committed jauhar.",
+  "importance": 6,
+  "location": "chittor",
+  "participants": [
+   {
+    "key": "akbar",
+    "role": "emperor",
+    "side": "Mughals",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mughals",
+    "result": "won"
+   },
+   {
+    "name": "Mewar",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-haldighati",
+  "type": "event",
+  "title": "Battle of Haldighati",
+  "time": "1576-06-28",
+  "summary": "Man Singh's Mughal army beat Maharana Pratap in a pass of the Aravallis, but Pratap escaped to carry on a guerrilla war.",
+  "importance": 6,
+  "location": "rajputana",
+  "participants": [
+   {
+    "key": "man-singh-i",
+    "role": "commander",
+    "side": "Mughals",
+    "outcome": "won"
+   },
+   {
+    "key": "maharana-pratap",
+    "role": "ruler",
+    "side": "Mewar",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mughals",
+    "result": "won"
+   },
+   {
+    "name": "Mewar",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-fatehpur-sikri",
+  "type": "event",
+  "title": "Founding of Fatehpur Sikri",
+  "time": "1571..1585",
+  "summary": "Akbar built a new capital of red sandstone near the shrine of Shaykh Salim Chishti, and left it fourteen years later, probably for want of water.",
+  "importance": 7,
+  "location": "fatehpur-sikri",
+  "participants": [
+   {
+    "key": "akbar",
+    "role": "founder"
+   }
+  ],
+  "things": [
+   {
+    "key": "taj-ish-fatehpur",
+    "role": "gate"
+   }
+  ]
+ },
+ {
+  "key": "ibadat-khana-debates",
+  "type": "event",
+  "title": "Debates in the Ibadat Khana",
+  "time": "1575..1582",
+  "summary": "Akbar gathered Sunni, Shi'a, Hindu, Jain, Zoroastrian and Jesuit scholars in his House of Worship at Fatehpur Sikri, and declared himself the final judge in religious questions in 1579.",
+  "importance": 7,
+  "location": "fatehpur-sikri",
+  "participants": [
+   {
+    "key": "akbar",
+    "role": "host"
+   },
+   {
+    "key": "abul-fazl-allami",
+    "role": "scholar"
+   }
+  ],
+  "things": [
+   {
+    "key": "din-i-ilahi",
+    "role": "cult"
+   }
+  ]
+ },
+ {
+  "key": "akbar-abolishes-jizya",
+  "type": "event",
+  "title": "Akbar abolishes the jizya",
+  "time": "1564",
+  "summary": "Akbar ended the poll tax on non-Muslims, after ending the pilgrim tax in 1563.",
+  "importance": 5,
+  "location": "agra",
+  "participants": [
+   {
+    "key": "akbar",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "jizya-abolition-akbar",
+    "role": "abolition"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-talikota",
+  "type": "event",
+  "title": "Battle of Talikota",
+  "time": "1565-02-02",
+  "summary": "The sultans of Bijapur, Ahmadnagar, Golconda and Bidar defeated Rama Raya of Vijayanagara on the Krishna; the victors sacked the capital Hampi, which was never rebuilt.",
+  "importance": 8,
+  "location": "talikota",
+  "participants": [
+   {
+    "key": "rama-raya",
+    "role": "regent",
+    "side": "Vijayanagara",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Deccan sultanates",
+    "result": "won"
+   },
+   {
+    "name": "Vijayanagara",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "krishnadevaraya-reign",
+  "type": "event",
+  "title": "Krishnadevaraya's conquests",
+  "time": "1509-08-18..1529-10-27",
+  "summary": "Krishnadevaraya took the Raichur doab from Bijapur in 1520, beat Orissa and built the temples and bazaars of Hampi.",
+  "importance": 7,
+  "location": "hampi",
+  "participants": [
+   {
+    "key": "krishnadevaraya",
+    "role": "emperor",
+    "side": "Vijayanagara",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vijayanagara",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-amritsar",
+  "type": "event",
+  "title": "Founding of Amritsar",
+  "time": "1577",
+  "summary": "Guru Ram Das founded the pool and town of Amritsar on land granted by Akbar, with the Harmandir Sahib.",
+  "importance": 6,
+  "location": "amritsar",
+  "participants": [
+   {
+    "key": "guru-ram-das",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "death-of-guru-nanak",
+  "type": "event",
+  "title": "Death of Guru Nanak",
+  "time": "1539-10-02",
+  "summary": "Nanak died at Kartarpur, having named Angad as his successor.",
+  "importance": 5,
+  "location": "kartarpur",
+  "participants": [
+   {
+    "key": "guru-nanak",
+    "role": "deceased"
+   },
+   {
+    "key": "guru-angad",
+    "role": "successor"
+   }
+  ]
+ },
+ {
+  "key": "great-rites-controversy",
+  "type": "event",
+  "title": "Great Rites Controversy",
+  "time": "1521..1524",
+  "summary": "The Jiajing Emperor, a cousin of his predecessor, insisted on honouring his own father as emperor, against the officials; 134 were flogged in 1524, 17 of them fatally.",
+  "importance": 6,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "jiajing-emperor",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "portuguese-reach-china-1517",
+  "type": "event",
+  "title": "First Portuguese embassy to China",
+  "time": "1517..1521",
+  "summary": "Tomé Pires's embassy to the Zhengde and Jiajing courts was expelled after a Portuguese clash, and its envoys died in prison.",
+  "importance": 5,
+  "location": "guangdong",
+  "participants": [
+   {
+    "key": "zhengde-emperor",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "wokou-raids",
+  "type": "event",
+  "title": "Wokou raids on the Ming coast",
+  "time": "c.1540..1565",
+  "summary": "Pirate and smuggler fleets of Chinese and Japanese raided the southern Chinese coast; Qi Jiguang and Yu Dayou wiped them out in the 1560s.",
+  "importance": 7,
+  "location": "ningbo",
+  "participants": [
+   {
+    "key": "wang-zhi",
+    "role": "leader",
+    "side": "Wokou",
+    "outcome": "lost"
+   },
+   {
+    "key": "qi-jiguang",
+    "role": "general",
+    "side": "Ming",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ming",
+    "result": "won"
+   },
+   {
+    "name": "Wokou",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "altan-khan-besieges-beijing",
+  "type": "event",
+  "title": "Altan Khan before Beijing",
+  "time": "1550-09",
+  "summary": "Altan Khan's cavalry plundered the suburbs of Beijing for several days, after the Ming refused to open border markets.",
+  "importance": 6,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "altan-khan",
+    "role": "khan",
+    "side": "Tumed",
+    "outcome": "won"
+   },
+   {
+    "key": "jiajing-emperor",
+    "role": "emperor",
+    "side": "Ming"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tumed Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Ming",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "peace-with-altan-khan",
+  "type": "event",
+  "title": "Ming peace with Altan Khan",
+  "time": "1571-05",
+  "summary": "The Ming recognised Altan as prince of Shunyi and opened frontier markets; he adopted Tibetan Buddhism and invited the Dalai Lama in 1578.",
+  "importance": 6,
+  "location": "great-wall-ming",
+  "participants": [
+   {
+    "key": "altan-khan",
+    "role": "khan"
+   },
+   {
+    "key": "longqing-emperor",
+    "role": "emperor"
+   },
+   {
+    "key": "sonam-gyatso",
+    "role": "lama"
+   }
+  ]
+ },
+ {
+  "key": "zhang-juzheng-reforms",
+  "type": "event",
+  "title": "Zhang Juzheng's reforms",
+  "time": "1573..1582",
+  "summary": "As grand secretary Zhang cut waste, surveyed the land, commuted taxes to silver in the Single Whip system and repaired the Grand Canal.",
+  "importance": 7,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "zhang-juzheng",
+    "role": "grand secretary"
+   },
+   {
+    "key": "wanli-emperor",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "matteo-ricci-in-beijing",
+  "type": "event",
+  "title": "Matteo Ricci in Beijing",
+  "time": "1601-01-24",
+  "summary": "Ricci was admitted to the court of the Wanli Emperor with clocks, a harpsichord and a world map.",
+  "importance": 6,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "matteo-ricci",
+    "role": "missionary"
+   },
+   {
+    "key": "wanli-emperor",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-macao",
+  "type": "event",
+  "title": "Portuguese settlement of Macao",
+  "time": "1557",
+  "summary": "The Ming allowed the Portuguese to settle on the peninsula of Macao, which became the channel of trade between China, Japan and India.",
+  "importance": 6,
+  "location": "macao",
+  "participants": [
+   {
+    "key": "jiajing-emperor",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "arrival-of-the-portuguese-in-japan",
+  "type": "event",
+  "title": "Portuguese arrive at Tanegashima",
+  "time": "1543-10-03",
+  "summary": "A Chinese ship carrying Portuguese traders was blown ashore at Tanegashima; the daimyo bought two matchlock muskets, and Japanese smiths copied them within a year.",
+  "importance": 7,
+  "location": "tanegashima",
+  "participants": [
+   {
+    "key": "luis-frois",
+    "role": "writer"
+   }
+  ],
+  "things": [
+   {
+    "key": "matchlock-musket",
+    "role": "musket"
+   }
+  ]
+ },
+ {
+  "key": "francis-xavier-in-japan",
+  "type": "event",
+  "title": "Francis Xavier in Japan",
+  "time": "1549-08-25..1551-11",
+  "summary": "Xavier landed at Kagoshima and preached in Yamaguchi and Kyoto for two years, beginning the Christian mission in Japan.",
+  "importance": 6,
+  "location": "nagasaki",
+  "participants": [
+   {
+    "key": "francis-xavier",
+    "role": "missionary"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-okehazama",
+  "type": "event",
+  "title": "Battle of Okehazama",
+  "time": "1560-06-22",
+  "summary": "Oda Nobunaga's small force surprised and killed Imagawa Yoshimoto at a halt in a storm, and began the rise of the Oda.",
+  "importance": 8,
+  "location": "okehazama",
+  "participants": [
+   {
+    "key": "oda-nobunaga",
+    "role": "commander",
+    "side": "Oda",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Oda",
+    "result": "won",
+    "forces": 2000
+   },
+   {
+    "name": "Imagawa",
+    "result": "lost",
+    "forces": 25000
+   }
+  ]
+ },
+ {
+  "key": "nobunaga-enters-kyoto",
+  "type": "event",
+  "title": "Nobunaga takes Kyoto",
+  "time": "1568-10-28",
+  "summary": "Nobunaga marched on Kyoto, installed Ashikaga Yoshiaki as shōgun and from then supported the court, until he expelled Yoshiaki in 1573.",
+  "importance": 7,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "oda-nobunaga",
+    "role": "general",
+    "side": "Oda",
+    "outcome": "won"
+   },
+   {
+    "key": "ashikaga-yoshiaki",
+    "role": "shogun"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Oda",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-enryaku-ji",
+  "type": "event",
+  "title": "Burning of Enryaku-ji",
+  "time": "1571-10-09",
+  "summary": "Nobunaga burned the Tendai monasteries of Mount Hiei and killed thousands of monks, soldiers and people to end their power.",
+  "importance": 6,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "oda-nobunaga",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-nagashino",
+  "type": "event",
+  "title": "Battle of Nagashino",
+  "time": "1575-07-08",
+  "summary": "Nobunaga and Tokugawa Ieyasu beat Takeda Katsuyori's cavalry with some 3,000 arquebusiers behind wooden palisades; the number of guns and the volleys in rotation are disputed.",
+  "importance": 8,
+  "location": "nagashino",
+  "participants": [
+   {
+    "key": "oda-nobunaga",
+    "role": "commander",
+    "side": "Oda–Tokugawa",
+    "outcome": "won"
+   },
+   {
+    "key": "tokugawa-ieyasu",
+    "role": "commander",
+    "side": "Oda–Tokugawa",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Oda and Tokugawa",
+    "result": "won",
+    "forces": 38000
+   },
+   {
+    "name": "Takeda",
+    "result": "lost",
+    "forces": 15000
+   }
+  ],
+  "things": [
+   {
+    "key": "matchlock-musket",
+    "role": "arquebus"
+   }
+  ]
+ },
+ {
+  "key": "honnoji-incident",
+  "type": "event",
+  "title": "Honnō-ji Incident",
+  "time": "1582-07-01",
+  "summary": "Akechi Mitsuhide attacked Nobunaga with 13,000 men in his lodgings at Honnō-ji in Kyoto; Nobunaga died by fire, and Hideyoshi avenged him eleven days later at Yamazaki.",
+  "importance": 9,
+  "location": "honnoji",
+  "participants": [
+   {
+    "key": "akechi-mitsuhide",
+    "role": "attacker"
+   },
+   {
+    "key": "oda-nobunaga",
+    "role": "victim"
+   },
+   {
+    "key": "toyotomi-hideyoshi",
+    "role": "avenger"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-yamazaki",
+  "type": "event",
+  "title": "Battle of Yamazaki",
+  "time": "1582-07-12",
+  "summary": "Hideyoshi hurried back from the siege of Takamatsu and destroyed Akechi Mitsuhide within eleven days of Honnō-ji.",
+  "importance": 6,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "toyotomi-hideyoshi",
+    "role": "commander",
+    "side": "Hideyoshi",
+    "outcome": "won"
+   },
+   {
+    "key": "akechi-mitsuhide",
+    "role": "commander",
+    "side": "Akechi",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hideyoshi",
+    "result": "won"
+   },
+   {
+    "name": "Akechi",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-odawara",
+  "type": "event",
+  "title": "Siege of Odawara",
+  "time": "1590-04..1590-08-04",
+  "summary": "Hideyoshi besieged the Hōjō stronghold of Odawara with 200,000 men until it surrendered; with it all Japan was nominally his.",
+  "importance": 7,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "toyotomi-hideyoshi",
+    "role": "commander",
+    "side": "Hideyoshi",
+    "outcome": "won"
+   },
+   {
+    "key": "tokugawa-ieyasu",
+    "role": "commander",
+    "side": "Hideyoshi",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hideyoshi",
+    "result": "won"
+   },
+   {
+    "name": "Hōjō",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-osaka-castle",
+  "type": "event",
+  "title": "Building of Osaka Castle",
+  "time": "1583..1598",
+  "summary": "Hideyoshi built his great castle at Osaka on the site of the Ishiyama Hongan-ji.",
+  "importance": 6,
+  "location": "osaka-castle",
+  "participants": [
+   {
+    "key": "toyotomi-hideyoshi",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "hideyoshi-sword-hunt",
+  "type": "event",
+  "title": "The Sword Hunt",
+  "time": "1588-08-29",
+  "summary": "Hideyoshi ordered the farmers to hand in their swords and muskets, to be melted down into the nails and bolts of the Great Buddha at Kyoto.",
+  "importance": 6,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "toyotomi-hideyoshi",
+    "role": "ruler"
+   }
+  ],
+  "things": [
+   {
+    "key": "sword-hunt",
+    "role": "edict"
+   }
+  ]
+ },
+ {
+  "key": "expulsion-of-the-missionaries",
+  "type": "event",
+  "title": "Hideyoshi's edict against the missionaries",
+  "time": "1587-07-24",
+  "summary": "After finding that Jesuits held Nagasaki, Hideyoshi ordered the missionaries out of Japan, but did not enforce it.",
+  "importance": 5,
+  "location": "nagasaki",
+  "participants": [
+   {
+    "key": "toyotomi-hideyoshi",
+    "role": "ruler"
+   },
+   {
+    "key": "luis-frois",
+    "role": "missionary"
+   }
+  ]
+ },
+ {
+  "key": "martyrs-of-nagasaki-1597",
+  "type": "event",
+  "title": "Twenty-six martyrs of Nagasaki",
+  "time": "1597-02-05",
+  "summary": "Hideyoshi had 26 Franciscans and Japanese Christians crucified in Nagasaki.",
+  "importance": 6,
+  "location": "nagasaki",
+  "participants": [
+   {
+    "key": "toyotomi-hideyoshi",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "imjin-war",
+  "type": "event",
+  "title": "Imjin War",
+  "time": "1592-05-23..1598-12-16",
+  "summary": "Hideyoshi invaded Korea with some 160,000 men as a step towards conquering China; Ming armies helped Korea, Yi Sun-sin's fleet cut the supply lines, and the Japanese left after Hideyoshi's death.",
+  "importance": 9,
+  "location": "busan",
+  "participants": [
+   {
+    "key": "toyotomi-hideyoshi",
+    "role": "ruler",
+    "side": "Japan",
+    "outcome": "lost"
+   },
+   {
+    "key": "seonjo-of-joseon",
+    "role": "king",
+    "side": "Joseon",
+    "outcome": "won"
+   },
+   {
+    "key": "wanli-emperor",
+    "role": "emperor",
+    "side": "Ming",
+    "outcome": "won"
+   },
+   {
+    "key": "yi-sun-sin",
+    "role": "admiral",
+    "side": "Joseon",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Joseon and Ming",
+    "result": "won"
+   },
+   {
+    "name": "Japan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-hansando",
+  "type": "event",
+  "title": "Battle of Hansando",
+  "time": "1592-08-14",
+  "summary": "Yi Sun-sin lured the Japanese fleet into open water and destroyed it with a crane-wing formation and turtle ships; the Japanese lost some 59 ships.",
+  "importance": 7,
+  "location": "hansando",
+  "parent": "imjin-war",
+  "participants": [
+   {
+    "key": "yi-sun-sin",
+    "role": "admiral",
+    "side": "Joseon",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Joseon",
+    "result": "won"
+   },
+   {
+    "name": "Japan",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "turtle-ship",
+    "role": "turtle ship"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-myeongnyang",
+  "type": "event",
+  "title": "Battle of Myeongnyang",
+  "time": "1597-10-26",
+  "summary": "With 13 ships Yi Sun-sin fought off some 133 Japanese in a narrow strait, which saved the Korean fleet.",
+  "importance": 7,
+  "location": "hansando",
+  "parent": "imjin-war",
+  "participants": [
+   {
+    "key": "yi-sun-sin",
+    "role": "admiral",
+    "side": "Joseon",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Joseon",
+    "result": "won",
+    "forces": 13
+   },
+   {
+    "name": "Japan",
+    "result": "lost",
+    "forces": 133
+   }
+  ]
+ },
+ {
+  "key": "battle-of-noryang",
+  "type": "event",
+  "title": "Battle of Noryang",
+  "time": "1598-12-16",
+  "summary": "Yi Sun-sin and the Ming admiral Chen Lin broke the retreating Japanese fleet; Yi was killed by a stray shot.",
+  "importance": 6,
+  "location": "hansando",
+  "parent": "imjin-war",
+  "participants": [
+   {
+    "key": "yi-sun-sin",
+    "role": "admiral",
+    "side": "Joseon",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Joseon and Ming",
+    "result": "won"
+   },
+   {
+    "name": "Japan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-hideyoshi",
+  "type": "event",
+  "title": "Death of Toyotomi Hideyoshi",
+  "time": "1598-09-18",
+  "summary": "Hideyoshi died at Fushimi leaving his son Hideyori, aged five, to a council of five regents, which Ieyasu soon came to dominate.",
+  "importance": 7,
+  "location": "osaka",
+  "participants": [
+   {
+    "key": "toyotomi-hideyoshi",
+    "role": "deceased"
+   },
+   {
+    "key": "tokugawa-ieyasu",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "toungoo-conquest-of-pegu",
+  "type": "event",
+  "title": "Tabinshwehti takes Pegu",
+  "time": "1539-01",
+  "summary": "Toungoo's king took Pegu, the capital of the Mon kingdom of Hanthawaddy, and moved his court there; Bayinnaung went on to take Ava in 1555.",
+  "importance": 7,
+  "location": "pegu",
+  "participants": [
+   {
+    "key": "tabinshwehti",
+    "role": "king",
+    "side": "Toungoo",
+    "outcome": "won"
+   },
+   {
+    "key": "bayinnaung",
+    "role": "general",
+    "side": "Toungoo",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Toungoo",
+    "result": "won"
+   },
+   {
+    "name": "Hanthawaddy",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "burmese-conquest-of-ayutthaya",
+  "type": "event",
+  "title": "Burmese conquest of Ayutthaya",
+  "time": "1563-12..1569-08-12",
+  "summary": "Bayinnaung's army besieged Ayutthaya and took it after a long siege and a betrayal; the Siamese king became his vassal.",
+  "importance": 8,
+  "location": "ayutthaya",
+  "participants": [
+   {
+    "key": "bayinnaung",
+    "role": "king",
+    "side": "Toungoo",
+    "outcome": "won"
+   },
+   {
+    "key": "maha-chakkraphat",
+    "role": "king",
+    "side": "Ayutthaya",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Toungoo",
+    "result": "won"
+   },
+   {
+    "name": "Ayutthaya",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "naresuan-declares-independence",
+  "type": "event",
+  "title": "Naresuan declares Ayutthaya independent",
+  "time": "1584-05-03",
+  "summary": "Naresuan refused to join Nanda Bayin's war and declared Ayutthaya's independence at Chiang Mai.",
+  "importance": 7,
+  "location": "ayutthaya",
+  "participants": [
+   {
+    "key": "naresuan",
+    "role": "king"
+   },
+   {
+    "key": "nanda-bayin",
+    "role": "overlord"
+   }
+  ]
+ },
+ {
+  "key": "elephant-duel-of-nong-sarai",
+  "type": "event",
+  "title": "Elephant duel at Nong Sarai",
+  "time": "1593-01-18",
+  "summary": "By tradition, Naresuan killed the Burmese crown prince Minchit Sra in a duel on elephants.",
+  "importance": 6,
+  "status": "draft",
+  "location": "ayutthaya",
+  "participants": [
+   {
+    "key": "naresuan",
+    "role": "king",
+    "side": "Ayutthaya",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ayutthaya",
+    "result": "won"
+   },
+   {
+    "name": "Toungoo",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "mac-usurpation",
+  "type": "event",
+  "title": "Mạc Đăng Dung takes the throne",
+  "time": "1527-06-25",
+  "summary": "The general Mạc Đăng Dung deposed the Lê emperor and founded the Mạc dynasty, which was resisted by the Lê loyalists in the south.",
+  "importance": 6,
+  "location": "thang-long",
+  "participants": [
+   {
+    "key": "mac-dang-dung",
+    "role": "usurper"
+   }
+  ]
+ },
+ {
+  "key": "nguyen-hoang-goes-south",
+  "type": "event",
+  "title": "Nguyễn Hoàng goes south",
+  "time": "1558",
+  "summary": "Nguyễn Hoàng asked to govern Thuận Hóa and began the southern state of the Nguyễn lords.",
+  "importance": 5,
+  "location": "hue-phu-xuan",
+  "participants": [
+   {
+    "key": "nguyen-hoang",
+    "role": "governor"
+   }
+  ]
+ },
+ {
+  "key": "magellan-circumnavigation",
+  "type": "event",
+  "title": "Magellan–Elcano circumnavigation",
+  "time": "1519-09-30..1522-09-16",
+  "summary": "Five ships left Spain under Magellan; the fleet passed the strait that bears his name, crossed the Pacific, lost its captain at Mactan and returned with one ship, the Victoria under Elcano, after the first voyage around the world.",
+  "importance": 10,
+  "location": "pacific-ocean",
+  "participants": [
+   {
+    "key": "ferdinand-magellan",
+    "role": "captain"
+   },
+   {
+    "key": "juan-sebastian-elcano",
+    "role": "captain"
+   },
+   {
+    "key": "charles-v-hre",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "galleon",
+    "role": "ship"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mactan",
+  "type": "event",
+  "title": "Battle of Mactan",
+  "time": "1521-05-07",
+  "summary": "Magellan died in a fight with the warriors of Lapulapu on the beach of Mactan.",
+  "importance": 6,
+  "location": "mactan",
+  "parent": "magellan-circumnavigation",
+  "participants": [
+   {
+    "key": "ferdinand-magellan",
+    "role": "commander",
+    "side": "Spain",
+    "outcome": "lost"
+   },
+   {
+    "key": "lapu-lapu",
+    "role": "chieftain",
+    "side": "Mactan",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mactan",
+    "result": "won"
+   },
+   {
+    "name": "Spanish",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "spanish-founding-of-manila",
+  "type": "event",
+  "title": "Founding of Spanish Manila",
+  "time": "1571-07-04",
+  "summary": "Legazpi took Manila from its Muslim rulers and made it the capital of the Philippines and the western end of the galleon trade to Acapulco.",
+  "importance": 7,
+  "location": "manila",
+  "participants": [
+   {
+    "key": "miguel-lopez-de-legazpi",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "manila-galleon-trade",
+  "type": "event",
+  "title": "Manila galleon trade",
+  "time": "1565-10-18..",
+  "summary": "Annual sailings of Spanish galleons between Manila and Acapulco carried Mexican silver to Asia and Chinese silk and porcelain to the Americas.",
+  "importance": 7,
+  "location": "pacific-ocean",
+  "participants": [
+   {
+    "key": "miguel-lopez-de-legazpi",
+    "role": "founder"
+   }
+  ],
+  "things": [
+   {
+    "key": "galleon",
+    "role": "ship"
+   }
+  ]
+ },
+ {
+  "key": "shimbra-kure",
+  "type": "event",
+  "title": "Battle of Shimbra Kure",
+  "time": "1529-03-17",
+  "summary": "Imam Ahmad ibn Ibrahim al-Ghazi defeated the army of Lebna Dengel, and went on to conquer most of the Ethiopian highlands.",
+  "importance": 6,
+  "location": "aksum-highlands",
+  "parent": "ethiopian-adal-war",
+  "participants": [
+   {
+    "key": "ahmad-gragn",
+    "role": "imam",
+    "side": "Adal",
+    "outcome": "won"
+   },
+   {
+    "key": "lebna-dengel",
+    "role": "emperor",
+    "side": "Ethiopia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Adal",
+    "result": "won"
+   },
+   {
+    "name": "Ethiopia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ethiopian-adal-war",
+  "type": "event",
+  "title": "Ethiopian–Adal War",
+  "time": "1529..1543-03-03",
+  "summary": "Holy war of Imam Ahmad 'Gragn' of Adal, helped by Ottoman muskets, which devastated Ethiopia until the emperor and the Portuguese defeated him.",
+  "importance": 8,
+  "location": "aksum-highlands",
+  "participants": [
+   {
+    "key": "ahmad-gragn",
+    "role": "imam",
+    "side": "Adal",
+    "outcome": "lost"
+   },
+   {
+    "key": "lebna-dengel",
+    "role": "emperor",
+    "side": "Ethiopia",
+    "outcome": "won"
+   },
+   {
+    "key": "gelawdewos",
+    "role": "emperor",
+    "side": "Ethiopia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ethiopia and Portugal",
+    "result": "won"
+   },
+   {
+    "name": "Adal",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-wayna-daga",
+  "type": "event",
+  "title": "Battle of Wayna Daga",
+  "time": "1543-03-03",
+  "summary": "A force of 400 Portuguese musketeers helped Gelawdewos to defeat Ahmad Gragn, who was killed by a shot.",
+  "importance": 6,
+  "location": "lake-tana",
+  "parent": "ethiopian-adal-war",
+  "participants": [
+   {
+    "key": "gelawdewos",
+    "role": "emperor",
+    "side": "Ethiopia",
+    "outcome": "won"
+   },
+   {
+    "key": "ahmad-gragn",
+    "role": "imam",
+    "side": "Adal",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ethiopia and Portugal",
+    "result": "won"
+   },
+   {
+    "name": "Adal",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "afonso-i-of-kongo-letters",
+  "type": "event",
+  "title": "Afonso I's letters on the slave trade",
+  "time": "1526",
+  "summary": "Afonso I of Kongo wrote to John III of Portugal that the trade in captives was depopulating his kingdom and that merchants bought free people.",
+  "importance": 6,
+  "location": "mbanza-kongo",
+  "participants": [
+   {
+    "key": "afonso-i-of-kongo",
+    "role": "king"
+   },
+   {
+    "key": "john-iii-of-portugal",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "asiento-of-1518",
+  "type": "event",
+  "title": "First licence for the Atlantic slave trade",
+  "time": "1518-08-28",
+  "summary": "Charles I of Spain licensed the shipment of 4,000 enslaved Africans directly from Africa to the Spanish colonies.",
+  "importance": 6,
+  "location": "seville",
+  "participants": [
+   {
+    "key": "charles-v-hre",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tadla-1554",
+  "type": "event",
+  "title": "Battle of Tadla",
+  "time": "1554",
+  "summary": "The Saadian forces beat the Wattasids at the river Wadi al-Abid and took Fez, which ended the Wattasid line.",
+  "importance": 5,
+  "location": "fez",
+  "participants": [
+   {
+    "key": "muhammad-al-shaykh-saadi",
+    "role": "sultan",
+    "side": "Saadians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Saadians",
+    "result": "won"
+   },
+   {
+    "name": "Wattasids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tondibi",
+  "type": "event",
+  "title": "Battle of Tondibi",
+  "time": "1591-03-13",
+  "summary": "Judar Pasha's Moroccan army of about 4,000 men, with arquebuses and cannon, scattered the much larger Songhai army near Gao, and the empire of Songhai fell.",
+  "importance": 8,
+  "location": "tondibi",
+  "participants": [
+   {
+    "key": "judar-pasha",
+    "role": "commander",
+    "side": "Morocco",
+    "outcome": "won"
+   },
+   {
+    "key": "askia-ishaq-ii",
+    "role": "emperor",
+    "side": "Songhai",
+    "outcome": "lost"
+   },
+   {
+    "key": "ahmad-al-mansur",
+    "role": "sultan",
+    "side": "Morocco"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Morocco",
+    "result": "won",
+    "forces": 4000
+   },
+   {
+    "name": "Songhai",
+    "result": "lost",
+    "forces": 30000
+   }
+  ]
+ },
+ {
+  "key": "moroccan-conquest-of-timbuktu",
+  "type": "event",
+  "title": "Moroccan occupation of Timbuktu and Gao",
+  "time": "1591-05",
+  "summary": "Judar took Gao and Timbuktu, where the scholar Ahmad Baba was deported to Marrakesh.",
+  "importance": 6,
+  "location": "timbuktu",
+  "participants": [
+   {
+    "key": "judar-pasha",
+    "role": "commander",
+    "side": "Morocco",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Morocco",
+    "result": "won"
+   },
+   {
+    "name": "Songhai",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "idris-alooma-reforms",
+  "type": "event",
+  "title": "Reign of Idris Alooma",
+  "time": "c.1564..c.1596",
+  "summary": "Mai Idris Alooma brought Bornu to its height with firearms from the Ottomans of Tripoli, brick forts, Islamic courts and a pilgrimage to Mecca.",
+  "importance": 6,
+  "location": "ngazargamu",
+  "participants": [
+   {
+    "key": "idris-alooma",
+    "role": "mai"
+   }
+  ]
+ },
+ {
+  "key": "ahmad-al-mansur-reign",
+  "type": "event",
+  "title": "Reign of Ahmad al-Mansur",
+  "time": "1578-08-15..1603-08-25",
+  "summary": "After Alcácer Quibir, al-Mansur ransomed the Portuguese captives for a huge sum, built a palace at Marrakesh and ruled a rich and peaceful Morocco.",
+  "importance": 6,
+  "location": "marrakesh-saadian",
+  "participants": [
+   {
+    "key": "ahmad-al-mansur",
+    "role": "sultan"
+   }
+  ]
+ },
+ {
+  "key": "cortes-lands-in-mexico",
+  "type": "event",
+  "title": "Cortés lands on the Mexican coast",
+  "time": "1519-05-02",
+  "summary": "Cortés beached his 11 ships at what became Veracruz, founded a town with a council that elected him captain-general in defiance of Velázquez, and burned or scuttled his ships.",
+  "importance": 8,
+  "location": "veracruz",
+  "parent": "spanish-conquest-of-the-aztecs",
+  "participants": [
+   {
+    "key": "hernan-cortes",
+    "role": "captain",
+    "side": "Spanish",
+    "outcome": "won"
+   },
+   {
+    "key": "malintzin",
+    "role": "interpreter",
+    "side": "Spanish"
+   }
+  ]
+ },
+ {
+  "key": "spanish-conquest-of-the-aztecs",
+  "type": "event",
+  "title": "Spanish conquest of the Aztec empire",
+  "time": "1519-02-20..1521-08-23",
+  "summary": "A Spanish force of some 600 men with horses, guns and many thousands of Tlaxcalan, Totonac and other allies, helped by smallpox, took Tenochtitlan from the Mexica.",
+  "importance": 10,
+  "location": "valley-of-mexico",
+  "participants": [
+   {
+    "key": "hernan-cortes",
+    "role": "captain",
+    "side": "Spanish and allies",
+    "outcome": "won"
+   },
+   {
+    "key": "moctezuma-ii",
+    "role": "tlatoani",
+    "side": "Mexica",
+    "outcome": "lost"
+   },
+   {
+    "key": "cuauhtemoc",
+    "role": "tlatoani",
+    "side": "Mexica",
+    "outcome": "lost"
+   },
+   {
+    "key": "malintzin",
+    "role": "interpreter"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spaniards and allies",
+    "result": "won"
+   },
+   {
+    "name": "Mexica",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "massacre-at-the-templo-mayor",
+  "type": "event",
+  "title": "Toxcatl massacre",
+  "time": "1520-05-30",
+  "summary": "While Cortés was away, Pedro de Alvarado ordered the killing of Mexica nobles gathered at a festival at the Great Temple, which turned the city against the Spaniards.",
+  "importance": 7,
+  "location": "templo-mayor",
+  "parent": "spanish-conquest-of-the-aztecs",
+  "participants": [
+   {
+    "key": "pedro-de-alvarado",
+    "role": "commander"
+   },
+   {
+    "key": "moctezuma-ii",
+    "role": "tlatoani"
+   }
+  ]
+ },
+ {
+  "key": "death-of-moctezuma-ii",
+  "type": "event",
+  "title": "Death of Moctezuma II",
+  "time": "1520-07-09",
+  "summary": "Moctezuma died while a prisoner of the Spaniards; they said he was stoned by his own people, the Mexica that the Spaniards killed him. The date and cause are uncertain.",
+  "importance": 7,
+  "status": "draft",
+  "location": "tenochtitlan",
+  "parent": "spanish-conquest-of-the-aztecs",
+  "participants": [
+   {
+    "key": "moctezuma-ii",
+    "role": "deceased"
+   },
+   {
+    "key": "hernan-cortes",
+    "role": "captor"
+   }
+  ]
+ },
+ {
+  "key": "noche-triste",
+  "type": "event",
+  "title": "La Noche Triste",
+  "time": "1520-07-10",
+  "summary": "The Spaniards fled Tenochtitlan on a causeway at night and lost perhaps 600 of their own men and many allies, with the treasure, to the Mexica.",
+  "importance": 8,
+  "location": "noche-triste-causeway",
+  "parent": "spanish-conquest-of-the-aztecs",
+  "participants": [
+   {
+    "key": "hernan-cortes",
+    "role": "captain",
+    "side": "Spanish and allies",
+    "outcome": "lost"
+   },
+   {
+    "key": "cuitlahuac",
+    "role": "tlatoani",
+    "side": "Mexica",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mexica",
+    "result": "won"
+   },
+   {
+    "name": "Spaniards and allies",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-tenochtitlan",
+  "type": "event",
+  "title": "Siege and capture of Tenochtitlan",
+  "time": "1521-06-05..1521-08-23",
+  "summary": "Cortés besieged the island city with brigantines on the lake and some 100,000 allies; smallpox, famine and the cutting of the aqueduct brought it down after 75 days and the capture of Cuauhtémoc.",
+  "importance": 10,
+  "location": "tenochtitlan",
+  "parent": "spanish-conquest-of-the-aztecs",
+  "participants": [
+   {
+    "key": "hernan-cortes",
+    "role": "captain",
+    "side": "Spanish and allies",
+    "outcome": "won"
+   },
+   {
+    "key": "cuauhtemoc",
+    "role": "tlatoani",
+    "side": "Mexica",
+    "outcome": "lost"
+   },
+   {
+    "key": "pedro-de-alvarado",
+    "role": "captain",
+    "side": "Spanish and allies",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spaniards and allies",
+    "result": "won"
+   },
+   {
+    "name": "Mexica",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "spanish-conquest-of-michoacan",
+  "type": "event",
+  "title": "Spanish conquest of Michoacán",
+  "time": "1529-12..1530",
+  "summary": "Nuño de Guzmán took the Tarascan capital and had the cazonci Tangaxuan II executed.",
+  "importance": 5,
+  "location": "valley-of-mexico",
+  "participants": [
+   {
+    "key": "hernan-cortes",
+    "role": "conqueror"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spain",
+    "result": "won"
+   },
+   {
+    "name": "Tarascans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "spanish-conquest-of-the-incas",
+  "type": "event",
+  "title": "Spanish conquest of the Inca empire",
+  "time": "1531-12..1533-11-25",
+  "summary": "With 168 men Francisco Pizarro captured Atahualpa at Cajamarca, collected a ransom of gold and silver and executed him, and took Cusco with the help of the Incas' rivals.",
+  "importance": 9,
+  "location": "cajamarca",
+  "participants": [
+   {
+    "key": "francisco-pizarro",
+    "role": "captain",
+    "side": "Spanish",
+    "outcome": "won"
+   },
+   {
+    "key": "atahualpa",
+    "role": "emperor",
+    "side": "Incas",
+    "outcome": "lost"
+   },
+   {
+    "key": "diego-de-almagro",
+    "role": "captain",
+    "side": "Spanish",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spaniards",
+    "result": "won",
+    "forces": 168
+   },
+   {
+    "name": "Inca empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-atahualpa",
+  "type": "event",
+  "title": "Capture of Atahualpa at Cajamarca",
+  "time": "1532-11-26",
+  "summary": "Pizarro's men ambushed the emperor's litter in the plaza of Cajamarca, killed thousands of unarmed attendants and took Atahualpa prisoner.",
+  "importance": 9,
+  "location": "cajamarca",
+  "parent": "spanish-conquest-of-the-incas",
+  "participants": [
+   {
+    "key": "francisco-pizarro",
+    "role": "captain",
+    "side": "Spanish",
+    "outcome": "won"
+   },
+   {
+    "key": "atahualpa",
+    "role": "captive",
+    "side": "Incas",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-atahualpa",
+  "type": "event",
+  "title": "Execution of Atahualpa",
+  "time": "1533-08-05",
+  "summary": "After receiving the ransom the Spaniards put Atahualpa through a trial and garrotted him.",
+  "importance": 8,
+  "location": "cajamarca",
+  "parent": "spanish-conquest-of-the-incas",
+  "participants": [
+   {
+    "key": "atahualpa",
+    "role": "victim"
+   },
+   {
+    "key": "francisco-pizarro",
+    "role": "captain"
+   }
+  ]
+ },
+ {
+  "key": "inca-civil-war",
+  "type": "event",
+  "title": "Inca civil war",
+  "time": "c.1529..1532",
+  "summary": "Huáscar of Cusco and Atahualpa of Quito, sons of Huayna Capac, fought for the empire after Huayna Capac and his heir died of a disease; Atahualpa's generals won just before Pizarro arrived.",
+  "importance": 7,
+  "location": "cusco",
+  "participants": [
+   {
+    "key": "huascar",
+    "role": "emperor",
+    "side": "Cusco",
+    "outcome": "lost"
+   },
+   {
+    "key": "atahualpa",
+    "role": "emperor",
+    "side": "Quito",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Quito",
+    "result": "won"
+   },
+   {
+    "name": "Cusco",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-lima",
+  "type": "event",
+  "title": "Founding of Lima",
+  "time": "1535-01-28",
+  "summary": "Pizarro founded the 'City of Kings' on the Rímac as the capital of the new colony, near the coast.",
+  "importance": 7,
+  "location": "lima",
+  "participants": [
+   {
+    "key": "francisco-pizarro",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "manco-inca-rebellion",
+  "type": "event",
+  "title": "Manco Inca's rebellion",
+  "time": "1536-04..1537",
+  "summary": "Manco Inca rose against the Spaniards and besieged Cusco for ten months, then withdrew to Vilcabamba to keep a rebel Inca state.",
+  "importance": 7,
+  "location": "cusco",
+  "participants": [
+   {
+    "key": "manco-inca",
+    "role": "leader",
+    "side": "Incas",
+    "outcome": "lost"
+   },
+   {
+    "key": "francisco-pizarro",
+    "role": "governor",
+    "side": "Spanish",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spaniards",
+    "result": "won"
+   },
+   {
+    "name": "Incas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "almagro-pizarro-civil-wars",
+  "type": "event",
+  "title": "Civil wars of the conquistadors in Peru",
+  "time": "1537..1548",
+  "summary": "Pizarro and Almagro quarrelled over Cusco; Almagro was executed in 1538, Pizarro was murdered in Lima in 1541, and Gonzalo Pizarro rose against the New Laws, until the crown's envoy La Gasca beat him in 1548.",
+  "importance": 6,
+  "location": "cusco",
+  "participants": [
+   {
+    "key": "francisco-pizarro",
+    "role": "governor",
+    "side": "Pizarristas",
+    "outcome": "lost"
+   },
+   {
+    "key": "diego-de-almagro",
+    "role": "rival",
+    "side": "Almagristas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crown",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "new-laws-of-the-indies-issued",
+  "type": "event",
+  "title": "New Laws of the Indies",
+  "time": "1542-11-30",
+  "summary": "Charles V forbade the enslavement of the Indians and the inheritance of encomiendas, to protect the Indians from the settlers; the viceroy of Peru was nearly killed trying to enforce them and the clauses were repealed in 1545.",
+  "importance": 7,
+  "location": "seville",
+  "participants": [
+   {
+    "key": "charles-v-hre",
+    "role": "king"
+   },
+   {
+    "key": "bartolome-de-las-casas",
+    "role": "adviser"
+   }
+  ],
+  "things": [
+   {
+    "key": "new-laws-of-the-indies",
+    "role": "laws"
+   }
+  ]
+ },
+ {
+  "key": "valladolid-debate-held",
+  "type": "event",
+  "title": "Valladolid debate",
+  "time": "1550-08..1551-05",
+  "summary": "Las Casas and Sepúlveda argued before the learned of Spain whether the Indians could be made subjects by war, and neither side was declared winner.",
+  "importance": 6,
+  "location": "valladolid",
+  "participants": [
+   {
+    "key": "bartolome-de-las-casas",
+    "role": "debater"
+   }
+  ],
+  "things": [
+   {
+    "key": "valladolid-debate",
+    "role": "debate"
+   }
+  ]
+ },
+ {
+  "key": "discovery-of-potosi",
+  "type": "event",
+  "title": "Discovery of silver at Potosí",
+  "time": "1545",
+  "summary": "A silver mountain was found at Potosí in the Andes; by 1600 the town had 100,000 people and the mines had made Spain's wealth.",
+  "importance": 8,
+  "location": "potosi",
+  "participants": [
+   {
+    "key": "francisco-de-toledo",
+    "role": "viceroy"
+   }
+  ],
+  "things": [
+   {
+    "key": "silver-amalgamation-patio",
+    "role": "mercury method"
+   }
+  ]
+ },
+ {
+  "key": "toledo-organises-peru",
+  "type": "event",
+  "title": "Viceroy Toledo's reforms",
+  "time": "1569..1581",
+  "summary": "Toledo moved Indians into reducciones, set up the mita labour draft for the mines and had Tupac Amaru, the last Inca, beheaded in 1572.",
+  "importance": 6,
+  "location": "lima",
+  "participants": [
+   {
+    "key": "francisco-de-toledo",
+    "role": "viceroy"
+   }
+  ]
+ },
+ {
+  "key": "conquest-of-vilcabamba",
+  "type": "event",
+  "title": "Capture of Vilcabamba",
+  "time": "1572-07-04",
+  "summary": "A Spanish force took the rebel Inca capital in the mountains and captured Tupac Amaru, who was beheaded at Cusco on 24 September.",
+  "importance": 6,
+  "location": "vilcabamba",
+  "participants": [
+   {
+    "key": "tupac-amaru-i",
+    "role": "ruler",
+    "side": "Incas",
+    "outcome": "lost"
+   },
+   {
+    "key": "francisco-de-toledo",
+    "role": "viceroy",
+    "side": "Spanish",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spanish",
+    "result": "won"
+   },
+   {
+    "name": "Neo-Inca State",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "spanish-conquest-of-yucatan",
+  "type": "event",
+  "title": "Spanish conquest of Yucatán",
+  "time": "1527..1546",
+  "summary": "Francisco de Montejo and his son took 20 years to conquer the Maya of Yucatán, the last city, Tayasal, falling only in 1697.",
+  "importance": 6,
+  "location": "yucatan",
+  "participants": [
+   {
+    "key": "diego-de-landa",
+    "role": "friar"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Spanish",
+    "result": "won"
+   },
+   {
+    "name": "Maya",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-maya-books",
+  "type": "event",
+  "title": "Landa burns the Maya books",
+  "time": "1562-07-22",
+  "summary": "At Maní, Bishop Diego de Landa burned Maya codices and idols in an inquisition for idolatry; he later wrote the main account of Maya life.",
+  "importance": 5,
+  "location": "yucatan",
+  "participants": [
+   {
+    "key": "diego-de-landa",
+    "role": "friar"
+   }
+  ]
+ },
+ {
+  "key": "cartier-voyages",
+  "type": "event",
+  "title": "Cartier's voyages to the St Lawrence",
+  "time": "1534-04-30..1542",
+  "summary": "Jacques Cartier sailed to Newfoundland, up the Saint Lawrence to Stadacona (Quebec) and Hochelaga (Montreal), and claimed the land for Francis I.",
+  "importance": 6,
+  "location": "quebec",
+  "participants": [
+   {
+    "key": "jacques-cartier",
+    "role": "captain"
+   },
+   {
+    "key": "francis-i-of-france",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-st-augustine",
+  "type": "event",
+  "title": "Founding of St Augustine",
+  "time": "1565-09-18",
+  "summary": "Pedro Menéndez de Avilés founded St Augustine after killing the French Huguenots of Fort Caroline; it is the oldest continuously settled European town in the United States.",
+  "importance": 6,
+  "location": "st-augustine",
+  "participants": [
+   {
+    "key": "pedro-menendez-de-aviles",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "de-soto-expedition",
+  "type": "event",
+  "title": "De Soto's expedition",
+  "time": "1539-06-09..1542-05-31",
+  "summary": "Hernando de Soto marched across the south-east of North America with 600 men, fought the chiefdoms and died on the Mississippi.",
+  "importance": 5,
+  "location": "la-florida",
+  "participants": [
+   {
+    "key": "hernando-de-soto",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "coronado-expedition",
+  "type": "event",
+  "title": "Coronado's expedition",
+  "time": "1540-03-04..1542",
+  "summary": "Coronado led some 300 Spaniards and 1,000 Indian allies to the Zuni pueblos, the Grand Canyon and Kansas, in search of the golden Seven Cities, and found none.",
+  "importance": 5,
+  "location": "santa-fe-nm",
+  "participants": [
+   {
+    "key": "francisco-de-coronado",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "refounding-of-buenos-aires",
+  "type": "event",
+  "title": "Refounding of Buenos Aires",
+  "time": "1580-06-21",
+  "summary": "Juan de Garay refounded the city on the Río de la Plata, abandoned in 1541.",
+  "importance": 4,
+  "location": "buenos-aires",
+  "participants": [
+   {
+    "key": "juan-de-garay",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "portuguese-settlement-of-brazil",
+  "type": "event",
+  "title": "Portuguese settlement of Brazil",
+  "time": "1500-05-02..1549-04-08",
+  "summary": "After Cabral's landing, the Portuguese king divided the coast into hereditary captaincies in 1534 and in 1549 sent Tomé de Sousa as the first governor-general to Salvador; sugar and slaves followed.",
+  "importance": 7,
+  "location": "brazil",
+  "participants": [
+   {
+    "key": "pedro-alvares-cabral",
+    "role": "captain"
+   },
+   {
+    "key": "john-iii-of-portugal",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "rio-de-janeiro-founded",
+  "type": "event",
+  "title": "Founding of Rio de Janeiro",
+  "time": "1565-03-11",
+  "summary": "Portuguese founded the city on the bay of Guanabara after driving out a French colony.",
+  "importance": 5,
+  "location": "rio-de-janeiro",
+  "participants": [
+   {
+    "key": "sebastian-of-portugal",
+    "role": "crown"
+   }
+  ]
+ },
+ {
+  "key": "copernicus-publishes-de-revolutionibus",
+  "type": "event",
+  "title": "Publication of Copernicus's De revolutionibus",
+  "time": "1543-05",
+  "summary": "Copernicus's book, printed at Nuremberg, put the sun at the centre of the planetary system; he is said to have received the first copy on his deathbed.",
+  "importance": 10,
+  "location": "nuremberg",
+  "participants": [
+   {
+    "key": "nicolaus-copernicus",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "de-revolutionibus",
+    "role": "book"
+   }
+  ]
+ },
+ {
+  "key": "vesalius-fabrica",
+  "type": "event",
+  "title": "Publication of Vesalius's Fabrica",
+  "time": "1543",
+  "summary": "The Basel printer Oporinus published Vesalius's illustrated anatomy.",
+  "importance": 7,
+  "location": "basel",
+  "participants": [
+   {
+    "key": "andreas-vesalius",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "de-humani-corporis-fabrica",
+    "role": "book"
+   }
+  ]
+ },
+ {
+  "key": "painting-of-the-sistine-ceiling",
+  "type": "event",
+  "title": "Michelangelo paints the Sistine ceiling",
+  "time": "1508-05-20..1512-11-10",
+  "summary": "Julius II commissioned Michelangelo to paint the vault of the Sistine Chapel, which took four years on scaffolding.",
+  "importance": 9,
+  "location": "sistine-ceiling",
+  "participants": [
+   {
+    "key": "michelangelo",
+    "role": "painter"
+   },
+   {
+    "key": "pope-julius-ii",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "sistine-ceiling-fresco",
+    "role": "frescoes"
+   }
+  ]
+ },
+ {
+  "key": "raphael-stanze",
+  "type": "event",
+  "title": "Raphael's Stanze",
+  "time": "1508..1520-04-16",
+  "summary": "Raphael painted the Vatican apartments of Julius II and Leo X, including the School of Athens.",
+  "importance": 7,
+  "location": "rome-st-peters",
+  "participants": [
+   {
+    "key": "raphael",
+    "role": "painter"
+   },
+   {
+    "key": "pope-julius-ii",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "school-of-athens",
+    "role": "fresco"
+   }
+  ]
+ },
+ {
+  "key": "new-st-peters-begun",
+  "type": "event",
+  "title": "Foundation of the new St Peter's",
+  "time": "1506-04-28",
+  "summary": "Julius II laid the first stone of the new basilica after the plans of Bramante; the dome by Michelangelo and Della Porta was finished in 1590.",
+  "importance": 7,
+  "location": "rome-st-peters",
+  "participants": [
+   {
+    "key": "pope-julius-ii",
+    "role": "patron"
+   },
+   {
+    "key": "michelangelo",
+    "role": "architect"
+   }
+  ],
+  "things": [
+   {
+    "key": "st-peters-basilica-dome",
+    "role": "basilica"
+   }
+  ]
+ },
+ {
+  "key": "machiavelli-writes-the-prince",
+  "type": "event",
+  "title": "Machiavelli writes The Prince",
+  "time": "1513",
+  "summary": "In exile on his farm near Florence, Machiavelli wrote his handbook on rulers and dedicated it to Lorenzo de' Medici.",
+  "importance": 7,
+  "location": "florence",
+  "participants": [
+   {
+    "key": "niccolo-machiavelli",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "the-prince",
+    "role": "book"
+   }
+  ]
+ },
+ {
+  "key": "erasmus-new-testament",
+  "type": "event",
+  "title": "Erasmus's Greek New Testament",
+  "time": "1516-03",
+  "summary": "Erasmus printed at Basel the first published Greek text of the New Testament with a new Latin translation, which Luther and Tyndale used.",
+  "importance": 7,
+  "location": "basel",
+  "participants": [
+   {
+    "key": "erasmus",
+    "role": "editor"
+   }
+  ]
+ },
+ {
+  "key": "sultan-selim-takes-the-caliphate-relics",
+  "type": "event",
+  "title": "Selim receives the relics of the Prophet",
+  "time": "1517",
+  "summary": "After taking Cairo, Selim was handed the relics of the Prophet and the keys of Mecca and Medina, and the Ottoman sultans later took the title of caliph.",
+  "importance": 5,
+  "location": "cairo",
+  "participants": [
+   {
+    "key": "selim-i",
+    "role": "sultan"
+   }
+  ]
+ },
+ {
+  "key": "henry-viii-field-sack-of-boulogne",
+  "type": "event",
+  "title": "Henry VIII takes Boulogne",
+  "time": "1544-09-24",
+  "summary": "Henry VIII took Boulogne after a siege, which he had to give back in 1550.",
+  "importance": 4,
+  "location": "calais",
+  "participants": [
+   {
+    "key": "henry-viii-of-england",
+    "role": "king",
+    "side": "England",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "lost"
+   }
+  ]
  }
 ]

@@ -3097,5 +3097,197 @@
    "tenochtitlan-state"
   ],
   "event": "tepanec-war"
+ },
+ {
+  "kind": "merger",
+  "date": "1569-07-14",
+  "before": [
+   "kingdom-of-poland",
+   "grand-duchy-of-lithuania"
+  ],
+  "after": [
+   "polish-lithuanian-commonwealth"
+  ],
+  "event": "union-of-lublin"
+ },
+ {
+  "kind": "absorption",
+  "date": "1552-10-12",
+  "before": [
+   "khanate-of-kazan"
+  ],
+  "after": [
+   "tsardom-of-russia"
+  ],
+  "event": "siege-of-kazan"
+ },
+ {
+  "kind": "absorption",
+  "date": "1503",
+  "before": [
+   "aq-qoyunlu"
+  ],
+  "after": [
+   "safavid-iran"
+  ],
+  "event": "safavid-conquest-of-tabriz"
+ },
+ {
+  "kind": "succession",
+  "date": "1526-05-02",
+  "before": [
+   "delhi-sultanate"
+  ],
+  "after": [
+   "mughal-empire"
+  ],
+  "event": "first-battle-of-panipat"
+ },
+ {
+  "kind": "absorption",
+  "date": "1539-01-11",
+  "before": [
+   "hanthawaddy"
+  ],
+  "after": [
+   "toungoo-empire"
+  ],
+  "event": "toungoo-conquest-of-pegu"
+ },
+ {
+  "kind": "absorption",
+  "date": "1555-01-21",
+  "before": [
+   "ava-kingdom"
+  ],
+  "after": [
+   "toungoo-empire"
+  ],
+  "event": "toungoo-conquest-of-pegu"
+ },
+ {
+  "kind": "absorption",
+  "date": "1554-01-11",
+  "before": [
+   "wattasid-sultanate"
+  ],
+  "after": [
+   "saadian-sultanate"
+  ],
+  "event": "battle-of-tadla-1554"
+ },
+ {
+  "kind": "succession",
+  "date": "1591-03-13",
+  "before": [
+   "songhai-empire"
+  ],
+  "after": [
+   "pashalik-of-timbuktu"
+  ],
+  "event": "battle-of-tondibi"
+ },
+ {
+  "kind": "absorption",
+  "date": "1521-08-24",
+  "before": [
+   "tenochtitlan-state",
+   "texcoco-state",
+   "tlacopan-state"
+  ],
+  "after": [
+   "viceroyalty-of-new-spain"
+  ],
+  "event": "fall-of-tenochtitlan"
+ },
+ {
+  "kind": "absorption",
+  "date": "1530-01-11",
+  "before": [
+   "tarascan-state"
+  ],
+  "after": [
+   "viceroyalty-of-new-spain"
+  ],
+  "event": "spanish-conquest-of-michoacan"
+ },
+ {
+  "kind": "partition",
+  "date": "1533-11-25",
+  "before": [
+   "inca-empire"
+  ],
+  "after": [
+   "spanish-peru",
+   "neo-inca-state"
+  ],
+  "event": "spanish-conquest-of-the-incas"
+ },
+ {
+  "kind": "succession",
+  "date": "1523-01-01",
+  "before": [
+   "hospitaller-rhodes"
+  ],
+  "after": [
+   "hospitaller-malta"
+  ],
+  "event": "siege-of-rhodes-1522"
+ },
+ {
+  "kind": "absorption",
+  "date": "1517-02-02",
+  "before": [
+   "mamluk-sultanate"
+  ],
+  "after": [
+   "ottoman-beylik"
+  ],
+  "event": "ottoman-conquest-of-egypt"
+ },
+ {
+  "kind": "succession",
+  "date": "1573-08-29",
+  "before": [
+   "ashikaga-shogunate"
+  ],
+  "after": [
+   "unification-regime-of-japan"
+  ],
+  "event": "nobunaga-enters-kyoto"
+ },
+ {
+  "kind": "succession",
+  "date": "1525-04-20",
+  "before": [
+   "state-of-the-teutonic-order"
+  ],
+  "after": [
+   "duchy-of-prussia"
+  ],
+  "event": "prussian-homage"
+ },
+ {
+  "kind": "partition",
+  "date": "1581-08-05",
+  "before": [
+   "habsburg-netherlands"
+  ],
+  "after": [
+   "dutch-republic",
+   "spanish-netherlands"
+  ],
+  "event": "act-of-abjuration"
+ },
+ {
+  "kind": "succession",
+  "date": "1570-08-27",
+  "before": [
+   "eastern-hungarian-kingdom"
+  ],
+  "after": [
+   "principality-of-transylvania"
+  ],
+  "event": "treaty-of-speyer"
  }
 ]

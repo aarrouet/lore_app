@@ -7589,7 +7589,7 @@
   "key": "kingdom-of-poland",
   "type": "state",
   "title": "Kingdom of Poland",
-  "time": "1025-04-24..1795",
+  "time": "1025-04-24..1569-07-13",
   "summary": "The realm of the Piasts from Bolesław I's coronation in 1025; crowned kings were rare until 1295.",
   "importance": 7,
   "fields": {
@@ -9562,7 +9562,7 @@
   "key": "grand-duchy-of-lithuania",
   "type": "state",
   "title": "Grand Duchy of Lithuania",
-  "time": "c.1236..1795",
+  "time": "c.1236..1569-07-13",
   "summary": "Lithuanian state united by Mindaugas, pagan until 1387.",
   "importance": 8,
   "fields": {
@@ -10519,7 +10519,7 @@
   "key": "ashikaga-shogunate",
   "type": "state",
   "title": "Ashikaga shogunate",
-  "time": "1338..1573",
+  "time": "1338..1573-08-28",
   "summary": "Military government of the Ashikaga shōguns in Kyoto's Muromachi district.",
   "importance": 8,
   "fields": {
@@ -10893,7 +10893,7 @@
   "key": "tarascan-state",
   "type": "state",
   "title": "Tarascan State",
-  "time": "c.1325..1530",
+  "time": "c.1325..1530-01-10",
   "summary": "Purépecha state of Michoacán built by Tariácuri around Lake Pátzcuaro.",
   "importance": 6,
   "fields": {
@@ -10944,7 +10944,7 @@
   "key": "habsburg-netherlands",
   "type": "state",
   "title": "Habsburg Netherlands",
-  "time": "1482-04-06..1581",
+  "time": "1482-04-06..1581-08-04",
   "summary": "The Burgundian lands of the Low Countries inherited by Philip the Handsome, son of Mary of Burgundy and Maximilian of Habsburg.",
   "importance": 6,
   "fields": {
@@ -11079,7 +11079,7 @@
   "key": "khanate-of-kazan",
   "type": "state",
   "title": "Khanate of Kazan",
-  "time": "1438..1552",
+  "time": "1438..1552-10-11",
   "summary": "Tatar khanate on the middle Volga founded by Ulugh Muhammad, heir to Volga Bulgaria.",
   "importance": 6,
   "fields": {
@@ -11392,7 +11392,7 @@
   "key": "songhai-empire",
   "type": "state",
   "title": "Songhai Empire",
-  "time": "c.1430..1591",
+  "time": "c.1430..1591-03-12",
   "summary": "Empire of Gao on the Niger bend, built by Sonni Ali and organised by Askia Muhammad, the largest state of West Africa.",
   "importance": 8,
   "fields": {
@@ -11512,7 +11512,7 @@
   "key": "texcoco-state",
   "type": "city-state",
   "title": "Texcoco (Acolhua)",
-  "time": "c.1300..1521",
+  "time": "c.1300..1521-08-23",
   "summary": "Acolhua city on the east shore of Lake Texcoco, partner of Tenochtitlan in the Triple Alliance.",
   "importance": 6,
   "fields": {
@@ -11535,7 +11535,7 @@
   "key": "tlacopan-state",
   "type": "city-state",
   "title": "Tlacopan (Tepanec)",
-  "time": "1428..1521",
+  "time": "1428..1521-08-23",
   "summary": "Tepanec city that joined the Triple Alliance after the fall of Azcapotzalco.",
   "importance": 4,
   "fields": {
@@ -11558,7 +11558,7 @@
   "key": "inca-empire",
   "type": "state",
   "title": "Inca Empire (Tawantinsuyu)",
-  "time": "c.1438..1533",
+  "time": "c.1438..1533-11-24",
   "summary": "Andean empire of the 'four quarters', built by Pachacuti and his successors from Cusco, the largest state of the Americas.",
   "importance": 9,
   "fields": {
@@ -11571,6 +11571,636 @@
    ],
    "government_type": {
     "entry": "inca-imperial-state"
+   }
+  }
+ },
+ {
+  "key": "eastern-hungarian-kingdom",
+  "type": "state",
+  "title": "Eastern Hungarian Kingdom",
+  "time": "1526-11-21..1570-08-26",
+  "summary": "Kingdom of John Zápolya and his son, a rival to the Habsburg kings in the east of Hungary after Mohács, under Ottoman suzerainty and finally turned into the Principality of Transylvania.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "buda"
+     },
+     "time": "1526-11-21..1541-09-08"
+    },
+    {
+     "value": {
+      "entry": "alba-iulia"
+     },
+     "time": "1541-09-09..1570-08-26"
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "principality-of-transylvania",
+  "type": "state",
+  "title": "Principality of Transylvania",
+  "time": "1570-08-27..1711-05-01",
+  "summary": "Hungarian state of the east, a vassal of the Ottoman sultan with its own diet of Hungarian, Székely and Saxon estates, which tolerated Catholics, Lutherans, Calvinists and Unitarians.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "alba-iulia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "elective-nobles-monarchy"
+   },
+   "religion": {
+    "entry": "calvinism"
+   }
+  }
+ },
+ {
+  "key": "tsardom-of-russia",
+  "type": "state",
+  "title": "Tsardom of Russia",
+  "time": "1547-01-27..1721-10-22",
+  "summary": "Russian state of the tsars, from the coronation of Ivan IV, who took Kazan and Astrakhan, to the proclamation of the empire by Peter I.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "moscow"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "polish-lithuanian-commonwealth",
+  "type": "state",
+  "title": "Polish–Lithuanian Commonwealth",
+  "time": "1569-07-14..1795-10-24",
+  "summary": "Union of the kingdom of Poland and the grand duchy of Lithuania made at Lublin in 1569, ruled by an elected king and a diet of the nobles, one of the largest states of Europe.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "krakow"
+     },
+     "time": "1569-07-14..1596"
+    }
+   ],
+   "government_type": {
+    "entry": "elective-nobles-monarchy"
+   },
+   "religion": {
+    "entry": "tridentine-catholicism"
+   }
+  }
+ },
+ {
+  "key": "safavid-iran",
+  "type": "state",
+  "title": "Safavid Iran",
+  "time": "1501-07..1736-03-08",
+  "summary": "Persian empire founded by the Safavid Sufi order at Tabriz, which made Twelver Shi'ism the religion of Iran and fought the Ottomans and Uzbeks.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tabriz"
+     },
+     "time": "1501-07..1555"
+    },
+    {
+     "value": {
+      "entry": "qazvin"
+     },
+     "time": "1555..1598"
+    },
+    {
+     "value": {
+      "entry": "isfahan"
+     },
+     "time": "1598..1736-03-08"
+    }
+   ],
+   "government_type": {
+    "entry": "gunpowder-empire-rule"
+   },
+   "religion": {
+    "entry": "shia-islam"
+   }
+  }
+ },
+ {
+  "key": "mughal-empire",
+  "type": "state",
+  "title": "Mughal Empire",
+  "time": "1526-05-02..1857-09-21",
+  "summary": "Timurid empire in India founded by Babur after Panipat, which under Akbar and his successors ruled most of the subcontinent from Agra and Delhi.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "agra"
+     },
+     "time": "1526-05-02..1571"
+    },
+    {
+     "value": {
+      "entry": "fatehpur-sikri"
+     },
+     "time": "1571..1585"
+    },
+    {
+     "value": {
+      "entry": "lahore"
+     },
+     "time": "1585..1598"
+    },
+    {
+     "value": {
+      "entry": "agra"
+     },
+     "time": "1598..1648-04"
+    }
+   ],
+   "government_type": {
+    "entry": "gunpowder-empire-rule"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "sur-empire",
+  "type": "state",
+  "title": "Sur Empire",
+  "time": "1540-05-28..1556-11-15",
+  "summary": "Afghan empire of Sher Shah Suri and Islam Shah in northern India, which built roads, caravanserais and an administration that Akbar later took over.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "delhi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "gunpowder-empire-rule"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "ahmadnagar-sultanate",
+  "type": "state",
+  "title": "Ahmadnagar Sultanate",
+  "time": "1490-06-06..1636",
+  "summary": "Nizam Shahi sultanate of the Deccan, one of the successors of the Bahmanis.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ahmadnagar"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "bijapur-sultanate",
+  "type": "state",
+  "title": "Bijapur Sultanate",
+  "time": "1490..1686-09-12",
+  "summary": "Adil Shahi sultanate of the western Deccan, successor of the Bahmanis, famous for its architecture and music.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bijapur"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "shia-islam"
+   }
+  }
+ },
+ {
+  "key": "golconda-sultanate",
+  "type": "state",
+  "title": "Golconda Sultanate",
+  "time": "1518..1687-10-21",
+  "summary": "Qutb Shahi sultanate of Telangana, source of the Golconda diamonds, with its capital at Golconda and later Hyderabad.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "golconda"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "shia-islam"
+   }
+  }
+ },
+ {
+  "key": "toungoo-empire",
+  "type": "state",
+  "title": "Toungoo Empire",
+  "time": "1510..1599",
+  "summary": "Burmese empire founded by Tabinshwehti, which under Bayinnaung held Burma, the Shan states, Lan Na, Lan Xang and Siam, and broke up in the 1590s.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "toungoo"
+     },
+     "time": "1510..1539"
+    },
+    {
+     "value": {
+      "entry": "pegu"
+     },
+     "time": "1539..1599"
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "saadian-sultanate",
+  "type": "state",
+  "title": "Saadian Sultanate",
+  "time": "1510..1659",
+  "summary": "Sharifian dynasty from the Draa valley that united Morocco after the Wattasids, repelled the Ottomans and Portugal and conquered Songhai in 1591.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "marrakesh-saadian"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "pashalik-of-timbuktu",
+  "type": "state",
+  "title": "Pashalik of Timbuktu",
+  "time": "1591..1833",
+  "summary": "Moroccan garrison state on the Niger, ruled by pashas sent from Marrakesh, then by the descendants of the arma soldiers.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "timbuktu"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "dutch-republic",
+  "type": "state",
+  "title": "Dutch Republic",
+  "time": "1581-08-04..1795-01-19",
+  "summary": "Republic of the Seven United Provinces, which declared Philip II deposed in 1581 and became the commercial and naval power of the seventeenth century.",
+  "importance": 9,
+  "fields": {
+   "government_type": {
+    "entry": "dutch-confederal-republic"
+   },
+   "religion": {
+    "entry": "calvinism"
+   }
+  }
+ },
+ {
+  "key": "spanish-netherlands",
+  "type": "state",
+  "title": "Spanish Netherlands",
+  "time": "1581-08-04..1714-03-07",
+  "summary": "The southern Netherlands, which stayed under Philip II and his heirs after the northern provinces broke away.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "brussels"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "tridentine-catholicism"
+   }
+  }
+ },
+ {
+  "key": "viceroyalty-of-new-spain",
+  "type": "state",
+  "title": "New Spain",
+  "time": "1521-08-23..1821-09-27",
+  "summary": "Spanish possessions in Mexico and Central America, ruled by a governor and from 1535 by viceroys from Mexico City.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mexico-city"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   },
+   "religion": {
+    "entry": "tridentine-catholicism"
+   }
+  }
+ },
+ {
+  "key": "spanish-peru",
+  "type": "state",
+  "title": "Spanish Peru",
+  "time": "1533-11-24..1824-12-09",
+  "summary": "Spanish possessions in the Andes and western South America, after 1542 the Viceroyalty of Peru, with its capital at Lima and its silver at Potosí.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lima"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   },
+   "religion": {
+    "entry": "tridentine-catholicism"
+   }
+  }
+ },
+ {
+  "key": "neo-inca-state",
+  "type": "state",
+  "title": "Neo-Inca State of Vilcabamba",
+  "time": "1533-11-24..1572-10-04",
+  "summary": "Rump state of the Incas in the mountains, led by Manco Inca and his sons until the Spanish took Vilcabamba in 1572.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vilcabamba"
+     },
+     "time": "1539..1572-07-04"
+    }
+   ],
+   "government_type": {
+    "entry": "inca-imperial-state"
+   },
+   "religion": {
+    "entry": "andean-religion"
+   }
+  }
+ },
+ {
+  "key": "portuguese-india",
+  "type": "state",
+  "title": "Portuguese India (Estado da Índia)",
+  "time": "1505-04-04..1961-12-19",
+  "summary": "Chain of Portuguese forts and ports from Hormuz and Goa to Malacca and Macao, ruled by a viceroy or governor in Goa.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cochin"
+     },
+     "time": "1505-04-04..1510-12-04"
+    },
+    {
+     "value": {
+      "entry": "goa"
+     },
+     "time": "1510-12-05.."
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   },
+   "religion": {
+    "entry": "tridentine-catholicism"
+   }
+  }
+ },
+ {
+  "key": "portuguese-brazil",
+  "type": "state",
+  "title": "Portuguese Brazil",
+  "time": "1500-05-02..1815-12-16",
+  "summary": "Portuguese colony in South America, divided in 1534 into captaincies and put under a governor-general at Salvador in 1549, which lived by sugar.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "salvador-bahia"
+     },
+     "time": "1549-04-08.."
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   },
+   "religion": {
+    "entry": "tridentine-catholicism"
+   }
+  }
+ },
+ {
+  "key": "spanish-east-indies",
+  "type": "state",
+  "title": "Spanish East Indies",
+  "time": "1565-05-07..1898-12-10",
+  "summary": "Spanish colony in the Philippines founded from New Spain by Legazpi, with Manila as the western end of the galleon trade across the Pacific.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "manila"
+     },
+     "time": "1571-07-04.."
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   },
+   "religion": {
+    "entry": "tridentine-catholicism"
+   }
+  }
+ },
+ {
+  "key": "hospitaller-malta",
+  "type": "state",
+  "title": "Hospitaller Malta",
+  "time": "1523-01-01..1798-06-12",
+  "summary": "Territory of the Order of Saint John on Malta, given by Charles V in 1530, which resisted the Great Siege of 1565 and built Valletta.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "valletta"
+     },
+     "time": "1566.."
+    }
+   ],
+   "government_type": {
+    "entry": "military-order-rule"
+   },
+   "religion": {
+    "entry": "tridentine-catholicism"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-prussia",
+  "type": "state",
+  "title": "Duchy of Prussia",
+  "time": "1525-04-20..1701-01-17",
+  "summary": "Lutheran duchy made by the last grand master of the Teutonic Order, Albert of Brandenburg-Ansbach, out of the Order's Prussian lands as a fief of the Polish crown.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "konigsberg"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "lutheranism"
+   }
+  }
+ },
+ {
+  "key": "regency-of-algiers",
+  "type": "state",
+  "title": "Regency of Algiers",
+  "time": "1516..1830-07-05",
+  "summary": "Corsair state of the Barbary coast, under Ottoman suzerainty from 1519, ruled by beylerbeys, pashas and then by the janissary agha.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "algiers"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "unification-regime-of-japan",
+  "type": "state",
+  "title": "Oda–Toyotomi regime",
+  "time": "1573-08-29..1603-03-23",
+  "summary": "Regime of Oda Nobunaga and Toyotomi Hideyoshi, which brought the Japanese warlords under one authority between 1568 and 1590.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "azuchi"
+     },
+     "time": "1576..1582-07-01"
+    },
+    {
+     "value": {
+      "entry": "osaka-castle"
+     },
+     "time": "1583..1603-03-23"
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   },
+   "religion": {
+    "entry": "pure-land-buddhism"
    }
   }
  }
