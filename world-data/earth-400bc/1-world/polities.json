@@ -2793,7 +2793,7 @@
   "key": "eastern-roman-empire",
   "type": "state",
   "title": "Eastern Roman Empire",
-  "time": "395-01-18..",
+  "time": "395-01-18..1453-06-07",
   "summary": "The eastern half of the empire, ruled from Constantinople; later called the Byzantine Empire.",
   "importance": 9,
   "aliases": [
@@ -2822,7 +2822,7 @@
      "value": {
       "entry": "byzantium"
      },
-     "time": "1261-08-01.."
+     "time": "1261-08-01..1453-06-07"
     }
    ],
    "government_type": {
@@ -7566,7 +7566,7 @@
   "key": "chimu-state",
   "type": "state",
   "title": "Chimor",
-  "time": "c.900..1470",
+  "time": "c.900..c.1470",
   "summary": "Kingdom of the north coast of Peru, centred on Chan Chan.",
   "importance": 6,
   "fields": {
@@ -7969,7 +7969,7 @@
   "key": "republic-of-pisa",
   "type": "city-state",
   "title": "Republic of Pisa",
-  "time": "c.1085..1406",
+  "time": "c.1085..1406-10-17",
   "summary": "Maritime commune of Pisa, ruled by consuls from about 1085.",
   "importance": 6,
   "fields": {
@@ -8214,7 +8214,7 @@
   "key": "dai-viet",
   "type": "state",
   "title": "Đại Việt",
-  "time": "1054-11-09..1400",
+  "time": "1054-11-09..1400-03",
   "summary": "The Vietnamese empire under the name given by Lý Thánh Tông.",
   "importance": 7,
   "fields": {
@@ -8530,7 +8530,7 @@
   "key": "later-duchy-of-aquitaine",
   "type": "state",
   "title": "Duchy of Aquitaine",
-  "time": "c.927..1453",
+  "time": "c.927..1453-10-28",
   "summary": "The later duchy of the counts of Poitou, held from the French king, which passed to the Plantagenets through Eleanor (1152).",
   "importance": 6,
   "fields": {
@@ -9661,7 +9661,7 @@
   "key": "marinid-sultanate",
   "type": "state",
   "title": "Marinid Sultanate",
-  "time": "1244..1465",
+  "time": "1244..1465-05-23",
   "summary": "Zenata Berber state of Morocco that replaced the Almohads.",
   "importance": 6,
   "fields": {
@@ -9978,16 +9978,28 @@
      "value": {
       "entry": "adrianople"
      },
-     "time": "c.1369.."
+     "time": "c.1369..1453-06-06"
+    },
+    {
+     "value": {
+      "entry": "byzantium"
+     },
+     "time": "1453-06-07.."
     }
    ]
-  }
+  },
+  "aliases": [
+   {
+    "name": "Ottoman Empire",
+    "time": "1453-06-07.."
+   }
+  ]
  },
  {
   "key": "kingdom-of-cusco",
   "type": "state",
   "title": "Kingdom of Cusco",
-  "time": "c.1200..1438",
+  "time": "c.1200..c.1438",
   "summary": "Small Inca state of the Cusco valley before its expansion under Pachacuti.",
   "importance": 5,
   "fields": {
@@ -10231,7 +10243,7 @@
   "key": "despotate-of-the-morea",
   "type": "state",
   "title": "Despotate of the Morea",
-  "time": "1349..1460",
+  "time": "1349..1460-06-08",
   "summary": "Byzantine appanage of the Peloponnese ruled from Mistra by sons of the emperors.",
   "importance": 5,
   "fields": {
@@ -10451,7 +10463,14 @@
     {
      "value": {
       "entry": "jinling"
-     }
+     },
+     "time": "1368-02-08..1421-02-10"
+    },
+    {
+     "value": {
+      "entry": "dadu"
+     },
+     "time": "1421-02-11.."
     }
    ],
    "government_type": {
@@ -10888,6 +10907,670 @@
    ],
    "government_type": {
     "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "burgundian-state",
+  "type": "state",
+  "title": "Burgundian State",
+  "time": "1363-09-14..1482-04-05",
+  "summary": "Lands of the Valois dukes of Burgundy, who added Flanders, Brabant, Holland and Luxembourg to the duchy and made the richest court of Europe, until Charles the Bold fell at Nancy.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dijon"
+     },
+     "time": "1363-09-14..1420"
+    },
+    {
+     "value": {
+      "entry": "bruges"
+     },
+     "time": "1420..1482-04-05"
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "habsburg-netherlands",
+  "type": "state",
+  "title": "Habsburg Netherlands",
+  "time": "1482-04-06..1581",
+  "summary": "The Burgundian lands of the Low Countries inherited by Philip the Handsome, son of Mary of Burgundy and Maximilian of Habsburg.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "ambrosian-republic",
+  "type": "city-state",
+  "title": "Golden Ambrosian Republic",
+  "time": "1447-08-23..1450-03-06",
+  "summary": "Short-lived republic proclaimed in Milan on the death of the last Visconti duke, ended when the city surrendered to Francesco Sforza.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mediolanum"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "italian-commune"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-milan-sforza",
+  "type": "state",
+  "title": "Duchy of Milan (Sforza)",
+  "time": "1450-03-07..1535",
+  "summary": "Duchy of Francesco Sforza and his heirs, one of the five great powers of Renaissance Italy.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mediolanum"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "serbian-despotate",
+  "type": "state",
+  "title": "Serbian Despotate",
+  "time": "1402..1459-06-29",
+  "summary": "Serbian state of Stefan Lazarević and the Brankovići, vassal by turns of the Ottomans and Hungary, with its capital at Belgrade and then Smederevo.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "belgrade"
+     },
+     "time": "1404..1427"
+    },
+    {
+     "value": {
+      "entry": "smederevo"
+     },
+     "time": "1430..1459-06-29"
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "league-of-lezhe",
+  "type": "state",
+  "title": "League of Lezhë",
+  "time": "1444-03-11..1479",
+  "summary": "Alliance of Albanian lords formed at Lezhë under Skanderbeg, which held the mountains against the Ottomans for a generation.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kruje"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   }
+  }
+ },
+ {
+  "key": "crimean-khanate",
+  "type": "state",
+  "title": "Crimean Khanate",
+  "time": "1441..1783",
+  "summary": "Tatar khanate of the Giray dynasty, which broke away from the Golden Horde and became an Ottoman vassal in 1478.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "crimea"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "mongol-ulus-system"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "khanate-of-kazan",
+  "type": "state",
+  "title": "Khanate of Kazan",
+  "time": "1438..1552",
+  "summary": "Tatar khanate on the middle Volga founded by Ulugh Muhammad, heir to Volga Bulgaria.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kazan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "mongol-ulus-system"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "kara-koyunlu",
+  "type": "state",
+  "title": "Qara Qoyunlu",
+  "time": "1375..1468",
+  "summary": "Turkmen confederation of the 'black sheep', which ruled Azerbaijan, Iraq and western Iran from Tabriz.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tabriz"
+     },
+     "time": "1406..1468"
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "shia-islam"
+   }
+  }
+ },
+ {
+  "key": "aq-qoyunlu",
+  "type": "state",
+  "title": "Aq Qoyunlu",
+  "time": "1378..1503",
+  "summary": "Turkmen confederation of the 'white sheep', centred on Diyarbakır, which destroyed the Qara Qoyunlu and ruled Iran from Tabriz until the Safavids.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "amida"
+     },
+     "time": "1378..1469"
+    },
+    {
+     "value": {
+      "entry": "tabriz"
+     },
+     "time": "1469..1501"
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "wattasid-sultanate",
+  "type": "state",
+  "title": "Wattasid Sultanate",
+  "time": "1472..1554",
+  "summary": "Berber dynasty of viziers to the Marinids who took Fez in 1472.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "fes"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "adal-sultanate",
+  "type": "state",
+  "title": "Adal Sultanate",
+  "time": "1415..1577",
+  "summary": "Muslim sultanate of the Walashma dynasty in the lowlands around Zeila and Harar, successor of Ifat and enemy of Ethiopia.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "gujarat-sultanate",
+  "type": "state",
+  "title": "Gujarat Sultanate",
+  "time": "1407..1573",
+  "summary": "Rich trading sultanate of Gujarat founded by the Tughluq governor Zafar Khan.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ahmedabad"
+     },
+     "time": "1411.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "jaunpur-sultanate",
+  "type": "state",
+  "title": "Sharqi Sultanate of Jaunpur",
+  "time": "1394..1479",
+  "summary": "Sultanate of the eunuch Malik Sarwar and his heirs in the middle Ganges plain.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jaunpur"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "malwa-sultanate",
+  "type": "state",
+  "title": "Malwa Sultanate",
+  "time": "1401..1562",
+  "summary": "Sultanate of central India founded by the Ghurid governor Dilawar Khan, with its capital at Mandu.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dhar"
+     },
+     "time": "1401..1405"
+    },
+    {
+     "value": {
+      "entry": "mandu"
+     },
+     "time": "1405.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-mewar",
+  "type": "state",
+  "title": "Mewar (Sisodia)",
+  "time": "c.1326..1818",
+  "summary": "Rajput kingdom of the Sisodia ranas of Chittor.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chittor"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "dai-ngu",
+  "type": "state",
+  "title": "Đại Ngu (Hồ dynasty)",
+  "time": "1400-03..1407-06",
+  "summary": "Short-lived state of Hồ Quý Ly, who deposed the Trần and was overthrown by the Ming invasion.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thang-long"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "confucian-monarchy"
+   },
+   "religion": {
+    "entry": "neo-confucianism"
+   }
+  }
+ },
+ {
+  "key": "later-tran",
+  "type": "state",
+  "title": "Later Trần",
+  "time": "1407-10..1414",
+  "summary": "Resistance of Trần princes against the Ming occupation.",
+  "importance": 3
+ },
+ {
+  "key": "le-dai-viet",
+  "type": "state",
+  "title": "Đại Việt (Later Lê)",
+  "time": "1428-05-08..1789",
+  "summary": "Vietnamese kingdom restored by Lê Lợi after the expulsion of the Ming.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thang-long"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "confucian-monarchy"
+   },
+   "religion": {
+    "entry": "neo-confucianism"
+   }
+  }
+ },
+ {
+  "key": "ryukyu-kingdom",
+  "type": "state",
+  "title": "Ryukyu Kingdom",
+  "time": "1429..1879",
+  "summary": "Island kingdom united by Shō Hashi, which grew rich as a go-between in the trade of China, Japan, Korea and South-East Asia.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "shuri"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "demak-sultanate",
+  "type": "state",
+  "title": "Demak Sultanate",
+  "time": "c.1475..1554",
+  "summary": "First Muslim sultanate of Java, founded by Raden Patah on the north coast.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "demak"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "songhai-empire",
+  "type": "state",
+  "title": "Songhai Empire",
+  "time": "c.1430..1591",
+  "summary": "Empire of Gao on the Niger bend, built by Sonni Ali and organised by Askia Muhammad, the largest state of West Africa.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "gao-city"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "kano-kingdom",
+  "type": "city-state",
+  "title": "Kano",
+  "time": "c.999..1807",
+  "summary": "Hausa city-kingdom of the sarkis of Kano.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kano"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "bornu-sultanate",
+  "type": "state",
+  "title": "Bornu (Sayfawa)",
+  "time": "c.1380..1893",
+  "summary": "Kingdom of the Sayfawa mais after they moved west of Lake Chad from Kanem.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ngazargamu"
+     },
+     "time": "c.1472.."
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-kongo",
+  "type": "state",
+  "title": "Kingdom of Kongo",
+  "time": "c.1390..1914",
+  "summary": "Central African kingdom of the manikongo at Mbanza Kongo, south of the Congo river mouth.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mbanza-kongo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-benin",
+  "type": "state",
+  "title": "Kingdom of Benin",
+  "time": "c.1180..1897",
+  "summary": "Edo kingdom of the obas, famous for its walls and bronze-casting.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "benin-city"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "mutapa-kingdom",
+  "type": "state",
+  "title": "Kingdom of Mutapa",
+  "time": "c.1430..1760",
+  "summary": "Shona kingdom of the Zambezi plateau, successor to Great Zimbabwe, according to oral tradition founded by Nyatsimba Mutota.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "texcoco-state",
+  "type": "city-state",
+  "title": "Texcoco (Acolhua)",
+  "time": "c.1300..1521",
+  "summary": "Acolhua city on the east shore of Lake Texcoco, partner of Tenochtitlan in the Triple Alliance.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "texcoco"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "central-mexican-religion"
+   }
+  }
+ },
+ {
+  "key": "tlacopan-state",
+  "type": "city-state",
+  "title": "Tlacopan (Tepanec)",
+  "time": "1428..1521",
+  "summary": "Tepanec city that joined the Triple Alliance after the fall of Azcapotzalco.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tlacopan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "central-mexican-religion"
+   }
+  }
+ },
+ {
+  "key": "inca-empire",
+  "type": "state",
+  "title": "Inca Empire (Tawantinsuyu)",
+  "time": "c.1438..1533",
+  "summary": "Andean empire of the 'four quarters', built by Pachacuti and his successors from Cusco, the largest state of the Americas.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cusco"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "inca-imperial-state"
    }
   }
  }

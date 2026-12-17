@@ -75604,5 +75604,6999 @@
     "role": "clock"
    }
   ]
+ },
+ {
+  "key": "fifteenth-century-ad",
+  "type": "era",
+  "title": "The Fifteenth Century AD",
+  "time": "1401..1500",
+  "summary": "The century of the fall of Constantinople, the end of the Hundred Years' War, the printing press and the Italian Renaissance, the Ming treasure fleets, the Inca and Aztec empires and the first European voyages to India and the Americas.",
+  "importance": 10
+ },
+ {
+  "key": "italian-renaissance",
+  "type": "era",
+  "title": "Italian Renaissance",
+  "time": "c.1400..c.1550",
+  "summary": "Revival of classical learning and the arts in the Italian cities, from Brunelleschi and Masaccio to Leonardo and Michelangelo.",
+  "importance": 9
+ },
+ {
+  "key": "age-of-discovery",
+  "type": "era",
+  "title": "Age of Discovery",
+  "time": "1415..c.1600",
+  "summary": "The age of European voyages of exploration, from the Portuguese capture of Ceuta and the voyages along Africa to Columbus, da Gama and beyond.",
+  "importance": 9
+ },
+ {
+  "key": "ottoman-interregnum",
+  "type": "era",
+  "title": "Ottoman Interregnum",
+  "time": "1402-07-29..1413-07-14",
+  "summary": "Civil war among the sons of Bayezid I after his capture by Timur at Ankara.",
+  "importance": 6
+ },
+ {
+  "key": "sengoku-period",
+  "type": "era",
+  "title": "Sengoku period",
+  "time": "1467..1615",
+  "summary": "Japan's 'age of the warring states', from the Ōnin War to the fall of Osaka.",
+  "importance": 8
+ },
+ {
+  "key": "timurid-renaissance",
+  "type": "era",
+  "title": "Timurid Renaissance",
+  "time": "1405..1507",
+  "summary": "Flowering of Persian and Turkic arts, science and letters at the courts of Shah Rukh, Ulugh Beg and Husayn Bayqara.",
+  "importance": 7
+ },
+ {
+  "key": "conciliar-period",
+  "type": "era",
+  "title": "Conciliar period",
+  "time": "1409..1449",
+  "summary": "The decades of the councils of Pisa, Constance and Basel, when councils claimed authority over the popes.",
+  "importance": 6
+ },
+ {
+  "key": "battle-of-agincourt",
+  "type": "event",
+  "title": "Battle of Agincourt",
+  "time": "1415-11-03",
+  "summary": "Henry V's tired army of mostly archers, marching to Calais after taking Harfleur, destroyed a much larger French army on a muddy field; numbers are disputed (English c. 6,000-9,000, French perhaps 12,000-15,000 or more).",
+  "importance": 9,
+  "location": "agincourt",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "henry-v-of-england",
+    "role": "king",
+    "side": "England",
+    "outcome": "won"
+   },
+   {
+    "key": "humphrey-of-gloucester",
+    "role": "commander",
+    "side": "England",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-of-orleans",
+    "role": "commander",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won",
+    "forces": 7000
+   },
+   {
+    "name": "France",
+    "result": "lost",
+    "forces": 14000
+   }
+  ]
+ },
+ {
+  "key": "siege-of-harfleur",
+  "type": "event",
+  "title": "Siege of Harfleur",
+  "time": "1415-08-27..1415-10-01",
+  "summary": "Henry V's first conquest in France, taken after five weeks of bombardment while dysentery ravaged his army.",
+  "importance": 6,
+  "location": "harfleur",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "henry-v-of-england",
+    "role": "king",
+    "side": "England",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "conquest-of-normandy-1417",
+  "type": "event",
+  "title": "Henry V's conquest of Normandy",
+  "time": "1417-08-10..1419-01-28",
+  "summary": "Henry V landed at Touques and took Caen, Falaise and finally Rouen after a six-month siege.",
+  "importance": 7,
+  "location": "normandy",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "henry-v-of-england",
+    "role": "king",
+    "side": "England",
+    "outcome": "won"
+   },
+   {
+    "key": "john-of-bedford",
+    "role": "commander",
+    "side": "England",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-rouen",
+  "type": "event",
+  "title": "Siege of Rouen",
+  "time": "1418-08-07..1419-01-28",
+  "summary": "Henry V starved Rouen; the 'useless mouths' sent out of the town died between the walls and the English lines.",
+  "importance": 7,
+  "location": "rouen",
+  "parent": "conquest-of-normandy-1417",
+  "participants": [
+   {
+    "key": "henry-v-of-england",
+    "role": "king",
+    "side": "England",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "Rouen",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "armagnac-burgundian-civil-war",
+  "type": "event",
+  "title": "Armagnac–Burgundian civil war",
+  "time": "1407-12-02..1435-09-30",
+  "summary": "Civil war in France begun when John the Fearless had Louis of Orléans murdered in Paris; it opened France to Henry V.",
+  "importance": 7,
+  "location": "gaul",
+  "participants": [
+   {
+    "key": "john-the-fearless",
+    "role": "leader",
+    "side": "Burgundians",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-of-orleans",
+    "role": "leader",
+    "side": "Armagnacs",
+    "outcome": "lost"
+   },
+   {
+    "key": "philip-the-good",
+    "role": "leader",
+    "side": "Burgundians"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Burgundians",
+    "result": "draw"
+   },
+   {
+    "name": "Armagnacs",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-john-the-fearless",
+  "type": "event",
+  "title": "Murder of John the Fearless",
+  "time": "1419-09-19",
+  "summary": "At a meeting with the Dauphin on the bridge of Montereau, the Dauphin's men killed the duke of Burgundy, driving his son into the English alliance.",
+  "importance": 7,
+  "location": "montereau",
+  "parent": "armagnac-burgundian-civil-war",
+  "participants": [
+   {
+    "key": "john-the-fearless",
+    "role": "victim"
+   },
+   {
+    "key": "charles-vii-of-france",
+    "role": "dauphin"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-troyes-signed",
+  "type": "event",
+  "title": "Treaty of Troyes",
+  "time": "1420-05-30",
+  "summary": "Charles VI recognised Henry V as his heir and regent of France and gave him his daughter Catherine.",
+  "importance": 8,
+  "location": "troyes",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "henry-v-of-england",
+    "role": "heir"
+   },
+   {
+    "key": "charles-vi-of-france",
+    "role": "king"
+   },
+   {
+    "key": "isabeau-of-bavaria",
+    "role": "queen"
+   },
+   {
+    "key": "philip-the-good",
+    "role": "ally"
+   }
+  ],
+  "things": [
+   {
+    "key": "treaty-of-troyes",
+    "role": "treaty"
+   }
+  ],
+  "causes": [
+   "murder-of-john-the-fearless"
+  ]
+ },
+ {
+  "key": "death-of-henry-v",
+  "type": "event",
+  "title": "Death of Henry V",
+  "time": "1422-09-09",
+  "summary": "Henry V died of dysentery at Vincennes, seven weeks before Charles VI, leaving a nine-month-old son as king of England and France.",
+  "importance": 7,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "henry-v-of-england",
+    "role": "deceased"
+   },
+   {
+    "key": "henry-vi-of-england",
+    "role": "heir"
+   },
+   {
+    "key": "john-of-bedford",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-verneuil",
+  "type": "event",
+  "title": "Battle of Verneuil",
+  "time": "1424-08-26",
+  "summary": "Bedford's army destroyed a Franco-Scottish army in 'a second Agincourt'.",
+  "importance": 6,
+  "location": "normandy",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "john-of-bedford",
+    "role": "commander",
+    "side": "England",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "France and Scotland",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-orleans",
+  "type": "event",
+  "title": "Siege of Orléans",
+  "time": "1428-10-21..1429-05-17",
+  "summary": "The English siege of Orléans, key to the south of France, was broken in nine days after Joan of Arc arrived with a relief convoy.",
+  "importance": 9,
+  "location": "orleans",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "joan-of-arc",
+    "role": "leader",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "jean-de-dunois",
+    "role": "commander",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "la-hire",
+    "role": "captain",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "gilles-de-rais",
+    "role": "captain",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "john-talbot",
+    "role": "commander",
+    "side": "England",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "England",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-patay",
+  "type": "event",
+  "title": "Battle of Patay",
+  "time": "1429-06-27",
+  "summary": "French cavalry surprised the English army on the march before the archers could set their stakes; John Talbot was captured.",
+  "importance": 7,
+  "location": "patay",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "joan-of-arc",
+    "role": "leader",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "la-hire",
+    "role": "commander",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "arthur-de-richemont",
+    "role": "constable",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "john-talbot",
+    "role": "commander",
+    "side": "England",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "England",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "siege-of-orleans"
+  ]
+ },
+ {
+  "key": "coronation-of-charles-vii",
+  "type": "event",
+  "title": "Coronation of Charles VII at Reims",
+  "time": "1429-07-26",
+  "summary": "Joan of Arc led the Dauphin through English-held country to be crowned at Reims.",
+  "importance": 8,
+  "location": "reims-cathedral",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "charles-vii-of-france",
+    "role": "king"
+   },
+   {
+    "key": "joan-of-arc",
+    "role": "standard-bearer"
+   }
+  ],
+  "causes": [
+   "battle-of-patay"
+  ]
+ },
+ {
+  "key": "trial-of-joan-of-arc",
+  "type": "event",
+  "title": "Trial and burning of Joan of Arc",
+  "time": "1431-01-18..1431-06-08",
+  "summary": "Captured at Compiègne and sold to the English, Joan was tried for heresy at Rouen by Bishop Cauchon and burned in the Old Market.",
+  "importance": 9,
+  "location": "rouen",
+  "participants": [
+   {
+    "key": "joan-of-arc",
+    "role": "accused"
+   },
+   {
+    "key": "pierre-cauchon",
+    "role": "judge"
+   },
+   {
+    "key": "john-of-bedford",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-joan-at-compiegne",
+  "type": "event",
+  "title": "Capture of Joan of Arc at Compiègne",
+  "time": "1430-06-01",
+  "summary": "Joan was pulled from her horse in a sortie and taken by the Burgundians.",
+  "importance": 6,
+  "location": "compiegne",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "joan-of-arc",
+    "role": "captive"
+   },
+   {
+    "key": "philip-the-good",
+    "role": "captor"
+   }
+  ]
+ },
+ {
+  "key": "congress-of-arras",
+  "type": "event",
+  "title": "Congress of Arras",
+  "time": "1435-08-14..1435-09-30",
+  "summary": "Peace congress where Philip the Good made peace with Charles VII and abandoned the English, a week after Bedford's death.",
+  "importance": 7,
+  "location": "northern-gaul",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "philip-the-good",
+    "role": "duke"
+   },
+   {
+    "key": "charles-vii-of-france",
+    "role": "king"
+   },
+   {
+    "key": "john-of-bedford",
+    "role": "regent"
+   }
+  ],
+  "things": [
+   {
+    "key": "treaty-of-arras-1435",
+    "role": "treaty"
+   }
+  ]
+ },
+ {
+  "key": "recovery-of-paris-1436",
+  "type": "event",
+  "title": "Recovery of Paris",
+  "time": "1436-04-22",
+  "summary": "Richemont's troops entered Paris, helped by the citizens.",
+  "importance": 6,
+  "location": "lutetia",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "arthur-de-richemont",
+    "role": "constable",
+    "side": "France",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "England",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-formigny",
+  "type": "event",
+  "title": "Battle of Formigny",
+  "time": "1450-04-24",
+  "summary": "French cannon and cavalry destroyed the English relief army in Normandy, opening the way to the reconquest of the duchy.",
+  "importance": 7,
+  "location": "formigny",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "arthur-de-richemont",
+    "role": "commander",
+    "side": "France",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "England",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "cannon-in-europe",
+    "role": "field guns"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-castillon",
+  "type": "event",
+  "title": "Battle of Castillon",
+  "time": "1453-07-26",
+  "summary": "John Talbot attacked a French artillery camp and was killed with his son; Bordeaux surrendered in October and the Hundred Years' War ended in all but name.",
+  "importance": 8,
+  "location": "castillon",
+  "parent": "hundred-years-war",
+  "participants": [
+   {
+    "key": "john-talbot",
+    "role": "commander",
+    "side": "England",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "England",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "cannon-in-europe",
+    "role": "artillery park"
+   }
+  ]
+ },
+ {
+  "key": "jacques-coeur-trial",
+  "type": "event",
+  "title": "Arrest and ruin of Jacques Cœur",
+  "time": "1451-08-09..1453-06-07",
+  "summary": "The king's merchant and moneyman was arrested on a charge of poisoning Agnès Sorel and stripped of his goods.",
+  "importance": 5,
+  "location": "bourges",
+  "participants": [
+   {
+    "key": "jacques-coeur",
+    "role": "accused"
+   },
+   {
+    "key": "charles-vii-of-france",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "league-of-the-public-weal",
+  "type": "event",
+  "title": "War of the League of the Public Weal",
+  "time": "1465-03..1465-11-07",
+  "summary": "Revolt of the great lords led by Charles of Charolais against Louis XI, fought to a draw at Montlhéry.",
+  "importance": 6,
+  "location": "northern-gaul",
+  "participants": [
+   {
+    "key": "charles-the-bold",
+    "role": "leader",
+    "side": "League",
+    "outcome": "draw"
+   },
+   {
+    "key": "louis-xi-of-france",
+    "role": "king",
+    "side": "Crown",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "League",
+    "result": "draw"
+   },
+   {
+    "name": "Crown",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "burgundian-wars",
+  "type": "event",
+  "title": "Burgundian Wars",
+  "time": "1474..1477-01-14",
+  "summary": "War of the Swiss and their allies against Charles the Bold, who lost his treasure at Grandson, his army at Murten and his life at Nancy.",
+  "importance": 7,
+  "location": "alps",
+  "participants": [
+   {
+    "key": "charles-the-bold",
+    "role": "duke",
+    "side": "Burgundy",
+    "outcome": "lost"
+   },
+   {
+    "key": "louis-xi-of-france",
+    "role": "paymaster",
+    "side": "Swiss",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Swiss and Lorraine",
+    "result": "won"
+   },
+   {
+    "name": "Burgundy",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-grandson",
+  "type": "event",
+  "title": "Battle of Grandson",
+  "time": "1476-03-11",
+  "summary": "The Swiss put Charles the Bold's army to flight and took his camp with its treasure.",
+  "importance": 6,
+  "location": "grandson",
+  "parent": "burgundian-wars",
+  "participants": [
+   {
+    "key": "charles-the-bold",
+    "role": "duke",
+    "side": "Burgundy",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Swiss",
+    "result": "won"
+   },
+   {
+    "name": "Burgundy",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-murten",
+  "type": "event",
+  "title": "Battle of Murten",
+  "time": "1476-07-01",
+  "summary": "The Swiss destroyed Charles the Bold's army besieging Murten; thousands drowned in the lake.",
+  "importance": 6,
+  "location": "murten",
+  "parent": "burgundian-wars",
+  "participants": [
+   {
+    "key": "charles-the-bold",
+    "role": "duke",
+    "side": "Burgundy",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Swiss",
+    "result": "won",
+    "forces": 25000
+   },
+   {
+    "name": "Burgundy",
+    "result": "lost",
+    "forces": 20000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-nancy",
+  "type": "event",
+  "title": "Battle of Nancy",
+  "time": "1477-01-14",
+  "summary": "Charles the Bold was killed attacking the Swiss and Lorrainers before Nancy; his body was found days later in a frozen pond, and Louis XI seized the duchy of Burgundy.",
+  "importance": 8,
+  "location": "nancy",
+  "parent": "burgundian-wars",
+  "participants": [
+   {
+    "key": "charles-the-bold",
+    "role": "duke",
+    "side": "Burgundy",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Swiss and Lorraine",
+    "result": "won"
+   },
+   {
+    "name": "Burgundy",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-maximilian-and-mary",
+  "type": "event",
+  "title": "Marriage of Maximilian and Mary of Burgundy",
+  "time": "1477-08-28",
+  "summary": "Mary married Maximilian of Habsburg at Ghent, bringing the Low Countries to the Habsburgs.",
+  "importance": 7,
+  "location": "ghent",
+  "participants": [
+   {
+    "key": "maximilian-i",
+    "role": "groom"
+   },
+   {
+    "key": "mary-of-burgundy",
+    "role": "bride"
+   }
+  ],
+  "causes": [
+   "battle-of-nancy"
+  ]
+ },
+ {
+  "key": "death-of-mary-of-burgundy",
+  "type": "event",
+  "title": "Death of Mary of Burgundy",
+  "time": "1482-04-05",
+  "summary": "Mary died after a fall from her horse while hawking; her four-year-old son Philip inherited the Low Countries.",
+  "importance": 6,
+  "location": "bruges",
+  "participants": [
+   {
+    "key": "mary-of-burgundy",
+    "role": "deceased"
+   },
+   {
+    "key": "philip-the-handsome",
+    "role": "heir"
+   },
+   {
+    "key": "maximilian-i",
+    "role": "widower"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-picquigny-signed",
+  "type": "event",
+  "title": "Treaty of Picquigny",
+  "time": "1475-09-07",
+  "summary": "Edward IV, invading France as Burgundy's ally, agreed to go home for a pension from Louis XI.",
+  "importance": 5,
+  "location": "picardy",
+  "participants": [
+   {
+    "key": "edward-iv-of-england",
+    "role": "king"
+   },
+   {
+    "key": "louis-xi-of-france",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "treaty-of-picquigny",
+    "role": "treaty"
+   }
+  ]
+ },
+ {
+  "key": "italian-war-of-1494",
+  "type": "event",
+  "title": "Italian War of 1494–1495",
+  "time": "1494-09..1495-11",
+  "summary": "Charles VIII marched through Italy to take Naples with his artillery, then had to fight his way home at Fornovo against the League of Venice; it opened sixty years of Italian wars.",
+  "importance": 8,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "charles-viii-of-france",
+    "role": "king",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "ludovico-sforza",
+    "role": "ally then enemy",
+    "side": "League of Venice",
+    "outcome": "won"
+   },
+   {
+    "key": "alfonso-ii-of-naples",
+    "role": "king",
+    "side": "Naples",
+    "outcome": "lost"
+   },
+   {
+    "key": "ferdinand-ii-of-naples",
+    "role": "king",
+    "side": "Naples",
+    "outcome": "won"
+   },
+   {
+    "key": "pope-alexander-vi",
+    "role": "pope",
+    "side": "League of Venice",
+    "outcome": "won"
+   },
+   {
+    "key": "girolamo-savonarola",
+    "role": "supporter",
+    "side": "France"
+   }
+  ],
+  "sides": [
+   {
+    "name": "League of Venice",
+    "result": "won"
+   },
+   {
+    "name": "France",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-fornovo",
+  "type": "event",
+  "title": "Battle of Fornovo",
+  "time": "1495-07-15",
+  "summary": "Charles VIII's army fought its way past the League of Venice on its retreat from Naples.",
+  "importance": 6,
+  "location": "lombardy",
+  "parent": "italian-war-of-1494",
+  "participants": [
+   {
+    "key": "charles-viii-of-france",
+    "role": "king",
+    "side": "France",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "League of Venice",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-charles-viii-and-anne",
+  "type": "event",
+  "title": "Marriage of Charles VIII and Anne of Brittany",
+  "time": "1491-12-15",
+  "summary": "Anne, besieged in Rennes, married Charles VIII, binding Brittany to the French crown.",
+  "importance": 6,
+  "location": "brittany",
+  "participants": [
+   {
+    "key": "charles-viii-of-france",
+    "role": "groom"
+   },
+   {
+    "key": "anne-of-brittany",
+    "role": "bride"
+   }
+  ]
+ },
+ {
+  "key": "glyndwr-rising",
+  "type": "event",
+  "title": "Glyndŵr Rising",
+  "time": "1400-09-25..c.1415",
+  "summary": "Owain Glyndŵr proclaimed himself prince of Wales and fought the English for over a decade, holding a parliament at Machynlleth.",
+  "importance": 7,
+  "location": "wales",
+  "participants": [
+   {
+    "key": "owain-glyndwr",
+    "role": "prince",
+    "side": "Welsh",
+    "outcome": "lost"
+   },
+   {
+    "key": "henry-iv-of-england",
+    "role": "king",
+    "side": "England",
+    "outcome": "won"
+   },
+   {
+    "key": "henry-v-of-england",
+    "role": "prince",
+    "side": "England",
+    "outcome": "won"
+   },
+   {
+    "key": "henry-hotspur",
+    "role": "ally",
+    "side": "Welsh",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "England",
+    "result": "won"
+   },
+   {
+    "name": "Welsh",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-shrewsbury",
+  "type": "event",
+  "title": "Battle of Shrewsbury",
+  "time": "1403-07-30",
+  "summary": "Henry IV defeated the rebel Percies; Hotspur was killed and the young Prince Henry was wounded by an arrow in the face.",
+  "importance": 6,
+  "location": "mercia-region",
+  "parent": "glyndwr-rising",
+  "participants": [
+   {
+    "key": "henry-iv-of-england",
+    "role": "king",
+    "side": "Crown",
+    "outcome": "won"
+   },
+   {
+    "key": "henry-v-of-england",
+    "role": "prince",
+    "side": "Crown",
+    "outcome": "won"
+   },
+   {
+    "key": "henry-hotspur",
+    "role": "rebel",
+    "side": "Percies",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crown",
+    "result": "won"
+   },
+   {
+    "name": "Percies",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "oldcastle-rising",
+  "type": "event",
+  "title": "Oldcastle's Lollard rising",
+  "time": "1414-01-18..1414-01-19",
+  "summary": "A Lollard rising led by Sir John Oldcastle was crushed in St Giles's Fields.",
+  "importance": 5,
+  "location": "londinium",
+  "participants": [
+   {
+    "key": "john-oldcastle",
+    "role": "leader",
+    "side": "Lollards",
+    "outcome": "lost"
+   },
+   {
+    "key": "henry-v-of-england",
+    "role": "king",
+    "side": "Crown",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crown",
+    "result": "won"
+   },
+   {
+    "name": "Lollards",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "jack-cades-rebellion",
+  "type": "event",
+  "title": "Jack Cade's Rebellion",
+  "time": "1450-05..1450-07-21",
+  "summary": "Kentishmen under Jack Cade marched on London to protest misgovernment and losses in France.",
+  "importance": 6,
+  "location": "londinium",
+  "participants": [
+   {
+    "key": "jack-cade",
+    "role": "leader",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "henry-vi-of-england",
+    "role": "king",
+    "side": "Crown",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crown",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "wars-of-the-roses",
+  "type": "event",
+  "title": "Wars of the Roses",
+  "time": "1455-05-31..1487-06-25",
+  "summary": "Dynastic civil wars between the houses of Lancaster and York for the English crown, ended by the Tudor victory at Bosworth and Stoke.",
+  "importance": 9,
+  "location": "britannia",
+  "participants": [
+   {
+    "key": "richard-of-york",
+    "role": "claimant",
+    "side": "York",
+    "outcome": "lost"
+   },
+   {
+    "key": "henry-vi-of-england",
+    "role": "king",
+    "side": "Lancaster",
+    "outcome": "lost"
+   },
+   {
+    "key": "margaret-of-anjou",
+    "role": "queen",
+    "side": "Lancaster",
+    "outcome": "lost"
+   },
+   {
+    "key": "edward-iv-of-england",
+    "role": "king",
+    "side": "York"
+   },
+   {
+    "key": "richard-neville-warwick",
+    "role": "kingmaker",
+    "side": "York"
+   },
+   {
+    "key": "richard-iii-of-england",
+    "role": "king",
+    "side": "York",
+    "outcome": "lost"
+   },
+   {
+    "key": "henry-vii-of-england",
+    "role": "claimant",
+    "side": "Tudor",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tudor",
+    "result": "won"
+   },
+   {
+    "name": "York",
+    "result": "lost"
+   },
+   {
+    "name": "Lancaster",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "jack-cades-rebellion"
+  ]
+ },
+ {
+  "key": "first-battle-of-st-albans",
+  "type": "event",
+  "title": "First Battle of St Albans",
+  "time": "1455-05-31",
+  "summary": "Richard of York and the Nevilles fought their way into St Albans, killed the Lancastrian lords and took the king.",
+  "importance": 6,
+  "location": "st-albans",
+  "parent": "wars-of-the-roses",
+  "participants": [
+   {
+    "key": "richard-of-york",
+    "role": "commander",
+    "side": "York",
+    "outcome": "won"
+   },
+   {
+    "key": "richard-neville-warwick",
+    "role": "commander",
+    "side": "York",
+    "outcome": "won"
+   },
+   {
+    "key": "henry-vi-of-england",
+    "role": "king",
+    "side": "Lancaster",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "York",
+    "result": "won"
+   },
+   {
+    "name": "Lancaster",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-wakefield",
+  "type": "event",
+  "title": "Battle of Wakefield",
+  "time": "1461-01-08",
+  "summary": "Richard of York was killed attacking the Lancastrians from Sandal Castle; his head was set on York's walls in a paper crown.",
+  "importance": 6,
+  "location": "wakefield",
+  "parent": "wars-of-the-roses",
+  "participants": [
+   {
+    "key": "richard-of-york",
+    "role": "commander",
+    "side": "York",
+    "outcome": "lost"
+   },
+   {
+    "key": "margaret-of-anjou",
+    "role": "leader",
+    "side": "Lancaster",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Lancaster",
+    "result": "won"
+   },
+   {
+    "name": "York",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-towton",
+  "type": "event",
+  "title": "Battle of Towton",
+  "time": "1461-04-07",
+  "summary": "In a snowstorm on Palm Sunday Edward IV crushed the Lancastrians in what is often called the bloodiest battle on English soil; figures for the dead are uncertain.",
+  "importance": 8,
+  "location": "towton",
+  "parent": "wars-of-the-roses",
+  "participants": [
+   {
+    "key": "edward-iv-of-england",
+    "role": "king",
+    "side": "York",
+    "outcome": "won"
+   },
+   {
+    "key": "richard-neville-warwick",
+    "role": "commander",
+    "side": "York",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "York",
+    "result": "won"
+   },
+   {
+    "name": "Lancaster",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-barnet",
+  "type": "event",
+  "title": "Battle of Barnet",
+  "time": "1471-04-23",
+  "summary": "Edward IV, back from exile, defeated and killed Warwick in fog on Easter Sunday.",
+  "importance": 7,
+  "location": "barnet",
+  "parent": "wars-of-the-roses",
+  "participants": [
+   {
+    "key": "edward-iv-of-england",
+    "role": "king",
+    "side": "York",
+    "outcome": "won"
+   },
+   {
+    "key": "richard-iii-of-england",
+    "role": "commander",
+    "side": "York",
+    "outcome": "won"
+   },
+   {
+    "key": "richard-neville-warwick",
+    "role": "commander",
+    "side": "Lancaster",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "York",
+    "result": "won"
+   },
+   {
+    "name": "Lancaster",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tewkesbury",
+  "type": "event",
+  "title": "Battle of Tewkesbury",
+  "time": "1471-05-13",
+  "summary": "Edward IV destroyed Margaret of Anjou's army; her son Edward of Westminster was killed, and Henry VI died in the Tower soon after.",
+  "importance": 7,
+  "location": "tewkesbury",
+  "parent": "wars-of-the-roses",
+  "participants": [
+   {
+    "key": "edward-iv-of-england",
+    "role": "king",
+    "side": "York",
+    "outcome": "won"
+   },
+   {
+    "key": "richard-iii-of-england",
+    "role": "commander",
+    "side": "York",
+    "outcome": "won"
+   },
+   {
+    "key": "margaret-of-anjou",
+    "role": "queen",
+    "side": "Lancaster",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "York",
+    "result": "won"
+   },
+   {
+    "name": "Lancaster",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-bosworth",
+  "type": "event",
+  "title": "Battle of Bosworth Field",
+  "time": "1485-08-31",
+  "summary": "Henry Tudor defeated Richard III, who was killed charging at Henry when the Stanleys turned against him; it ended the Plantagenet dynasty.",
+  "importance": 9,
+  "location": "bosworth",
+  "parent": "wars-of-the-roses",
+  "participants": [
+   {
+    "key": "henry-vii-of-england",
+    "role": "claimant",
+    "side": "Tudor",
+    "outcome": "won"
+   },
+   {
+    "key": "richard-iii-of-england",
+    "role": "king",
+    "side": "York",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tudor",
+    "result": "won"
+   },
+   {
+    "name": "York",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "princes-in-the-tower",
+  "type": "event",
+  "title": "Disappearance of the Princes in the Tower",
+  "time": "1483-06..1483-09",
+  "summary": "Edward V and his brother Richard, declared illegitimate so that their uncle Richard III could take the crown, were not seen after the summer of 1483; their fate is unknown.",
+  "importance": 7,
+  "status": "draft",
+  "location": "tower-of-london",
+  "parent": "wars-of-the-roses",
+  "participants": [
+   {
+    "key": "edward-v-of-england",
+    "role": "prisoner"
+   },
+   {
+    "key": "richard-of-shrewsbury",
+    "role": "prisoner"
+   },
+   {
+    "key": "richard-iii-of-england",
+    "role": "usurper"
+   }
+  ]
+ },
+ {
+  "key": "usurpation-of-richard-iii",
+  "type": "event",
+  "title": "Usurpation of Richard III",
+  "time": "1483-07-05",
+  "summary": "The protector Richard of Gloucester took the throne after Parliament declared his nephews illegitimate.",
+  "importance": 7,
+  "location": "westminster-abbey",
+  "parent": "wars-of-the-roses",
+  "participants": [
+   {
+    "key": "richard-iii-of-england",
+    "role": "usurper"
+   },
+   {
+    "key": "edward-v-of-england",
+    "role": "deposed"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-henry-vii-and-elizabeth",
+  "type": "event",
+  "title": "Marriage of Henry VII and Elizabeth of York",
+  "time": "1486-01-27",
+  "summary": "Henry VII married Edward IV's daughter, uniting the claims of Lancaster and York.",
+  "importance": 6,
+  "location": "westminster-abbey",
+  "participants": [
+   {
+    "key": "henry-vii-of-england",
+    "role": "groom"
+   },
+   {
+    "key": "elizabeth-of-york",
+    "role": "bride"
+   }
+  ],
+  "causes": [
+   "battle-of-bosworth"
+  ]
+ },
+ {
+  "key": "caxton-press-westminster",
+  "type": "event",
+  "title": "Caxton's press at Westminster",
+  "time": "1476..1491",
+  "summary": "William Caxton set up the first printing press in England, printing Chaucer and Malory.",
+  "importance": 7,
+  "location": "westminster-abbey",
+  "participants": [
+   {
+    "key": "william-caxton",
+    "role": "printer"
+   }
+  ],
+  "things": [
+   {
+    "key": "printing-press",
+    "role": "press"
+   },
+   {
+    "key": "le-morte-darthur",
+    "role": "printed 1485"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-james-i-of-scotland",
+  "type": "event",
+  "title": "Murder of James I of Scotland",
+  "time": "1437-03-02",
+  "summary": "Conspirators led by Sir Robert Graham killed James I in the Blackfriars at Perth.",
+  "importance": 6,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "james-i-of-scotland",
+    "role": "victim"
+   },
+   {
+    "key": "james-ii-of-scotland",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "cabot-voyage-1497",
+  "type": "event",
+  "title": "John Cabot's voyage",
+  "time": "1497-05..1497-08",
+  "summary": "Sailing from Bristol for Henry VII in the Matthew, Cabot reached the coast of North America, probably Newfoundland or Cape Breton.",
+  "importance": 6,
+  "location": "atlantic-ocean",
+  "participants": [
+   {
+    "key": "john-cabot",
+    "role": "captain"
+   },
+   {
+    "key": "henry-vii-of-england",
+    "role": "sponsor"
+   }
+  ]
+ },
+ {
+  "key": "council-of-pisa",
+  "type": "event",
+  "title": "Council of Pisa",
+  "time": "1409-04-03..1409-08-16",
+  "summary": "Cardinals of both obediences deposed the rival popes and elected Alexander V, leaving three popes instead of two.",
+  "importance": 6,
+  "location": "pisa",
+  "participants": [
+   {
+    "key": "antipope-alexander-v",
+    "role": "elected"
+   },
+   {
+    "key": "pope-gregory-xii",
+    "role": "deposed"
+   },
+   {
+    "key": "jean-gerson",
+    "role": "theologian"
+   }
+  ]
+ },
+ {
+  "key": "council-of-constance",
+  "type": "event",
+  "title": "Council of Constance",
+  "time": "1414-11-14..1418-05-01",
+  "summary": "The largest council of the Middle Ages, called by John XXIII under pressure from Sigismund, which deposed or accepted the resignations of three popes, elected Martin V and ended the Western Schism, and burned Jan Hus and Jerome of Prague.",
+  "importance": 9,
+  "location": "constance",
+  "participants": [
+   {
+    "key": "sigismund-of-luxembourg",
+    "role": "protector"
+   },
+   {
+    "key": "antipope-john-xxiii",
+    "role": "deposed"
+   },
+   {
+    "key": "pope-gregory-xii",
+    "role": "resigned"
+   },
+   {
+    "key": "pope-martin-v",
+    "role": "elected"
+   },
+   {
+    "key": "jean-gerson",
+    "role": "theologian"
+   },
+   {
+    "key": "pierre-dailly",
+    "role": "cardinal"
+   },
+   {
+    "key": "jan-hus",
+    "role": "accused"
+   },
+   {
+    "key": "jerome-of-prague",
+    "role": "accused"
+   }
+  ],
+  "things": [
+   {
+    "key": "haec-sancta",
+    "role": "decree"
+   },
+   {
+    "key": "frequens",
+    "role": "decree"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-jan-hus",
+  "type": "event",
+  "title": "Burning of Jan Hus",
+  "time": "1415-07-15",
+  "summary": "Condemned by the council despite Sigismund's safe-conduct, Hus was burned at Constance and his ashes thrown in the Rhine.",
+  "importance": 9,
+  "location": "constance",
+  "parent": "council-of-constance",
+  "participants": [
+   {
+    "key": "jan-hus",
+    "role": "condemned"
+   },
+   {
+    "key": "sigismund-of-luxembourg",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-jerome-of-prague",
+  "type": "event",
+  "title": "Burning of Jerome of Prague",
+  "time": "1416-06-08",
+  "summary": "Hus's friend, who had recanted and then withdrawn his recantation, was burned at Constance.",
+  "importance": 6,
+  "location": "constance",
+  "parent": "council-of-constance",
+  "participants": [
+   {
+    "key": "jerome-of-prague",
+    "role": "condemned"
+   }
+  ]
+ },
+ {
+  "key": "election-of-martin-v",
+  "type": "event",
+  "title": "Election of Martin V",
+  "time": "1417-11-20",
+  "summary": "The council's conclave elected Oddone Colonna, ending the Western Schism.",
+  "importance": 8,
+  "location": "constance",
+  "parent": "council-of-constance",
+  "participants": [
+   {
+    "key": "pope-martin-v",
+    "role": "elected"
+   }
+  ]
+ },
+ {
+  "key": "council-of-basel",
+  "type": "event",
+  "title": "Council of Basel",
+  "time": "1431-08-01..1449-05-04",
+  "summary": "Council that reaffirmed conciliar supremacy, made the Compacts with the Hussites, deposed Eugene IV and elected Felix V; it dissolved itself at Lausanne in 1449.",
+  "importance": 7,
+  "location": "basel",
+  "participants": [
+   {
+    "key": "pope-eugene-iv",
+    "role": "opponent"
+   },
+   {
+    "key": "antipope-felix-v",
+    "role": "elected"
+   },
+   {
+    "key": "nicholas-of-cusa",
+    "role": "theologian"
+   },
+   {
+    "key": "prokop-the-great",
+    "role": "envoy"
+   }
+  ],
+  "things": [
+   {
+    "key": "compacts-of-basel",
+    "role": "agreement"
+   }
+  ]
+ },
+ {
+  "key": "council-of-florence",
+  "type": "event",
+  "title": "Council of Ferrara-Florence",
+  "time": "1438-01-17..1445",
+  "summary": "Council at which John VIII, Patriarch Joseph and the Greek bishops accepted union with Rome, proclaimed in Laetentur caeli; Mark of Ephesus refused to sign and the union was rejected at home.",
+  "importance": 8,
+  "location": "florence",
+  "participants": [
+   {
+    "key": "pope-eugene-iv",
+    "role": "pope"
+   },
+   {
+    "key": "john-viii-palaiologos",
+    "role": "emperor"
+   },
+   {
+    "key": "cardinal-bessarion",
+    "role": "Greek delegate"
+   },
+   {
+    "key": "mark-of-ephesus",
+    "role": "opponent"
+   },
+   {
+    "key": "george-gemistos-plethon",
+    "role": "Greek delegate"
+   },
+   {
+    "key": "cosimo-de-medici",
+    "role": "host"
+   }
+  ],
+  "things": [
+   {
+    "key": "laetentur-caeli",
+    "role": "bull of union"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-constantinople-jubilee-1450",
+  "type": "event",
+  "title": "Jubilee of 1450",
+  "time": "1450",
+  "summary": "Nicholas V's jubilee brought crowds to Rome; a crush on the Ponte Sant'Angelo killed about 200 pilgrims.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-nicholas-v",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "pazzi-conspiracy",
+  "type": "event",
+  "title": "Pazzi conspiracy",
+  "time": "1478-05-05",
+  "summary": "The Pazzi bankers, with the support of Sixtus IV and the archbishop of Pisa, attacked the Medici brothers at Mass in Florence Cathedral; Giuliano was killed, Lorenzo escaped and the conspirators were hanged.",
+  "importance": 8,
+  "location": "florence-cathedral",
+  "participants": [
+   {
+    "key": "giuliano-de-medici",
+    "role": "victim"
+   },
+   {
+    "key": "lorenzo-de-medici",
+    "role": "target"
+   },
+   {
+    "key": "pope-sixtus-iv",
+    "role": "backer"
+   }
+  ]
+ },
+ {
+  "key": "savonarola-in-florence",
+  "type": "event",
+  "title": "Savonarola's rule in Florence",
+  "time": "1494-11..1498-06-01",
+  "summary": "After the Medici were expelled, the Dominican Savonarola dominated Florence, preaching repentance and holding the 'bonfire of the vanities' in 1497, until he was excommunicated, tried and burned.",
+  "importance": 7,
+  "location": "florence",
+  "participants": [
+   {
+    "key": "girolamo-savonarola",
+    "role": "preacher"
+   },
+   {
+    "key": "piero-the-unfortunate",
+    "role": "expelled"
+   },
+   {
+    "key": "pope-alexander-vi",
+    "role": "opponent"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-savonarola",
+  "type": "event",
+  "title": "Execution of Savonarola",
+  "time": "1498-06-01",
+  "summary": "Savonarola and two fellow friars were hanged and burned in the Piazza della Signoria.",
+  "importance": 6,
+  "location": "florence",
+  "parent": "savonarola-in-florence",
+  "participants": [
+   {
+    "key": "girolamo-savonarola",
+    "role": "condemned"
+   },
+   {
+    "key": "pope-alexander-vi",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "election-of-alexander-vi",
+  "type": "event",
+  "title": "Election of Alexander VI",
+  "time": "1492-08-20",
+  "summary": "Rodrigo Borgia was elected pope, widely reported to have bought votes.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-alexander-vi",
+    "role": "elected"
+   }
+  ]
+ },
+ {
+  "key": "sistine-chapel-built",
+  "type": "event",
+  "title": "Building of the Sistine Chapel",
+  "time": "1473..1481",
+  "summary": "Sixtus IV built the papal chapel and had its walls painted by Botticelli, Perugino and Ghirlandaio.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-sixtus-iv",
+    "role": "patron"
+   },
+   {
+    "key": "sandro-botticelli",
+    "role": "painter"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-spanish-inquisition",
+  "type": "event",
+  "title": "Founding of the Spanish Inquisition",
+  "time": "1478-11-10",
+  "summary": "Sixtus IV's bull allowed Ferdinand and Isabella to name inquisitors; the first auto-da-fé was held at Seville in 1481.",
+  "importance": 8,
+  "location": "seville",
+  "participants": [
+   {
+    "key": "isabella-i-of-castile",
+    "role": "queen"
+   },
+   {
+    "key": "ferdinand-ii-of-aragon",
+    "role": "king"
+   },
+   {
+    "key": "pope-sixtus-iv",
+    "role": "pope"
+   }
+  ],
+  "starts": [
+   "spanish-inquisition"
+  ]
+ },
+ {
+  "key": "expulsion-of-the-jews-from-spain",
+  "type": "event",
+  "title": "Expulsion of the Jews from Spain",
+  "time": "1492-04-09..1492-08-11",
+  "summary": "Ferdinand and Isabella ordered the Jews to convert or leave; tens of thousands left for Portugal, North Africa, Italy and the Ottoman Empire. Numbers are disputed.",
+  "importance": 9,
+  "location": "castile",
+  "participants": [
+   {
+    "key": "isabella-i-of-castile",
+    "role": "queen"
+   },
+   {
+    "key": "ferdinand-ii-of-aragon",
+    "role": "king"
+   },
+   {
+    "key": "tomas-de-torquemada",
+    "role": "inquisitor"
+   },
+   {
+    "key": "isaac-abarbanel",
+    "role": "exile"
+   }
+  ],
+  "things": [
+   {
+    "key": "alhambra-decree",
+    "role": "decree"
+   }
+  ]
+ },
+ {
+  "key": "hussite-wars",
+  "type": "event",
+  "title": "Hussite Wars",
+  "time": "1419-08-08..1434-06-08",
+  "summary": "Wars of the Hussites against Sigismund and five crusades, in which Žižka's war-wagons and handguns beat the armies of the Empire.",
+  "importance": 8,
+  "location": "bohemia",
+  "participants": [
+   {
+    "key": "jan-zizka",
+    "role": "commander",
+    "side": "Hussites",
+    "outcome": "won"
+   },
+   {
+    "key": "prokop-the-great",
+    "role": "commander",
+    "side": "Hussites"
+   },
+   {
+    "key": "sigismund-of-luxembourg",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "pope-martin-v",
+    "role": "pope",
+    "side": "Crusaders",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hussites",
+    "result": "won"
+   },
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "burning-of-jan-hus"
+  ]
+ },
+ {
+  "key": "first-defenestration-of-prague",
+  "type": "event",
+  "title": "First Defenestration of Prague",
+  "time": "1419-08-08",
+  "summary": "Hussites led by the priest Jan Želivský threw the councillors of Prague's New Town from the town hall windows.",
+  "importance": 7,
+  "location": "prague",
+  "parent": "hussite-wars",
+  "participants": [
+   {
+    "key": "jan-zizka",
+    "role": "participant",
+    "side": "Hussites",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hussites",
+    "result": "won"
+   },
+   {
+    "name": "Councillors",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-vitkov-hill",
+  "type": "event",
+  "title": "Battle of Vítkov Hill",
+  "time": "1420-07-23",
+  "summary": "Žižka's men held the hill above Prague against the first crusade.",
+  "importance": 6,
+  "location": "prague",
+  "parent": "hussite-wars",
+  "participants": [
+   {
+    "key": "jan-zizka",
+    "role": "commander",
+    "side": "Hussites",
+    "outcome": "won"
+   },
+   {
+    "key": "sigismund-of-luxembourg",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hussites",
+    "result": "won"
+   },
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-domazlice",
+  "type": "event",
+  "title": "Battle of Domažlice",
+  "time": "1431-08-23",
+  "summary": "The fifth crusade fled when it heard the Hussite wagons and their song approaching.",
+  "importance": 6,
+  "location": "domazlice",
+  "parent": "hussite-wars",
+  "participants": [
+   {
+    "key": "prokop-the-great",
+    "role": "commander",
+    "side": "Hussites",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hussites",
+    "result": "won"
+   },
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lipany",
+  "type": "event",
+  "title": "Battle of Lipany",
+  "time": "1434-06-08",
+  "summary": "Moderate Utraquists and Catholics destroyed the radical Taborite army; Prokop the Great was killed.",
+  "importance": 7,
+  "location": "lipany",
+  "parent": "hussite-wars",
+  "participants": [
+   {
+    "key": "prokop-the-great",
+    "role": "commander",
+    "side": "Taborites",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Utraquists and Catholics",
+    "result": "won"
+   },
+   {
+    "name": "Taborites",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-zizka",
+  "type": "event",
+  "title": "Death of Jan Žižka",
+  "time": "1424-10-20",
+  "summary": "The blind Hussite general died of plague while besieging Přibyslav.",
+  "importance": 6,
+  "location": "bohemia",
+  "parent": "hussite-wars",
+  "participants": [
+   {
+    "key": "jan-zizka",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "election-of-george-of-podebrady",
+  "type": "event",
+  "title": "Election of George of Poděbrady",
+  "time": "1458-03-11",
+  "summary": "The Bohemian estates elected the Utraquist regent George of Poděbrady king.",
+  "importance": 6,
+  "location": "prague",
+  "participants": [
+   {
+    "key": "george-of-podebrady",
+    "role": "elected"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-grunwald",
+  "type": "event",
+  "title": "Battle of Grunwald (Tannenberg)",
+  "time": "1410-07-24",
+  "summary": "Władysław Jagiełło and Vytautas destroyed the army of the Teutonic Order; Grand Master Ulrich von Jungingen was killed. Numbers are estimates.",
+  "importance": 9,
+  "location": "grunwald",
+  "participants": [
+   {
+    "key": "jogaila",
+    "role": "king",
+    "side": "Poland and Lithuania",
+    "outcome": "won"
+   },
+   {
+    "key": "vytautas",
+    "role": "grand duke",
+    "side": "Poland and Lithuania",
+    "outcome": "won"
+   },
+   {
+    "key": "zawisza-czarny",
+    "role": "knight",
+    "side": "Poland and Lithuania",
+    "outcome": "won"
+   },
+   {
+    "key": "ulrich-von-jungingen",
+    "role": "grand master",
+    "side": "Teutonic Order",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Poland and Lithuania",
+    "result": "won",
+    "forces": 30000
+   },
+   {
+    "name": "Teutonic Order",
+    "result": "lost",
+    "forces": 20000
+   }
+  ]
+ },
+ {
+  "key": "siege-of-marienburg-1410",
+  "type": "event",
+  "title": "Siege of Marienburg",
+  "time": "1410-08-04..1410-09-28",
+  "summary": "Heinrich von Plauen held the order's castle after Grunwald.",
+  "importance": 6,
+  "location": "marienburg",
+  "participants": [
+   {
+    "key": "heinrich-von-plauen",
+    "role": "commander",
+    "side": "Teutonic Order",
+    "outcome": "won"
+   },
+   {
+    "key": "jogaila",
+    "role": "king",
+    "side": "Poland",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Teutonic Order",
+    "result": "won"
+   },
+   {
+    "name": "Poland",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "battle-of-grunwald"
+  ]
+ },
+ {
+  "key": "thirteen-years-war",
+  "type": "event",
+  "title": "Thirteen Years' War",
+  "time": "1454-02..1466-10-28",
+  "summary": "War of the Prussian League and Poland against the Teutonic Order, which lost Royal Prussia and Marienburg in the Second Peace of Thorn.",
+  "importance": 7,
+  "location": "prussia",
+  "participants": [
+   {
+    "key": "casimir-iv-jagiellon",
+    "role": "king",
+    "side": "Poland",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Poland and the Prussian League",
+    "result": "won"
+   },
+   {
+    "name": "Teutonic Order",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "second-peace-of-thorn",
+    "role": "peace"
+   }
+  ]
+ },
+ {
+  "key": "crusade-of-varna",
+  "type": "event",
+  "title": "Crusade of Varna",
+  "time": "1443..1444-11-19",
+  "summary": "Christian crusade led by Władysław III and John Hunyadi; after the 'long campaign' of 1443 and a truce, it ended in disaster at Varna.",
+  "importance": 8,
+  "location": "bulgaria-region",
+  "participants": [
+   {
+    "key": "wladyslaw-iii-of-poland",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "john-hunyadi",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "murad-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-varna",
+  "type": "event",
+  "title": "Battle of Varna",
+  "time": "1444-11-19",
+  "summary": "Murad II destroyed the crusader army; the young King Władysław III was killed charging the sultan's guard.",
+  "importance": 8,
+  "location": "varna",
+  "parent": "crusade-of-varna",
+  "participants": [
+   {
+    "key": "wladyslaw-iii-of-poland",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "john-hunyadi",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "murad-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "second-battle-of-kosovo",
+  "type": "event",
+  "title": "Second Battle of Kosovo",
+  "time": "1448-10-26..1448-10-29",
+  "summary": "Murad II defeated John Hunyadi in a three-day battle.",
+  "importance": 6,
+  "location": "kosovo-field",
+  "participants": [
+   {
+    "key": "john-hunyadi",
+    "role": "commander",
+    "side": "Hungary",
+    "outcome": "lost"
+   },
+   {
+    "key": "murad-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Hungary",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-belgrade-1456",
+  "type": "event",
+  "title": "Siege of Belgrade",
+  "time": "1456-07-13..1456-07-31",
+  "summary": "John Hunyadi and the crusade preached by John of Capistrano relieved Belgrade and wounded Mehmed II; the pope's noon bell is said to commemorate it. Both leaders died of plague weeks later.",
+  "importance": 8,
+  "location": "belgrade",
+  "participants": [
+   {
+    "key": "john-hunyadi",
+    "role": "commander",
+    "side": "Hungary",
+    "outcome": "won"
+   },
+   {
+    "key": "john-of-capistrano",
+    "role": "preacher",
+    "side": "Hungary",
+    "outcome": "won"
+   },
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "pope-callixtus-iii",
+    "role": "pope",
+    "side": "Hungary"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hungary",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "election-of-matthias-corvinus",
+  "type": "event",
+  "title": "Election of Matthias Corvinus",
+  "time": "1458-02-02",
+  "summary": "The Hungarian nobles, gathered on the frozen Danube, elected Hunyadi's fifteen-year-old son king.",
+  "importance": 7,
+  "location": "buda",
+  "participants": [
+   {
+    "key": "matthias-corvinus",
+    "role": "elected"
+   }
+  ],
+  "causes": [
+   "siege-of-belgrade-1456"
+  ]
+ },
+ {
+  "key": "matthias-conquest-of-vienna",
+  "type": "event",
+  "title": "Matthias Corvinus takes Vienna",
+  "time": "1485-06-10",
+  "summary": "Matthias took Vienna from Frederick III and made it his residence.",
+  "importance": 6,
+  "location": "vienna",
+  "participants": [
+   {
+    "key": "matthias-corvinus",
+    "role": "king",
+    "side": "Hungary",
+    "outcome": "won"
+   },
+   {
+    "key": "frederick-iii-hre",
+    "role": "emperor",
+    "side": "Austria",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hungary",
+    "result": "won"
+   },
+   {
+    "name": "Austria",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-frederick-iii",
+  "type": "event",
+  "title": "Imperial coronation of Frederick III",
+  "time": "1452-03-28",
+  "summary": "Nicholas V crowned Frederick III emperor in St Peter's, the last imperial coronation in Rome.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "frederick-iii-hre",
+    "role": "emperor"
+   },
+   {
+    "key": "pope-nicholas-v",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "diet-of-worms-1495",
+  "type": "event",
+  "title": "Diet of Worms (1495)",
+  "time": "1495-03..1495-08",
+  "summary": "Maximilian I's diet proclaimed the Eternal Public Peace and set up the Imperial Chamber Court.",
+  "importance": 6,
+  "location": "worms",
+  "participants": [
+   {
+    "key": "maximilian-i",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ankara",
+  "type": "event",
+  "title": "Battle of Ankara",
+  "time": "1402-07-29",
+  "summary": "Timur crushed the Ottoman army when the Tatars and Anatolian beyliks deserted Bayezid I, who was captured and died in captivity the next year; the Ottoman state broke up among his sons.",
+  "importance": 9,
+  "location": "ancyra",
+  "parent": "wars-of-timur",
+  "participants": [
+   {
+    "key": "timur",
+    "role": "emir",
+    "side": "Timurids",
+    "outcome": "won"
+   },
+   {
+    "key": "shah-rukh",
+    "role": "commander",
+    "side": "Timurids",
+    "outcome": "won"
+   },
+   {
+    "key": "bayezid-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "stefan-lazarevic",
+    "role": "vassal",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "suleyman-celebi",
+    "role": "prince",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "musa-celebi",
+    "role": "prince",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "mehmed-i",
+    "role": "prince",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Timurids",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ottoman-civil-war",
+  "type": "event",
+  "title": "Ottoman Interregnum civil war",
+  "time": "1402-07-29..1413-07-14",
+  "summary": "Bayezid's sons Süleyman, İsa, Musa and Mehmed fought for the Ottoman lands until Mehmed killed Musa at Çamurlu.",
+  "importance": 7,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "mehmed-i",
+    "role": "prince",
+    "side": "Mehmed",
+    "outcome": "won"
+   },
+   {
+    "key": "suleyman-celebi",
+    "role": "prince",
+    "side": "Süleyman",
+    "outcome": "lost"
+   },
+   {
+    "key": "musa-celebi",
+    "role": "prince",
+    "side": "Musa",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mehmed",
+    "result": "won"
+   },
+   {
+    "name": "Süleyman",
+    "result": "lost"
+   },
+   {
+    "name": "Musa",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "battle-of-ankara"
+  ]
+ },
+ {
+  "key": "battle-of-camurlu",
+  "type": "event",
+  "title": "Battle of Çamurlu",
+  "time": "1413-07-14",
+  "summary": "Mehmed I defeated and killed his brother Musa, reuniting the Ottoman state.",
+  "importance": 6,
+  "location": "thrace",
+  "parent": "ottoman-civil-war",
+  "participants": [
+   {
+    "key": "mehmed-i",
+    "role": "prince",
+    "side": "Mehmed",
+    "outcome": "won"
+   },
+   {
+    "key": "musa-celebi",
+    "role": "prince",
+    "side": "Musa",
+    "outcome": "lost"
+   },
+   {
+    "key": "stefan-lazarevic",
+    "role": "ally",
+    "side": "Mehmed",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mehmed",
+    "result": "won"
+   },
+   {
+    "name": "Musa",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "revolt-of-sheikh-bedreddin",
+  "type": "event",
+  "title": "Revolt of Sheikh Bedreddin",
+  "time": "1416..1420",
+  "summary": "The Sufi jurist Bedreddin and his disciples Börklüce Mustafa and Torlak Kemal led a rising of peasants, nomads and Christians preaching shared property; Bedreddin was hanged at Serres.",
+  "importance": 6,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "sheikh-bedreddin",
+    "role": "leader",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "mehmed-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-constantinople-1422",
+  "type": "event",
+  "title": "Siege of Constantinople (1422)",
+  "time": "1422-06-19..1422-09-15",
+  "summary": "Murad II besieged Constantinople in revenge for Byzantine support of a pretender, and withdrew to face a revolt by his brother.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "murad-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "manuel-ii-palaiologos",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "won"
+   },
+   {
+    "key": "john-viii-palaiologos",
+    "role": "co-emperor",
+    "side": "Byzantines",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-thessalonica-1430",
+  "type": "event",
+  "title": "Ottoman capture of Thessalonica",
+  "time": "1422-06..1430-04-07",
+  "summary": "The Venetians, who had taken over Thessalonica from the Byzantines in 1423, lost it to Murad II's assault after an eight-year blockade.",
+  "importance": 7,
+  "location": "thessalonica",
+  "participants": [
+   {
+    "key": "murad-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Venice",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "skanderbeg-revolt",
+  "type": "event",
+  "title": "Skanderbeg's rebellion",
+  "time": "1443-11..1468-01-26",
+  "summary": "George Kastrioti deserted the Ottoman army at Niš, took Krujë and with the League of Lezhë beat off Ottoman armies for twenty-five years, including two sieges by Murad II and Mehmed II.",
+  "importance": 8,
+  "location": "albania-region",
+  "participants": [
+   {
+    "key": "skanderbeg",
+    "role": "leader",
+    "side": "Albanians",
+    "outcome": "won"
+   },
+   {
+    "key": "murad-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Albanians",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "league-of-lezhe-founded",
+  "type": "event",
+  "title": "Founding of the League of Lezhë",
+  "time": "1444-03-11",
+  "summary": "Albanian lords met at Lezhë under Venetian rule and chose Skanderbeg as their commander.",
+  "importance": 6,
+  "location": "lezhe",
+  "parent": "skanderbeg-revolt",
+  "participants": [
+   {
+    "key": "skanderbeg",
+    "role": "commander"
+   }
+  ],
+  "starts": [
+   "league-of-lezhe"
+  ]
+ },
+ {
+  "key": "first-siege-of-kruje",
+  "type": "event",
+  "title": "First Siege of Krujë",
+  "time": "1450-05-23..1450-11-04",
+  "summary": "Murad II failed to take Skanderbeg's fortress.",
+  "importance": 6,
+  "location": "kruje",
+  "parent": "skanderbeg-revolt",
+  "participants": [
+   {
+    "key": "skanderbeg",
+    "role": "commander",
+    "side": "Albanians",
+    "outcome": "won"
+   },
+   {
+    "key": "murad-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "mehmed-ii",
+    "role": "prince",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Albanians",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-kruje-1478",
+  "type": "event",
+  "title": "Fourth Siege of Krujë",
+  "time": "1478-05-23..1478-06-25",
+  "summary": "Mehmed II starved Krujë into surrender ten years after Skanderbeg's death.",
+  "importance": 5,
+  "location": "kruje",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Venice and Albanians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-rumelihisari",
+  "type": "event",
+  "title": "Building of Rumelihisarı",
+  "time": "1452-04-24..1452-09-09",
+  "summary": "Mehmed II built a fortress on the European shore of the Bosporus in four and a half months to cut Constantinople off from the Black Sea.",
+  "importance": 6,
+  "location": "rumelihisari",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan"
+   },
+   {
+    "key": "zaganos-pasha",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-constantinople-1453",
+  "type": "event",
+  "title": "Siege of Constantinople (1453)",
+  "time": "1453-04-15..1453-06-07",
+  "summary": "Mehmed II took Constantinople after a 53-day siege, bombarding the land walls with Orban's great guns and dragging ships overland into the Golden Horn; Constantine XI died in the final assault and the Eastern Roman Empire ended. Numbers are estimates (Ottomans perhaps 50,000-80,000; defenders about 7,000).",
+  "importance": 10,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "zaganos-pasha",
+    "role": "commander",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "candarli-halil-pasha",
+    "role": "grand vizier",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "orban",
+    "role": "gunfounder",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "constantine-xi-palaiologos",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "lost"
+   },
+   {
+    "key": "giovanni-giustiniani",
+    "role": "commander",
+    "side": "Byzantines",
+    "outcome": "lost"
+   },
+   {
+    "key": "loukas-notaras",
+    "role": "megas doux",
+    "side": "Byzantines",
+    "outcome": "lost"
+   },
+   {
+    "key": "george-sphrantzes",
+    "role": "official",
+    "side": "Byzantines",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won",
+    "forces": 60000
+   },
+   {
+    "name": "Byzantines",
+    "result": "lost",
+    "forces": 7000
+   }
+  ],
+  "things": [
+   {
+    "key": "cannon-in-europe",
+    "role": "Orban's bombards"
+   }
+  ],
+  "causes": [
+   "building-of-rumelihisari"
+  ]
+ },
+ {
+  "key": "gennadios-made-patriarch",
+  "type": "event",
+  "title": "Gennadios Scholarios made patriarch",
+  "time": "1454-01-15",
+  "summary": "Mehmed II installed the anti-unionist monk Gennadios as patriarch, head of the Orthodox community of his empire.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "gennadios-scholarios",
+    "role": "patriarch"
+   },
+   {
+    "key": "mehmed-ii",
+    "role": "sultan"
+   }
+  ],
+  "causes": [
+   "siege-of-constantinople-1453"
+  ]
+ },
+ {
+  "key": "execution-of-candarli-halil",
+  "type": "event",
+  "title": "Execution of Çandarlı Halil Pasha",
+  "time": "1453-06",
+  "summary": "Mehmed II executed his grand vizier, who had opposed the siege, and gave the office to men of slave origin.",
+  "importance": 5,
+  "location": "adrianople",
+  "participants": [
+   {
+    "key": "candarli-halil-pasha",
+    "role": "condemned"
+   },
+   {
+    "key": "mehmed-ii",
+    "role": "sultan"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-smederevo",
+  "type": "event",
+  "title": "Ottoman capture of Smederevo",
+  "time": "1459-06-29",
+  "summary": "The Serbian capital surrendered to Mehmed II, ending the Serbian Despotate.",
+  "importance": 6,
+  "location": "smederevo",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "mahmud-pasha-angelovic",
+    "role": "grand vizier",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "stephen-tomasevic",
+    "role": "despot",
+    "side": "Serbia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Serbia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-trebizond",
+  "type": "event",
+  "title": "Ottoman capture of Trebizond",
+  "time": "1461-07..1461-08-24",
+  "summary": "David Komnenos surrendered Trebizond to Mehmed II, ending the last Byzantine successor state.",
+  "importance": 6,
+  "location": "trebizond",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "mahmud-pasha-angelovic",
+    "role": "commander",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "david-of-trebizond",
+    "role": "emperor",
+    "side": "Trebizond",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Trebizond",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "night-attack-at-targoviste",
+  "type": "event",
+  "title": "Night Attack at Târgoviște",
+  "time": "1462-06-26",
+  "summary": "Vlad III raided Mehmed II's camp at night trying to kill the sultan; Mehmed then found the 'forest of the impaled' before Târgoviște and put Radu on the throne.",
+  "importance": 7,
+  "location": "targoviste",
+  "participants": [
+   {
+    "key": "vlad-the-impaler",
+    "role": "voivode",
+    "side": "Wallachia",
+    "outcome": "lost"
+   },
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "radu-the-handsome",
+    "role": "pretender",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Wallachia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ottoman-conquest-of-bosnia",
+  "type": "event",
+  "title": "Ottoman conquest of Bosnia",
+  "time": "1463-05..1463-06",
+  "summary": "Mehmed II overran Bosnia and had its last king, Stephen Tomašević, beheaded at Jajce.",
+  "importance": 6,
+  "location": "bosnia",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "stephen-tomasevic",
+    "role": "king",
+    "side": "Bosnia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Bosnia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ottoman-venetian-war-1463",
+  "type": "event",
+  "title": "Ottoman–Venetian War",
+  "time": "1463..1479-02-03",
+  "summary": "Long war in which Venice lost Negroponte, Lemnos and Shkodër and agreed to pay a yearly tribute for its trade.",
+  "importance": 7,
+  "location": "aegean-sea",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Venice",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-negroponte",
+  "type": "event",
+  "title": "Siege of Negroponte",
+  "time": "1470-06-24..1470-07-21",
+  "summary": "Mehmed II took the Venetian island fortress of Chalcis.",
+  "importance": 6,
+  "location": "chalcis",
+  "parent": "ottoman-venetian-war-1463",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "mahmud-pasha-angelovic",
+    "role": "commander",
+    "side": "Ottomans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Venice",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-otlukbeli",
+  "type": "event",
+  "title": "Battle of Otlukbeli",
+  "time": "1473-08-20",
+  "summary": "Mehmed II's guns and janissaries defeated Uzun Hasan of the Aq Qoyunlu, ending his alliance with Venice.",
+  "importance": 7,
+  "location": "otlukbeli",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "bayezid-ii",
+    "role": "prince",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "uzun-hasan",
+    "role": "sultan",
+    "side": "Aq Qoyunlu",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Aq Qoyunlu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-vaslui",
+  "type": "event",
+  "title": "Battle of Vaslui",
+  "time": "1475-01-19",
+  "summary": "Stephen the Great lured a much larger Ottoman army into fog and marshes and destroyed it.",
+  "importance": 7,
+  "location": "vaslui",
+  "participants": [
+   {
+    "key": "stephen-the-great",
+    "role": "voivode",
+    "side": "Moldavia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Moldavia",
+    "result": "won",
+    "forces": 40000
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost",
+    "forces": 120000
+   }
+  ]
+ },
+ {
+  "key": "ottoman-capture-of-caffa",
+  "type": "event",
+  "title": "Ottoman capture of Caffa",
+  "time": "1475-06-15",
+  "summary": "Gedik Ahmed Pasha took the Genoese colonies of the Crimea; the khan Mengli Giray became an Ottoman vassal.",
+  "importance": 6,
+  "location": "caffa",
+  "participants": [
+   {
+    "key": "gedik-ahmed-pasha",
+    "role": "commander",
+    "side": "Ottomans",
+    "outcome": "won"
+   },
+   {
+    "key": "mengli-giray",
+    "role": "khan",
+    "side": "Crimea"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ottomans",
+    "result": "won"
+   },
+   {
+    "name": "Genoa",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-rhodes-1480",
+  "type": "event",
+  "title": "Siege of Rhodes (1480)",
+  "time": "1480-06-01..1480-08-26",
+  "summary": "The Knights of St John under Pierre d'Aubusson beat off Mesih Pasha's assault.",
+  "importance": 6,
+  "location": "rhodes-castle",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Hospitallers",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ottoman-invasion-of-otranto",
+  "type": "event",
+  "title": "Ottoman capture of Otranto",
+  "time": "1480-08-06..1481-09-19",
+  "summary": "Gedik Ahmed Pasha landed in Apulia, stormed Otranto and killed hundreds of its citizens; the city was retaken after Mehmed II's death.",
+  "importance": 7,
+  "location": "otranto",
+  "participants": [
+   {
+    "key": "gedik-ahmed-pasha",
+    "role": "commander",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "mehmed-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "alfonso-ii-of-naples",
+    "role": "prince",
+    "side": "Naples",
+    "outcome": "won"
+   },
+   {
+    "key": "ferrante-of-naples",
+    "role": "king",
+    "side": "Naples",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Naples",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-mehmed-ii",
+  "type": "event",
+  "title": "Death of Mehmed II",
+  "time": "1481-05-12",
+  "summary": "Mehmed II died on campaign in Anatolia, perhaps poisoned; his sons Bayezid and Cem fought for the throne.",
+  "importance": 7,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "deceased"
+   },
+   {
+    "key": "bayezid-ii",
+    "role": "heir"
+   },
+   {
+    "key": "cem-sultan",
+    "role": "rival"
+   }
+  ]
+ },
+ {
+  "key": "cem-sultan-exile",
+  "type": "event",
+  "title": "Exile of Cem Sultan",
+  "time": "1482..1495-03-06",
+  "summary": "Beaten by his brother, Cem fled to the Knights of Rhodes, who kept him as a hostage paid for by Bayezid; he died in Naples in the hands of Charles VIII.",
+  "importance": 6,
+  "location": "rhodes",
+  "participants": [
+   {
+    "key": "cem-sultan",
+    "role": "exile"
+   },
+   {
+    "key": "bayezid-ii",
+    "role": "sultan"
+   },
+   {
+    "key": "pope-innocent-viii",
+    "role": "keeper"
+   },
+   {
+    "key": "charles-viii-of-france",
+    "role": "keeper"
+   }
+  ]
+ },
+ {
+  "key": "expulsion-welcomed-by-bayezid",
+  "type": "event",
+  "title": "Bayezid II welcomes the Sephardic Jews",
+  "time": "1492",
+  "summary": "Bayezid II sent ships and invited the Jews expelled from Spain to settle in the Ottoman Empire, chiefly at Thessalonica and Istanbul.",
+  "importance": 6,
+  "location": "thessalonica",
+  "participants": [
+   {
+    "key": "bayezid-ii",
+    "role": "sultan"
+   }
+  ],
+  "causes": [
+   "expulsion-of-the-jews-from-spain"
+  ]
+ },
+ {
+  "key": "building-of-topkapi",
+  "type": "event",
+  "title": "Building of the Topkapı Palace",
+  "time": "1459..1465",
+  "summary": "Mehmed II built his new palace on the acropolis of old Byzantium.",
+  "importance": 6,
+  "location": "topkapi-palace",
+  "participants": [
+   {
+    "key": "mehmed-ii",
+    "role": "sultan"
+   }
+  ]
+ },
+ {
+  "key": "muscovite-civil-war",
+  "type": "event",
+  "title": "Muscovite War of Succession",
+  "time": "1425..1453",
+  "summary": "War of Vasily II against his uncle Yury and cousins Vasily the Squint and Dmitry Shemyaka; Vasily II was blinded in 1446 but won.",
+  "importance": 6,
+  "location": "muscovy",
+  "participants": [
+   {
+    "key": "vasily-ii-of-moscow",
+    "role": "grand prince",
+    "side": "Vasily II",
+    "outcome": "won"
+   },
+   {
+    "key": "dmitry-shemyaka",
+    "role": "rival",
+    "side": "Shemyaka",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vasily II",
+    "result": "won"
+   },
+   {
+    "name": "Shemyaka",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "blinding-of-vasily-ii",
+  "type": "event",
+  "title": "Blinding of Vasily II",
+  "time": "1446-02-25",
+  "summary": "Shemyaka's men seized Vasily II at the Trinity monastery and blinded him.",
+  "importance": 5,
+  "location": "trinity-lavra",
+  "parent": "muscovite-civil-war",
+  "participants": [
+   {
+    "key": "vasily-ii-of-moscow",
+    "role": "victim"
+   },
+   {
+    "key": "dmitry-shemyaka",
+    "role": "captor"
+   }
+  ]
+ },
+ {
+  "key": "autocephaly-of-moscow",
+  "type": "event",
+  "title": "Election of Metropolitan Jonah",
+  "time": "1448-12-24",
+  "summary": "Russian bishops elected Jonah metropolitan without Constantinople's consent, after rejecting the Union of Florence, making the Russian church independent in practice.",
+  "importance": 6,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "vasily-ii-of-moscow",
+    "role": "grand prince"
+   }
+  ],
+  "causes": [
+   "council-of-florence"
+  ]
+ },
+ {
+  "key": "fall-of-novgorod-1478",
+  "type": "event",
+  "title": "Annexation of Novgorod",
+  "time": "1471..1478-01-24",
+  "summary": "After defeating Novgorod on the Shelon river in 1471, Ivan III annexed the republic in 1478, abolished its veche and carried off its bell.",
+  "importance": 7,
+  "location": "novgorod",
+  "participants": [
+   {
+    "key": "ivan-iii-of-moscow",
+    "role": "grand prince",
+    "side": "Moscow",
+    "outcome": "won"
+   },
+   {
+    "key": "marfa-boretskaya",
+    "role": "leader",
+    "side": "Novgorod",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Moscow",
+    "result": "won"
+   },
+   {
+    "name": "Novgorod",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-shelon",
+  "type": "event",
+  "title": "Battle of the Shelon",
+  "time": "1471-07-23",
+  "summary": "Ivan III's army routed the much larger militia of Novgorod on the Shelon river.",
+  "importance": 6,
+  "location": "shelon-river",
+  "parent": "fall-of-novgorod-1478",
+  "participants": [
+   {
+    "key": "ivan-iii-of-moscow",
+    "role": "grand prince",
+    "side": "Moscow",
+    "outcome": "won"
+   },
+   {
+    "key": "marfa-boretskaya",
+    "role": "leader",
+    "side": "Novgorod",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Moscow",
+    "result": "won"
+   },
+   {
+    "name": "Novgorod",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-ivan-iii-and-sophia",
+  "type": "event",
+  "title": "Marriage of Ivan III and Sophia Palaiologina",
+  "time": "1472-11-21",
+  "summary": "Ivan III married the niece of the last Byzantine emperor, arranged by the papacy.",
+  "importance": 6,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "ivan-iii-of-moscow",
+    "role": "groom"
+   },
+   {
+    "key": "sophia-palaiologina",
+    "role": "bride"
+   },
+   {
+    "key": "cardinal-bessarion",
+    "role": "matchmaker"
+   }
+  ]
+ },
+ {
+  "key": "great-stand-on-the-ugra",
+  "type": "event",
+  "title": "Great Stand on the Ugra River",
+  "time": "1480-10-17..1480-11-20",
+  "summary": "Khan Akhmat's army and Ivan III's faced each other across the Ugra for weeks until the Tatars withdrew, traditionally the end of the 'Tatar yoke'.",
+  "importance": 8,
+  "location": "ugra-river",
+  "participants": [
+   {
+    "key": "ivan-iii-of-moscow",
+    "role": "grand prince",
+    "side": "Moscow",
+    "outcome": "won"
+   },
+   {
+    "key": "akhmat-khan",
+    "role": "khan",
+    "side": "Great Horde",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Moscow",
+    "result": "won"
+   },
+   {
+    "name": "Great Horde",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-moscow-kremlin-walls",
+  "type": "event",
+  "title": "Rebuilding of the Moscow Kremlin",
+  "time": "1485..1495",
+  "summary": "Italian architects rebuilt the Kremlin's walls and towers in brick for Ivan III; the Dormition cathedral was built by Aristotele Fioravanti in 1475-1479.",
+  "importance": 6,
+  "location": "moscow-kremlin",
+  "participants": [
+   {
+    "key": "ivan-iii-of-moscow",
+    "role": "patron"
+   },
+   {
+    "key": "sophia-palaiologina",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-crimean-khanate",
+  "type": "event",
+  "title": "Founding of the Crimean Khanate",
+  "time": "1441",
+  "summary": "Hacı Giray made himself khan of Crimea, independent of the Golden Horde.",
+  "importance": 6,
+  "location": "crimea",
+  "participants": [
+   {
+    "key": "haci-giray",
+    "role": "khan"
+   }
+  ],
+  "starts": [
+   "crimean-khanate"
+  ]
+ },
+ {
+  "key": "founding-of-the-khanate-of-kazan",
+  "type": "event",
+  "title": "Founding of the Khanate of Kazan",
+  "time": "1438",
+  "summary": "Ulugh Muhammad, driven from the Golden Horde, took Kazan and founded a new khanate.",
+  "importance": 6,
+  "location": "kazan",
+  "participants": [
+   {
+    "key": "ulugh-muhammad",
+    "role": "khan"
+   }
+  ],
+  "starts": [
+   "khanate-of-kazan"
+  ]
+ },
+ {
+  "key": "nikitin-journey",
+  "type": "event",
+  "title": "Afanasy Nikitin's journey to India",
+  "time": "1466..1475",
+  "summary": "The Tver merchant travelled across Persia to the Bahmani sultanate and back, writing an account of his journey.",
+  "importance": 6,
+  "location": "deccan",
+  "participants": [
+   {
+    "key": "afanasy-nikitin",
+    "role": "traveller"
+   }
+  ],
+  "things": [
+   {
+    "key": "journey-beyond-three-seas",
+    "role": "account"
+   }
+  ]
+ },
+ {
+  "key": "engelbrekt-rebellion",
+  "type": "event",
+  "title": "Engelbrekt rebellion",
+  "time": "1434..1436-05-13",
+  "summary": "Swedish miners and peasants led by Engelbrekt rose against Eric of Pomerania's bailiffs; Engelbrekt was murdered.",
+  "importance": 6,
+  "location": "svealand",
+  "participants": [
+   {
+    "key": "engelbrekt",
+    "role": "leader",
+    "side": "Swedes",
+    "outcome": "won"
+   },
+   {
+    "key": "eric-of-pomerania",
+    "role": "king",
+    "side": "Union",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Swedes",
+    "result": "won"
+   },
+   {
+    "name": "Union",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-brunkeberg",
+  "type": "event",
+  "title": "Battle of Brunkeberg",
+  "time": "1471-10-19",
+  "summary": "Sten Sture defeated Christian I of Denmark outside Stockholm, securing Swedish independence from the Union in practice.",
+  "importance": 6,
+  "location": "brunkeberg",
+  "participants": [
+   {
+    "key": "sten-sture-the-elder",
+    "role": "regent",
+    "side": "Sweden",
+    "outcome": "won"
+   },
+   {
+    "key": "christian-i-of-denmark",
+    "role": "king",
+    "side": "Denmark",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sweden",
+    "result": "won"
+   },
+   {
+    "name": "Denmark",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-ceuta",
+  "type": "event",
+  "title": "Portuguese capture of Ceuta",
+  "time": "1415-08-30",
+  "summary": "John I and his sons, among them Prince Henry, took Ceuta in a day, the first European conquest in Africa since antiquity.",
+  "importance": 8,
+  "location": "septem",
+  "participants": [
+   {
+    "key": "john-i-of-portugal",
+    "role": "king",
+    "side": "Portugal",
+    "outcome": "won"
+   },
+   {
+    "key": "henry-the-navigator",
+    "role": "prince",
+    "side": "Portugal",
+    "outcome": "won"
+   },
+   {
+    "key": "duarte-of-portugal",
+    "role": "prince",
+    "side": "Portugal",
+    "outcome": "won"
+   },
+   {
+    "key": "abu-said-uthman-iii",
+    "role": "sultan",
+    "side": "Marinids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portugal",
+    "result": "won"
+   },
+   {
+    "name": "Marinids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "portuguese-voyages-along-africa",
+  "type": "event",
+  "title": "Portuguese voyages along Africa",
+  "time": "1419..1498",
+  "summary": "Voyages sponsored by Prince Henry and later John II that found Madeira and the Azores, passed Cape Bojador, reached Guinea and the Congo and rounded the Cape of Good Hope.",
+  "importance": 9,
+  "location": "atlantic-ocean",
+  "participants": [
+   {
+    "key": "henry-the-navigator",
+    "role": "sponsor"
+   },
+   {
+    "key": "gil-eanes",
+    "role": "captain"
+   },
+   {
+    "key": "diogo-cao",
+    "role": "captain"
+   },
+   {
+    "key": "bartolomeu-dias",
+    "role": "captain"
+   },
+   {
+    "key": "john-ii-of-portugal",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "caravel",
+    "role": "ship"
+   }
+  ]
+ },
+ {
+  "key": "settlement-of-madeira",
+  "type": "event",
+  "title": "Settlement of Madeira",
+  "time": "1420..1425",
+  "summary": "Portuguese settlers began to clear Madeira, which became a great producer of sugar worked by enslaved Africans.",
+  "importance": 5,
+  "location": "madeira",
+  "parent": "portuguese-voyages-along-africa",
+  "participants": [
+   {
+    "key": "henry-the-navigator",
+    "role": "sponsor"
+   }
+  ]
+ },
+ {
+  "key": "rounding-of-cape-bojador",
+  "type": "event",
+  "title": "Rounding of Cape Bojador",
+  "time": "1434",
+  "summary": "Gil Eanes sailed past the feared Cape Bojador, opening the African coast to Portuguese ships.",
+  "importance": 7,
+  "location": "cape-bojador",
+  "parent": "portuguese-voyages-along-africa",
+  "participants": [
+   {
+    "key": "gil-eanes",
+    "role": "captain"
+   },
+   {
+    "key": "henry-the-navigator",
+    "role": "sponsor"
+   }
+  ]
+ },
+ {
+  "key": "lagos-slave-market-1444",
+  "type": "event",
+  "title": "First sale of African captives at Lagos",
+  "time": "1444-08-17",
+  "summary": "Captives taken on the Saharan coast were sold at Lagos in the presence of Prince Henry, the beginning of the Portuguese Atlantic slave trade.",
+  "importance": 7,
+  "location": "portugal-region",
+  "parent": "portuguese-voyages-along-africa",
+  "participants": [
+   {
+    "key": "henry-the-navigator",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-alfarrobeira",
+  "type": "event",
+  "title": "Battle of Alfarrobeira",
+  "time": "1449-05-29",
+  "summary": "Afonso V's army killed his uncle and former regent Pedro, duke of Coimbra.",
+  "importance": 5,
+  "location": "portugal-region",
+  "participants": [
+   {
+    "key": "afonso-v-of-portugal",
+    "role": "king",
+    "side": "King",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "King",
+    "result": "won"
+   },
+   {
+    "name": "Pedro of Coimbra",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "disaster-of-tangier",
+  "type": "event",
+  "title": "Portuguese attack on Tangier (1437)",
+  "time": "1437-09-22..1437-10-28",
+  "summary": "A Portuguese expedition against Tangier was surrounded; Prince Ferdinand was left as a hostage and died in captivity at Fez.",
+  "importance": 6,
+  "location": "tangier",
+  "participants": [
+   {
+    "key": "henry-the-navigator",
+    "role": "commander",
+    "side": "Portugal",
+    "outcome": "lost"
+   },
+   {
+    "key": "ferdinand-the-holy-prince",
+    "role": "hostage",
+    "side": "Portugal",
+    "outcome": "lost"
+   },
+   {
+    "key": "duarte-of-portugal",
+    "role": "king",
+    "side": "Portugal",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Marinids",
+    "result": "won"
+   },
+   {
+    "name": "Portugal",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-elmina",
+  "type": "event",
+  "title": "Building of São Jorge da Mina",
+  "time": "1482-01..1482-03",
+  "summary": "Diogo de Azambuja built the first European fort in sub-Saharan Africa on the Gold Coast to secure the gold trade.",
+  "importance": 6,
+  "location": "elmina",
+  "participants": [
+   {
+    "key": "john-ii-of-portugal",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "cao-reaches-the-congo",
+  "type": "event",
+  "title": "Diogo Cão reaches the Congo",
+  "time": "1482..1483",
+  "summary": "Diogo Cão set up a stone pillar at the mouth of the Congo and made contact with the kingdom of Kongo.",
+  "importance": 6,
+  "location": "libya-africa",
+  "parent": "portuguese-voyages-along-africa",
+  "participants": [
+   {
+    "key": "diogo-cao",
+    "role": "captain"
+   },
+   {
+    "key": "nzinga-a-nkuwu",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "baptism-of-nzinga-a-nkuwu",
+  "type": "event",
+  "title": "Baptism of the king of Kongo",
+  "time": "1491-05-12",
+  "summary": "The manikongo Nzinga a Nkuwu was baptised João by Portuguese priests at Mbanza Kongo, with his son Mvemba a Nzinga.",
+  "importance": 7,
+  "location": "mbanza-kongo",
+  "participants": [
+   {
+    "key": "nzinga-a-nkuwu",
+    "role": "convert"
+   },
+   {
+    "key": "mvemba-a-nzinga",
+    "role": "convert"
+   },
+   {
+    "key": "john-ii-of-portugal",
+    "role": "sponsor"
+   }
+  ],
+  "causes": [
+   "cao-reaches-the-congo"
+  ]
+ },
+ {
+  "key": "dias-rounds-the-cape",
+  "type": "event",
+  "title": "Bartolomeu Dias rounds the Cape of Good Hope",
+  "time": "1488-02",
+  "summary": "Dias was blown south past the tip of Africa and landed at Mossel Bay before his crew made him turn back; on the way home he saw the Cape he named.",
+  "importance": 8,
+  "location": "cape-of-good-hope",
+  "parent": "portuguese-voyages-along-africa",
+  "participants": [
+   {
+    "key": "bartolomeu-dias",
+    "role": "captain"
+   },
+   {
+    "key": "john-ii-of-portugal",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "covilha-journey",
+  "type": "event",
+  "title": "Pêro da Covilhã's journey",
+  "time": "1487-05-16..1494",
+  "summary": "John II's spy travelled through Cairo and Aden to Calicut and Sofala, and then went to Ethiopia, where he was kept for the rest of his life.",
+  "importance": 6,
+  "location": "erythraean-sea",
+  "participants": [
+   {
+    "key": "pero-da-covilha",
+    "role": "traveller"
+   },
+   {
+    "key": "john-ii-of-portugal",
+    "role": "sponsor"
+   },
+   {
+    "key": "eskender",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "vasco-da-gama-first-voyage",
+  "type": "event",
+  "title": "Vasco da Gama's first voyage to India",
+  "time": "1497-07-17..1499-09",
+  "summary": "Vasco da Gama sailed round Africa, took a pilot at Malindi and reached Calicut on 20 May 1498, opening the sea route from Europe to India.",
+  "importance": 9,
+  "location": "erythraean-sea",
+  "participants": [
+   {
+    "key": "vasco-da-gama",
+    "role": "captain"
+   },
+   {
+    "key": "manuel-i-of-portugal",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "caravel",
+    "role": "ships"
+   }
+  ]
+ },
+ {
+  "key": "arrival-at-calicut",
+  "type": "event",
+  "title": "Vasco da Gama arrives at Calicut",
+  "time": "1498-05-29",
+  "summary": "Da Gama's ships anchored off Calicut; the Zamorin received him coolly and his gifts were mocked.",
+  "importance": 8,
+  "location": "calicut",
+  "parent": "vasco-da-gama-first-voyage",
+  "participants": [
+   {
+    "key": "vasco-da-gama",
+    "role": "captain"
+   }
+  ]
+ },
+ {
+  "key": "war-of-the-castilian-succession",
+  "type": "event",
+  "title": "War of the Castilian Succession",
+  "time": "1475..1479-09-13",
+  "summary": "War between Isabella and the supporters of Joanna la Beltraneja, backed by Afonso V of Portugal, ended by the Treaty of Alcáçovas.",
+  "importance": 7,
+  "location": "castile",
+  "participants": [
+   {
+    "key": "isabella-i-of-castile",
+    "role": "queen",
+    "side": "Isabella",
+    "outcome": "won"
+   },
+   {
+    "key": "ferdinand-ii-of-aragon",
+    "role": "king",
+    "side": "Isabella",
+    "outcome": "won"
+   },
+   {
+    "key": "joanna-la-beltraneja",
+    "role": "claimant",
+    "side": "Joanna",
+    "outcome": "lost"
+   },
+   {
+    "key": "afonso-v-of-portugal",
+    "role": "king",
+    "side": "Joanna",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Isabella",
+    "result": "won"
+   },
+   {
+    "name": "Joanna",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "treaty-of-alcacovas",
+    "role": "peace"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-ferdinand-and-isabella",
+  "type": "event",
+  "title": "Marriage of Ferdinand and Isabella",
+  "time": "1469-10-28",
+  "summary": "The heirs of Castile and Aragon married secretly at Valladolid, joining the two crowns in their persons.",
+  "importance": 8,
+  "location": "valladolid",
+  "participants": [
+   {
+    "key": "isabella-i-of-castile",
+    "role": "bride"
+   },
+   {
+    "key": "ferdinand-ii-of-aragon",
+    "role": "groom"
+   }
+  ]
+ },
+ {
+  "key": "compromise-of-caspe",
+  "type": "event",
+  "title": "Compromise of Caspe",
+  "time": "1412-07-07",
+  "summary": "Nine judges, among them Vincent Ferrer, chose Ferdinand of Antequera, a Castilian Trastámara, as king of Aragon.",
+  "importance": 6,
+  "location": "aragon-region",
+  "participants": [
+   {
+    "key": "ferdinand-i-of-aragon",
+    "role": "elected"
+   },
+   {
+    "key": "vincent-ferrer",
+    "role": "judge"
+   }
+  ]
+ },
+ {
+  "key": "granada-war",
+  "type": "event",
+  "title": "Granada War",
+  "time": "1482..1492-01-11",
+  "summary": "Ten-year war in which Ferdinand and Isabella conquered the last Muslim kingdom in Iberia, helped by the quarrels of Abu l-Hasan, al-Zaghal and Boabdil.",
+  "importance": 8,
+  "location": "al-andalus-south",
+  "participants": [
+   {
+    "key": "ferdinand-ii-of-aragon",
+    "role": "king",
+    "side": "Castile and Aragon",
+    "outcome": "won"
+   },
+   {
+    "key": "isabella-i-of-castile",
+    "role": "queen",
+    "side": "Castile and Aragon",
+    "outcome": "won"
+   },
+   {
+    "key": "gonzalo-fernandez-de-cordoba",
+    "role": "captain",
+    "side": "Castile and Aragon",
+    "outcome": "won"
+   },
+   {
+    "key": "boabdil",
+    "role": "sultan",
+    "side": "Granada",
+    "outcome": "lost"
+   },
+   {
+    "key": "abu-l-hasan-ali-of-granada",
+    "role": "sultan",
+    "side": "Granada",
+    "outcome": "lost"
+   },
+   {
+    "key": "muhammad-xiii-al-zaghal",
+    "role": "sultan",
+    "side": "Granada",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Castile and Aragon",
+    "result": "won"
+   },
+   {
+    "name": "Granada",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "surrender-of-granada",
+  "type": "event",
+  "title": "Surrender of Granada",
+  "time": "1492-01-11",
+  "summary": "Boabdil handed the keys of the Alhambra to Ferdinand and Isabella under a treaty promising the Muslims freedom of religion.",
+  "importance": 9,
+  "location": "granada",
+  "parent": "granada-war",
+  "participants": [
+   {
+    "key": "boabdil",
+    "role": "sultan"
+   },
+   {
+    "key": "ferdinand-ii-of-aragon",
+    "role": "king"
+   },
+   {
+    "key": "isabella-i-of-castile",
+    "role": "queen"
+   }
+  ]
+ },
+ {
+  "key": "first-voyage-of-columbus",
+  "type": "event",
+  "title": "First voyage of Columbus",
+  "time": "1492-08-12..1493-03-24",
+  "summary": "With three ships from Palos, Christopher Columbus sailed west for the Indies and on 12 October reached an island of the Bahamas the Taíno called Guanahani, then Cuba and Hispaniola, where the Santa María was wrecked.",
+  "importance": 10,
+  "location": "atlantic-ocean",
+  "participants": [
+   {
+    "key": "christopher-columbus",
+    "role": "admiral"
+   },
+   {
+    "key": "martin-alonso-pinzon",
+    "role": "captain"
+   },
+   {
+    "key": "isabella-i-of-castile",
+    "role": "sponsor"
+   },
+   {
+    "key": "ferdinand-ii-of-aragon",
+    "role": "sponsor"
+   },
+   {
+    "key": "guacanagari",
+    "role": "host"
+   }
+  ],
+  "things": [
+   {
+    "key": "caravel",
+    "role": "Niña and Pinta"
+   }
+  ]
+ },
+ {
+  "key": "columbus-landfall-guanahani",
+  "type": "event",
+  "title": "Columbus's landfall at Guanahani",
+  "time": "1492-10-21",
+  "summary": "Columbus landed on an island of the Lucayan Taíno that he named San Salvador; its identity is debated.",
+  "importance": 9,
+  "location": "guanahani",
+  "parent": "first-voyage-of-columbus",
+  "participants": [
+   {
+    "key": "christopher-columbus",
+    "role": "admiral"
+   },
+   {
+    "key": "martin-alonso-pinzon",
+    "role": "captain"
+   }
+  ]
+ },
+ {
+  "key": "second-voyage-of-columbus",
+  "type": "event",
+  "title": "Second voyage of Columbus",
+  "time": "1493-10-04..1496-06-20",
+  "summary": "Columbus returned with 17 ships and some 1,200 settlers, found La Navidad destroyed and founded La Isabela on Hispaniola; war and forced labour began the destruction of the Taíno.",
+  "importance": 7,
+  "location": "hispaniola",
+  "participants": [
+   {
+    "key": "christopher-columbus",
+    "role": "admiral"
+   },
+   {
+    "key": "caonabo",
+    "role": "cacique"
+   },
+   {
+    "key": "guacanagari",
+    "role": "cacique"
+   }
+  ],
+  "causes": [
+   "first-voyage-of-columbus"
+  ]
+ },
+ {
+  "key": "third-voyage-of-columbus",
+  "type": "event",
+  "title": "Third voyage of Columbus",
+  "time": "1498-06-08..1500-11",
+  "summary": "Columbus reached Trinidad and the coast of South America at the Orinoco, then was arrested by Francisco de Bobadilla in Hispaniola and sent home in chains.",
+  "importance": 6,
+  "location": "americas",
+  "participants": [
+   {
+    "key": "christopher-columbus",
+    "role": "admiral"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-tordesillas-signed",
+  "type": "event",
+  "title": "Treaty of Tordesillas",
+  "time": "1494-06-16",
+  "summary": "Castile and Portugal divided the newly found and future lands along a meridian 370 leagues west of Cape Verde.",
+  "importance": 8,
+  "location": "castile",
+  "participants": [
+   {
+    "key": "ferdinand-ii-of-aragon",
+    "role": "king"
+   },
+   {
+    "key": "isabella-i-of-castile",
+    "role": "queen"
+   },
+   {
+    "key": "john-ii-of-portugal",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "treaty-of-tordesillas",
+    "role": "treaty"
+   },
+   {
+    "key": "inter-caetera",
+    "role": "bull"
+   }
+  ],
+  "causes": [
+   "first-voyage-of-columbus"
+  ]
+ },
+ {
+  "key": "forced-conversion-portugal-1497",
+  "type": "event",
+  "title": "Forced conversion of the Jews of Portugal",
+  "time": "1497",
+  "summary": "Manuel I, to marry the daughter of Ferdinand and Isabella, ordered the Jews to leave but forcibly baptised most of them instead.",
+  "importance": 6,
+  "location": "lisbon",
+  "participants": [
+   {
+    "key": "manuel-i-of-portugal",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "brunelleschi-dome",
+  "type": "event",
+  "title": "Building of Brunelleschi's dome",
+  "time": "1420-08-16..1436-04-03",
+  "summary": "Brunelleschi raised the largest masonry dome in the world over Florence Cathedral without centring, using herringbone brickwork and hoisting machines of his own design.",
+  "importance": 8,
+  "location": "florence-cathedral",
+  "participants": [
+   {
+    "key": "filippo-brunelleschi",
+    "role": "architect"
+   },
+   {
+    "key": "lorenzo-ghiberti",
+    "role": "co-architect"
+   }
+  ]
+ },
+ {
+  "key": "baptistery-door-competition",
+  "type": "event",
+  "title": "Competition for the Baptistery doors",
+  "time": "1401..1402",
+  "summary": "Ghiberti won the competition against Brunelleschi to make the north doors of the Florence Baptistery.",
+  "importance": 6,
+  "location": "florence",
+  "participants": [
+   {
+    "key": "lorenzo-ghiberti",
+    "role": "winner"
+   },
+   {
+    "key": "filippo-brunelleschi",
+    "role": "rival"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-pisa-1406",
+  "type": "event",
+  "title": "Florentine conquest of Pisa",
+  "time": "1405-09..1406-10-17",
+  "summary": "Florence bought Pisa from its Visconti lord and took it after a year's siege and blockade, gaining a seaport.",
+  "importance": 6,
+  "location": "pisa",
+  "sides": [
+   {
+    "name": "Florence",
+    "result": "won"
+   },
+   {
+    "name": "Pisa",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "return-of-cosimo-de-medici",
+  "type": "event",
+  "title": "Return of Cosimo de' Medici",
+  "time": "1434-10-15",
+  "summary": "Exiled the year before by the Albizzi, Cosimo came back to Florence and began thirty years of rule behind the republic's forms.",
+  "importance": 7,
+  "location": "florence",
+  "participants": [
+   {
+    "key": "cosimo-de-medici",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "italian-wars-of-the-visconti",
+  "type": "event",
+  "title": "Wars of Lombardy",
+  "time": "1423..1454-04-18",
+  "summary": "Wars of Milan under Filippo Maria Visconti against Venice and Florence, ended by the Peace of Lodi.",
+  "importance": 6,
+  "location": "lombardy",
+  "participants": [
+   {
+    "key": "filippo-maria-visconti",
+    "role": "duke",
+    "side": "Milan",
+    "outcome": "draw"
+   },
+   {
+    "key": "francesco-foscari",
+    "role": "doge",
+    "side": "Venice",
+    "outcome": "draw"
+   },
+   {
+    "key": "francesco-sforza",
+    "role": "condottiero",
+    "side": "Milan",
+    "outcome": "draw"
+   },
+   {
+    "key": "gattamelata",
+    "role": "condottiero",
+    "side": "Venice",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Venice and Florence",
+    "result": "draw"
+   },
+   {
+    "name": "Milan",
+    "result": "draw"
+   }
+  ],
+  "things": [
+   {
+    "key": "peace-of-lodi",
+    "role": "peace"
+   }
+  ]
+ },
+ {
+  "key": "sforza-takes-milan",
+  "type": "event",
+  "title": "Francesco Sforza takes Milan",
+  "time": "1450-03-07",
+  "summary": "The starving Ambrosian Republic surrendered to Francesco Sforza, who was acclaimed duke.",
+  "importance": 7,
+  "location": "mediolanum",
+  "participants": [
+   {
+    "key": "francesco-sforza",
+    "role": "condottiero",
+    "side": "Sforza",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sforza",
+    "result": "won"
+   },
+   {
+    "name": "Ambrosian Republic",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-galeazzo-maria-sforza",
+  "type": "event",
+  "title": "Murder of Galeazzo Maria Sforza",
+  "time": "1477-01-04",
+  "summary": "Three young Milanese nobles stabbed the duke at the church of Santo Stefano.",
+  "importance": 5,
+  "location": "mediolanum",
+  "participants": [
+   {
+    "key": "galeazzo-maria-sforza",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "aragonese-conquest-of-naples",
+  "type": "event",
+  "title": "Aragonese conquest of Naples",
+  "time": "1435..1442-06-11",
+  "summary": "Alfonso V of Aragon fought René of Anjou for the inheritance of Joanna II and took Naples in 1442.",
+  "importance": 6,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "alfonso-v-of-aragon",
+    "role": "king",
+    "side": "Aragon",
+    "outcome": "won"
+   },
+   {
+    "key": "rene-of-anjou",
+    "role": "claimant",
+    "side": "Anjou",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aragon",
+    "result": "won"
+   },
+   {
+    "name": "Anjou",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "leonardo-in-milan",
+  "type": "event",
+  "title": "Leonardo at the court of Milan",
+  "time": "1482..1499",
+  "summary": "Leonardo da Vinci served Ludovico Sforza as engineer, painter and pageant-maker, modelling a great horse and painting the Last Supper.",
+  "importance": 7,
+  "location": "mediolanum",
+  "participants": [
+   {
+    "key": "leonardo-da-vinci",
+    "role": "artist"
+   },
+   {
+    "key": "ludovico-sforza",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "last-supper",
+    "role": "painting"
+   }
+  ]
+ },
+ {
+  "key": "valla-exposes-the-donation",
+  "type": "event",
+  "title": "Valla exposes the Donation of Constantine",
+  "time": "1440",
+  "summary": "Lorenzo Valla, working for Alfonso of Aragon, showed from its language that the Donation of Constantine was a forgery.",
+  "importance": 7,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "lorenzo-valla",
+    "role": "author"
+   },
+   {
+    "key": "alfonso-v-of-aragon",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "donation-of-constantine-treatise",
+    "role": "treatise"
+   }
+  ]
+ },
+ {
+  "key": "poggio-finds-lucretius",
+  "type": "event",
+  "title": "Poggio Bracciolini finds Lucretius",
+  "time": "1417-01",
+  "summary": "Searching monastic libraries during the Council of Constance, Poggio found a manuscript of Lucretius's On the Nature of Things.",
+  "importance": 6,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "poggio-bracciolini",
+    "role": "discoverer"
+   }
+  ]
+ },
+ {
+  "key": "ficino-translates-plato",
+  "type": "event",
+  "title": "Ficino's translation of Plato",
+  "time": "1463..1484",
+  "summary": "Marsilio Ficino translated all of Plato into Latin for Cosimo and Lorenzo de' Medici.",
+  "importance": 7,
+  "location": "florence",
+  "participants": [
+   {
+    "key": "marsilio-ficino",
+    "role": "translator"
+   },
+   {
+    "key": "cosimo-de-medici",
+    "role": "patron"
+   },
+   {
+    "key": "lorenzo-de-medici",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "pico-900-theses",
+  "type": "event",
+  "title": "Pico's 900 theses",
+  "time": "1486-12..1487-08-13",
+  "summary": "Pico della Mirandola proposed a public debate on 900 theses in Rome; Innocent VIII condemned thirteen of them.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pico-della-mirandola",
+    "role": "author"
+   },
+   {
+    "key": "pope-innocent-viii",
+    "role": "pope"
+   }
+  ],
+  "things": [
+   {
+    "key": "oration-on-the-dignity-of-man",
+    "role": "oration"
+   }
+  ]
+ },
+ {
+  "key": "aldus-founds-his-press",
+  "type": "event",
+  "title": "Aldus Manutius founds his press",
+  "time": "1494..1495",
+  "summary": "Aldus began printing Greek classics in Venice.",
+  "importance": 6,
+  "location": "venice",
+  "participants": [
+   {
+    "key": "aldus-manutius",
+    "role": "printer"
+   }
+  ],
+  "starts": [
+   "aldine-press"
+  ]
+ },
+ {
+  "key": "michelangelo-pieta-carved",
+  "type": "event",
+  "title": "Michelangelo carves the Pietà",
+  "time": "1498..1499",
+  "summary": "The 23-year-old Michelangelo carved the Pietà for a French cardinal in Rome.",
+  "importance": 8,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "michelangelo",
+    "role": "sculptor"
+   }
+  ],
+  "things": [
+   {
+    "key": "vatican-pieta",
+    "role": "statue"
+   }
+  ]
+ },
+ {
+  "key": "ghent-altarpiece-completed",
+  "type": "event",
+  "title": "Completion of the Ghent Altarpiece",
+  "time": "1432-05-15",
+  "summary": "The van Eyck altarpiece was installed in Ghent.",
+  "importance": 7,
+  "location": "ghent",
+  "participants": [
+   {
+    "key": "jan-van-eyck",
+    "role": "painter"
+   }
+  ],
+  "things": [
+   {
+    "key": "ghent-altarpiece",
+    "role": "altarpiece"
+   }
+  ]
+ },
+ {
+  "key": "invention-of-printing",
+  "type": "event",
+  "title": "Gutenberg's invention of printing with movable type",
+  "time": "c.1440..1455",
+  "summary": "In Strasbourg and then Mainz, Johannes Gutenberg developed a hand mould for casting type, an oil-based ink and a screw press, and printed the 42-line Bible about 1455.",
+  "importance": 10,
+  "location": "mainz",
+  "participants": [
+   {
+    "key": "johannes-gutenberg",
+    "role": "inventor"
+   },
+   {
+    "key": "johann-fust",
+    "role": "financier"
+   }
+  ],
+  "things": [
+   {
+    "key": "printing-press",
+    "role": "press"
+   },
+   {
+    "key": "gutenberg-bible",
+    "role": "Bible"
+   }
+  ]
+ },
+ {
+  "key": "fust-v-gutenberg",
+  "type": "event",
+  "title": "Fust's lawsuit against Gutenberg",
+  "time": "1455-11-15",
+  "summary": "Johann Fust won a lawsuit for the repayment of his loans and took over Gutenberg's equipment.",
+  "importance": 5,
+  "location": "mainz",
+  "participants": [
+   {
+    "key": "johann-fust",
+    "role": "plaintiff"
+   },
+   {
+    "key": "johannes-gutenberg",
+    "role": "defendant"
+   }
+  ]
+ },
+ {
+  "key": "sack-of-mainz-printers-spread",
+  "type": "event",
+  "title": "Spread of printing from Mainz",
+  "time": "1462..1500",
+  "summary": "After the archbishop's troops took Mainz in 1462, printers spread to Italy, France and beyond; by 1500 there were presses in some 250 towns.",
+  "importance": 7,
+  "location": "germania",
+  "participants": [
+   {
+    "key": "william-caxton",
+    "role": "printer"
+   },
+   {
+    "key": "aldus-manutius",
+    "role": "printer"
+   }
+  ],
+  "things": [
+   {
+    "key": "printing-press",
+    "role": "press"
+   }
+  ]
+ },
+ {
+  "key": "ulugh-beg-observatory-built",
+  "type": "event",
+  "title": "Building of Ulugh Beg's observatory",
+  "time": "1424..1429",
+  "summary": "Ulugh Beg built a three-storey observatory at Samarkand with a giant meridian arc, where his astronomers made the Zij-i Sultani.",
+  "importance": 7,
+  "location": "ulugh-beg-observatory",
+  "participants": [
+   {
+    "key": "ulugh-beg",
+    "role": "patron"
+   },
+   {
+    "key": "jamshid-al-kashi",
+    "role": "astronomer"
+   },
+   {
+    "key": "qadi-zada-al-rumi",
+    "role": "astronomer"
+   },
+   {
+    "key": "ali-qushji",
+    "role": "astronomer"
+   }
+  ],
+  "things": [
+   {
+    "key": "zij-i-sultani",
+    "role": "tables"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-ulugh-beg",
+  "type": "event",
+  "title": "Murder of Ulugh Beg",
+  "time": "1449-11-05",
+  "summary": "Defeated by his son Abd al-Latif, Ulugh Beg was sent on pilgrimage and killed on the way.",
+  "importance": 6,
+  "location": "maracanda",
+  "participants": [
+   {
+    "key": "ulugh-beg",
+    "role": "victim"
+   },
+   {
+    "key": "abdal-latif-mirza",
+    "role": "instigator"
+   }
+  ]
+ },
+ {
+  "key": "hangul-proclaimed",
+  "type": "event",
+  "title": "Proclamation of Hangul",
+  "time": "1446-10-18",
+  "summary": "Sejong published the Hunminjeongeum, giving Koreans an alphabet of 28 letters that the common people could learn in days.",
+  "importance": 9,
+  "location": "hanseong",
+  "participants": [
+   {
+    "key": "sejong",
+    "role": "king"
+   },
+   {
+    "key": "seong-sam-mun",
+    "role": "scholar"
+   },
+   {
+    "key": "sin-suk-ju",
+    "role": "scholar"
+   }
+  ],
+  "things": [
+   {
+    "key": "hunminjeongeum",
+    "role": "proclamation"
+   },
+   {
+    "key": "hangul",
+    "role": "script"
+   }
+  ]
+ },
+ {
+  "key": "rain-gauge-introduced",
+  "type": "event",
+  "title": "Introduction of the rain gauge",
+  "time": "1441",
+  "summary": "Sejong ordered standard rain gauges for the capital and the provinces.",
+  "importance": 6,
+  "location": "hanseong",
+  "participants": [
+   {
+    "key": "sejong",
+    "role": "king"
+   },
+   {
+    "key": "munjong-of-joseon",
+    "role": "crown prince"
+   },
+   {
+    "key": "jang-yeong-sil",
+    "role": "engineer"
+   }
+  ],
+  "things": [
+   {
+    "key": "rain-gauge-korea",
+    "role": "gauge"
+   }
+  ]
+ },
+ {
+  "key": "water-clock-jagyeongnu",
+  "type": "event",
+  "title": "Jang Yeong-sil's self-striking water clock",
+  "time": "1434",
+  "summary": "Jang Yeong-sil built the Jagyeongnu, a water clock that struck the hours automatically with puppets.",
+  "importance": 6,
+  "location": "gyeongbokgung",
+  "participants": [
+   {
+    "key": "jang-yeong-sil",
+    "role": "engineer"
+   },
+   {
+    "key": "sejong",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "regiomontanus-ephemerides",
+  "type": "event",
+  "title": "Regiomontanus's Ephemerides",
+  "time": "1474",
+  "summary": "Regiomontanus printed tables of planetary positions at Nuremberg, later used by Columbus.",
+  "importance": 5,
+  "location": "nuremberg",
+  "participants": [
+   {
+    "key": "regiomontanus",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "key": "death-of-timur",
+  "type": "event",
+  "title": "Death of Timur",
+  "time": "1405-02-27",
+  "summary": "Timur died at Otrar while setting out to conquer Ming China; his empire was divided among his heirs.",
+  "importance": 8,
+  "location": "central-asia",
+  "parent": "wars-of-timur",
+  "participants": [
+   {
+    "key": "timur",
+    "role": "deceased"
+   },
+   {
+    "key": "khalil-sultan",
+    "role": "heir"
+   },
+   {
+    "key": "shah-rukh",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "timurid-succession-war",
+  "type": "event",
+  "title": "Timurid succession war",
+  "time": "1405-02..1409-05",
+  "summary": "Timur's grandsons and sons fought for Samarkand until Shah Rukh took it from Khalil Sultan.",
+  "importance": 6,
+  "location": "central-asia",
+  "participants": [
+   {
+    "key": "shah-rukh",
+    "role": "claimant",
+    "side": "Shah Rukh",
+    "outcome": "won"
+   },
+   {
+    "key": "khalil-sultan",
+    "role": "claimant",
+    "side": "Khalil Sultan",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Shah Rukh",
+    "result": "won"
+   },
+   {
+    "name": "Khalil Sultan",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "death-of-timur"
+  ]
+ },
+ {
+  "key": "clavijo-embassy",
+  "type": "event",
+  "title": "Clavijo's embassy to Timur",
+  "time": "1403-05-30..1406-03",
+  "summary": "Henry III of Castile's envoy Ruy González de Clavijo travelled to Samarkand and described Timur's court and capital.",
+  "importance": 6,
+  "location": "maracanda",
+  "participants": [
+   {
+    "key": "ruy-gonzalez-de-clavijo",
+    "role": "envoy"
+   },
+   {
+    "key": "timur",
+    "role": "host"
+   },
+   {
+    "key": "henry-iii-of-castile",
+    "role": "sender"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tabriz-1410",
+  "type": "event",
+  "title": "Qara Yusuf defeats Ahmad Jalayir",
+  "time": "1410-09-08",
+  "summary": "Qara Yusuf defeated the Jalayirid sultan Ahmad near Tabriz and had him executed.",
+  "importance": 5,
+  "location": "tabriz",
+  "participants": [
+   {
+    "key": "qara-yusuf",
+    "role": "bey",
+    "side": "Qara Qoyunlu",
+    "outcome": "won"
+   },
+   {
+    "key": "ahmad-jalayir",
+    "role": "sultan",
+    "side": "Jalayirids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qara Qoyunlu",
+    "result": "won"
+   },
+   {
+    "name": "Jalayirids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "uzun-hasan-defeats-jahan-shah",
+  "type": "event",
+  "title": "Uzun Hasan defeats Jahan Shah",
+  "time": "1467-11-20",
+  "summary": "Uzun Hasan surprised and killed Jahan Shah of the Qara Qoyunlu near Muş.",
+  "importance": 6,
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "uzun-hasan",
+    "role": "sultan",
+    "side": "Aq Qoyunlu",
+    "outcome": "won"
+   },
+   {
+    "key": "jahan-shah",
+    "role": "sultan",
+    "side": "Qara Qoyunlu",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aq Qoyunlu",
+    "result": "won"
+   },
+   {
+    "name": "Qara Qoyunlu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-abu-said",
+  "type": "event",
+  "title": "Execution of Abu Sa'id",
+  "time": "1469-02-14",
+  "summary": "Abu Sa'id, trapped in the Mughan plain in winter, was captured and handed to a rival Timurid to be killed.",
+  "importance": 5,
+  "location": "armenia",
+  "participants": [
+   {
+    "key": "abu-said-mirza",
+    "role": "condemned"
+   },
+   {
+    "key": "uzun-hasan",
+    "role": "captor"
+   }
+  ]
+ },
+ {
+  "key": "mamluk-conquest-of-cyprus",
+  "type": "event",
+  "title": "Mamluk invasion of Cyprus",
+  "time": "1424..1426-07-16",
+  "summary": "Barsbay's raids, provoked by Cypriot piracy, ended with the defeat and capture of King Janus at Khirokitia; Cyprus became a Mamluk tributary.",
+  "importance": 6,
+  "location": "cyprus",
+  "participants": [
+   {
+    "key": "barsbay",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   },
+   {
+    "key": "janus-of-cyprus",
+    "role": "king",
+    "side": "Cyprus",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Cyprus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-khirokitia",
+  "type": "event",
+  "title": "Battle of Khirokitia",
+  "time": "1426-07-16",
+  "summary": "The Mamluks defeated and captured King Janus.",
+  "importance": 5,
+  "location": "khirokitia",
+  "parent": "mamluk-conquest-of-cyprus",
+  "participants": [
+   {
+    "key": "janus-of-cyprus",
+    "role": "king",
+    "side": "Cyprus",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Cyprus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "qaitbay-citadel-built",
+  "type": "event",
+  "title": "Building of Qaitbay's citadel at Alexandria",
+  "time": "1477..1479",
+  "summary": "Qaitbay built a fortress on the foundations of the fallen Pharos.",
+  "importance": 5,
+  "location": "alexandria",
+  "participants": [
+   {
+    "key": "qaitbay",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "ottoman-mamluk-war-1485",
+  "type": "event",
+  "title": "Ottoman–Mamluk War (1485–1491)",
+  "time": "1485..1491",
+  "summary": "War on the Cilician frontier in which Qaitbay's armies held off Bayezid II.",
+  "importance": 6,
+  "location": "cilicia",
+  "participants": [
+   {
+    "key": "qaitbay",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   },
+   {
+    "key": "bayezid-ii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Ottomans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-ahmedabad",
+  "type": "event",
+  "title": "Founding of Ahmedabad",
+  "time": "1411-03-07",
+  "summary": "Ahmad Shah I founded his new capital on the Sabarmati.",
+  "importance": 6,
+  "location": "ahmedabad",
+  "participants": [
+   {
+    "key": "ahmad-shah-i-gujarat",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "khizr-khan-takes-delhi",
+  "type": "event",
+  "title": "Khizr Khan takes Delhi",
+  "time": "1414-06-06",
+  "summary": "Timur's governor of Multan took Delhi from Daulat Khan Lodi and founded the Sayyid dynasty.",
+  "importance": 5,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "khizr-khan",
+    "role": "commander",
+    "side": "Khizr Khan",
+    "outcome": "won"
+   },
+   {
+    "key": "daulat-khan-lodi",
+    "role": "ruler",
+    "side": "Delhi",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khizr Khan",
+    "result": "won"
+   },
+   {
+    "name": "Delhi",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "bahlul-lodi-accession",
+  "type": "event",
+  "title": "Bahlul Lodi takes Delhi",
+  "time": "1451-04-28",
+  "summary": "Bahlul Lodi took the throne of Delhi from the last Sayyid, founding the Lodi dynasty.",
+  "importance": 6,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "bahlul-lodi",
+    "role": "usurper"
+   },
+   {
+    "key": "alam-shah-sayyid",
+    "role": "deposed"
+   }
+  ]
+ },
+ {
+  "key": "lodi-conquest-of-jaunpur",
+  "type": "event",
+  "title": "Lodi conquest of Jaunpur",
+  "time": "1479",
+  "summary": "Bahlul Lodi drove Husain Shah Sharqi out of Jaunpur.",
+  "importance": 5,
+  "location": "jaunpur",
+  "participants": [
+   {
+    "key": "bahlul-lodi",
+    "role": "sultan",
+    "side": "Delhi",
+    "outcome": "won"
+   },
+   {
+    "key": "husain-shah-sharqi",
+    "role": "sultan",
+    "side": "Jaunpur",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Delhi",
+    "result": "won"
+   },
+   {
+    "name": "Jaunpur",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-mahmud-gawan",
+  "type": "event",
+  "title": "Execution of Mahmud Gawan",
+  "time": "1481-04-14",
+  "summary": "Muhammad Shah III had his great minister executed on a forged letter; the Bahmani state fell apart soon after.",
+  "importance": 6,
+  "location": "bidar",
+  "participants": [
+   {
+    "key": "mahmud-gawan",
+    "role": "condemned"
+   },
+   {
+    "key": "muhammad-shah-iii-bahmani",
+    "role": "sultan"
+   }
+  ]
+ },
+ {
+  "key": "abd-al-razzaq-embassy",
+  "type": "event",
+  "title": "Abd al-Razzaq's embassy to India",
+  "time": "1442..1444",
+  "summary": "Shah Rukh's envoy visited Calicut and Vijayanagara.",
+  "importance": 5,
+  "location": "vijayanagara",
+  "participants": [
+   {
+    "key": "abd-al-razzaq-samarqandi",
+    "role": "envoy"
+   },
+   {
+    "key": "deva-raya-ii",
+    "role": "host"
+   },
+   {
+    "key": "shah-rukh",
+    "role": "sender"
+   }
+  ]
+ },
+ {
+  "key": "building-of-kumbhalgarh",
+  "type": "event",
+  "title": "Building of Kumbhalgarh and the Victory Tower",
+  "time": "1443..1458",
+  "summary": "Rana Kumbha built the fortress of Kumbhalgarh and the Vijay Stambha at Chittor to celebrate his victory over Malwa.",
+  "importance": 6,
+  "location": "chittor",
+  "participants": [
+   {
+    "key": "rana-kumbha",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "guru-nanak-enlightenment",
+  "type": "event",
+  "title": "Guru Nanak's enlightenment",
+  "time": "c.1499",
+  "summary": "According to Sikh tradition, Nanak disappeared into the river Bein for three days and came back saying 'There is no Hindu, there is no Muslim'; the date is traditional.",
+  "importance": 7,
+  "location": "punjab",
+  "participants": [
+   {
+    "key": "guru-nanak",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "treasure-voyages",
+  "type": "event",
+  "title": "Ming treasure voyages",
+  "time": "1405-07-20..1433-07-31",
+  "summary": "Seven great voyages of the Ming fleet under Zheng He, with dozens of large ships and up to some 27,000 men, to Champa, Java, Malacca, Ceylon, Calicut, Hormuz, Aden and the East African coast; the size of the largest ships is disputed.",
+  "importance": 9,
+  "location": "erythraean-sea",
+  "participants": [
+   {
+    "key": "zheng-he",
+    "role": "admiral"
+   },
+   {
+    "key": "zhu-di",
+    "role": "emperor"
+   },
+   {
+    "key": "xuande-emperor",
+    "role": "emperor"
+   },
+   {
+    "key": "ma-huan",
+    "role": "interpreter"
+   },
+   {
+    "key": "fei-xin",
+    "role": "soldier"
+   },
+   {
+    "key": "parameswara",
+    "role": "host"
+   }
+  ],
+  "things": [
+   {
+    "key": "ying-yai-sheng-lan",
+    "role": "account"
+   }
+  ]
+ },
+ {
+  "key": "giraffe-from-malindi",
+  "type": "event",
+  "title": "Giraffe brought to the Ming court",
+  "time": "1414",
+  "summary": "A giraffe from Malindi, given by the sultan of Bengal, was presented to the Yongle Emperor as a qilin.",
+  "importance": 5,
+  "location": "dadu",
+  "parent": "treasure-voyages",
+  "participants": [
+   {
+    "key": "zhu-di",
+    "role": "emperor"
+   },
+   {
+    "key": "zheng-he",
+    "role": "admiral"
+   }
+  ]
+ },
+ {
+  "key": "ming-conquest-of-dai-ngu",
+  "type": "event",
+  "title": "Ming conquest of Đại Ngu",
+  "time": "1406-11..1407-06",
+  "summary": "The Yongle Emperor invaded Vietnam on the pretext of restoring the Trần and captured Hồ Quý Ly and his son.",
+  "importance": 7,
+  "location": "dai-viet-region",
+  "participants": [
+   {
+    "key": "zhu-di",
+    "role": "emperor",
+    "side": "Ming",
+    "outcome": "won"
+   },
+   {
+    "key": "ho-quy-ly",
+    "role": "emperor",
+    "side": "Đại Ngu",
+    "outcome": "lost"
+   },
+   {
+    "key": "ho-han-thuong",
+    "role": "emperor",
+    "side": "Đại Ngu",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ming",
+    "result": "won"
+   },
+   {
+    "name": "Đại Ngu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "lam-son-uprising",
+  "type": "event",
+  "title": "Lam Sơn uprising",
+  "time": "1418-02..1428-05-08",
+  "summary": "Lê Lợi's ten-year war against the Ming occupation, ending in the victory at Chi Lăng and the Ming withdrawal.",
+  "importance": 8,
+  "location": "dai-viet-region",
+  "participants": [
+   {
+    "key": "le-loi",
+    "role": "leader",
+    "side": "Lam Sơn",
+    "outcome": "won"
+   },
+   {
+    "key": "nguyen-trai",
+    "role": "strategist",
+    "side": "Lam Sơn",
+    "outcome": "won"
+   },
+   {
+    "key": "xuande-emperor",
+    "role": "emperor",
+    "side": "Ming",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Lam Sơn",
+    "result": "won"
+   },
+   {
+    "name": "Ming",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "binh-ngo-dai-cao",
+    "role": "proclamation"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-chi-lang",
+  "type": "event",
+  "title": "Battle of Chi Lăng",
+  "time": "1427-10",
+  "summary": "Lê Lợi's army ambushed and destroyed the Ming relief army in the Chi Lăng pass; its commander Liu Sheng was killed.",
+  "importance": 6,
+  "location": "chi-lang",
+  "parent": "lam-son-uprising",
+  "participants": [
+   {
+    "key": "le-loi",
+    "role": "leader",
+    "side": "Lam Sơn",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Lam Sơn",
+    "result": "won"
+   },
+   {
+    "name": "Ming",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "move-of-capital-to-beijing",
+  "type": "event",
+  "title": "Move of the Ming capital to Beijing",
+  "time": "1421-02-11",
+  "summary": "The Yongle Emperor made Beijing the main capital, with the new Forbidden City, leaving Nanjing as the secondary capital.",
+  "importance": 8,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "zhu-di",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-forbidden-city",
+  "type": "event",
+  "title": "Building of the Forbidden City",
+  "time": "1406..1420",
+  "summary": "Hundreds of thousands of labourers built the imperial palace of Beijing.",
+  "importance": 8,
+  "location": "forbidden-city",
+  "participants": [
+   {
+    "key": "zhu-di",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "yongle-campaigns-in-mongolia",
+  "type": "event",
+  "title": "Yongle Emperor's Mongolian campaigns",
+  "time": "1410..1424-08-21",
+  "summary": "Five campaigns led in person by the Yongle Emperor against the Eastern Mongols and the Oirats; he died on the way back from the last.",
+  "importance": 6,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "zhu-di",
+    "role": "emperor",
+    "side": "Ming",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ming",
+    "result": "draw"
+   },
+   {
+    "name": "Mongols",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "yongle-encyclopedia-compiled",
+  "type": "event",
+  "title": "Compilation of the Yongle Encyclopedia",
+  "time": "1403..1408",
+  "summary": "Over 2,000 scholars compiled the encyclopedia in Nanjing.",
+  "importance": 7,
+  "location": "jinling",
+  "participants": [
+   {
+    "key": "xie-jin",
+    "role": "editor"
+   },
+   {
+    "key": "yao-guangxiao",
+    "role": "editor"
+   },
+   {
+    "key": "zhu-di",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "yongle-encyclopedia",
+    "role": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "key": "tumu-crisis",
+  "type": "event",
+  "title": "Tumu Crisis",
+  "time": "1449-09-10..1450-09",
+  "summary": "The Oirats under Esen destroyed the Ming army at the Tumu post station and captured the Zhengtong Emperor; Yu Qian organised the defence of Beijing and the emperor was later released.",
+  "importance": 8,
+  "location": "tumu",
+  "participants": [
+   {
+    "key": "esen-taishi",
+    "role": "commander",
+    "side": "Oirats",
+    "outcome": "won"
+   },
+   {
+    "key": "zhengtong-emperor",
+    "role": "emperor",
+    "side": "Ming",
+    "outcome": "lost"
+   },
+   {
+    "key": "wang-zhen-eunuch",
+    "role": "eunuch",
+    "side": "Ming",
+    "outcome": "lost"
+   },
+   {
+    "key": "yu-qian",
+    "role": "minister",
+    "side": "Ming",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Oirats",
+    "result": "won"
+   },
+   {
+    "name": "Ming",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "defence-of-beijing-1449",
+  "type": "event",
+  "title": "Defence of Beijing",
+  "time": "1449-10",
+  "summary": "Yu Qian beat off the Oirat attack on Beijing.",
+  "importance": 6,
+  "location": "dadu",
+  "parent": "tumu-crisis",
+  "participants": [
+   {
+    "key": "yu-qian",
+    "role": "commander",
+    "side": "Ming",
+    "outcome": "won"
+   },
+   {
+    "key": "jingtai-emperor",
+    "role": "emperor",
+    "side": "Ming",
+    "outcome": "won"
+   },
+   {
+    "key": "esen-taishi",
+    "role": "commander",
+    "side": "Oirats",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ming",
+    "result": "won"
+   },
+   {
+    "name": "Oirats",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "duomen-coup",
+  "type": "event",
+  "title": "Duomen Coup",
+  "time": "1457-02-20",
+  "summary": "Generals and eunuchs freed the former emperor from his palace prison and restored him as the Tianshun Emperor; Yu Qian was executed.",
+  "importance": 6,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "zhengtong-emperor",
+    "role": "restored"
+   },
+   {
+    "key": "jingtai-emperor",
+    "role": "deposed"
+   },
+   {
+    "key": "xu-dazhou-tianshun",
+    "role": "plotter"
+   },
+   {
+    "key": "yu-qian",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "porcelain-tower-built",
+  "type": "event",
+  "title": "Building of the Porcelain Tower",
+  "time": "1412..1431",
+  "summary": "The Yongle Emperor built a nine-storey pagoda faced with white porcelain bricks at the Bao'en temple in Nanjing.",
+  "importance": 6,
+  "location": "porcelain-tower",
+  "participants": [
+   {
+    "key": "zhu-di",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "ordos-wall-built",
+  "type": "event",
+  "title": "Rebuilding of the Great Wall in the Ordos",
+  "time": "1471..1474",
+  "summary": "Under the Chenghua Emperor the Ming built a long wall along the Ordos loop, the start of the stone Great Wall of the Ming.",
+  "importance": 6,
+  "location": "ordos",
+  "participants": [
+   {
+    "key": "chenghua-emperor",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "second-strife-of-princes",
+  "type": "event",
+  "title": "Second Strife of Princes",
+  "time": "1400-02",
+  "summary": "Yi Bang-won defeated his brother Yi Bang-gan and became crown prince.",
+  "importance": 5,
+  "location": "gaeseong",
+  "participants": [
+   {
+    "key": "yi-bang-won",
+    "role": "prince",
+    "side": "Yi Bang-won",
+    "outcome": "won"
+   },
+   {
+    "key": "jeongjong-of-joseon",
+    "role": "king"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yi Bang-won",
+    "result": "won"
+   },
+   {
+    "name": "Yi Bang-gan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "oei-invasion",
+  "type": "event",
+  "title": "Ōei Invasion",
+  "time": "1419-06-28..1419-07-12",
+  "summary": "A Korean fleet attacked Tsushima to destroy the bases of the wokou pirates.",
+  "importance": 5,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "yi-bang-won",
+    "role": "retired king",
+    "side": "Joseon",
+    "outcome": "won"
+   },
+   {
+    "key": "so-sadamori",
+    "role": "lord",
+    "side": "Tsushima",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Joseon",
+    "result": "won"
+   },
+   {
+    "name": "Tsushima",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "gyeyu-jeongnan",
+  "type": "event",
+  "title": "Gyeyu Jeongnan",
+  "time": "1453-11-19",
+  "summary": "Prince Suyang murdered Kim Jong-seo and the chief ministers and took control of the government of his nephew Danjong.",
+  "importance": 6,
+  "location": "hanseong",
+  "participants": [
+   {
+    "key": "sejo-of-joseon",
+    "role": "plotter"
+   },
+   {
+    "key": "han-myeong-hoe",
+    "role": "plotter"
+   },
+   {
+    "key": "kim-jong-seo",
+    "role": "victim"
+   },
+   {
+    "key": "danjong-of-joseon",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "six-martyred-ministers",
+  "type": "event",
+  "title": "Plot of the six martyred ministers",
+  "time": "1456-07",
+  "summary": "Seong Sam-mun and other scholars plotted to restore Danjong and were tortured and executed.",
+  "importance": 6,
+  "location": "hanseong",
+  "participants": [
+   {
+    "key": "seong-sam-mun",
+    "role": "condemned"
+   },
+   {
+    "key": "sejo-of-joseon",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "kakitsu-incident",
+  "type": "event",
+  "title": "Kakitsu incident",
+  "time": "1441-07-21",
+  "summary": "Akamatsu Mitsusuke invited the shōgun Yoshinori to a banquet and had him killed.",
+  "importance": 6,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "ashikaga-yoshinori",
+    "role": "victim"
+   },
+   {
+    "key": "akamatsu-mitsusuke",
+    "role": "killer"
+   }
+  ]
+ },
+ {
+  "key": "eikyo-war",
+  "type": "event",
+  "title": "Eikyō War",
+  "time": "1438..1439-04-02",
+  "summary": "Yoshinori crushed the rebellion of the Kamakura kubō Ashikaga Mochiuji.",
+  "importance": 5,
+  "location": "kamakura",
+  "participants": [
+   {
+    "key": "ashikaga-yoshinori",
+    "role": "shōgun",
+    "side": "Shogunate",
+    "outcome": "won"
+   },
+   {
+    "key": "ashikaga-mochiuji",
+    "role": "kubō",
+    "side": "Kamakura",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Shogunate",
+    "result": "won"
+   },
+   {
+    "name": "Kamakura",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "onin-war",
+  "type": "event",
+  "title": "Ōnin War",
+  "time": "1467..1477",
+  "summary": "War between the Hosokawa and Yamana coalitions over the shogunal succession and the Hatakeyama and Shiba houses, which burned most of Kyoto and opened the age of the warring states.",
+  "importance": 9,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "hosokawa-katsumoto",
+    "role": "commander",
+    "side": "Eastern Army",
+    "outcome": "draw"
+   },
+   {
+    "key": "yamana-sozen",
+    "role": "commander",
+    "side": "Western Army",
+    "outcome": "draw"
+   },
+   {
+    "key": "ashikaga-yoshimasa",
+    "role": "shōgun"
+   },
+   {
+    "key": "hino-tomiko",
+    "role": "shōgun's wife"
+   },
+   {
+    "key": "ashikaga-yoshimi",
+    "role": "claimant",
+    "side": "Western Army"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Eastern Army",
+    "result": "draw"
+   },
+   {
+    "name": "Western Army",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "building-of-ginkaku-ji",
+  "type": "event",
+  "title": "Building of the Silver Pavilion",
+  "time": "1482..1490",
+  "summary": "Yoshimasa built his retreat at Higashiyama, later the temple of Ginkaku-ji, centre of the Higashiyama culture.",
+  "importance": 6,
+  "location": "ginkaku-ji",
+  "participants": [
+   {
+    "key": "ashikaga-yoshimasa",
+    "role": "patron"
+   },
+   {
+    "key": "murata-juko",
+    "role": "tea master"
+   }
+  ]
+ },
+ {
+  "key": "kaga-ikki",
+  "type": "event",
+  "title": "Kaga Rebellion",
+  "time": "1488-06",
+  "summary": "Ikkō-ikki believers overthrew the military governor of Kaga and ruled the province for almost a century.",
+  "importance": 6,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "rennyo",
+    "role": "inspiration"
+   }
+  ]
+ },
+ {
+  "key": "sesshu-in-china",
+  "type": "event",
+  "title": "Sesshū's journey to Ming China",
+  "time": "1467..1469",
+  "summary": "Sesshū sailed with a tally-trade mission and studied painting in China.",
+  "importance": 5,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "sesshu",
+    "role": "painter"
+   }
+  ]
+ },
+ {
+  "key": "meio-coup",
+  "type": "event",
+  "title": "Meiō Coup",
+  "time": "1493-05",
+  "summary": "Hosokawa Masamoto deposed the shōgun Yoshitane while he was on campaign.",
+  "importance": 5,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "hosokawa-masamoto",
+    "role": "plotter"
+   },
+   {
+    "key": "ashikaga-yoshitane",
+    "role": "deposed"
+   },
+   {
+    "key": "hino-tomiko",
+    "role": "ally"
+   }
+  ]
+ },
+ {
+  "key": "ryukyu-unification",
+  "type": "event",
+  "title": "Unification of Ryukyu",
+  "time": "1406..1429",
+  "summary": "Shō Hashi took Chūzan in 1406 and conquered Hokuzan and Nanzan, uniting Okinawa.",
+  "importance": 6,
+  "location": "okinawa",
+  "participants": [
+   {
+    "key": "sho-hashi",
+    "role": "king",
+    "side": "Chūzan",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Chūzan",
+    "result": "won"
+   },
+   {
+    "name": "Hokuzan and Nanzan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ayutthaya-sacks-angkor",
+  "type": "event",
+  "title": "Siamese capture of Angkor",
+  "time": "1431",
+  "summary": "Borommarachathirat II took Angkor after a siege; the Khmer court soon moved south to the region of Phnom Penh.",
+  "importance": 7,
+  "location": "yashodharapura",
+  "participants": [
+   {
+    "key": "borommarachathirat-ii",
+    "role": "king",
+    "side": "Ayutthaya",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ayutthaya",
+    "result": "won"
+   },
+   {
+    "name": "Khmer",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "dai-viet-conquest-of-vijaya",
+  "type": "event",
+  "title": "Đại Việt conquest of Vijaya",
+  "time": "1471-03",
+  "summary": "Lê Thánh Tông stormed the Cham capital Vijaya, ending Champa as a major power.",
+  "importance": 7,
+  "location": "vijaya",
+  "participants": [
+   {
+    "key": "le-thanh-tong",
+    "role": "emperor",
+    "side": "Đại Việt",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Đại Việt",
+    "result": "won"
+   },
+   {
+    "name": "Champa",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "malacca-conversion-to-islam",
+  "type": "event",
+  "title": "Malacca's court adopts Islam",
+  "time": "c.1430",
+  "summary": "The rulers of Malacca made Islam the religion of the court, and Malacca became the centre from which Islam spread through the Malay world; the date is uncertain.",
+  "importance": 6,
+  "location": "malacca",
+  "participants": [
+   {
+    "key": "muhammad-shah-malacca",
+    "role": "ruler"
+   }
+  ]
+ },
+ {
+  "key": "siamese-attacks-on-malacca",
+  "type": "event",
+  "title": "Siamese attacks on Malacca",
+  "time": "1445..1456",
+  "summary": "Malacca under Tun Perak beat back two Siamese attacks.",
+  "importance": 5,
+  "location": "malacca",
+  "participants": [
+   {
+    "key": "tun-perak",
+    "role": "commander",
+    "side": "Malacca",
+    "outcome": "won"
+   },
+   {
+    "key": "muzaffar-shah-malacca",
+    "role": "sultan",
+    "side": "Malacca",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Malacca",
+    "result": "won"
+   },
+   {
+    "name": "Ayutthaya",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "kalyani-inscriptions",
+  "type": "event",
+  "title": "Kalyani inscriptions",
+  "time": "1479",
+  "summary": "Dhammazedi recorded his reform of the Buddhist order on ten stone slabs at Pegu.",
+  "importance": 5,
+  "location": "pegu",
+  "participants": [
+   {
+    "key": "dhammazedi",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "eighth-buddhist-council-chiang-mai",
+  "type": "event",
+  "title": "Buddhist council at Chiang Mai",
+  "time": "1477",
+  "summary": "Tilokaraj hosted a council that revised the Pali canon.",
+  "importance": 5,
+  "location": "chiang-mai",
+  "participants": [
+   {
+    "key": "tilokaraj",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-gomit",
+  "type": "event",
+  "title": "Battle of Gomit",
+  "time": "1445",
+  "summary": "Zara Yaqob defeated and killed Sultan Ahmad Badlay of Adal in Dawaro.",
+  "importance": 6,
+  "location": "gomit",
+  "participants": [
+   {
+    "key": "zara-yaqob",
+    "role": "emperor",
+    "side": "Ethiopia",
+    "outcome": "won"
+   },
+   {
+    "key": "badlay",
+    "role": "sultan",
+    "side": "Adal",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ethiopia",
+    "result": "won"
+   },
+   {
+    "name": "Adal",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-debre-berhan",
+  "type": "event",
+  "title": "Founding of Debre Berhan",
+  "time": "1456",
+  "summary": "Zara Yaqob founded his capital where a light had appeared in the sky.",
+  "importance": 5,
+  "location": "debre-berhan",
+  "participants": [
+   {
+    "key": "zara-yaqob",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "tuareg-take-timbuktu",
+  "type": "event",
+  "title": "Tuareg seizure of Timbuktu",
+  "time": "1433",
+  "summary": "Tuareg under Akil ag Malwal took Timbuktu from Mali.",
+  "importance": 5,
+  "location": "timbuktu",
+  "participants": [
+   {
+    "key": "akil-ag-malwal",
+    "role": "chief",
+    "side": "Tuareg",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tuareg",
+    "result": "won"
+   },
+   {
+    "name": "Mali",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "sonni-ali-takes-timbuktu",
+  "type": "event",
+  "title": "Sonni Ali takes Timbuktu",
+  "time": "1468-01",
+  "summary": "Sonni Ali took Timbuktu, killing and driving out many of its scholars.",
+  "importance": 7,
+  "location": "timbuktu",
+  "participants": [
+   {
+    "key": "sonni-ali",
+    "role": "king",
+    "side": "Songhai",
+    "outcome": "won"
+   },
+   {
+    "key": "akil-ag-malwal",
+    "role": "chief",
+    "side": "Tuareg",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Songhai",
+    "result": "won"
+   },
+   {
+    "name": "Tuareg",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-djenne",
+  "type": "event",
+  "title": "Siege of Djenné",
+  "time": "c.1466..1473",
+  "summary": "Sonni Ali besieged Djenné for years before it surrendered; the length of the siege is uncertain.",
+  "importance": 6,
+  "location": "djenne",
+  "participants": [
+   {
+    "key": "sonni-ali",
+    "role": "king",
+    "side": "Songhai",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Songhai",
+    "result": "won"
+   },
+   {
+    "name": "Djenné",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-anfao",
+  "type": "event",
+  "title": "Battle of Anfao",
+  "time": "1493-04-21",
+  "summary": "Muhammad Ture defeated Sonni Baru and took the throne as Askia Muhammad.",
+  "importance": 6,
+  "location": "gao-city",
+  "participants": [
+   {
+    "key": "askia-muhammad",
+    "role": "general",
+    "side": "Askia",
+    "outcome": "won"
+   },
+   {
+    "key": "sonni-baru",
+    "role": "king",
+    "side": "Sonni",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Askia",
+    "result": "won"
+   },
+   {
+    "name": "Sonni",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "hajj-of-askia-muhammad",
+  "type": "event",
+  "title": "Pilgrimage of Askia Muhammad",
+  "time": "1496..1498",
+  "summary": "Askia Muhammad went to Mecca and was invested as caliph of the Sudan by the Abbasid caliph in Cairo.",
+  "importance": 6,
+  "location": "mecca",
+  "participants": [
+   {
+    "key": "askia-muhammad",
+    "role": "pilgrim"
+   }
+  ]
+ },
+ {
+  "key": "ewuare-rebuilds-benin",
+  "type": "event",
+  "title": "Ewuare rebuilds Benin City",
+  "time": "c.1440..c.1473",
+  "summary": "By court tradition, Oba Ewuare rebuilt Benin City with walls and moats and reorganised the kingdom.",
+  "importance": 6,
+  "status": "draft",
+  "location": "benin-city",
+  "participants": [
+   {
+    "key": "ewuare",
+    "role": "oba"
+   }
+  ]
+ },
+ {
+  "key": "portuguese-reach-benin",
+  "type": "event",
+  "title": "First Portuguese contact with Benin",
+  "time": "1486",
+  "summary": "João Afonso de Aveiro visited Benin City, opening trade in pepper, ivory and captives.",
+  "importance": 5,
+  "location": "benin-city",
+  "participants": [
+   {
+    "key": "ozolua",
+    "role": "oba"
+   },
+   {
+    "key": "john-ii-of-portugal",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-ngazargamu",
+  "type": "event",
+  "title": "Founding of Ngazargamu",
+  "time": "c.1472",
+  "summary": "Mai Ali Gaji built the walled capital of Bornu.",
+  "importance": 5,
+  "location": "ngazargamu",
+  "participants": [
+   {
+    "key": "ali-gaji",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "rumfa-reforms-kano",
+  "type": "event",
+  "title": "Muhammad Rumfa's reforms in Kano",
+  "time": "1463..1499",
+  "summary": "Rumfa built his palace and market, introduced Islamic law and courtly customs and consulted al-Maghili.",
+  "importance": 5,
+  "location": "kano",
+  "participants": [
+   {
+    "key": "muhammad-rumfa",
+    "role": "sarki"
+   },
+   {
+    "key": "muhammad-al-maghili",
+    "role": "adviser"
+   }
+  ]
+ },
+ {
+  "key": "tepanec-war",
+  "type": "event",
+  "title": "Tepanec War",
+  "time": "1427..1428",
+  "summary": "Tenochtitlan, Texcoco and Tlacopan rose against Maxtla of Azcapotzalco, destroyed the city and formed the Triple Alliance.",
+  "importance": 8,
+  "location": "valley-of-mexico",
+  "participants": [
+   {
+    "key": "itzcoatl",
+    "role": "tlatoani",
+    "side": "Alliance",
+    "outcome": "won"
+   },
+   {
+    "key": "nezahualcoyotl",
+    "role": "prince",
+    "side": "Alliance",
+    "outcome": "won"
+   },
+   {
+    "key": "tlacaelel",
+    "role": "adviser",
+    "side": "Alliance",
+    "outcome": "won"
+   },
+   {
+    "key": "moctezuma-i",
+    "role": "commander",
+    "side": "Alliance",
+    "outcome": "won"
+   },
+   {
+    "key": "maxtla",
+    "role": "tlatoani",
+    "side": "Azcapotzalco",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Alliance",
+    "result": "won"
+   },
+   {
+    "name": "Azcapotzalco",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "triple-alliance-formed",
+  "type": "event",
+  "title": "Formation of the Aztec Triple Alliance",
+  "time": "1428",
+  "summary": "Tenochtitlan, Texcoco and Tlacopan agreed to share conquests and tribute, the beginning of the Aztec Empire.",
+  "importance": 8,
+  "location": "valley-of-mexico",
+  "parent": "tepanec-war",
+  "participants": [
+   {
+    "key": "itzcoatl",
+    "role": "tlatoani"
+   },
+   {
+    "key": "nezahualcoyotl",
+    "role": "tlatoani"
+   },
+   {
+    "key": "totoquihuaztli-i",
+    "role": "tlatoani"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-the-codices-itzcoatl",
+  "type": "event",
+  "title": "Itzcoatl's burning of the books",
+  "time": "c.1430",
+  "summary": "According to the chronicles, Itzcoatl and Tlacaelel had the old picture-books burned to rewrite the history of the Mexica.",
+  "importance": 6,
+  "status": "draft",
+  "location": "tenochtitlan",
+  "participants": [
+   {
+    "key": "itzcoatl",
+    "role": "ruler"
+   },
+   {
+    "key": "tlacaelel",
+    "role": "adviser"
+   }
+  ]
+ },
+ {
+  "key": "flower-wars",
+  "type": "event",
+  "title": "Flower Wars",
+  "time": "c.1450..1519",
+  "summary": "Ritual wars between the Triple Alliance and Tlaxcala and other states, fought to take captives for sacrifice.",
+  "importance": 6,
+  "location": "valley-of-mexico",
+  "participants": [
+   {
+    "key": "moctezuma-i",
+    "role": "tlatoani",
+    "side": "Alliance",
+    "outcome": "draw"
+   },
+   {
+    "key": "tlacaelel",
+    "role": "adviser",
+    "side": "Alliance",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Alliance",
+    "result": "draw"
+   },
+   {
+    "name": "Tlaxcala",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "great-famine-of-one-rabbit",
+  "type": "event",
+  "title": "Famine of One Rabbit",
+  "time": "1450..1454",
+  "summary": "Frosts and drought caused famine in central Mexico; many sold themselves into slavery on the Gulf coast.",
+  "importance": 6,
+  "location": "valley-of-mexico",
+  "participants": [
+   {
+    "key": "moctezuma-i",
+    "role": "tlatoani"
+   },
+   {
+    "key": "nezahualcoyotl",
+    "role": "tlatoani"
+   }
+  ]
+ },
+ {
+  "key": "aqueduct-of-chapultepec",
+  "type": "event",
+  "title": "Building of the Chapultepec aqueduct",
+  "time": "c.1453..c.1466",
+  "summary": "Nezahualcoyotl designed an aqueduct to bring fresh water to Tenochtitlan.",
+  "importance": 5,
+  "location": "chapultepec",
+  "participants": [
+   {
+    "key": "nezahualcoyotl",
+    "role": "designer"
+   },
+   {
+    "key": "moctezuma-i",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "conquest-of-tlatelolco",
+  "type": "event",
+  "title": "Conquest of Tlatelolco",
+  "time": "1473",
+  "summary": "Axayacatl took the sister city of Tlatelolco and killed its ruler Moquihuix.",
+  "importance": 6,
+  "location": "tlatelolco",
+  "participants": [
+   {
+    "key": "axayacatl",
+    "role": "tlatoani",
+    "side": "Tenochtitlan",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tenochtitlan",
+    "result": "won"
+   },
+   {
+    "name": "Tlatelolco",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "tarascan-aztec-war",
+  "type": "event",
+  "title": "Tarascan–Aztec war",
+  "time": "c.1478..c.1479",
+  "summary": "The Tarascans defeated Axayacatl's invasion at Taximaroa, one of the worst Mexica defeats.",
+  "importance": 6,
+  "location": "taximaroa",
+  "participants": [
+   {
+    "key": "tzitzipandaquare",
+    "role": "cazonci",
+    "side": "Tarascans",
+    "outcome": "won"
+   },
+   {
+    "key": "axayacatl",
+    "role": "tlatoani",
+    "side": "Mexica",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tarascans",
+    "result": "won"
+   },
+   {
+    "name": "Mexica",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "rededication-of-the-templo-mayor",
+  "type": "event",
+  "title": "Rededication of the Great Temple",
+  "time": "1487",
+  "summary": "Ahuitzotl rededicated the enlarged Templo Mayor with sacrifices of captives; the chronicles' figures of tens of thousands are doubted.",
+  "importance": 7,
+  "location": "templo-mayor",
+  "participants": [
+   {
+    "key": "ahuitzotl",
+    "role": "tlatoani"
+   }
+  ]
+ },
+ {
+  "key": "chanka-war",
+  "type": "event",
+  "title": "Chanka War",
+  "time": "c.1438",
+  "summary": "When the Chanka attacked Cusco and Viracocha Inca fled, his son Cusi Yupanqui defended the city, defeated them and took the throne as Pachacuti; the account and date come from Spanish chroniclers.",
+  "importance": 8,
+  "location": "cusco",
+  "participants": [
+   {
+    "key": "pachacuti",
+    "role": "prince",
+    "side": "Inca",
+    "outcome": "won"
+   },
+   {
+    "key": "viracocha-inca",
+    "role": "king",
+    "side": "Inca"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Inca",
+    "result": "won"
+   },
+   {
+    "name": "Chanka",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "rebuilding-of-cusco",
+  "type": "event",
+  "title": "Pachacuti's rebuilding of Cusco",
+  "time": "c.1440..c.1471",
+  "summary": "Pachacuti rebuilt Cusco in stone with the Coricancha and began the fortress of Sacsayhuamán.",
+  "importance": 7,
+  "location": "cusco",
+  "participants": [
+   {
+    "key": "pachacuti",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "building-of-machu-picchu",
+  "type": "event",
+  "title": "Building of Machu Picchu",
+  "time": "c.1450",
+  "summary": "Royal estate built for Pachacuti on a ridge above the Urubamba.",
+  "importance": 7,
+  "location": "machu-picchu",
+  "participants": [
+   {
+    "key": "pachacuti",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "inca-conquest-of-chimor",
+  "type": "event",
+  "title": "Inca conquest of Chimor",
+  "time": "c.1470",
+  "summary": "Tupac Inca Yupanqui conquered the coastal kingdom of Chimor and carried its king Minchancaman to Cusco.",
+  "importance": 7,
+  "location": "chan-chan",
+  "participants": [
+   {
+    "key": "tupac-inca-yupanqui",
+    "role": "commander",
+    "side": "Inca",
+    "outcome": "won"
+   },
+   {
+    "key": "minchancaman",
+    "role": "king",
+    "side": "Chimor",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Inca",
+    "result": "won"
+   },
+   {
+    "name": "Chimor",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "inca-conquest-of-quito",
+  "type": "event",
+  "title": "Inca conquest of Quito",
+  "time": "c.1463..c.1492",
+  "summary": "Tupac Inca Yupanqui and Huayna Capac conquered the northern Andes to Quito.",
+  "importance": 6,
+  "location": "quito",
+  "participants": [
+   {
+    "key": "tupac-inca-yupanqui",
+    "role": "commander",
+    "side": "Inca",
+    "outcome": "won"
+   },
+   {
+    "key": "huayna-capac",
+    "role": "emperor",
+    "side": "Inca",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Inca",
+    "result": "won"
+   },
+   {
+    "name": "Northern peoples",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-joan-of-arc-rehabilitation",
+  "type": "event",
+  "title": "Rehabilitation of Joan of Arc",
+  "time": "1456-07-16",
+  "summary": "A papal court annulled Joan's condemnation.",
+  "importance": 6,
+  "location": "rouen",
+  "participants": [
+   {
+    "key": "pope-callixtus-iii",
+    "role": "pope"
+   },
+   {
+    "key": "charles-vii-of-france",
+    "role": "king"
+   }
+  ],
+  "causes": [
+   "trial-of-joan-of-arc"
+  ]
+ },
+ {
+  "key": "vlad-imprisoned-by-matthias",
+  "type": "event",
+  "title": "Imprisonment of Vlad III",
+  "time": "1462..1474",
+  "summary": "Matthias Corvinus held Vlad III prisoner after his flight from Wallachia.",
+  "importance": 5,
+  "location": "buda",
+  "participants": [
+   {
+    "key": "vlad-the-impaler",
+    "role": "prisoner"
+   },
+   {
+    "key": "matthias-corvinus",
+    "role": "captor"
+   }
+  ]
  }
 ]
