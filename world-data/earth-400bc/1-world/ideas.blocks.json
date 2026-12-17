@@ -754,5 +754,65 @@
  {
   "entry": "banner-monarchy",
   "block": "ps-bureaucratic"
+ },
+ {
+  "entry": "constitutional-monarchy-gb",
+  "block": "gov-monarchy"
+ },
+ {
+  "entry": "constitutional-monarchy-gb",
+  "block": "sel-hereditary"
+ },
+ {
+  "entry": "constitutional-monarchy-gb",
+  "block": "ps-centralised"
+ },
+ {
+  "entry": "enlightened-absolutism",
+  "block": "gov-monarchy"
+ },
+ {
+  "entry": "enlightened-absolutism",
+  "block": "sel-hereditary"
+ },
+ {
+  "entry": "enlightened-absolutism",
+  "block": "ps-bureaucratic"
+ },
+ {
+  "entry": "federal-presidential-republic",
+  "block": "gov-republic"
+ },
+ {
+  "entry": "federal-presidential-republic",
+  "block": "sel-elective"
+ },
+ {
+  "entry": "federal-presidential-republic",
+  "block": "ps-confederal"
+ },
+ {
+  "entry": "directorial-republic",
+  "block": "gov-republic"
+ },
+ {
+  "entry": "directorial-republic",
+  "block": "sel-elective"
+ },
+ {
+  "entry": "directorial-republic",
+  "block": "ps-centralised"
+ },
+ {
+  "entry": "company-state",
+  "block": "gov-administrative"
+ },
+ {
+  "entry": "company-state",
+  "block": "sel-appointed"
+ },
+ {
+  "entry": "company-state",
+  "block": "ps-bureaucratic"
  }
 ]

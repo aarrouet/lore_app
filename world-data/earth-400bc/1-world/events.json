@@ -92348,5 +92348,3508 @@
     "side": "Morocco"
    }
   ]
+ },
+ {
+  "key": "eighteenth-century-ad",
+  "type": "era",
+  "title": "The Eighteenth Century AD",
+  "time": "1701..1800",
+  "summary": "The century of the Enlightenment and of the wars for the Spanish, Austrian and Polish successions, of the Seven Years' War, the American and French revolutions and the first steam engines, of the Qing at their height, the fall of the Safavids and the Mughals, and the rise of the British East India Company.",
+  "importance": 10
+ },
+ {
+  "key": "age-of-enlightenment",
+  "type": "era",
+  "title": "Age of Enlightenment",
+  "time": "1685..1789",
+  "summary": "Movement of thinkers in Europe and America who put their trust in reason, science and toleration, from Newton and Locke to Voltaire, Kant and Jefferson.",
+  "importance": 9
+ },
+ {
+  "key": "industrial-revolution",
+  "type": "era",
+  "title": "Industrial Revolution",
+  "time": "1760..1840",
+  "summary": "Change from farm and workshop to factory and machine in Britain and then elsewhere, with steam, iron and cotton mills.",
+  "importance": 9
+ },
+ {
+  "key": "age-of-revolutions",
+  "type": "era",
+  "title": "Age of Revolutions",
+  "time": "1775-04-19..1815-06-18",
+  "summary": "Period of the American, French, Haitian and Spanish-American revolutions and of the Napoleonic wars.",
+  "importance": 9
+ },
+ {
+  "key": "zemene-mesafint",
+  "type": "era",
+  "title": "Zemene Mesafint (Era of the Princes)",
+  "time": "1769..1855",
+  "summary": "Time in Ethiopia when the emperors at Gondar were puppets of regional lords, until Tewodros II.",
+  "importance": 6
+ },
+ {
+  "key": "pax-sinica-qianlong",
+  "type": "era",
+  "title": "High Qing",
+  "time": "1683..1799",
+  "summary": "Century of Qing rule from the conquest of Taiwan to the death of Qianlong, with a rise in population and the greatest territory.",
+  "importance": 8
+ },
+ {
+  "key": "war-of-the-spanish-succession",
+  "type": "event",
+  "title": "War of the Spanish Succession",
+  "time": "1701-07-09..1714-09-11",
+  "summary": "General European war over the inheritance of the childless Charles II of Spain, between the Bourbon Philip of Anjou, backed by Louis XIV, and the Habsburg archduke Charles, backed by the Grand Alliance of Britain, the Dutch Republic and the Empire; it ended in the treaties of Utrecht and Rastatt.",
+  "importance": 10,
+  "participants": [
+   {
+    "key": "louis-xiv",
+    "role": "king",
+    "side": "Bourbon"
+   },
+   {
+    "key": "philip-v-of-spain",
+    "role": "claimant",
+    "side": "Bourbon",
+    "outcome": "won"
+   },
+   {
+    "key": "duke-of-marlborough",
+    "role": "general",
+    "side": "Grand Alliance"
+   },
+   {
+    "key": "prince-eugene-of-savoy",
+    "role": "general",
+    "side": "Grand Alliance"
+   },
+   {
+    "key": "charles-vi-hre",
+    "role": "claimant",
+    "side": "Grand Alliance"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France and Spain (Bourbon)",
+    "result": "won"
+   },
+   {
+    "name": "Grand Alliance",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-blenheim",
+  "type": "event",
+  "title": "Battle of Blenheim",
+  "time": "1704-08-13",
+  "summary": "Marlborough and Prince Eugene beat a Franco-Bavarian army at Blindheim on the Danube, which saved Vienna and ended Louis XIV's hope of a quick victory.",
+  "importance": 8,
+  "location": "blenheim",
+  "parent": "war-of-the-spanish-succession",
+  "participants": [
+   {
+    "key": "duke-of-marlborough",
+    "role": "commander",
+    "side": "Grand Alliance",
+    "outcome": "won"
+   },
+   {
+    "key": "prince-eugene-of-savoy",
+    "role": "commander",
+    "side": "Grand Alliance",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Grand Alliance",
+    "result": "won",
+    "forces": 52000
+   },
+   {
+    "name": "France and Bavaria",
+    "result": "lost",
+    "forces": 56000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ramillies",
+  "type": "event",
+  "title": "Battle of Ramillies",
+  "time": "1706-05-23",
+  "summary": "Marlborough beat Marshal Villeroi in Brabant, and the French lost the Spanish Netherlands within weeks.",
+  "importance": 7,
+  "location": "netherlands",
+  "parent": "war-of-the-spanish-succession",
+  "participants": [
+   {
+    "key": "duke-of-marlborough",
+    "role": "commander",
+    "side": "Grand Alliance",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Grand Alliance",
+    "result": "won",
+    "forces": 62000
+   },
+   {
+    "name": "France",
+    "result": "lost",
+    "forces": 60000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-malplaquet",
+  "type": "event",
+  "title": "Battle of Malplaquet",
+  "time": "1709-09-11",
+  "summary": "Marlborough and Eugene took the field at a great cost, with about 24,000 allied losses against 13,000 French, in the bloodiest battle of the century so far.",
+  "importance": 6,
+  "location": "netherlands",
+  "parent": "war-of-the-spanish-succession",
+  "participants": [
+   {
+    "key": "duke-of-marlborough",
+    "role": "commander",
+    "side": "Grand Alliance",
+    "outcome": "won"
+   },
+   {
+    "key": "prince-eugene-of-savoy",
+    "role": "commander",
+    "side": "Grand Alliance",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Grand Alliance",
+    "result": "won",
+    "forces": 86000
+   },
+   {
+    "name": "France",
+    "result": "lost",
+    "forces": 75000
+   }
+  ]
+ },
+ {
+  "key": "peace-of-utrecht",
+  "type": "event",
+  "title": "Peace of Utrecht",
+  "time": "1713-04-11",
+  "summary": "Treaties that ended the war in the west: Philip V was recognised as king of Spain but gave up any claim to France; Britain gained Gibraltar, Minorca, Newfoundland and Acadia; Savoy got Sicily, and the Austrians got the Spanish Netherlands, Naples and Milan.",
+  "importance": 9,
+  "location": "the-hague",
+  "parent": "war-of-the-spanish-succession",
+  "participants": [
+   {
+    "key": "louis-xiv",
+    "role": "king",
+    "side": "France"
+   },
+   {
+    "key": "philip-v-of-spain",
+    "role": "king",
+    "side": "Spain"
+   },
+   {
+    "key": "anne-queen-of-great-britain",
+    "role": "queen",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-rastatt",
+  "type": "event",
+  "title": "Treaty of Rastatt",
+  "time": "1714-03-07",
+  "summary": "Treaty between France and the Emperor, which confirmed the transfer of Milan, Naples and the Spanish Netherlands to Austria.",
+  "importance": 6,
+  "location": "vienna",
+  "parent": "war-of-the-spanish-succession",
+  "participants": [
+   {
+    "key": "charles-vi-hre",
+    "role": "emperor",
+    "side": "Austria",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "crown-of-prussia-1701",
+  "type": "event",
+  "title": "Frederick crowns himself King in Prussia",
+  "time": "1701-01-18",
+  "summary": "Elector Frederick III of Brandenburg crowned himself and his wife at Königsberg, outside the Empire, as Frederick I, King in Prussia, with the emperor's consent in return for help in the Spanish succession war.",
+  "importance": 6,
+  "location": "prussia",
+  "participants": [
+   {
+    "key": "frederick-iii-of-brandenburg",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "nueva-planta-decrees",
+  "type": "event",
+  "title": "Nueva Planta decrees",
+  "time": "1707-06-29",
+  "summary": "Philip V abolished the separate laws and parliaments of Aragon and Valencia, which had backed the Habsburgs, and brought them under Castilian law; Catalonia lost its own laws in 1716.",
+  "importance": 6,
+  "location": "madrid",
+  "participants": [
+   {
+    "key": "philip-v-of-spain",
+    "role": "king",
+    "side": "Spain"
+   }
+  ]
+ },
+ {
+  "key": "acts-of-union-1707",
+  "type": "event",
+  "title": "Acts of Union",
+  "time": "1707-05-01",
+  "summary": "The English and Scottish Parliaments joined the two kingdoms as Great Britain with one crown, one Parliament and one flag, keeping the Scottish law, church and schools.",
+  "importance": 9,
+  "location": "london",
+  "participants": [
+   {
+    "key": "anne-queen-of-great-britain",
+    "role": "queen",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "british-take-gibraltar",
+  "type": "event",
+  "title": "Capture of Gibraltar",
+  "time": "1704-08-04",
+  "summary": "An Anglo-Dutch fleet under Admiral Rooke took the Rock of Gibraltar from a small Spanish garrison; Britain kept it by the peace of Utrecht.",
+  "importance": 5,
+  "location": "gibraltar",
+  "parent": "war-of-the-spanish-succession"
+ },
+ {
+  "key": "siege-of-barcelona-1714",
+  "type": "event",
+  "title": "Siege of Barcelona",
+  "time": "1713-07-25..1714-09-11",
+  "summary": "Catalan forces held Barcelona for the Habsburg archduke against the Franco-Spanish army for fourteen months; its fall on 11 September ended the war in Spain and Catalan self-rule.",
+  "importance": 6,
+  "location": "barcelona",
+  "parent": "war-of-the-spanish-succession",
+  "participants": [
+   {
+    "key": "philip-v-of-spain",
+    "role": "king",
+    "side": "Bourbon",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-saint-petersburg-event",
+  "type": "event",
+  "title": "Peter founds St Petersburg",
+  "time": "1703-05-27",
+  "summary": "Peter the Great began the fortress of Peter and Paul on an island of the Neva delta, from which grew the new Russian capital, his window on Europe.",
+  "importance": 8,
+  "location": "saint-petersburg",
+  "parent": "great-northern-war",
+  "participants": [
+   {
+    "key": "peter-i-of-russia",
+    "role": "founder",
+    "side": "Russia"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-poltava",
+  "type": "event",
+  "title": "Battle of Poltava",
+  "time": "1709-07-08",
+  "summary": "Peter's army beat Charles XII's weakened Swedes and the Cossacks of Mazepa at Poltava in Ukraine; Charles fled to the Ottomans and Sweden's power was broken.",
+  "importance": 9,
+  "location": "poltava",
+  "parent": "great-northern-war",
+  "participants": [
+   {
+    "key": "peter-i-of-russia",
+    "role": "commander",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-xii-of-sweden",
+    "role": "king",
+    "side": "Sweden",
+    "outcome": "lost"
+   },
+   {
+    "key": "ivan-mazepa",
+    "role": "hetman",
+    "side": "Sweden",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Russia",
+    "result": "won",
+    "forces": 42000
+   },
+   {
+    "name": "Sweden and Cossacks",
+    "result": "lost",
+    "forces": 24000
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-nystad",
+  "type": "event",
+  "title": "Treaty of Nystad",
+  "time": "1721-09-10",
+  "summary": "Sweden ceded Livonia, Estonia, Ingria and part of Karelia to Russia; ten days after it Peter took the title of emperor.",
+  "importance": 8,
+  "location": "saint-petersburg",
+  "parent": "great-northern-war",
+  "participants": [
+   {
+    "key": "peter-i-of-russia",
+    "role": "tsar",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "russian-empire-proclaimed",
+  "type": "event",
+  "title": "Peter takes the title of emperor",
+  "time": "1721-10-22",
+  "summary": "The Senate asked Peter to accept the titles Father of the Fatherland, Great and Emperor of All Russia; the realm became the Russian Empire.",
+  "importance": 7,
+  "location": "saint-petersburg",
+  "participants": [
+   {
+    "key": "peter-i-of-russia",
+    "role": "emperor",
+    "side": "Russia"
+   }
+  ]
+ },
+ {
+  "key": "table-of-ranks",
+  "type": "event",
+  "title": "Table of Ranks",
+  "time": "1722-01-24",
+  "summary": "Peter I's list of fourteen ranks of army, navy and civil service, which opened nobility to those who rose high enough and bound the nobles to serve the state.",
+  "importance": 6,
+  "location": "saint-petersburg",
+  "participants": [
+   {
+    "key": "peter-i-of-russia",
+    "role": "emperor",
+    "side": "Russia"
+   }
+  ]
+ },
+ {
+  "key": "pugachev-rebellion",
+  "type": "event",
+  "title": "Pugachev's rebellion",
+  "time": "1773-09-17..1775-01-21",
+  "summary": "Cossack Yemelyan Pugachev, calling himself Peter III, raised Yaik Cossacks, serfs and peoples of the Volga against Catherine II, took Kazan and was betrayed, taken to Moscow and executed.",
+  "importance": 7,
+  "location": "east-slav-lands",
+  "participants": [
+   {
+    "key": "pugachev",
+    "role": "leader",
+    "side": "rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "catherine-the-great",
+    "role": "empress",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "suvorov",
+    "role": "general",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "russo-turkish-war-1768",
+  "type": "event",
+  "title": "Russo-Turkish War of 1768",
+  "time": "1768-10-06..1774-07-21",
+  "summary": "War begun by Ottoman declaration after Russian action in Poland, in which Russian armies under Rumyantsev won at Kagul and the fleet burned the Ottoman fleet at Çeşme; it ended with the treaty of Küçük Kaynarca.",
+  "importance": 7,
+  "participants": [
+   {
+    "key": "rumyantsev",
+    "role": "general",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "catherine-the-great",
+    "role": "empress",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "mustafa-iii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Russia",
+    "result": "won"
+   },
+   {
+    "name": "Ottoman Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-kucuk-kaynarca",
+  "type": "event",
+  "title": "Treaty of Küçük Kaynarca",
+  "time": "1774-07-21",
+  "summary": "Peace that made the Crimean khanate independent of the Ottomans, gave Russia the northern Black Sea coast and the right to speak for Orthodox Christians in the empire.",
+  "importance": 7,
+  "location": "crimea",
+  "parent": "russo-turkish-war-1768",
+  "participants": [
+   {
+    "key": "rumyantsev",
+    "role": "negotiator",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "abdul-hamid-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "russian-annexation-of-crimea",
+  "type": "event",
+  "title": "Russian annexation of Crimea",
+  "time": "1783-04-19",
+  "summary": "Catherine II declared the Crimean khanate part of Russia; the last khan Shahin Giray was removed.",
+  "importance": 7,
+  "location": "crimea",
+  "participants": [
+   {
+    "key": "catherine-the-great",
+    "role": "empress",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "potemkin",
+    "role": "governor",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "russo-turkish-war-1787",
+  "type": "event",
+  "title": "Russo-Turkish War of 1787",
+  "time": "1787-08-24..1792-01-09",
+  "summary": "War in which Suvorov won at Rymnik and Izmail and Russia gained Ochakov and the coast to the Dniester by the peace of Jassy.",
+  "importance": 6,
+  "participants": [
+   {
+    "key": "suvorov",
+    "role": "general",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "potemkin",
+    "role": "commander",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "abdul-hamid-i",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   },
+   {
+    "key": "selim-iii",
+    "role": "sultan",
+    "side": "Ottomans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Russia and Austria",
+    "result": "won"
+   },
+   {
+    "name": "Ottoman Empire",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "pragmatic-sanction-1713",
+  "type": "event",
+  "title": "Pragmatic Sanction",
+  "time": "1713-04-19",
+  "summary": "Charles VI's decree that the Habsburg lands should pass undivided to his heirs, male or female; he spent his reign trying to get the powers to accept it.",
+  "importance": 6,
+  "location": "vienna",
+  "participants": [
+   {
+    "key": "charles-vi-hre",
+    "role": "emperor",
+    "side": "Austria"
+   }
+  ]
+ },
+ {
+  "key": "war-of-the-austrian-succession",
+  "type": "event",
+  "title": "War of the Austrian Succession",
+  "time": "1740-12-16..1748-10-18",
+  "summary": "General war after Charles VI's death, when Frederick II of Prussia took Silesia and Bavaria, France, Spain and others tried to partition the Habsburg lands; Maria Theresa held on to all but Silesia.",
+  "importance": 9,
+  "participants": [
+   {
+    "key": "maria-theresa",
+    "role": "queen",
+    "side": "Austria",
+    "outcome": "won"
+   },
+   {
+    "key": "frederick-the-great",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "george-ii-of-great-britain",
+    "role": "king",
+    "side": "Britain"
+   },
+   {
+    "key": "louis-xv",
+    "role": "king",
+    "side": "France"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Austria and Britain",
+    "result": "won"
+   },
+   {
+    "name": "Prussia, France and Bavaria",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "prussia-takes-silesia",
+  "type": "event",
+  "title": "Frederick II invades Silesia",
+  "time": "1740-12-16",
+  "summary": "Five months after his accession, Frederick II marched into the Habsburg province of Silesia without a declaration of war and kept it, which began a rivalry between Prussia and Austria.",
+  "importance": 8,
+  "location": "silesia",
+  "parent": "war-of-the-austrian-succession",
+  "participants": [
+   {
+    "key": "frederick-the-great",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "maria-theresa",
+    "role": "queen",
+    "side": "Austria",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-aix-la-chapelle",
+  "type": "event",
+  "title": "Treaty of Aix-la-Chapelle",
+  "time": "1748-10-18",
+  "summary": "Peace that returned most conquests, confirmed Maria Theresa's rule and left Silesia with Prussia.",
+  "importance": 6,
+  "location": "aachen",
+  "parent": "war-of-the-austrian-succession",
+  "participants": [
+   {
+    "key": "maria-theresa",
+    "role": "queen",
+    "side": "Austria"
+   },
+   {
+    "key": "frederick-the-great",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "diplomatic-revolution-1756",
+  "type": "event",
+  "title": "Franco-Austrian alliance of 1756",
+  "time": "1756-05-01",
+  "summary": "Kaunitz's treaty of Versailles joined Austria and France, old enemies, against Prussia, while Britain and Prussia agreed the convention of Westminster.",
+  "importance": 7,
+  "location": "versailles",
+  "participants": [
+   {
+    "key": "kaunitz",
+    "role": "minister",
+    "side": "Austria"
+   },
+   {
+    "key": "louis-xv",
+    "role": "king",
+    "side": "France"
+   },
+   {
+    "key": "maria-theresa",
+    "role": "queen",
+    "side": "Austria"
+   }
+  ]
+ },
+ {
+  "key": "seven-years-war",
+  "type": "event",
+  "title": "Seven Years' War",
+  "time": "1756-05-17..1763-02-15",
+  "summary": "War between Britain and Prussia on one side and France, Austria, Russia and later Spain on the other, fought in Europe, North America, the Caribbean, West Africa, India and the Philippines; it made Britain the first colonial power and left Prussia a great power.",
+  "importance": 10,
+  "participants": [
+   {
+    "key": "frederick-the-great",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "william-pitt-the-elder",
+    "role": "minister",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "louis-xv",
+    "role": "king",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "maria-theresa",
+    "role": "queen",
+    "side": "Austria"
+   },
+   {
+    "key": "elizabeth-of-russia",
+    "role": "empress",
+    "side": "Russia"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Britain and Prussia",
+    "result": "won"
+   },
+   {
+    "name": "France, Austria and Russia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-rossbach",
+  "type": "event",
+  "title": "Battle of Rossbach",
+  "time": "1757-11-05",
+  "summary": "Frederick II, with about 22,000 men, routed a French and Imperial army twice as large in under two hours.",
+  "importance": 7,
+  "location": "rossbach",
+  "parent": "seven-years-war",
+  "participants": [
+   {
+    "key": "frederick-the-great",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Prussia",
+    "result": "won",
+    "forces": 22000
+   },
+   {
+    "name": "France and the Empire",
+    "result": "lost",
+    "forces": 41000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-leuthen",
+  "type": "event",
+  "title": "Battle of Leuthen",
+  "time": "1757-12-05",
+  "summary": "Frederick II beat a larger Austrian army with an oblique attack, the masterpiece of his tactics, and took back Silesia.",
+  "importance": 8,
+  "location": "leuthen",
+  "parent": "seven-years-war",
+  "participants": [
+   {
+    "key": "frederick-the-great",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Prussia",
+    "result": "won",
+    "forces": 36000
+   },
+   {
+    "name": "Austria",
+    "result": "lost",
+    "forces": 66000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-kunersdorf",
+  "type": "event",
+  "title": "Battle of Kunersdorf",
+  "time": "1759-08-12",
+  "summary": "The Russians and Austrians crushed Frederick II's army east of Frankfurt on the Oder, his worst defeat.",
+  "importance": 7,
+  "location": "kunersdorf",
+  "parent": "seven-years-war",
+  "participants": [
+   {
+    "key": "frederick-the-great",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Prussia",
+    "result": "lost",
+    "forces": 49000
+   },
+   {
+    "name": "Russia and Austria",
+    "result": "won",
+    "forces": 59000
+   }
+  ]
+ },
+ {
+  "key": "miracle-of-the-house-of-brandenburg",
+  "type": "event",
+  "title": "Miracle of the House of Brandenburg",
+  "time": "1762-01-05",
+  "summary": "Empress Elizabeth died and her nephew Peter III, a lover of Frederick, took Russia out of the war and returned all conquests, which saved Prussia.",
+  "importance": 6,
+  "location": "saint-petersburg",
+  "parent": "seven-years-war",
+  "participants": [
+   {
+    "key": "peter-iii-of-russia",
+    "role": "emperor",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "frederick-the-great",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-paris-1763",
+  "type": "event",
+  "title": "Treaty of Paris (1763)",
+  "time": "1763-02-10",
+  "summary": "France gave Canada and the land east of the Mississippi to Britain and Louisiana to Spain, and kept only sugar islands and a few trading stations in India; the treaty of Hubertusburg five days later left Silesia to Prussia.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "seven-years-war",
+  "participants": [
+   {
+    "key": "george-iii",
+    "role": "king",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "louis-xv",
+    "role": "king",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "charles-iii-of-spain",
+    "role": "king",
+    "side": "Spain"
+   }
+  ]
+ },
+ {
+  "key": "first-partition-of-poland",
+  "type": "event",
+  "title": "First Partition of Poland",
+  "time": "1772-08-05",
+  "summary": "Russia, Prussia and Austria took about a third of the Commonwealth's land and people by treaty, while the Sejm was forced to ratify it in 1773.",
+  "importance": 8,
+  "location": "warsaw",
+  "participants": [
+   {
+    "key": "catherine-the-great",
+    "role": "empress",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "frederick-the-great",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   },
+   {
+    "key": "maria-theresa",
+    "role": "queen",
+    "side": "Austria",
+    "outcome": "won"
+   },
+   {
+    "key": "stanislaw-ii-poniatowski",
+    "role": "king",
+    "side": "Poland",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "constitution-of-3-may-1791",
+  "type": "event",
+  "title": "Constitution of 3 May",
+  "time": "1791-05-03",
+  "summary": "The Sejm adopted Europe's first written modern constitution after the American one, with hereditary monarchy, three powers and a reformed Sejm, which Russia overthrew within a year.",
+  "importance": 8,
+  "location": "warsaw",
+  "participants": [
+   {
+    "key": "stanislaw-ii-poniatowski",
+    "role": "king",
+    "side": "Poland"
+   },
+   {
+    "key": "hugo-kollataj",
+    "role": "author",
+    "side": "Poland"
+   }
+  ]
+ },
+ {
+  "key": "second-partition-of-poland",
+  "type": "event",
+  "title": "Second Partition of Poland",
+  "time": "1793-01-23",
+  "summary": "Russia and Prussia, after the war of 1792, took more than half of what was left of the Commonwealth.",
+  "importance": 7,
+  "location": "warsaw",
+  "participants": [
+   {
+    "key": "catherine-the-great",
+    "role": "empress",
+    "side": "Russia",
+    "outcome": "won"
+   },
+   {
+    "key": "frederick-william-ii-of-prussia",
+    "role": "king",
+    "side": "Prussia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "kosciuszko-uprising",
+  "type": "event",
+  "title": "Kościuszko Uprising",
+  "time": "1794-03-24..1794-11-16",
+  "summary": "Tadeusz Kościuszko took command at Kraków, beat the Russians at Racławice and held Warsaw against Prussia and Russia, until his defeat at Maciejowice and the fall of Praga.",
+  "importance": 7,
+  "location": "warsaw",
+  "participants": [
+   {
+    "key": "kosciuszko",
+    "role": "leader",
+    "side": "Poland",
+    "outcome": "lost"
+   },
+   {
+    "key": "suvorov",
+    "role": "general",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "third-partition-of-poland",
+  "type": "event",
+  "title": "Third Partition of Poland",
+  "time": "1795-10-24",
+  "summary": "Russia, Prussia and Austria divided the last of the Commonwealth, which disappeared from the map until 1918; Stanisław II abdicated a month later.",
+  "importance": 8,
+  "location": "warsaw",
+  "participants": [
+   {
+    "key": "stanislaw-ii-poniatowski",
+    "role": "king",
+    "side": "Poland",
+    "outcome": "lost"
+   },
+   {
+    "key": "catherine-the-great",
+    "role": "empress",
+    "side": "Russia",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "south-sea-bubble",
+  "type": "event",
+  "title": "South Sea Bubble",
+  "time": "1720-01..1720-12",
+  "summary": "Shares of the South Sea Company rose tenfold in a few months and then collapsed, ruining many British investors and bringing Walpole to office.",
+  "importance": 5,
+  "location": "london",
+  "participants": [
+   {
+    "key": "robert-walpole",
+    "role": "minister",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "mississippi-bubble",
+  "type": "event",
+  "title": "Mississippi Bubble",
+  "time": "1719-05..1720-12",
+  "summary": "John Law's scheme of a state bank and the Mississippi Company inflated and burst in Paris, with disaster for French public credit.",
+  "importance": 5,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "john-law",
+    "role": "financier",
+    "side": "France",
+    "outcome": "lost"
+   },
+   {
+    "key": "philippe-ii-duke-of-orleans",
+    "role": "regent",
+    "side": "France"
+   }
+  ]
+ },
+ {
+  "key": "jacobite-rising-1715",
+  "type": "event",
+  "title": "Jacobite rising of 1715",
+  "time": "1715-09-06..1716-02-04",
+  "summary": "Scots Jacobites rose under the Earl of Mar for the Old Pretender James Francis Edward Stuart, but were stopped at Sheriffmuir and Preston.",
+  "importance": 5,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "george-i-of-great-britain",
+    "role": "king",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "jacobite-rising-1745",
+  "type": "event",
+  "title": "Jacobite rising of 1745",
+  "time": "1745-07-23..1746-04-16",
+  "summary": "Charles Edward Stuart landed in the Hebrides, took Edinburgh, won at Prestonpans, marched as far as Derby, and was beaten by Cumberland at Culloden.",
+  "importance": 7,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "charles-edward-stuart",
+    "role": "prince",
+    "side": "Jacobites",
+    "outcome": "lost"
+   },
+   {
+    "key": "duke-of-cumberland",
+    "role": "commander",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "george-ii-of-great-britain",
+    "role": "king",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-culloden",
+  "type": "event",
+  "title": "Battle of Culloden",
+  "time": "1746-04-16",
+  "summary": "The Highland army of Charles Edward Stuart was destroyed in under an hour by Cumberland's regulars on Drummossie Moor; the repression that followed ended the clan system.",
+  "importance": 7,
+  "location": "caledonia",
+  "parent": "jacobite-rising-1745",
+  "participants": [
+   {
+    "key": "duke-of-cumberland",
+    "role": "commander",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-edward-stuart",
+    "role": "prince",
+    "side": "Jacobites",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Britain",
+    "result": "won",
+    "forces": 9000
+   },
+   {
+    "name": "Jacobites",
+    "result": "lost",
+    "forces": 7000
+   }
+  ]
+ },
+ {
+  "key": "british-calendar-reform-1752",
+  "type": "event",
+  "title": "Calendar Act",
+  "time": "1752-09-02",
+  "summary": "Britain and its colonies moved to the Gregorian calendar, so that 2 September was followed by 14 September.",
+  "importance": 5,
+  "location": "london",
+  "participants": [
+   {
+    "key": "george-ii-of-great-britain",
+    "role": "king",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "lisbon-earthquake",
+  "type": "event",
+  "title": "Lisbon earthquake",
+  "time": "1755-11-01",
+  "summary": "An earthquake of about magnitude 8.5 on All Saints' Day, followed by a tsunami and fires, destroyed most of Lisbon and killed tens of thousands; Pombal rebuilt the city, and the disaster shaped Enlightenment thought on providence.",
+  "importance": 8,
+  "location": "lisbon"
+ },
+ {
+  "key": "rebuilding-of-lisbon",
+  "type": "event",
+  "title": "Pombal rebuilds Lisbon",
+  "time": "1755-11..1760",
+  "summary": "Pombal had the Baixa laid out on a grid with earthquake-proof timber frames and wide squares.",
+  "importance": 6,
+  "location": "lisbon-baixa",
+  "participants": [
+   {
+    "key": "marquis-of-pombal",
+    "role": "minister",
+    "side": "Portugal"
+   },
+   {
+    "key": "joseph-i-of-portugal",
+    "role": "king",
+    "side": "Portugal"
+   }
+  ]
+ },
+ {
+  "key": "expulsion-of-the-jesuits-portugal",
+  "type": "event",
+  "title": "Expulsion of the Jesuits from Portugal",
+  "time": "1759-09-03",
+  "summary": "Pombal banned the order from Portugal and its empire, and France and Spain followed in 1764 and 1767.",
+  "importance": 5,
+  "location": "lisbon",
+  "participants": [
+   {
+    "key": "marquis-of-pombal",
+    "role": "minister",
+    "side": "Portugal"
+   }
+  ]
+ },
+ {
+  "key": "french-revolution",
+  "type": "event",
+  "title": "French Revolution",
+  "time": "1789-05-05..1799-11-09",
+  "summary": "Decade of upheaval in France that ended the monarchy, the privileges of nobility and church and the old regime, and put forward the rights of man and citizen; it ended with Bonaparte's seizure of power.",
+  "importance": 10,
+  "participants": [
+   {
+    "key": "louis-xvi",
+    "role": "king",
+    "side": "Monarchy",
+    "outcome": "lost"
+   },
+   {
+    "key": "robespierre",
+    "role": "leader",
+    "side": "Jacobins"
+   },
+   {
+    "key": "lafayette",
+    "role": "leader",
+    "side": "Constitutionalists"
+   },
+   {
+    "key": "napoleon-bonaparte",
+    "role": "general",
+    "side": "Republic",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Revolutionaries",
+    "result": "won"
+   },
+   {
+    "name": "Monarchy and nobles",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "estates-general-1789",
+  "type": "event",
+  "title": "Estates General of 1789",
+  "time": "1789-05-05",
+  "summary": "Louis XVI called the three estates to Versailles for the first time since 1614 to solve the debt; the third estate declared itself a National Assembly on 17 June.",
+  "importance": 8,
+  "location": "versailles",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "louis-xvi",
+    "role": "king",
+    "side": "Monarchy"
+   },
+   {
+    "key": "necker",
+    "role": "minister",
+    "side": "Monarchy"
+   },
+   {
+    "key": "mirabeau",
+    "role": "deputy",
+    "side": "Third Estate"
+   }
+  ]
+ },
+ {
+  "key": "tennis-court-oath",
+  "type": "event",
+  "title": "Tennis Court Oath",
+  "time": "1789-06-20",
+  "summary": "Deputies of the third estate, shut out of their hall, swore in a tennis court never to part until France had a constitution.",
+  "importance": 7,
+  "location": "versailles",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "mirabeau",
+    "role": "deputy",
+    "side": "Third Estate",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "storming-of-the-bastille",
+  "type": "event",
+  "title": "Storming of the Bastille",
+  "time": "1789-07-14",
+  "summary": "Parisians took the royal prison and arsenal of the Bastille, and its governor was killed; the day became the national day of France.",
+  "importance": 9,
+  "location": "bastille",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "louis-xvi",
+    "role": "king",
+    "side": "Monarchy",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "declaration-of-the-rights-of-man",
+  "type": "event",
+  "title": "Declaration of the Rights of Man and of the Citizen",
+  "time": "1789-08-26",
+  "summary": "The National Assembly declared that men are born free and equal in rights, with liberty, property, security and resistance to oppression as natural rights.",
+  "importance": 9,
+  "location": "versailles",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "lafayette",
+    "role": "author",
+    "side": "Constitutionalists"
+   },
+   {
+    "key": "mirabeau",
+    "role": "deputy",
+    "side": "Third Estate"
+   }
+  ]
+ },
+ {
+  "key": "womens-march-on-versailles",
+  "type": "event",
+  "title": "Women's March on Versailles",
+  "time": "1789-10-05",
+  "summary": "Thousands of Parisian women marched to Versailles over the price of bread and brought the royal family back to Paris.",
+  "importance": 6,
+  "location": "versailles",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "louis-xvi",
+    "role": "king",
+    "side": "Monarchy",
+    "outcome": "lost"
+   },
+   {
+    "key": "marie-antoinette",
+    "role": "queen",
+    "side": "Monarchy",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "flight-to-varennes",
+  "type": "event",
+  "title": "Flight to Varennes",
+  "time": "1791-06-20",
+  "summary": "Louis XVI and his family tried to flee towards the eastern border in disguise but were stopped at Varennes and brought back, which cost the king the people's trust.",
+  "importance": 7,
+  "location": "versailles",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "louis-xvi",
+    "role": "king",
+    "side": "Monarchy",
+    "outcome": "lost"
+   },
+   {
+    "key": "marie-antoinette",
+    "role": "queen",
+    "side": "Monarchy",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-valmy",
+  "type": "event",
+  "title": "Battle of Valmy",
+  "time": "1792-09-20",
+  "summary": "A French army under Kellermann and Dumouriez held the Prussian advance with cannon fire in Champagne; the next day the Convention abolished the monarchy.",
+  "importance": 7,
+  "location": "valmy",
+  "parent": "french-revolution",
+  "sides": [
+   {
+    "name": "France",
+    "result": "won",
+    "forces": 36000
+   },
+   {
+    "name": "Prussia and allies",
+    "result": "lost",
+    "forces": 34000
+   }
+  ]
+ },
+ {
+  "key": "french-republic-proclaimed",
+  "type": "event",
+  "title": "Republic proclaimed in France",
+  "time": "1792-09-22",
+  "summary": "The National Convention declared the republic and began a new calendar from this day.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "danton",
+    "role": "deputy",
+    "side": "Montagnards",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-louis-xvi",
+  "type": "event",
+  "title": "Execution of Louis XVI",
+  "time": "1793-01-21",
+  "summary": "The king, condemned by the Convention, was beheaded on the guillotine in the Place de la Révolution.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "louis-xvi",
+    "role": "victim",
+    "side": "Monarchy",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "reign-of-terror",
+  "type": "event",
+  "title": "Reign of Terror",
+  "time": "1793-09-05..1794-07-27",
+  "summary": "Period when the Committee of Public Safety, led by Robespierre, ruled by revolutionary courts, mass arrest and the guillotine in the war against internal and foreign enemies; some 17,000 were executed, and many more died in prison.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "robespierre",
+    "role": "leader",
+    "side": "Jacobins",
+    "outcome": "lost"
+   },
+   {
+    "key": "saint-just",
+    "role": "leader",
+    "side": "Jacobins",
+    "outcome": "lost"
+   },
+   {
+    "key": "danton",
+    "role": "leader",
+    "side": "Montagnards",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-marat",
+  "type": "event",
+  "title": "Marat is stabbed in his bath",
+  "time": "1793-07-13",
+  "summary": "Charlotte Corday, a Girondin sympathiser, killed the radical journalist Marat; she was guillotined four days later.",
+  "importance": 5,
+  "location": "lutetia",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "charlotte-corday",
+    "role": "killer",
+    "side": "Girondins",
+    "outcome": "lost"
+   },
+   {
+    "key": "marat",
+    "role": "victim",
+    "side": "Montagnards",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-marie-antoinette",
+  "type": "event",
+  "title": "Execution of Marie Antoinette",
+  "time": "1793-10-16",
+  "summary": "The former queen was condemned by the Revolutionary Tribunal and guillotined.",
+  "importance": 6,
+  "location": "lutetia",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "marie-antoinette",
+    "role": "victim",
+    "side": "Monarchy",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "fall-of-robespierre",
+  "type": "event",
+  "title": "9 Thermidor",
+  "time": "1794-07-27",
+  "summary": "The Convention overthrew Robespierre and Saint-Just, who were guillotined the next day, which ended the Terror.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "robespierre",
+    "role": "leader",
+    "side": "Jacobins",
+    "outcome": "lost"
+   },
+   {
+    "key": "saint-just",
+    "role": "leader",
+    "side": "Jacobins",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "vendee-war",
+  "type": "event",
+  "title": "Vendée rising",
+  "time": "1793-03-11..1796-07",
+  "summary": "Peasants and nobles of western France rose in a Catholic and royalist revolt against conscription and the new church order, and were put down with great violence; perhaps 150,000 died.",
+  "importance": 6,
+  "location": "aquitaine",
+  "parent": "french-revolution"
+ },
+ {
+  "key": "french-revolutionary-wars",
+  "type": "event",
+  "title": "French Revolutionary Wars",
+  "time": "1792-04-20..1802-03-25",
+  "summary": "Wars of the republic against Austria, Prussia, Britain, Spain and other states, which carried the revolution across Europe and brought Napoleon Bonaparte to fame in Italy and Egypt.",
+  "importance": 9,
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "general",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "francis-ii-hre",
+    "role": "emperor",
+    "side": "Austria"
+   }
+  ],
+  "sides": [
+   {
+    "name": "France",
+    "result": "won"
+   },
+   {
+    "name": "First and Second Coalitions",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "napoleons-italian-campaign",
+  "type": "event",
+  "title": "Bonaparte's Italian campaign",
+  "time": "1796-04-02..1797-10-17",
+  "summary": "General Bonaparte led a ragged army into northern Italy, beat Sardinians and Austrians at Montenotte, Lodi, Arcole and Rivoli, and forced the treaty of Campo Formio.",
+  "importance": 8,
+  "location": "italy",
+  "parent": "french-revolutionary-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "commander",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-pyramids",
+  "type": "event",
+  "title": "Battle of the Pyramids",
+  "time": "1798-07-21",
+  "summary": "Bonaparte's army beat the Mamluks near Cairo during the French invasion of Egypt.",
+  "importance": 6,
+  "location": "cairo",
+  "parent": "french-revolutionary-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "commander",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-nile",
+  "type": "event",
+  "title": "Battle of the Nile",
+  "time": "1798-08-01",
+  "summary": "Nelson destroyed the French fleet at anchor in Abukir Bay, stranding Bonaparte's army in Egypt.",
+  "importance": 7,
+  "location": "egypt",
+  "parent": "french-revolutionary-wars",
+  "sides": [
+   {
+    "name": "British Royal Navy",
+    "result": "won",
+    "forces": 14
+   },
+   {
+    "name": "French fleet",
+    "result": "lost",
+    "forces": 13
+   }
+  ]
+ },
+ {
+  "key": "coup-of-18-brumaire",
+  "type": "event",
+  "title": "Coup of 18 Brumaire",
+  "time": "1799-11-09",
+  "summary": "Bonaparte, back from Egypt, and Sieyès overthrew the Directory and set up the Consulate, with Bonaparte as First Consul a day later.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "french-revolution",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "leader",
+    "side": "Republic",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "hotak-conquest-of-isfahan",
+  "type": "event",
+  "title": "Mahmud Hotak takes Isfahan",
+  "time": "1722-03-08..1722-10-23",
+  "summary": "The Ghilzai Afghan Mahmud Hotak beat the Safavid army at Gulnabad and starved Isfahan for six months; Shah Sultan Husayn gave up his crown on 23 October, ending the Safavid capital's rule.",
+  "importance": 7,
+  "location": "isfahan",
+  "participants": [
+   {
+    "key": "mahmud-hotak",
+    "role": "commander",
+    "side": "Afghans",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "nader-shah-crowned",
+  "type": "event",
+  "title": "Nader crowned shah at Mughan",
+  "time": "1736-03-09",
+  "summary": "An assembly of Persian notables on the Mughan plain asked Nader to take the crown, and he did after the death of the child shah Abbas III.",
+  "importance": 7,
+  "location": "persia-region",
+  "participants": [
+   {
+    "key": "nader-shah",
+    "role": "king",
+    "side": "Afsharids",
+    "outcome": "won"
+   },
+   {
+    "key": "abbas-iii-of-persia",
+    "role": "former king",
+    "side": "Safavids",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-karnal",
+  "type": "event",
+  "title": "Battle of Karnal",
+  "time": "1739-02-24",
+  "summary": "Nader Shah beat the Mughal army of Muhammad Shah in under three hours north of Delhi.",
+  "importance": 7,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "nader-shah",
+    "role": "king",
+    "side": "Afsharids",
+    "outcome": "won"
+   },
+   {
+    "key": "muhammad-shah",
+    "role": "emperor",
+    "side": "Mughals",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Afsharid army",
+    "result": "won",
+    "forces": 55000
+   },
+   {
+    "name": "Mughal army",
+    "result": "lost",
+    "forces": 150000
+   }
+  ]
+ },
+ {
+  "key": "nader-shah-sacks-delhi",
+  "type": "event",
+  "title": "Nader Shah sacks Delhi",
+  "time": "1739-03-11..1739-05-16",
+  "summary": "After a rumour of Nader's death, citizens attacked Persian soldiers; Nader ordered a general massacre in which about 20,000 to 30,000 died, and left with the Peacock Throne, the Koh-i-Noor and the treasury.",
+  "importance": 8,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "nader-shah",
+    "role": "king",
+    "side": "Afsharids",
+    "outcome": "won"
+   },
+   {
+    "key": "muhammad-shah",
+    "role": "emperor",
+    "side": "Mughals",
+    "outcome": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "peacock-throne",
+    "role": "loot"
+   }
+  ]
+ },
+ {
+  "key": "assassination-of-nader-shah",
+  "type": "event",
+  "title": "Murder of Nader Shah",
+  "time": "1747-06-20",
+  "summary": "Officers of Nader's guard killed him in his tent at Fathabad; his empire broke up within years.",
+  "importance": 6,
+  "location": "persia-region",
+  "participants": [
+   {
+    "key": "nader-shah",
+    "role": "victim",
+    "side": "Afsharids",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-durrani-empire",
+  "type": "event",
+  "title": "Ahmad Shah Durrani chosen at Kandahar",
+  "time": "1747-10",
+  "summary": "A loya jirga of Afghan chiefs at Kandahar chose Ahmad Khan of the Abdali as king; he took the title Durr-i-Durran, pearl of pearls.",
+  "importance": 7,
+  "location": "kandahar",
+  "participants": [
+   {
+    "key": "ahmad-shah-durrani",
+    "role": "king",
+    "side": "Durranis",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "qajar-takeover-of-iran",
+  "type": "event",
+  "title": "Agha Mohammad Khan takes Kerman",
+  "time": "1794-10",
+  "summary": "After a six-month siege Agha Mohammad Khan took Kerman, and blinded or killed the inhabitants, which ended the last Zand ruler Lotf Ali; he was crowned in 1796 and took Tehran as capital.",
+  "importance": 6,
+  "location": "persia-region",
+  "participants": [
+   {
+    "key": "agha-mohammad-khan",
+    "role": "king",
+    "side": "Qajars",
+    "outcome": "won"
+   },
+   {
+    "key": "lotf-ali-khan",
+    "role": "king",
+    "side": "Zands",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-plassey",
+  "type": "event",
+  "title": "Battle of Plassey",
+  "time": "1757-06-23",
+  "summary": "Robert Clive, with about 3,000 men, beat the Nawab of Bengal's army of some 50,000 near Palashi after the nawab's commander Mir Jafar held back his troops; it began British rule in Bengal.",
+  "importance": 9,
+  "location": "plassey",
+  "parent": "seven-years-war",
+  "participants": [
+   {
+    "key": "clive-of-india",
+    "role": "commander",
+    "side": "East India Company",
+    "outcome": "won"
+   },
+   {
+    "key": "siraj-ud-daulah",
+    "role": "nawab",
+    "side": "Bengal",
+    "outcome": "lost"
+   },
+   {
+    "key": "mir-jafar",
+    "role": "commander",
+    "side": "Bengal"
+   }
+  ],
+  "sides": [
+   {
+    "name": "East India Company",
+    "result": "won",
+    "forces": 3000
+   },
+   {
+    "name": "Bengal",
+    "result": "lost",
+    "forces": 50000
+   }
+  ]
+ },
+ {
+  "key": "black-hole-of-calcutta",
+  "type": "event",
+  "title": "Black Hole of Calcutta",
+  "time": "1756-06-20",
+  "summary": "After Siraj ud-Daulah took Fort William at Calcutta, a number of British prisoners died overnight in a small cell; the count of 123 dead given by Holwell is now thought to be too high.",
+  "importance": 5,
+  "location": "calcutta",
+  "participants": [
+   {
+    "key": "siraj-ud-daulah",
+    "role": "nawab",
+    "side": "Bengal",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-buxar",
+  "type": "event",
+  "title": "Battle of Buxar",
+  "time": "1764-10-23",
+  "summary": "Hector Munro's Company army beat the combined forces of the Nawab of Awadh, the Nawab of Bengal Mir Qasim and the emperor Shah Alam II.",
+  "importance": 8,
+  "location": "buxar",
+  "participants": [
+   {
+    "key": "shah-alam-ii",
+    "role": "emperor",
+    "side": "Mughals",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "East India Company",
+    "result": "won",
+    "forces": 7000
+   },
+   {
+    "name": "Allied Indian armies",
+    "result": "lost",
+    "forces": 40000
+   }
+  ]
+ },
+ {
+  "key": "grant-of-the-diwani",
+  "type": "event",
+  "title": "Grant of the diwani of Bengal",
+  "time": "1765-08-12",
+  "summary": "Shah Alam II gave the Company the right to collect revenue in Bengal, Bihar and Orissa, which made it the ruler of the richest province of India.",
+  "importance": 8,
+  "location": "calcutta",
+  "participants": [
+   {
+    "key": "shah-alam-ii",
+    "role": "emperor",
+    "side": "Mughals"
+   },
+   {
+    "key": "clive-of-india",
+    "role": "governor",
+    "side": "East India Company",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "bengal-famine-1770",
+  "type": "event",
+  "title": "Bengal famine of 1770",
+  "time": "1769..1773",
+  "summary": "Failed rains and tax collection by the Company brought a famine in which perhaps a third of the people of Bengal died.",
+  "importance": 7,
+  "location": "bengal",
+  "participants": [
+   {
+    "key": "warren-hastings",
+    "role": "governor",
+    "side": "East India Company"
+   }
+  ]
+ },
+ {
+  "key": "regulating-act-1773",
+  "type": "event",
+  "title": "Regulating Act",
+  "time": "1773-06-21",
+  "summary": "Act of Parliament that put the Company's Indian territories under a governor-general at Calcutta and a council, with a supreme court.",
+  "importance": 6,
+  "location": "london",
+  "participants": [
+   {
+    "key": "lord-north",
+    "role": "minister",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-panipat-1761",
+  "type": "event",
+  "title": "Third Battle of Panipat",
+  "time": "1761-01-14",
+  "summary": "Ahmad Shah Durrani, with Rohilla and Awadh allies, broke the Maratha army of Sadashivrao Bhau on the field where Babur had won; some 40,000 or more Marathas were killed, which ended Maratha hopes of ruling India.",
+  "importance": 9,
+  "location": "panipat",
+  "participants": [
+   {
+    "key": "ahmad-shah-durrani",
+    "role": "king",
+    "side": "Durranis",
+    "outcome": "won"
+   },
+   {
+    "key": "sadashivrao-bhau",
+    "role": "commander",
+    "side": "Marathas",
+    "outcome": "lost"
+   },
+   {
+    "key": "balaji-baji-rao",
+    "role": "peshwa",
+    "side": "Marathas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Durrani and allies",
+    "result": "won",
+    "forces": 60000
+   },
+   {
+    "name": "Marathas",
+    "result": "lost",
+    "forces": 45000
+   }
+  ]
+ },
+ {
+  "key": "battle-of-palkhed",
+  "type": "event",
+  "title": "Battle of Palkhed",
+  "time": "1728-02-28",
+  "summary": "Baji Rao I beat the Nizam, using fast cavalry and a feigned retreat in the Godavari plain.",
+  "importance": 5,
+  "location": "deccan",
+  "participants": [
+   {
+    "key": "baji-rao-i",
+    "role": "commander",
+    "side": "Marathas",
+    "outcome": "won"
+   },
+   {
+    "key": "asaf-jah-i",
+    "role": "commander",
+    "side": "Hyderabad",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-anglo-mysore-war",
+  "type": "event",
+  "title": "First Anglo-Mysore War",
+  "time": "1767-08..1769-04-04",
+  "summary": "Hyder Ali beat Company forces and reached the walls of Madras, and got a treaty of mutual help.",
+  "importance": 5,
+  "location": "madras",
+  "participants": [
+   {
+    "key": "hyder-ali",
+    "role": "commander",
+    "side": "Mysore",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "second-anglo-mysore-war",
+  "type": "event",
+  "title": "Second Anglo-Mysore War",
+  "time": "1780-07..1784-03-11",
+  "summary": "Hyder Ali and then Tipu Sultan fought Britain across the Carnatic; Hyder won at Pollilur in 1780 and was beaten at Porto Novo in 1781; the war ended in the treaty of Mangalore.",
+  "importance": 6,
+  "location": "madras",
+  "participants": [
+   {
+    "key": "hyder-ali",
+    "role": "commander",
+    "side": "Mysore"
+   },
+   {
+    "key": "tipu-sultan",
+    "role": "commander",
+    "side": "Mysore"
+   }
+  ]
+ },
+ {
+  "key": "third-anglo-mysore-war",
+  "type": "event",
+  "title": "Third Anglo-Mysore War",
+  "time": "1789-12-29..1792-03-18",
+  "summary": "Cornwallis, with Maratha and Hyderabad allies, besieged Seringapatam and forced Tipu Sultan to give up half his land and send his sons as hostages.",
+  "importance": 6,
+  "location": "seringapatam",
+  "participants": [
+   {
+    "key": "tipu-sultan",
+    "role": "sultan",
+    "side": "Mysore",
+    "outcome": "lost"
+   },
+   {
+    "key": "lord-cornwallis",
+    "role": "commander",
+    "side": "East India Company",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "fourth-anglo-mysore-war",
+  "type": "event",
+  "title": "Fourth Anglo-Mysore War and the fall of Seringapatam",
+  "time": "1799-04-17..1799-05-04",
+  "summary": "General Harris and Arthur Wellesley stormed Seringapatam; Tipu Sultan died in the breach, and Mysore was reduced to a small state under a restored Wodeyar.",
+  "importance": 7,
+  "location": "seringapatam",
+  "participants": [
+   {
+    "key": "tipu-sultan",
+    "role": "sultan",
+    "side": "Mysore",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-hyderabad-state",
+  "type": "event",
+  "title": "Asaf Jah I founds Hyderabad",
+  "time": "1724-10-11",
+  "summary": "After beating the Mughal governor of the Deccan at Shakar Kheda, Asaf Jah I held the Deccan as the first Nizam.",
+  "importance": 6,
+  "location": "hyderabad",
+  "participants": [
+   {
+    "key": "asaf-jah-i",
+    "role": "nizam",
+    "side": "Hyderabad",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "banda-singh-rising",
+  "type": "event",
+  "title": "Banda Singh Bahadur's rising",
+  "time": "1709-11..1715-12-17",
+  "summary": "Sikh peasants and soldiers under Banda Singh beat the Mughal governor of Sirhind and held eastern Punjab for six years until his capture at Gurdas Nangal.",
+  "importance": 5,
+  "location": "sirhind",
+  "participants": [
+   {
+    "key": "banda-singh-bahadur",
+    "role": "leader",
+    "side": "Sikhs",
+    "outcome": "lost"
+   },
+   {
+    "key": "farrukhsiyar",
+    "role": "emperor",
+    "side": "Mughals",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "ranjit-singh-takes-lahore",
+  "type": "event",
+  "title": "Ranjit Singh takes Lahore",
+  "time": "1799-07-07",
+  "summary": "Ranjit Singh, chief of the Sukerchakia, took Lahore from the Bhangi chiefs and began the Sikh Empire.",
+  "importance": 6,
+  "location": "lahore",
+  "participants": [
+   {
+    "key": "ranjit-singh",
+    "role": "leader",
+    "side": "Sikhs",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "gorkha-conquest-of-kathmandu",
+  "type": "event",
+  "title": "Prithvi Narayan Shah takes Kathmandu",
+  "time": "1768-09-25",
+  "summary": "The Gorkha king took Kathmandu during the Indra Jatra festival, and made it the capital of Nepal.",
+  "importance": 5,
+  "location": "kathmandu",
+  "participants": [
+   {
+    "key": "prithvi-narayan-shah",
+    "role": "king",
+    "side": "Gorkha",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "yongzheng-succession",
+  "type": "event",
+  "title": "Yongzheng takes the throne",
+  "time": "1722-12-20",
+  "summary": "On the death of the Kangxi emperor the fourth prince took the throne; he later said Kangxi had named him in a will, and the accession is much argued about.",
+  "importance": 6,
+  "location": "forbidden-city",
+  "participants": [
+   {
+    "key": "yongzheng-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "grand-council-created",
+  "type": "event",
+  "title": "Grand Council established",
+  "time": "1729",
+  "summary": "Yongzheng set up a small council of trusted ministers to deal with the war on the Dzungars, which became the centre of Qing government.",
+  "importance": 6,
+  "location": "forbidden-city",
+  "participants": [
+   {
+    "key": "yongzheng-emperor",
+    "role": "emperor",
+    "side": "Qing"
+   }
+  ]
+ },
+ {
+  "key": "qing-conquest-of-dzungaria",
+  "type": "event",
+  "title": "Qing conquest of the Dzungars",
+  "time": "1755..1759",
+  "summary": "Qianlong's armies broke the Dzungar khanate of Ili after a civil war among its princes, and killed a large part of its people; the region became Xinjiang, the New Frontier.",
+  "importance": 8,
+  "location": "dzungaria",
+  "participants": [
+   {
+    "key": "qianlong-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "canton-system",
+  "type": "event",
+  "title": "Canton system",
+  "time": "1757-12-20",
+  "summary": "Qianlong ordered that all European trade be held to the single port of Guangzhou, through licensed Chinese merchants of the Cohong, which lasted until 1842.",
+  "importance": 7,
+  "location": "guangzhou",
+  "participants": [
+   {
+    "key": "qianlong-emperor",
+    "role": "emperor",
+    "side": "Qing"
+   }
+  ]
+ },
+ {
+  "key": "siku-quanshu-compiled",
+  "type": "event",
+  "title": "Siku Quanshu compiled",
+  "time": "1773..1782",
+  "summary": "Qianlong had 360 scholars under Ji Yun copy the Complete Library of the Four Treasuries, some 3,460 works in about 36,000 volumes, while banned books were burned.",
+  "importance": 7,
+  "location": "forbidden-city",
+  "participants": [
+   {
+    "key": "qianlong-emperor",
+    "role": "emperor",
+    "side": "Qing"
+   },
+   {
+    "key": "ji-yun",
+    "role": "editor",
+    "side": "Qing"
+   }
+  ]
+ },
+ {
+  "key": "macartney-embassy",
+  "type": "event",
+  "title": "Macartney embassy to Qianlong",
+  "time": "1793-09-14",
+  "summary": "The British envoy George Macartney was received by the emperor at Chengde and asked for an embassy at Beijing, more ports and lower tariffs; Qianlong refused all of it in a letter to George III.",
+  "importance": 7,
+  "location": "chengde",
+  "participants": [
+   {
+    "key": "lord-macartney",
+    "role": "envoy",
+    "side": "Britain",
+    "outcome": "lost"
+   },
+   {
+    "key": "qianlong-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "white-lotus-rebellion",
+  "type": "event",
+  "title": "White Lotus Rebellion",
+  "time": "1796-02..1804",
+  "summary": "Poor peasants of the uplands of Hubei, Sichuan and Shaanxi, drawn by the expectation of a Buddhist saviour, rose against officials and taxes and took a decade to put down.",
+  "importance": 6,
+  "location": "yan-land",
+  "participants": [
+   {
+    "key": "jiaqing-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "dream-of-the-red-chamber-written",
+  "type": "event",
+  "title": "Dream of the Red Chamber circulates",
+  "time": "1754",
+  "summary": "Cao Xueqin's long novel of the fall of the Jia family, left unfinished at his death in about 1763, was copied in manuscript with commentary and first printed in 1791.",
+  "importance": 7,
+  "location": "forbidden-city",
+  "participants": [
+   {
+    "key": "cao-xueqin",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "key": "kyoho-reforms",
+  "type": "event",
+  "title": "Kyōhō reforms",
+  "time": "1716-08-13..1745-09-25",
+  "summary": "Shogun Yoshimune cut spending, raised rice taxes, set up the petition box and a new code, and allowed Dutch books on science.",
+  "importance": 6,
+  "location": "edo",
+  "participants": [
+   {
+    "key": "tokugawa-yoshimune",
+    "role": "shogun",
+    "side": "Tokugawa"
+   }
+  ]
+ },
+ {
+  "key": "kansei-reforms",
+  "type": "event",
+  "title": "Kansei reforms",
+  "time": "1787-07..1793-07",
+  "summary": "Matsudaira Sadanobu cut the shogunate's spending, banned luxury, set up granaries and curbed the new learning.",
+  "importance": 5,
+  "location": "edo",
+  "participants": [
+   {
+    "key": "matsudaira-sadanobu",
+    "role": "chief councillor",
+    "side": "Tokugawa"
+   }
+  ]
+ },
+ {
+  "key": "tenmei-famine",
+  "type": "event",
+  "title": "Tenmei famine",
+  "time": "1782..1788",
+  "summary": "Cold, rain and the eruption of Mount Asama in 1783 brought crop failure in northern Japan; hundreds of thousands starved, and rice riots broke out in Edo.",
+  "importance": 6,
+  "location": "honshu",
+  "participants": [
+   {
+    "key": "tanuma-okitsugu",
+    "role": "councillor",
+    "side": "Tokugawa",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "kaitai-shinsho-published",
+  "type": "event",
+  "title": "New Text on Anatomy published",
+  "time": "1774",
+  "summary": "Sugita Genpaku and colleagues printed a translation of a Dutch anatomy after they had watched a dissection and found the Dutch book right, which helped the study of Dutch learning in Japan.",
+  "importance": 5,
+  "location": "edo",
+  "participants": [
+   {
+    "key": "sugita-genpaku",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "key": "yeongjo-tangpyeong-policy",
+  "type": "event",
+  "title": "Yeongjo's policy of impartiality",
+  "time": "1724..1776",
+  "summary": "King Yeongjo of Joseon placed officials of all factions in office, cut the military cloth tax and punished less harshly.",
+  "importance": 5,
+  "location": "hanseong",
+  "participants": [
+   {
+    "key": "yeongjo-of-joseon",
+    "role": "king",
+    "side": "Joseon"
+   }
+  ]
+ },
+ {
+  "key": "death-of-crown-prince-sado",
+  "type": "event",
+  "title": "Death of Crown Prince Sado",
+  "time": "1762-07-12",
+  "summary": "King Yeongjo had his mentally troubled son shut in a rice chest, where he died after eight days; the son's son became King Jeongjo.",
+  "importance": 6,
+  "location": "hanseong",
+  "participants": [
+   {
+    "key": "yeongjo-of-joseon",
+    "role": "king",
+    "side": "Joseon"
+   }
+  ]
+ },
+ {
+  "key": "hwaseong-fortress-built",
+  "type": "event",
+  "title": "Hwaseong Fortress built",
+  "time": "1794-01..1796-09",
+  "summary": "King Jeongjo had Jeong Yak-yong design the fortress of Suwon, using a crane and pulleys.",
+  "importance": 5,
+  "location": "hanseong",
+  "participants": [
+   {
+    "key": "jeongjo-of-joseon",
+    "role": "king",
+    "side": "Joseon"
+   },
+   {
+    "key": "jeong-yakyong",
+    "role": "designer",
+    "side": "Joseon"
+   }
+  ]
+ },
+ {
+  "key": "konbaung-conquest-of-ayutthaya",
+  "type": "event",
+  "title": "Burmese take Ayutthaya",
+  "time": "1766-08..1767-04-07",
+  "summary": "A Burmese army under Hsinbyushin, helped by a second army from the north, besieged Ayutthaya for fourteen months and burned it; the Siamese capital's art and libraries were destroyed.",
+  "importance": 8,
+  "location": "ayutthaya",
+  "participants": [
+   {
+    "key": "hsinbyushin",
+    "role": "king",
+    "side": "Burma",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "taksin-liberates-siam",
+  "type": "event",
+  "title": "Taksin retakes Siam",
+  "time": "1767-10..1768-11",
+  "summary": "Taksin broke out of Ayutthaya, gathered an army on the coast, took Thonburi, and drove out the Burmese within a year.",
+  "importance": 7,
+  "location": "thonburi",
+  "participants": [
+   {
+    "key": "taksin",
+    "role": "leader",
+    "side": "Siam",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "sino-burmese-war",
+  "type": "event",
+  "title": "Sino-Burmese War",
+  "time": "1765-12..1769-12",
+  "summary": "Four Qing invasions of Burma failed against Hsinbyushin's armies, in which the Qing lost tens of thousands and the Manchu officer Ming Rui killed himself.",
+  "importance": 6,
+  "location": "upper-burma",
+  "participants": [
+   {
+    "key": "hsinbyushin",
+    "role": "king",
+    "side": "Burma",
+    "outcome": "won"
+   },
+   {
+    "key": "qianlong-emperor",
+    "role": "emperor",
+    "side": "Qing",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "tay-son-rebellion",
+  "type": "event",
+  "title": "Tây Sơn rebellion",
+  "time": "1771..1802-07-20",
+  "summary": "Three brothers from Tây Sơn in Quy Nhơn rose against the oppressive Nguyễn lords, took Saigon in 1776, beat the Trịnh in the north in 1786 and beat Siamese and Qing armies; Nguyễn Ánh beat their dynasty in 1802.",
+  "importance": 8,
+  "location": "hue",
+  "participants": [
+   {
+    "key": "nguyen-hue",
+    "role": "leader",
+    "side": "Tây Sơn",
+    "outcome": "won"
+   },
+   {
+    "key": "nguyen-anh",
+    "role": "claimant",
+    "side": "Nguyễn",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-rach-gam-xoai-mut",
+  "type": "event",
+  "title": "Battle of Rạch Gầm–Xoài Mút",
+  "time": "1785-01-19",
+  "summary": "Nguyễn Huệ beat a Siamese fleet and army on the Mekong, near Mỹ Tho.",
+  "importance": 5,
+  "location": "saigon",
+  "parent": "tay-son-rebellion",
+  "participants": [
+   {
+    "key": "nguyen-hue",
+    "role": "commander",
+    "side": "Tây Sơn",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ngoc-hoi-dong-da",
+  "type": "event",
+  "title": "Battle of Ngọc Hồi–Đống Đa",
+  "time": "1789-01-25..1789-01-30",
+  "summary": "Quang Trung's army drove 200,000 Qing troops from Thăng Long at the Tet new year, in a campaign of a few days.",
+  "importance": 7,
+  "location": "thang-long",
+  "parent": "tay-son-rebellion",
+  "participants": [
+   {
+    "key": "nguyen-hue",
+    "role": "commander",
+    "side": "Tây Sơn",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-bangkok",
+  "type": "event",
+  "title": "Rama I founds Bangkok",
+  "time": "1782-04-06",
+  "summary": "Chao Phraya Chakri took the throne after Taksin's removal and moved the capital to the east bank of the river, where the Grand Palace and Wat Phra Kaew were built.",
+  "importance": 6,
+  "location": "bangkok",
+  "participants": [
+   {
+    "key": "rama-i",
+    "role": "king",
+    "side": "Chakri",
+    "outcome": "won"
+   },
+   {
+    "key": "taksin",
+    "role": "former king",
+    "side": "Thonburi",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-taksin",
+  "type": "event",
+  "title": "Taksin deposed and executed",
+  "time": "1782-04-06",
+  "summary": "Taksin, thought mad, was deposed in a palace coup and put to death by General Chakri's order.",
+  "importance": 5,
+  "location": "thonburi",
+  "participants": [
+   {
+    "key": "taksin",
+    "role": "victim",
+    "side": "Thonburi",
+    "outcome": "lost"
+   },
+   {
+    "key": "rama-i",
+    "role": "king",
+    "side": "Chakri",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "pact-of-diriyah",
+  "type": "event",
+  "title": "Pact of Diriyah",
+  "time": "1744",
+  "summary": "Muhammad ibn Saud, emir of Diriyah, and the preacher Muhammad ibn Abd al-Wahhab agreed to work together, one with the sword and the other with the call to purify Islam; their descendants rule Saudi Arabia today.",
+  "importance": 7,
+  "location": "diriyah",
+  "participants": [
+   {
+    "key": "muhammad-ibn-saud",
+    "role": "emir",
+    "side": "Saud"
+   },
+   {
+    "key": "abd-al-wahhab",
+    "role": "preacher",
+    "side": "Wahhabis"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-essaouira-event",
+  "type": "event",
+  "title": "Mohammed III builds Essaouira",
+  "time": "1764",
+  "summary": "The sultan had a French architect lay out a new walled port town on a rock island, as his window on trade with Europe.",
+  "importance": 4,
+  "location": "essaouira",
+  "participants": [
+   {
+    "key": "sidi-mohammed-iii",
+    "role": "sultan",
+    "side": "Morocco"
+   }
+  ]
+ },
+ {
+  "key": "morocco-recognises-the-united-states",
+  "type": "event",
+  "title": "Morocco recognises the United States",
+  "time": "1777-12-20",
+  "summary": "Sultan Sidi Mohammed III was the first ruler to open ports to American ships and recognise the new state; a treaty of 1786 followed.",
+  "importance": 5,
+  "location": "essaouira",
+  "participants": [
+   {
+    "key": "sidi-mohammed-iii",
+    "role": "sultan",
+    "side": "Morocco"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-asante-union",
+  "type": "event",
+  "title": "Osei Tutu and the Golden Stool",
+  "time": "1701",
+  "summary": "Osei Tutu with the priest Okomfo Anokye joined the Akan chiefdoms around Kumasi into the Asante union, and the Golden Stool was said to have come down from the sky to be the soul of the nation.",
+  "importance": 6,
+  "location": "kumasi",
+  "participants": [
+   {
+    "key": "osei-tutu",
+    "role": "king",
+    "side": "Asante",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "slave-trade-peak",
+  "type": "event",
+  "title": "Peak of the Atlantic slave trade",
+  "time": "1700..1800",
+  "summary": "The century in which about six to seven million Africans were forced across the Atlantic, more than in any other, mostly in British, Portuguese and French ships to Brazil and the Caribbean.",
+  "importance": 9,
+  "location": "goree",
+  "participants": [
+   {
+    "key": "olaudah-equiano",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "abolition-society-founded",
+  "type": "event",
+  "title": "Society for the Abolition of the Slave Trade",
+  "time": "1787-05-22",
+  "summary": "Twelve men, mostly Quakers and Anglicans, founded the London society that led the campaign against the slave trade, with Clarkson and Wilberforce at its head.",
+  "importance": 6,
+  "location": "london",
+  "participants": [
+   {
+    "key": "thomas-clarkson",
+    "role": "founder",
+    "side": "Abolitionists"
+   },
+   {
+    "key": "william-wilberforce",
+    "role": "parliamentarian",
+    "side": "Abolitionists"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-sierra-leone",
+  "type": "event",
+  "title": "Sierra Leone settled by freed slaves",
+  "time": "1787-05-10",
+  "summary": "The first settlers from London, mostly poor Black Britons, landed on the Sierra Leone coast to found the Province of Freedom; Black loyalists from Nova Scotia came in 1792.",
+  "importance": 5,
+  "location": "libya-africa"
+ },
+ {
+  "key": "jihad-of-usman-dan-fodio-preaching",
+  "type": "event",
+  "title": "Usman dan Fodio's preaching in Gobir",
+  "time": "1774..1800",
+  "summary": "The Fulani scholar called for a return to a strict Islam and fair taxes in the Hausa states, and gathered the following that began the jihad of 1804.",
+  "importance": 5,
+  "location": "sokoto-region",
+  "participants": [
+   {
+    "key": "usman-dan-fodio",
+    "role": "preacher",
+    "side": "Fulani"
+   }
+  ]
+ },
+ {
+  "key": "french-in-egypt",
+  "type": "event",
+  "title": "French occupation of Egypt",
+  "time": "1798-07-01..1801-09-02",
+  "summary": "Bonaparte's army landed at Alexandria, beat the Mamluks, and held Egypt for three years, with a body of 167 scholars that began the study of ancient Egypt and found the Rosetta Stone in 1799.",
+  "importance": 7,
+  "location": "egypt",
+  "parent": "french-revolutionary-wars",
+  "participants": [
+   {
+    "key": "napoleon-bonaparte",
+    "role": "commander",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "rosetta-stone-found",
+  "type": "event",
+  "title": "Rosetta Stone found",
+  "time": "1799-07-15",
+  "summary": "French soldiers rebuilding a fort near Rosetta found a black slab with the decree of Ptolemy V in hieroglyphic, demotic and Greek, which later allowed Champollion to read hieroglyphs.",
+  "importance": 7,
+  "location": "egypt",
+  "parent": "french-in-egypt"
+ },
+ {
+  "key": "queen-annes-war",
+  "type": "event",
+  "title": "Queen Anne's War in America",
+  "time": "1702-05-04..1713-04-11",
+  "summary": "The American side of the War of the Spanish Succession, with raids by the English and French and their Indian allies on New England, Carolina and Florida.",
+  "importance": 5,
+  "location": "north-america",
+  "parent": "war-of-the-spanish-succession",
+  "participants": [
+   {
+    "key": "anne-queen-of-great-britain",
+    "role": "queen",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "great-awakening",
+  "type": "event",
+  "title": "Great Awakening",
+  "time": "1730..1770",
+  "summary": "Wave of Protestant revivals in the American colonies and Britain under preachers such as Jonathan Edwards and George Whitefield, which stirred people from their church.",
+  "importance": 7,
+  "location": "north-america"
+ },
+ {
+  "key": "french-and-indian-war",
+  "type": "event",
+  "title": "French and Indian War",
+  "time": "1754-05-28..1763-02-10",
+  "summary": "North American theatre of the Seven Years' War, in which British colonists and regulars beat New France and its Native allies from the Ohio Country to Louisbourg and Quebec.",
+  "importance": 8,
+  "location": "ohio-country",
+  "participants": [
+   {
+    "key": "george-washington",
+    "role": "officer",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "james-wolfe",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "marquis-de-montcalm",
+    "role": "general",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Britain and the colonies",
+    "result": "won"
+   },
+   {
+    "name": "France and its allies",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-louisbourg-1758",
+  "type": "event",
+  "title": "Siege of Louisbourg (1758)",
+  "time": "1758-06-08..1758-07-26",
+  "summary": "Amherst and Wolfe took the French fortress of Cape Breton Island after a siege, which opened the St Lawrence.",
+  "importance": 5,
+  "location": "louisbourg",
+  "parent": "french-and-indian-war",
+  "participants": [
+   {
+    "key": "james-wolfe",
+    "role": "brigadier",
+    "side": "Britain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-plains-of-abraham",
+  "type": "event",
+  "title": "Battle of the Plains of Abraham",
+  "time": "1759-09-13",
+  "summary": "Wolfe's army climbed the cliffs at Quebec by night and beat Montcalm's in about fifteen minutes; both generals died, and New France fell within a year.",
+  "importance": 8,
+  "location": "plains-of-abraham",
+  "parent": "french-and-indian-war",
+  "participants": [
+   {
+    "key": "james-wolfe",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "won"
+   },
+   {
+    "key": "marquis-de-montcalm",
+    "role": "general",
+    "side": "France",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Britain",
+    "result": "won",
+    "forces": 4500
+   },
+   {
+    "name": "France",
+    "result": "lost",
+    "forces": 4500
+   }
+  ]
+ },
+ {
+  "key": "pontiacs-rebellion",
+  "type": "event",
+  "title": "Pontiac's Rebellion",
+  "time": "1763-05-09..1766-07-25",
+  "summary": "After the French defeat, Ottawa, Ojibwe, Delaware and other nations took most of the British forts west of the Appalachians; the King's Proclamation of 1763 tried to close the western land to settlers.",
+  "importance": 6,
+  "location": "ohio-country",
+  "participants": [
+   {
+    "key": "pontiac",
+    "role": "leader",
+    "side": "Native confederacy",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "stamp-act-crisis",
+  "type": "event",
+  "title": "Stamp Act crisis",
+  "time": "1765-03-22..1766-03-18",
+  "summary": "Parliament's direct tax on printed paper in the colonies brought riots, a Stamp Act Congress at New York, and a boycott; it was repealed within a year.",
+  "importance": 6,
+  "location": "boston",
+  "participants": [
+   {
+    "key": "benjamin-franklin",
+    "role": "agent",
+    "side": "Colonists"
+   },
+   {
+    "key": "lord-north",
+    "role": "minister",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "boston-tea-party",
+  "type": "event",
+  "title": "Boston Tea Party",
+  "time": "1773-12-16",
+  "summary": "Colonists dressed as Mohawks threw 342 chests of East India Company tea into Boston harbour; Parliament answered with the Coercive Acts.",
+  "importance": 7,
+  "location": "boston",
+  "participants": [
+   {
+    "key": "lord-north",
+    "role": "minister",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "american-revolutionary-war",
+  "type": "event",
+  "title": "American Revolutionary War",
+  "time": "1775-04-19..1783-09-03",
+  "summary": "War between Britain and thirteen American colonies that declared independence in 1776, joined by France, Spain and the Dutch; it ended with British recognition of the United States in the treaty of Paris.",
+  "importance": 10,
+  "participants": [
+   {
+    "key": "george-washington",
+    "role": "commander",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "george-iii",
+    "role": "king",
+    "side": "Britain",
+    "outcome": "lost"
+   },
+   {
+    "key": "lafayette",
+    "role": "general",
+    "side": "France",
+    "outcome": "won"
+   },
+   {
+    "key": "lord-cornwallis",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "lost"
+   },
+   {
+    "key": "lord-north",
+    "role": "minister",
+    "side": "Britain",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "United States and allies",
+    "result": "won"
+   },
+   {
+    "name": "Britain",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battles-of-lexington-and-concord",
+  "type": "event",
+  "title": "Battles of Lexington and Concord",
+  "time": "1775-04-19",
+  "summary": "British regulars sent to seize the militia's powder at Concord were met by militia at Lexington and driven back to Boston; the first shots of the war.",
+  "importance": 8,
+  "location": "lexington-concord",
+  "parent": "american-revolutionary-war"
+ },
+ {
+  "key": "battle-of-bunker-hill",
+  "type": "event",
+  "title": "Battle of Bunker Hill",
+  "time": "1775-06-17",
+  "summary": "British troops took the hills above Boston at a cost of over a thousand dead and wounded of 2,200.",
+  "importance": 6,
+  "location": "bunker-hill",
+  "parent": "american-revolutionary-war",
+  "sides": [
+   {
+    "name": "Britain",
+    "result": "won",
+    "forces": 2200
+   },
+   {
+    "name": "Colonial militia",
+    "result": "lost",
+    "forces": 2400
+   }
+  ]
+ },
+ {
+  "key": "declaration-of-independence",
+  "type": "event",
+  "title": "Declaration of Independence",
+  "time": "1776-07-04",
+  "summary": "The Continental Congress adopted Jefferson's declaration that all men are created equal with the rights of life, liberty and the pursuit of happiness, and that the colonies were free of the crown.",
+  "importance": 10,
+  "location": "independence-hall",
+  "parent": "american-revolutionary-war",
+  "participants": [
+   {
+    "key": "thomas-jefferson",
+    "role": "author",
+    "side": "United States"
+   },
+   {
+    "key": "john-adams",
+    "role": "delegate",
+    "side": "United States"
+   },
+   {
+    "key": "benjamin-franklin",
+    "role": "delegate",
+    "side": "United States"
+   },
+   {
+    "key": "george-iii",
+    "role": "king",
+    "side": "Britain",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "crossing-of-the-delaware",
+  "type": "event",
+  "title": "Washington crosses the Delaware",
+  "time": "1776-12-25",
+  "summary": "Washington took 2,400 men over the icy river by night and beat the Hessian garrison at Trenton the next morning.",
+  "importance": 5,
+  "location": "philadelphia",
+  "parent": "american-revolutionary-war",
+  "participants": [
+   {
+    "key": "george-washington",
+    "role": "commander",
+    "side": "United States",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-saratoga",
+  "type": "event",
+  "title": "Battles of Saratoga",
+  "time": "1777-09-19..1777-10-17",
+  "summary": "Burgoyne's army, cut off in the Hudson valley, surrendered to Gates, which brought France into the war.",
+  "importance": 7,
+  "location": "new-york",
+  "parent": "american-revolutionary-war",
+  "sides": [
+   {
+    "name": "United States",
+    "result": "won",
+    "forces": 15000
+   },
+   {
+    "name": "Britain",
+    "result": "lost",
+    "forces": 6000
+   }
+  ]
+ },
+ {
+  "key": "franco-american-alliance",
+  "type": "event",
+  "title": "Franco-American alliance",
+  "time": "1778-02-06",
+  "summary": "France recognised the United States and promised an alliance, brought by Franklin at Paris.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "american-revolutionary-war",
+  "participants": [
+   {
+    "key": "benjamin-franklin",
+    "role": "envoy",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "louis-xvi",
+    "role": "king",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "winter-at-valley-forge",
+  "type": "event",
+  "title": "Winter at Valley Forge",
+  "time": "1777-12-19..1778-06-19",
+  "summary": "The Continental Army spent the winter in huts in Pennsylvania, where Baron von Steuben drilled it in European methods.",
+  "importance": 5,
+  "location": "valley-forge",
+  "parent": "american-revolutionary-war",
+  "participants": [
+   {
+    "key": "george-washington",
+    "role": "commander",
+    "side": "United States",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-yorktown",
+  "type": "event",
+  "title": "Siege of Yorktown",
+  "time": "1781-09-28..1781-10-19",
+  "summary": "Washington and Rochambeau, with de Grasse's fleet cutting the sea, besieged Cornwallis at Yorktown, Virginia, until he surrendered 8,000 men, which ended the fighting.",
+  "importance": 8,
+  "location": "yorktown",
+  "parent": "american-revolutionary-war",
+  "participants": [
+   {
+    "key": "george-washington",
+    "role": "commander",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "lord-cornwallis",
+    "role": "general",
+    "side": "Britain",
+    "outcome": "lost"
+   },
+   {
+    "key": "lafayette",
+    "role": "general",
+    "side": "France",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-paris-1783",
+  "type": "event",
+  "title": "Treaty of Paris (1783)",
+  "time": "1783-09-03",
+  "summary": "Britain recognised the United States, with the Mississippi as its western border; Spain got Florida and Minorca back.",
+  "importance": 8,
+  "location": "lutetia",
+  "parent": "american-revolutionary-war",
+  "participants": [
+   {
+    "key": "benjamin-franklin",
+    "role": "envoy",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "john-jay",
+    "role": "envoy",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "john-adams",
+    "role": "envoy",
+    "side": "United States",
+    "outcome": "won"
+   },
+   {
+    "key": "george-iii",
+    "role": "king",
+    "side": "Britain",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "constitutional-convention",
+  "type": "event",
+  "title": "Constitutional Convention",
+  "time": "1787-05-25..1787-09-17",
+  "summary": "Fifty-five delegates met at Philadelphia, shut the doors, and drafted a new federal constitution with a president, a two-chamber Congress and courts, signed on 17 September.",
+  "importance": 9,
+  "location": "independence-hall",
+  "participants": [
+   {
+    "key": "george-washington",
+    "role": "president",
+    "side": "United States"
+   },
+   {
+    "key": "james-madison",
+    "role": "author",
+    "side": "United States"
+   },
+   {
+    "key": "benjamin-franklin",
+    "role": "delegate",
+    "side": "United States"
+   },
+   {
+    "key": "alexander-hamilton",
+    "role": "delegate",
+    "side": "United States"
+   }
+  ]
+ },
+ {
+  "key": "ratification-of-the-us-constitution",
+  "type": "event",
+  "title": "Constitution ratified",
+  "time": "1788-06-21",
+  "summary": "New Hampshire was the ninth state to ratify, which brought the Constitution into force; the Federalist Papers of Hamilton, Madison and Jay argued for it.",
+  "importance": 7,
+  "location": "independence-hall",
+  "participants": [
+   {
+    "key": "alexander-hamilton",
+    "role": "author",
+    "side": "United States"
+   },
+   {
+    "key": "james-madison",
+    "role": "author",
+    "side": "United States"
+   },
+   {
+    "key": "john-jay",
+    "role": "author",
+    "side": "United States"
+   }
+  ]
+ },
+ {
+  "key": "washington-inaugurated",
+  "type": "event",
+  "title": "Washington inaugurated",
+  "time": "1789-04-30",
+  "summary": "George Washington took the oath as the first president of the United States in New York.",
+  "importance": 8,
+  "location": "new-york",
+  "participants": [
+   {
+    "key": "george-washington",
+    "role": "president",
+    "side": "United States",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "bill-of-rights-1791",
+  "type": "event",
+  "title": "Bill of Rights ratified",
+  "time": "1791-12-15",
+  "summary": "The first ten amendments to the American Constitution, guarding freedom of religion, speech and press and the rights of the accused, came into force.",
+  "importance": 7,
+  "location": "philadelphia",
+  "participants": [
+   {
+    "key": "james-madison",
+    "role": "author",
+    "side": "United States"
+   }
+  ]
+ },
+ {
+  "key": "haitian-revolution",
+  "type": "event",
+  "title": "Haitian Revolution",
+  "time": "1791-08-14..1804-01-01",
+  "summary": "Revolt of the enslaved of Saint-Domingue, the richest colony in the world, that ended slavery there and made the first Black republic, Haiti.",
+  "importance": 9,
+  "location": "saint-domingue",
+  "participants": [
+   {
+    "key": "toussaint-louverture",
+    "role": "leader",
+    "side": "rebels",
+    "outcome": "won"
+   },
+   {
+    "key": "jean-jacques-dessalines",
+    "role": "general",
+    "side": "rebels",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rebels",
+    "result": "won"
+   },
+   {
+    "name": "French colonists",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "bois-caiman-ceremony",
+  "type": "event",
+  "title": "Bois Caïman ceremony",
+  "time": "1791-08-14",
+  "summary": "A vodou ceremony of the enslaved leaders in the woods of northern Saint-Domingue, said to have set the date of the revolt.",
+  "importance": 5,
+  "location": "saint-domingue",
+  "parent": "haitian-revolution"
+ },
+ {
+  "key": "abolition-of-slavery-in-saint-domingue",
+  "type": "event",
+  "title": "Abolition in Saint-Domingue",
+  "time": "1793-08-29",
+  "summary": "The commissioner Sonthonax freed the enslaved of the northern province, and the Convention extended the abolition to all French colonies in February 1794.",
+  "importance": 7,
+  "location": "saint-domingue",
+  "parent": "haitian-revolution",
+  "participants": [
+   {
+    "key": "toussaint-louverture",
+    "role": "general",
+    "side": "rebels",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "tupac-amaru-rebellion",
+  "type": "event",
+  "title": "Rebellion of Túpac Amaru II",
+  "time": "1780-11-04..1781-05-18",
+  "summary": "José Gabriel Condorcanqui, a cacique descended from the Incas, rose in the Cuzco region, took tens of thousands of followers, was betrayed, and was torn apart on the main square of Cuzco.",
+  "importance": 7,
+  "location": "cusco",
+  "participants": [
+   {
+    "key": "tupac-amaru-ii",
+    "role": "leader",
+    "side": "rebels",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "inconfidencia-mineira",
+  "type": "event",
+  "title": "Inconfidência Mineira",
+  "time": "1789",
+  "summary": "A plot of lawyers, poets and officers in Minas Gerais for a republic of Brazil was found out before it began; Tiradentes alone was hanged in 1792.",
+  "importance": 4,
+  "location": "brazil",
+  "participants": [
+   {
+    "key": "tiradentes",
+    "role": "conspirator",
+    "side": "Minas",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "louisiana-ceded-to-spain",
+  "type": "event",
+  "title": "Louisiana ceded to Spain",
+  "time": "1762-11-03",
+  "summary": "By the secret treaty of Fontainebleau France gave Spain its Louisiana west of the Mississippi, to make up for Spain's losses.",
+  "importance": 4,
+  "location": "louisiana-territory",
+  "participants": [
+   {
+    "key": "louis-xv",
+    "role": "king",
+    "side": "France"
+   },
+   {
+    "key": "charles-iii-of-spain",
+    "role": "king",
+    "side": "Spain",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "cook-first-voyage",
+  "type": "event",
+  "title": "Cook's first voyage",
+  "time": "1768-08-26..1771-07-13",
+  "summary": "James Cook sailed in the Endeavour to Tahiti to observe the transit of Venus in 1769, charted New Zealand, and landed at Botany Bay on the east coast of Australia in 1770.",
+  "importance": 7,
+  "location": "tahiti",
+  "participants": [
+   {
+    "key": "james-cook",
+    "role": "captain",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "cook-landing-at-botany-bay",
+  "type": "event",
+  "title": "Cook lands at Botany Bay",
+  "time": "1770-04-29",
+  "summary": "Cook anchored in a wide bay south of Sydney, and claimed the east coast of Australia for Britain under the name New South Wales.",
+  "importance": 6,
+  "location": "botany-bay",
+  "parent": "cook-first-voyage",
+  "participants": [
+   {
+    "key": "james-cook",
+    "role": "captain",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "cook-third-voyage",
+  "type": "event",
+  "title": "Cook's third voyage and death",
+  "time": "1776-07-12..1779-02-14",
+  "summary": "Cook sailed to find a northern passage, visited Hawaii in 1778, returned in 1779, and was killed in a scuffle with islanders at Kealakekua Bay.",
+  "importance": 7,
+  "location": "hawaii",
+  "participants": [
+   {
+    "key": "james-cook",
+    "role": "captain",
+    "side": "Britain",
+    "outcome": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-fleet",
+  "type": "event",
+  "title": "First Fleet reaches Botany Bay",
+  "time": "1788-01-18..1788-01-26",
+  "summary": "Eleven ships under Captain Arthur Phillip brought about 1,400 people, over half of them convicts, who settled at Sydney Cove on 26 January 1788; the Eora and other peoples were soon pushed from their land.",
+  "importance": 8,
+  "location": "sydney",
+  "participants": [
+   {
+    "key": "arthur-phillip",
+    "role": "governor",
+    "side": "Britain"
+   }
+  ]
+ },
+ {
+  "key": "kamehameha-unites-hawaii-island",
+  "type": "event",
+  "title": "Kamehameha takes Oahu",
+  "time": "1795-04",
+  "summary": "Kamehameha landed at Waikiki and won at the Nuʻuanu Pali, and went on to rule most of the Hawaiian islands with the help of cannon and European advisers.",
+  "importance": 6,
+  "location": "hawaii",
+  "participants": [
+   {
+    "key": "kamehameha-i",
+    "role": "king",
+    "side": "Hawaii",
+    "outcome": "won"
+   }
+  ]
+ },
+ {
+  "key": "bougainville-voyage",
+  "type": "event",
+  "title": "Bougainville's circumnavigation",
+  "time": "1766-12-05..1769-03-16",
+  "summary": "The French captain sailed around the world with the ships La Boudeuse and L'Étoile, visited Tahiti in 1768, and wrote a famous account.",
+  "importance": 5,
+  "location": "tahiti",
+  "participants": [
+   {
+    "key": "louis-antoine-de-bougainville",
+    "role": "captain",
+    "side": "France"
+   }
+  ]
  }
 ]

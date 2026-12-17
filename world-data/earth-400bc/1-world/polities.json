@@ -6284,7 +6284,7 @@
   "key": "kingdom-of-france",
   "type": "state",
   "title": "Kingdom of France",
-  "time": "987-07-08..",
+  "time": "987-07-08..1792-09-21",
   "summary": "The western Frankish kingdom under the Capetian kings, from 987.",
   "importance": 9,
   "fields": {
@@ -6422,7 +6422,7 @@
   "key": "kingdom-of-england",
   "type": "state",
   "title": "Kingdom of England",
-  "time": "927-07-17..1707",
+  "time": "927-07-17..1707-04-30",
   "summary": "The kingdom of the English formed when Æthelstan took York in 927.",
   "importance": 9,
   "fields": {
@@ -6445,7 +6445,7 @@
   "key": "kingdom-of-alba",
   "type": "state",
   "title": "Kingdom of Alba",
-  "time": "c.900..",
+  "time": "c.900..1707-04-30",
   "summary": "The Gaelic kingdom north of the Forth that grew out of the Pictish kingdom; later Scotland.",
   "importance": 7,
   "fields": {
@@ -7642,7 +7642,7 @@
   "key": "kingdom-of-aragon",
   "type": "state",
   "title": "Kingdom of Aragon",
-  "time": "1035-10-25..1707",
+  "time": "1035-10-25..1707-06-28",
   "summary": "Pyrenean kingdom of Ramiro I, son of Sancho the Great.",
   "importance": 6,
   "fields": {
@@ -9308,7 +9308,7 @@
   "key": "crown-of-castile",
   "type": "state",
   "title": "Crown of Castile",
-  "time": "1230-11-16..1715",
+  "time": "1230-11-16..1707-06-28",
   "summary": "The united kingdoms of Castile and León under Ferdinand III and his heirs.",
   "importance": 8,
   "fields": {
@@ -12466,7 +12466,7 @@
   "key": "english-america",
   "type": "state",
   "title": "English colonies in America",
-  "time": "1607-05-14..1776-07-04",
+  "time": "1607-05-14..1776-07-03",
   "summary": "The English settlements on the Atlantic coast of North America and the Caribbean, from Jamestown and Plymouth to Pennsylvania and Barbados.",
   "importance": 7,
   "fields": {
@@ -12536,6 +12536,547 @@
     {
      "value": {
       "entry": "batavia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-prussia",
+  "type": "state",
+  "title": "Kingdom of Prussia",
+  "time": "1701-01-18..1918-11-09",
+  "summary": "Kingdom that grew from Brandenburg and the duchy of Prussia, whose Hohenzollern kings built an army and a bureaucracy, took Silesia in 1740 and became a great power under Frederick II.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "berlin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "enlightened-absolutism"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-spain",
+  "type": "state",
+  "title": "Kingdom of Spain",
+  "time": "1707-06-29..",
+  "summary": "Union of the crowns of Castile and Aragon into a single centralised kingdom by the Nueva Planta decrees under the Bourbon Philip V.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "madrid"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-great-britain",
+  "type": "state",
+  "title": "Kingdom of Great Britain",
+  "time": "1707-05-01..1800-12-31",
+  "summary": "Union of England and Scotland under one crown and one Parliament by the Acts of Union of 1707, which became the United Kingdom in 1801.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "london"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "constitutional-monarchy-gb"
+   }
+  }
+ },
+ {
+  "key": "russian-empire",
+  "type": "state",
+  "title": "Russian Empire",
+  "time": "1721-10-23..1917-03-15",
+  "summary": "Empire proclaimed by Peter I after the Great Northern War, ruled from St Petersburg, which grew by partition of Poland and war on the Ottomans and Sweden.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "saint-petersburg"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "enlightened-absolutism"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-sardinia",
+  "type": "state",
+  "title": "Kingdom of Sardinia",
+  "time": "1720-08-24..1861-03-17",
+  "summary": "Kingdom of the house of Savoy, made of Piedmont, Savoy and Sardinia, which led the Italian unification.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "turin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "austrian-netherlands",
+  "type": "state",
+  "title": "Austrian Netherlands",
+  "time": "1714-03-08..1795-10-01",
+  "summary": "Southern Netherlands, which passed from Spain to the Austrian Habsburgs at the peace of Rastatt and were annexed by France in 1795.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "brussels"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "colonial-viceroyalty"
+   }
+  }
+ },
+ {
+  "key": "french-republic",
+  "type": "state",
+  "title": "French Republic",
+  "time": "1792-09-22..1804-05-17",
+  "summary": "First republic of France, which abolished the monarchy, killed the king, fought most of Europe and ended in Napoleon's empire.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lutetia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "directorial-republic"
+   }
+  }
+ },
+ {
+  "key": "batavian-republic",
+  "type": "state",
+  "title": "Batavian Republic",
+  "time": "1795-01-20..1806-06-05",
+  "summary": "Dutch state set up with French help after the Orangist regime fell in 1795.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "amsterdam"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "directorial-republic"
+   }
+  }
+ },
+ {
+  "key": "hotak-state",
+  "type": "state",
+  "title": "Hotak shahdom of Isfahan",
+  "time": "1722-10-23..1729-11-30",
+  "summary": "Afghan state in Iran, founded by Mahmud Hotak of Kandahar, who ended the Safavid rule in Isfahan.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "isfahan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "afsharid-iran",
+  "type": "state",
+  "title": "Afsharid Iran",
+  "time": "1736-03-09..1796",
+  "summary": "Empire of Nader Shah, which reached from the Caucasus to Delhi and broke up after his death in 1747, though a rump in Khorasan lasted until 1796.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mashhad"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "gunpowder-empire-rule"
+   }
+  }
+ },
+ {
+  "key": "zand-dynasty-iran",
+  "type": "state",
+  "title": "Zand Iran",
+  "time": "1751..1794-10-31",
+  "summary": "Southern Iranian state of Karim Khan Zand, centred on Shiraz.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "shiraz"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "qajar-iran",
+  "type": "state",
+  "title": "Qajar Iran",
+  "time": "1794-11-01..1925-10-31",
+  "summary": "Iranian monarchy of the Qajar dynasty, which ruled from Tehran and lost the Caucasus to Russia.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tehran"
+     },
+     "time": "1796.."
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "company-raj",
+  "type": "state",
+  "title": "Company Raj (British East India Company in India)",
+  "time": "1757-06-23..1858-08-02",
+  "summary": "Territories ruled by the English East India Company, which began with Bengal after Plassey and grew into the largest state in India.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "calcutta"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "company-state"
+   }
+  }
+ },
+ {
+  "key": "sultanate-of-mysore",
+  "type": "state",
+  "title": "Sultanate of Mysore",
+  "time": "1761-01-01..1799-05-04",
+  "summary": "South Indian state of Hyder Ali and Tipu Sultan, which fought four wars with the British and ended with Tipu's death.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "seringapatam"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "hyderabad-state",
+  "type": "state",
+  "title": "Hyderabad State",
+  "time": "1724-10-11..1948-09-17",
+  "summary": "Deccan state of the Nizams, begun by Asaf Jah I.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hyderabad"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "sikh-empire",
+  "type": "state",
+  "title": "Sikh Empire",
+  "time": "1799-07-07..1849-03-29",
+  "summary": "Punjab state of Maharaja Ranjit Singh with its capital at Lahore, which had a modern army and ended in the Anglo-Sikh wars.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lahore"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "durrani-empire",
+  "type": "state",
+  "title": "Durrani Empire",
+  "time": "1747-10..1826",
+  "summary": "Afghan empire founded by Ahmad Shah Durrani at Kandahar, with lands from Kashmir to Khorasan.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kandahar"
+     },
+     "time": "1747-10..1776"
+    },
+    {
+     "value": {
+      "entry": "kabul"
+     },
+     "time": "1776.."
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "konbaung-dynasty",
+  "type": "state",
+  "title": "Konbaung Burma",
+  "time": "1752-02-29..1885-11-29",
+  "summary": "Last Burmese kingdom, founded by Alaungpaya, which took Ayutthaya in 1767 and beat four Chinese invasions.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "shwebo"
+     },
+     "time": "1752-02-29..1765"
+    },
+    {
+     "value": {
+      "entry": "ava"
+     },
+     "time": "1765..1783"
+    },
+    {
+     "value": {
+      "entry": "amarapura"
+     },
+     "time": "1783.."
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "thonburi-kingdom",
+  "type": "state",
+  "title": "Thonburi Kingdom",
+  "time": "1767-12-28..1782-04-05",
+  "summary": "Siamese state of Taksin, set up after the fall of Ayutthaya.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thonburi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "rattanakosin-kingdom",
+  "type": "state",
+  "title": "Rattanakosin Kingdom of Siam",
+  "time": "1782-04-06..1932-06-24",
+  "summary": "Kingdom of Siam ruled from Bangkok by the Chakri kings.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "bangkok"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "tay-son-dynasty",
+  "type": "state",
+  "title": "Tây Sơn dynasty",
+  "time": "1778..1802-07-20",
+  "summary": "Vietnamese regime from the Tây Sơn rebellion of 1771, which overthrew the Nguyễn and the Trịnh lords and was beaten by Nguyễn Ánh.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "hue"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "first-saudi-state",
+  "type": "state",
+  "title": "Emirate of Diriyah (First Saudi State)",
+  "time": "1744..1818-09-09",
+  "summary": "Najdi state of the Saud family and the Wahhabi movement, which took Mecca in 1803 and was destroyed by Egyptian troops in 1818.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "diriyah"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "asante-empire",
+  "type": "state",
+  "title": "Asante Empire",
+  "time": "c.1701..1902-01-01",
+  "summary": "Akan empire of Kumasi under the Golden Stool, with gold and slave trade on the Gold Coast.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kumasi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "united-states",
+  "type": "state",
+  "title": "United States of America",
+  "time": "1776-07-04..",
+  "summary": "Republic formed by the thirteen colonies that declared independence from Britain in 1776, won the war in 1783 and adopted the Constitution in 1787.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "philadelphia"
+     },
+     "time": "1776-07-04..1800-06-10"
+    },
+    {
+     "value": {
+      "entry": "washington-dc"
+     },
+     "time": "1800-06-11.."
+    }
+   ],
+   "government_type": {
+    "entry": "federal-presidential-republic"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-hawaii",
+  "type": "state",
+  "title": "Kingdom of Hawaii",
+  "time": "1795-04..1893-01-17",
+  "summary": "Polynesian kingdom founded by Kamehameha I, who took Oahu in 1795 and united the islands in 1810.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "absolute-monarchy"
+   }
+  }
+ },
+ {
+  "key": "new-south-wales",
+  "type": "state",
+  "title": "Colony of New South Wales",
+  "time": "1788-01-26..1901-01-01",
+  "summary": "First British colony in Australia, a penal settlement founded by the First Fleet at Sydney Cove.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sydney"
      }
     }
    ],

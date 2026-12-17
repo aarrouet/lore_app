@@ -9303,5 +9303,226 @@
   "time": "1602-03-20..1799-12-31",
   "summary": "Chartered company of the Dutch Republic founded in 1602, which held a monopoly of Dutch trade east of the Cape, fielded its own fleets and armies, and founded Batavia.",
   "importance": 8
+ },
+ {
+  "key": "americans-colonial",
+  "type": "group",
+  "title": "Colonial Americans",
+  "time": "1607..",
+  "summary": "English-speaking settlers of the thirteen colonies, from New England Puritans to Virginia planters and Pennsylvania Quakers, who became the American nation in the Revolution.",
+  "importance": 7,
+  "fields": {
+   "group_language": {
+    "entry": "early-modern-english"
+   }
+  },
+  "body": "By 1700 the English colonies held some 250,000 people, and by 1775 about 2.5 million, growing by high birth rates and the arrival of Scots-Irish, Germans and some half a million enslaved Africans. New England farmers and merchants lived in towns with meeting houses and town meetings; the Chesapeake colonies grew tobacco with enslaved labour; Pennsylvania was a land of Quaker and German farmers and of the port of Philadelphia.\n\nColonists governed themselves through elected assemblies and enjoyed more freedom and cheaper land than in Britain. The Great Awakening of the 1730s and 1740s spread evangelical revival across denominations, while the Enlightenment came through Franklin's circle, the colleges of Harvard and Princeton, and the newspapers.\n\nAfter 1763 British taxes and rules on western settlement, from the Stamp Act to the Intolerable Acts, led the colonies to unite in resistance. Their leaders, Washington, Jefferson, Adams, Franklin and Madison, drew on English law and the writers of the Enlightenment to justify independence in 1776 and to write a republican constitution in 1787."
+ },
+ {
+  "key": "french-revolutionaries",
+  "type": "group",
+  "title": "Parisians and French citizens of the Revolution",
+  "time": "1789..",
+  "summary": "The people of Paris and the provinces of France who made the Revolution of 1789 and supported or fought it.",
+  "importance": 6,
+  "fields": {
+   "group_language": {
+    "entry": "early-modern-french"
+   }
+  },
+  "body": "France in 1789 held some 28 million people, the most populous state of western Europe, divided into the three estates of clergy, nobility and the rest. Its peasants paid dues to lords, tithes to the church and heavy taxes to the crown, and its educated townsmen read the writings of Voltaire, Rousseau and Montesquieu.\n\nThe bankruptcy of the crown after the American war and bad harvests of 1788 led Louis XVI to call the Estates General for the first time in 175 years. The third estate declared itself a National Assembly, and the people of Paris stormed the Bastille on 14 July 1789; the Assembly abolished feudal dues and issued the Declaration of the Rights of Man and of the Citizen.\n\nThe Revolution became radical in 1792 after war with Austria and Prussia: the monarchy fell, the king was executed in January 1793, and the Committee of Public Safety under Robespierre ruled in the Terror until July 1794. The men of the Revolution made France a nation of citizens with a conscript army and the metric system."
+ },
+ {
+  "key": "methodism",
+  "type": "faith",
+  "title": "Methodism",
+  "time": "1738-05-24..",
+  "summary": "Evangelical revival movement within the Church of England begun by John and Charles Wesley and George Whitefield, which became a church of its own.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "christianity"
+   }
+  ],
+  "body": "Methodism began with John Wesley, an Oxford clergyman who in May 1738 felt his heart 'strangely warmed' at a meeting in Aldersgate Street, London. With his brother Charles, who wrote some 6,500 hymns, and the preacher George Whitefield, he preached in the open air to coal miners and labourers, taught holiness of life and organised his converts in classes and societies.\n\nWesley never meant to leave the Church of England, but after the American Revolution his followers there formed the Methodist Episcopal Church in 1784. Methodists were active against the slave trade and for education and the poor."
+ },
+ {
+  "key": "hasidism",
+  "type": "faith",
+  "title": "Hasidic Judaism",
+  "time": "c.1740..",
+  "summary": "Pietist movement of Eastern European Jews begun by the Baal Shem Tov, which stressed joyful prayer and the closeness of God.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "judaism"
+   }
+  ],
+  "body": "Israel ben Eliezer, called the Baal Shem Tov, a healer and teacher of Podolia, began a revival of Jewish piety around 1740 which stressed joy, song and prayer from the heart over learning alone. His follower Dov Ber of Mezritch spread it, and its leaders, the rebbes, held courts that people from the towns and villages visited.\n\nOpponents (mitnagdim) around the Vilna Gaon forbade the movement in 1772, but it spread over Poland, Lithuania, Ukraine and Hungary."
+ },
+ {
+  "key": "wahhabism",
+  "type": "faith",
+  "title": "Wahhabi movement",
+  "time": "1744..",
+  "summary": "Reform movement of Muhammad ibn Abd al-Wahhab in Najd, which rejected saint worship and later innovations and allied with the house of Saud.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "sunni-islam"
+   }
+  ],
+  "body": "Muhammad ibn Abd al-Wahhab, a scholar of Najd trained in Medina, preached from the 1730s the strict oneness of God and the destruction of tombs and shrines visited for intercession. In 1744 he made an agreement at Diriyah with the emir Muhammad ibn Saud, by which the Saud house would rule and the scholar guide religion, the pact that stands at the base of the later Saudi states."
+ },
+ {
+  "key": "house-of-hanover",
+  "type": "group",
+  "title": "House of Hanover",
+  "time": "1692..1901",
+  "summary": "German ducal house of Brunswick-Lüneburg, which became kings of Great Britain with George I in 1714.",
+  "importance": 7
+ },
+ {
+  "key": "house-of-savoy",
+  "type": "group",
+  "title": "House of Savoy",
+  "time": "1003..",
+  "summary": "Alpine dynasty that ruled Savoy and Piedmont, took Sardinia in 1720 and made the kingdom of Italy.",
+  "importance": 7,
+  "fields": {
+   "seat": {
+    "entry": "turin"
+   }
+  }
+ },
+ {
+  "key": "house-of-wettin",
+  "type": "group",
+  "title": "House of Wettin",
+  "time": "c.1000..",
+  "summary": "Saxon dynasty of the electors of Saxony and kings of Poland under Augustus II and III.",
+  "importance": 6,
+  "fields": {
+   "seat": {
+    "entry": "dresden"
+   }
+  }
+ },
+ {
+  "key": "house-of-afshar",
+  "type": "group",
+  "title": "Afshar dynasty",
+  "time": "1736..1796",
+  "summary": "Turkmen tribe of Khorasan, to which Nader Shah belonged.",
+  "importance": 5,
+  "fields": {
+   "seat": {
+    "entry": "mashhad"
+   },
+   "founder": {
+    "entry": "nader-shah"
+   }
+  }
+ },
+ {
+  "key": "house-of-zand",
+  "type": "group",
+  "title": "Zand dynasty",
+  "time": "1751..1794",
+  "summary": "Lur dynasty of southern Iran under Karim Khan, with its capital at Shiraz.",
+  "importance": 5,
+  "fields": {
+   "seat": {
+    "entry": "shiraz"
+   },
+   "founder": {
+    "entry": "karim-khan-zand"
+   }
+  }
+ },
+ {
+  "key": "house-of-qajar",
+  "type": "group",
+  "title": "Qajar dynasty",
+  "time": "1789..1925",
+  "summary": "Turkmen dynasty that ruled Iran from Tehran from 1796 to 1925.",
+  "importance": 6,
+  "fields": {
+   "seat": {
+    "entry": "tehran"
+   },
+   "founder": {
+    "entry": "agha-mohammad-khan"
+   }
+  }
+ },
+ {
+  "key": "house-of-konbaung",
+  "type": "group",
+  "title": "Konbaung dynasty",
+  "time": "1752..1885",
+  "summary": "Last dynasty of Burma, founded by Alaungpaya.",
+  "importance": 6,
+  "fields": {
+   "seat": {
+    "entry": "shwebo"
+   },
+   "founder": {
+    "entry": "alaungpaya"
+   }
+  }
+ },
+ {
+  "key": "house-of-chakri",
+  "type": "group",
+  "title": "Chakri dynasty",
+  "time": "1782..",
+  "summary": "Royal house of Siam and Thailand, founded by Rama I in 1782.",
+  "importance": 7,
+  "fields": {
+   "seat": {
+    "entry": "bangkok"
+   },
+   "founder": {
+    "entry": "rama-i"
+   }
+  }
+ },
+ {
+  "key": "house-of-saud",
+  "type": "group",
+  "title": "House of Saud",
+  "time": "1744..",
+  "summary": "Najdi ruling house, which began with Muhammad ibn Saud's pact with Ibn Abd al-Wahhab.",
+  "importance": 7,
+  "fields": {
+   "seat": {
+    "entry": "diriyah"
+   },
+   "founder": {
+    "entry": "muhammad-ibn-saud"
+   }
+  }
+ },
+ {
+  "key": "house-of-bonaparte",
+  "type": "group",
+  "title": "House of Bonaparte",
+  "time": "1769..1870",
+  "summary": "Corsican family of Napoleon, who made his relatives kings and princes in Europe.",
+  "importance": 6,
+  "fields": {
+   "founder": {
+    "entry": "napoleon-bonaparte"
+   }
+  }
+ },
+ {
+  "key": "east-india-company",
+  "type": "group",
+  "title": "English East India Company",
+  "time": "1600-12-31..1874-06-01",
+  "summary": "Chartered company of London merchants that grew from a trader in spices and cotton into the ruler of much of India, with its own army and navy.",
+  "importance": 8
  }
 ]

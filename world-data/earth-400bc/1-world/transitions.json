@@ -3333,5 +3333,105 @@
    "tokugawa-shogunate"
   ],
   "event": "tokugawa-shogunate-founded"
+ },
+ {
+  "kind": "succession",
+  "date": "1701-01-18",
+  "before": [
+   "duchy-of-prussia"
+  ],
+  "after": [
+   "kingdom-of-prussia"
+  ],
+  "event": "crown-of-prussia-1701"
+ },
+ {
+  "kind": "merger",
+  "date": "1707-06-29",
+  "before": [
+   "crown-of-castile",
+   "kingdom-of-aragon"
+  ],
+  "after": [
+   "kingdom-of-spain"
+  ],
+  "event": "nueva-planta-decrees"
+ },
+ {
+  "kind": "merger",
+  "date": "1707-05-01",
+  "before": [
+   "kingdom-of-england",
+   "kingdom-of-alba"
+  ],
+  "after": [
+   "kingdom-of-great-britain"
+  ],
+  "event": "acts-of-union-1707"
+ },
+ {
+  "kind": "succession",
+  "date": "1721-10-23",
+  "before": [
+   "tsardom-of-russia"
+  ],
+  "after": [
+   "russian-empire"
+  ],
+  "event": "russian-empire-proclaimed"
+ },
+ {
+  "kind": "succession",
+  "date": "1714-03-08",
+  "before": [
+   "spanish-netherlands"
+  ],
+  "after": [
+   "austrian-netherlands"
+  ],
+  "event": "treaty-of-rastatt"
+ },
+ {
+  "kind": "succession",
+  "date": "1736-03-09",
+  "before": [
+   "safavid-iran"
+  ],
+  "after": [
+   "afsharid-iran"
+  ],
+  "event": "nader-shah-crowned"
+ },
+ {
+  "kind": "succession",
+  "date": "1792-09-22",
+  "before": [
+   "kingdom-of-france"
+  ],
+  "after": [
+   "french-republic"
+  ],
+  "event": "french-republic-proclaimed"
+ },
+ {
+  "kind": "succession",
+  "date": "1776-07-04",
+  "before": [
+   "english-america"
+  ],
+  "after": [
+   "united-states"
+  ],
+  "event": "declaration-of-independence"
+ },
+ {
+  "kind": "succession",
+  "date": "1782-04-06",
+  "before": [
+   "thonburi-kingdom"
+  ],
+  "after": [
+   "rattanakosin-kingdom"
+  ]
  }
 ]
