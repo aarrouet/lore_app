@@ -4734,7 +4734,7 @@
   "place": "aksum-highlands",
   "holder": "kingdom-of-aksum",
   "strength": "direct",
-  "time": "c.50.."
+  "time": "c.50..c.1136"
  },
  {
   "layer": "religion",
@@ -7953,7 +7953,7 @@
   "place": "cyprus",
   "holder": "eastern-roman-empire",
   "strength": "direct",
-  "time": "395-01-18.."
+  "time": "395-01-18..1184"
  },
  {
   "layer": "control",
@@ -11625,7 +11625,7 @@
   "place": "tbilisi",
   "holder": "abbasid-caliphate",
   "strength": "direct",
-  "time": "750-02.."
+  "time": "750-02..1121"
  },
  {
   "layer": "control",
@@ -12355,21 +12355,21 @@
   "place": "bengal",
   "holder": "pala-empire",
   "strength": "direct",
-  "time": "c.750.."
+  "time": "c.750..1160"
  },
  {
   "layer": "control",
   "place": "somapura-mahavihara",
   "holder": "pala-empire",
   "strength": "direct",
-  "time": "c.780.."
+  "time": "c.780..1160"
  },
  {
   "layer": "control",
   "place": "vikramashila",
   "holder": "pala-empire",
   "strength": "direct",
-  "time": "c.800.."
+  "time": "c.800..1160"
  },
  {
   "layer": "control",
@@ -13656,7 +13656,7 @@
   "place": "dublin",
   "holder": "kingdom-of-dublin",
   "strength": "direct",
-  "time": "853.."
+  "time": "853..1170-09-27"
  },
  {
   "layer": "control",
@@ -13831,7 +13831,7 @@
   "place": "pamplona",
   "holder": "kingdom-of-pamplona",
   "strength": "direct",
-  "time": "c.824.."
+  "time": "c.824..1161"
  },
  {
   "layer": "control",
@@ -15747,7 +15747,7 @@
   "place": "aquitaine",
   "holder": "kingdom-of-france",
   "strength": "direct",
-  "time": "987-07-08..",
+  "time": "987-07-08..c.1099",
   "event": "election-of-hugh-capet"
  },
  {
@@ -15873,28 +15873,28 @@
   "place": "bohemia",
   "holder": "duchy-of-bohemia",
   "strength": "direct",
-  "time": "c.900.."
+  "time": "c.900..1197"
  },
  {
   "layer": "control",
   "place": "prague",
   "holder": "duchy-of-bohemia",
   "strength": "direct",
-  "time": "c.900.."
+  "time": "c.900..1197"
  },
  {
   "layer": "control",
   "place": "prague-castle",
   "holder": "duchy-of-bohemia",
   "strength": "direct",
-  "time": "c.900.."
+  "time": "c.900..1197"
  },
  {
   "layer": "control",
   "place": "stara-boleslav",
   "holder": "duchy-of-bohemia",
   "strength": "direct",
-  "time": "c.900.."
+  "time": "c.900..1197"
  },
  {
   "layer": "control",
@@ -16006,14 +16006,14 @@
   "place": "dalmatia",
   "holder": "kingdom-of-croatia",
   "strength": "direct",
-  "time": "925.."
+  "time": "925..1101"
  },
  {
   "layer": "control",
   "place": "nin",
   "holder": "kingdom-of-croatia",
   "strength": "direct",
-  "time": "925.."
+  "time": "925..1101"
  },
  {
   "layer": "control",
@@ -16391,21 +16391,21 @@
   "place": "moesia",
   "holder": "eastern-roman-empire",
   "strength": "direct",
-  "time": "971-04.."
+  "time": "971-04..1185-09"
  },
  {
   "layer": "control",
   "place": "preslav",
   "holder": "eastern-roman-empire",
   "strength": "direct",
-  "time": "971-04.."
+  "time": "971-04..1185-09"
  },
  {
   "layer": "control",
   "place": "varbitsa-pass",
   "holder": "eastern-roman-empire",
   "strength": "direct",
-  "time": "971-04.."
+  "time": "971-04..1185-09"
  },
  {
   "layer": "control",
@@ -16426,7 +16426,7 @@
   "place": "dorostolon",
   "holder": "eastern-roman-empire",
   "strength": "direct",
-  "time": "971-08.."
+  "time": "971-08..1185-09"
  },
  {
   "layer": "control",
@@ -16818,7 +16818,7 @@
   "place": "ifriqiya",
   "holder": "zirid-emirate",
   "strength": "direct",
-  "time": "973.."
+  "time": "973..1148-06-28"
  },
  {
   "layer": "control",
@@ -16832,7 +16832,7 @@
   "place": "kairouan",
   "holder": "zirid-emirate",
   "strength": "direct",
-  "time": "973.."
+  "time": "973..1148-06-28"
  },
  {
   "layer": "control",
@@ -16846,7 +16846,7 @@
   "place": "ribat-of-sousse",
   "holder": "zirid-emirate",
   "strength": "direct",
-  "time": "973.."
+  "time": "973..1148-06-28"
  },
  {
   "layer": "control",
@@ -16860,7 +16860,7 @@
   "place": "great-mosque-of-kairouan",
   "holder": "zirid-emirate",
   "strength": "direct",
-  "time": "973.."
+  "time": "973..1148-06-28"
  },
  {
   "layer": "control",
@@ -16874,7 +16874,7 @@
   "place": "raqqada",
   "holder": "zirid-emirate",
   "strength": "direct",
-  "time": "973.."
+  "time": "973..1148-06-28"
  },
  {
   "layer": "control",
@@ -16888,7 +16888,7 @@
   "place": "mahdia",
   "holder": "zirid-emirate",
   "strength": "direct",
-  "time": "973.."
+  "time": "973..1148-06-28"
  },
  {
   "layer": "control",
@@ -16902,7 +16902,7 @@
   "place": "egypt",
   "holder": "fatimid-caliphate",
   "strength": "direct",
-  "time": "969-08.."
+  "time": "969-08..1171-09-20"
  },
  {
   "layer": "control",
@@ -16916,21 +16916,21 @@
   "place": "fustat",
   "holder": "fatimid-caliphate",
   "strength": "direct",
-  "time": "969-08.."
+  "time": "969-08..1171-09-20"
  },
  {
   "layer": "control",
   "place": "cairo",
   "holder": "fatimid-caliphate",
   "strength": "direct",
-  "time": "969-07.."
+  "time": "969-07..1171-09-20"
  },
  {
   "layer": "control",
   "place": "al-azhar",
   "holder": "fatimid-caliphate",
   "strength": "direct",
-  "time": "972.."
+  "time": "972..1171-09-20"
  },
  {
   "layer": "control",
@@ -16958,7 +16958,7 @@
   "place": "phoenicia",
   "holder": "fatimid-caliphate",
   "strength": "direct",
-  "time": "970.."
+  "time": "970..1171-09-20"
  },
  {
   "layer": "control",
@@ -17000,7 +17000,7 @@
   "place": "baghdad",
   "holder": "abbasid-caliphate",
   "strength": "nominal",
-  "time": "946-01.."
+  "time": "946-01..1156"
  },
  {
   "layer": "control",
@@ -17014,7 +17014,7 @@
   "place": "kufa",
   "holder": "abbasid-caliphate",
   "strength": "nominal",
-  "time": "946-01.."
+  "time": "946-01..1156"
  },
  {
   "layer": "control",
@@ -17028,7 +17028,7 @@
   "place": "basra",
   "holder": "abbasid-caliphate",
   "strength": "nominal",
-  "time": "946-01.."
+  "time": "946-01..1156"
  },
  {
   "layer": "control",
@@ -17042,7 +17042,7 @@
   "place": "wasit",
   "holder": "abbasid-caliphate",
   "strength": "nominal",
-  "time": "946-01.."
+  "time": "946-01..1156"
  },
  {
   "layer": "control",
@@ -17056,7 +17056,7 @@
   "place": "samarra",
   "holder": "abbasid-caliphate",
   "strength": "nominal",
-  "time": "946-01.."
+  "time": "946-01..1156"
  },
  {
   "layer": "control",
@@ -17070,7 +17070,7 @@
   "place": "great-mosque-of-samarra",
   "holder": "abbasid-caliphate",
   "strength": "nominal",
-  "time": "946-01.."
+  "time": "946-01..1156"
  },
  {
   "layer": "control",
@@ -17140,7 +17140,7 @@
   "place": "ghazni",
   "holder": "ghaznavid-state",
   "strength": "direct",
-  "time": "977-04.."
+  "time": "977-04..1162"
  },
  {
   "layer": "control",
@@ -17161,7 +17161,7 @@
   "place": "kabul",
   "holder": "ghaznavid-state",
   "strength": "direct",
-  "time": "c.988.."
+  "time": "c.988..1162"
  },
  {
   "layer": "control",
@@ -17182,7 +17182,7 @@
   "place": "balasagun",
   "holder": "kara-khanid-khanate",
   "strength": "direct",
-  "time": "c.940.."
+  "time": "c.940..1133"
  },
  {
   "layer": "control",
@@ -17420,7 +17420,7 @@
   "place": "central-plain",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -17462,7 +17462,7 @@
   "place": "bianzhou",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -17504,7 +17504,7 @@
   "place": "shandong",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -17546,7 +17546,7 @@
   "place": "guanzhong",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1130"
  },
  {
   "layer": "control",
@@ -17630,7 +17630,7 @@
   "place": "zhao-north",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -17672,7 +17672,7 @@
   "place": "famen-temple",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -17714,7 +17714,7 @@
   "place": "huaqing-palace",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -17756,7 +17756,7 @@
   "place": "mawei-station",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -17798,7 +17798,7 @@
   "place": "tongguan",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -17882,7 +17882,7 @@
   "place": "suiyang",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -17924,7 +17924,7 @@
   "place": "fengxiang",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1130"
  },
  {
   "layer": "control",
@@ -17966,7 +17966,7 @@
   "place": "luoyang",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "960-02-09.."
+  "time": "960-02-09..1127-01-15"
  },
  {
   "layer": "control",
@@ -18001,7 +18001,7 @@
   "place": "hedong",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "979-07.."
+  "time": "979-07..1127-01-15"
  },
  {
   "layer": "control",
@@ -18036,7 +18036,7 @@
   "place": "mount-wutai",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "979-07.."
+  "time": "979-07..1127-01-15"
  },
  {
   "layer": "control",
@@ -18078,7 +18078,7 @@
   "place": "taiyuan",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "979-07.."
+  "time": "979-07..1127-01-15"
  },
  {
   "layer": "control",
@@ -18092,7 +18092,7 @@
   "place": "yan-land",
   "holder": "liao-dynasty",
   "strength": "direct",
-  "time": "938.."
+  "time": "938..1122-12"
  },
  {
   "layer": "control",
@@ -18113,7 +18113,7 @@
   "place": "youzhou",
   "holder": "liao-dynasty",
   "strength": "direct",
-  "time": "938.."
+  "time": "938..1122-12"
  },
  {
   "layer": "control",
@@ -18134,7 +18134,7 @@
   "place": "sixteen-prefectures",
   "holder": "liao-dynasty",
   "strength": "direct",
-  "time": "938.."
+  "time": "938..1122-12"
  },
  {
   "layer": "control",
@@ -18309,21 +18309,21 @@
   "place": "manchuria",
   "holder": "liao-dynasty",
   "strength": "direct",
-  "time": "926-03.."
+  "time": "926-03..1116"
  },
  {
   "layer": "control",
   "place": "shangjing",
   "holder": "liao-dynasty",
   "strength": "direct",
-  "time": "918.."
+  "time": "918..1120-05"
  },
  {
   "layer": "control",
   "place": "mongolian-steppe",
   "holder": "liao-dynasty",
   "strength": "contested",
-  "time": "c.925.."
+  "time": "c.925..1125-03"
  },
  {
   "layer": "control",
@@ -18484,42 +18484,42 @@
   "place": "deccan",
   "holder": "western-chalukya-empire",
   "strength": "direct",
-  "time": "974.."
+  "time": "974..1189"
  },
  {
   "layer": "control",
   "place": "ellora",
   "holder": "western-chalukya-empire",
   "strength": "direct",
-  "time": "974.."
+  "time": "974..1189"
  },
  {
   "layer": "control",
   "place": "kailasa-temple",
   "holder": "western-chalukya-empire",
   "strength": "direct",
-  "time": "974.."
+  "time": "974..1189"
  },
  {
   "layer": "control",
   "place": "badami",
   "holder": "western-chalukya-empire",
   "strength": "direct",
-  "time": "974.."
+  "time": "974..1189"
  },
  {
   "layer": "control",
   "place": "manyakheta",
   "holder": "western-chalukya-empire",
   "strength": "direct",
-  "time": "974.."
+  "time": "974..1189"
  },
  {
   "layer": "control",
   "place": "kalyani",
   "holder": "western-chalukya-empire",
   "strength": "direct",
-  "time": "974.."
+  "time": "974..1156"
  },
  {
   "layer": "control",
@@ -19261,14 +19261,14 @@
   "place": "caesaraugusta",
   "holder": "taifa-of-zaragoza",
   "strength": "direct",
-  "time": "1018.."
+  "time": "1018..1110-06-06"
  },
  {
   "layer": "control",
   "place": "celtiberia",
   "holder": "taifa-of-zaragoza",
   "strength": "direct",
-  "time": "1018.."
+  "time": "1018..1110-06-06"
  },
  {
   "layer": "control",
@@ -19359,49 +19359,49 @@
   "place": "granada",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1090-10.."
+  "time": "1090-10..1145"
  },
  {
   "layer": "control",
   "place": "cordoba",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1091-04-02.."
+  "time": "1091-04-02..1145"
  },
  {
   "layer": "control",
   "place": "seville",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1091-09-14.."
+  "time": "1091-09-14..1145"
  },
  {
   "layer": "control",
   "place": "gades",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1091-10.."
+  "time": "1091-10..1145"
  },
  {
   "layer": "control",
   "place": "al-andalus-south",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1091-10.."
+  "time": "1091-10..1145"
  },
  {
   "layer": "control",
   "place": "badajoz",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1095.."
+  "time": "1095..1145"
  },
  {
   "layer": "control",
   "place": "lusitania",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1095.."
+  "time": "1095..1145"
  },
  {
   "layer": "control",
@@ -19534,7 +19534,7 @@
   "place": "jaffa",
   "holder": "kingdom-of-jerusalem",
   "strength": "direct",
-  "time": "1099-07-28.."
+  "time": "1099-07-28..1187-07"
  },
  {
   "layer": "control",
@@ -19576,14 +19576,14 @@
   "place": "coimbra",
   "holder": "county-of-portugal",
   "strength": "direct",
-  "time": "1096.."
+  "time": "1096..1139-08-01"
  },
  {
   "layer": "control",
   "place": "coimbra",
   "holder": "kingdom-of-leon",
   "strength": "through a subject",
-  "time": "1096.."
+  "time": "1096..1143-10-11"
  },
  {
   "layer": "control",
@@ -19597,14 +19597,14 @@
   "place": "portugal-region",
   "holder": "county-of-portugal",
   "strength": "direct",
-  "time": "1096.."
+  "time": "1096..1139-08-01"
  },
  {
   "layer": "control",
   "place": "portugal-region",
   "holder": "kingdom-of-leon",
   "strength": "through a subject",
-  "time": "1096.."
+  "time": "1096..1143-10-11"
  },
  {
   "layer": "control",
@@ -19625,84 +19625,84 @@
   "place": "sijilmasa",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "c.1056.."
+  "time": "c.1056..1145"
  },
  {
   "layer": "control",
   "place": "awdaghust",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "c.1056.."
+  "time": "c.1056..1147-04"
  },
  {
   "layer": "control",
   "place": "aghmat",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "c.1058.."
+  "time": "c.1058..1145"
  },
  {
   "layer": "control",
   "place": "marrakesh",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "c.1070.."
+  "time": "c.1070..1147-03"
  },
  {
   "layer": "control",
   "place": "fes",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1075.."
+  "time": "1075..1145"
  },
  {
   "layer": "control",
   "place": "tangier",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1077.."
+  "time": "1077..1147-03"
  },
  {
   "layer": "control",
   "place": "tlemcen",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1081.."
+  "time": "1081..1145"
  },
  {
   "layer": "control",
   "place": "maghreb",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "1083.."
+  "time": "1083..1147-03"
  },
  {
   "layer": "control",
   "place": "ribat-of-the-almoravids",
   "holder": "almoravid-empire",
   "strength": "direct",
-  "time": "c.1056.."
+  "time": "c.1056..1147-04"
  },
  {
   "layer": "control",
   "place": "qala-of-beni-hammad",
   "holder": "hammadid-emirate",
   "strength": "direct",
-  "time": "1015.."
+  "time": "1015..1151"
  },
  {
   "layer": "control",
   "place": "tahert",
   "holder": "hammadid-emirate",
   "strength": "direct",
-  "time": "1015.."
+  "time": "1015..1151"
  },
  {
   "layer": "control",
   "place": "bejaia",
   "holder": "hammadid-emirate",
   "strength": "direct",
-  "time": "1067.."
+  "time": "1067..1151"
  },
  {
   "layer": "control",
@@ -19716,28 +19716,28 @@
   "place": "apulia",
   "holder": "duchy-of-apulia",
   "strength": "direct",
-  "time": "1071-04-22.."
+  "time": "1071-04-22..1130-12-31"
  },
  {
   "layer": "control",
   "place": "magna-graecia",
   "holder": "duchy-of-apulia",
   "strength": "direct",
-  "time": "1071-04-22.."
+  "time": "1071-04-22..1130-12-31"
  },
  {
   "layer": "control",
   "place": "lucania",
   "holder": "duchy-of-apulia",
   "strength": "direct",
-  "time": "1071-04-22.."
+  "time": "1071-04-22..1130-12-31"
  },
  {
   "layer": "control",
   "place": "bari",
   "holder": "duchy-of-apulia",
   "strength": "direct",
-  "time": "1071-04-22.."
+  "time": "1071-04-22..1130-12-31"
  },
  {
   "layer": "control",
@@ -19751,7 +19751,7 @@
   "place": "apulia-calabria",
   "holder": "duchy-of-apulia",
   "strength": "direct",
-  "time": "1059-08.."
+  "time": "1059-08..1130-12-31"
  },
  {
   "layer": "control",
@@ -19765,7 +19765,7 @@
   "place": "melfi",
   "holder": "duchy-of-apulia",
   "strength": "direct",
-  "time": "1059-08.."
+  "time": "1059-08..1130-12-31"
  },
  {
   "layer": "control",
@@ -19779,21 +19779,21 @@
   "place": "civitate",
   "holder": "duchy-of-apulia",
   "strength": "direct",
-  "time": "1059-08.."
+  "time": "1059-08..1130-12-31"
  },
  {
   "layer": "control",
   "place": "salerno",
   "holder": "duchy-of-apulia",
   "strength": "direct",
-  "time": "1077-12.."
+  "time": "1077-12..1130-12-31"
  },
  {
   "layer": "control",
   "place": "amalfi",
   "holder": "duchy-of-apulia",
   "strength": "direct",
-  "time": "1073.."
+  "time": "1073..1130-12-31"
  },
  {
   "layer": "control",
@@ -19814,7 +19814,7 @@
   "place": "messana",
   "holder": "county-of-sicily",
   "strength": "direct",
-  "time": "1071.."
+  "time": "1071..1130-12-31"
  },
  {
   "layer": "control",
@@ -19828,7 +19828,7 @@
   "place": "cerami",
   "holder": "county-of-sicily",
   "strength": "direct",
-  "time": "1071.."
+  "time": "1071..1130-12-31"
  },
  {
   "layer": "control",
@@ -19842,42 +19842,42 @@
   "place": "eastern-sicily",
   "holder": "county-of-sicily",
   "strength": "direct",
-  "time": "1071.."
+  "time": "1071..1130-12-31"
  },
  {
   "layer": "control",
   "place": "panormus",
   "holder": "county-of-sicily",
   "strength": "direct",
-  "time": "1072-01-16.."
+  "time": "1072-01-16..1130-12-31"
  },
  {
   "layer": "control",
   "place": "western-sicily",
   "holder": "county-of-sicily",
   "strength": "direct",
-  "time": "1072-01-16.."
+  "time": "1072-01-16..1130-12-31"
  },
  {
   "layer": "control",
   "place": "mazara",
   "holder": "county-of-sicily",
   "strength": "direct",
-  "time": "1072-01-16.."
+  "time": "1072-01-16..1130-12-31"
  },
  {
   "layer": "control",
   "place": "syracuse",
   "holder": "county-of-sicily",
   "strength": "direct",
-  "time": "1086-10.."
+  "time": "1086-10..1130-12-31"
  },
  {
   "layer": "control",
   "place": "enna",
   "holder": "county-of-sicily",
   "strength": "direct",
-  "time": "1087.."
+  "time": "1087..1130-12-31"
  },
  {
   "layer": "control",
@@ -20234,7 +20234,7 @@
   "place": "clontarf",
   "holder": "kingdom-of-dublin",
   "strength": "direct",
-  "time": "c.1000.."
+  "time": "c.1000..1170-09-27"
  },
  {
   "layer": "control",
@@ -20339,7 +20339,7 @@
   "place": "ani-city",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1064-08-22.."
+  "time": "1064-08-22..1123"
  },
  {
   "layer": "control",
@@ -20353,7 +20353,7 @@
   "place": "manzikert",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1071-09-01.."
+  "time": "1071-09-01..1100"
  },
  {
   "layer": "control",
@@ -20472,7 +20472,7 @@
   "place": "melitene",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1072.."
+  "time": "1072..1100"
  },
  {
   "layer": "control",
@@ -20535,21 +20535,21 @@
   "place": "edessa",
   "holder": "county-of-edessa",
   "strength": "direct",
-  "time": "1098-03-16.."
+  "time": "1098-03-16..1144-12-30"
  },
  {
   "layer": "control",
   "place": "aleppo",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1086.."
+  "time": "1086..1127"
  },
  {
   "layer": "control",
   "place": "syria",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1076.."
+  "time": "1076..1127"
  },
  {
   "layer": "control",
@@ -20563,7 +20563,7 @@
   "place": "damascus",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1076.."
+  "time": "1076..1104"
  },
  {
   "layer": "control",
@@ -20584,7 +20584,7 @@
   "place": "judea",
   "holder": "kingdom-of-jerusalem",
   "strength": "direct",
-  "time": "1099-07-28.."
+  "time": "1099-07-28..1187-09"
  },
  {
   "layer": "control",
@@ -20605,7 +20605,7 @@
   "place": "galilee",
   "holder": "kingdom-of-jerusalem",
   "strength": "direct",
-  "time": "1099-07-28.."
+  "time": "1099-07-28..1187-07-11"
  },
  {
   "layer": "control",
@@ -20626,7 +20626,7 @@
   "place": "ramla",
   "holder": "kingdom-of-jerusalem",
   "strength": "direct",
-  "time": "1099-07-28.."
+  "time": "1099-07-28..1187-08"
  },
  {
   "layer": "control",
@@ -20654,49 +20654,49 @@
   "place": "jerusalem",
   "holder": "kingdom-of-jerusalem",
   "strength": "direct",
-  "time": "1099-07-28.."
+  "time": "1099-07-28..1187-10-08"
  },
  {
   "layer": "control",
   "place": "ascalon",
   "holder": "fatimid-caliphate",
   "strength": "direct",
-  "time": "c.1000.."
+  "time": "c.1000..1153-08-28"
  },
  {
   "layer": "control",
   "place": "acre",
   "holder": "fatimid-caliphate",
   "strength": "direct",
-  "time": "c.1000.."
+  "time": "c.1000..1104-06-01"
  },
  {
   "layer": "control",
   "place": "tripoli-levant",
   "holder": "fatimid-caliphate",
   "strength": "direct",
-  "time": "c.1000.."
+  "time": "c.1000..1109-07-18"
  },
  {
   "layer": "control",
   "place": "rayy",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1043.."
+  "time": "1043..1194-03-26"
  },
  {
   "layer": "control",
   "place": "hamadan",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1044.."
+  "time": "1044..1194-03-26"
  },
  {
   "layer": "control",
   "place": "isfahan",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1051-05.."
+  "time": "1051-05..1194-03-26"
  },
  {
   "layer": "control",
@@ -20710,63 +20710,63 @@
   "place": "kufa",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1055-12-24.."
+  "time": "1055-12-24..1156"
  },
  {
   "layer": "control",
   "place": "basra",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1055-12-24.."
+  "time": "1055-12-24..1156"
  },
  {
   "layer": "control",
   "place": "wasit",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1055-12-24.."
+  "time": "1055-12-24..1156"
  },
  {
   "layer": "control",
   "place": "samarra",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1055-12-24.."
+  "time": "1055-12-24..1156"
  },
  {
   "layer": "control",
   "place": "great-mosque-of-samarra",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1055-12-24.."
+  "time": "1055-12-24..1156"
  },
  {
   "layer": "control",
   "place": "mosul",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1055-12-24.."
+  "time": "1055-12-24..1126"
  },
  {
   "layer": "control",
   "place": "persis",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1062-06.."
+  "time": "1062-06..1148"
  },
  {
   "layer": "control",
   "place": "shiraz",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1062-06.."
+  "time": "1062-06..1148"
  },
  {
   "layer": "control",
   "place": "baghdad",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1060-01.."
+  "time": "1060-01..1156"
  },
  {
   "layer": "control",
@@ -20780,42 +20780,42 @@
   "place": "khorasan",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1040-05-29.."
+  "time": "1040-05-29..1157-05-15"
  },
  {
   "layer": "control",
   "place": "nishapur",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1040-05-29.."
+  "time": "1040-05-29..1157-05-15"
  },
  {
   "layer": "control",
   "place": "mashhad",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1040-05-29.."
+  "time": "1040-05-29..1157-05-15"
  },
  {
   "layer": "control",
   "place": "bactra",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1040-05-29.."
+  "time": "1040-05-29..1157-05-15"
  },
  {
   "layer": "control",
   "place": "merv",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1037.."
+  "time": "1037..1157-05-15"
  },
  {
   "layer": "control",
   "place": "dandanaqan",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1040-05-29.."
+  "time": "1040-05-29..1157-05-15"
  },
  {
   "layer": "control",
@@ -20836,7 +20836,7 @@
   "place": "nizamiyya-of-baghdad",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1067.."
+  "time": "1067..1156"
  },
  {
   "layer": "control",
@@ -20850,28 +20850,28 @@
   "place": "khwarazm",
   "holder": "seljuk-empire",
   "strength": "direct",
-  "time": "1042.."
+  "time": "1042..1141-09"
  },
  {
   "layer": "control",
   "place": "multan",
   "holder": "ghaznavid-state",
   "strength": "direct",
-  "time": "1010.."
+  "time": "1010..1150"
  },
  {
   "layer": "control",
   "place": "lahore",
   "holder": "ghaznavid-state",
   "strength": "direct",
-  "time": "c.1021.."
+  "time": "c.1021..1185"
  },
  {
   "layer": "control",
   "place": "udabhandapura",
   "holder": "ghaznavid-state",
   "strength": "direct",
-  "time": "1026.."
+  "time": "1026..1185"
  },
  {
   "layer": "control",
@@ -20990,14 +20990,14 @@
   "place": "chanyuan",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "c.1000.."
+  "time": "c.1000..1127-01-15"
  },
  {
   "layer": "control",
   "place": "kaifeng-iron-pagoda",
   "holder": "song-dynasty",
   "strength": "direct",
-  "time": "1049.."
+  "time": "1049..1127-01-15"
  },
  {
   "layer": "control",
@@ -21123,7 +21123,7 @@
   "place": "vijaya",
   "holder": "champa",
   "strength": "direct",
-  "time": "c.1000.."
+  "time": "c.1000..1189"
  },
  {
   "layer": "control",
@@ -21250,5 +21250,2119 @@
   "holder": "mixtecs",
   "strength": "dominant",
   "time": "c.900.."
+ },
+ {
+  "layer": "culture",
+  "place": "jurchen-lands",
+  "holder": "jurchens",
+  "strength": "dominant",
+  "time": "c.900.."
+ },
+ {
+  "layer": "culture",
+  "place": "manchuria",
+  "holder": "jurchens",
+  "strength": "major",
+  "time": "c.1000.."
+ },
+ {
+  "layer": "culture",
+  "place": "onon-kherlen",
+  "holder": "mongols",
+  "strength": "dominant",
+  "time": "c.900.."
+ },
+ {
+  "layer": "culture",
+  "place": "burkhan-khaldun",
+  "holder": "mongols",
+  "strength": "dominant",
+  "time": "c.900.."
+ },
+ {
+  "layer": "culture",
+  "place": "kurdistan",
+  "holder": "kurds",
+  "strength": "dominant",
+  "time": "c.700.."
+ },
+ {
+  "layer": "culture",
+  "place": "raska",
+  "holder": "serbs",
+  "strength": "dominant",
+  "time": "c.630.."
+ },
+ {
+  "layer": "culture",
+  "place": "ras",
+  "holder": "serbs",
+  "strength": "dominant",
+  "time": "c.900.."
+ },
+ {
+  "layer": "culture",
+  "place": "portugal-region",
+  "holder": "portuguese",
+  "strength": "dominant",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "culture",
+  "place": "coimbra",
+  "holder": "portuguese",
+  "strength": "dominant",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "culture",
+  "place": "lisbon",
+  "holder": "portuguese",
+  "strength": "major",
+  "time": "1147.."
+ },
+ {
+  "layer": "culture",
+  "place": "languedoc",
+  "holder": "occitans",
+  "strength": "dominant",
+  "time": "c.900.."
+ },
+ {
+  "layer": "culture",
+  "place": "provence",
+  "holder": "occitans",
+  "strength": "dominant",
+  "time": "c.900.."
+ },
+ {
+  "layer": "culture",
+  "place": "tolosa",
+  "holder": "occitans",
+  "strength": "dominant",
+  "time": "c.900.."
+ },
+ {
+  "layer": "culture",
+  "place": "aquitaine",
+  "holder": "occitans",
+  "strength": "dominant",
+  "time": "c.900.."
+ },
+ {
+  "layer": "religion",
+  "place": "china-region",
+  "holder": "chan-buddhism",
+  "strength": "major",
+  "time": "c.800.."
+ },
+ {
+  "layer": "religion",
+  "place": "korea",
+  "holder": "chan-buddhism",
+  "strength": "minor",
+  "time": "c.850.."
+ },
+ {
+  "layer": "religion",
+  "place": "japan",
+  "holder": "chan-buddhism",
+  "strength": "minor",
+  "time": "1191.."
+ },
+ {
+  "layer": "religion",
+  "place": "jiangdong",
+  "holder": "neo-confucianism",
+  "strength": "major",
+  "time": "c.1150.."
+ },
+ {
+  "layer": "religion",
+  "place": "central-plain",
+  "holder": "neo-confucianism",
+  "strength": "minor",
+  "time": "c.1070.."
+ },
+ {
+  "layer": "religion",
+  "place": "languedoc",
+  "holder": "catharism",
+  "strength": "major",
+  "time": "c.1160..1229"
+ },
+ {
+  "layer": "religion",
+  "place": "lombardy",
+  "holder": "catharism",
+  "strength": "minor",
+  "time": "c.1160.."
+ },
+ {
+  "layer": "religion",
+  "place": "lugdunum",
+  "holder": "waldensians",
+  "strength": "minor",
+  "time": "c.1175.."
+ },
+ {
+  "layer": "religion",
+  "place": "atlas-mountains",
+  "holder": "almohad-doctrine",
+  "strength": "state",
+  "time": "1121..1229"
+ },
+ {
+  "layer": "religion",
+  "place": "maghreb",
+  "holder": "almohad-doctrine",
+  "strength": "state",
+  "time": "1147..1229"
+ },
+ {
+  "layer": "religion",
+  "place": "karnataka",
+  "holder": "lingayatism",
+  "strength": "major",
+  "time": "c.1170.."
+ },
+ {
+  "layer": "religion",
+  "place": "japan",
+  "holder": "jodo-shu",
+  "strength": "minor",
+  "time": "1175.."
+ },
+ {
+  "layer": "religion",
+  "place": "tibetan-plateau",
+  "holder": "karma-kagyu",
+  "strength": "minor",
+  "time": "c.1150.."
+ },
+ {
+  "layer": "control",
+  "place": "caesaraugusta",
+  "holder": "almoravid-empire",
+  "strength": "direct",
+  "time": "1110-06-07..1118-12-24"
+ },
+ {
+  "layer": "control",
+  "place": "celtiberia",
+  "holder": "almoravid-empire",
+  "strength": "direct",
+  "time": "1110-06-07..1119"
+ },
+ {
+  "layer": "control",
+  "place": "caesaraugusta",
+  "holder": "kingdom-of-aragon",
+  "strength": "direct",
+  "time": "1118-12-25.."
+ },
+ {
+  "layer": "control",
+  "place": "celtiberia",
+  "holder": "kingdom-of-aragon",
+  "strength": "direct",
+  "time": "1120.."
+ },
+ {
+  "layer": "control",
+  "place": "valencia",
+  "holder": "almoravid-empire",
+  "strength": "direct",
+  "time": "1102-06..1145"
+ },
+ {
+  "layer": "control",
+  "place": "valencia",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1172.."
+ },
+ {
+  "layer": "control",
+  "place": "tinmel",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "c.1124.."
+ },
+ {
+  "layer": "control",
+  "place": "atlas-mountains",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1121.."
+ },
+ {
+  "layer": "control",
+  "place": "sijilmasa",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1146.."
+ },
+ {
+  "layer": "control",
+  "place": "aghmat",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1146.."
+ },
+ {
+  "layer": "control",
+  "place": "fes",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1146.."
+ },
+ {
+  "layer": "control",
+  "place": "tlemcen",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1146.."
+ },
+ {
+  "layer": "control",
+  "place": "marrakesh",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1147-04.."
+ },
+ {
+  "layer": "control",
+  "place": "tangier",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1147-04.."
+ },
+ {
+  "layer": "control",
+  "place": "maghreb",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1147-04.."
+ },
+ {
+  "layer": "control",
+  "place": "cordoba",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "c.1148.."
+ },
+ {
+  "layer": "control",
+  "place": "seville",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "c.1148.."
+ },
+ {
+  "layer": "control",
+  "place": "gades",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "c.1148.."
+ },
+ {
+  "layer": "control",
+  "place": "al-andalus-south",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "c.1148.."
+ },
+ {
+  "layer": "control",
+  "place": "badajoz",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "c.1148.."
+ },
+ {
+  "layer": "control",
+  "place": "lusitania",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "c.1148.."
+ },
+ {
+  "layer": "control",
+  "place": "granada",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1155.."
+ },
+ {
+  "layer": "control",
+  "place": "rabat-ribat",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "c.1150.."
+ },
+ {
+  "layer": "control",
+  "place": "lisbon",
+  "holder": "almoravid-empire",
+  "strength": "direct",
+  "time": "1111..1147-04"
+ },
+ {
+  "layer": "control",
+  "place": "santarem",
+  "holder": "almoravid-empire",
+  "strength": "direct",
+  "time": "1111..1147-03-21"
+ },
+ {
+  "layer": "control",
+  "place": "lisbon",
+  "holder": "kingdom-of-portugal",
+  "strength": "direct",
+  "time": "1147-11-01.."
+ },
+ {
+  "layer": "control",
+  "place": "santarem",
+  "holder": "kingdom-of-portugal",
+  "strength": "direct",
+  "time": "1147-03-22.."
+ },
+ {
+  "layer": "control",
+  "place": "ourique",
+  "holder": "almoravid-empire",
+  "strength": "direct",
+  "time": "1111..1145"
+ },
+ {
+  "layer": "control",
+  "place": "coimbra",
+  "holder": "kingdom-of-portugal",
+  "strength": "direct",
+  "time": "1139-08-02.."
+ },
+ {
+  "layer": "control",
+  "place": "portugal-region",
+  "holder": "kingdom-of-portugal",
+  "strength": "direct",
+  "time": "1139-08-02.."
+ },
+ {
+  "layer": "control",
+  "place": "almeria",
+  "holder": "kingdom-of-castile",
+  "strength": "occupied",
+  "time": "1147-10-24..1157-08"
+ },
+ {
+  "layer": "control",
+  "place": "almeria",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1157-09.."
+ },
+ {
+  "layer": "control",
+  "place": "tortosa",
+  "holder": "kingdom-of-aragon",
+  "strength": "direct",
+  "time": "1149-01-06.."
+ },
+ {
+  "layer": "control",
+  "place": "lleida",
+  "holder": "kingdom-of-aragon",
+  "strength": "direct",
+  "time": "1149-10-31.."
+ },
+ {
+  "layer": "control",
+  "place": "calatrava",
+  "holder": "kingdom-of-castile",
+  "strength": "direct",
+  "time": "1147-01..1195-07-28"
+ },
+ {
+  "layer": "control",
+  "place": "calatrava",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1195-07-29.."
+ },
+ {
+  "layer": "control",
+  "place": "alarcos",
+  "holder": "kingdom-of-castile",
+  "strength": "direct",
+  "time": "1194..1195-07-25"
+ },
+ {
+  "layer": "control",
+  "place": "alarcos",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1195-07-26.."
+ },
+ {
+  "layer": "control",
+  "place": "cuenca",
+  "holder": "kingdom-of-castile",
+  "strength": "direct",
+  "time": "1177-09-28.."
+ },
+ {
+  "layer": "control",
+  "place": "pamplona",
+  "holder": "kingdom-of-navarre",
+  "strength": "direct",
+  "time": "1162.."
+ },
+ {
+  "layer": "control",
+  "place": "ribat-of-sousse",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1148-06-29..1160-01-17"
+ },
+ {
+  "layer": "control",
+  "place": "mahdia",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1148-06-29..1160-01-17"
+ },
+ {
+  "layer": "control",
+  "place": "ribat-of-sousse",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1160-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "mahdia",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1160-01-18.."
+ },
+ {
+  "layer": "control",
+  "place": "ifriqiya",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1160-01.."
+ },
+ {
+  "layer": "control",
+  "place": "kairouan",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1160-01.."
+ },
+ {
+  "layer": "control",
+  "place": "raqqada",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1160-01.."
+ },
+ {
+  "layer": "control",
+  "place": "great-mosque-of-kairouan",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1160-01.."
+ },
+ {
+  "layer": "control",
+  "place": "qala-of-beni-hammad",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1152.."
+ },
+ {
+  "layer": "control",
+  "place": "tahert",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1152.."
+ },
+ {
+  "layer": "control",
+  "place": "bejaia",
+  "holder": "almohad-caliphate",
+  "strength": "direct",
+  "time": "1152.."
+ },
+ {
+  "layer": "control",
+  "place": "messana",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "cerami",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "eastern-sicily",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "panormus",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "western-sicily",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "mazara",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "syracuse",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "enna",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "apulia",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "magna-graecia",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "lucania",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "bari",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "apulia-calabria",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "melfi",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "civitate",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "salerno",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "amalfi",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131-01-01.."
+ },
+ {
+  "layer": "control",
+  "place": "monreale",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1174.."
+ },
+ {
+  "layer": "control",
+  "place": "cefalu",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1131.."
+ },
+ {
+  "layer": "control",
+  "place": "cappella-palatina",
+  "holder": "kingdom-of-sicily",
+  "strength": "direct",
+  "time": "1132.."
+ },
+ {
+  "layer": "control",
+  "place": "legnano",
+  "holder": "holy-roman-empire",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "alessandria",
+  "holder": "holy-roman-empire",
+  "strength": "direct",
+  "time": "1168.."
+ },
+ {
+  "layer": "control",
+  "place": "crema",
+  "holder": "holy-roman-empire",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "roncaglia",
+  "holder": "holy-roman-empire",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "lubeck",
+  "holder": "holy-roman-empire",
+  "strength": "direct",
+  "time": "1143.."
+ },
+ {
+  "layer": "control",
+  "place": "austria-region",
+  "holder": "holy-roman-empire",
+  "strength": "through a subject",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "austria-region",
+  "holder": "duchy-of-austria",
+  "strength": "direct",
+  "time": "1156-09-24.."
+ },
+ {
+  "layer": "control",
+  "place": "vienna",
+  "holder": "duchy-of-austria",
+  "strength": "direct",
+  "time": "1156-09-24.."
+ },
+ {
+  "layer": "control",
+  "place": "bohemia",
+  "holder": "kingdom-of-bohemia",
+  "strength": "direct",
+  "time": "1198.."
+ },
+ {
+  "layer": "control",
+  "place": "prague",
+  "holder": "kingdom-of-bohemia",
+  "strength": "direct",
+  "time": "1198.."
+ },
+ {
+  "layer": "control",
+  "place": "prague-castle",
+  "holder": "kingdom-of-bohemia",
+  "strength": "direct",
+  "time": "1198.."
+ },
+ {
+  "layer": "control",
+  "place": "stara-boleslav",
+  "holder": "kingdom-of-bohemia",
+  "strength": "direct",
+  "time": "1198.."
+ },
+ {
+  "layer": "control",
+  "place": "dalmatia",
+  "holder": "kingdom-of-hungary",
+  "strength": "through a subject",
+  "time": "1102.."
+ },
+ {
+  "layer": "control",
+  "place": "nin",
+  "holder": "kingdom-of-hungary",
+  "strength": "through a subject",
+  "time": "1102.."
+ },
+ {
+  "layer": "control",
+  "place": "pomerania",
+  "holder": "kingdom-of-poland",
+  "strength": "through a subject",
+  "time": "1122..1138"
+ },
+ {
+  "layer": "control",
+  "place": "silesia",
+  "holder": "kingdom-of-poland",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "rugen",
+  "holder": "danish-kingdom",
+  "strength": "through a subject",
+  "time": "1168-06-22.."
+ },
+ {
+  "layer": "control",
+  "place": "arkona",
+  "holder": "danish-kingdom",
+  "strength": "direct",
+  "time": "1168-06-22.."
+ },
+ {
+  "layer": "control",
+  "place": "copenhagen",
+  "holder": "danish-kingdom",
+  "strength": "direct",
+  "time": "1167.."
+ },
+ {
+  "layer": "control",
+  "place": "bergen",
+  "holder": "kingdom-of-norway",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "edinburgh",
+  "holder": "kingdom-of-alba",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "melrose",
+  "holder": "kingdom-of-alba",
+  "strength": "direct",
+  "time": "1136.."
+ },
+ {
+  "layer": "control",
+  "place": "notre-dame-de-paris",
+  "holder": "kingdom-of-france",
+  "strength": "direct",
+  "time": "1163.."
+ },
+ {
+  "layer": "control",
+  "place": "saint-denis-basilica",
+  "holder": "kingdom-of-france",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "chartres-cathedral",
+  "holder": "kingdom-of-france",
+  "strength": "direct",
+  "time": "c.1145.."
+ },
+ {
+  "layer": "control",
+  "place": "clairvaux",
+  "holder": "kingdom-of-france",
+  "strength": "direct",
+  "time": "1115.."
+ },
+ {
+  "layer": "control",
+  "place": "vezelay",
+  "holder": "kingdom-of-france",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "bouvines",
+  "holder": "kingdom-of-france",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "chinon",
+  "holder": "kingdom-of-france",
+  "strength": "through a subject",
+  "time": "1156.."
+ },
+ {
+  "layer": "control",
+  "place": "fontevraud",
+  "holder": "kingdom-of-france",
+  "strength": "through a subject",
+  "time": "1101.."
+ },
+ {
+  "layer": "control",
+  "place": "gisors",
+  "holder": "duchy-of-normandy",
+  "strength": "direct",
+  "time": "c.1100..1193-03"
+ },
+ {
+  "layer": "control",
+  "place": "chateau-gaillard",
+  "holder": "duchy-of-normandy",
+  "strength": "direct",
+  "time": "1198.."
+ },
+ {
+  "layer": "control",
+  "place": "gisors",
+  "holder": "kingdom-of-france",
+  "strength": "direct",
+  "time": "1193-04.."
+ },
+ {
+  "layer": "control",
+  "place": "oxford",
+  "holder": "kingdom-of-england",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "lincoln",
+  "holder": "kingdom-of-england",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "wallingford",
+  "holder": "kingdom-of-england",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "northallerton",
+  "holder": "kingdom-of-england",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "canterbury-cathedral",
+  "holder": "kingdom-of-england",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "aquitaine",
+  "holder": "later-duchy-of-aquitaine",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "aquitaine",
+  "holder": "kingdom-of-france",
+  "strength": "through a subject",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "dublin",
+  "holder": "lordship-of-ireland",
+  "strength": "direct",
+  "time": "1171-10-24.."
+ },
+ {
+  "layer": "control",
+  "place": "clontarf",
+  "holder": "lordship-of-ireland",
+  "strength": "direct",
+  "time": "1171-10-24.."
+ },
+ {
+  "layer": "control",
+  "place": "waterford",
+  "holder": "kingdom-of-leinster",
+  "strength": "direct",
+  "time": "c.1100..1170-05"
+ },
+ {
+  "layer": "control",
+  "place": "waterford",
+  "holder": "lordship-of-ireland",
+  "strength": "direct",
+  "time": "1171-10-24.."
+ },
+ {
+  "layer": "control",
+  "place": "wexford",
+  "holder": "kingdom-of-leinster",
+  "strength": "direct",
+  "time": "c.1100..1170-05"
+ },
+ {
+  "layer": "control",
+  "place": "wexford",
+  "holder": "lordship-of-ireland",
+  "strength": "direct",
+  "time": "1171-10-24.."
+ },
+ {
+  "layer": "control",
+  "place": "moesia",
+  "holder": "second-bulgarian-empire",
+  "strength": "direct",
+  "time": "1185-10.."
+ },
+ {
+  "layer": "control",
+  "place": "preslav",
+  "holder": "second-bulgarian-empire",
+  "strength": "direct",
+  "time": "1185-10.."
+ },
+ {
+  "layer": "control",
+  "place": "varbitsa-pass",
+  "holder": "second-bulgarian-empire",
+  "strength": "direct",
+  "time": "1185-10.."
+ },
+ {
+  "layer": "control",
+  "place": "dorostolon",
+  "holder": "second-bulgarian-empire",
+  "strength": "direct",
+  "time": "1185-10.."
+ },
+ {
+  "layer": "control",
+  "place": "tarnovo",
+  "holder": "second-bulgarian-empire",
+  "strength": "direct",
+  "time": "1185-10.."
+ },
+ {
+  "layer": "control",
+  "place": "bulgaria-region",
+  "holder": "second-bulgarian-empire",
+  "strength": "direct",
+  "time": "1185-10.."
+ },
+ {
+  "layer": "control",
+  "place": "ras",
+  "holder": "grand-principality-of-serbia",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "studenica",
+  "holder": "grand-principality-of-serbia",
+  "strength": "direct",
+  "time": "1190.."
+ },
+ {
+  "layer": "control",
+  "place": "cyprus",
+  "holder": "kingdom-of-cyprus",
+  "strength": "direct",
+  "time": "1192-05.."
+ },
+ {
+  "layer": "control",
+  "place": "nicosia",
+  "holder": "kingdom-of-cyprus",
+  "strength": "direct",
+  "time": "1192-05.."
+ },
+ {
+  "layer": "control",
+  "place": "myriokephalon",
+  "holder": "sultanate-of-rum",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "saleph",
+  "holder": "eastern-roman-empire",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "melitene",
+  "holder": "sultanate-of-rum",
+  "strength": "direct",
+  "time": "1178.."
+ },
+ {
+  "layer": "control",
+  "place": "tbilisi",
+  "holder": "kingdom-of-georgia",
+  "strength": "direct",
+  "time": "1122.."
+ },
+ {
+  "layer": "control",
+  "place": "didgori",
+  "holder": "kingdom-of-georgia",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "vardzia",
+  "holder": "kingdom-of-georgia",
+  "strength": "direct",
+  "time": "1185.."
+ },
+ {
+  "layer": "control",
+  "place": "ani-city",
+  "holder": "kingdom-of-georgia",
+  "strength": "direct",
+  "time": "1199.."
+ },
+ {
+  "layer": "control",
+  "place": "tripoli-levant",
+  "holder": "county-of-tripoli",
+  "strength": "direct",
+  "time": "1109-07-19.."
+ },
+ {
+  "layer": "control",
+  "place": "krak-des-chevaliers",
+  "holder": "county-of-tripoli",
+  "strength": "direct",
+  "time": "1142.."
+ },
+ {
+  "layer": "control",
+  "place": "acre",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1104-06-02..1187-07-16"
+ },
+ {
+  "layer": "control",
+  "place": "acre",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-07-17..1191-07-18"
+ },
+ {
+  "layer": "control",
+  "place": "acre",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1191-07-19.."
+ },
+ {
+  "layer": "control",
+  "place": "ascalon",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1153-08-29..1187-09-11"
+ },
+ {
+  "layer": "control",
+  "place": "ascalon",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-09-12.."
+ },
+ {
+  "layer": "control",
+  "place": "tyre",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1124-07-14.."
+ },
+ {
+  "layer": "control",
+  "place": "sidon",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1110-12-11..1187-08-04"
+ },
+ {
+  "layer": "control",
+  "place": "sidon",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-08-05.."
+ },
+ {
+  "layer": "control",
+  "place": "jerusalem",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-10-09.."
+ },
+ {
+  "layer": "control",
+  "place": "judea",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-10.."
+ },
+ {
+  "layer": "control",
+  "place": "galilee",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-07-12.."
+ },
+ {
+  "layer": "control",
+  "place": "ramla",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-09.."
+ },
+ {
+  "layer": "control",
+  "place": "jaffa",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-08..1191-09-16"
+ },
+ {
+  "layer": "control",
+  "place": "jaffa",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1191-09-17.."
+ },
+ {
+  "layer": "control",
+  "place": "hattin",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "c.1100..1187-07-11"
+ },
+ {
+  "layer": "control",
+  "place": "hattin",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-07-12.."
+ },
+ {
+  "layer": "control",
+  "place": "kerak",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1142..1188-11"
+ },
+ {
+  "layer": "control",
+  "place": "kerak",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1188-12.."
+ },
+ {
+  "layer": "control",
+  "place": "montgisard",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "c.1100..1187-09"
+ },
+ {
+  "layer": "control",
+  "place": "montgisard",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-10.."
+ },
+ {
+  "layer": "control",
+  "place": "arsuf",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1101..1187-07"
+ },
+ {
+  "layer": "control",
+  "place": "arsuf",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1187-08..1191-09-14"
+ },
+ {
+  "layer": "control",
+  "place": "banias",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1140..1164-10"
+ },
+ {
+  "layer": "control",
+  "place": "transjordan",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1115..1188-11"
+ },
+ {
+  "layer": "control",
+  "place": "transjordan",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1188-12.."
+ },
+ {
+  "layer": "control",
+  "place": "arsuf",
+  "holder": "kingdom-of-jerusalem",
+  "strength": "direct",
+  "time": "1191-09-15.."
+ },
+ {
+  "layer": "control",
+  "place": "banias",
+  "holder": "zengid-state",
+  "strength": "direct",
+  "time": "1164-11..1174-05"
+ },
+ {
+  "layer": "control",
+  "place": "banias",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1174-06.."
+ },
+ {
+  "layer": "control",
+  "place": "edessa",
+  "holder": "zengid-state",
+  "strength": "direct",
+  "time": "1144-12-31..1182"
+ },
+ {
+  "layer": "control",
+  "place": "edessa",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1183.."
+ },
+ {
+  "layer": "control",
+  "place": "aleppo",
+  "holder": "zengid-state",
+  "strength": "direct",
+  "time": "1128-06..1183-06-18"
+ },
+ {
+  "layer": "control",
+  "place": "aleppo",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1183-06-19.."
+ },
+ {
+  "layer": "control",
+  "place": "mosul",
+  "holder": "zengid-state",
+  "strength": "direct",
+  "time": "1127.."
+ },
+ {
+  "layer": "control",
+  "place": "damascus",
+  "holder": "zengid-state",
+  "strength": "direct",
+  "time": "1154-05-02..1174-12-03"
+ },
+ {
+  "layer": "control",
+  "place": "damascus",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1174-12-04.."
+ },
+ {
+  "layer": "control",
+  "place": "syria",
+  "holder": "zengid-state",
+  "strength": "direct",
+  "time": "1128..1174"
+ },
+ {
+  "layer": "control",
+  "place": "syria",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1175.."
+ },
+ {
+  "layer": "control",
+  "place": "shaizar",
+  "holder": "zengid-state",
+  "strength": "direct",
+  "time": "1157..1174"
+ },
+ {
+  "layer": "control",
+  "place": "shaizar",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1175.."
+ },
+ {
+  "layer": "control",
+  "place": "egypt",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1171-09-21.."
+ },
+ {
+  "layer": "control",
+  "place": "fustat",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1171-09-21.."
+ },
+ {
+  "layer": "control",
+  "place": "cairo",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1171-09-21.."
+ },
+ {
+  "layer": "control",
+  "place": "al-azhar",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1171-09-21.."
+ },
+ {
+  "layer": "control",
+  "place": "phoenicia",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1171-09-21.."
+ },
+ {
+  "layer": "control",
+  "place": "citadel-of-cairo",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1176.."
+ },
+ {
+  "layer": "control",
+  "place": "damietta",
+  "holder": "fatimid-caliphate",
+  "strength": "direct",
+  "time": "c.1100..1171-09-20"
+ },
+ {
+  "layer": "control",
+  "place": "damietta",
+  "holder": "ayyubid-sultanate",
+  "strength": "direct",
+  "time": "1171-09-21.."
+ },
+ {
+  "layer": "control",
+  "place": "baghdad",
+  "holder": "abbasid-caliphate",
+  "strength": "direct",
+  "time": "1157.."
+ },
+ {
+  "layer": "control",
+  "place": "kufa",
+  "holder": "abbasid-caliphate",
+  "strength": "direct",
+  "time": "1157.."
+ },
+ {
+  "layer": "control",
+  "place": "basra",
+  "holder": "abbasid-caliphate",
+  "strength": "direct",
+  "time": "1157.."
+ },
+ {
+  "layer": "control",
+  "place": "wasit",
+  "holder": "abbasid-caliphate",
+  "strength": "direct",
+  "time": "1157.."
+ },
+ {
+  "layer": "control",
+  "place": "samarra",
+  "holder": "abbasid-caliphate",
+  "strength": "direct",
+  "time": "1157.."
+ },
+ {
+  "layer": "control",
+  "place": "great-mosque-of-samarra",
+  "holder": "abbasid-caliphate",
+  "strength": "direct",
+  "time": "1157.."
+ },
+ {
+  "layer": "control",
+  "place": "nizamiyya-of-baghdad",
+  "holder": "abbasid-caliphate",
+  "strength": "direct",
+  "time": "1157.."
+ },
+ {
+  "layer": "control",
+  "place": "khwarazm",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1141-10.."
+ },
+ {
+  "layer": "control",
+  "place": "gurganj",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1077.."
+ },
+ {
+  "layer": "control",
+  "place": "khorasan",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1187.."
+ },
+ {
+  "layer": "control",
+  "place": "nishapur",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1187.."
+ },
+ {
+  "layer": "control",
+  "place": "mashhad",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1187.."
+ },
+ {
+  "layer": "control",
+  "place": "merv",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1187.."
+ },
+ {
+  "layer": "control",
+  "place": "dandanaqan",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1187.."
+ },
+ {
+  "layer": "control",
+  "place": "bactra",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1198.."
+ },
+ {
+  "layer": "control",
+  "place": "rayy",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1194-03-27.."
+ },
+ {
+  "layer": "control",
+  "place": "hamadan",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1194-03-27.."
+ },
+ {
+  "layer": "control",
+  "place": "isfahan",
+  "holder": "khwarazmian-empire",
+  "strength": "direct",
+  "time": "1194-03-27.."
+ },
+ {
+  "layer": "control",
+  "place": "qatwan",
+  "holder": "qara-khitai",
+  "strength": "direct",
+  "time": "1141.."
+ },
+ {
+  "layer": "control",
+  "place": "balasagun",
+  "holder": "qara-khitai",
+  "strength": "direct",
+  "time": "1134.."
+ },
+ {
+  "layer": "control",
+  "place": "ghazni",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1173.."
+ },
+ {
+  "layer": "control",
+  "place": "kabul",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1173.."
+ },
+ {
+  "layer": "control",
+  "place": "multan",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1175.."
+ },
+ {
+  "layer": "control",
+  "place": "lahore",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1186.."
+ },
+ {
+  "layer": "control",
+  "place": "udabhandapura",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1186.."
+ },
+ {
+  "layer": "control",
+  "place": "ghor",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "c.1148.."
+ },
+ {
+  "layer": "control",
+  "place": "firozkoh",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "c.1148.."
+ },
+ {
+  "layer": "control",
+  "place": "minaret-of-jam",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "c.1190.."
+ },
+ {
+  "layer": "control",
+  "place": "herat",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1175.."
+ },
+ {
+  "layer": "control",
+  "place": "tarain",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1192.."
+ },
+ {
+  "layer": "control",
+  "place": "delhi",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1193.."
+ },
+ {
+  "layer": "control",
+  "place": "ajmer",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1193.."
+ },
+ {
+  "layer": "control",
+  "place": "qutb-minar",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1199.."
+ },
+ {
+  "layer": "control",
+  "place": "chandawar",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1194.."
+ },
+ {
+  "layer": "control",
+  "place": "varanasi",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1194.."
+ },
+ {
+  "layer": "control",
+  "place": "doab",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1194.."
+ },
+ {
+  "layer": "control",
+  "place": "delhi",
+  "holder": "chahamana-kingdom",
+  "strength": "direct",
+  "time": "c.1150..1192"
+ },
+ {
+  "layer": "control",
+  "place": "ajmer",
+  "holder": "chahamana-kingdom",
+  "strength": "direct",
+  "time": "c.1113..1192"
+ },
+ {
+  "layer": "control",
+  "place": "tarain",
+  "holder": "chahamana-kingdom",
+  "strength": "direct",
+  "time": "c.1150..1191"
+ },
+ {
+  "layer": "control",
+  "place": "varanasi",
+  "holder": "gahadavala-kingdom",
+  "strength": "direct",
+  "time": "c.1090..1193"
+ },
+ {
+  "layer": "control",
+  "place": "chandawar",
+  "holder": "gahadavala-kingdom",
+  "strength": "direct",
+  "time": "c.1090..1193"
+ },
+ {
+  "layer": "control",
+  "place": "doab",
+  "holder": "gahadavala-kingdom",
+  "strength": "direct",
+  "time": "c.1090..1193"
+ },
+ {
+  "layer": "control",
+  "place": "kannauj",
+  "holder": "gahadavala-kingdom",
+  "strength": "direct",
+  "time": "c.1090..1193"
+ },
+ {
+  "layer": "control",
+  "place": "kannauj",
+  "holder": "ghurid-sultanate",
+  "strength": "direct",
+  "time": "1194.."
+ },
+ {
+  "layer": "control",
+  "place": "bengal",
+  "holder": "sena-kingdom",
+  "strength": "direct",
+  "time": "1161.."
+ },
+ {
+  "layer": "control",
+  "place": "somapura-mahavihara",
+  "holder": "sena-kingdom",
+  "strength": "direct",
+  "time": "1161.."
+ },
+ {
+  "layer": "control",
+  "place": "vikramashila",
+  "holder": "sena-kingdom",
+  "strength": "direct",
+  "time": "1161.."
+ },
+ {
+  "layer": "control",
+  "place": "lakhnauti",
+  "holder": "sena-kingdom",
+  "strength": "direct",
+  "time": "c.1160.."
+ },
+ {
+  "layer": "control",
+  "place": "nadia",
+  "holder": "sena-kingdom",
+  "strength": "direct",
+  "time": "c.1160.."
+ },
+ {
+  "layer": "control",
+  "place": "kalyani",
+  "holder": "kalachuris-of-kalyani",
+  "strength": "direct",
+  "time": "1157..1183"
+ },
+ {
+  "layer": "control",
+  "place": "kalyana-basava",
+  "holder": "kalachuris-of-kalyani",
+  "strength": "direct",
+  "time": "1157..1183"
+ },
+ {
+  "layer": "control",
+  "place": "kalyani",
+  "holder": "western-chalukya-empire",
+  "strength": "direct",
+  "time": "1184..1189"
+ },
+ {
+  "layer": "control",
+  "place": "karnataka",
+  "holder": "hoysala-kingdom",
+  "strength": "direct",
+  "time": "1190.."
+ },
+ {
+  "layer": "control",
+  "place": "belur",
+  "holder": "hoysala-kingdom",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "halebidu",
+  "holder": "hoysala-kingdom",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "warangal",
+  "holder": "kakatiya-kingdom",
+  "strength": "direct",
+  "time": "1163.."
+ },
+ {
+  "layer": "control",
+  "place": "central-plain",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "bianzhou",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "shandong",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "zhao-north",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "famen-temple",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "huaqing-palace",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "mawei-station",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "tongguan",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "suiyang",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "luoyang",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "hedong",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "mount-wutai",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "taiyuan",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "chanyuan",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "kaifeng-iron-pagoda",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1127-01-16.."
+ },
+ {
+  "layer": "control",
+  "place": "guanzhong",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1131.."
+ },
+ {
+  "layer": "control",
+  "place": "fengxiang",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1131.."
+ },
+ {
+  "layer": "control",
+  "place": "lin-an",
+  "holder": "song-dynasty",
+  "strength": "direct",
+  "time": "1138.."
+ },
+ {
+  "layer": "control",
+  "place": "caishi",
+  "holder": "song-dynasty",
+  "strength": "direct",
+  "time": "c.1100.."
+ },
+ {
+  "layer": "control",
+  "place": "manchuria",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1117.."
+ },
+ {
+  "layer": "control",
+  "place": "shangjing",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1120-06.."
+ },
+ {
+  "layer": "control",
+  "place": "yan-land",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1123-01.."
+ },
+ {
+  "layer": "control",
+  "place": "youzhou",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1123-01.."
+ },
+ {
+  "layer": "control",
+  "place": "sixteen-prefectures",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1123-01.."
+ },
+ {
+  "layer": "control",
+  "place": "jurchen-lands",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1115-02-04.."
+ },
+ {
+  "layer": "control",
+  "place": "huining",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1115-02-04.."
+ },
+ {
+  "layer": "control",
+  "place": "zhongdu",
+  "holder": "jin-dynasty-jurchen",
+  "strength": "direct",
+  "time": "1153.."
+ },
+ {
+  "layer": "control",
+  "place": "onon-kherlen",
+  "holder": "khamag-mongol",
+  "strength": "direct",
+  "time": "c.1130..1206"
+ },
+ {
+  "layer": "control",
+  "place": "burkhan-khaldun",
+  "holder": "khamag-mongol",
+  "strength": "direct",
+  "time": "c.1130..1206"
+ },
+ {
+  "layer": "control",
+  "place": "kamakura",
+  "holder": "kamakura-shogunate",
+  "strength": "direct",
+  "time": "1185.."
+ },
+ {
+  "layer": "control",
+  "place": "angkor-wat",
+  "holder": "khmer-empire",
+  "strength": "direct",
+  "time": "1113.."
+ },
+ {
+  "layer": "control",
+  "place": "yashodharapura",
+  "holder": "champa",
+  "strength": "occupied",
+  "time": "1177..1181"
+ },
+ {
+  "layer": "control",
+  "place": "vijaya",
+  "holder": "khmer-empire",
+  "strength": "direct",
+  "time": "1190..1220"
+ },
+ {
+  "layer": "control",
+  "place": "aksum-highlands",
+  "holder": "zagwe-kingdom",
+  "strength": "direct",
+  "time": "c.1137.."
+ },
+ {
+  "layer": "control",
+  "place": "lalibela",
+  "holder": "zagwe-kingdom",
+  "strength": "direct",
+  "time": "c.1150.."
+ },
+ {
+  "layer": "control",
+  "place": "zagwe-lands",
+  "holder": "zagwe-kingdom",
+  "strength": "direct",
+  "time": "c.1137.."
  }
 ]

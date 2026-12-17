@@ -17440,5 +17440,1578 @@
     "key": "mesoamerica"
    }
   ]
+ },
+ {
+  "key": "provence",
+  "type": "place",
+  "title": "Provence",
+  "time": "-20000..",
+  "summary": "The land between the Rhône and the Alps, part of the kingdom of Arles.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "languedoc",
+  "type": "place",
+  "title": "Languedoc",
+  "time": "-20000..",
+  "summary": "The lands of the counts of Toulouse between the Garonne and the Rhône, heartland of the troubadours and the Cathars.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "austria-region",
+  "type": "place",
+  "title": "Austria",
+  "time": "-20000..",
+  "summary": "The eastern march of Bavaria on the Danube, a duchy from 1156.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "bavaria"
+   }
+  ]
+ },
+ {
+  "key": "silesia",
+  "type": "place",
+  "title": "Silesia",
+  "time": "-20000..",
+  "summary": "Land on the upper Oder, a Piast duchy.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "greater-poland"
+   }
+  ]
+ },
+ {
+  "key": "pomerania",
+  "type": "place",
+  "title": "Pomerania",
+  "time": "-20000..",
+  "summary": "Slavic coastland on the Baltic between the Oder and the Vistula.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "rugen",
+  "type": "place",
+  "title": "Rügen",
+  "time": "-20000..",
+  "summary": "Baltic island of the pagan Rani, conquered by the Danes in 1168.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "baltic-sea"
+   }
+  ]
+ },
+ {
+  "key": "prussia",
+  "type": "place",
+  "title": "Prussia",
+  "time": "-20000..",
+  "summary": "Land of the pagan Baltic Prussians east of the Vistula.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "baltic-sea"
+   }
+  ]
+ },
+ {
+  "key": "livonia",
+  "type": "place",
+  "title": "Livonia",
+  "time": "-20000..",
+  "summary": "Land of the Livs and Latvians on the Daugava, where German merchants and missionaries arrived from the 1180s.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "baltic-sea"
+   }
+  ]
+ },
+ {
+  "key": "vladimir-suzdal-region",
+  "type": "place",
+  "title": "Vladimir-Suzdal (Zalesye)",
+  "time": "-20000..",
+  "summary": "Forest land of the north-eastern Rus' between the Volga and the Oka.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "galicia-volhynia",
+  "type": "place",
+  "title": "Galicia and Volhynia",
+  "time": "-20000..",
+  "summary": "Lands of the south-western Rus' on the upper Dniester and Bug.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "bulgaria-region",
+  "type": "place",
+  "title": "Bulgaria (Paristrion)",
+  "time": "-20000..",
+  "summary": "Land between the Danube and the Balkan mountains, centre of the second Bulgarian empire.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "moesia"
+   }
+  ]
+ },
+ {
+  "key": "kurdistan",
+  "type": "place",
+  "title": "Kurdish mountains",
+  "time": "-20000..",
+  "summary": "Highlands of the Kurds between Armenia and Mesopotamia.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "zagros"
+   }
+  ]
+ },
+ {
+  "key": "jazira",
+  "type": "place",
+  "title": "al-Jazira",
+  "time": "-20000..",
+  "summary": "Upper Mesopotamia between the Tigris and Euphrates, with Mosul, Edessa and Harran.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mesopotamia"
+   }
+  ]
+ },
+ {
+  "key": "transjordan",
+  "type": "place",
+  "title": "Oultrejordain",
+  "time": "-20000..",
+  "summary": "The crusader lordship east of the Jordan and the Dead Sea.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "levant"
+   }
+  ]
+ },
+ {
+  "key": "ghor",
+  "type": "place",
+  "title": "Ghor",
+  "time": "-20000..",
+  "summary": "Mountain country of central Afghanistan, home of the Ghurids.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hindu-kush"
+   }
+  ]
+ },
+ {
+  "key": "doab",
+  "type": "place",
+  "title": "Ganges–Yamuna Doab",
+  "time": "-20000..",
+  "summary": "The rich plain between the Ganges and the Yamuna.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "karnataka",
+  "type": "place",
+  "title": "Karnataka",
+  "time": "-20000..",
+  "summary": "Kannada-speaking lands of the western Deccan.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "jurchen-lands",
+  "type": "place",
+  "title": "Jurchen homeland",
+  "time": "-20000..",
+  "summary": "Forests and river valleys of northern Manchuria around the Sungari, home of the Jurchens.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "manchuria"
+   }
+  ]
+ },
+ {
+  "key": "onon-kherlen",
+  "type": "place",
+  "title": "Onon and Kherlen valleys",
+  "time": "-20000..",
+  "summary": "Pastures of north-eastern Mongolia where the Mongol clans lived.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mongolian-steppe"
+   }
+  ]
+ },
+ {
+  "key": "dali-region",
+  "type": "place",
+  "title": "Dali",
+  "time": "-20000..",
+  "summary": "Highland basin of Lake Erhai, seat of the Dali kingdom.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "yunnan"
+   }
+  ]
+ },
+ {
+  "key": "zagwe-lands",
+  "type": "place",
+  "title": "Lasta",
+  "time": "-20000..",
+  "summary": "Highlands of the Agaw in the north of Ethiopia, centre of the Zagwe kings.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "aksum-highlands"
+   }
+  ]
+ },
+ {
+  "key": "kyushu-sea",
+  "type": "place",
+  "title": "Shimonoseki strait",
+  "time": "-20000..",
+  "summary": "Narrow strait between Honshū and Kyūshū.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "lisbon",
+  "type": "place",
+  "title": "Lisbon",
+  "time": "c.-800..",
+  "summary": "Port on the Tagus estuary (Roman Olisipo), taken by the Portuguese and crusaders in 1147.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Olisipo"
+   },
+   {
+    "name": "al-Ushbuna"
+   }
+  ],
+  "parents": [
+   {
+    "key": "lusitania"
+   }
+  ]
+ },
+ {
+  "key": "ourique",
+  "type": "place",
+  "title": "Ourique",
+  "time": "-20000..",
+  "summary": "Place in the Alentejo where Afonso Henriques defeated the Almoravids in 1139.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lusitania"
+   }
+  ]
+ },
+ {
+  "key": "santarem",
+  "type": "place",
+  "title": "Santarém",
+  "time": "-20000..",
+  "summary": "Fortress town on the Tagus taken by Afonso Henriques in 1147.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lusitania"
+   }
+  ]
+ },
+ {
+  "key": "almeria",
+  "type": "place",
+  "title": "Almería",
+  "time": "955..",
+  "summary": "Andalusi port of silk-weavers, taken by Alfonso VII in 1147 and lost in 1157.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "al-andalus-south"
+   }
+  ]
+ },
+ {
+  "key": "tortosa",
+  "type": "place",
+  "title": "Tortosa",
+  "time": "-20000..",
+  "summary": "Town at the mouth of the Ebro taken by Ramon Berenguer IV in 1148.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "catalonia"
+   }
+  ]
+ },
+ {
+  "key": "lleida",
+  "type": "place",
+  "title": "Lleida",
+  "time": "-20000..",
+  "summary": "Town on the Segre taken by Ramon Berenguer IV in 1149.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "catalonia"
+   }
+  ]
+ },
+ {
+  "key": "alarcos",
+  "type": "place",
+  "title": "Alarcos",
+  "time": "-20000..",
+  "summary": "Hill near Ciudad Real where the Almohads routed Alfonso VIII in 1195.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "calatrava",
+  "type": "place",
+  "title": "Calatrava la Vieja",
+  "time": "-20000..",
+  "summary": "Fortress on the Guadiana, seat of the first Spanish military order.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "cuenca",
+  "type": "place",
+  "title": "Cuenca",
+  "time": "c.800..",
+  "summary": "Hill town taken by Alfonso VIII in 1177.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "iberia"
+   }
+  ]
+ },
+ {
+  "key": "tinmel",
+  "type": "place",
+  "title": "Tinmel",
+  "time": "c.1124..",
+  "summary": "Village of the High Atlas where Ibn Tumart founded the Almohad movement.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "atlas-mountains"
+   }
+  ]
+ },
+ {
+  "key": "rabat-ribat",
+  "type": "place",
+  "title": "Ribat al-Fath (Rabat)",
+  "time": "1150..",
+  "summary": "Almohad camp-city on the Atlantic with the unfinished Hassan tower.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maghreb"
+   }
+  ]
+ },
+ {
+  "key": "notre-dame-de-paris",
+  "type": "place",
+  "title": "Notre-Dame de Paris",
+  "time": "1163..",
+  "summary": "Gothic cathedral of Paris begun by Bishop Maurice de Sully in 1163.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "lutetia"
+   }
+  ]
+ },
+ {
+  "key": "saint-denis-basilica",
+  "type": "place",
+  "title": "Basilica of Saint-Denis",
+  "time": "c.630..",
+  "summary": "Royal abbey church whose choir, rebuilt by Abbot Suger (1140–1144), was the first Gothic building.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "saint-denis"
+   }
+  ]
+ },
+ {
+  "key": "clairvaux",
+  "type": "place",
+  "title": "Clairvaux",
+  "time": "1115..",
+  "summary": "Cistercian abbey founded by Bernard in 1115.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "burgundy-region"
+   }
+  ]
+ },
+ {
+  "key": "vezelay",
+  "type": "place",
+  "title": "Vézelay",
+  "time": "-20000..",
+  "summary": "Hill abbey of Mary Magdalene where Bernard preached the Second Crusade in 1146.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "burgundy-region"
+   }
+  ]
+ },
+ {
+  "key": "fontevraud",
+  "type": "place",
+  "title": "Fontevraud",
+  "time": "1101..",
+  "summary": "Double monastery ruled by an abbess, burial place of Henry II, Eleanor and Richard I.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anjou"
+   }
+  ]
+ },
+ {
+  "key": "chinon",
+  "type": "place",
+  "title": "Chinon",
+  "time": "-20000..",
+  "summary": "Castle of the Angevin kings on the Vienne, where Henry II died.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "anjou"
+   }
+  ]
+ },
+ {
+  "key": "chartres-cathedral",
+  "type": "place",
+  "title": "Chartres Cathedral",
+  "time": "c.1145..",
+  "summary": "Cathedral with the Royal Portal of about 1145, rebuilt after the fire of 1194.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "chartres"
+   }
+  ]
+ },
+ {
+  "key": "chateau-gaillard",
+  "type": "place",
+  "title": "Château Gaillard",
+  "time": "1196..",
+  "summary": "Castle on the Seine built by Richard I in two years to guard Normandy.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "normandy"
+   }
+  ]
+ },
+ {
+  "key": "gisors",
+  "type": "place",
+  "title": "Gisors",
+  "time": "-20000..",
+  "summary": "Border castle between Normandy and the French Vexin.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "normandy"
+   }
+  ]
+ },
+ {
+  "key": "bouvines",
+  "type": "place",
+  "title": "Bouvines",
+  "time": "-20000..",
+  "summary": "Place near Lille, scene of the battle of 1214.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "flanders"
+   }
+  ]
+ },
+ {
+  "key": "oxford",
+  "type": "place",
+  "title": "Oxford",
+  "time": "c.900..",
+  "summary": "Town on the Thames where masters taught from about 1167.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "lincoln",
+  "type": "place",
+  "title": "Lincoln",
+  "time": "c.-50..",
+  "summary": "Cathedral city on a hill (Roman Lindum), scene of the battle of 1141.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Lindum"
+   }
+  ],
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "wallingford",
+  "type": "place",
+  "title": "Wallingford",
+  "time": "-20000..",
+  "summary": "Thames castle held for the empress Matilda through the Anarchy.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "northallerton",
+  "type": "place",
+  "title": "Northallerton (the Standard)",
+  "time": "-20000..",
+  "summary": "Moor where the English beat the Scots at the Battle of the Standard in 1138.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "canterbury-cathedral",
+  "type": "place",
+  "title": "Canterbury Cathedral",
+  "time": "597..",
+  "summary": "Seat of the archbishops of Canterbury, where Thomas Becket was killed in 1170.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "canterbury"
+   }
+  ]
+ },
+ {
+  "key": "waterford",
+  "type": "place",
+  "title": "Waterford",
+  "time": "c.914..",
+  "summary": "Norse town of Ireland taken by Strongbow in 1170.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hibernia"
+   }
+  ]
+ },
+ {
+  "key": "wexford",
+  "type": "place",
+  "title": "Wexford",
+  "time": "c.900..",
+  "summary": "Norse town taken by the first Anglo-Norman knights in 1169.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "hibernia"
+   }
+  ]
+ },
+ {
+  "key": "edinburgh",
+  "type": "place",
+  "title": "Edinburgh",
+  "time": "c.600..",
+  "summary": "Castle rock of Lothian, a royal burgh under David I.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pictland"
+   }
+  ]
+ },
+ {
+  "key": "melrose",
+  "type": "place",
+  "title": "Melrose Abbey",
+  "time": "1136..",
+  "summary": "Cistercian abbey founded by David I.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pictland"
+   }
+  ]
+ },
+ {
+  "key": "bergen",
+  "type": "place",
+  "title": "Bergen",
+  "time": "c.1070..",
+  "summary": "Port of western Norway, a royal seat in the twelfth century.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "copenhagen",
+  "type": "place",
+  "title": "Copenhagen",
+  "time": "1167..",
+  "summary": "Trading place on Zealand fortified by Bishop Absalon in 1167.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "arkona",
+  "type": "place",
+  "title": "Arkona",
+  "time": "-20000..",
+  "summary": "Temple-fortress of the god Svantevit on Rügen, destroyed by the Danes in 1168.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "rugen"
+   }
+  ]
+ },
+ {
+  "key": "lubeck",
+  "type": "place",
+  "title": "Lübeck",
+  "time": "1143..",
+  "summary": "Baltic town founded in 1143 and refounded by Henry the Lion in 1159, later head of the Hanse.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "visby",
+  "type": "place",
+  "title": "Visby",
+  "time": "c.900..",
+  "summary": "Trading town of Gotland.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "baltic-sea"
+   }
+  ]
+ },
+ {
+  "key": "legnano",
+  "type": "place",
+  "title": "Legnano",
+  "time": "-20000..",
+  "summary": "Place north-west of Milan where the Lombard League defeated Barbarossa in 1176.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "alessandria",
+  "type": "place",
+  "title": "Alessandria",
+  "time": "1168..",
+  "summary": "Town founded by the Lombard League in 1168, named after Pope Alexander III.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "crema",
+  "type": "place",
+  "title": "Crema",
+  "time": "-20000..",
+  "summary": "Town destroyed by Barbarossa after a siege in 1159–1160.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "roncaglia",
+  "type": "place",
+  "title": "Roncaglia",
+  "time": "-20000..",
+  "summary": "Plain on the Po where Barbarossa held his diets of 1154 and 1158.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "monreale",
+  "type": "place",
+  "title": "Monreale Cathedral",
+  "time": "1174..",
+  "summary": "Cathedral above Palermo founded by William II, covered in gold mosaics.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "western-sicily"
+   }
+  ]
+ },
+ {
+  "key": "cefalu",
+  "type": "place",
+  "title": "Cefalù",
+  "time": "-20000..",
+  "summary": "Coastal town with the cathedral founded by Roger II in 1131.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "western-sicily"
+   }
+  ]
+ },
+ {
+  "key": "cappella-palatina",
+  "type": "place",
+  "title": "Cappella Palatina",
+  "time": "1132..",
+  "summary": "Royal chapel of Roger II, with Byzantine mosaics and an Islamic painted ceiling.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "panormus"
+   }
+  ]
+ },
+ {
+  "key": "saleph",
+  "type": "place",
+  "title": "Saleph river",
+  "time": "-20000..",
+  "summary": "River in Cilicia where Frederick Barbarossa drowned in 1190.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "cilicia"
+   }
+  ]
+ },
+ {
+  "key": "myriokephalon",
+  "type": "place",
+  "title": "Myriokephalon",
+  "time": "-20000..",
+  "summary": "Pass in Phrygia where Kilij Arslan II ambushed Manuel I in 1176.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolian-plateau"
+   }
+  ]
+ },
+ {
+  "key": "tarnovo",
+  "type": "place",
+  "title": "Tarnovo",
+  "time": "c.1100..",
+  "summary": "Hill fortress on the Yantra, capital of the second Bulgarian empire.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "bulgaria-region"
+   }
+  ]
+ },
+ {
+  "key": "ras",
+  "type": "place",
+  "title": "Ras",
+  "time": "-20000..",
+  "summary": "Fortress of the Serbian grand župans.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "raska"
+   }
+  ]
+ },
+ {
+  "key": "studenica",
+  "type": "place",
+  "title": "Studenica",
+  "time": "1190..",
+  "summary": "Monastery founded by Stefan Nemanja.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "raska"
+   }
+  ]
+ },
+ {
+  "key": "hilandar",
+  "type": "place",
+  "title": "Hilandar",
+  "time": "1198..",
+  "summary": "Serbian monastery on Mount Athos founded by Nemanja and Sava.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mount-athos"
+   }
+  ]
+ },
+ {
+  "key": "didgori",
+  "type": "place",
+  "title": "Didgori",
+  "time": "-20000..",
+  "summary": "Mountain valley west of Tbilisi where David IV routed the Seljuks in 1121.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "georgia-region"
+   }
+  ]
+ },
+ {
+  "key": "vardzia",
+  "type": "place",
+  "title": "Vardzia",
+  "time": "1185..",
+  "summary": "Cave monastery cut into a cliff under George III and Queen Tamar.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "georgia-region"
+   }
+  ]
+ },
+ {
+  "key": "vladimir-on-klyazma",
+  "type": "place",
+  "title": "Vladimir",
+  "time": "c.1108..",
+  "summary": "Town founded by Vladimir Monomakh, capital of Andrey Bogolyubsky.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "vladimir-suzdal-region"
+   }
+  ]
+ },
+ {
+  "key": "bogolyubovo",
+  "type": "place",
+  "title": "Bogolyubovo",
+  "time": "1158..",
+  "summary": "Residence of Andrey Bogolyubsky, where he was murdered in 1174.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "vladimir-suzdal-region"
+   }
+  ]
+ },
+ {
+  "key": "moscow",
+  "type": "place",
+  "title": "Moscow",
+  "time": "c.1147..",
+  "summary": "Small fort on the Moskva first mentioned in 1147.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "vladimir-suzdal-region"
+   }
+  ]
+ },
+ {
+  "key": "pskov",
+  "type": "place",
+  "title": "Pskov",
+  "time": "c.900..",
+  "summary": "Town of the Novgorod land.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "hattin",
+  "type": "place",
+  "title": "Horns of Hattin",
+  "time": "-20000..",
+  "summary": "Double hill above the Sea of Galilee where Saladin destroyed the army of Jerusalem in 1187.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "galilee"
+   }
+  ]
+ },
+ {
+  "key": "kerak",
+  "type": "place",
+  "title": "Kerak",
+  "time": "1142..",
+  "summary": "Crusader castle of Oultrejordain, seat of Reynald of Châtillon.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "transjordan"
+   }
+  ]
+ },
+ {
+  "key": "montgisard",
+  "type": "place",
+  "title": "Montgisard",
+  "time": "-20000..",
+  "summary": "Place near Ramla where Baldwin IV defeated Saladin in 1177.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "arsuf",
+  "type": "place",
+  "title": "Arsuf",
+  "time": "-20000..",
+  "summary": "Coastal town where Richard I defeated Saladin in 1191.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "krak-des-chevaliers",
+  "type": "place",
+  "title": "Krak des Chevaliers",
+  "time": "1142..",
+  "summary": "Hospitaller castle in the Homs gap.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lebanon-mountains"
+   }
+  ]
+ },
+ {
+  "key": "banias",
+  "type": "place",
+  "title": "Banias",
+  "time": "-20000..",
+  "summary": "Town at the sources of the Jordan disputed by Damascus and Jerusalem.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "galilee"
+   }
+  ]
+ },
+ {
+  "key": "shaizar",
+  "type": "place",
+  "title": "Shaizar",
+  "time": "-20000..",
+  "summary": "Castle of the Banu Munqidh on the Orontes, ruined by the earthquake of 1157.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "orontes"
+   }
+  ]
+ },
+ {
+  "key": "citadel-of-cairo",
+  "type": "place",
+  "title": "Citadel of Cairo",
+  "time": "1176..",
+  "summary": "Fortress on the Muqattam spur begun by Saladin in 1176.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "cairo"
+   }
+  ]
+ },
+ {
+  "key": "damietta",
+  "type": "place",
+  "title": "Damietta",
+  "time": "-20000..",
+  "summary": "Port of the eastern Nile delta, attacked by crusaders in 1169.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "qatwan",
+  "type": "place",
+  "title": "Qatwan steppe",
+  "time": "-20000..",
+  "summary": "Steppe near Samarkand where the Qara Khitai routed Sultan Sanjar in 1141.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "sogdiana"
+   }
+  ]
+ },
+ {
+  "key": "firozkoh",
+  "type": "place",
+  "title": "Firozkoh",
+  "time": "c.1146..",
+  "summary": "Summer capital of the Ghurids, lost in the mountains of Ghor.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "ghor"
+   }
+  ]
+ },
+ {
+  "key": "minaret-of-jam",
+  "type": "place",
+  "title": "Minaret of Jam",
+  "time": "c.1190..",
+  "summary": "Brick minaret 65 metres high, probably at Firozkoh, built for Ghiyath al-Din.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "ghor"
+   }
+  ]
+ },
+ {
+  "key": "herat",
+  "type": "place",
+  "title": "Herat",
+  "time": "c.-500..",
+  "summary": "Oasis city of Khorasan, taken by the Ghurids in 1175.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "aria"
+   }
+  ]
+ },
+ {
+  "key": "lalibela",
+  "type": "place",
+  "title": "Lalibela (Roha)",
+  "time": "c.1150..",
+  "summary": "Town of the Zagwe kings with eleven churches carved from the rock.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "zagwe-lands"
+   }
+  ]
+ },
+ {
+  "key": "great-zimbabwe",
+  "type": "place",
+  "title": "Great Zimbabwe",
+  "time": "c.1100..",
+  "summary": "Stone-walled capital on the Zimbabwe plateau, built from about 1100 to 1450.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "libya-africa"
+   }
+  ]
+ },
+ {
+  "key": "mogadishu",
+  "type": "place",
+  "title": "Mogadishu",
+  "time": "c.900..",
+  "summary": "Port of the Benadir coast.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "swahili-coast"
+   }
+  ]
+ },
+ {
+  "key": "tarain",
+  "type": "place",
+  "title": "Tarain",
+  "time": "-20000..",
+  "summary": "Field near Thanesar where Prithviraj Chauhan defeated Muhammad of Ghor in 1191 and was defeated by him in 1192.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "delhi",
+  "type": "place",
+  "title": "Delhi (Qila Rai Pithora)",
+  "time": "c.1050..",
+  "summary": "Fort of the Tomars and Chauhans on the Yamuna, taken by Qutb al-Din Aibak in 1193.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Dhillika"
+   }
+  ],
+  "parents": [
+   {
+    "key": "india-north"
+   }
+  ]
+ },
+ {
+  "key": "ajmer",
+  "type": "place",
+  "title": "Ajmer",
+  "time": "c.1100..",
+  "summary": "Capital of the Chauhan kings.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "western-india"
+   }
+  ]
+ },
+ {
+  "key": "qutb-minar",
+  "type": "place",
+  "title": "Qutb Minar",
+  "time": "1199..",
+  "summary": "Victory tower begun by Qutb al-Din Aibak in 1199, beside the first mosque of Delhi.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "delhi"
+   }
+  ]
+ },
+ {
+  "key": "chandawar",
+  "type": "place",
+  "title": "Chandawar",
+  "time": "-20000..",
+  "summary": "Place on the Yamuna where Muhammad of Ghor defeated Jayachandra in 1194.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "doab"
+   }
+  ]
+ },
+ {
+  "key": "varanasi",
+  "type": "place",
+  "title": "Varanasi",
+  "time": "c.-1000..",
+  "summary": "Holy city of Shiva on the Ganges.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Kashi"
+   },
+   {
+    "name": "Benares"
+   }
+  ],
+  "parents": [
+   {
+    "key": "doab"
+   }
+  ]
+ },
+ {
+  "key": "belur",
+  "type": "place",
+  "title": "Belur",
+  "time": "-20000..",
+  "summary": "Town with the Chennakeshava temple built by Vishnuvardhana in 1117.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "karnataka"
+   }
+  ]
+ },
+ {
+  "key": "halebidu",
+  "type": "place",
+  "title": "Halebidu (Dorasamudra)",
+  "time": "-20000..",
+  "summary": "Hoysala capital with the Hoysaleswara temple.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "karnataka"
+   }
+  ]
+ },
+ {
+  "key": "kalyana-basava",
+  "type": "place",
+  "title": "Basavakalyan",
+  "time": "-20000..",
+  "summary": "Kalyani, where Basava gathered the first Lingayats in the Anubhava Mantapa.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "karnataka"
+   }
+  ]
+ },
+ {
+  "key": "lakhnauti",
+  "type": "place",
+  "title": "Lakhnauti (Gaur)",
+  "time": "-20000..",
+  "summary": "Capital of Bengal under the Senas and later the Khaljis.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "bengal"
+   }
+  ]
+ },
+ {
+  "key": "nadia",
+  "type": "place",
+  "title": "Nadia (Navadvipa)",
+  "time": "-20000..",
+  "summary": "Residence of Lakshmana Sena, surprised by Bakhtiyar Khalji.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "bengal"
+   }
+  ]
+ },
+ {
+  "key": "angkor-wat",
+  "type": "place",
+  "title": "Angkor Wat",
+  "time": "c.1113..",
+  "summary": "Temple-mountain of Vishnu built by Suryavarman II, the largest religious monument in the world.",
+  "importance": 9,
+  "parents": [
+   {
+    "key": "yashodharapura"
+   }
+  ]
+ },
+ {
+  "key": "lin-an",
+  "type": "place",
+  "title": "Lin'an (Hangzhou)",
+  "time": "1138..",
+  "summary": "The Southern Song 'temporary capital' at Hangzhou.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "jiangdong"
+   }
+  ]
+ },
+ {
+  "key": "caishi",
+  "type": "place",
+  "title": "Caishi",
+  "time": "-20000..",
+  "summary": "Crossing of the Yangzi near Nanjing where the Song fleet beat the Jin in 1161.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yangtze"
+   }
+  ]
+ },
+ {
+  "key": "huining",
+  "type": "place",
+  "title": "Huining (Shangjing of Jin)",
+  "time": "1115..",
+  "summary": "First capital of the Jurchen Jin.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "jurchen-lands"
+   }
+  ]
+ },
+ {
+  "key": "zhongdu",
+  "type": "place",
+  "title": "Zhongdu (Jin capital)",
+  "time": "1153..",
+  "summary": "The Jin 'central capital', rebuilt in 1153 on the site of Youzhou and Liao Nanjing; later Beijing.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "sixteen-prefectures"
+   }
+  ]
+ },
+ {
+  "key": "burkhan-khaldun",
+  "type": "place",
+  "title": "Burkhan Khaldun",
+  "time": "-20000..",
+  "summary": "Sacred mountain of the Mongols at the source of the Onon.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "onon-kherlen"
+   }
+  ]
+ },
+ {
+  "key": "kamakura",
+  "type": "place",
+  "title": "Kamakura",
+  "time": "1180..",
+  "summary": "Seaside town where Minamoto no Yoritomo set up his warrior government.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "dan-no-ura",
+  "type": "place",
+  "title": "Dan-no-ura",
+  "time": "-20000..",
+  "summary": "Waters of the Shimonoseki strait where the Taira fleet was destroyed in 1185.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "kyushu-sea"
+   }
+  ]
+ },
+ {
+  "key": "ichi-no-tani",
+  "type": "place",
+  "title": "Ichi-no-Tani",
+  "time": "-20000..",
+  "summary": "Taira camp near Kobe stormed by Minamoto no Yoshitsune in 1184.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "itsukushima",
+  "type": "place",
+  "title": "Itsukushima Shrine",
+  "time": "c.593..",
+  "summary": "Shrine built over the sea, rebuilt by Taira no Kiyomori in 1168.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "chuson-ji",
+  "type": "place",
+  "title": "Chūson-ji",
+  "time": "1124..",
+  "summary": "Temple of the Northern Fujiwara with the gold-covered Konjikidō.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hiraizumi"
+   }
+  ]
+ },
+ {
+  "key": "three-pagodas-of-dali",
+  "type": "place",
+  "title": "Three Pagodas of Dali",
+  "time": "c.850..",
+  "summary": "Pagodas of Chongsheng temple, symbol of the Dali kingdom.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "dali-region"
+   }
+  ]
+ },
+ {
+  "key": "cliff-palace",
+  "type": "place",
+  "title": "Cliff Palace",
+  "time": "c.1190..",
+  "summary": "Largest cliff dwelling of Mesa Verde, built in an alcove about 1190–1260.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "mesa-verde"
+   }
+  ]
+ },
+ {
+  "key": "nicosia",
+  "type": "place",
+  "title": "Nicosia",
+  "time": "c.-700..",
+  "summary": "Inland town of Cyprus, capital of the Lusignan kings from 1192.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "cyprus"
+   }
+  ]
+ },
+ {
+  "key": "warangal",
+  "type": "place",
+  "title": "Warangal (Orugallu)",
+  "time": "c.1150..",
+  "summary": "Fortified capital of the Kakatiya kings in the eastern Deccan.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "vienna",
+  "type": "place",
+  "title": "Vienna",
+  "time": "c.800..",
+  "summary": "Town on the Danube, on the site of Roman Vindobona, made the seat of the Babenberg dukes of Austria about 1155.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "austria-region"
+   }
+  ]
  }
 ]

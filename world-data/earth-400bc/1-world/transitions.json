@@ -2140,5 +2140,193 @@
    "kingdom-of-castile"
   ],
   "event": "capture-of-toledo"
+ },
+ {
+  "kind": "merger",
+  "date": "1131-01-01",
+  "before": [
+   "county-of-sicily",
+   "duchy-of-apulia"
+  ],
+  "after": [
+   "kingdom-of-sicily"
+  ],
+  "event": "coronation-of-roger-ii"
+ },
+ {
+  "kind": "succession",
+  "date": "1139-08-02",
+  "before": [
+   "county-of-portugal"
+  ],
+  "after": [
+   "kingdom-of-portugal"
+  ],
+  "event": "battle-of-ourique"
+ },
+ {
+  "kind": "succession",
+  "date": "1162",
+  "before": [
+   "kingdom-of-pamplona"
+  ],
+  "after": [
+   "kingdom-of-navarre"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1198",
+  "before": [
+   "duchy-of-bohemia"
+  ],
+  "after": [
+   "kingdom-of-bohemia"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1102",
+  "before": [
+   "kingdom-of-croatia"
+  ],
+  "after": [
+   "kingdom-of-hungary"
+  ],
+  "event": "pacta-conventa"
+ },
+ {
+  "kind": "absorption",
+  "date": "1110-06-07",
+  "before": [
+   "taifa-of-zaragoza"
+  ],
+  "after": [
+   "almoravid-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1125-03",
+  "before": [
+   "liao-dynasty"
+  ],
+  "after": [
+   "jin-dynasty-jurchen"
+  ],
+  "event": "end-of-the-liao"
+ },
+ {
+  "kind": "absorption",
+  "date": "1144-12-31",
+  "before": [
+   "county-of-edessa"
+  ],
+  "after": [
+   "zengid-state"
+  ],
+  "event": "siege-of-edessa-1144"
+ },
+ {
+  "kind": "absorption",
+  "date": "1147-04",
+  "before": [
+   "almoravid-empire"
+  ],
+  "after": [
+   "almohad-caliphate"
+  ],
+  "event": "almohad-conquest-of-marrakesh"
+ },
+ {
+  "kind": "absorption",
+  "date": "1148-06-29",
+  "before": [
+   "zirid-emirate"
+  ],
+  "after": [
+   "kingdom-of-sicily"
+  ],
+  "event": "norman-conquest-of-mahdia"
+ },
+ {
+  "kind": "absorption",
+  "date": "1152",
+  "before": [
+   "hammadid-emirate"
+  ],
+  "after": [
+   "almohad-caliphate"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1171-09-21",
+  "before": [
+   "fatimid-caliphate"
+  ],
+  "after": [
+   "ayyubid-sultanate"
+  ],
+  "event": "end-of-the-fatimid-caliphate"
+ },
+ {
+  "kind": "dissolution",
+  "date": "1170-09-28",
+  "before": [
+   "kingdom-of-dublin"
+  ],
+  "after": []
+ },
+ {
+  "kind": "absorption",
+  "date": "1186",
+  "before": [
+   "ghaznavid-state"
+  ],
+  "after": [
+   "ghurid-sultanate"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1194-03-27",
+  "before": [
+   "seljuk-empire"
+  ],
+  "after": [
+   "khwarazmian-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1161",
+  "before": [
+   "pala-empire"
+  ],
+  "after": [
+   "sena-kingdom"
+  ]
+ },
+ {
+  "kind": "partition",
+  "date": "1189",
+  "before": [
+   "western-chalukya-empire"
+  ],
+  "after": [
+   "hoysala-kingdom",
+   "kakatiya-kingdom"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "c.1137",
+  "before": [
+   "kingdom-of-aksum"
+  ],
+  "after": [
+   "zagwe-kingdom"
+  ]
  }
 ]

@@ -1941,7 +1941,7 @@
   "key": "kingdom-of-aksum",
   "type": "state",
   "title": "Kingdom of Aksum",
-  "time": "c.50..",
+  "time": "c.50..c.1136",
   "summary": "Trading kingdom of the Ethiopian highlands, rich from the Red Sea trade in ivory.",
   "importance": 7,
   "fields": {
@@ -4946,7 +4946,7 @@
   "key": "pala-empire",
   "type": "state",
   "title": "Pala empire",
-  "time": "c.750..1161",
+  "time": "c.750..1160",
   "summary": "Buddhist empire of Bengal and Bihar, patron of Nalanda and Vikramashila.",
   "importance": 7,
   "fields": {
@@ -5453,7 +5453,7 @@
   "key": "kingdom-of-pamplona",
   "type": "state",
   "title": "Kingdom of Pamplona",
-  "time": "c.824..1162",
+  "time": "c.824..1161",
   "summary": "Basque kingdom founded by Íñigo Arista, the later Navarre.",
   "importance": 5,
   "fields": {
@@ -5554,7 +5554,7 @@
   "key": "kingdom-of-dublin",
   "type": "state",
   "title": "Kingdom of Dublin",
-  "time": "853..1170",
+  "time": "853..1170-09-27",
   "summary": "Norse kingdom of Dublin, the main Viking power in Ireland.",
   "importance": 5,
   "fields": {
@@ -6363,7 +6363,7 @@
   "key": "duchy-of-bohemia",
   "type": "state",
   "title": "Duchy of Bohemia",
-  "time": "c.870..1198",
+  "time": "c.870..1197",
   "summary": "Czech duchy of the Přemyslids around Prague, within the Ottonian sphere.",
   "importance": 7,
   "fields": {
@@ -6501,7 +6501,7 @@
   "key": "kingdom-of-croatia",
   "type": "state",
   "title": "Kingdom of Croatia",
-  "time": "925..1102",
+  "time": "925..1101",
   "summary": "Croatian kingdom from the crowning of Tomislav.",
   "importance": 6,
   "fields": {
@@ -6600,7 +6600,7 @@
   "key": "fatimid-caliphate",
   "type": "state",
   "title": "Fatimid Caliphate",
-  "time": "909-03-30..1171",
+  "time": "909-03-30..1171-09-20",
   "summary": "The Isma'ili Shia caliphate of the Fatimids, in Ifriqiya from 909 and in Egypt from 969.",
   "importance": 9,
   "fields": {
@@ -6659,7 +6659,7 @@
   "key": "zirid-emirate",
   "type": "state",
   "title": "Zirid emirate",
-  "time": "973..1148",
+  "time": "973..1148-06-28",
   "summary": "Ifriqiya under the Zirid governors of the Fatimids.",
   "importance": 5,
   "fields": {
@@ -6781,7 +6781,7 @@
   "key": "ghaznavid-state",
   "type": "state",
   "title": "Ghaznavid state",
-  "time": "977-04..1186",
+  "time": "977-04..1185",
   "summary": "The emirate of Sabuktigin and Mahmud at Ghazni.",
   "importance": 7,
   "fields": {
@@ -7019,7 +7019,14 @@
     {
      "value": {
       "entry": "bianzhou"
-     }
+     },
+     "time": "960..1127"
+    },
+    {
+     "value": {
+      "entry": "lin-an"
+     },
+     "time": "1138.."
     }
    ],
    "government_type": {
@@ -7218,7 +7225,7 @@
   "key": "liao-dynasty",
   "type": "state",
   "title": "Liao dynasty (Khitan empire)",
-  "time": "916-03-22..1125",
+  "time": "916-03-22..1125-03",
   "summary": "Empire of the Khitans founded by Abaoji, ruling the steppe, Manchuria and the Sixteen Prefectures.",
   "importance": 8,
   "fields": {
@@ -7675,7 +7682,7 @@
   "key": "county-of-portugal",
   "type": "state",
   "title": "County of Portugal",
-  "time": "1096..1139",
+  "time": "1096..1139-08-01",
   "summary": "County between the Minho and the Mondego granted by Alfonso VI to Henry of Burgundy.",
   "importance": 5,
   "fields": {
@@ -7744,7 +7751,7 @@
   "key": "taifa-of-zaragoza",
   "type": "state",
   "title": "Taifa of Zaragoza",
-  "time": "1018..1110",
+  "time": "1018..1110-06-06",
   "summary": "Kingdom of the Tujibids and, from 1039, the Hudids on the Ebro.",
   "importance": 5,
   "fields": {
@@ -7836,7 +7843,7 @@
   "key": "almoravid-empire",
   "type": "state",
   "title": "Almoravid empire",
-  "time": "c.1056..1147",
+  "time": "c.1056..1147-04",
   "summary": "Empire of the Lamtuna Berbers of the desert, of Maliki reform, which conquered Morocco and al-Andalus.",
   "importance": 8,
   "fields": {
@@ -7866,7 +7873,7 @@
   "key": "hammadid-emirate",
   "type": "state",
   "title": "Hammadid emirate",
-  "time": "1015..1152",
+  "time": "1015..1151",
   "summary": "Berber kingdom of the central Maghreb, split from the Zirids.",
   "importance": 5,
   "fields": {
@@ -7896,7 +7903,7 @@
   "key": "duchy-of-apulia",
   "type": "state",
   "title": "Duchy of Apulia and Calabria",
-  "time": "1059-08..1130",
+  "time": "1059-08..1130-12-31",
   "summary": "The Norman duchy of Robert Guiscard, held from the pope.",
   "importance": 6,
   "fields": {
@@ -7926,7 +7933,7 @@
   "key": "county-of-sicily",
   "type": "state",
   "title": "County of Sicily",
-  "time": "1071..1130",
+  "time": "1071..1130-12-31",
   "summary": "The Norman county of Roger I, conquered from the Muslims.",
   "importance": 6,
   "fields": {
@@ -7995,7 +8002,7 @@
   "key": "seljuk-empire",
   "type": "state",
   "title": "Great Seljuk empire",
-  "time": "1037..1194",
+  "time": "1037..1194-03-26",
   "summary": "Empire of the Oghuz Seljuks, from Khorasan to Syria and Anatolia.",
   "importance": 9,
   "fields": {
@@ -8107,7 +8114,7 @@
   "key": "county-of-edessa",
   "type": "state",
   "title": "County of Edessa",
-  "time": "1098-03-16..1144",
+  "time": "1098-03-16..1144-12-30",
   "summary": "First crusader state, taken by Baldwin of Boulogne beyond the Euphrates.",
   "importance": 5,
   "fields": {
@@ -8381,6 +8388,732 @@
    ],
    "government_type": {
     "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-sicily",
+  "type": "state",
+  "title": "Kingdom of Sicily",
+  "time": "1131-01-01..1816",
+  "summary": "The Norman kingdom of Sicily, Apulia and Calabria, crowned at Palermo in 1130.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "panormus"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-portugal",
+  "type": "state",
+  "title": "Kingdom of Portugal",
+  "time": "1139-08-02..1910",
+  "summary": "Kingdom proclaimed by Afonso Henriques after Ourique, recognised by León (1143) and the pope (1179).",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "coimbra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-navarre",
+  "type": "state",
+  "title": "Kingdom of Navarre",
+  "time": "1162..1620",
+  "summary": "The old kingdom of Pamplona under the name Sancho VI gave it in 1162.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pamplona"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-bohemia",
+  "type": "state",
+  "title": "Kingdom of Bohemia",
+  "time": "1198..1918",
+  "summary": "Bohemia under a hereditary king from Ottokar I.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "prague"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-austria",
+  "type": "state",
+  "title": "Duchy of Austria",
+  "time": "1156-09-24..1453",
+  "summary": "Margraviate on the Danube raised to a duchy for the Babenbergs by the Privilegium Minus.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vienna"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "later-duchy-of-aquitaine",
+  "type": "state",
+  "title": "Duchy of Aquitaine",
+  "time": "c.927..1453",
+  "summary": "The later duchy of the counts of Poitou, held from the French king, which passed to the Plantagenets through Eleanor (1152).",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "lordship-of-ireland",
+  "type": "state",
+  "title": "Lordship of Ireland",
+  "time": "1171-10-24..1542",
+  "summary": "The parts of Ireland held by the English king after Henry II's expedition of 1171.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dublin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-leinster",
+  "type": "state",
+  "title": "Kingdom of Leinster",
+  "time": "c.400..1603",
+  "summary": "Irish provincial kingdom of the south-east, whose king Diarmait Mac Murchada invited the Normans.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-connacht",
+  "type": "state",
+  "title": "Kingdom of Connacht",
+  "time": "c.400..1474",
+  "summary": "Irish provincial kingdom of the west, whose Ua Conchobair kings were high kings of Ireland in the twelfth century.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "germanic-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "grand-principality-of-serbia",
+  "type": "state",
+  "title": "Grand Principality of Serbia (Raška)",
+  "time": "c.1091..1217",
+  "summary": "Serbian principality of the Raška highlands, united and enlarged by Stefan Nemanja.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ras"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "second-bulgarian-empire",
+  "type": "state",
+  "title": "Second Bulgarian Empire",
+  "time": "1185-10..1396",
+  "summary": "Bulgarian state restored by the brothers Peter and Asen after their rising against Byzantium.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tarnovo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "novgorod-republic",
+  "type": "city-state",
+  "title": "Novgorod Republic",
+  "time": "1136-06-04..1478",
+  "summary": "Novgorod after it expelled Prince Vsevolod in 1136, governed by its assembly (veche), archbishop and elected posadnik.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "novgorod"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "italian-commune"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "vladimir-suzdal",
+  "type": "state",
+  "title": "Vladimir-Suzdal",
+  "time": "1157..1331",
+  "summary": "North-eastern Rus' principality of Andrey Bogolyubsky and Vsevolod the Big Nest.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vladimir-on-klyazma"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "county-of-tripoli",
+  "type": "state",
+  "title": "County of Tripoli",
+  "time": "1109-07-19..1289-05-03",
+  "summary": "Crusader state founded by the heirs of Raymond of Toulouse.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tripoli-levant"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-cyprus",
+  "type": "state",
+  "title": "Kingdom of Cyprus",
+  "time": "1192-05..1489",
+  "summary": "Lusignan kingdom on Cyprus, bought by Guy of Lusignan and crowned in 1197.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "nicosia"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "zengid-state",
+  "type": "state",
+  "title": "Zengid state",
+  "time": "1127..1250",
+  "summary": "The lands of the Zengid atabegs of Mosul and Aleppo, united with Damascus by Nur al-Din.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mosul"
+     },
+     "time": "1127..1146"
+    },
+    {
+     "value": {
+      "entry": "aleppo"
+     },
+     "time": "1146..1154"
+    },
+    {
+     "value": {
+      "entry": "damascus"
+     },
+     "time": "1154..1174"
+    },
+    {
+     "value": {
+      "entry": "aleppo"
+     },
+     "time": "1174..1181"
+    },
+    {
+     "value": {
+      "entry": "mosul"
+     },
+     "time": "1181.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "ayyubid-sultanate",
+  "type": "state",
+  "title": "Ayyubid sultanate",
+  "time": "1171-09-21..1250",
+  "summary": "Saladin's realm of Egypt and Syria, ruled after him by his kin.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cairo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "almohad-caliphate",
+  "type": "state",
+  "title": "Almohad caliphate",
+  "time": "1121..1269",
+  "summary": "Berber state of the followers of Ibn Tumart, which conquered the Maghreb and al-Andalus.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tinmel"
+     },
+     "time": "1121..1147"
+    },
+    {
+     "value": {
+      "entry": "marrakesh"
+     },
+     "time": "1147.."
+    }
+   ],
+   "government_type": {
+    "entry": "almohad-caliphate-government"
+   },
+   "religion": {
+    "entry": "almohad-doctrine"
+   }
+  }
+ },
+ {
+  "key": "khwarazmian-empire",
+  "type": "state",
+  "title": "Khwarazmian empire",
+  "time": "1077..1231",
+  "summary": "State of the Anushteginid Khwarazmshahs on the lower Oxus, an empire from Tekish.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "gurganj"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "seljuk-sultanate"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "qara-khitai",
+  "type": "state",
+  "title": "Qara Khitai (Western Liao)",
+  "time": "1124..1218",
+  "summary": "Empire founded in Central Asia by the Khitan prince Yelü Dashi after the fall of the Liao.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "balasagun"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "liao-dual-administration"
+   }
+  }
+ },
+ {
+  "key": "ghurid-sultanate",
+  "type": "state",
+  "title": "Ghurid sultanate",
+  "time": "c.1148..1215",
+  "summary": "Empire of the Shansabani princes of Ghor, from Herat to Bengal.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "firozkoh"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "seljuk-sultanate"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "jin-dynasty-jurchen",
+  "type": "state",
+  "title": "Jin dynasty (Jurchen)",
+  "time": "1115-02-04..1234-02-16",
+  "summary": "Empire of the Jurchens, which destroyed the Liao (1125), took northern China from the Song (1127) and was conquered by the Mongols.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "huining"
+     },
+     "time": "1115..1153"
+    },
+    {
+     "value": {
+      "entry": "zhongdu"
+     },
+     "time": "1153..1214"
+    },
+    {
+     "value": {
+      "entry": "bianzhou"
+     },
+     "time": "1214.."
+    }
+   ],
+   "government_type": {
+    "entry": "liao-dual-administration"
+   }
+  }
+ },
+ {
+  "key": "khamag-mongol",
+  "type": "tribe",
+  "title": "Khamag Mongol",
+  "time": "c.1130..1206",
+  "summary": "Confederation of Mongol clans on the Onon and Kherlen under Khabul Khan and Ambaghai, broken up after their defeat by the Jin and Tatars.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "kamakura-shogunate",
+  "type": "state",
+  "title": "Kamakura shogunate",
+  "time": "1185..1333",
+  "summary": "Warrior government founded by Minamoto no Yoritomo at Kamakura, shogun from 1192.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kamakura"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "kamakura-bakufu"
+   }
+  }
+ },
+ {
+  "key": "zagwe-kingdom",
+  "type": "state",
+  "title": "Zagwe kingdom",
+  "time": "c.1137..1270",
+  "summary": "Ethiopian Christian kingdom of the Agaw Zagwe dynasty, successor of Aksum.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lalibela"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "miaphysite-church"
+   }
+  }
+ },
+ {
+  "key": "hoysala-kingdom",
+  "type": "state",
+  "title": "Hoysala kingdom",
+  "time": "c.1026..1343",
+  "summary": "Kingdom of southern Karnataka, independent of the Chalukyas from Vishnuvardhana.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "belur"
+     },
+     "time": "c.1026..c.1120"
+    },
+    {
+     "value": {
+      "entry": "halebidu"
+     },
+     "time": "c.1120.."
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "vaishnavism"
+   }
+  }
+ },
+ {
+  "key": "kakatiya-kingdom",
+  "type": "state",
+  "title": "Kakatiya kingdom",
+  "time": "1163..1323",
+  "summary": "Telugu kingdom of the eastern Deccan, independent from 1163.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "warangal"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "kalachuris-of-kalyani",
+  "type": "state",
+  "title": "Kalachuris of Kalyani",
+  "time": "1156..1184",
+  "summary": "Short-lived kingdom of Bijjala and his sons in the Chalukya capital.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kalyani"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "chahamana-kingdom",
+  "type": "state",
+  "title": "Chahamanas of Shakambhari",
+  "time": "c.700..1192",
+  "summary": "Rajput kingdom of Sapadalaksha with its capital at Ajmer, conquered by the Ghurids.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ajmer"
+     },
+     "time": "c.1113.."
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "gahadavala-kingdom",
+  "type": "state",
+  "title": "Gahadavala kingdom",
+  "time": "c.1089..1197",
+  "summary": "Kingdom of the Ganges plain ruled from Varanasi and Kannauj.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "varanasi"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "vaishnavism"
+   }
+  }
+ },
+ {
+  "key": "sena-kingdom",
+  "type": "state",
+  "title": "Sena kingdom",
+  "time": "c.1095..1230",
+  "summary": "Kingdom of Bengal that replaced the Palas.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lakhnauti"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "vaishnavism"
    }
   }
  }

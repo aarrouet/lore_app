@@ -53222,5 +53222,7251 @@
   "importance": 6,
   "status": "draft",
   "location": "mesa-verde"
+ },
+ {
+  "key": "twelfth-century-ad",
+  "type": "era",
+  "title": "The Twelfth Century AD",
+  "time": "1101..1200",
+  "summary": "The century of the crusader states and Saladin, Frederick Barbarossa and the Lombard League, the Angevin empire of Henry II, the Gothic style and the schools of Paris and Bologna, the Almohads, the Jurchen Jin and the Southern Song, Angkor Wat, the Ghurid conquest of northern India, the rise of the warrior government in Japan and the youth of Temüjin.",
+  "importance": 10
+ },
+ {
+  "key": "the-anarchy",
+  "type": "era",
+  "title": "The Anarchy",
+  "time": "1135-12-29..1153-11-13",
+  "summary": "The civil war in England and Normandy between King Stephen and the Empress Matilda.",
+  "importance": 6
+ },
+ {
+  "key": "renaissance-of-the-twelfth-century",
+  "type": "era",
+  "title": "Renaissance of the twelfth century",
+  "time": "c.1100..c.1200",
+  "summary": "Revival of learning in Latin Europe: the schools of Paris and Chartres, Roman and canon law at Bologna, translations from Arabic at Toledo, Gothic building and vernacular romance.",
+  "importance": 7
+ },
+ {
+  "key": "southern-song",
+  "type": "era",
+  "title": "Southern Song",
+  "time": "1127-06-19..1279-03-26",
+  "summary": "The Song dynasty in the south, with its capital at Lin'an, after the loss of the north to the Jin.",
+  "importance": 8
+ },
+ {
+  "key": "komnenian-restoration",
+  "type": "era",
+  "title": "Komnenian restoration",
+  "time": "1081-04-07..1185-09-19",
+  "summary": "The recovery of Byzantine power under Alexios I, John II and Manuel I Komnenos.",
+  "importance": 7
+ },
+ {
+  "key": "insei-period",
+  "type": "era",
+  "title": "Period of cloistered rule (insei)",
+  "time": "1086..1192",
+  "summary": "Japanese politics dominated by retired emperors ruling from their cloisters, ending with the rise of the warriors.",
+  "importance": 6
+ },
+ {
+  "key": "kamakura-period",
+  "type": "era",
+  "title": "Kamakura period",
+  "time": "1185..1333",
+  "summary": "Japan under the warrior government of Kamakura.",
+  "importance": 8
+ },
+ {
+  "key": "angevin-empire",
+  "type": "era",
+  "title": "Angevin empire",
+  "time": "1154-12-26..1204-07-01",
+  "summary": "The lands of Henry II and his sons from Scotland's border to the Pyrenees, until Philip II took Normandy.",
+  "importance": 7
+ },
+ {
+  "key": "almohad-period",
+  "type": "era",
+  "title": "Almohad period",
+  "time": "1121..1269",
+  "summary": "The Maghreb and al-Andalus under the Almohad movement and caliphate.",
+  "importance": 6
+ },
+ {
+  "key": "captivity-of-paschal-ii",
+  "type": "event",
+  "title": "Captivity of Paschal II",
+  "time": "1111-02-19..1111-04-19",
+  "summary": "When Paschal II's plan that the bishops give up their lands in return for free election was shouted down in Saint Peter's, Henry V seized the pope and cardinals and forced him to grant investiture.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "henry-v-hre",
+    "role": "captor"
+   },
+   {
+    "key": "pope-paschal-ii",
+    "role": "captive"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-henry-v",
+  "type": "event",
+  "title": "Imperial coronation of Henry V",
+  "time": "1111-04-20",
+  "summary": "Paschal II, still under duress, crowned Henry V emperor.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "henry-v-hre",
+    "role": "crowned"
+   },
+   {
+    "key": "pope-paschal-ii",
+    "role": "pope"
+   }
+  ],
+  "causes": [
+   "captivity-of-paschal-ii"
+  ]
+ },
+ {
+  "key": "concordat-of-worms",
+  "type": "event",
+  "title": "Concordat of Worms",
+  "time": "1122-09-30",
+  "summary": "Henry V and the legates of Callixtus II agreed that bishops would be elected freely and invested with ring and staff by the church, but receive their lands from the king's sceptre; it ended the investiture contest.",
+  "importance": 8,
+  "location": "worms-concordat-site",
+  "participants": [
+   {
+    "key": "henry-v-hre",
+    "role": "emperor"
+   },
+   {
+    "key": "pope-callixtus-ii",
+    "role": "pope"
+   }
+  ],
+  "things": [
+   {
+    "key": "concordat-of-worms-law",
+    "role": "text"
+   }
+  ]
+ },
+ {
+  "key": "first-lateran-council",
+  "type": "event",
+  "title": "First Lateran Council",
+  "time": "1123-03-25..1123-04-13",
+  "summary": "Ninth ecumenical council of the Latin church, which confirmed the Concordat of Worms and forbade priests to marry.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-callixtus-ii",
+    "role": "pope"
+   }
+  ],
+  "causes": [
+   "concordat-of-worms"
+  ]
+ },
+ {
+  "key": "election-of-lothair-iii",
+  "type": "event",
+  "title": "Election of Lothair III",
+  "time": "1125-09-06",
+  "summary": "The princes at Mainz passed over Frederick of Staufen and elected Lothair of Supplinburg.",
+  "importance": 5,
+  "location": "mainz",
+  "participants": [
+   {
+    "key": "lothair-iii",
+    "role": "elected king"
+   }
+  ]
+ },
+ {
+  "key": "papal-schism-of-1130",
+  "type": "event",
+  "title": "Papal schism of 1130",
+  "time": "1130-02-21..1138-06-05",
+  "summary": "Rival elections of Innocent II and Anacletus II; Bernard of Clairvaux won Europe for Innocent, while Roger II backed Anacletus and got a crown from him.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-innocent-ii",
+    "role": "pope"
+   },
+   {
+    "key": "bernard-of-clairvaux",
+    "role": "champion"
+   },
+   {
+    "key": "roger-ii-of-sicily",
+    "role": "ally of Anacletus"
+   },
+   {
+    "key": "lothair-iii",
+    "role": "ally of Innocent"
+   }
+  ]
+ },
+ {
+  "key": "election-of-conrad-iii",
+  "type": "event",
+  "title": "Election of Conrad III",
+  "time": "1138-03-14",
+  "summary": "A small group of princes at Koblenz elected the Staufer Conrad, forestalling Henry the Proud.",
+  "importance": 5,
+  "location": "worms",
+  "participants": [
+   {
+    "key": "conrad-iii",
+    "role": "elected king"
+   },
+   {
+    "key": "henry-the-proud",
+    "role": "rival"
+   }
+  ]
+ },
+ {
+  "key": "second-lateran-council",
+  "type": "event",
+  "title": "Second Lateran Council",
+  "time": "1139-04",
+  "summary": "Council that ended the schism of Anacletus, excommunicated Roger II and declared clerical marriages invalid.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-innocent-ii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "roman-commune-1143",
+  "type": "event",
+  "title": "Rise of the Roman commune",
+  "time": "1143..1155",
+  "summary": "The Romans set up a senate on the Capitol against the pope; Arnold of Brescia became its preacher.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "arnold-of-brescia",
+    "role": "preacher"
+   },
+   {
+    "key": "pope-lucius-ii",
+    "role": "opponent"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-barbarossa",
+  "type": "event",
+  "title": "Imperial coronation of Frederick Barbarossa",
+  "time": "1155-06-25",
+  "summary": "Adrian IV crowned Frederick emperor after Frederick had held his stirrup; the Romans rose and were cut down.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "crowned"
+   },
+   {
+    "key": "pope-adrian-iv",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-arnold-of-brescia",
+  "type": "event",
+  "title": "Execution of Arnold of Brescia",
+  "time": "1155-06",
+  "summary": "Arnold, handed over by Frederick, was hanged and burned and his ashes thrown in the Tiber.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "arnold-of-brescia",
+    "role": "executed"
+   },
+   {
+    "key": "frederick-barbarossa",
+    "role": "captor"
+   },
+   {
+    "key": "pope-adrian-iv",
+    "role": "accuser"
+   }
+  ]
+ },
+ {
+  "key": "privilegium-minus-1156",
+  "type": "event",
+  "title": "Privilegium Minus",
+  "time": "1156-09-24",
+  "summary": "At Regensburg Frederick made Austria a duchy for Henry Jasomirgott, giving Bavaria to Henry the Lion.",
+  "importance": 5,
+  "location": "regensburg",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "emperor"
+   },
+   {
+    "key": "henry-the-lion",
+    "role": "duke of Bavaria"
+   }
+  ],
+  "things": [
+   {
+    "key": "privilegium-minus",
+    "role": "charter"
+   }
+  ],
+  "starts": [
+   "duchy-of-austria"
+  ]
+ },
+ {
+  "key": "diet-of-besancon",
+  "type": "event",
+  "title": "Diet of Besançon",
+  "time": "1157-10",
+  "summary": "Rainald of Dassel translated a papal letter calling the empire a 'benefice' (beneficium) of the pope as a 'fief', provoking uproar.",
+  "importance": 5,
+  "location": "sapaudia",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "emperor"
+   },
+   {
+    "key": "rainald-of-dassel",
+    "role": "chancellor"
+   }
+  ]
+ },
+ {
+  "key": "diet-of-roncaglia",
+  "type": "event",
+  "title": "Diet of Roncaglia",
+  "time": "1158-11",
+  "summary": "Frederick's Bologna lawyers listed the regalia, the royal rights the Lombard cities were to give back.",
+  "importance": 6,
+  "location": "roncaglia",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "emperor"
+   },
+   {
+    "key": "bulgarus",
+    "role": "jurist"
+   }
+  ]
+ },
+ {
+  "key": "frederick-italian-wars",
+  "type": "event",
+  "title": "Barbarossa's Italian wars",
+  "time": "1158..1177-08-08",
+  "summary": "Wars of Frederick I against Milan, the Lombard League and Alexander III.",
+  "importance": 7,
+  "location": "lombardy",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "emperor",
+    "side": "Empire",
+    "outcome": "lost"
+   },
+   {
+    "key": "pope-alexander-iii",
+    "role": "pope",
+    "side": "League and pope",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Empire",
+    "result": "lost"
+   },
+   {
+    "name": "League and pope",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-crema",
+  "type": "event",
+  "title": "Siege of Crema",
+  "time": "1159-07..1160-02-02",
+  "summary": "Frederick besieged Crema for seven months, tying hostages to his siege towers, and razed the town.",
+  "importance": 5,
+  "location": "crema",
+  "parent": "frederick-italian-wars",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "besieger",
+    "side": "Empire",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Empire",
+    "result": "won"
+   },
+   {
+    "name": "Crema",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "razing-of-milan-1162",
+  "type": "event",
+  "title": "Razing of Milan",
+  "time": "1162-03",
+  "summary": "After a siege, Milan surrendered and Frederick had it emptied and largely pulled down.",
+  "importance": 6,
+  "location": "mediolanum",
+  "parent": "frederick-italian-wars",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "besieger",
+    "side": "Empire",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Empire",
+    "result": "won"
+   },
+   {
+    "name": "Milan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "papal-schism-of-1159",
+  "type": "event",
+  "title": "Papal schism of 1159",
+  "time": "1159-09-14..1177-08-08",
+  "summary": "Frederick backed the antipopes Victor IV, Paschal III and Callixtus III against Alexander III, who was recognised by most kings.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-alexander-iii",
+    "role": "pope"
+   },
+   {
+    "key": "frederick-barbarossa",
+    "role": "backer of the antipopes"
+   },
+   {
+    "key": "rainald-of-dassel",
+    "role": "imperial chancellor"
+   }
+  ]
+ },
+ {
+  "key": "roman-plague-1167",
+  "type": "event",
+  "title": "Plague in Barbarossa's army at Rome",
+  "time": "1167-08",
+  "summary": "Days after taking Rome, Frederick's army was struck by a sickness, probably malaria; Rainald of Dassel and thousands died.",
+  "importance": 6,
+  "location": "rome",
+  "parent": "frederick-italian-wars",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "emperor"
+   },
+   {
+    "key": "rainald-of-dassel",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-lombard-league",
+  "type": "event",
+  "title": "Lombard League formed",
+  "time": "1167-12-08",
+  "summary": "Sixteen cities swore a league to defend their liberties against Frederick.",
+  "importance": 6,
+  "location": "lombardy",
+  "parent": "frederick-italian-wars",
+  "participants": [
+   {
+    "key": "pope-alexander-iii",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-alessandria",
+  "type": "event",
+  "title": "Founding of Alessandria",
+  "time": "1168",
+  "summary": "The Lombard League founded a new city on the Tanaro and named it after Alexander III.",
+  "importance": 4,
+  "location": "alessandria",
+  "parent": "frederick-italian-wars",
+  "participants": [
+   {
+    "key": "pope-alexander-iii",
+    "role": "namesake"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-legnano",
+  "type": "event",
+  "title": "Battle of Legnano",
+  "time": "1176-06-05",
+  "summary": "The infantry of the Lombard League rallied around their carroccio and, with their knights, routed Frederick's cavalry; Frederick was thought dead for days.",
+  "importance": 8,
+  "location": "legnano",
+  "parent": "frederick-italian-wars",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "commander",
+    "side": "Empire",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Lombard League",
+    "result": "won",
+    "forces": 15000
+   },
+   {
+    "name": "Empire",
+    "result": "lost",
+    "forces": 3500
+   }
+  ]
+ },
+ {
+  "key": "peace-of-venice",
+  "type": "event",
+  "title": "Peace of Venice",
+  "time": "1177-08-08",
+  "summary": "Frederick recognised Alexander III and made a truce with the cities and Sicily; he knelt before the pope at Saint Mark's.",
+  "importance": 7,
+  "location": "venice",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "emperor"
+   },
+   {
+    "key": "pope-alexander-iii",
+    "role": "pope"
+   },
+   {
+    "key": "sebastiano-ziani",
+    "role": "host"
+   }
+  ],
+  "causes": [
+   "battle-of-legnano"
+  ]
+ },
+ {
+  "key": "third-lateran-council",
+  "type": "event",
+  "title": "Third Lateran Council",
+  "time": "1179-03",
+  "summary": "Council that required a two-thirds majority of cardinals to elect a pope and condemned the Cathars.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-alexander-iii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "trial-of-henry-the-lion",
+  "type": "event",
+  "title": "Condemnation of Henry the Lion",
+  "time": "1180-01-20",
+  "summary": "At Würzburg Henry the Lion was condemned for refusing to appear; his duchies were taken and divided, and he went into exile in England.",
+  "importance": 6,
+  "location": "franconia",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "judge"
+   },
+   {
+    "key": "henry-the-lion",
+    "role": "condemned"
+   }
+  ]
+ },
+ {
+  "key": "peace-of-constance",
+  "type": "event",
+  "title": "Peace of Constance",
+  "time": "1183-07-02",
+  "summary": "Frederick granted the Lombard cities their consuls, walls and jurisdiction in return for an oath of fealty.",
+  "importance": 6,
+  "location": "swabia",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "peace-of-constance-law",
+    "role": "charter"
+   }
+  ],
+  "causes": [
+   "peace-of-venice"
+  ]
+ },
+ {
+  "key": "diet-of-mainz-1184",
+  "type": "event",
+  "title": "Diet of Mainz",
+  "time": "1184-05-27",
+  "summary": "Frederick's Pentecost court at Mainz, where his sons were knighted before tens of thousands of guests, the greatest festival of the age.",
+  "importance": 5,
+  "location": "mainz",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "host"
+   },
+   {
+    "key": "henry-vi-hre",
+    "role": "knighted"
+   }
+  ]
+ },
+ {
+  "key": "ad-abolendam-1184",
+  "type": "event",
+  "title": "Decree Ad abolendam",
+  "time": "1184-11-11",
+  "summary": "Lucius III and Frederick at Verona condemned the Cathars, Waldensians and others and ordered bishops to seek out heretics.",
+  "importance": 6,
+  "location": "verona",
+  "participants": [
+   {
+    "key": "pope-lucius-iii",
+    "role": "pope"
+   },
+   {
+    "key": "frederick-barbarossa",
+    "role": "emperor"
+   }
+  ],
+  "things": [
+   {
+    "key": "ad-abolendam",
+    "role": "decree"
+   }
+  ]
+ },
+ {
+  "key": "henry-vi-conquest-of-sicily",
+  "type": "event",
+  "title": "Henry VI's conquest of Sicily",
+  "time": "1194-05..1195-01-01",
+  "summary": "Paid with Richard's ransom, Henry VI's army and the Genoese and Pisan fleets took the kingdom after Tancred's death.",
+  "importance": 6,
+  "location": "panormus",
+  "participants": [
+   {
+    "key": "henry-vi-hre",
+    "role": "conqueror",
+    "side": "Empire",
+    "outcome": "won"
+   },
+   {
+    "key": "william-iii-of-sicily",
+    "role": "child king",
+    "side": "Sicilians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Empire",
+    "result": "won"
+   },
+   {
+    "name": "Sicilians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-henry-vi-at-palermo",
+  "type": "event",
+  "title": "Coronation of Henry VI at Palermo",
+  "time": "1195-01-01",
+  "summary": "Henry VI was crowned king of Sicily; the next day his son Frederick was born at Jesi.",
+  "importance": 5,
+  "location": "panormus",
+  "parent": "henry-vi-conquest-of-sicily",
+  "participants": [
+   {
+    "key": "henry-vi-hre",
+    "role": "crowned"
+   }
+  ]
+ },
+ {
+  "key": "birth-of-frederick-ii",
+  "type": "event",
+  "title": "Birth of Frederick II",
+  "time": "1195-01-02",
+  "summary": "Constance gave birth, at forty, in a tent in the market square of Jesi, so that none could doubt the child was hers.",
+  "importance": 5,
+  "location": "umbria",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "born"
+   },
+   {
+    "key": "constance-of-sicily",
+    "role": "mother"
+   }
+  ]
+ },
+ {
+  "key": "double-election-of-1198",
+  "type": "event",
+  "title": "Double election of 1198",
+  "time": "1198-03-15..1198-06-16",
+  "summary": "The Staufer party elected Philip of Swabia and the Welf party Otto IV, beginning ten years of civil war in Germany.",
+  "importance": 6,
+  "location": "mainz",
+  "participants": [
+   {
+    "key": "philip-of-swabia",
+    "role": "elected king"
+   },
+   {
+    "key": "otto-iv-hre",
+    "role": "elected king"
+   }
+  ]
+ },
+ {
+  "key": "election-of-innocent-iii",
+  "type": "event",
+  "title": "Election of Innocent III",
+  "time": "1198-01-15",
+  "summary": "The cardinals chose the 37-year-old Lotario dei Conti di Segni.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-innocent-iii",
+    "role": "elected pope"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-clairvaux",
+  "type": "event",
+  "title": "Founding of Clairvaux",
+  "time": "1115-07-02",
+  "summary": "Bernard led twelve monks from Cîteaux to found Clairvaux, which became the mother of some 70 houses.",
+  "importance": 6,
+  "location": "clairvaux",
+  "participants": [
+   {
+    "key": "bernard-of-clairvaux",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-knights-templar",
+  "type": "event",
+  "title": "Founding of the Knights Templar",
+  "time": "c.1119",
+  "summary": "Hugues de Payens and eight companions vowed to guard pilgrims on the roads of the Holy Land; Baldwin II gave them part of the al-Aqsa mosque, the 'Temple of Solomon'.",
+  "importance": 7,
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "hugues-de-payens",
+    "role": "founder"
+   },
+   {
+    "key": "baldwin-ii-of-jerusalem",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "council-of-troyes",
+  "type": "event",
+  "title": "Council of Troyes",
+  "time": "1129-01-20",
+  "summary": "Church council at which Bernard of Clairvaux had the Templars given a rule.",
+  "importance": 5,
+  "location": "northern-gaul",
+  "participants": [
+   {
+    "key": "hugues-de-payens",
+    "role": "master"
+   },
+   {
+    "key": "bernard-of-clairvaux",
+    "role": "author of the rule"
+   }
+  ]
+ },
+ {
+  "key": "recognition-of-the-hospital",
+  "type": "event",
+  "title": "Papal recognition of the Hospitallers",
+  "time": "1113-02-22",
+  "summary": "Paschal II's bull Pie postulatio voluntatis took the Hospital of Saint John under papal protection.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-paschal-ii",
+    "role": "pope"
+   },
+   {
+    "key": "gerard-the-blessed",
+    "role": "master"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-premontre",
+  "type": "event",
+  "title": "Founding of Prémontré",
+  "time": "1121-01-01",
+  "summary": "Norbert of Xanten and his followers took vows at Prémontré, founding the Premonstratensian canons.",
+  "importance": 5,
+  "location": "northern-gaul",
+  "participants": [
+   {
+    "key": "norbert-of-xanten",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "abelard-and-heloise",
+  "type": "event",
+  "title": "Abelard and Heloise",
+  "time": "c.1116..1118",
+  "summary": "Abelard's affair with his pupil Heloise, their son Astrolabe and secret marriage, and Abelard's castration by men sent by her uncle Fulbert.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "peter-abelard",
+    "role": "lover"
+   },
+   {
+    "key": "heloise",
+    "role": "lover"
+   }
+  ]
+ },
+ {
+  "key": "council-of-sens",
+  "type": "event",
+  "title": "Council of Sens",
+  "time": "1141-06",
+  "summary": "Bernard of Clairvaux had Abelard's teachings condemned; Abelard appealed to Rome and found refuge at Cluny. Some date the council to 1140.",
+  "importance": 6,
+  "location": "northern-gaul",
+  "participants": [
+   {
+    "key": "bernard-of-clairvaux",
+    "role": "accuser"
+   },
+   {
+    "key": "peter-abelard",
+    "role": "accused"
+   },
+   {
+    "key": "peter-the-venerable",
+    "role": "protector"
+   }
+  ]
+ },
+ {
+  "key": "rebuilding-of-saint-denis",
+  "type": "event",
+  "title": "Rebuilding of Saint-Denis",
+  "time": "1137..1144-06-18",
+  "summary": "Suger rebuilt the west front and choir of his abbey, with a ring of chapels lit by stained glass, the first Gothic building.",
+  "importance": 8,
+  "location": "saint-denis-basilica",
+  "participants": [
+   {
+    "key": "suger",
+    "role": "builder"
+   },
+   {
+    "key": "louis-vii",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "gothic-architecture",
+    "role": "first work"
+   }
+  ]
+ },
+ {
+  "key": "latin-quran",
+  "type": "event",
+  "title": "Latin translation of the Qur'an",
+  "time": "1143",
+  "summary": "Peter the Venerable had Robert of Ketton translate the Qur'an into Latin, the first complete translation into a European language.",
+  "importance": 6,
+  "location": "toledo",
+  "participants": [
+   {
+    "key": "robert-of-ketton",
+    "role": "translator"
+   },
+   {
+    "key": "peter-the-venerable",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "decretum-gratiani-compiled",
+  "type": "event",
+  "title": "Compilation of Gratian's Decretum",
+  "time": "c.1140",
+  "summary": "Gratian at Bologna finished the Decretum, the textbook of canon law.",
+  "importance": 7,
+  "location": "bologna",
+  "participants": [
+   {
+    "key": "gratian-canonist",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "decretum-gratiani",
+    "role": "book"
+   }
+  ]
+ },
+ {
+  "key": "hildegard-founds-rupertsberg",
+  "type": "event",
+  "title": "Founding of the Rupertsberg",
+  "time": "1150",
+  "summary": "Hildegard moved her nuns from Disibodenberg to her own convent on the Rupertsberg at Bingen.",
+  "importance": 5,
+  "location": "mainz",
+  "participants": [
+   {
+    "key": "hildegard-of-bingen",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "building-of-notre-dame-de-paris",
+  "type": "event",
+  "title": "Building of Notre-Dame de Paris",
+  "time": "1163..1260",
+  "summary": "Bishop Maurice de Sully began the cathedral, whose choir was consecrated in 1182.",
+  "importance": 7,
+  "location": "notre-dame-de-paris",
+  "participants": [
+   {
+    "key": "louis-vii",
+    "role": "king"
+   },
+   {
+    "key": "pope-alexander-iii",
+    "role": "said to have laid the first stone"
+   }
+  ]
+ },
+ {
+  "key": "cathar-council-of-saint-felix",
+  "type": "event",
+  "title": "Council of Saint-Félix",
+  "time": "1167",
+  "summary": "Assembly of Cathar churches near Toulouse, said to have been presided over by the Bogomil bishop Nicetas of Constantinople; the source is disputed.",
+  "importance": 5,
+  "status": "draft",
+  "location": "languedoc"
+ },
+ {
+  "key": "conversion-of-valdes",
+  "type": "event",
+  "title": "Conversion of Valdes",
+  "time": "c.1173",
+  "summary": "The Lyon merchant Valdes gave away his wealth and began to preach poverty, founding the Waldensian movement.",
+  "importance": 6,
+  "location": "lugdunum",
+  "participants": [
+   {
+    "key": "peter-valdes",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "canonisation-of-thomas-becket",
+  "type": "event",
+  "title": "Canonisation of Thomas Becket",
+  "time": "1173-02-28",
+  "summary": "Alexander III declared Becket a saint just over two years after his murder.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-alexander-iii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "canonisation-of-bernard",
+  "type": "event",
+  "title": "Canonisation of Bernard of Clairvaux",
+  "time": "1174-01-25",
+  "summary": "Alexander III canonised Bernard.",
+  "importance": 4,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-alexander-iii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-harran-1104",
+  "type": "event",
+  "title": "Battle of Harran",
+  "time": "1104-05-14",
+  "summary": "The Seljuk emirs of Mosul and Mardin crushed the armies of Edessa and Antioch; Baldwin of Bourcq and Joscelin were captured.",
+  "importance": 6,
+  "location": "harran",
+  "participants": [
+   {
+    "key": "baldwin-ii-of-jerusalem",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "joscelin-i-of-edessa",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "tancred-of-hauteville",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "bohemond-of-taranto",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seljuk emirs",
+    "result": "won"
+   },
+   {
+    "name": "Franks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "norwegian-crusade",
+  "type": "event",
+  "title": "Norwegian crusade",
+  "time": "1107..1111",
+  "summary": "Sigurd I sailed with sixty ships by way of England, Lisbon and Sicily to the Holy Land, where he helped take Sidon.",
+  "importance": 6,
+  "location": "sidon",
+  "participants": [
+   {
+    "key": "sigurd-i-of-norway",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-sidon-1110",
+  "type": "event",
+  "title": "Siege of Sidon",
+  "time": "1110-10-26..1110-12-11",
+  "summary": "Baldwin I with Sigurd's Norwegians and the Venetians took Sidon.",
+  "importance": 5,
+  "location": "sidon",
+  "parent": "norwegian-crusade",
+  "participants": [
+   {
+    "key": "baldwin-i-of-jerusalem",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "sigurd-i-of-norway",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Fatimids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-acre-1104",
+  "type": "event",
+  "title": "Capture of Acre",
+  "time": "1104-06-02",
+  "summary": "Baldwin I took Acre with a Genoese fleet, giving the kingdom its chief port.",
+  "importance": 6,
+  "location": "acre",
+  "participants": [
+   {
+    "key": "baldwin-i-of-jerusalem",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Fatimids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-tripoli-1109",
+  "type": "event",
+  "title": "Siege of Tripoli",
+  "time": "1102..1109-07-19",
+  "summary": "Raymond of Toulouse began a long blockade of Tripoli; his son Bertrand took it in 1109, founding the county.",
+  "importance": 6,
+  "location": "tripoli-levant",
+  "participants": [
+   {
+    "key": "raymond-iv-of-toulouse",
+    "role": "besieger",
+    "side": "Franks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Banu Ammar",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "county-of-tripoli"
+  ]
+ },
+ {
+  "key": "field-of-blood",
+  "type": "event",
+  "title": "Battle of the Field of Blood",
+  "time": "1119-07-05",
+  "summary": "Ilghazi of Mardin destroyed the army of Antioch at Sarmada; Roger of Salerno was killed among the few survivors.",
+  "importance": 7,
+  "location": "antioch",
+  "participants": [
+   {
+    "key": "ilghazi",
+    "role": "commander",
+    "side": "Artuqids",
+    "outcome": "won"
+   },
+   {
+    "key": "roger-of-salerno",
+    "role": "commander",
+    "side": "Antioch",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Artuqids",
+    "result": "won"
+   },
+   {
+    "name": "Antioch",
+    "result": "lost",
+    "forces": 3700
+   }
+  ]
+ },
+ {
+  "key": "siege-of-tyre-1124",
+  "type": "event",
+  "title": "Siege of Tyre",
+  "time": "1124-02-22..1124-07-14",
+  "summary": "The Franks with a great Venetian fleet took Tyre while Baldwin II was a prisoner.",
+  "importance": 6,
+  "location": "tyre",
+  "sides": [
+   {
+    "name": "Franks and Venetians",
+    "result": "won"
+   },
+   {
+    "name": "Tyre's garrison",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "captivity-of-baldwin-ii",
+  "type": "event",
+  "title": "Captivity of Baldwin II",
+  "time": "1123-04-25..1124-09-05",
+  "summary": "Belek Ghazi captured Baldwin II; he was ransomed after Belek's death.",
+  "importance": 4,
+  "location": "edessa",
+  "participants": [
+   {
+    "key": "baldwin-ii-of-jerusalem",
+    "role": "captive"
+   },
+   {
+    "key": "belek-ghazi",
+    "role": "captor"
+   }
+  ]
+ },
+ {
+  "key": "john-ii-in-syria",
+  "type": "event",
+  "title": "John II's Syrian campaigns",
+  "time": "1137..1138",
+  "summary": "John II Komnenos took Cilicia, forced Raymond of Antioch to do homage and besieged Shaizar with the Franks.",
+  "importance": 5,
+  "location": "antioch",
+  "participants": [
+   {
+    "key": "john-ii-komnenos",
+    "role": "emperor"
+   },
+   {
+    "key": "raymond-of-poitiers",
+    "role": "prince"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-edessa-1144",
+  "type": "event",
+  "title": "Siege of Edessa",
+  "time": "1144-12-05..1144-12-31",
+  "summary": "Zengi took Edessa while Joscelin II was away, ending the first crusader state; the news led to the Second Crusade.",
+  "importance": 8,
+  "location": "edessa",
+  "participants": [
+   {
+    "key": "imad-al-din-zengi",
+    "role": "besieger",
+    "side": "Zengids",
+    "outcome": "won"
+   },
+   {
+    "key": "joscelin-ii-of-edessa",
+    "role": "count",
+    "side": "Edessa",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Zengids",
+    "result": "won"
+   },
+   {
+    "name": "Edessa",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "county-of-edessa"
+  ]
+ },
+ {
+  "key": "second-crusade",
+  "type": "event",
+  "title": "Second Crusade",
+  "time": "1145-12-08..1149",
+  "summary": "Crusade proclaimed by Eugene III after the fall of Edessa and preached by Bernard; the French and German armies were mauled in Anatolia and failed before Damascus.",
+  "importance": 8,
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "pope-eugene-iii",
+    "role": "pope"
+   },
+   {
+    "key": "bernard-of-clairvaux",
+    "role": "preacher"
+   },
+   {
+    "key": "louis-vii",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "conrad-iii",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "eleanor-of-aquitaine",
+    "role": "queen"
+   },
+   {
+    "key": "baldwin-iii-of-jerusalem",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "muin-al-din-unur",
+    "role": "defender",
+    "side": "Damascus",
+    "outcome": "won"
+   },
+   {
+    "key": "nur-al-din-zengi",
+    "role": "relief",
+    "side": "Damascus",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   },
+   {
+    "name": "Damascus",
+    "result": "won"
+   }
+  ],
+  "causes": [
+   "siege-of-edessa-1144"
+  ]
+ },
+ {
+  "key": "vezelay-preaching",
+  "type": "event",
+  "title": "Bernard preaches the crusade at Vézelay",
+  "time": "1146-04-07",
+  "summary": "At Easter, before Louis VII and a vast crowd, Bernard preached the crusade so that cloth for crosses ran out.",
+  "importance": 6,
+  "location": "vezelay",
+  "parent": "second-crusade",
+  "participants": [
+   {
+    "key": "bernard-of-clairvaux",
+    "role": "preacher"
+   },
+   {
+    "key": "louis-vii",
+    "role": "king"
+   },
+   {
+    "key": "eleanor-of-aquitaine",
+    "role": "queen"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-dorylaeum-1147",
+  "type": "event",
+  "title": "Second battle of Dorylaeum",
+  "time": "1147-11-01",
+  "summary": "The Seljuks of Rum destroyed Conrad III's German army near Dorylaeum.",
+  "importance": 6,
+  "location": "dorylaeum",
+  "parent": "second-crusade",
+  "participants": [
+   {
+    "key": "conrad-iii",
+    "role": "commander",
+    "side": "Germans",
+    "outcome": "lost"
+   },
+   {
+    "key": "masud-i-of-rum",
+    "role": "sultan",
+    "side": "Seljuks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seljuks",
+    "result": "won"
+   },
+   {
+    "name": "Germans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-lisbon",
+  "type": "event",
+  "title": "Siege of Lisbon",
+  "time": "1147-07-08..1147-10-31",
+  "summary": "English, Flemish and German crusaders sailing east helped Afonso Henriques take Lisbon from the Almoravids.",
+  "importance": 7,
+  "location": "lisbon",
+  "parent": "second-crusade",
+  "participants": [
+   {
+    "key": "afonso-henriques",
+    "role": "commander",
+    "side": "Portuguese and crusaders",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portuguese and crusaders",
+    "result": "won",
+    "forces": 13000
+   },
+   {
+    "name": "Lisbon",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "wendish-crusade",
+  "type": "event",
+  "title": "Wendish Crusade",
+  "time": "1147",
+  "summary": "Saxon and Danish lords, allowed by Eugene III to fight the pagan Slavs instead of going east, attacked the Obotrites and Pomeranians.",
+  "importance": 5,
+  "location": "pomerania",
+  "parent": "second-crusade",
+  "participants": [
+   {
+    "key": "henry-the-lion",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-damascus-1148",
+  "type": "event",
+  "title": "Siege of Damascus",
+  "time": "1148-07-31..1148-08-04",
+  "summary": "The crusaders and the kingdom of Jerusalem besieged Damascus but moved to a waterless side of the city and retreated after four days.",
+  "importance": 7,
+  "location": "damascus",
+  "parent": "second-crusade",
+  "participants": [
+   {
+    "key": "louis-vii",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "conrad-iii",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "baldwin-iii-of-jerusalem",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "muin-al-din-unur",
+    "role": "defender",
+    "side": "Damascus",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   },
+   {
+    "name": "Damascus",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-inab",
+  "type": "event",
+  "title": "Battle of Inab",
+  "time": "1149-07-06",
+  "summary": "Nur al-Din destroyed the army of Antioch and killed Prince Raymond, sending his skull to the caliph.",
+  "importance": 6,
+  "location": "antioch",
+  "participants": [
+   {
+    "key": "nur-al-din-zengi",
+    "role": "commander",
+    "side": "Zengids",
+    "outcome": "won"
+   },
+   {
+    "key": "raymond-of-poitiers",
+    "role": "commander",
+    "side": "Antioch",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Zengids",
+    "result": "won"
+   },
+   {
+    "name": "Antioch",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-ascalon-1153",
+  "type": "event",
+  "title": "Siege of Ascalon",
+  "time": "1153-02-01..1153-08-29",
+  "summary": "Baldwin III took Ascalon, the last Fatimid fortress on the coast.",
+  "importance": 6,
+  "location": "ascalon",
+  "participants": [
+   {
+    "key": "baldwin-iii-of-jerusalem",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Fatimids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "nur-al-din-takes-damascus",
+  "type": "event",
+  "title": "Nur al-Din takes Damascus",
+  "time": "1154-05-02",
+  "summary": "Damascus opened its gates to Nur al-Din, uniting Muslim Syria.",
+  "importance": 6,
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "nur-al-din-zengi",
+    "role": "conqueror",
+    "side": "Zengids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Zengids",
+    "result": "won"
+   },
+   {
+    "name": "Burids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "crusader-invasions-of-egypt",
+  "type": "event",
+  "title": "Crusader invasions of Egypt",
+  "time": "1163-09..1169-01",
+  "summary": "Amalric I invaded Egypt five times while Nur al-Din's general Shirkuh fought him for control of the failing Fatimid state.",
+  "importance": 6,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "amalric-i-of-jerusalem",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "shirkuh",
+    "role": "commander",
+    "side": "Syrians",
+    "outcome": "won"
+   },
+   {
+    "key": "saladin",
+    "role": "officer",
+    "side": "Syrians",
+    "outcome": "won"
+   },
+   {
+    "key": "shawar",
+    "role": "vizier"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "lost"
+   },
+   {
+    "name": "Syrians",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-al-babein",
+  "type": "event",
+  "title": "Battle of al-Babein",
+  "time": "1167-03-25",
+  "summary": "Shirkuh, with Saladin commanding his centre, fought Amalric to a draw in Upper Egypt.",
+  "importance": 5,
+  "location": "egypt",
+  "parent": "crusader-invasions-of-egypt",
+  "participants": [
+   {
+    "key": "shirkuh",
+    "role": "commander",
+    "side": "Syrians",
+    "outcome": "draw"
+   },
+   {
+    "key": "saladin",
+    "role": "commander",
+    "side": "Syrians",
+    "outcome": "draw"
+   },
+   {
+    "key": "amalric-i-of-jerusalem",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Syrians",
+    "result": "draw"
+   },
+   {
+    "name": "Franks",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "shirkuh-takes-egypt",
+  "type": "event",
+  "title": "Shirkuh takes Cairo",
+  "time": "1169-01-15..1169-01-25",
+  "summary": "Shirkuh entered Cairo, had Shawar killed and was made vizier by the Fatimid caliph.",
+  "importance": 6,
+  "location": "cairo",
+  "parent": "crusader-invasions-of-egypt",
+  "participants": [
+   {
+    "key": "shirkuh",
+    "role": "vizier"
+   },
+   {
+    "key": "shawar",
+    "role": "killed"
+   },
+   {
+    "key": "saladin",
+    "role": "officer"
+   },
+   {
+    "key": "al-adid",
+    "role": "caliph"
+   }
+  ]
+ },
+ {
+  "key": "end-of-the-fatimid-caliphate",
+  "type": "event",
+  "title": "End of the Fatimid caliphate",
+  "time": "1171-09-17..1171-09-20",
+  "summary": "Saladin had the Friday sermon in Cairo said in the name of the Abbasid caliph al-Mustadi; the last Fatimid caliph al-Adid died days later.",
+  "importance": 8,
+  "location": "cairo",
+  "participants": [
+   {
+    "key": "saladin",
+    "role": "vizier"
+   },
+   {
+    "key": "al-adid",
+    "role": "caliph"
+   },
+   {
+    "key": "al-mustadi",
+    "role": "Abbasid caliph"
+   }
+  ],
+  "starts": [
+   "ayyubid-sultanate"
+  ],
+  "ends": [
+   "fatimid-caliphate"
+  ]
+ },
+ {
+  "key": "saladin-takes-damascus",
+  "type": "event",
+  "title": "Saladin takes Damascus",
+  "time": "1174-12-04",
+  "summary": "After Nur al-Din's death Saladin marched from Egypt and entered Damascus.",
+  "importance": 6,
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "saladin",
+    "role": "conqueror",
+    "side": "Ayyubids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ayyubids",
+    "result": "won"
+   },
+   {
+    "name": "Zengids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-montgisard",
+  "type": "event",
+  "title": "Battle of Montgisard",
+  "time": "1177-12-02",
+  "summary": "The leper king Baldwin IV, sixteen years old, with a few hundred knights and the Templars, routed Saladin's army near Ramla.",
+  "importance": 7,
+  "location": "montgisard",
+  "participants": [
+   {
+    "key": "baldwin-iv-of-jerusalem",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "reynald-of-chatillon",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "balian-of-ibelin",
+    "role": "knight",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "saladin",
+    "role": "commander",
+    "side": "Ayyubids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won",
+    "forces": 3000
+   },
+   {
+    "name": "Ayyubids",
+    "result": "lost",
+    "forces": 26000
+   }
+  ]
+ },
+ {
+  "key": "reynalds-red-sea-raid",
+  "type": "event",
+  "title": "Reynald's Red Sea raid",
+  "time": "1182-12..1183-02",
+  "summary": "Reynald of Châtillon launched ships on the Red Sea that raided ports and pilgrim ships towards Mecca; Saladin's fleet destroyed them.",
+  "importance": 5,
+  "location": "transjordan",
+  "participants": [
+   {
+    "key": "reynald-of-chatillon",
+    "role": "raider"
+   },
+   {
+    "key": "al-adil-i",
+    "role": "defender"
+   }
+  ]
+ },
+ {
+  "key": "saladin-takes-aleppo",
+  "type": "event",
+  "title": "Saladin takes Aleppo",
+  "time": "1183-06-19",
+  "summary": "Aleppo surrendered to Saladin, uniting Syria and Egypt.",
+  "importance": 5,
+  "location": "aleppo",
+  "participants": [
+   {
+    "key": "saladin",
+    "role": "conqueror",
+    "side": "Ayyubids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ayyubids",
+    "result": "won"
+   },
+   {
+    "name": "Zengids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-kerak-1183",
+  "type": "event",
+  "title": "Siege of Kerak",
+  "time": "1183-11",
+  "summary": "Saladin besieged Kerak during the wedding of Isabella and Humphrey of Toron and withdrew when Baldwin IV came to relieve it.",
+  "importance": 5,
+  "location": "kerak",
+  "participants": [
+   {
+    "key": "saladin",
+    "role": "besieger",
+    "side": "Ayyubids",
+    "outcome": "lost"
+   },
+   {
+    "key": "baldwin-iv-of-jerusalem",
+    "role": "relief",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "reynald-of-chatillon",
+    "role": "lord",
+    "side": "Franks",
+    "outcome": "won"
+   },
+   {
+    "key": "isabella-i-of-jerusalem",
+    "role": "bride"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Franks",
+    "result": "won"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-sibylla-and-guy",
+  "type": "event",
+  "title": "Coronation of Sibylla and Guy",
+  "time": "1186-09",
+  "summary": "Sibylla was crowned queen and crowned her husband Guy of Lusignan, against the party of Raymond of Tripoli.",
+  "importance": 6,
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "sibylla-of-jerusalem",
+    "role": "crowned"
+   },
+   {
+    "key": "guy-of-lusignan",
+    "role": "crowned"
+   },
+   {
+    "key": "raymond-iii-of-tripoli",
+    "role": "opponent"
+   },
+   {
+    "key": "reynald-of-chatillon",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-cresson",
+  "type": "event",
+  "title": "Battle of Cresson",
+  "time": "1187-05-08",
+  "summary": "Gerard de Ridefort led about 140 knights against a much larger Muslim force near Nazareth; almost all were killed.",
+  "importance": 5,
+  "location": "galilee",
+  "participants": [
+   {
+    "key": "gerard-de-ridefort",
+    "role": "commander",
+    "side": "Templars and Hospitallers",
+    "outcome": "lost"
+   },
+   {
+    "key": "al-afdal-ali",
+    "role": "commander",
+    "side": "Ayyubids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ayyubids",
+    "result": "won",
+    "forces": 7000
+   },
+   {
+    "name": "Templars and Hospitallers",
+    "result": "lost",
+    "forces": 140
+   }
+  ]
+ },
+ {
+  "key": "battle-of-hattin",
+  "type": "event",
+  "title": "Battle of Hattin",
+  "time": "1187-07-11",
+  "summary": "Saladin cut the army of Jerusalem off from water near the Horns of Hattin and destroyed it; King Guy was captured, Reynald beheaded and the True Cross taken.",
+  "importance": 10,
+  "location": "hattin",
+  "participants": [
+   {
+    "key": "saladin",
+    "role": "commander",
+    "side": "Ayyubids",
+    "outcome": "won"
+   },
+   {
+    "key": "al-adil-i",
+    "role": "commander",
+    "side": "Ayyubids",
+    "outcome": "won"
+   },
+   {
+    "key": "guy-of-lusignan",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "reynald-of-chatillon",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "raymond-iii-of-tripoli",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "gerard-de-ridefort",
+    "role": "master",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "balian-of-ibelin",
+    "role": "commander",
+    "side": "Franks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ayyubids",
+    "result": "won",
+    "forces": 30000
+   },
+   {
+    "name": "Franks",
+    "result": "lost",
+    "forces": 20000
+   }
+  ],
+  "things": [
+   {
+    "key": "true-cross-relic",
+    "role": "captured"
+   }
+  ],
+  "causes": [
+   "reynalds-red-sea-raid",
+   "battle-of-cresson"
+  ],
+  "body": "After [[reynald-of-chatillon]] attacked a caravan in breach of a truce, [[saladin]] gathered the largest army of his reign, perhaps 30,000 men, and crossed the Jordan at the end of June 1187. He besieged Tiberias, where the wife of [[raymond-iii-of-tripoli]] held the citadel.\n\nAgainst Raymond's advice, King [[guy-of-lusignan]], urged on by Reynald and the Templar master [[gerard-de-ridefort]], led the whole field army of the kingdom, about 1,200 knights and 15,000 foot, from the springs of Sephoria towards Tiberias on 3 July. Harassed by archers in the summer heat, the army camped without water near the village of Lubiya.\n\nOn 4 July Saladin's men set fire to the dry grass, and the parched Franks were pushed onto the two hills called the Horns of Hattin. Raymond and [[balian-of-ibelin]] cut their way out; the rest were overwhelmed around the king's red tent. The relic of the [[true-cross-relic|True Cross]] was taken.\n\nSaladin gave Guy a cup of iced water but struck off Reynald's head himself; he had the captured Templars and Hospitallers executed. Almost every town of the kingdom, Jerusalem included, fell within months, and the Third Crusade followed."
+ },
+ {
+  "key": "siege-of-jerusalem-1187",
+  "type": "event",
+  "title": "Siege of Jerusalem",
+  "time": "1187-09-27..1187-10-09",
+  "summary": "Balian of Ibelin defended Jerusalem for twelve days and then negotiated its surrender; Saladin let the inhabitants ransom themselves.",
+  "importance": 9,
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "saladin",
+    "role": "besieger",
+    "side": "Ayyubids",
+    "outcome": "won"
+   },
+   {
+    "key": "balian-of-ibelin",
+    "role": "defender",
+    "side": "Jerusalem",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ayyubids",
+    "result": "won"
+   },
+   {
+    "name": "Jerusalem",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "battle-of-hattin"
+  ]
+ },
+ {
+  "key": "defence-of-tyre-1187",
+  "type": "event",
+  "title": "Defence of Tyre",
+  "time": "1187-07..1188-01",
+  "summary": "Conrad of Montferrat, arriving by chance, held Tyre against Saladin, keeping a foothold for the coming crusade.",
+  "importance": 5,
+  "location": "tyre",
+  "participants": [
+   {
+    "key": "conrad-of-montferrat",
+    "role": "defender",
+    "side": "Tyre",
+    "outcome": "won"
+   },
+   {
+    "key": "saladin",
+    "role": "besieger",
+    "side": "Ayyubids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tyre",
+    "result": "won"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "third-crusade",
+  "type": "event",
+  "title": "Third Crusade",
+  "time": "1189-05-18..1192-09-09",
+  "summary": "Crusade of Frederick Barbarossa, Philip II and Richard I to recover Jerusalem; it took Acre and the coast but not the Holy City.",
+  "importance": 9,
+  "location": "acre",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "draw"
+   },
+   {
+    "key": "richard-i-of-england",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "draw"
+   },
+   {
+    "key": "philip-ii-augustus",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "draw"
+   },
+   {
+    "key": "saladin",
+    "role": "sultan",
+    "side": "Ayyubids",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "draw"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "draw"
+   }
+  ],
+  "causes": [
+   "siege-of-jerusalem-1187"
+  ]
+ },
+ {
+  "key": "battle-of-iconium-1190",
+  "type": "event",
+  "title": "Battle of Iconium",
+  "time": "1190-05-25",
+  "summary": "Barbarossa's army beat the Seljuks and stormed Iconium.",
+  "importance": 5,
+  "location": "iconium",
+  "parent": "third-crusade",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "commander",
+    "side": "Germans",
+    "outcome": "won"
+   },
+   {
+    "key": "kilij-arslan-ii",
+    "role": "sultan",
+    "side": "Seljuks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Germans",
+    "result": "won"
+   },
+   {
+    "name": "Seljuks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-frederick-barbarossa",
+  "type": "event",
+  "title": "Death of Frederick Barbarossa",
+  "time": "1190-06-17",
+  "summary": "The emperor drowned while crossing or bathing in the river Saleph in Cilicia; most of his army then broke up.",
+  "importance": 7,
+  "location": "saleph",
+  "parent": "third-crusade",
+  "participants": [
+   {
+    "key": "frederick-barbarossa",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-acre-1189",
+  "type": "event",
+  "title": "Siege of Acre",
+  "time": "1189-09-04..1191-07-19",
+  "summary": "King Guy besieged Acre and was himself besieged by Saladin for nearly two years, until Philip and Richard arrived and the garrison surrendered.",
+  "importance": 8,
+  "location": "acre",
+  "parent": "third-crusade",
+  "participants": [
+   {
+    "key": "guy-of-lusignan",
+    "role": "besieger",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "richard-i-of-england",
+    "role": "besieger",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "philip-ii-augustus",
+    "role": "besieger",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "conrad-of-montferrat",
+    "role": "besieger",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "gerard-de-ridefort",
+    "role": "master",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "philip-of-alsace",
+    "role": "count",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "saladin",
+    "role": "relief",
+    "side": "Ayyubids",
+    "outcome": "lost"
+   },
+   {
+    "key": "al-mashtub",
+    "role": "garrison commander",
+    "side": "Ayyubids",
+    "outcome": "lost"
+   },
+   {
+    "key": "qaraqush",
+    "role": "garrison commander",
+    "side": "Ayyubids",
+    "outcome": "lost"
+   },
+   {
+    "key": "sibylla-of-jerusalem",
+    "role": "queen"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "richard-conquers-cyprus",
+  "type": "event",
+  "title": "Richard's conquest of Cyprus",
+  "time": "1191-05",
+  "summary": "Richard took Cyprus from the self-styled emperor Isaac Komnenos after his ships were wrecked there; he sold it to the Templars and then to Guy.",
+  "importance": 6,
+  "location": "cyprus",
+  "parent": "third-crusade",
+  "participants": [
+   {
+    "key": "richard-i-of-england",
+    "role": "conqueror"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English",
+    "result": "won"
+   },
+   {
+    "name": "Isaac Komnenos",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "massacre-at-ayyadieh",
+  "type": "event",
+  "title": "Massacre at Ayyadieh",
+  "time": "1191-08-27",
+  "summary": "Richard had about 2,700 Muslim prisoners of the Acre garrison killed when Saladin delayed the agreed ransom.",
+  "importance": 6,
+  "location": "acre",
+  "parent": "third-crusade",
+  "participants": [
+   {
+    "key": "richard-i-of-england",
+    "role": "commander"
+   },
+   {
+    "key": "saladin",
+    "role": "sultan"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-arsuf",
+  "type": "event",
+  "title": "Battle of Arsuf",
+  "time": "1191-09-14",
+  "summary": "Saladin attacked Richard's army marching south along the coast; Richard's charge routed him.",
+  "importance": 7,
+  "location": "arsuf",
+  "parent": "third-crusade",
+  "participants": [
+   {
+    "key": "richard-i-of-england",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "saladin",
+    "role": "commander",
+    "side": "Ayyubids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won",
+    "forces": 20000
+   },
+   {
+    "name": "Ayyubids",
+    "result": "lost",
+    "forces": 25000
+   }
+  ]
+ },
+ {
+  "key": "murder-of-conrad-of-montferrat",
+  "type": "event",
+  "title": "Murder of Conrad of Montferrat",
+  "time": "1192-05-05",
+  "summary": "Two Nizari Assassins disguised as monks stabbed Conrad at Tyre, days after his election as king.",
+  "importance": 6,
+  "location": "tyre",
+  "parent": "third-crusade",
+  "participants": [
+   {
+    "key": "conrad-of-montferrat",
+    "role": "victim"
+   },
+   {
+    "key": "rashid-al-din-sinan",
+    "role": "said to have ordered it"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-jaffa-1192",
+  "type": "event",
+  "title": "Treaty of Jaffa",
+  "time": "1192-09-09",
+  "summary": "Richard and Saladin agreed a three-year truce leaving the coast from Tyre to Jaffa to the Franks and allowing Christian pilgrims to visit Jerusalem.",
+  "importance": 7,
+  "location": "jaffa",
+  "parent": "third-crusade",
+  "participants": [
+   {
+    "key": "richard-i-of-england",
+    "role": "king"
+   },
+   {
+    "key": "saladin",
+    "role": "sultan"
+   },
+   {
+    "key": "al-adil-i",
+    "role": "negotiator"
+   }
+  ]
+ },
+ {
+  "key": "captivity-of-richard-i",
+  "type": "event",
+  "title": "Captivity of Richard I",
+  "time": "1192-12-27..1194-02-11",
+  "summary": "Shipwrecked on his way home, Richard was seized near Vienna by Leopold of Austria and handed to Henry VI, who freed him for 150,000 marks.",
+  "importance": 6,
+  "location": "austria-region",
+  "participants": [
+   {
+    "key": "richard-i-of-england",
+    "role": "captive"
+   },
+   {
+    "key": "henry-vi-hre",
+    "role": "captor"
+   },
+   {
+    "key": "eleanor-of-aquitaine",
+    "role": "raised the ransom"
+   },
+   {
+    "key": "hubert-walter",
+    "role": "raised the ransom"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-teutonic-order",
+  "type": "event",
+  "title": "Founding of the Teutonic Order",
+  "time": "1190",
+  "summary": "Merchants of Bremen and Lübeck founded a field hospital at the siege of Acre; it became a military order in 1198.",
+  "importance": 5,
+  "location": "acre",
+  "parent": "third-crusade"
+ },
+ {
+  "key": "death-of-saladin",
+  "type": "event",
+  "title": "Death of Saladin",
+  "time": "1193-03-11",
+  "summary": "Saladin died of fever in Damascus.",
+  "importance": 7,
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "saladin",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-beroia",
+  "type": "event",
+  "title": "Battle of Beroia",
+  "time": "1122",
+  "summary": "John II destroyed the Pechenegs, who never again appeared as a people.",
+  "importance": 5,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "john-ii-komnenos",
+    "role": "commander",
+    "side": "Byzantines",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Pechenegs",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "byzantine-invasion-of-apulia",
+  "type": "event",
+  "title": "Byzantine invasion of Apulia",
+  "time": "1155..1156-06-04",
+  "summary": "Manuel I's army, allied with rebel barons, took much of Apulia but was routed at Brindisi by William I.",
+  "importance": 5,
+  "location": "apulia",
+  "participants": [
+   {
+    "key": "manuel-i-komnenos",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "lost"
+   },
+   {
+    "key": "william-i-of-sicily",
+    "role": "king",
+    "side": "Sicilians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "lost"
+   },
+   {
+    "name": "Sicilians",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-benevento",
+  "type": "event",
+  "title": "Treaty of Benevento",
+  "time": "1156-06-25",
+  "summary": "Adrian IV recognised William I as king of Sicily, Apulia and Capua.",
+  "importance": 5,
+  "location": "samnium",
+  "participants": [
+   {
+    "key": "pope-adrian-iv",
+    "role": "pope"
+   },
+   {
+    "key": "william-i-of-sicily",
+    "role": "king"
+   }
+  ],
+  "causes": [
+   "byzantine-invasion-of-apulia"
+  ]
+ },
+ {
+  "key": "battle-of-sirmium",
+  "type": "event",
+  "title": "Battle of Sirmium",
+  "time": "1167-07-15",
+  "summary": "A Byzantine army crushed the Hungarians, giving Manuel Dalmatia and Sirmium.",
+  "importance": 5,
+  "location": "pannonian-basin",
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Hungarians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "arrest-of-the-venetians",
+  "type": "event",
+  "title": "Arrest of the Venetians",
+  "time": "1171-03-19",
+  "summary": "Manuel I had all Venetians in the empire arrested and their goods seized; the Venetian fleet sent in revenge was ruined by plague.",
+  "importance": 5,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "manuel-i-komnenos",
+    "role": "emperor"
+   },
+   {
+    "key": "vitale-ii-michiel",
+    "role": "doge"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-myriokephalon",
+  "type": "event",
+  "title": "Battle of Myriokephalon",
+  "time": "1176-09-24",
+  "summary": "Kilij Arslan II ambushed Manuel I's army in a mountain pass; the defeat ended Byzantine hopes of retaking central Anatolia.",
+  "importance": 7,
+  "location": "myriokephalon",
+  "participants": [
+   {
+    "key": "kilij-arslan-ii",
+    "role": "commander",
+    "side": "Seljuks",
+    "outcome": "won"
+   },
+   {
+    "key": "manuel-i-komnenos",
+    "role": "commander",
+    "side": "Byzantines",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seljuks",
+    "result": "won"
+   },
+   {
+    "name": "Byzantines",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "massacre-of-the-latins",
+  "type": "event",
+  "title": "Massacre of the Latins",
+  "time": "1182-04",
+  "summary": "The people of Constantinople, stirred up by Andronikos, slaughtered thousands of Italian merchants; survivors were sold to the Turks.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "andronikos-i-komnenos",
+    "role": "instigator"
+   },
+   {
+    "key": "maria-of-antioch",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "norman-capture-of-thessalonica",
+  "type": "event",
+  "title": "Norman capture of Thessalonica",
+  "time": "1185-08-31",
+  "summary": "William II's army took and pillaged Thessalonica, the empire's second city; Eustathius described its horrors.",
+  "importance": 6,
+  "location": "thessalonica",
+  "participants": [
+   {
+    "key": "william-ii-of-sicily",
+    "role": "king",
+    "side": "Normans",
+    "outcome": "won"
+   },
+   {
+    "key": "eustathius-of-thessalonica",
+    "role": "archbishop",
+    "side": "Byzantines",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Normans",
+    "result": "won"
+   },
+   {
+    "name": "Byzantines",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "overthrow-of-andronikos-i",
+  "type": "event",
+  "title": "Overthrow of Andronikos I",
+  "time": "1185-09-19",
+  "summary": "Faced with the Norman invasion, the people of Constantinople rose, proclaimed Isaac Angelos and tore Andronikos to pieces in the Hippodrome.",
+  "importance": 6,
+  "location": "hippodrome-of-constantinople",
+  "participants": [
+   {
+    "key": "andronikos-i-komnenos",
+    "role": "killed"
+   },
+   {
+    "key": "isaac-ii-angelos",
+    "role": "proclaimed"
+   }
+  ]
+ },
+ {
+  "key": "rising-of-asen-and-peter",
+  "type": "event",
+  "title": "Rising of Asen and Peter",
+  "time": "1185-10..1187",
+  "summary": "Refused a fief by Isaac II, the brothers Peter and Asen raised the Vlachs and Bulgarians at Tarnovo and restored the Bulgarian state.",
+  "importance": 7,
+  "location": "tarnovo",
+  "participants": [
+   {
+    "key": "theodor-peter",
+    "role": "leader",
+    "side": "Bulgarians",
+    "outcome": "won"
+   },
+   {
+    "key": "ivan-asen-i",
+    "role": "leader",
+    "side": "Bulgarians",
+    "outcome": "won"
+   },
+   {
+    "key": "isaac-ii-angelos",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Bulgarians",
+    "result": "won"
+   },
+   {
+    "name": "Byzantines",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "second-bulgarian-empire"
+  ]
+ },
+ {
+  "key": "blinding-of-isaac-ii",
+  "type": "event",
+  "title": "Blinding of Isaac II",
+  "time": "1195-04-15",
+  "summary": "Alexios Angelos had his brother Isaac seized during a hunt, blinded and imprisoned, and took the throne.",
+  "importance": 5,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "alexios-iii-angelos",
+    "role": "usurper"
+   },
+   {
+    "key": "isaac-ii-angelos",
+    "role": "blinded"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-studenica",
+  "type": "event",
+  "title": "Founding of Studenica",
+  "time": "c.1190",
+  "summary": "Stefan Nemanja founded the monastery of Studenica, later the burial place of the Serbian kings.",
+  "importance": 5,
+  "location": "studenica",
+  "participants": [
+   {
+    "key": "stefan-nemanja",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-hilandar",
+  "type": "event",
+  "title": "Founding of Hilandar",
+  "time": "1198",
+  "summary": "Nemanja, now the monk Simeon, and his son Sava restored the monastery of Hilandar on Mount Athos as a Serbian house.",
+  "importance": 6,
+  "location": "hilandar",
+  "participants": [
+   {
+    "key": "stefan-nemanja",
+    "role": "founder"
+   },
+   {
+    "key": "saint-sava",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "abdication-of-stefan-nemanja",
+  "type": "event",
+  "title": "Abdication of Stefan Nemanja",
+  "time": "1196-04-01",
+  "summary": "Nemanja gave the throne to his son Stefan and became a monk.",
+  "importance": 5,
+  "location": "ras",
+  "participants": [
+   {
+    "key": "stefan-nemanja",
+    "role": "abdicated"
+   },
+   {
+    "key": "stefan-the-first-crowned",
+    "role": "successor"
+   }
+  ]
+ },
+ {
+  "key": "pacta-conventa",
+  "type": "event",
+  "title": "Union of Croatia and Hungary",
+  "time": "1102",
+  "summary": "Coloman of Hungary was crowned king of Croatia at Biograd; a later text, the Pacta conventa, claims he made an agreement with twelve Croatian nobles, but it is probably a fourteenth-century composition.",
+  "importance": 6,
+  "status": "draft",
+  "location": "dalmatia",
+  "participants": [
+   {
+    "key": "coloman-of-hungary",
+    "role": "king"
+   }
+  ],
+  "ends": [
+   "kingdom-of-croatia"
+  ]
+ },
+ {
+  "key": "testament-of-boleslaw-iii",
+  "type": "event",
+  "title": "Testament of Bolesław III",
+  "time": "1138",
+  "summary": "Bolesław III divided Poland among his sons, with the eldest as senior duke at Kraków, opening two centuries of fragmentation.",
+  "importance": 6,
+  "location": "krakow",
+  "participants": [
+   {
+    "key": "boleslaw-iii-wrymouth",
+    "role": "testator"
+   },
+   {
+    "key": "wladyslaw-ii-the-exile",
+    "role": "senior duke"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-canute-lavard",
+  "type": "event",
+  "title": "Murder of Canute Lavard",
+  "time": "1131-01-14",
+  "summary": "Magnus, son of King Niels, killed his cousin Canute Lavard in a forest near Ringsted, starting a Danish civil war.",
+  "importance": 5,
+  "location": "roskilde",
+  "participants": [
+   {
+    "key": "canute-lavard",
+    "role": "victim"
+   },
+   {
+    "key": "niels-of-denmark",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-fotevik",
+  "type": "event",
+  "title": "Battle of Fotevik",
+  "time": "1134-06-11",
+  "summary": "Eric Emune and German knights defeated King Niels in Scania.",
+  "importance": 5,
+  "location": "lund",
+  "participants": [
+   {
+    "key": "eric-ii-of-denmark",
+    "role": "commander",
+    "side": "Eric",
+    "outcome": "won"
+   },
+   {
+    "key": "niels-of-denmark",
+    "role": "king",
+    "side": "Niels",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Eric",
+    "result": "won"
+   },
+   {
+    "name": "Niels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "bloody-feast-of-roskilde",
+  "type": "event",
+  "title": "Bloody feast of Roskilde",
+  "time": "1157-08-16",
+  "summary": "At a feast meant to seal the division of Denmark, Sweyn III's men killed Canute V; Valdemar escaped wounded.",
+  "importance": 5,
+  "location": "roskilde",
+  "participants": [
+   {
+    "key": "sweyn-iii-of-denmark",
+    "role": "host"
+   },
+   {
+    "key": "valdemar-i",
+    "role": "escaped"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-grathe-heath",
+  "type": "event",
+  "title": "Battle of Grathe Heath",
+  "time": "1157-10-30",
+  "summary": "Valdemar defeated Sweyn III, who was killed fleeing; Valdemar became sole king.",
+  "importance": 6,
+  "location": "scandinavia",
+  "participants": [
+   {
+    "key": "valdemar-i",
+    "role": "commander",
+    "side": "Valdemar",
+    "outcome": "won"
+   },
+   {
+    "key": "sweyn-iii-of-denmark",
+    "role": "commander",
+    "side": "Sweyn",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Valdemar",
+    "result": "won"
+   },
+   {
+    "name": "Sweyn",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "bloody-feast-of-roskilde"
+  ]
+ },
+ {
+  "key": "founding-of-copenhagen",
+  "type": "event",
+  "title": "Founding of Copenhagen",
+  "time": "1167",
+  "summary": "Absalon built a castle at the fishing harbour (Havn) on Zealand given to him by Valdemar.",
+  "importance": 5,
+  "location": "copenhagen",
+  "participants": [
+   {
+    "key": "absalon",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "conquest-of-arkona",
+  "type": "event",
+  "title": "Danish conquest of Arkona",
+  "time": "1168-06-22",
+  "summary": "Valdemar and Absalon took the temple-fortress of the Rani on Rügen and destroyed the idol of Svantevit.",
+  "importance": 6,
+  "location": "arkona",
+  "participants": [
+   {
+    "key": "valdemar-i",
+    "role": "commander",
+    "side": "Danes",
+    "outcome": "won"
+   },
+   {
+    "key": "absalon",
+    "role": "commander",
+    "side": "Danes",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Danes",
+    "result": "won"
+   },
+   {
+    "name": "Rani",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "norwegian-civil-wars",
+  "type": "event",
+  "title": "Norwegian civil wars",
+  "time": "1130..1240",
+  "summary": "A century of wars between rival claimants to the Norwegian throne, all sons or alleged sons of kings.",
+  "importance": 6,
+  "location": "norway",
+  "participants": [
+   {
+    "key": "magnus-iv-of-norway",
+    "role": "king"
+   },
+   {
+    "key": "harald-gille",
+    "role": "king"
+   },
+   {
+    "key": "sverre-sigurdsson",
+    "role": "king"
+   },
+   {
+    "key": "erling-skakke",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-magnus-v",
+  "type": "event",
+  "title": "Coronation of Magnus Erlingsson",
+  "time": "1163",
+  "summary": "The papal legate crowned the boy Magnus at Bergen, the first coronation in Scandinavia.",
+  "importance": 5,
+  "location": "bergen",
+  "participants": [
+   {
+    "key": "magnus-v-of-norway",
+    "role": "crowned"
+   },
+   {
+    "key": "erling-skakke",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-fimreite",
+  "type": "event",
+  "title": "Battle of Fimreite",
+  "time": "1184-06-22",
+  "summary": "Sverre's Birkebeiner defeated Magnus V's fleet in the Sognefjord; Magnus drowned.",
+  "importance": 6,
+  "location": "norway",
+  "parent": "norwegian-civil-wars",
+  "participants": [
+   {
+    "key": "sverre-sigurdsson",
+    "role": "commander",
+    "side": "Birkebeiner",
+    "outcome": "won"
+   },
+   {
+    "key": "magnus-v-of-norway",
+    "role": "commander",
+    "side": "Magnus's party",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Birkebeiner",
+    "result": "won"
+   },
+   {
+    "name": "Magnus's party",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-swedish-crusade",
+  "type": "event",
+  "title": "First Swedish crusade",
+  "time": "c.1155",
+  "summary": "Legend says Eric IX and Bishop Henry of Uppsala led a crusade to Finland; there is no contemporary evidence.",
+  "importance": 4,
+  "status": "draft",
+  "location": "scandinavia",
+  "participants": [
+   {
+    "key": "eric-ix-of-sweden",
+    "role": "leader"
+   }
+  ]
+ },
+ {
+  "key": "archbishopric-of-uppsala",
+  "type": "event",
+  "title": "Founding of the archbishopric of Uppsala",
+  "time": "1164",
+  "summary": "Pope Alexander III made Uppsala the seat of an archbishop for Sweden.",
+  "importance": 4,
+  "location": "uppsala",
+  "participants": [
+   {
+    "key": "pope-alexander-iii",
+    "role": "pope"
+   },
+   {
+    "key": "karl-sverkersson",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "novgorod-expels-its-prince",
+  "type": "event",
+  "title": "Novgorod expels its prince",
+  "time": "1136-06-04",
+  "summary": "The Novgorodians imprisoned and expelled Prince Vsevolod Mstislavich; from then on the city chose and dismissed its princes.",
+  "importance": 6,
+  "location": "novgorod",
+  "starts": [
+   "novgorod-republic"
+  ]
+ },
+ {
+  "key": "first-mention-of-moscow",
+  "type": "event",
+  "title": "First mention of Moscow",
+  "time": "1147-04-11",
+  "summary": "Yuri Dolgoruky invited his ally Sviatoslav of Novgorod-Seversky to 'come to me, brother, in Moscow', the first record of the town.",
+  "importance": 5,
+  "location": "moscow",
+  "participants": [
+   {
+    "key": "yuri-dolgoruky",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "andrey-takes-kiev",
+  "type": "event",
+  "title": "Andrey Bogolyubsky takes Kiev",
+  "time": "1169-03-15..1169-03-19",
+  "summary": "An army sent by Andrey Bogolyubsky stormed and pillaged Kiev; Andrey stayed in Vladimir, showing where power now lay.",
+  "importance": 6,
+  "location": "kiev",
+  "participants": [
+   {
+    "key": "andrey-bogolyubsky",
+    "role": "commander",
+    "side": "Vladimir-Suzdal",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vladimir-Suzdal",
+    "result": "won"
+   },
+   {
+    "name": "Kiev",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-andrey-bogolyubsky",
+  "type": "event",
+  "title": "Murder of Andrey Bogolyubsky",
+  "time": "1174-07-06",
+  "summary": "Boyars and servants killed Andrey in his palace at Bogolyubovo.",
+  "importance": 5,
+  "location": "bogolyubovo",
+  "participants": [
+   {
+    "key": "andrey-bogolyubsky",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "igors-campaign",
+  "type": "event",
+  "title": "Igor's campaign",
+  "time": "1185-04..1185-05",
+  "summary": "Igor Svyatoslavich raided the Cumans, was surrounded on the steppe and captured by Konchak; he escaped the next year.",
+  "importance": 6,
+  "location": "east-slav-lands",
+  "participants": [
+   {
+    "key": "igor-svyatoslavich",
+    "role": "commander",
+    "side": "Rus'",
+    "outcome": "lost"
+   },
+   {
+    "key": "konchak",
+    "role": "khan",
+    "side": "Cumans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rus'",
+    "result": "lost"
+   },
+   {
+    "name": "Cumans",
+    "result": "won"
+   }
+  ],
+  "things": [
+   {
+    "key": "lay-of-igors-campaign",
+    "role": "poem"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-didgori",
+  "type": "event",
+  "title": "Battle of Didgori",
+  "time": "1121-08-19",
+  "summary": "David IV with Georgians and Kipchak mercenaries routed a much larger Seljuk coalition.",
+  "importance": 7,
+  "location": "didgori",
+  "participants": [
+   {
+    "key": "david-iv-the-builder",
+    "role": "commander",
+    "side": "Georgians",
+    "outcome": "won"
+   },
+   {
+    "key": "demetrius-i-of-georgia",
+    "role": "commander",
+    "side": "Georgians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Georgians",
+    "result": "won",
+    "forces": 55000
+   },
+   {
+    "name": "Seljuk coalition",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "georgian-capture-of-tbilisi",
+  "type": "event",
+  "title": "Georgian capture of Tbilisi",
+  "time": "1122",
+  "summary": "David IV took Tbilisi from its Muslim emirs and made it his capital.",
+  "importance": 6,
+  "location": "tbilisi",
+  "participants": [
+   {
+    "key": "david-iv-the-builder",
+    "role": "conqueror",
+    "side": "Georgians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Georgians",
+    "result": "won"
+   },
+   {
+    "name": "Emirate of Tbilisi",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "battle-of-didgori"
+  ]
+ },
+ {
+  "key": "battle-of-shamkor",
+  "type": "event",
+  "title": "Battle of Shamkor",
+  "time": "1195-06-08",
+  "summary": "David Soslan defeated the Eldiguzid atabeg Abu Bakr.",
+  "importance": 5,
+  "location": "caucasus",
+  "participants": [
+   {
+    "key": "david-soslan",
+    "role": "commander",
+    "side": "Georgians",
+    "outcome": "won"
+   },
+   {
+    "key": "tamar-of-georgia",
+    "role": "queen",
+    "side": "Georgians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Georgians",
+    "result": "won"
+   },
+   {
+    "name": "Eldiguzids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-vardzia",
+  "type": "event",
+  "title": "Building of Vardzia",
+  "time": "1185..1200",
+  "summary": "Tamar had the cave monastery of Vardzia cut into a cliff in southern Georgia.",
+  "importance": 5,
+  "location": "vardzia",
+  "participants": [
+   {
+    "key": "tamar-of-georgia",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-bremule",
+  "type": "event",
+  "title": "Battle of Brémule",
+  "time": "1119-08-27",
+  "summary": "Henry I routed Louis VI in Normandy.",
+  "importance": 5,
+  "location": "normandy",
+  "participants": [
+   {
+    "key": "henry-i-of-england",
+    "role": "commander",
+    "side": "Anglo-Normans",
+    "outcome": "won"
+   },
+   {
+    "key": "louis-vi",
+    "role": "commander",
+    "side": "French",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Anglo-Normans",
+    "result": "won"
+   },
+   {
+    "name": "French",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "wreck-of-the-white-ship",
+  "type": "event",
+  "title": "Wreck of the White Ship",
+  "time": "1120-12-02",
+  "summary": "The White Ship, carrying Henry I's heir William Adelin and many young nobles, struck a rock leaving Barfleur; almost all drowned.",
+  "importance": 7,
+  "location": "normandy",
+  "participants": [
+   {
+    "key": "william-adelin",
+    "role": "drowned"
+   },
+   {
+    "key": "henry-i-of-england",
+    "role": "father"
+   }
+  ]
+ },
+ {
+  "key": "stephen-seizes-the-crown",
+  "type": "event",
+  "title": "Coronation of Stephen",
+  "time": "1135-12-29",
+  "summary": "Stephen hurried from Boulogne to London on Henry I's death and was crowned, breaking his oath to support Matilda.",
+  "importance": 6,
+  "location": "westminster-abbey",
+  "participants": [
+   {
+    "key": "stephen-of-england",
+    "role": "crowned"
+   },
+   {
+    "key": "henry-of-blois",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "the-anarchy-war",
+  "type": "event",
+  "title": "The Anarchy (English civil war)",
+  "time": "1138..1153-11-13",
+  "summary": "War between Stephen and Matilda's party, with barons building castles and changing sides, until the Treaty of Wallingford.",
+  "importance": 8,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "stephen-of-england",
+    "role": "king",
+    "side": "Stephen",
+    "outcome": "draw"
+   },
+   {
+    "key": "matilda-empress",
+    "role": "claimant",
+    "side": "Matilda",
+    "outcome": "draw"
+   },
+   {
+    "key": "robert-of-gloucester",
+    "role": "commander",
+    "side": "Matilda",
+    "outcome": "draw"
+   },
+   {
+    "key": "henry-ii-of-england",
+    "role": "heir",
+    "side": "Matilda",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Stephen",
+    "result": "draw"
+   },
+   {
+    "name": "Matilda",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-standard",
+  "type": "event",
+  "title": "Battle of the Standard",
+  "time": "1138-08-29",
+  "summary": "The northern English levies, gathered around a cart bearing church banners, routed David I's Scottish invasion near Northallerton.",
+  "importance": 6,
+  "location": "northallerton",
+  "participants": [
+   {
+    "key": "david-i-of-scotland",
+    "role": "commander",
+    "side": "Scots",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English",
+    "result": "won"
+   },
+   {
+    "name": "Scots",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lincoln-1141",
+  "type": "event",
+  "title": "Battle of Lincoln",
+  "time": "1141-02-09",
+  "summary": "Robert of Gloucester defeated and captured Stephen, who was held at Bristol until exchanged for Robert in November.",
+  "importance": 6,
+  "location": "lincoln",
+  "parent": "the-anarchy-war",
+  "participants": [
+   {
+    "key": "robert-of-gloucester",
+    "role": "commander",
+    "side": "Matilda's party",
+    "outcome": "won"
+   },
+   {
+    "key": "stephen-of-england",
+    "role": "commander",
+    "side": "Royal army",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Matilda's party",
+    "result": "won"
+   },
+   {
+    "name": "Royal army",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-oxford-1142",
+  "type": "event",
+  "title": "Siege of Oxford",
+  "time": "1142-09..1142-12",
+  "summary": "Stephen besieged Matilda in Oxford castle; she escaped across the frozen river in a white cloak.",
+  "importance": 5,
+  "location": "oxford",
+  "parent": "the-anarchy-war",
+  "participants": [
+   {
+    "key": "stephen-of-england",
+    "role": "besieger",
+    "side": "Royal army",
+    "outcome": "won"
+   },
+   {
+    "key": "matilda-empress",
+    "role": "escaped",
+    "side": "Matilda's party",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royal army",
+    "result": "won"
+   },
+   {
+    "name": "Matilda's party",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-wallingford",
+  "type": "event",
+  "title": "Treaty of Wallingford",
+  "time": "1153-11-13",
+  "summary": "Stephen recognised Henry of Anjou as his heir, ending the Anarchy.",
+  "importance": 6,
+  "location": "wallingford",
+  "parent": "the-anarchy-war",
+  "participants": [
+   {
+    "key": "stephen-of-england",
+    "role": "king"
+   },
+   {
+    "key": "henry-ii-of-england",
+    "role": "heir"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-louis-vii-and-eleanor",
+  "type": "event",
+  "title": "Marriage of Louis VII and Eleanor",
+  "time": "1137-08-01",
+  "summary": "The young Louis married Eleanor, heiress of Aquitaine, at Bordeaux.",
+  "importance": 6,
+  "location": "aquitaine",
+  "participants": [
+   {
+    "key": "louis-vii",
+    "role": "groom"
+   },
+   {
+    "key": "eleanor-of-aquitaine",
+    "role": "bride"
+   }
+  ]
+ },
+ {
+  "key": "marriage-of-henry-and-eleanor",
+  "type": "event",
+  "title": "Marriage of Henry of Anjou and Eleanor",
+  "time": "1152-05-25",
+  "summary": "Eight weeks after her marriage to Louis VII was annulled, Eleanor married Henry of Anjou at Poitiers, bringing him Aquitaine.",
+  "importance": 7,
+  "location": "aquitaine",
+  "participants": [
+   {
+    "key": "henry-ii-of-england",
+    "role": "groom"
+   },
+   {
+    "key": "eleanor-of-aquitaine",
+    "role": "bride"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-henry-ii-of-england",
+  "type": "event",
+  "title": "Coronation of Henry II of England",
+  "time": "1154-12-26",
+  "summary": "Henry and Eleanor were crowned at Westminster.",
+  "importance": 6,
+  "location": "westminster-abbey",
+  "participants": [
+   {
+    "key": "henry-ii-of-england",
+    "role": "crowned"
+   },
+   {
+    "key": "eleanor-of-aquitaine",
+    "role": "crowned"
+   }
+  ]
+ },
+ {
+  "key": "laudabiliter",
+  "type": "event",
+  "title": "Laudabiliter",
+  "time": "1155",
+  "summary": "Adrian IV is said to have granted Ireland to Henry II in this bull; its text survives only in Gerald of Wales and its authenticity is disputed.",
+  "importance": 5,
+  "status": "draft",
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-adrian-iv",
+    "role": "pope"
+   },
+   {
+    "key": "henry-ii-of-england",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "constitutions-of-clarendon-1164",
+  "type": "event",
+  "title": "Constitutions of Clarendon",
+  "time": "1164-01",
+  "summary": "Henry II made the bishops swear to the customs of his grandfather; Becket agreed and then repudiated them.",
+  "importance": 6,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "henry-ii-of-england",
+    "role": "king"
+   },
+   {
+    "key": "thomas-becket",
+    "role": "archbishop"
+   }
+  ],
+  "things": [
+   {
+    "key": "constitutions-of-clarendon",
+    "role": "text"
+   }
+  ]
+ },
+ {
+  "key": "becket-exile",
+  "type": "event",
+  "title": "Exile of Thomas Becket",
+  "time": "1164-11..1170-12-08",
+  "summary": "Condemned at Northampton, Becket fled to France and spent six years at Pontigny and Sens.",
+  "importance": 6,
+  "location": "northern-gaul",
+  "participants": [
+   {
+    "key": "thomas-becket",
+    "role": "exile"
+   },
+   {
+    "key": "louis-vii",
+    "role": "protector"
+   },
+   {
+    "key": "henry-ii-of-england",
+    "role": "king"
+   }
+  ],
+  "causes": [
+   "constitutions-of-clarendon-1164"
+  ]
+ },
+ {
+  "key": "assize-of-clarendon-1166",
+  "type": "event",
+  "title": "Assize of Clarendon",
+  "time": "1166",
+  "summary": "Henry II ordered juries of twelve men in every hundred to report suspected robbers and murderers to the royal justices.",
+  "importance": 6,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "henry-ii-of-england",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "assize-of-clarendon",
+    "role": "ordinance"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-thomas-becket",
+  "type": "event",
+  "title": "Murder of Thomas Becket",
+  "time": "1171-01-05",
+  "summary": "Four knights, after Henry II's angry words, killed Archbishop Becket in Canterbury Cathedral.",
+  "importance": 9,
+  "location": "canterbury-cathedral",
+  "participants": [
+   {
+    "key": "thomas-becket",
+    "role": "victim"
+   },
+   {
+    "key": "henry-ii-of-england",
+    "role": "king"
+   }
+  ],
+  "causes": [
+   "becket-exile"
+  ],
+  "body": "After six years in exile, [[thomas-becket]] made an uneasy peace with [[henry-ii-of-england]] in July 1170 and landed in England on 1 December. He at once excommunicated the bishops who had crowned [[henry-the-young-king]] in his absence.\n\nAt Christmas in Normandy the king, hearing of this, burst out against the 'miserable drones and traitors' of his household who let him be mocked by a low-born clerk. Four knights, Reginald FitzUrse, Hugh de Morville, William de Tracy and Richard le Breton, crossed the Channel.\n\nOn the afternoon of 29 December they confronted Becket in the archbishop's palace and then followed him into the cathedral, where the monks were singing vespers. Refusing to flee or to lift the excommunications, Becket was cut down near the altar of Saint Benedict; the crown of his head was sliced off.\n\nMiracles were reported within days. Becket was canonised in 1173, Henry did penance at his tomb in 1174, and Canterbury became the greatest pilgrimage shrine in England."
+ },
+ {
+  "key": "norman-invasion-of-ireland",
+  "type": "event",
+  "title": "Anglo-Norman invasion of Ireland",
+  "time": "1169-05..1171",
+  "summary": "Cambro-Norman knights hired by Diarmait Mac Murchada took Wexford, Waterford and Dublin; Strongbow married Diarmait's daughter and became his heir.",
+  "importance": 7,
+  "location": "dublin",
+  "participants": [
+   {
+    "key": "dermot-macmurrough",
+    "role": "king",
+    "side": "Leinster and Normans",
+    "outcome": "won"
+   },
+   {
+    "key": "strongbow",
+    "role": "commander",
+    "side": "Leinster and Normans",
+    "outcome": "won"
+   },
+   {
+    "key": "rory-oconnor",
+    "role": "high king",
+    "side": "Irish",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Leinster and Normans",
+    "result": "won"
+   },
+   {
+    "name": "Irish",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-dublin-1170",
+  "type": "event",
+  "title": "Capture of Dublin",
+  "time": "1170-09-28",
+  "summary": "Strongbow and Diarmait stormed Dublin while its Norse king negotiated.",
+  "importance": 6,
+  "location": "dublin",
+  "parent": "norman-invasion-of-ireland",
+  "participants": [
+   {
+    "key": "strongbow",
+    "role": "commander",
+    "side": "Normans",
+    "outcome": "won"
+   },
+   {
+    "key": "dermot-macmurrough",
+    "role": "king",
+    "side": "Normans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Normans",
+    "result": "won"
+   },
+   {
+    "name": "Norse of Dublin",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "kingdom-of-dublin"
+  ]
+ },
+ {
+  "key": "marriage-of-strongbow-and-aoife",
+  "type": "event",
+  "title": "Marriage of Strongbow and Aoife",
+  "time": "1170-08",
+  "summary": "Strongbow married Aoife at Waterford, the day after its capture.",
+  "importance": 5,
+  "location": "waterford",
+  "parent": "norman-invasion-of-ireland",
+  "participants": [
+   {
+    "key": "strongbow",
+    "role": "groom"
+   },
+   {
+    "key": "aoife-of-leinster",
+    "role": "bride"
+   },
+   {
+    "key": "dermot-macmurrough",
+    "role": "father"
+   }
+  ]
+ },
+ {
+  "key": "henry-ii-in-ireland",
+  "type": "event",
+  "title": "Henry II in Ireland",
+  "time": "1171-10-24..1172-04-24",
+  "summary": "Henry II landed at Waterford with a large army to curb Strongbow; most Irish kings submitted to him.",
+  "importance": 6,
+  "location": "waterford",
+  "participants": [
+   {
+    "key": "henry-ii-of-england",
+    "role": "king"
+   },
+   {
+    "key": "strongbow",
+    "role": "lord of Leinster"
+   }
+  ],
+  "starts": [
+   "lordship-of-ireland"
+  ],
+  "causes": [
+   "norman-invasion-of-ireland"
+  ]
+ },
+ {
+  "key": "great-revolt-1173",
+  "type": "event",
+  "title": "Revolt of 1173-1174",
+  "time": "1173-04..1174-10-07",
+  "summary": "Henry the Young King, his brothers Richard and Geoffrey, Eleanor, Louis VII and William the Lion rose against Henry II, who beat them all.",
+  "importance": 7,
+  "location": "normandy",
+  "participants": [
+   {
+    "key": "henry-ii-of-england",
+    "role": "king",
+    "side": "Henry II",
+    "outcome": "won"
+   },
+   {
+    "key": "henry-the-young-king",
+    "role": "rebel",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "richard-i-of-england",
+    "role": "rebel",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "eleanor-of-aquitaine",
+    "role": "rebel",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "louis-vii",
+    "role": "ally",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "william-the-lion",
+    "role": "ally",
+    "side": "Rebels",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Henry II",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "penance-of-henry-ii",
+  "type": "event",
+  "title": "Penance of Henry II at Canterbury",
+  "time": "1174-07-19",
+  "summary": "Henry walked barefoot to Becket's tomb and was scourged by the monks; the next day William the Lion was captured.",
+  "importance": 6,
+  "location": "canterbury-cathedral",
+  "parent": "great-revolt-1173",
+  "participants": [
+   {
+    "key": "henry-ii-of-england",
+    "role": "penitent"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-alnwick-1174",
+  "type": "event",
+  "title": "Battle of Alnwick",
+  "time": "1174-07-20",
+  "summary": "Northern barons surprised and captured William the Lion in the mist at Alnwick.",
+  "importance": 5,
+  "location": "northumbria-region",
+  "parent": "great-revolt-1173",
+  "participants": [
+   {
+    "key": "william-the-lion",
+    "role": "commander",
+    "side": "Scots",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English",
+    "result": "won"
+   },
+   {
+    "name": "Scots",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-falaise",
+  "type": "event",
+  "title": "Treaty of Falaise",
+  "time": "1174-12",
+  "summary": "William the Lion did homage for Scotland and handed over castles to win his freedom.",
+  "importance": 6,
+  "location": "falaise",
+  "participants": [
+   {
+    "key": "william-the-lion",
+    "role": "vassal"
+   },
+   {
+    "key": "henry-ii-of-england",
+    "role": "overlord"
+   }
+  ],
+  "causes": [
+   "battle-of-alnwick-1174"
+  ]
+ },
+ {
+  "key": "treaty-of-windsor-1175",
+  "type": "event",
+  "title": "Treaty of Windsor",
+  "time": "1175-10-13",
+  "summary": "Rory O'Connor recognised Henry II as lord of Ireland outside Leinster, Meath and the Norse towns.",
+  "importance": 5,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "henry-ii-of-england",
+    "role": "king"
+   },
+   {
+    "key": "rory-oconnor",
+    "role": "high king"
+   }
+  ]
+ },
+ {
+  "key": "eisteddfod-of-cardigan",
+  "type": "event",
+  "title": "Eisteddfod at Cardigan",
+  "time": "1176",
+  "summary": "The Lord Rhys held a contest of poets and musicians at his castle in Cardigan, the first recorded eisteddfod.",
+  "importance": 5,
+  "location": "wales",
+  "participants": [
+   {
+    "key": "rhys-ap-gruffydd",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "death-of-henry-ii",
+  "type": "event",
+  "title": "Death of Henry II",
+  "time": "1189-07-13",
+  "summary": "Defeated by Richard and Philip II, Henry died at Chinon, cursing his sons.",
+  "importance": 6,
+  "location": "chinon",
+  "participants": [
+   {
+    "key": "henry-ii-of-england",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-richard-i",
+  "type": "event",
+  "title": "Coronation of Richard I",
+  "time": "1189-09-10",
+  "summary": "Richard was crowned at Westminster; Jews bringing gifts were attacked and riots spread.",
+  "importance": 6,
+  "location": "westminster-abbey",
+  "participants": [
+   {
+    "key": "richard-i-of-england",
+    "role": "crowned"
+   }
+  ]
+ },
+ {
+  "key": "quitclaim-of-canterbury",
+  "type": "event",
+  "title": "Quitclaim of Canterbury",
+  "time": "1189-12-12",
+  "summary": "Richard released William the Lion from the Treaty of Falaise for 10,000 marks.",
+  "importance": 5,
+  "location": "canterbury",
+  "participants": [
+   {
+    "key": "richard-i-of-england",
+    "role": "king"
+   },
+   {
+    "key": "william-the-lion",
+    "role": "king"
+   }
+  ],
+  "causes": [
+   "treaty-of-falaise"
+  ]
+ },
+ {
+  "key": "massacre-of-the-jews-of-york",
+  "type": "event",
+  "title": "Massacre of the Jews of York",
+  "time": "1190-03-23",
+  "summary": "Besieged by a mob in York castle, the Jews of York killed one another or died in the fire; the survivors were murdered.",
+  "importance": 6,
+  "location": "eboracum"
+ },
+ {
+  "key": "building-of-chateau-gaillard",
+  "type": "event",
+  "title": "Building of Château Gaillard",
+  "time": "1196..1198",
+  "summary": "Richard built the great castle on the Seine at Les Andelys to defend Normandy from Philip II.",
+  "importance": 6,
+  "location": "chateau-gaillard",
+  "participants": [
+   {
+    "key": "richard-i-of-england",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "death-of-richard-i",
+  "type": "event",
+  "title": "Death of Richard I",
+  "time": "1199-04-13",
+  "summary": "Richard died of a crossbow wound received while besieging the castle of Châlus-Chabrol in the Limousin.",
+  "importance": 7,
+  "location": "aquitaine",
+  "participants": [
+   {
+    "key": "richard-i-of-england",
+    "role": "deceased"
+   },
+   {
+    "key": "eleanor-of-aquitaine",
+    "role": "mother"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-melrose-abbey",
+  "type": "event",
+  "title": "Founding of Melrose Abbey",
+  "time": "1136",
+  "summary": "David I founded the Cistercian abbey of Melrose.",
+  "importance": 4,
+  "location": "melrose",
+  "participants": [
+   {
+    "key": "david-i-of-scotland",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ucles",
+  "type": "event",
+  "title": "Battle of Uclés",
+  "time": "1108-06-05",
+  "summary": "An Almoravid army destroyed a Castilian force; Alfonso VI's only son Sancho was killed.",
+  "importance": 5,
+  "location": "castile",
+  "participants": [
+   {
+    "key": "ali-ibn-yusuf",
+    "role": "emir",
+    "side": "Almoravids",
+    "outcome": "won"
+   },
+   {
+    "key": "alfonso-vi",
+    "role": "king",
+    "side": "Castilians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Almoravids",
+    "result": "won"
+   },
+   {
+    "name": "Castilians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "almoravid-capture-of-zaragoza",
+  "type": "event",
+  "title": "Almoravid capture of Zaragoza",
+  "time": "1110-06-07",
+  "summary": "The Almoravids took Zaragoza, ending the last free taifa.",
+  "importance": 5,
+  "location": "caesaraugusta",
+  "participants": [
+   {
+    "key": "ali-ibn-yusuf",
+    "role": "emir",
+    "side": "Almoravids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Almoravids",
+    "result": "won"
+   },
+   {
+    "name": "Hudids",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "taifa-of-zaragoza"
+  ]
+ },
+ {
+  "key": "conquest-of-zaragoza-1118",
+  "type": "event",
+  "title": "Aragonese conquest of Zaragoza",
+  "time": "1118-05-29..1118-12-25",
+  "summary": "Alfonso the Battler, with French crusaders, took Zaragoza after a seven-month siege and made it his capital.",
+  "importance": 7,
+  "location": "caesaraugusta",
+  "participants": [
+   {
+    "key": "alfonso-i-of-aragon",
+    "role": "commander",
+    "side": "Aragonese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aragonese",
+    "result": "won"
+   },
+   {
+    "name": "Almoravids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-cutanda",
+  "type": "event",
+  "title": "Battle of Cutanda",
+  "time": "1120-06-24",
+  "summary": "Alfonso I crushed an Almoravid army sent to retake Zaragoza.",
+  "importance": 5,
+  "location": "celtiberia",
+  "participants": [
+   {
+    "key": "alfonso-i-of-aragon",
+    "role": "commander",
+    "side": "Aragonese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aragonese",
+    "result": "won"
+   },
+   {
+    "name": "Almoravids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-fraga",
+  "type": "event",
+  "title": "Battle of Fraga",
+  "time": "1134-07-24",
+  "summary": "The Almoravids routed Alfonso I besieging Fraga; he died weeks later, leaving his kingdom to the military orders.",
+  "importance": 5,
+  "location": "aragon-region",
+  "participants": [
+   {
+    "key": "alfonso-i-of-aragon",
+    "role": "commander",
+    "side": "Aragonese",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Almoravids",
+    "result": "won"
+   },
+   {
+    "name": "Aragonese",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "union-of-aragon-and-barcelona",
+  "type": "event",
+  "title": "Union of Aragon and Barcelona",
+  "time": "1137-08-18",
+  "summary": "At Barbastro Ramiro II betrothed his infant daughter Petronilla to Count Ramon Berenguer IV and handed him the kingdom, creating the Crown of Aragon.",
+  "importance": 7,
+  "location": "barbastro",
+  "participants": [
+   {
+    "key": "ramiro-ii-of-aragon",
+    "role": "king"
+   },
+   {
+    "key": "ramon-berenguer-iv",
+    "role": "count"
+   },
+   {
+    "key": "petronilla-of-aragon",
+    "role": "betrothed"
+   }
+  ]
+ },
+ {
+  "key": "imperial-coronation-of-alfonso-vii",
+  "type": "event",
+  "title": "Imperial coronation of Alfonso VII",
+  "time": "1135-06-02",
+  "summary": "Alfonso VII was crowned 'emperor of all Spain' at León.",
+  "importance": 5,
+  "location": "leon",
+  "participants": [
+   {
+    "key": "alfonso-vii",
+    "role": "crowned"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-sao-mamede",
+  "type": "event",
+  "title": "Battle of São Mamede",
+  "time": "1128-07-01",
+  "summary": "Afonso Henriques defeated his mother Teresa and her Galician favourite and took power in Portugal.",
+  "importance": 5,
+  "location": "portugal-region",
+  "participants": [
+   {
+    "key": "afonso-henriques",
+    "role": "commander",
+    "side": "Afonso",
+    "outcome": "won"
+   },
+   {
+    "key": "teresa-of-portugal",
+    "role": "countess",
+    "side": "Teresa",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Afonso",
+    "result": "won"
+   },
+   {
+    "name": "Teresa",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ourique",
+  "type": "event",
+  "title": "Battle of Ourique",
+  "time": "1139-08-01",
+  "summary": "Afonso Henriques defeated an Almoravid force; tradition says his men then hailed him as king.",
+  "importance": 7,
+  "location": "ourique",
+  "participants": [
+   {
+    "key": "afonso-henriques",
+    "role": "commander",
+    "side": "Portuguese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portuguese",
+    "result": "won"
+   },
+   {
+    "name": "Almoravids",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "kingdom-of-portugal"
+  ]
+ },
+ {
+  "key": "treaty-of-zamora",
+  "type": "event",
+  "title": "Treaty of Zamora",
+  "time": "1143-10-12",
+  "summary": "Alfonso VII recognised Afonso Henriques's royal title.",
+  "importance": 6,
+  "location": "zamora",
+  "participants": [
+   {
+    "key": "alfonso-vii",
+    "role": "emperor"
+   },
+   {
+    "key": "afonso-henriques",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-santarem",
+  "type": "event",
+  "title": "Capture of Santarém",
+  "time": "1147-03-22",
+  "summary": "Afonso Henriques took Santarém by a night assault.",
+  "importance": 5,
+  "location": "santarem",
+  "participants": [
+   {
+    "key": "afonso-henriques",
+    "role": "commander",
+    "side": "Portuguese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portuguese",
+    "result": "won"
+   },
+   {
+    "name": "Almoravids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-almeria-1147",
+  "type": "event",
+  "title": "Capture of Almería",
+  "time": "1147-10-24",
+  "summary": "Alfonso VII, Ramon Berenguer IV and the Genoese took Almería, the great port of al-Andalus; the Almohads retook it in 1157.",
+  "importance": 6,
+  "location": "almeria",
+  "participants": [
+   {
+    "key": "alfonso-vii",
+    "role": "commander",
+    "side": "Christians",
+    "outcome": "won"
+   },
+   {
+    "key": "ramon-berenguer-iv",
+    "role": "commander",
+    "side": "Christians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Christians",
+    "result": "won"
+   },
+   {
+    "name": "Almería",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-tortosa",
+  "type": "event",
+  "title": "Capture of Tortosa",
+  "time": "1149-01-06",
+  "summary": "Ramon Berenguer IV with Genoese and crusaders took Tortosa at the mouth of the Ebro.",
+  "importance": 5,
+  "location": "tortosa",
+  "participants": [
+   {
+    "key": "ramon-berenguer-iv",
+    "role": "commander",
+    "side": "Catalans",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Catalans",
+    "result": "won"
+   },
+   {
+    "name": "Tortosa",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-order-of-calatrava",
+  "type": "event",
+  "title": "Founding of the Order of Calatrava",
+  "time": "1158",
+  "summary": "Abbot Raymond of Fitero and the monk Diego Velázquez took over the defence of Calatrava when the Templars gave it up.",
+  "importance": 5,
+  "location": "calatrava",
+  "participants": [
+   {
+    "key": "sancho-iii-of-castile",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-order-of-santiago",
+  "type": "event",
+  "title": "Founding of the Order of Santiago",
+  "time": "1170",
+  "summary": "Knights of Cáceres formed a brotherhood under the patronage of Saint James, recognised by the pope in 1175.",
+  "importance": 5,
+  "location": "leon",
+  "participants": [
+   {
+    "key": "ferdinand-ii-of-leon",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "capture-of-cuenca",
+  "type": "event",
+  "title": "Capture of Cuenca",
+  "time": "1177-09-28",
+  "summary": "Alfonso VIII took Cuenca after a nine-month siege.",
+  "importance": 5,
+  "location": "cuenca",
+  "participants": [
+   {
+    "key": "alfonso-viii",
+    "role": "commander",
+    "side": "Castilians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Castilians",
+    "result": "won"
+   },
+   {
+    "name": "Almohads",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "manifestis-probatum",
+  "type": "event",
+  "title": "Manifestis probatum",
+  "time": "1179-05-30",
+  "summary": "Alexander III's bull recognised Afonso Henriques as king of Portugal.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-alexander-iii",
+    "role": "pope"
+   },
+   {
+    "key": "afonso-henriques",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-santarem-1184",
+  "type": "event",
+  "title": "Siege of Santarém",
+  "time": "1184-06..1184-07",
+  "summary": "The Almohad caliph Abu Ya'qub besieged Santarém and was mortally wounded.",
+  "importance": 5,
+  "location": "santarem",
+  "participants": [
+   {
+    "key": "abu-yaqub-yusuf",
+    "role": "besieger",
+    "side": "Almohads",
+    "outcome": "lost"
+   },
+   {
+    "key": "afonso-henriques",
+    "role": "king",
+    "side": "Portuguese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Portuguese",
+    "result": "won"
+   },
+   {
+    "name": "Almohads",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "cortes-of-leon-1188",
+  "type": "event",
+  "title": "Cortes of León",
+  "time": "1188",
+  "summary": "Alfonso IX summoned bishops, nobles and elected townsmen and promised not to make war or peace without their counsel, the first parliament with commoners in Europe.",
+  "importance": 6,
+  "location": "leon",
+  "participants": [
+   {
+    "key": "alfonso-ix-of-leon",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-alarcos",
+  "type": "event",
+  "title": "Battle of Alarcos",
+  "time": "1195-07-25",
+  "summary": "The Almohad caliph al-Mansur destroyed Alfonso VIII's army before its allies arrived.",
+  "importance": 7,
+  "location": "alarcos",
+  "participants": [
+   {
+    "key": "yaqub-al-mansur",
+    "role": "commander",
+    "side": "Almohads",
+    "outcome": "won"
+   },
+   {
+    "key": "alfonso-viii",
+    "role": "commander",
+    "side": "Castilians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Almohads",
+    "result": "won"
+   },
+   {
+    "name": "Castilians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "ibn-tumart-proclaimed-mahdi",
+  "type": "event",
+  "title": "Ibn Tumart proclaimed Mahdi",
+  "time": "1121",
+  "summary": "In the Anti-Atlas Ibn Tumart's followers recognised him as the Mahdi, beginning the Almohad movement.",
+  "importance": 7,
+  "location": "atlas-mountains",
+  "participants": [
+   {
+    "key": "ibn-tumart",
+    "role": "Mahdi"
+   },
+   {
+    "key": "abd-al-mumin",
+    "role": "disciple"
+   }
+  ],
+  "starts": [
+   "almohad-caliphate"
+  ]
+ },
+ {
+  "key": "battle-of-al-buhayra",
+  "type": "event",
+  "title": "Battle of al-Buhayra",
+  "time": "1130-05",
+  "summary": "The Almoravids routed the Almohads besieging Marrakesh; Ibn Tumart died months later.",
+  "importance": 5,
+  "location": "marrakesh",
+  "participants": [
+   {
+    "key": "ali-ibn-yusuf",
+    "role": "emir",
+    "side": "Almoravids",
+    "outcome": "won"
+   },
+   {
+    "key": "abd-al-mumin",
+    "role": "commander",
+    "side": "Almohads",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Almoravids",
+    "result": "won"
+   },
+   {
+    "name": "Almohads",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "almohad-conquest-of-marrakesh",
+  "type": "event",
+  "title": "Almohad conquest of Marrakesh",
+  "time": "1147-03..1147-04",
+  "summary": "Abd al-Mu'min took Marrakesh after a long siege and killed the last Almoravid emir, the boy Ishaq.",
+  "importance": 7,
+  "location": "marrakesh",
+  "participants": [
+   {
+    "key": "abd-al-mumin",
+    "role": "commander",
+    "side": "Almohads",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Almohads",
+    "result": "won"
+   },
+   {
+    "name": "Almoravids",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "almoravid-empire"
+  ]
+ },
+ {
+  "key": "norman-conquest-of-mahdia",
+  "type": "event",
+  "title": "Norman conquest of Mahdia",
+  "time": "1148-06-29",
+  "summary": "George of Antioch took Mahdia for Roger II; the Zirid emir fled to the Almohads.",
+  "importance": 6,
+  "location": "mahdia",
+  "participants": [
+   {
+    "key": "george-of-antioch",
+    "role": "admiral",
+    "side": "Normans",
+    "outcome": "won"
+   },
+   {
+    "key": "al-hasan-ibn-ali-zirid",
+    "role": "emir",
+    "side": "Zirids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Normans",
+    "result": "won"
+   },
+   {
+    "name": "Zirids",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "zirid-emirate"
+  ]
+ },
+ {
+  "key": "almohad-conquest-of-ifriqiya",
+  "type": "event",
+  "title": "Almohad conquest of Ifriqiya",
+  "time": "1159..1160-01-18",
+  "summary": "Abd al-Mu'min marched east, took Tunis and retook Mahdia from the Normans.",
+  "importance": 6,
+  "location": "ifriqiya",
+  "participants": [
+   {
+    "key": "abd-al-mumin",
+    "role": "commander",
+    "side": "Almohads",
+    "outcome": "won"
+   },
+   {
+    "key": "william-i-of-sicily",
+    "role": "king",
+    "side": "Normans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Almohads",
+    "result": "won"
+   },
+   {
+    "name": "Normans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-giralda",
+  "type": "event",
+  "title": "Building of the great mosque of Seville",
+  "time": "1172..1198",
+  "summary": "Abu Ya'qub Yusuf built a great mosque at Seville, whose minaret, the Giralda, was finished under al-Mansur in 1198.",
+  "importance": 6,
+  "location": "seville",
+  "participants": [
+   {
+    "key": "abu-yaqub-yusuf",
+    "role": "builder"
+   },
+   {
+    "key": "yaqub-al-mansur",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "exile-of-averroes",
+  "type": "event",
+  "title": "Disgrace of Averroes",
+  "time": "1195",
+  "summary": "Al-Mansur, seeking the support of the jurists, banished Averroes to Lucena and burned his books; he was recalled shortly before his death.",
+  "importance": 6,
+  "location": "cordoba",
+  "participants": [
+   {
+    "key": "averroes",
+    "role": "exiled"
+   },
+   {
+    "key": "yaqub-al-mansur",
+    "role": "caliph"
+   }
+  ]
+ },
+ {
+  "key": "maimonides-flees-to-egypt",
+  "type": "event",
+  "title": "Maimonides settles in Egypt",
+  "time": "1165..1168",
+  "summary": "Driven from al-Andalus by Almohad persecution, Maimonides's family went to Fez, the Land of Israel and finally Fustat.",
+  "importance": 5,
+  "location": "fustat",
+  "participants": [
+   {
+    "key": "maimonides",
+    "role": "refugee"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-roger-ii",
+  "type": "event",
+  "title": "Coronation of Roger II",
+  "time": "1131-01-01",
+  "summary": "Roger II was crowned king of Sicily in Palermo cathedral with a crown granted by the antipope Anacletus II.",
+  "importance": 8,
+  "location": "panormus",
+  "participants": [
+   {
+    "key": "roger-ii-of-sicily",
+    "role": "crowned"
+   }
+  ],
+  "starts": [
+   "kingdom-of-sicily"
+  ]
+ },
+ {
+  "key": "treaty-of-mignano",
+  "type": "event",
+  "title": "Treaty of Mignano",
+  "time": "1139-08-01",
+  "summary": "Captured by Roger's son at Galluccio, Innocent II recognised Roger as king.",
+  "importance": 6,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "pope-innocent-ii",
+    "role": "pope"
+   },
+   {
+    "key": "roger-ii-of-sicily",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "assizes-of-ariano-1140",
+  "type": "event",
+  "title": "Assizes of Ariano",
+  "time": "c.1140",
+  "summary": "Roger II issued laws for the whole kingdom.",
+  "importance": 5,
+  "location": "samnium",
+  "participants": [
+   {
+    "key": "roger-ii-of-sicily",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "assizes-of-ariano",
+    "role": "laws"
+   }
+  ]
+ },
+ {
+  "key": "book-of-roger-finished",
+  "type": "event",
+  "title": "Completion of the Book of Roger",
+  "time": "1154-01",
+  "summary": "Al-Idrisi finished his geography, weeks before Roger's death.",
+  "importance": 6,
+  "location": "panormus",
+  "participants": [
+   {
+    "key": "al-idrisi",
+    "role": "author"
+   },
+   {
+    "key": "roger-ii-of-sicily",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "book-of-roger",
+    "role": "book"
+   }
+  ]
+ },
+ {
+  "key": "building-of-monreale",
+  "type": "event",
+  "title": "Building of Monreale cathedral",
+  "time": "1174..1189",
+  "summary": "William II built the cathedral and abbey of Monreale above Palermo, covered with golden mosaics.",
+  "importance": 6,
+  "location": "monreale",
+  "participants": [
+   {
+    "key": "william-ii-of-sicily",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-al-mustarshid",
+  "type": "event",
+  "title": "Murder of al-Mustarshid",
+  "time": "1135-09-05",
+  "summary": "The caliph, captured by Sultan Mas'ud, was killed in his tent by Nizari Assassins near Maragha.",
+  "importance": 5,
+  "location": "iranian-plateau",
+  "participants": [
+   {
+    "key": "al-mustarshid",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "yelu-dashi-proclaimed-gurkhan",
+  "type": "event",
+  "title": "Yelü Dashi proclaimed gurkhan",
+  "time": "1132",
+  "summary": "Yelü Dashi, gathering Khitan and other followers in the west, took the title gurkhan and founded the Qara Khitai.",
+  "importance": 6,
+  "location": "balasagun",
+  "participants": [
+   {
+    "key": "yelu-dashi",
+    "role": "proclaimed"
+   }
+  ],
+  "starts": [
+   "qara-khitai"
+  ]
+ },
+ {
+  "key": "battle-of-qatwan",
+  "type": "event",
+  "title": "Battle of Qatwan",
+  "time": "1141-09-16",
+  "summary": "The Qara Khitai of Yelü Dashi crushed Sanjar's army near Samarkand, taking Transoxiana; the news may have fed the legend of Prester John.",
+  "importance": 8,
+  "location": "qatwan",
+  "participants": [
+   {
+    "key": "yelu-dashi",
+    "role": "commander",
+    "side": "Qara Khitai",
+    "outcome": "won"
+   },
+   {
+    "key": "sanjar",
+    "role": "commander",
+    "side": "Seljuks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Qara Khitai",
+    "result": "won"
+   },
+   {
+    "name": "Seljuks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-ghazni",
+  "type": "event",
+  "title": "Burning of Ghazni",
+  "time": "1150",
+  "summary": "Ala al-Din Husayn of Ghor took Ghazni and burned it for seven days in revenge for his brothers.",
+  "importance": 6,
+  "location": "ghazni",
+  "participants": [
+   {
+    "key": "ala-al-din-husayn",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "won"
+   },
+   {
+    "key": "bahram-shah-of-ghazni",
+    "role": "sultan",
+    "side": "Ghaznavids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghurids",
+    "result": "won"
+   },
+   {
+    "name": "Ghaznavids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "oghuz-revolt-1153",
+  "type": "event",
+  "title": "Oghuz capture of Sanjar",
+  "time": "1153..1156",
+  "summary": "Oghuz tribesmen in Khorasan defeated and captured Sanjar and plundered Merv and Nishapur.",
+  "importance": 5,
+  "location": "khorasan",
+  "participants": [
+   {
+    "key": "sanjar",
+    "role": "captive"
+   }
+  ]
+ },
+ {
+  "key": "death-of-sanjar",
+  "type": "event",
+  "title": "Death of Sanjar",
+  "time": "1157-05-15",
+  "summary": "Sanjar died at Merv soon after escaping; Seljuk power in the east ended.",
+  "importance": 6,
+  "location": "merv",
+  "participants": [
+   {
+    "key": "sanjar",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "caliph-defends-baghdad-1157",
+  "type": "event",
+  "title": "Siege of Baghdad",
+  "time": "1157",
+  "summary": "The caliph al-Muqtafi held Baghdad against the Seljuk sultan Muhammad, restoring the caliph's power in Iraq.",
+  "importance": 5,
+  "location": "baghdad",
+  "participants": [
+   {
+    "key": "al-muqtafi",
+    "role": "defender",
+    "side": "Caliphate",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Caliphate",
+    "result": "won"
+   },
+   {
+    "name": "Seljuks of Iraq",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "nur-al-din-hospital",
+  "type": "event",
+  "title": "Founding of Nur al-Din's hospital",
+  "time": "1154",
+  "summary": "Nur al-Din founded the great hospital (bimaristan) of Damascus.",
+  "importance": 5,
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "nur-al-din-zengi",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "proclamation-of-the-qiyama",
+  "type": "event",
+  "title": "Proclamation of the Resurrection at Alamut",
+  "time": "1164-08-15",
+  "summary": "Hasan II announced to the Nizaris that the Day of Resurrection had come and the outward law was lifted.",
+  "importance": 6,
+  "location": "alamut",
+  "participants": [
+   {
+    "key": "hasan-ii-alamut",
+    "role": "proclaimer"
+   }
+  ]
+ },
+ {
+  "key": "aleppo-earthquake-1138",
+  "type": "event",
+  "title": "Aleppo earthquake",
+  "time": "1138-10-18",
+  "summary": "One of the deadliest earthquakes recorded struck northern Syria, ruining Aleppo and the castle of Harim.",
+  "importance": 6,
+  "location": "aleppo"
+ },
+ {
+  "key": "syrian-earthquake-1170",
+  "type": "event",
+  "title": "Syrian earthquake of 1170",
+  "time": "1170-07-06",
+  "summary": "An earthquake damaged cities from Aleppo to Tripoli on both sides of the frontier.",
+  "importance": 5,
+  "location": "syria"
+ },
+ {
+  "key": "tekish-defeats-toghrul-iii",
+  "type": "event",
+  "title": "Battle of Rayy",
+  "time": "1194-03-26",
+  "summary": "Tekish of Khwarazm defeated and killed Toghrul III, ending the Seljuk sultanate in Iran.",
+  "importance": 6,
+  "location": "rayy",
+  "participants": [
+   {
+    "key": "tekish",
+    "role": "commander",
+    "side": "Khwarazmians",
+    "outcome": "won"
+   },
+   {
+    "key": "toghrul-iii",
+    "role": "commander",
+    "side": "Seljuks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khwarazmians",
+    "result": "won"
+   },
+   {
+    "name": "Seljuks",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "seljuk-empire"
+  ]
+ },
+ {
+  "key": "execution-of-suhrawardi",
+  "type": "event",
+  "title": "Execution of Suhrawardi",
+  "time": "1191-08-05",
+  "summary": "The philosopher Suhrawardi was put to death at Aleppo for heresy on Saladin's orders.",
+  "importance": 5,
+  "location": "aleppo",
+  "participants": [
+   {
+    "key": "suhrawardi",
+    "role": "executed"
+   },
+   {
+    "key": "saladin",
+    "role": "ordered"
+   }
+  ]
+ },
+ {
+  "key": "ghurid-capture-of-lahore",
+  "type": "event",
+  "title": "Ghurid capture of Lahore",
+  "time": "1186",
+  "summary": "Muhammad of Ghor took Lahore and the last Ghaznavid sultan.",
+  "importance": 6,
+  "location": "lahore",
+  "participants": [
+   {
+    "key": "muhammad-of-ghor",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "won"
+   },
+   {
+    "key": "khusrau-malik",
+    "role": "sultan",
+    "side": "Ghaznavids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghurids",
+    "result": "won"
+   },
+   {
+    "name": "Ghaznavids",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "ghaznavid-state"
+  ]
+ },
+ {
+  "key": "battle-of-kasahrada",
+  "type": "event",
+  "title": "Battle of Kasahrada",
+  "time": "1178",
+  "summary": "The army of Gujarat, led in the boy king's name by the queen mother Naikidevi, routed Muhammad of Ghor near Mount Abu.",
+  "importance": 5,
+  "location": "gujarat",
+  "participants": [
+   {
+    "key": "naikidevi",
+    "role": "regent",
+    "side": "Chaulukyas",
+    "outcome": "won"
+   },
+   {
+    "key": "bhima-ii-chaulukya",
+    "role": "king",
+    "side": "Chaulukyas",
+    "outcome": "won"
+   },
+   {
+    "key": "muhammad-of-ghor",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Chaulukyas",
+    "result": "won"
+   },
+   {
+    "name": "Ghurids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-battle-of-tarain",
+  "type": "event",
+  "title": "First battle of Tarain",
+  "time": "1191",
+  "summary": "Prithviraj Chauhan defeated Muhammad of Ghor, who was wounded and carried from the field.",
+  "importance": 7,
+  "location": "tarain",
+  "participants": [
+   {
+    "key": "prithviraj-chauhan",
+    "role": "commander",
+    "side": "Rajputs",
+    "outcome": "won"
+   },
+   {
+    "key": "muhammad-of-ghor",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rajputs",
+    "result": "won"
+   },
+   {
+    "name": "Ghurids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "second-battle-of-tarain",
+  "type": "event",
+  "title": "Second battle of Tarain",
+  "time": "1192",
+  "summary": "Muhammad of Ghor's mounted archers wore down Prithviraj's army; Prithviraj was captured and killed, opening the Ganges plain to the Ghurids.",
+  "importance": 8,
+  "location": "tarain",
+  "participants": [
+   {
+    "key": "muhammad-of-ghor",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "won"
+   },
+   {
+    "key": "qutb-al-din-aibak",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "won"
+   },
+   {
+    "key": "prithviraj-chauhan",
+    "role": "commander",
+    "side": "Rajputs",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghurids",
+    "result": "won",
+    "forces": 120000
+   },
+   {
+    "name": "Rajputs",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "chahamana-kingdom"
+  ],
+  "causes": [
+   "first-battle-of-tarain"
+  ]
+ },
+ {
+  "key": "capture-of-delhi-1193",
+  "type": "event",
+  "title": "Capture of Delhi",
+  "time": "1193",
+  "summary": "Qutb al-Din Aibak took Delhi, which became the base of Muslim rule in India.",
+  "importance": 6,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "qutb-al-din-aibak",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghurids",
+    "result": "won"
+   },
+   {
+    "name": "Chahamanas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-chandawar",
+  "type": "event",
+  "title": "Battle of Chandawar",
+  "time": "1194",
+  "summary": "Muhammad of Ghor defeated and killed Jayachandra of Kannauj; Varanasi was sacked.",
+  "importance": 6,
+  "location": "chandawar",
+  "participants": [
+   {
+    "key": "muhammad-of-ghor",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "won"
+   },
+   {
+    "key": "qutb-al-din-aibak",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "won"
+   },
+   {
+    "key": "jayachandra",
+    "role": "king",
+    "side": "Gahadavalas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghurids",
+    "result": "won"
+   },
+   {
+    "name": "Gahadavalas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-qutb-minar",
+  "type": "event",
+  "title": "Building of the Qutb Minar",
+  "time": "1199..1220",
+  "summary": "Qutb al-Din Aibak began the victory tower at Delhi beside the Quwwat al-Islam mosque, built from the stones of demolished temples; Iltutmish completed it.",
+  "importance": 7,
+  "location": "qutb-minar",
+  "participants": [
+   {
+    "key": "qutb-al-din-aibak",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-minaret-of-jam",
+  "type": "event",
+  "title": "Building of the Minaret of Jam",
+  "time": "c.1190",
+  "summary": "Ghiyath al-Din raised a 65-metre brick minaret in the Ghorid mountains, perhaps marking his capital Firozkoh.",
+  "importance": 6,
+  "location": "minaret-of-jam",
+  "participants": [
+   {
+    "key": "ghiyath-al-din-muhammad",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "kalyana-crisis",
+  "type": "event",
+  "title": "Persecution of the Sharanas at Kalyana",
+  "time": "c.1167",
+  "summary": "An intercaste marriage within Basava's community led Bijjala to punish its fathers; violence followed, Bijjala was killed and the Sharanas scattered. The story comes from later Lingayat texts.",
+  "importance": 5,
+  "status": "draft",
+  "location": "kalyana-basava",
+  "participants": [
+   {
+    "key": "basava",
+    "role": "leader"
+   },
+   {
+    "key": "bijjala-ii",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "building-of-chennakeshava-temple",
+  "type": "event",
+  "title": "Building of the Chennakeshava temple at Belur",
+  "time": "1117..1150",
+  "summary": "Vishnuvardhana built the temple to Vishnu at Belur, the masterpiece of Hoysala carving.",
+  "importance": 6,
+  "location": "belur",
+  "participants": [
+   {
+    "key": "vishnuvardhana",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "parakramabahu-unifies-lanka",
+  "type": "event",
+  "title": "Reunification of Sri Lanka",
+  "time": "1153..1160",
+  "summary": "Parakramabahu I defeated his rivals and reunited the island under Polonnaruwa.",
+  "importance": 6,
+  "location": "lanka",
+  "participants": [
+   {
+    "key": "parakramabahu-i",
+    "role": "conqueror"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-sea-of-parakrama",
+  "type": "event",
+  "title": "Building of the Sea of Parakrama",
+  "time": "c.1153..1186",
+  "summary": "Parakramabahu built a vast reservoir at Polonnaruwa, saying not one drop of rain should reach the sea without serving man.",
+  "importance": 6,
+  "location": "polonnaruwa",
+  "participants": [
+   {
+    "key": "parakramabahu-i",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "sinhalese-raid-on-burma",
+  "type": "event",
+  "title": "Sinhalese raid on Burma",
+  "time": "c.1165",
+  "summary": "Parakramabahu sent a fleet against Lower Burma after a quarrel over trade and envoys; the details come from Sinhalese chronicles only.",
+  "importance": 5,
+  "status": "draft",
+  "location": "irrawaddy-valley",
+  "participants": [
+   {
+    "key": "parakramabahu-i",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "building-of-angkor-wat",
+  "type": "event",
+  "title": "Building of Angkor Wat",
+  "time": "1113..c.1150",
+  "summary": "Suryavarman II built Angkor Wat, the largest religious monument in the world, as a temple to Vishnu and his own tomb.",
+  "importance": 9,
+  "location": "angkor-wat",
+  "participants": [
+   {
+    "key": "suryavarman-ii",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "cham-sack-of-angkor",
+  "type": "event",
+  "title": "Cham sack of Yashodharapura",
+  "time": "1177",
+  "summary": "Jaya Indravarman IV's fleet sailed up the Mekong and the Tonle Sap, took the Khmer capital by surprise and killed the king.",
+  "importance": 7,
+  "location": "yashodharapura",
+  "participants": [
+   {
+    "key": "jaya-indravarman-iv",
+    "role": "commander",
+    "side": "Chams",
+    "outcome": "won"
+   },
+   {
+    "key": "tribhuvanadityavarman",
+    "role": "king",
+    "side": "Khmer",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Chams",
+    "result": "won"
+   },
+   {
+    "name": "Khmer",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "jayavarman-vii-liberates-angkor",
+  "type": "event",
+  "title": "Jayavarman VII's war against Champa",
+  "time": "1178..1181",
+  "summary": "Jayavarman drove out the Chams, winning a great battle on the water shown on the walls of the Bayon, and was crowned in 1181.",
+  "importance": 6,
+  "location": "yashodharapura",
+  "participants": [
+   {
+    "key": "jayavarman-vii",
+    "role": "commander",
+    "side": "Khmer",
+    "outcome": "won"
+   },
+   {
+    "key": "jaya-indravarman-iv",
+    "role": "commander",
+    "side": "Chams",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khmer",
+    "result": "won"
+   },
+   {
+    "name": "Chams",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "cham-sack-of-angkor"
+  ]
+ },
+ {
+  "key": "khmer-conquest-of-champa",
+  "type": "event",
+  "title": "Khmer conquest of Champa",
+  "time": "1190",
+  "summary": "Jayavarman VII's armies took Vijaya and annexed Champa for thirty years.",
+  "importance": 6,
+  "location": "vijaya",
+  "participants": [
+   {
+    "key": "jayavarman-vii",
+    "role": "conqueror",
+    "side": "Khmer",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khmer",
+    "result": "won"
+   },
+   {
+    "name": "Chams",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-angkor-thom",
+  "type": "event",
+  "title": "Building of Angkor Thom and the Bayon",
+  "time": "c.1181..c.1218",
+  "summary": "Jayavarman VII rebuilt his capital with a moat and walls and the Bayon temple with its many faces, and founded hospitals and rest houses across the empire.",
+  "importance": 8,
+  "location": "yashodharapura",
+  "participants": [
+   {
+    "key": "jayavarman-vii",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "ananda-and-thatbyinnyu",
+  "type": "event",
+  "title": "Building of the Thatbyinnyu temple",
+  "time": "c.1144..c.1150",
+  "summary": "Alaungsithu built the Thatbyinnyu, the tallest temple of Pagan.",
+  "importance": 5,
+  "location": "pagan",
+  "participants": [
+   {
+    "key": "alaungsithu",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "jurchen-rising",
+  "type": "event",
+  "title": "Rising of Aguda against the Liao",
+  "time": "1114-10..1115-01",
+  "summary": "Wanyan Aguda led the Jurchens against their Liao overlords, won at Ningjiang and proclaimed the Jin dynasty.",
+  "importance": 7,
+  "location": "manchuria",
+  "participants": [
+   {
+    "key": "wanyan-aguda",
+    "role": "leader",
+    "side": "Jurchens",
+    "outcome": "won"
+   },
+   {
+    "key": "liao-tianzuo",
+    "role": "emperor",
+    "side": "Liao",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jurchens",
+    "result": "won"
+   },
+   {
+    "name": "Liao",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "jin-dynasty-jurchen"
+  ]
+ },
+ {
+  "key": "battle-of-hubudagang",
+  "type": "event",
+  "title": "Battle of Hubudagang",
+  "time": "1115-12",
+  "summary": "Aguda's small army routed the great host led by Emperor Tianzuo.",
+  "importance": 6,
+  "location": "manchuria",
+  "participants": [
+   {
+    "key": "wanyan-aguda",
+    "role": "commander",
+    "side": "Jurchens",
+    "outcome": "won"
+   },
+   {
+    "key": "liao-tianzuo",
+    "role": "commander",
+    "side": "Liao",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jurchens",
+    "result": "won",
+    "forces": 20000
+   },
+   {
+    "name": "Liao",
+    "result": "lost",
+    "forces": 100000
+   }
+  ]
+ },
+ {
+  "key": "alliance-conducted-at-sea",
+  "type": "event",
+  "title": "Alliance Conducted at Sea",
+  "time": "1120",
+  "summary": "Song envoys sailing to the Jurchens agreed a joint war on the Liao, with the Sixteen Prefectures promised to the Song.",
+  "importance": 6,
+  "location": "manchuria",
+  "participants": [
+   {
+    "key": "song-huizong",
+    "role": "emperor"
+   },
+   {
+    "key": "wanyan-aguda",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "fang-la-rebellion",
+  "type": "event",
+  "title": "Fang La rebellion",
+  "time": "1120-11..1121-09",
+  "summary": "Fang La raised the people of Zhejiang against the levies of Huizong's 'flower and rock' convoys; Tong Guan crushed the rising.",
+  "importance": 6,
+  "location": "jiangdong",
+  "participants": [
+   {
+    "key": "fang-la",
+    "role": "leader",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "tong-guan",
+    "role": "commander",
+    "side": "Song",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rebels",
+    "result": "lost"
+   },
+   {
+    "name": "Song",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "end-of-the-liao",
+  "type": "event",
+  "title": "End of the Liao dynasty",
+  "time": "1125-03",
+  "summary": "The Jurchens captured Emperor Tianzuo, ending the Liao dynasty.",
+  "importance": 7,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "liao-tianzuo",
+    "role": "captured"
+   },
+   {
+    "key": "jin-taizong",
+    "role": "emperor"
+   }
+  ],
+  "ends": [
+   "liao-dynasty"
+  ]
+ },
+ {
+  "key": "jingkang-incident",
+  "type": "event",
+  "title": "Jingkang incident",
+  "time": "1126-01..1127-05",
+  "summary": "The Jin besieged Kaifeng twice, took it in January 1127 and carried off the retired emperor Huizong, Emperor Qinzong and thousands of the court to the north.",
+  "importance": 9,
+  "location": "bianzhou",
+  "participants": [
+   {
+    "key": "wanyan-zonghan",
+    "role": "commander",
+    "side": "Jin",
+    "outcome": "won"
+   },
+   {
+    "key": "wanyan-zongbi",
+    "role": "commander",
+    "side": "Jin",
+    "outcome": "won"
+   },
+   {
+    "key": "song-qinzong",
+    "role": "emperor",
+    "side": "Song",
+    "outcome": "lost"
+   },
+   {
+    "key": "song-huizong",
+    "role": "retired emperor",
+    "side": "Song",
+    "outcome": "lost"
+   },
+   {
+    "key": "li-qingzhao",
+    "role": "refugee"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jin",
+    "result": "won"
+   },
+   {
+    "name": "Song",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "alliance-conducted-at-sea"
+  ]
+ },
+ {
+  "key": "accession-of-gaozong",
+  "type": "event",
+  "title": "Accession of Gaozong",
+  "time": "1127-06-19",
+  "summary": "Prince Zhao Gou, who had escaped capture, was enthroned at Yingtian (Shangqiu), refounding the Song in the south.",
+  "importance": 7,
+  "location": "suiyang",
+  "participants": [
+   {
+    "key": "song-gaozong",
+    "role": "enthroned"
+   }
+  ],
+  "causes": [
+   "jingkang-incident"
+  ]
+ },
+ {
+  "key": "battle-of-huangtiandang",
+  "type": "event",
+  "title": "Battle of Huangtiandang",
+  "time": "1130-04..1130-05",
+  "summary": "Han Shizhong's fleet bottled up Wuzhu's army on the Yangzi for 48 days; Liang Hongyu beat the drums.",
+  "importance": 6,
+  "location": "jiangdong",
+  "participants": [
+   {
+    "key": "han-shizhong",
+    "role": "commander",
+    "side": "Song",
+    "outcome": "draw"
+   },
+   {
+    "key": "liang-hongyu",
+    "role": "drummer",
+    "side": "Song",
+    "outcome": "draw"
+   },
+   {
+    "key": "wanyan-zongbi",
+    "role": "commander",
+    "side": "Jin",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Song",
+    "result": "draw"
+   },
+   {
+    "name": "Jin",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "yue-fei-northern-expedition",
+  "type": "event",
+  "title": "Yue Fei's northern expedition",
+  "time": "1140-06..1140-08",
+  "summary": "Yue Fei beat the Jin at Yancheng and Yingchang and reached Zhuxian near Kaifeng, but was ordered back by twelve gold tablets.",
+  "importance": 7,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "yue-fei",
+    "role": "commander",
+    "side": "Song",
+    "outcome": "won"
+   },
+   {
+    "key": "wanyan-zongbi",
+    "role": "commander",
+    "side": "Jin",
+    "outcome": "lost"
+   },
+   {
+    "key": "qin-hui",
+    "role": "chancellor"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Song",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-yancheng",
+  "type": "event",
+  "title": "Battle of Yancheng",
+  "time": "1140-07",
+  "summary": "Yue Fei's cavalry defeated Wuzhu's heavy horse.",
+  "importance": 6,
+  "location": "central-plain",
+  "parent": "yue-fei-northern-expedition",
+  "participants": [
+   {
+    "key": "yue-fei",
+    "role": "commander",
+    "side": "Song",
+    "outcome": "won"
+   },
+   {
+    "key": "wanyan-zongbi",
+    "role": "commander",
+    "side": "Jin",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Song",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-shaoxing",
+  "type": "event",
+  "title": "Treaty of Shaoxing",
+  "time": "1141-11",
+  "summary": "The Song accepted the Huai River as the border, called themselves vassals and paid 250,000 taels of silver and 250,000 bolts of silk a year.",
+  "importance": 7,
+  "location": "lin-an",
+  "participants": [
+   {
+    "key": "song-gaozong",
+    "role": "emperor"
+   },
+   {
+    "key": "qin-hui",
+    "role": "negotiator"
+   },
+   {
+    "key": "wanyan-zongbi",
+    "role": "negotiator"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-yue-fei",
+  "type": "event",
+  "title": "Execution of Yue Fei",
+  "time": "1142-02-03",
+  "summary": "Yue Fei was put to death in prison on charges trumped up by Qin Hui; he was rehabilitated in 1162.",
+  "importance": 8,
+  "location": "lin-an",
+  "participants": [
+   {
+    "key": "yue-fei",
+    "role": "executed"
+   },
+   {
+    "key": "qin-hui",
+    "role": "accuser"
+   },
+   {
+    "key": "song-gaozong",
+    "role": "emperor"
+   }
+  ],
+  "causes": [
+   "treaty-of-shaoxing"
+  ]
+ },
+ {
+  "key": "jin-capital-to-zhongdu",
+  "type": "event",
+  "title": "Jin capital moved to Zhongdu",
+  "time": "1153-04",
+  "summary": "Wanyan Liang moved the Jin capital from Huining in Manchuria to Yanjing, renamed Zhongdu, the origin of Beijing as a capital.",
+  "importance": 5,
+  "location": "zhongdu",
+  "participants": [
+   {
+    "key": "wanyan-liang",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tangdao",
+  "type": "event",
+  "title": "Battle of Tangdao",
+  "time": "1161-11-23",
+  "summary": "A Song fleet surprised the Jin fleet off Shandong and burned it with fire arrows and gunpowder bombs.",
+  "importance": 6,
+  "location": "shandong",
+  "sides": [
+   {
+    "name": "Song",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "gunpowder",
+    "role": "weapon"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-caishi",
+  "type": "event",
+  "title": "Battle of Caishi",
+  "time": "1161-12-03..1161-12-04",
+  "summary": "Yu Yunwen rallied the Song troops and paddle-wheel warships to stop Wanyan Liang's crossing of the Yangzi; Liang was murdered by his officers weeks later.",
+  "importance": 7,
+  "location": "caishi",
+  "participants": [
+   {
+    "key": "yu-yunwen",
+    "role": "commander",
+    "side": "Song",
+    "outcome": "won"
+   },
+   {
+    "key": "wanyan-liang",
+    "role": "emperor",
+    "side": "Jin",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Song",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-wanyan-liang",
+  "type": "event",
+  "title": "Murder of Wanyan Liang",
+  "time": "1161-12-22",
+  "summary": "Jin officers killed Wanyan Liang in his camp at Yangzhou; Shizong had already been proclaimed emperor.",
+  "importance": 5,
+  "location": "jiangdong",
+  "participants": [
+   {
+    "key": "wanyan-liang",
+    "role": "victim"
+   },
+   {
+    "key": "jin-shizong",
+    "role": "emperor"
+   }
+  ],
+  "causes": [
+   "battle-of-caishi"
+  ]
+ },
+ {
+  "key": "peace-of-longxing",
+  "type": "event",
+  "title": "Peace of Longxing",
+  "time": "1165",
+  "summary": "The Song and Jin made peace on the old borders; the Song emperor became 'nephew' rather than vassal and tribute was reduced.",
+  "importance": 5,
+  "location": "lin-an",
+  "participants": [
+   {
+    "key": "song-xiaozong",
+    "role": "emperor"
+   },
+   {
+    "key": "jin-shizong",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "goose-lake-meeting",
+  "type": "event",
+  "title": "Meeting at Goose Lake Temple",
+  "time": "1175-06",
+  "summary": "Zhu Xi and Lu Jiuyuan debated whether learning or the mind comes first, the founding quarrel of Neo-Confucianism.",
+  "importance": 6,
+  "location": "jiangdong",
+  "participants": [
+   {
+    "key": "zhu-xi",
+    "role": "debater"
+   },
+   {
+    "key": "lu-jiuyuan",
+    "role": "debater"
+   }
+  ]
+ },
+ {
+  "key": "huizi-issued",
+  "type": "event",
+  "title": "First issue of huizi paper money",
+  "time": "1160",
+  "summary": "The Southern Song government began printing huizi notes at Lin'an.",
+  "importance": 5,
+  "location": "lin-an",
+  "things": [
+   {
+    "key": "huizi-paper-money",
+    "role": "currency"
+   }
+  ]
+ },
+ {
+  "key": "yellow-river-shift-1194",
+  "type": "event",
+  "title": "Yellow River changes course",
+  "time": "1194",
+  "summary": "The Yellow River broke its banks and flowed south to join the Huai, a change that lasted until 1855.",
+  "importance": 6,
+  "location": "central-plain"
+ },
+ {
+  "key": "ban-on-false-learning",
+  "type": "event",
+  "title": "Ban on 'false learning'",
+  "time": "1196..1202",
+  "summary": "Han Tuozhou had Zhu Xi's teaching banned and his followers barred from office; the ban was lifted in 1202.",
+  "importance": 6,
+  "location": "lin-an",
+  "participants": [
+   {
+    "key": "han-tuozhou",
+    "role": "chancellor"
+   },
+   {
+    "key": "zhu-xi",
+    "role": "banned"
+   }
+  ]
+ },
+ {
+  "key": "birth-of-temujin",
+  "type": "event",
+  "title": "Birth of Temüjin",
+  "time": "c.1162",
+  "summary": "Temüjin was born on the Onon river, gripping a clot of blood in his fist, according to the Secret History.",
+  "importance": 7,
+  "location": "onon-kherlen",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "born"
+   },
+   {
+    "key": "yesugei",
+    "role": "father"
+   },
+   {
+    "key": "hoelun",
+    "role": "mother"
+   }
+  ]
+ },
+ {
+  "key": "death-of-yesugei",
+  "type": "event",
+  "title": "Death of Yesügei",
+  "time": "c.1171",
+  "summary": "Yesügei was poisoned by Tatars; his followers abandoned his widow and children.",
+  "importance": 5,
+  "location": "onon-kherlen",
+  "participants": [
+   {
+    "key": "yesugei",
+    "role": "deceased"
+   },
+   {
+    "key": "genghis-khan",
+    "role": "son"
+   }
+  ]
+ },
+ {
+  "key": "rescue-of-borte",
+  "type": "event",
+  "title": "Rescue of Börte",
+  "time": "c.1180",
+  "summary": "With Toghrul and Jamukha, Temüjin raided the Merkits and recovered his wife Börte, who had been abducted.",
+  "importance": 5,
+  "status": "draft",
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "commander"
+   },
+   {
+    "key": "toghrul-wang-khan",
+    "role": "ally"
+   },
+   {
+    "key": "jamukha",
+    "role": "ally"
+   },
+   {
+    "key": "borte",
+    "role": "rescued"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-dalan-baljut",
+  "type": "event",
+  "title": "Battle of Dalan Baljut",
+  "time": "c.1187",
+  "summary": "Jamukha defeated his former anda Temüjin and boiled captives alive, which drove many to Temüjin's side.",
+  "importance": 5,
+  "status": "draft",
+  "location": "onon-kherlen",
+  "participants": [
+   {
+    "key": "jamukha",
+    "role": "commander",
+    "side": "Jamukha",
+    "outcome": "won"
+   },
+   {
+    "key": "genghis-khan",
+    "role": "commander",
+    "side": "Temüjin",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Jamukha",
+    "result": "won"
+   },
+   {
+    "name": "Temüjin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "temujin-elected-khan",
+  "type": "event",
+  "title": "Temüjin elected khan of the Mongols",
+  "time": "c.1189",
+  "summary": "Leading Mongol nobles chose Temüjin as their khan.",
+  "importance": 6,
+  "status": "draft",
+  "location": "onon-kherlen",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "elected"
+   }
+  ]
+ },
+ {
+  "key": "campaign-against-the-tatars-1196",
+  "type": "event",
+  "title": "Campaign against the Tatars",
+  "time": "1196",
+  "summary": "Temüjin and Toghrul joined a Jin offensive against the Tatars; the Jin gave Toghrul the title Ong Khan.",
+  "importance": 5,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "commander",
+    "side": "Mongols and Keraits",
+    "outcome": "won"
+   },
+   {
+    "key": "toghrul-wang-khan",
+    "role": "commander",
+    "side": "Mongols and Keraits",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols and Keraits",
+    "result": "won"
+   },
+   {
+    "name": "Tatars",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "yi-ja-gyeom-rebellion",
+  "type": "event",
+  "title": "Yi Ja-gyeom's rebellion",
+  "time": "1126",
+  "summary": "Yi Ja-gyeom seized the palace and held King Injong captive until he was overthrown.",
+  "importance": 5,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "yi-ja-gyeom",
+    "role": "rebel",
+    "side": "Yi",
+    "outcome": "lost"
+   },
+   {
+    "key": "injong-of-goryeo",
+    "role": "king",
+    "side": "Crown",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yi",
+    "result": "lost"
+   },
+   {
+    "name": "Crown",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "myocheong-rebellion",
+  "type": "event",
+  "title": "Myocheong's rebellion",
+  "time": "1135-01..1136-02",
+  "summary": "Myocheong proclaimed a new state at Pyongyang; Kim Bu-sik took the city after a year-long siege.",
+  "importance": 6,
+  "location": "korea",
+  "participants": [
+   {
+    "key": "myocheong",
+    "role": "leader",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "kim-bu-sik",
+    "role": "commander",
+    "side": "Goryeo",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Rebels",
+    "result": "lost"
+   },
+   {
+    "name": "Goryeo",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "samguk-sagi-presented",
+  "type": "event",
+  "title": "Presentation of the Samguk Sagi",
+  "time": "1145",
+  "summary": "Kim Bu-sik presented his history of the Three Kingdoms to King Injong.",
+  "importance": 6,
+  "location": "gaeseong",
+  "participants": [
+   {
+    "key": "kim-bu-sik",
+    "role": "author"
+   },
+   {
+    "key": "injong-of-goryeo",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "samguk-sagi",
+    "role": "book"
+   }
+  ]
+ },
+ {
+  "key": "military-coup-of-1170",
+  "type": "event",
+  "title": "Military coup of 1170",
+  "time": "1170-09",
+  "summary": "Officers led by Jeong Jung-bu massacred civil officials during a royal outing and deposed King Uijong, beginning a century of military rule.",
+  "importance": 7,
+  "location": "gaeseong",
+  "participants": [
+   {
+    "key": "jeong-jung-bu",
+    "role": "leader"
+   },
+   {
+    "key": "uijong-of-goryeo",
+    "role": "deposed"
+   },
+   {
+    "key": "myeongjong-of-goryeo",
+    "role": "enthroned"
+   }
+  ]
+ },
+ {
+  "key": "choe-chung-heon-coup",
+  "type": "event",
+  "title": "Choe Chung-heon's coup",
+  "time": "1196",
+  "summary": "Choe Chung-heon killed Yi Ui-min and took power, founding the Choe dictatorship.",
+  "importance": 6,
+  "location": "gaeseong",
+  "participants": [
+   {
+    "key": "choe-chung-heon",
+    "role": "leader"
+   },
+   {
+    "key": "yi-ui-min",
+    "role": "killed"
+   }
+  ]
+ },
+ {
+  "key": "manjeok-uprising",
+  "type": "event",
+  "title": "Manjeok's slave rising",
+  "time": "1198",
+  "summary": "The slave Manjeok plotted a rising of the slaves of Gaegyeong; the plot was betrayed and about a hundred were drowned.",
+  "importance": 4,
+  "status": "draft",
+  "location": "gaeseong",
+  "participants": [
+   {
+    "key": "manjeok",
+    "role": "leader",
+    "side": "Slaves",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Slaves",
+    "result": "lost"
+   },
+   {
+    "name": "Choe regime",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "hogen-disturbance",
+  "type": "event",
+  "title": "Hōgen disturbance",
+  "time": "1156-08-04..1156-08-05",
+  "summary": "On Toba's death, Go-Shirakawa and Sutoku fought for power in Kyoto; Kiyomori and Yoshitomo won for Go-Shirakawa, and warriors became arbiters of court politics.",
+  "importance": 7,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "emperor-go-shirakawa",
+    "role": "emperor"
+   },
+   {
+    "key": "emperor-sutoku",
+    "role": "retired emperor"
+   },
+   {
+    "key": "taira-no-kiyomori",
+    "role": "commander"
+   },
+   {
+    "key": "minamoto-no-yoshitomo",
+    "role": "commander"
+   },
+   {
+    "key": "minamoto-no-tameyoshi",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "heiji-disturbance",
+  "type": "event",
+  "title": "Heiji disturbance",
+  "time": "1160-01-26..1160-02-12",
+  "summary": "Minamoto no Yoshitomo seized the capital while Kiyomori was away; Kiyomori returned and destroyed him. Yoritomo was spared and exiled.",
+  "importance": 7,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "taira-no-kiyomori",
+    "role": "victor"
+   },
+   {
+    "key": "minamoto-no-yoshitomo",
+    "role": "defeated"
+   },
+   {
+    "key": "minamoto-no-yoritomo",
+    "role": "exiled"
+   }
+  ]
+ },
+ {
+  "key": "kiyomori-chancellor",
+  "type": "event",
+  "title": "Taira no Kiyomori becomes chancellor",
+  "time": "1167",
+  "summary": "Kiyomori became Daijō-daijin, the first warrior to hold the highest court office.",
+  "importance": 6,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "taira-no-kiyomori",
+    "role": "appointed"
+   }
+  ]
+ },
+ {
+  "key": "honen-founds-jodo-shu",
+  "type": "event",
+  "title": "Hōnen begins the Jōdo school",
+  "time": "1175",
+  "summary": "Hōnen left Mount Hiei and began teaching the nembutsu in Kyoto.",
+  "importance": 7,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "honen",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "move-to-fukuhara",
+  "type": "event",
+  "title": "Move of the capital to Fukuhara",
+  "time": "1180-06..1180-12",
+  "summary": "Kiyomori moved the court to his port of Fukuhara; it returned to Kyoto after six months.",
+  "importance": 5,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "taira-no-kiyomori",
+    "role": "chancellor"
+   },
+   {
+    "key": "emperor-antoku",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "genpei-war",
+  "type": "event",
+  "title": "Genpei War",
+  "time": "1180-05..1185-05-02",
+  "summary": "War between the Minamoto and the Taira, ending in the destruction of the Taira at Dan-no-ura and the rise of Yoritomo's government at Kamakura.",
+  "importance": 9,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "minamoto-no-yoritomo",
+    "role": "leader",
+    "side": "Minamoto",
+    "outcome": "won"
+   },
+   {
+    "key": "minamoto-no-yoshitsune",
+    "role": "commander",
+    "side": "Minamoto",
+    "outcome": "won"
+   },
+   {
+    "key": "minamoto-no-yoshinaka",
+    "role": "commander",
+    "side": "Minamoto",
+    "outcome": "won"
+   },
+   {
+    "key": "taira-no-kiyomori",
+    "role": "leader",
+    "side": "Taira",
+    "outcome": "lost"
+   },
+   {
+    "key": "taira-no-munemori",
+    "role": "leader",
+    "side": "Taira",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Minamoto",
+    "result": "won"
+   },
+   {
+    "name": "Taira",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-nara",
+  "type": "event",
+  "title": "Burning of Nara",
+  "time": "1181-01-22",
+  "summary": "Taira troops burned the Tōdai-ji and Kōfuku-ji, whose monks had sided with the rebels; the Great Buddha hall was destroyed.",
+  "importance": 6,
+  "location": "todai-ji",
+  "parent": "genpei-war",
+  "sides": [
+   {
+    "name": "Taira",
+    "result": "won"
+   },
+   {
+    "name": "Nara monks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-taira-no-kiyomori",
+  "type": "event",
+  "title": "Death of Taira no Kiyomori",
+  "time": "1181-03-27",
+  "summary": "Kiyomori died of fever, asking that Yoritomo's head be laid on his grave.",
+  "importance": 6,
+  "location": "heian-kyo",
+  "parent": "genpei-war",
+  "participants": [
+   {
+    "key": "taira-no-kiyomori",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-kurikara",
+  "type": "event",
+  "title": "Battle of Kurikara",
+  "time": "1183-06-09",
+  "summary": "Yoshinaka, said to have driven oxen with torches on their horns at the Taira camp, routed them in the pass; he took Kyoto.",
+  "importance": 6,
+  "location": "japan",
+  "parent": "genpei-war",
+  "participants": [
+   {
+    "key": "minamoto-no-yoshinaka",
+    "role": "commander",
+    "side": "Minamoto",
+    "outcome": "won"
+   },
+   {
+    "key": "tomoe-gozen",
+    "role": "warrior",
+    "side": "Minamoto",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Minamoto",
+    "result": "won"
+   },
+   {
+    "name": "Taira",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-awazu",
+  "type": "event",
+  "title": "Battle of Awazu",
+  "time": "1184-03-11",
+  "summary": "Yoshitsune and Noriyori, sent by Yoritomo, defeated and killed Yoshinaka.",
+  "importance": 5,
+  "location": "japan",
+  "parent": "genpei-war",
+  "participants": [
+   {
+    "key": "minamoto-no-yoshitsune",
+    "role": "commander",
+    "side": "Yoritomo's army",
+    "outcome": "won"
+   },
+   {
+    "key": "minamoto-no-noriyori",
+    "role": "commander",
+    "side": "Yoritomo's army",
+    "outcome": "won"
+   },
+   {
+    "key": "minamoto-no-yoshinaka",
+    "role": "commander",
+    "side": "Yoshinaka",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yoritomo's army",
+    "result": "won"
+   },
+   {
+    "name": "Yoshinaka",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ichi-no-tani",
+  "type": "event",
+  "title": "Battle of Ichi-no-Tani",
+  "time": "1184-03-27",
+  "summary": "Yoshitsune led horsemen down a steep slope to take the Taira fortress by surprise.",
+  "importance": 6,
+  "location": "ichi-no-tani",
+  "parent": "genpei-war",
+  "participants": [
+   {
+    "key": "minamoto-no-yoshitsune",
+    "role": "commander",
+    "side": "Minamoto",
+    "outcome": "won"
+   },
+   {
+    "key": "minamoto-no-noriyori",
+    "role": "commander",
+    "side": "Minamoto",
+    "outcome": "won"
+   },
+   {
+    "key": "taira-no-munemori",
+    "role": "leader",
+    "side": "Taira",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Minamoto",
+    "result": "won"
+   },
+   {
+    "name": "Taira",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-yashima",
+  "type": "event",
+  "title": "Battle of Yashima",
+  "time": "1185-03-29",
+  "summary": "Yoshitsune crossed to Shikoku in a storm and drove the Taira from their base.",
+  "importance": 5,
+  "location": "japan",
+  "parent": "genpei-war",
+  "participants": [
+   {
+    "key": "minamoto-no-yoshitsune",
+    "role": "commander",
+    "side": "Minamoto",
+    "outcome": "won"
+   },
+   {
+    "key": "taira-no-munemori",
+    "role": "leader",
+    "side": "Taira",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Minamoto",
+    "result": "won"
+   },
+   {
+    "name": "Taira",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-dan-no-ura",
+  "type": "event",
+  "title": "Battle of Dan-no-ura",
+  "time": "1185-05-02",
+  "summary": "In the strait of Shimonoseki the turning tide helped Yoshitsune's fleet destroy the Taira; the child emperor Antoku drowned with his grandmother and the sacred sword.",
+  "importance": 9,
+  "location": "dan-no-ura",
+  "parent": "genpei-war",
+  "participants": [
+   {
+    "key": "minamoto-no-yoshitsune",
+    "role": "commander",
+    "side": "Minamoto",
+    "outcome": "won"
+   },
+   {
+    "key": "taira-no-tomomori",
+    "role": "commander",
+    "side": "Taira",
+    "outcome": "lost"
+   },
+   {
+    "key": "taira-no-munemori",
+    "role": "leader",
+    "side": "Taira",
+    "outcome": "lost"
+   },
+   {
+    "key": "taira-no-tokiko",
+    "role": "drowned",
+    "side": "Taira",
+    "outcome": "lost"
+   },
+   {
+    "key": "emperor-antoku",
+    "role": "drowned",
+    "side": "Taira",
+    "outcome": "lost"
+   },
+   {
+    "key": "taira-no-tokuko",
+    "role": "rescued",
+    "side": "Taira",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Minamoto",
+    "result": "won",
+    "forces": 800
+   },
+   {
+    "name": "Taira",
+    "result": "lost",
+    "forces": 500
+   }
+  ],
+  "things": [
+   {
+    "key": "kusanagi-sword",
+    "role": "lost"
+   }
+  ],
+  "body": "After their defeats at [[ichi-no-tani|Ichi-no-Tani]] and Yashima the Taira withdrew with the child emperor [[emperor-antoku]] and the imperial regalia to the straits of Shimonoseki between Honshu and Kyushu. On 25 April 1185 [[minamoto-no-yoshitsune]] attacked them there with a larger fleet.\n\nThe battle began in the morning with the tide running in the Taira's favour, and their skilled sailors pressed the Minamoto back. When the tide turned in the afternoon, and a Taira commander defected, the Minamoto archers shot down the oarsmen and helmsmen of the Taira ships.\n\nSeeing the battle lost, Kiyomori's widow [[taira-no-tokiko]] took the seven-year-old emperor in her arms with the sacred sword and leapt into the sea, telling him that there was a capital beneath the waves. [[taira-no-tomomori]] and many Taira lords drowned themselves; [[taira-no-munemori]] was pulled from the water and later executed. The emperor's mother [[taira-no-tokuko]] was rescued by her hair.\n\nThe Taira clan was destroyed. The mirror and jewel were recovered, but the sword was lost. The story of the battle, told in the Tale of the Heike, became the great Japanese image of the passing of glory."
+ },
+ {
+  "key": "establishment-of-shugo-and-jito",
+  "type": "event",
+  "title": "Appointment of constables and stewards",
+  "time": "1185-12",
+  "summary": "The court allowed Yoritomo to appoint military constables (shugo) in the provinces and stewards (jitō) on estates, the basis of the Kamakura shogunate.",
+  "importance": 7,
+  "location": "kamakura",
+  "participants": [
+   {
+    "key": "minamoto-no-yoritomo",
+    "role": "lord"
+   },
+   {
+    "key": "emperor-go-shirakawa",
+    "role": "retired emperor"
+   },
+   {
+    "key": "oe-no-hiromoto",
+    "role": "adviser"
+   }
+  ],
+  "starts": [
+   "kamakura-shogunate"
+  ]
+ },
+ {
+  "key": "battle-of-koromogawa",
+  "type": "event",
+  "title": "Battle of Koromogawa",
+  "time": "1189-06-22",
+  "summary": "Pressed by Yoritomo, Fujiwara no Yasuhira attacked Yoshitsune at Koromogawa; Yoshitsune killed his family and himself.",
+  "importance": 6,
+  "location": "hiraizumi",
+  "participants": [
+   {
+    "key": "minamoto-no-yoshitsune",
+    "role": "commander",
+    "side": "Yoshitsune",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Northern Fujiwara",
+    "result": "won"
+   },
+   {
+    "name": "Yoshitsune",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "oshu-campaign",
+  "type": "event",
+  "title": "Ōshū campaign",
+  "time": "1189-08..1189-10",
+  "summary": "Yoritomo led an army north and destroyed the Northern Fujiwara of Hiraizumi.",
+  "importance": 5,
+  "location": "hiraizumi",
+  "participants": [
+   {
+    "key": "minamoto-no-yoritomo",
+    "role": "commander",
+    "side": "Kamakura",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Kamakura",
+    "result": "won"
+   },
+   {
+    "name": "Northern Fujiwara",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "battle-of-koromogawa"
+  ]
+ },
+ {
+  "key": "yoritomo-made-shogun",
+  "type": "event",
+  "title": "Yoritomo appointed shogun",
+  "time": "1192-08-28",
+  "summary": "After Go-Shirakawa's death, Emperor Go-Toba's court appointed Yoritomo sei-i taishōgun.",
+  "importance": 8,
+  "location": "kamakura",
+  "participants": [
+   {
+    "key": "minamoto-no-yoritomo",
+    "role": "appointed"
+   },
+   {
+    "key": "emperor-go-toba",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "rebuilding-of-todai-ji",
+  "type": "event",
+  "title": "Rebuilding of the Tōdai-ji",
+  "time": "1181..1203",
+  "summary": "The monk Chōgen raised funds across Japan to recast the Great Buddha (1185) and rebuild the temple, with gate guardians by Unkei.",
+  "importance": 6,
+  "location": "todai-ji",
+  "participants": [
+   {
+    "key": "chogen",
+    "role": "builder"
+   },
+   {
+    "key": "unkei",
+    "role": "sculptor"
+   },
+   {
+    "key": "minamoto-no-yoritomo",
+    "role": "patron"
+   }
+  ],
+  "causes": [
+   "burning-of-nara"
+  ]
+ },
+ {
+  "key": "yowa-famine",
+  "type": "event",
+  "title": "Yōwa famine",
+  "time": "1180..1182",
+  "summary": "Drought and war brought famine to Kyoto; Kamo no Chōmei wrote that 42,300 bodies lay in the streets.",
+  "importance": 6,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "kamo-no-chomei",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "eisai-brings-zen",
+  "type": "event",
+  "title": "Eisai brings Rinzai Zen to Japan",
+  "time": "1187..1191",
+  "summary": "On his second journey to China Eisai received the Rinzai Chan transmission, returning in 1191 with it and tea seeds.",
+  "importance": 6,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "eisai",
+    "role": "pilgrim"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-tsurphu",
+  "type": "event",
+  "title": "Founding of Tsurphu",
+  "time": "1189",
+  "summary": "Düsum Khyenpa founded Tsurphu monastery, later the seat of the Karmapas.",
+  "importance": 5,
+  "location": "tibetan-plateau",
+  "participants": [
+   {
+    "key": "dusum-khyenpa",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "rise-of-the-zagwe",
+  "type": "event",
+  "title": "Rise of the Zagwe dynasty",
+  "time": "c.1137",
+  "summary": "Agaw lords from Lasta took the throne of the Christian kingdom of Ethiopia; the date and manner are uncertain.",
+  "importance": 5,
+  "status": "draft",
+  "location": "zagwe-lands",
+  "starts": [
+   "zagwe-kingdom"
+  ]
+ },
+ {
+  "key": "rock-churches-of-lalibela",
+  "type": "event",
+  "title": "Carving of the churches of Lalibela",
+  "time": "c.1185..c.1221",
+  "summary": "Eleven churches were carved down into the rock at Roha, which was renamed for King Lalibela; tradition credits him with the whole work.",
+  "importance": 8,
+  "status": "draft",
+  "location": "lalibela",
+  "participants": [
+   {
+    "key": "gebre-mesqel-lalibela",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "cahokia-palisade",
+  "type": "event",
+  "title": "Building of Cahokia's palisade",
+  "time": "c.1175",
+  "summary": "A wooden wall with bastions was built around the central precinct of Cahokia and rebuilt several times.",
+  "importance": 5,
+  "status": "draft",
+  "location": "monks-mound"
+ },
+ {
+  "key": "cliff-palace-built",
+  "type": "event",
+  "title": "Building of Cliff Palace",
+  "time": "c.1190..c.1260",
+  "summary": "Ancestral Puebloans built the cliff dwellings of Mesa Verde, of which Cliff Palace is the largest.",
+  "importance": 6,
+  "location": "cliff-palace"
+ },
+ {
+  "key": "abandonment-of-tula",
+  "type": "event",
+  "title": "Abandonment of Tula",
+  "time": "c.1150",
+  "summary": "The Toltec capital declined and was burned; its people scattered across central Mexico.",
+  "importance": 6,
+  "status": "draft",
+  "location": "tula",
+  "ends": [
+   "tula-state"
+  ]
+ },
+ {
+  "key": "chaco-drought",
+  "type": "event",
+  "title": "Great drought of the San Juan basin",
+  "time": "c.1130..c.1180",
+  "summary": "A long drought ended the building of great houses at Chaco Canyon; people moved to Mesa Verde and elsewhere.",
+  "importance": 5,
+  "status": "draft",
+  "location": "chaco-canyon"
+ },
+ {
+  "key": "death-of-eight-deer",
+  "type": "event",
+  "title": "Death of Eight Deer Jaguar Claw",
+  "time": "c.1115",
+  "summary": "The codices show Eight Deer captured and sacrificed by the sons of his rivals; the date is reconstructed.",
+  "importance": 5,
+  "status": "draft",
+  "location": "tilantongo",
+  "participants": [
+   {
+    "key": "eight-deer-jaguar-claw",
+    "role": "deceased"
+   }
+  ]
  }
 ]
