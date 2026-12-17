@@ -3795,5 +3795,339 @@
   "time": "1160..",
   "summary": "Government-issued paper money of the Southern Song, printed in large quantities from 1160.",
   "importance": 6
+ },
+ {
+  "key": "new-persian",
+  "type": "language",
+  "title": "New Persian (Farsi)",
+  "time": "c.850..",
+  "summary": "Persian written in Arabic letters, the language of Firdawsi, Rumi and Saadi and of courts from Anatolia to Delhi.",
+  "importance": 8
+ },
+ {
+  "key": "middle-dutch",
+  "type": "language",
+  "title": "Middle Dutch",
+  "time": "c.1150..",
+  "summary": "Language of Flanders, Brabant and Holland, written from the thirteenth century.",
+  "importance": 4
+ },
+ {
+  "key": "old-italian",
+  "type": "language",
+  "title": "Old Italian (Tuscan)",
+  "time": "c.1200..",
+  "summary": "The Romance vernacular of Tuscany, made a literary language by the poets of the sweet new style and Dante.",
+  "importance": 5
+ },
+ {
+  "key": "old-prussian",
+  "type": "language",
+  "title": "Old Prussian",
+  "time": "c.500..",
+  "summary": "Western Baltic language of the Prussians, later extinct.",
+  "importance": 3
+ },
+ {
+  "key": "lithuanian-language",
+  "type": "language",
+  "title": "Lithuanian",
+  "time": "c.500..",
+  "summary": "Eastern Baltic language of the Lithuanians, unwritten until the sixteenth century.",
+  "importance": 4
+ },
+ {
+  "key": "old-thai",
+  "type": "language",
+  "title": "Old Thai",
+  "time": "c.1000..",
+  "summary": "Tai language of Sukhothai, written from 1283.",
+  "importance": 4
+ },
+ {
+  "key": "mande-language",
+  "type": "language",
+  "title": "Maninka (Mande)",
+  "time": "c.500..",
+  "summary": "Mande language of the Malinke of the upper Niger.",
+  "importance": 5
+ },
+ {
+  "key": "thai-script",
+  "type": "concept",
+  "title": "Sukhothai (Thai) script",
+  "time": "1283..",
+  "summary": "Alphabet adapted from Khmer letters, credited to Ram Khamhaeng by his inscription of 1292.",
+  "importance": 4,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "phags-pa-script",
+  "type": "concept",
+  "title": "'Phags-pa script",
+  "time": "1269..",
+  "summary": "Square script devised by the Tibetan lama 'Phags-pa for Kublai to write all the languages of the Yuan empire.",
+  "importance": 4,
+  "tags": [
+   "script"
+  ]
+ },
+ {
+  "key": "great-khan",
+  "type": "title",
+  "title": "Great Khan (Khagan)",
+  "time": "1206..",
+  "summary": "Supreme ruler of the Mongol empire, chosen by a kurultai of the house of Genghis.",
+  "importance": 8
+ },
+ {
+  "key": "ilkhan",
+  "type": "title",
+  "title": "Ilkhan",
+  "time": "1256..",
+  "summary": "'Subordinate khan', title of Hülegü and his descendants in Iran.",
+  "importance": 6
+ },
+ {
+  "key": "mansa",
+  "type": "title",
+  "title": "Mansa",
+  "time": "c.1235..",
+  "summary": "'King', title of the rulers of Mali.",
+  "importance": 6
+ },
+ {
+  "key": "shikken",
+  "type": "title",
+  "title": "Shikken",
+  "time": "1203..",
+  "summary": "Regent to the shogun in Kamakura, hereditary in the Hōjō family.",
+  "importance": 5
+ },
+ {
+  "key": "grand-duke",
+  "type": "title",
+  "title": "Grand duke",
+  "time": "c.1236..",
+  "summary": "Title of the paramount rulers of Lithuania (didysis kunigaikštis).",
+  "importance": 5
+ },
+ {
+  "key": "grand-master",
+  "type": "title",
+  "title": "Grand master",
+  "time": "c.1119..",
+  "summary": "Head of a military order such as the Templars, Hospitallers or Teutonic Knights.",
+  "importance": 5
+ },
+ {
+  "key": "mamluk-military-rule",
+  "type": "government",
+  "title": "Mamluk military rule",
+  "time": "1206..",
+  "summary": "Slave soldiers bought as boys, trained and freed, form the ruling class and choose the sultan from among themselves; their sons are excluded from the elite.",
+  "importance": 6
+ },
+ {
+  "key": "yuan-imperial-state",
+  "type": "government",
+  "title": "Yuan imperial state",
+  "time": "1271..",
+  "summary": "A Mongol great khan rules China as emperor through a Chinese-style secretariat, branch secretariats in the provinces and a ranking of Mongols, Central Asians, northern and southern Chinese.",
+  "importance": 7
+ },
+ {
+  "key": "mongol-ulus-system",
+  "type": "government",
+  "title": "Mongol ulus system",
+  "time": "1206..",
+  "summary": "The great khan, chosen by the kurultai from the house of Genghis, rules over appanages (ulus) given to his kinsmen, a decimal army, the yam relay and governors (darughachi) over conquered peoples.",
+  "importance": 7
+ },
+ {
+  "key": "magna-carta",
+  "type": "law",
+  "title": "Magna Carta",
+  "time": "1215-06-22..",
+  "summary": "Charter of liberties sealed by King John at Runnymede, which promised that no free man would be imprisoned or dispossessed except by the lawful judgement of his peers or the law of the land; reissued in 1216, 1217 and 1225.",
+  "importance": 10
+ },
+ {
+  "key": "golden-bull-of-1222",
+  "type": "law",
+  "title": "Golden Bull of 1222",
+  "time": "1222..",
+  "summary": "Charter of Andrew II of Hungary guaranteeing the rights of the nobles, including the right to resist an unlawful king.",
+  "importance": 7
+ },
+ {
+  "key": "constitutions-of-melfi",
+  "type": "law",
+  "title": "Constitutions of Melfi (Liber Augustalis)",
+  "time": "1231-08..",
+  "summary": "Frederick II's law code for the kingdom of Sicily, which centralised justice in royal hands.",
+  "importance": 7
+ },
+ {
+  "key": "statutum-in-favorem-principum",
+  "type": "law",
+  "title": "Statute in favour of the princes",
+  "time": "1232-05..",
+  "summary": "Frederick II's grant of sovereign rights to the German princes.",
+  "importance": 6
+ },
+ {
+  "key": "provisions-of-oxford",
+  "type": "law",
+  "title": "Provisions of Oxford",
+  "time": "1258-06..",
+  "summary": "Reform imposed on Henry III by his barons, putting the government under a council of fifteen and regular parliaments.",
+  "importance": 7
+ },
+ {
+  "key": "siete-partidas",
+  "type": "law",
+  "title": "Siete Partidas",
+  "time": "c.1265..",
+  "summary": "Alfonso X's great code of law in Castilian, in seven parts, based on Roman law.",
+  "importance": 8
+ },
+ {
+  "key": "goseibai-shikimoku",
+  "type": "law",
+  "title": "Goseibai Shikimoku",
+  "time": "1232..",
+  "summary": "Hōjō Yasutoki's code of 51 articles for the warriors of the Kamakura shogunate.",
+  "importance": 7
+ },
+ {
+  "key": "yassa",
+  "type": "law",
+  "title": "Great Yassa",
+  "time": "c.1206..",
+  "summary": "The laws and decrees of Genghis Khan, kept by his descendants; its contents are known only in fragments.",
+  "importance": 8
+ },
+ {
+  "key": "quia-emptores",
+  "type": "law",
+  "title": "Quia Emptores",
+  "time": "1290..",
+  "summary": "Edward I's statute forbidding subinfeudation of land.",
+  "importance": 5
+ },
+ {
+  "key": "edict-of-expulsion-1290",
+  "type": "law",
+  "title": "Edict of Expulsion",
+  "time": "1290-07-25..",
+  "summary": "Edward I's order expelling all Jews from England.",
+  "importance": 6
+ },
+ {
+  "key": "clericis-laicos",
+  "type": "law",
+  "title": "Clericis laicos",
+  "time": "1296-03-03..",
+  "summary": "Bull of Boniface VIII forbidding rulers to tax the clergy without papal consent.",
+  "importance": 5
+ },
+ {
+  "key": "code-of-jutland",
+  "type": "law",
+  "title": "Code of Jutland",
+  "time": "1241-03..",
+  "summary": "Law of Jutland issued by Valdemar II, which begins 'With law shall the land be built'.",
+  "importance": 5
+ },
+ {
+  "key": "landslov",
+  "type": "law",
+  "title": "Magnus Lagabøte's national law (Landslov)",
+  "time": "1274..",
+  "summary": "The first law code for the whole kingdom of Norway.",
+  "importance": 5
+ },
+ {
+  "key": "decretals-of-gregory-ix",
+  "type": "law",
+  "title": "Decretals of Gregory IX (Liber Extra)",
+  "time": "1234-09-12..",
+  "summary": "Raymond of Penyafort's official collection of papal decretals, the core of canon law until 1917.",
+  "importance": 7
+ },
+ {
+  "key": "charter-of-kurukan-fuga",
+  "type": "law",
+  "title": "Charter of Kurukan Fuga",
+  "time": "c.1236..",
+  "summary": "Constitution of the Mali empire said to have been proclaimed at Sundiata's assembly, known only from oral tradition.",
+  "importance": 5
+ },
+ {
+  "key": "privilege-of-the-union",
+  "type": "law",
+  "title": "Privilege of the Union",
+  "time": "1288-01-04..",
+  "summary": "Concessions of Alfonso III to the nobles and towns of Aragon.",
+  "importance": 4
+ },
+ {
+  "key": "statute-of-rhuddlan",
+  "type": "law",
+  "title": "Statute of Rhuddlan",
+  "time": "1284-03-10..",
+  "summary": "Edward I's ordinance for the government of conquered Wales.",
+  "importance": 5
+ },
+ {
+  "key": "eyeglasses",
+  "type": "technology",
+  "title": "Eyeglasses",
+  "time": "c.1286..",
+  "summary": "Convex lenses in a frame for reading, first made in northern Italy about 1286.",
+  "importance": 7
+ },
+ {
+  "key": "spinning-wheel-europe",
+  "type": "technology",
+  "title": "Spinning wheel in Europe",
+  "time": "c.1280..",
+  "summary": "The great wheel for spinning yarn, recorded at Speyer about 1280.",
+  "importance": 5
+ },
+ {
+  "key": "hand-cannon",
+  "type": "technology",
+  "title": "Hand cannon",
+  "time": "c.1288..",
+  "summary": "Small bronze gun fired from the hand, the oldest surviving dated from about 1288 (Heilongjiang).",
+  "importance": 7
+ },
+ {
+  "key": "sternpost-rudder-europe",
+  "type": "technology",
+  "title": "Sternpost rudder in Europe",
+  "time": "c.1180..",
+  "summary": "Rudder hung on the sternpost, seen on Baltic cogs from the late twelfth century.",
+  "importance": 5
+ },
+ {
+  "key": "watermark-paper",
+  "type": "technology",
+  "title": "Paper watermarks",
+  "time": "1282..",
+  "summary": "Marks pressed into paper by wire in the mould, first at Fabriano.",
+  "importance": 4
+ },
+ {
+  "key": "tusi-couple",
+  "type": "technology",
+  "title": "Tusi couple",
+  "time": "1247..",
+  "summary": "Al-Tusi's device of two circles that turns circular into straight motion, used in new planetary models.",
+  "importance": 6
  }
 ]

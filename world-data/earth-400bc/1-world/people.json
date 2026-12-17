@@ -63108,7 +63108,8 @@
    "house": {
     "entry": "hohenstaufen"
    }
-  }
+  },
+  "body": "Frederick II was born at Jesi in 1194, the son of the emperor [[henry-vi-hre]] and [[constance-of-sicily]]. Orphaned young, he grew up in Palermo as the ward of [[pope-innocent-iii]], who backed him against [[otto-iv-hre]]. Elected king of Germany in 1212 and crowned at Aachen in 1215, he was crowned emperor in Rome in 1220.\n\nHe ruled the kingdom of Sicily as a centralised state, with the Constitutions of Melfi (1231), royal castles, a university at Naples (1224) and the Muslims of Sicily resettled at Lucera. In Germany he left power to the princes by the privileges of 1220 and 1232.\n\nTwice excommunicated, he went on crusade in 1228 and won Jerusalem by treaty with [[al-kamil]] in 1229 without a battle. His struggle with the Lombard cities and the popes [[pope-gregory-ix]] and [[pope-innocent-iv]] filled his last twenty years: he crushed the League at Cortenuova (1237), was deposed by the Council of Lyon (1245) and lost the siege of Parma (1248).\n\nContemporaries called him 'the wonder of the world'. He spoke several languages, wrote a book on falconry and kept scholars such as [[michael-scot]] and [[fibonacci]] at his court. He died at Castel Fiorentino in December 1250, and his dynasty was destroyed within eighteen years."
  },
  {
   "key": "constance-of-sicily",
@@ -71855,6 +71856,8571 @@
    },
    "house": {
     "entry": "khon-family"
+   }
+  }
+ },
+ {
+  "key": "conrad-iv",
+  "type": "person",
+  "title": "Conrad IV",
+  "time": "1228-05-02..1254-05-28",
+  "summary": "Son of Frederick II and Isabella of Jerusalem, king of Germany, Sicily and Jerusalem, who died of fever in Italy while fighting for his inheritance.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hohenstaufen"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "1250-12-21..1254-05-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "henry-vii-of-germany",
+  "type": "person",
+  "title": "Henry (VII)",
+  "time": "1211..1242-02-19",
+  "summary": "Eldest son of Frederick II, elected king of Germany in 1220, who rebelled against his father and died a prisoner in Calabria.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hohenstaufen"
+   }
+  }
+ },
+ {
+  "key": "william-of-holland",
+  "type": "person",
+  "title": "William of Holland",
+  "time": "1227-02..1256-02-04",
+  "summary": "Count of Holland elected anti-king in 1247 by the pope's party, recognised more widely after Conrad IV's death, and killed by the West Frisians when his horse broke through the ice.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "1254-05-29..1256-02-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "richard-of-cornwall",
+  "type": "person",
+  "title": "Richard of Cornwall",
+  "time": "1209-01-12..1272-04-09",
+  "summary": "Brother of Henry III of England, one of the richest men of Europe, elected king of the Romans in 1257 and crowned at Aachen, though he spent little time in Germany.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "1257-01-20..1272-04-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rudolf-i-of-habsburg",
+  "type": "person",
+  "title": "Rudolf I of Habsburg",
+  "time": "1218-05-08..1291-07-22",
+  "summary": "Swabian count elected king in 1273, who ended the interregnum, defeated Ottokar II at the Marchfeld and gave Austria to his sons.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "1273-10-08..1291-07-22"
+    }
+   ]
+  }
+ },
+ {
+  "key": "adolf-of-nassau",
+  "type": "person",
+  "title": "Adolf of Nassau",
+  "time": "c.1255..1298-07-09",
+  "summary": "Count elected king in 1292, deposed by the electors and killed fighting Albert of Habsburg at Göllheim.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "1292-05-12..1298-06-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "albert-i-of-habsburg",
+  "type": "person",
+  "title": "Albert I of Habsburg",
+  "time": "1255-07..1308-05-09",
+  "summary": "Son of Rudolf I, duke of Austria and king of the Romans, murdered by his nephew John.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "emperor-of-the-romans-west"
+     },
+     "time": "1298-07-01..1308-05-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "alfonso-x-of-castile",
+  "type": "person",
+  "title": "Alfonso X the Wise",
+  "time": "1221-11-30..1284-04-11",
+  "summary": "King of Castile and León, author and patron of law, history, astronomy and song, also elected king of the Romans in 1257 though he never went to Germany.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-ivrea"
+   }
+  }
+ },
+ {
+  "key": "pope-honorius-iii",
+  "type": "person",
+  "title": "Pope Honorius III",
+  "time": "c.1150..1227-03-25",
+  "summary": "Cencio Savelli, a patient administrator who approved the Dominican and Franciscan orders, crowned Frederick II and pressed for the Fifth Crusade.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-gregory-ix",
+  "type": "person",
+  "title": "Pope Gregory IX",
+  "time": "c.1145..1241-08-29",
+  "summary": "Ugolino of Segni, nephew of Innocent III and protector of the Franciscans, who twice excommunicated Frederick II, published the Decretals and set up the papal inquisition.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-celestine-iv",
+  "type": "person",
+  "title": "Pope Celestine IV",
+  "time": "c.1180..1241-11-17",
+  "summary": "Elderly cardinal elected under duress in the first conclave, who died after seventeen days.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-innocent-iv",
+  "type": "person",
+  "title": "Pope Innocent IV",
+  "time": "c.1195..1254-12-14",
+  "summary": "Sinibaldo Fieschi, a great canon lawyer, who fled to Lyon, deposed Frederick II at the council of 1245 and sent friars to the Mongols.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-alexander-iv",
+  "type": "person",
+  "title": "Pope Alexander IV",
+  "time": "c.1199..1261-06-01",
+  "summary": "Rinaldo of Segni, who fought Manfred and protected the friars at the University of Paris.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-urban-iv",
+  "type": "person",
+  "title": "Pope Urban IV",
+  "time": "c.1195..1264-10-09",
+  "summary": "Jacques Pantaléon, a cobbler's son from Troyes and patriarch of Jerusalem, who invited Charles of Anjou to take Sicily and established the feast of Corpus Christi.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-clement-iv",
+  "type": "person",
+  "title": "Pope Clement IV",
+  "time": "c.1190..1268-12-06",
+  "summary": "Guy Foulques, a married lawyer and widower who became a priest and adviser of Louis IX, and crowned Charles of Anjou king of Sicily.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-gregory-x",
+  "type": "person",
+  "title": "Pope Gregory X",
+  "time": "c.1210..1276-01-17",
+  "summary": "Teobaldo Visconti, elected while on crusade at Acre after a vacancy of almost three years, who held the Second Council of Lyon and made rules for the conclave.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-innocent-v",
+  "type": "person",
+  "title": "Pope Innocent V",
+  "time": "c.1225..1276-06-29",
+  "summary": "Peter of Tarentaise, a Dominican theologian and the first pope from his order.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-adrian-v",
+  "type": "person",
+  "title": "Pope Adrian V",
+  "time": "c.1215..1276-08-25",
+  "summary": "Ottobuono Fieschi, legate to England, who died before he was ordained priest.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-john-xxi",
+  "type": "person",
+  "title": "Pope John XXI",
+  "time": "c.1215..1277-05-27",
+  "summary": "Peter of Spain, physician and logician, author of the Summulae logicales, killed when the ceiling of his study at Viterbo fell on him.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-nicholas-iii",
+  "type": "person",
+  "title": "Pope Nicholas III",
+  "time": "c.1225..1280-08-29",
+  "summary": "Giovanni Gaetano Orsini, who enriched his kin and whom Dante put among the simoniacs.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-martin-iv",
+  "type": "person",
+  "title": "Pope Martin IV",
+  "time": "c.1210..1285-04-04",
+  "summary": "Simon de Brion, a Frenchman devoted to Charles of Anjou, who excommunicated Michael VIII and Peter III of Aragon.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-honorius-iv",
+  "type": "person",
+  "title": "Pope Honorius IV",
+  "time": "c.1210..1287-04-10",
+  "summary": "Giacomo Savelli, crippled by gout, who backed the Angevins in the War of the Vespers.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-nicholas-iv",
+  "type": "person",
+  "title": "Pope Nicholas IV",
+  "time": "1227-10-07..1292-04-11",
+  "summary": "Jerome of Ascoli, the first Franciscan pope, who sent John of Montecorvino to China.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-celestine-v",
+  "type": "person",
+  "title": "Pope Celestine V",
+  "time": "c.1215..1296-05-26",
+  "summary": "Pietro da Morrone, a hermit of the Abruzzi elected after two years of deadlock, who resigned after five months and died in the custody of his successor.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pope-boniface-viii",
+  "type": "person",
+  "title": "Pope Boniface VIII",
+  "time": "c.1230..1303-10-19",
+  "summary": "Benedetto Caetani, a lawyer who proclaimed the first Jubilee (1300) and the bull Unam sanctam, and was humiliated at Anagni by the agents of Philip IV.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "henry-iii-of-england",
+  "type": "person",
+  "title": "Henry III",
+  "time": "1207-10-08..1272-11-23",
+  "summary": "Son of John, king at nine, a pious builder of Westminster Abbey whose foreign favourites, debts and failed schemes in Sicily led to the barons' revolt of 1258-1265.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "plantagenets"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1216-10-26..1272-11-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "edward-i-of-england",
+  "type": "person",
+  "title": "Edward I",
+  "time": "1239-06-24..1307-07-15",
+  "summary": "Son of Henry III, crusader and lawgiver, who conquered Wales, built its castles, expelled the Jews (1290) and fought to subdue Scotland.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "plantagenets"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1272-11-24..1307-07-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "isabella-of-angouleme",
+  "type": "person",
+  "title": "Isabella of Angoulême",
+  "time": "c.1188..1246-06-07",
+  "summary": "Heiress of Angoulême, queen of John and mother of Henry III, who later married Hugh X of Lusignan.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "eleanor-of-provence",
+  "type": "person",
+  "title": "Eleanor of Provence",
+  "time": "c.1223..1291-07-01",
+  "summary": "Queen of Henry III, hated in London for her Savoyard kin.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "eleanor-of-castile",
+  "type": "person",
+  "title": "Eleanor of Castile",
+  "time": "1241..1290-12-05",
+  "summary": "Queen of Edward I, whose funeral journey was marked by the Eleanor crosses.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hubert-de-burgh",
+  "type": "person",
+  "title": "Hubert de Burgh",
+  "time": "c.1170..1243-05-19",
+  "summary": "Justiciar of England who defended Dover in 1216 and ruled for Henry III until his fall in 1232.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "stephen-langton",
+  "type": "person",
+  "title": "Stephen Langton",
+  "time": "c.1150..1228-07-16",
+  "summary": "Paris theologian made archbishop of Canterbury by Innocent III against John's will, who helped draft Magna Carta and divided the Bible into chapters.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "simon-de-montfort",
+  "type": "person",
+  "title": "Simon de Montfort",
+  "time": "c.1208..1265-08-11",
+  "summary": "French-born earl of Leicester, brother-in-law of Henry III, who led the baronial reform movement, won at Lewes, summoned towns to parliament in 1265 and was killed at Evesham.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "robert-grosseteste",
+  "type": "person",
+  "title": "Robert Grosseteste",
+  "time": "c.1168..1253-10-16",
+  "summary": "Oxford master and bishop of Lincoln, scholar of optics, light and Aristotle, and fierce critic of papal appointments.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "roger-bacon",
+  "type": "person",
+  "title": "Roger Bacon",
+  "time": "c.1219..c.1292",
+  "summary": "Franciscan of Oxford who urged experimental knowledge, mathematics and languages in his Opus majus for Clement IV.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "matthew-paris",
+  "type": "person",
+  "title": "Matthew Paris",
+  "time": "c.1200..1259",
+  "summary": "Benedictine chronicler of Saint Albans, whose illustrated Chronica majora is the great history of his time.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "henry-de-bracton",
+  "type": "person",
+  "title": "Henry de Bracton",
+  "time": "c.1210..1268",
+  "summary": "Royal judge to whom the great treatise On the Laws and Customs of England was attributed.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "llywelyn-the-great",
+  "type": "person",
+  "title": "Llywelyn the Great (Llywelyn ab Iorwerth)",
+  "time": "c.1173..1240-04-18",
+  "summary": "Prince of Gwynedd who united most of Wales under his rule and married King John's daughter Joan.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "llywelyn-ap-gruffudd",
+  "type": "person",
+  "title": "Llywelyn ap Gruffudd",
+  "time": "c.1223..1282-12-18",
+  "summary": "Prince of Wales, recognised by Henry III at Montgomery in 1267, killed near Builth in Edward I's conquest.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dafydd-ap-gruffudd",
+  "type": "person",
+  "title": "Dafydd ap Gruffudd",
+  "time": "1238..1283-10-10",
+  "summary": "Brother of Llywelyn, the last native prince of Wales, executed by Edward I at Shrewsbury.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "william-wallace",
+  "type": "person",
+  "title": "William Wallace",
+  "time": "c.1270..1305-08-31",
+  "summary": "Scottish knight who led the rising of 1297, won at Stirling Bridge, was defeated at Falkirk and was executed in London.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "andrew-moray",
+  "type": "person",
+  "title": "Andrew Moray",
+  "time": "c.1270..1297-11",
+  "summary": "Scottish leader of the northern rising who shared the victory of Stirling Bridge and died of his wounds.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "robert-the-bruce",
+  "type": "person",
+  "title": "Robert the Bruce",
+  "time": "1274-07-18..1329-06-15",
+  "summary": "Earl of Carrick who claimed the throne of Scotland in 1306 and won independence at Bannockburn.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-balliol",
+  "type": "person",
+  "title": "John Balliol",
+  "time": "c.1249..1314",
+  "summary": "Chosen king of Scots by Edward I in the Great Cause, humiliated by him and deposed in 1296.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alexander-ii-of-scotland",
+  "type": "person",
+  "title": "Alexander II",
+  "time": "1198-08-31..1249-07-15",
+  "summary": "Son of William the Lion, who sided with the English barons against John and fixed the Anglo-Scottish border by the Treaty of York (1237).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-dunkeld"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1214-12-12..1249-07-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "alexander-iii-of-scotland",
+  "type": "person",
+  "title": "Alexander III",
+  "time": "1241-09-11..1286-03-26",
+  "summary": "King who won the Western Isles from Norway after Largs and died falling from his horse on a stormy night, leaving no heir but a granddaughter.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-dunkeld"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1249-07-16..1286-03-26"
+    }
+   ]
+  }
+ },
+ {
+  "key": "margaret-maid-of-norway",
+  "type": "person",
+  "title": "Margaret, Maid of Norway",
+  "time": "1283-04..1290-09",
+  "summary": "Granddaughter of Alexander III, child queen of Scots, who died in Orkney on her way to Scotland.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "louis-viii",
+  "type": "person",
+  "title": "Louis VIII the Lion",
+  "time": "1187-09-12..1226-11-15",
+  "summary": "Son of Philip Augustus, who invaded England in 1216, took Poitou and led the royal crusade into Languedoc, dying of dysentery on the way home.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "capetians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1223-07-22..1226-11-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "louis-ix",
+  "type": "person",
+  "title": "Louis IX (Saint Louis)",
+  "time": "1214-05-02..1270-09-01",
+  "summary": "King famed for justice and piety, who led two crusades, was captured in Egypt and died before Tunis; canonised in 1297.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "capetians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1226-11-16..1270-09-01"
+    }
+   ]
+  },
+  "body": "Louis IX was born at Poissy in 1214, the son of [[louis-viii]] and [[blanche-of-castile]], and became king at twelve under his mother's regency. She put down the revolts of the great barons and made the peace of 1229 that brought Languedoc under the crown.\n\nLouis was famous for his justice and piety. He heard cases himself under an oak at Vincennes, sent investigators (enquêteurs) to correct the abuses of his officials, banned private war and trial by battle in his domain, and made the royal coin good throughout France. He bought the Crown of Thorns and built the [[sainte-chapelle]] to hold it.\n\nIn 1248 he led the Seventh Crusade to Egypt, took Damietta, but was defeated at al-Mansura and captured in 1250; ransomed, he spent four years strengthening the crusader towns of Palestine. By the Treaty of Paris (1259) he made peace with [[henry-iii-of-england]], and he was asked to judge between Henry and his barons in the Mise of Amiens (1264).\n\nHe died of disease before Tunis on his second crusade in 1270. His friend [[jean-de-joinville]] wrote his life, and he was canonised by [[pope-boniface-viii]] in 1297, becoming the model of the Christian king."
+ },
+ {
+  "key": "philip-iii-of-france",
+  "type": "person",
+  "title": "Philip III the Bold",
+  "time": "1245-05-07..1285-10-12",
+  "summary": "Son of Louis IX, who inherited Toulouse and died after the failed crusade against Aragon.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "capetians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1270-09-02..1285-10-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "philip-iv-of-france",
+  "type": "person",
+  "title": "Philip IV the Fair",
+  "time": "1268..1314-12-07",
+  "summary": "Cold and able king who taxed the clergy, fought Boniface VIII, arrested the Templars and expelled the Jews.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "capetians"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1285-10-13..1314-12-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "blanche-of-castile",
+  "type": "person",
+  "title": "Blanche of Castile",
+  "time": "1188-03-11..1252-12-04",
+  "summary": "Daughter of Alfonso VIII, queen of Louis VIII and twice regent of France for her son Louis IX.",
+  "importance": 8,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "margaret-of-provence",
+  "type": "person",
+  "title": "Margaret of Provence",
+  "time": "1221..1295-12-27",
+  "summary": "Queen of Louis IX, who went with him on crusade and held Damietta after his capture.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "charles-of-anjou",
+  "type": "person",
+  "title": "Charles I of Anjou",
+  "time": "1226-03..1285-01-14",
+  "summary": "Youngest brother of Louis IX, count of Anjou and Provence, who conquered the kingdom of Sicily, killed Manfred and Conradin, and lost the island in the Vespers.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "robert-i-of-artois",
+  "type": "person",
+  "title": "Robert I of Artois",
+  "time": "1216-10-02..1250-02-15",
+  "summary": "Brother of Louis IX, killed after charging into al-Mansura against orders.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alphonse-of-poitiers",
+  "type": "person",
+  "title": "Alphonse of Poitiers",
+  "time": "1220-11-18..1271-08-28",
+  "summary": "Brother of Louis IX who held Poitou and, through his wife Jeanne, the county of Toulouse.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jean-de-joinville",
+  "type": "person",
+  "title": "Jean de Joinville",
+  "time": "c.1224..1318-01-01",
+  "summary": "Seneschal of Champagne who followed Louis IX on crusade and wrote his life.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "raymond-vi-of-toulouse",
+  "type": "person",
+  "title": "Raymond VI of Toulouse",
+  "time": "1156-11-03..1222-08-09",
+  "summary": "Count of Toulouse accused of protecting the Cathars, excommunicated and dispossessed in the Albigensian Crusade.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "raymond-vii-of-toulouse",
+  "type": "person",
+  "title": "Raymond VII of Toulouse",
+  "time": "1197-07..1249-10-04",
+  "summary": "Son of Raymond VI who won back Toulouse and yielded it by the Treaty of Paris (1229).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "simon-de-montfort-elder",
+  "type": "person",
+  "title": "Simon IV de Montfort",
+  "time": "c.1175..1218-07-02",
+  "summary": "Leader of the Albigensian Crusade, victor of Muret, who took the lands of Toulouse and was killed by a stone from a mangonel worked by women at the siege of Toulouse.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arnaud-amalric",
+  "type": "person",
+  "title": "Arnaud Amalric",
+  "time": "c.1160..1225-10-06",
+  "summary": "Abbot of Cîteaux and papal legate of the Albigensian Crusade, to whom the words 'Kill them all, God will know his own' were later ascribed.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "raymond-roger-trencavel",
+  "type": "person",
+  "title": "Raymond-Roger Trencavel",
+  "time": "1185..1209-11-17",
+  "summary": "Viscount of Béziers and Carcassonne, who surrendered Carcassonne in 1209 and died in its prison.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "saint-dominic",
+  "type": "person",
+  "title": "Dominic (Domingo de Guzmán)",
+  "time": "1170..1221-08-13",
+  "summary": "Castilian canon who preached against the Cathars and founded the Order of Preachers at Toulouse, approved in 1216.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "thomas-aquinas",
+  "type": "person",
+  "title": "Thomas Aquinas",
+  "time": "1225..1274-03-14",
+  "summary": "Dominican master of Paris and Naples, whose Summa theologiae joined Aristotle's philosophy to Christian theology.",
+  "importance": 10,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bonaventure",
+  "type": "person",
+  "title": "Bonaventure",
+  "time": "1221..1274-07-22",
+  "summary": "Franciscan theologian of Paris, minister general of the order and cardinal, who wrote the official life of Francis.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "albertus-magnus",
+  "type": "person",
+  "title": "Albertus Magnus",
+  "time": "c.1200..1280-11-22",
+  "summary": "Dominican of Cologne and Paris, teacher of Aquinas, who commented on all Aristotle and wrote on plants, animals and minerals.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "robert-de-sorbon",
+  "type": "person",
+  "title": "Robert de Sorbon",
+  "time": "1201-10-16..1274-08-22",
+  "summary": "Chaplain of Louis IX who founded a college for poor theology students in Paris (1257), the Sorbonne.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "siger-of-brabant",
+  "type": "person",
+  "title": "Siger of Brabant",
+  "time": "c.1240..c.1284",
+  "summary": "Master of arts at Paris who taught Aristotle as Averroes read him, condemned in 1270 and 1277.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jean-de-meun",
+  "type": "person",
+  "title": "Jean de Meun",
+  "time": "c.1240..c.1305",
+  "summary": "Paris poet who continued the Romance of the Rose in 18,000 satirical lines.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "guillaume-de-lorris",
+  "type": "person",
+  "title": "Guillaume de Lorris",
+  "time": "c.1200..c.1240",
+  "summary": "Poet of the first part of the Romance of the Rose, an allegory of courtly love.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "geoffrey-of-villehardouin",
+  "type": "person",
+  "title": "Geoffrey of Villehardouin",
+  "time": "c.1150..c.1213",
+  "summary": "Marshal of Champagne, negotiator and chronicler of the Fourth Crusade.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "vincent-of-beauvais",
+  "type": "person",
+  "title": "Vincent of Beauvais",
+  "time": "c.1190..c.1264",
+  "summary": "Dominican encyclopedist of the Speculum majus.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "william-of-rubruck",
+  "type": "person",
+  "title": "William of Rubruck",
+  "time": "c.1220..c.1293",
+  "summary": "Flemish Franciscan sent by Louis IX to the Mongols, who reached Karakorum in 1254 and wrote a vivid report.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "giovanni-da-pian-del-carpine",
+  "type": "person",
+  "title": "Giovanni da Pian del Carpine",
+  "time": "c.1185..1252-08-08",
+  "summary": "Franciscan sent by Innocent IV to the Mongols, who saw the enthronement of Güyük in 1246.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "henry-i-of-castile",
+  "type": "person",
+  "title": "Henry I of Castile",
+  "time": "1204-04-21..1217-06-13",
+  "summary": "Boy king of Castile, killed by a falling roof tile while playing.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-ivrea"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1214-10-13..1217-06-13"
+    }
+   ]
+  }
+ },
+ {
+  "key": "berengaria-of-castile",
+  "type": "person",
+  "title": "Berengaria of Castile",
+  "time": "1180..1246-11-15",
+  "summary": "Daughter of Alfonso VIII, wife of Alfonso IX of León, who inherited Castile in 1217 and at once handed it to her son Ferdinand III.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-ivrea"
+   }
+  }
+ },
+ {
+  "key": "ferdinand-iii-of-castile",
+  "type": "person",
+  "title": "Ferdinand III (Saint Ferdinand)",
+  "time": "1199..1252-06-06",
+  "summary": "King of Castile and from 1230 of León, who conquered Córdoba, Jaén, Murcia and Seville; canonised in 1671.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-ivrea"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1217-09-07..1230-11-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sancho-iv-of-castile",
+  "type": "person",
+  "title": "Sancho IV the Brave",
+  "time": "1258-05-19..1295-05-02",
+  "summary": "Second son of Alfonso X, who rebelled against his father to take the throne and held Tarifa against the Marinids.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-ivrea"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1284-04-12..1295-05-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ferdinand-iv-of-castile",
+  "type": "person",
+  "title": "Ferdinand IV",
+  "time": "1285-12-13..1312-09-15",
+  "summary": "Son of Sancho IV, king as a child under the regency of his mother María de Molina.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-ivrea"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1295-05-03..1312-09-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "maria-de-molina",
+  "type": "person",
+  "title": "María de Molina",
+  "time": "c.1265..1321-07-09",
+  "summary": "Queen of Sancho IV, who saved the throne for her son and grandson as regent.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "james-i-of-aragon",
+  "type": "person",
+  "title": "James I the Conqueror",
+  "time": "1208-02-09..1276-08-03",
+  "summary": "King of Aragon and count of Barcelona for 63 years, who conquered Majorca and Valencia and wrote his own chronicle, the Llibre dels fets.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1213-09-20..1276-08-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "peter-iii-of-aragon",
+  "type": "person",
+  "title": "Peter III the Great",
+  "time": "1240..1285-11-18",
+  "summary": "King of Aragon who took Sicily after the Vespers in right of his wife Constance, Manfred's daughter, and beat off the French crusade of 1285.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1276-08-04..1285-11-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "alfonso-iii-of-aragon",
+  "type": "person",
+  "title": "Alfonso III the Liberal",
+  "time": "1265-11-11..1291-06-25",
+  "summary": "King of Aragon who took Majorca from his uncle and granted the Privilege of the Union to the nobles.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1285-11-19..1291-06-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "james-ii-of-aragon",
+  "type": "person",
+  "title": "James II the Just",
+  "time": "1267-08-17..1327-11-10",
+  "summary": "King of Sicily (1285-1295) and of Aragon, who gave up Sicily to the pope by the Treaty of Anagni.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1291-06-26..1327-11-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "constance-of-sicily-aragon",
+  "type": "person",
+  "title": "Constance of Sicily",
+  "time": "1249..1302-04-17",
+  "summary": "Daughter of Manfred and queen of Peter III, heiress of the Hohenstaufen claim to Sicily.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ramon-llull",
+  "type": "person",
+  "title": "Ramon Llull",
+  "time": "c.1232..c.1316",
+  "summary": "Majorcan courtier turned mystic and missionary, who wrote some 250 works in Catalan, Latin and Arabic and devised his Art to convert Muslims by reason.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "raymond-of-penafort",
+  "type": "person",
+  "title": "Raymond of Penyafort",
+  "time": "c.1175..1275-01-13",
+  "summary": "Catalan Dominican canonist who compiled the Decretals of Gregory IX.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "roger-de-flor",
+  "type": "person",
+  "title": "Roger de Flor",
+  "time": "1267..1305-05-08",
+  "summary": "Templar turned pirate and leader of the Catalan Company in the wars of Sicily and Byzantium.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "roger-of-lauria",
+  "type": "person",
+  "title": "Roger of Lauria",
+  "time": "c.1245..1305-01-25",
+  "summary": "Calabrian admiral of Aragon who won every battle at sea in the War of the Vespers.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "moses-de-leon",
+  "type": "person",
+  "title": "Moses de León",
+  "time": "c.1240..1305",
+  "summary": "Castilian kabbalist who wrote or compiled the Zohar.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "nachmanides",
+  "type": "person",
+  "title": "Nachmanides (Moses ben Nahman)",
+  "time": "1194..1270",
+  "summary": "Rabbi of Girona who defended Judaism at the Barcelona disputation of 1263 and settled in the land of Israel.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "afonso-ii-of-portugal",
+  "type": "person",
+  "title": "Afonso II the Fat",
+  "time": "1185-04-30..1223-04-01",
+  "summary": "King who held the first Cortes (1211), wrote down Portugal's first general laws and quarrelled with the church.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-burgundy-portugal"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1211-04-03..1223-04-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sancho-ii-of-portugal",
+  "type": "person",
+  "title": "Sancho II",
+  "time": "1209-09-15..1248-01-11",
+  "summary": "Crusading king who took the Alentejo and much of the Algarve but was deposed by the pope in favour of his brother.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-burgundy-portugal"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1223-04-02..1248-01-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "afonso-iii-of-portugal",
+  "type": "person",
+  "title": "Afonso III",
+  "time": "1210-05-12..1279-02-23",
+  "summary": "Count of Boulogne who replaced his brother and completed the conquest of the Algarve (1249).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-burgundy-portugal"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1248-01-12..1279-02-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "denis-of-portugal",
+  "type": "person",
+  "title": "Denis the Farmer King",
+  "time": "1261-10-16..1325-01-15",
+  "summary": "Poet-king who founded the university of Lisbon-Coimbra (1290), planted pine forests and made Portuguese the language of the court.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-burgundy-portugal"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1279-02-24..1325-01-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theobald-i-of-navarre",
+  "type": "person",
+  "title": "Theobald I the Troubadour",
+  "time": "1201-06-06..1253-07-15",
+  "summary": "Count of Champagne, trouvère poet and crusader (1239), who inherited Navarre from his uncle Sancho VII.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1234-04-15..1253-07-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theobald-ii-of-navarre",
+  "type": "person",
+  "title": "Theobald II",
+  "time": "1238..1270-12-11",
+  "summary": "Son-in-law of Louis IX, who died on the way home from the Tunis crusade.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1253-07-16..1270-12-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "henry-i-of-navarre",
+  "type": "person",
+  "title": "Henry I the Fat",
+  "time": "c.1244..1274-07-29",
+  "summary": "Brother of Theobald II, whose daughter Joan brought Navarre to the French crown.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1270-12-12..1274-07-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "joan-i-of-navarre",
+  "type": "person",
+  "title": "Joan I of Navarre",
+  "time": "1273-01-21..1305-04-10",
+  "summary": "Queen of Navarre and countess of Champagne, wife of Philip IV of France.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "muhammad-i-of-granada",
+  "type": "person",
+  "title": "Muhammad I ibn al-Ahmar",
+  "time": "1195..1273-01-29",
+  "summary": "Founder of the Nasrid kingdom of Granada, who became a vassal of Ferdinand III and began the Alhambra.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nasrids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1232..1273-01-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "muhammad-ii-of-granada",
+  "type": "person",
+  "title": "Muhammad II al-Faqih",
+  "time": "1235..1302-04-16",
+  "summary": "Learned son of Muhammad I, who balanced between Castile and the Marinids.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nasrids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1273-01-30..1302-04-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "conradin",
+  "type": "person",
+  "title": "Conradin",
+  "time": "1252-04-01..1268-11-05",
+  "summary": "Son of Conrad IV, last of the Hohenstaufen, who invaded Italy at sixteen, was beaten at Tagliacozzo and beheaded at Naples.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hohenstaufen"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1254-05-29..1258-08-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "manfred-of-sicily",
+  "type": "person",
+  "title": "Manfred",
+  "time": "1232..1266-03-05",
+  "summary": "Illegitimate son of Frederick II, regent and then king of Sicily, a poet and patron, killed fighting Charles of Anjou at Benevento.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hohenstaufen"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1258-08-18..1266-03-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "charles-ii-of-naples",
+  "type": "person",
+  "title": "Charles II the Lame",
+  "time": "1254..1309-05-13",
+  "summary": "Son of Charles of Anjou, captured by Roger of Lauria in 1284 and freed in 1288, who ruled the mainland kingdom from Naples.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1285-01-15..1309-05-13"
+    }
+   ]
+  }
+ },
+ {
+  "key": "frederick-iii-of-sicily",
+  "type": "person",
+  "title": "Frederick III of Sicily",
+  "time": "1272-12-20..1337-07-03",
+  "summary": "Brother of James II, chosen king by the Sicilians when James gave the island up, who held it against the Angevins until the Peace of Caltabellotta.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1295-12-18..1337-07-03"
+    }
+   ]
+  }
+ },
+ {
+  "key": "francis-of-assisi",
+  "type": "person",
+  "title": "Francis of Assisi",
+  "time": "1181..1226-10-10",
+  "summary": "Son of a cloth merchant who gave up everything to live in poverty, founded the Friars Minor, preached to the sultan al-Kamil and received the stigmata; canonised in 1228.",
+  "importance": 10,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "clare-of-assisi",
+  "type": "person",
+  "title": "Clare of Assisi",
+  "time": "1194-07-23..1253-08-18",
+  "summary": "Noblewoman of Assisi who followed Francis and founded the Poor Clares, the first rule written by a woman.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "anthony-of-padua",
+  "type": "person",
+  "title": "Anthony of Padua",
+  "time": "1195-08-22..1231-06-20",
+  "summary": "Portuguese Franciscan preacher of Padua, canonised within a year of his death.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "elias-of-cortona",
+  "type": "person",
+  "title": "Elias of Cortona",
+  "time": "c.1180..1253-04-29",
+  "summary": "Minister general of the Franciscans who built the basilica of Assisi and was deposed for his lordly ways.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "fibonacci",
+  "type": "person",
+  "title": "Leonardo of Pisa (Fibonacci)",
+  "time": "c.1170..c.1250",
+  "summary": "Pisan merchant's son who learned Arabic numerals in Béjaïa and taught them to Europe in his Liber abaci (1202).",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "michael-scot",
+  "type": "person",
+  "title": "Michael Scot",
+  "time": "1175..c.1232",
+  "summary": "Scottish scholar who translated Aristotle and Averroes at Toledo and served Frederick II as astrologer.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pier-della-vigna",
+  "type": "person",
+  "title": "Pier della Vigna",
+  "time": "c.1190..1249",
+  "summary": "Chancellor and poet of Frederick II, accused of treason, blinded, and dead by suicide.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ezzelino-da-romano",
+  "type": "person",
+  "title": "Ezzelino III da Romano",
+  "time": "1194-05-02..1259-10-14",
+  "summary": "Ghibelline lord of Verona and Padua, son-in-law of Frederick II, remembered as the cruellest tyrant of his age.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "enzo-of-sardinia",
+  "type": "person",
+  "title": "Enzo of Sardinia",
+  "time": "c.1218..1272-03-21",
+  "summary": "Illegitimate son of Frederick II, king of Sardinia, captured by the Bolognese at Fossalta (1249) and kept prisoner for 23 years.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "farinata-degli-uberti",
+  "type": "person",
+  "title": "Farinata degli Uberti",
+  "time": "1212..1264",
+  "summary": "Ghibelline leader of Florence who won at Montaperti and alone opposed destroying the city.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "brunetto-latini",
+  "type": "person",
+  "title": "Brunetto Latini",
+  "time": "c.1220..1294",
+  "summary": "Florentine notary and chancellor, author of the French encyclopaedia Li livres dou tresor and teacher of Dante.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dante-alighieri",
+  "type": "person",
+  "title": "Dante Alighieri",
+  "time": "c.1265..1321-09-22",
+  "summary": "Florentine poet of the Vita nuova and the Divine Comedy, prior of Florence in 1300 and exiled from 1302.",
+  "importance": 10,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "beatrice-portinari",
+  "type": "person",
+  "title": "Beatrice Portinari",
+  "time": "1266..1290-06-15",
+  "summary": "Florentine woman whom Dante loved from childhood and made his guide in Paradise.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "guido-cavalcanti",
+  "type": "person",
+  "title": "Guido Cavalcanti",
+  "time": "c.1255..1300-09-06",
+  "summary": "Florentine poet of the sweet new style and Dante's first friend, who died of malaria after exile.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "cimabue",
+  "type": "person",
+  "title": "Cimabue",
+  "time": "c.1240..c.1302",
+  "summary": "Florentine painter of great crucifixes and Madonnas, said by Vasari to have taught Giotto.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "giotto",
+  "type": "person",
+  "title": "Giotto di Bondone",
+  "time": "c.1267..1337-01-16",
+  "summary": "Florentine painter whose frescoes at Assisi and Padua gave figures weight, space and feeling.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "nicola-pisano",
+  "type": "person",
+  "title": "Nicola Pisano",
+  "time": "c.1220..c.1284",
+  "summary": "Sculptor of the pulpits of Pisa and Siena, who drew on Roman carving.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "giovanni-pisano",
+  "type": "person",
+  "title": "Giovanni Pisano",
+  "time": "c.1250..c.1315",
+  "summary": "Son of Nicola, sculptor of the façade of Siena cathedral.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arnolfo-di-cambio",
+  "type": "person",
+  "title": "Arnolfo di Cambio",
+  "time": "c.1240..c.1310",
+  "summary": "Architect and sculptor who designed Florence cathedral (1296).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jacopo-da-varazze",
+  "type": "person",
+  "title": "Jacopo da Varazze",
+  "time": "c.1230..1298-07-20",
+  "summary": "Dominican archbishop of Genoa, compiler of the Golden Legend of the saints.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "salimbene-di-adam",
+  "type": "person",
+  "title": "Salimbene di Adam",
+  "time": "1221-10-16..c.1290",
+  "summary": "Franciscan of Parma whose lively chronicle describes Frederick II and the Alleluia of 1233.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "marco-polo",
+  "type": "person",
+  "title": "Marco Polo",
+  "time": "1254..1324-01-16",
+  "summary": "Venetian merchant who spent 17 years in the service of Kublai Khan and told his travels to Rustichello in a Genoese prison.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "niccolo-polo",
+  "type": "person",
+  "title": "Niccolò Polo",
+  "time": "c.1230..c.1294",
+  "summary": "Venetian merchant, father of Marco, who first reached Kublai's court with his brother Maffeo about 1265.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rustichello-da-pisa",
+  "type": "person",
+  "title": "Rustichello da Pisa",
+  "time": "c.1250..c.1300",
+  "summary": "Writer of Arthurian romance who set down Marco Polo's travels in French in 1298.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pietro-ziani",
+  "type": "person",
+  "title": "Pietro Ziani",
+  "time": "c.1154..1229-03-20",
+  "summary": "Doge of Venice after Dandolo, who organised the new colonies of the Fourth Crusade.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jacopo-tiepolo",
+  "type": "person",
+  "title": "Jacopo Tiepolo",
+  "time": "c.1170..1249-07-26",
+  "summary": "Doge of Venice who codified its civil law in the Statuto (1242).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "pietro-gradenigo",
+  "type": "person",
+  "title": "Pietro Gradenigo",
+  "time": "1251..1311-08-21",
+  "summary": "Doge who closed the Great Council to new families in the Serrata of 1297.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wenceslaus-i-of-bohemia",
+  "type": "person",
+  "title": "Wenceslaus I",
+  "time": "c.1205..1253-09-30",
+  "summary": "King of Bohemia who invited German settlers and lost his army's battle with the Mongols in 1241 by arriving a day late.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1230-12-23..1253-09-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ottokar-ii-of-bohemia",
+  "type": "person",
+  "title": "Ottokar II",
+  "time": "c.1233..1278-09-02",
+  "summary": "The 'iron and golden king', who ruled from the Sudetes to the Adriatic, crusaded in Prussia and was killed fighting Rudolf of Habsburg at the Marchfeld.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1253-10-01..1278-09-02"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wenceslaus-ii-of-bohemia",
+  "type": "person",
+  "title": "Wenceslaus II",
+  "time": "1271-10-04..1305-06-29",
+  "summary": "King of Bohemia and from 1300 of Poland, enriched by the silver of Kutná Hora.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "premyslids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1278-09-03..1305-06-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "leopold-vi-of-austria",
+  "type": "person",
+  "title": "Leopold VI the Glorious",
+  "time": "1176..1230-08-04",
+  "summary": "Babenberg duke of Austria and Styria, crusader in Spain, Egypt and against the Cathars, whose Vienna flourished.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "frederick-ii-of-austria",
+  "type": "person",
+  "title": "Frederick II the Quarrelsome",
+  "time": "1211-05-02..1246-06-22",
+  "summary": "Last Babenberg duke, killed fighting the Hungarians on the Leitha.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "elizabeth-of-hungary",
+  "type": "person",
+  "title": "Elizabeth of Hungary",
+  "time": "1207-07-14..1231-11-24",
+  "summary": "Daughter of Andrew II and landgravine of Thuringia, who gave her wealth to the poor, founded a hospital at Marburg and died at 24; canonised in 1235.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "conrad-of-marburg",
+  "type": "person",
+  "title": "Conrad of Marburg",
+  "time": "c.1180..1233-08-06",
+  "summary": "Harsh confessor of Elizabeth and the first papal inquisitor in Germany, murdered by knights.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "walther-von-der-vogelweide",
+  "type": "person",
+  "title": "Walther von der Vogelweide",
+  "time": "c.1170..c.1230",
+  "summary": "The greatest German lyric poet of the Middle Ages, who wrote love songs and political songs for Philip of Swabia, Otto IV and Frederick II.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wolfram-von-eschenbach",
+  "type": "person",
+  "title": "Wolfram von Eschenbach",
+  "time": "c.1170..c.1220",
+  "summary": "Franconian knight-poet of Parzival, the German romance of the Grail.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gottfried-von-strassburg",
+  "type": "person",
+  "title": "Gottfried von Strassburg",
+  "time": "c.1180..c.1215",
+  "summary": "Poet of the romance Tristan, left unfinished.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "eike-von-repgow",
+  "type": "person",
+  "title": "Eike von Repgow",
+  "time": "c.1180..c.1235",
+  "summary": "Saxon knight and judge who wrote down the customary law of Saxony in the Sachsenspiegel.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "mechthild-of-magdeburg",
+  "type": "person",
+  "title": "Mechthild of Magdeburg",
+  "time": "c.1207..c.1282",
+  "summary": "Beguine mystic of The Flowing Light of the Godhead.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "meister-eckhart",
+  "type": "person",
+  "title": "Meister Eckhart",
+  "time": "c.1260..c.1328",
+  "summary": "Dominican preacher and master of Paris whose mystical sermons were condemned after his death.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "albert-of-riga",
+  "type": "person",
+  "title": "Albert of Riga (von Buxhoeveden)",
+  "time": "c.1165..1229-01-24",
+  "summary": "Bishop who founded Riga (1201) and the Sword Brothers, and made Livonia a church state.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hermann-von-salza",
+  "type": "person",
+  "title": "Hermann von Salza",
+  "time": "c.1165..1239-03-27",
+  "summary": "Grand master of the Teutonic Order, friend and mediator of Frederick II, who moved the order to Prussia.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ladislaus-iii-of-hungary",
+  "type": "person",
+  "title": "Ladislaus III",
+  "time": "1200..1205-05-14",
+  "summary": "Child king who died months after his father Emeric.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1204-12-08..1205-05-14"
+    }
+   ]
+  }
+ },
+ {
+  "key": "andrew-ii-of-hungary",
+  "type": "person",
+  "title": "Andrew II",
+  "time": "c.1177..1235-09-28",
+  "summary": "Lavish king who gave away royal lands, went on the Fifth Crusade and was forced to grant the Golden Bull of 1222.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1205-05-15..1235-09-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bela-iv-of-hungary",
+  "type": "person",
+  "title": "Béla IV",
+  "time": "1206..1270-05-10",
+  "summary": "King whose army was destroyed by the Mongols at Mohi (1241), who rebuilt Hungary with stone castles and new settlers.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1235-09-29..1270-05-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "stephen-v-of-hungary",
+  "type": "person",
+  "title": "Stephen V",
+  "time": "1239-12..1272-08-13",
+  "summary": "Son of Béla IV, who fought his father and Ottokar II.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1270-05-11..1272-08-13"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ladislaus-iv-of-hungary",
+  "type": "person",
+  "title": "Ladislaus IV the Cuman",
+  "time": "1262-08..1290-07-17",
+  "summary": "Son of a Cuman mother who lived among the Cuman nomads, helped Rudolf win at the Marchfeld and was murdered by Cumans.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1272-08-14..1290-07-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "andrew-iii-of-hungary",
+  "type": "person",
+  "title": "Andrew III",
+  "time": "c.1265..1301-01-22",
+  "summary": "Last king of the house of Árpád.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "arpads"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1290-07-18..1301-01-22"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gertrude-of-merania",
+  "type": "person",
+  "title": "Gertrude of Merania",
+  "time": "c.1185..1213-10-05",
+  "summary": "Queen of Andrew II, murdered by Hungarian nobles who resented her German kin.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "leszek-the-white",
+  "type": "person",
+  "title": "Leszek the White",
+  "time": "c.1184..1227-12-01",
+  "summary": "High duke of Kraków, murdered at the assembly of Gąsawa.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "piasts"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1206..1227-12-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "henry-the-bearded",
+  "type": "person",
+  "title": "Henry the Bearded",
+  "time": "c.1165..1238-03-26",
+  "summary": "Duke of Silesia who brought German settlers and law to his lands and took Kraków.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "piasts"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1232..1238-03-26"
+    }
+   ]
+  }
+ },
+ {
+  "key": "henry-ii-the-pious",
+  "type": "person",
+  "title": "Henry II the Pious",
+  "time": "c.1196..1241-04-16",
+  "summary": "Duke of Silesia and Kraków, killed by the Mongols at Legnica.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "piasts"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1238-03-27..1241-04-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "boleslaw-v-the-chaste",
+  "type": "person",
+  "title": "Bolesław V the Chaste",
+  "time": "1226-06-28..1279-12-14",
+  "summary": "Duke of Kraków who rebuilt it under German law after the Mongol raids.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "piasts"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1243..1279-12-14"
+    }
+   ]
+  }
+ },
+ {
+  "key": "leszek-ii-the-black",
+  "type": "person",
+  "title": "Leszek II the Black",
+  "time": "c.1241..1288-10-07",
+  "summary": "Duke of Kraków who beat back the Mongol raid of 1287.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "piasts"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1279-12-15..1288-10-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "przemysl-ii",
+  "type": "person",
+  "title": "Przemysł II",
+  "time": "1257-10-21..1296-02-15",
+  "summary": "Duke of Greater Poland crowned king at Gniezno in 1295, murdered within a year.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "piasts"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1295-07-03..1296-02-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "konrad-of-masovia",
+  "type": "person",
+  "title": "Konrad of Masovia",
+  "time": "c.1187..1247-09-07",
+  "summary": "Piast duke who invited the Teutonic Knights into the Chełmno land in 1226 to fight the Prussians.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hedwig-of-silesia",
+  "type": "person",
+  "title": "Hedwig of Silesia",
+  "time": "1174..1243-10-22",
+  "summary": "Wife of Henry the Bearded, founder of Trzebnica abbey; canonised in 1267.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wladyslaw-lokietek",
+  "type": "person",
+  "title": "Władysław the Elbow-high",
+  "time": "1261..1333-03-10",
+  "summary": "Small Piast duke who reunited Poland and was crowned king in 1320.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "valdemar-ii",
+  "type": "person",
+  "title": "Valdemar II the Victorious",
+  "time": "1170-07-05..1241-04-04",
+  "summary": "King who conquered northern Estonia (1219) and lost his Baltic empire after his captivity and the defeat of Bornhöved; he issued the Jutland Law.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "estridsen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1202-11-20..1241-04-04"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eric-iv-of-denmark",
+  "type": "person",
+  "title": "Eric IV Ploughpenny",
+  "time": "1216..1250-08-17",
+  "summary": "King named for his plough tax, murdered on the orders of his brother Abel.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "estridsen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1241-04-05..1250-08-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "abel-of-denmark",
+  "type": "person",
+  "title": "Abel",
+  "time": "1218..1252-07-06",
+  "summary": "King suspected of his brother's murder, killed fighting the Frisians.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "estridsen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1250-08-18..1252-07-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "christopher-i-of-denmark",
+  "type": "person",
+  "title": "Christopher I",
+  "time": "1219..1259-06-05",
+  "summary": "Youngest brother, who fought the archbishop of Lund.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "estridsen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1252-07-07..1259-06-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eric-v-of-denmark",
+  "type": "person",
+  "title": "Eric V Klipping",
+  "time": "1249..1286-11-29",
+  "summary": "King forced to grant the charter of 1282 and murdered in a barn at Finderup.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "estridsen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1259-06-06..1286-11-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eric-vi-of-denmark",
+  "type": "person",
+  "title": "Eric VI Menved",
+  "time": "1274..1319-11-21",
+  "summary": "Ambitious king whose northern German wars ruined the crown's finances.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "estridsen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1286-11-30..1319-11-21"
+    }
+   ]
+  }
+ },
+ {
+  "key": "haakon-iii-of-norway",
+  "type": "person",
+  "title": "Haakon III Sverresson",
+  "time": "c.1177..1204-01-08",
+  "summary": "Son of Sverre who made peace with the church.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1202-03-17..1204-01-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "inge-ii-of-norway",
+  "type": "person",
+  "title": "Inge II Bårdsson",
+  "time": "1185..1217-04-30",
+  "summary": "Birkebeiner king during the last civil wars.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1204-08..1217-04-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "haakon-iv-of-norway",
+  "type": "person",
+  "title": "Haakon IV the Old",
+  "time": "1204..1263-12-23",
+  "summary": "King who ended the civil wars, defeated Skule, received Iceland and Greenland and died in Orkney after the campaign of Largs.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1217-05-01..1263-12-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "magnus-vi-of-norway",
+  "type": "person",
+  "title": "Magnus VI the Law-mender",
+  "time": "1238-05-08..1280-05-16",
+  "summary": "King who ceded the Hebrides to Scotland (1266) and gave Norway one law code (1274).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1263-12-24..1280-05-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eric-ii-of-norway",
+  "type": "person",
+  "title": "Eric II Magnusson",
+  "time": "1268..1299-07-22",
+  "summary": "King whose daughter Margaret, the Maid of Norway, was heiress of Scotland.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1280-05-17..1299-07-22"
+    }
+   ]
+  }
+ },
+ {
+  "key": "haakon-v-of-norway",
+  "type": "person",
+  "title": "Haakon V Magnusson",
+  "time": "1270-04-17..1319-05-16",
+  "summary": "King who built Akershus and moved the capital to Oslo.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1299-07-23..1319-05-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "margaret-of-scotland-norway",
+  "type": "person",
+  "title": "Margaret of Scotland",
+  "time": "1261-03-07..1283-04-16",
+  "summary": "Daughter of Alexander III and queen of Eric II of Norway, mother of the Maid of Norway.",
+  "importance": 3,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "skule-bardsson",
+  "type": "person",
+  "title": "Skule Bårdsson",
+  "time": "1189..1240-05-31",
+  "summary": "Earl and regent of Norway who proclaimed himself king in 1239 and was killed by Haakon IV's men.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sverker-ii",
+  "type": "person",
+  "title": "Sverker II",
+  "time": "c.1164..1210-07-24",
+  "summary": "King of the house of Sverker, defeated at Lena and killed at Gestilren.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1196..1208-02-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eric-x-of-sweden",
+  "type": "person",
+  "title": "Eric X Knutsson",
+  "time": "c.1180..1216-04-17",
+  "summary": "King of the house of Eric, the first Swedish king known to have been crowned.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1208-02-08..1216-04-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "john-i-of-sweden",
+  "type": "person",
+  "title": "John I",
+  "time": "1201..1222-03-17",
+  "summary": "Last king of the house of Sverker.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1216-04-18..1222-03-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "eric-xi-of-sweden",
+  "type": "person",
+  "title": "Eric XI the Lisp and Lame",
+  "time": "1216..1250-02-09",
+  "summary": "Weak king under whom Birger Jarl took power.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1234..1250-02-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "valdemar-of-sweden",
+  "type": "person",
+  "title": "Valdemar Birgersson",
+  "time": "1239..1303-01-03",
+  "summary": "Son of Birger Jarl, king under his father's regency and deposed by his brother Magnus.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1250..1275-07-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "magnus-ladulas",
+  "type": "person",
+  "title": "Magnus Ladulås",
+  "time": "1240..1290-12-25",
+  "summary": "King who protected peasants from the nobles' demands ('barn-lock') and founded the Swedish nobility of service.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1275-07-30..1290-12-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "birger-magnusson",
+  "type": "person",
+  "title": "Birger Magnusson",
+  "time": "1280..1321-06-08",
+  "summary": "King whose quarrel with his brothers led to the Nyköping banquet.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1290-12-26..1318"
+    }
+   ]
+  }
+ },
+ {
+  "key": "birger-jarl",
+  "type": "person",
+  "title": "Birger Jarl",
+  "time": "c.1210..1266-10-28",
+  "summary": "Earl and regent of Sweden, traditional founder of Stockholm, who made his son king.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sturla-thordarson",
+  "type": "person",
+  "title": "Sturla Þórðarson",
+  "time": "1214..1284-08-06",
+  "summary": "Icelandic chieftain and historian, nephew of Snorri, author of the Íslendinga saga and of Haakon IV's saga.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "gissur-thorvaldsson",
+  "type": "person",
+  "title": "Gissur Þorvaldsson",
+  "time": "1208..1268-01-19",
+  "summary": "Icelandic chieftain who killed Snorri Sturluson (1241) for the king of Norway and became earl of Iceland.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alexios-iv-angelos",
+  "type": "person",
+  "title": "Alexios IV Angelos",
+  "time": "c.1182..1204-02-15",
+  "summary": "Son of Isaac II, who brought the Fourth Crusade to Constantinople with promises he could not keep and was strangled by Alexios Doukas.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "angelos-dynasty"
+   }
+  }
+ },
+ {
+  "key": "alexios-v-doukas",
+  "type": "person",
+  "title": "Alexios V Doukas Mourtzouphlos",
+  "time": "c.1140..1204-12",
+  "summary": "Courtier who murdered Alexios IV, defended the city against the crusaders and was thrown from the Column of Theodosius.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "basileus"
+     },
+     "time": "1204-02-12..1204-04-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theodore-i-laskaris",
+  "type": "person",
+  "title": "Theodore I Laskaris",
+  "time": "c.1174..1221-11",
+  "summary": "Son-in-law of Alexios III who gathered the Byzantine refugees at Nicaea, was crowned emperor in 1208 and beat the Seljuks at Antioch on the Maeander.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "laskarid-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "basileus"
+     },
+     "time": "1205..1221-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "john-iii-vatatzes",
+  "type": "person",
+  "title": "John III Doukas Vatatzes",
+  "time": "c.1192..1254-11-10",
+  "summary": "Wise and charitable emperor of Nicaea who took back most of the Balkans and stored grain against famine; venerated as a saint.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "laskarid-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "basileus"
+     },
+     "time": "1221-12..1254-11-10"
+    }
+   ]
+  }
+ },
+ {
+  "key": "theodore-ii-laskaris",
+  "type": "person",
+  "title": "Theodore II Laskaris",
+  "time": "1221-11..1258-08-25",
+  "summary": "Scholar-emperor and pupil of Blemmydes, who distrusted the aristocracy and died of epilepsy.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "laskarid-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "basileus"
+     },
+     "time": "1254-11-11..1258-08-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "john-iv-laskaris",
+  "type": "person",
+  "title": "John IV Laskaris",
+  "time": "1251-01-01..c.1305",
+  "summary": "Boy emperor blinded by Michael VIII on Christmas Day 1261 and kept in a fortress for life.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "laskarid-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "basileus"
+     },
+     "time": "1258-08-26..1259-01-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "michael-viii-palaiologos",
+  "type": "person",
+  "title": "Michael VIII Palaiologos",
+  "time": "1224..1282-12-18",
+  "summary": "Aristocrat who seized the regency and throne of Nicaea, recovered Constantinople in 1261, accepted union with Rome at Lyon (1274) and helped raise the Sicilian Vespers against Charles of Anjou.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "palaiologos-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "basileus"
+     },
+     "time": "1259-01-08..1282-12-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "andronikos-ii-palaiologos",
+  "type": "person",
+  "title": "Andronikos II Palaiologos",
+  "time": "1259..1332-02-21",
+  "summary": "Learned and pious emperor who repudiated the church union, cut the fleet and hired the Catalan Company.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "palaiologos-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "basileus"
+     },
+     "time": "1282-12-19..1328-06-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "nikephoros-blemmydes",
+  "type": "person",
+  "title": "Nikephoros Blemmydes",
+  "time": "1197..c.1269",
+  "summary": "Monk and scholar of Nicaea, tutor of Theodore II.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "george-akropolites",
+  "type": "person",
+  "title": "George Akropolites",
+  "time": "1217..1282-12",
+  "summary": "Grand logothete and historian of the empire of Nicaea, who swore to the union at Lyon for Michael VIII.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "maximos-planoudes",
+  "type": "person",
+  "title": "Maximos Planoudes",
+  "time": "c.1260..c.1305",
+  "summary": "Monk of Constantinople who translated Latin classics into Greek and edited the Greek Anthology and Ptolemy's Geography.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "george-pachymeres",
+  "type": "person",
+  "title": "George Pachymeres",
+  "time": "1242..c.1310",
+  "summary": "Historian of Michael VIII and Andronikos II.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "boniface-of-montferrat",
+  "type": "person",
+  "title": "Boniface I of Montferrat",
+  "time": "c.1150..1207-09-11",
+  "summary": "Leader of the Fourth Crusade and king of Thessalonica, killed by the Bulgarians.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "baldwin-i-latin",
+  "type": "person",
+  "title": "Baldwin I of Constantinople",
+  "time": "1172-07..1205",
+  "summary": "Count of Flanders elected first Latin emperor, captured by Kaloyan at Adrianople and killed in prison.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "henry-of-flanders",
+  "type": "person",
+  "title": "Henry of Flanders",
+  "time": "c.1176..1216-06-18",
+  "summary": "Brother of Baldwin, the ablest Latin emperor, who made peace with the Greeks.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "baldwin-ii-latin",
+  "type": "person",
+  "title": "Baldwin II of Constantinople",
+  "time": "1217..1273-10",
+  "summary": "Last Latin emperor, who sold the Crown of Thorns to Louis IX and fled when the Greeks took the city.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-of-brienne",
+  "type": "person",
+  "title": "John of Brienne",
+  "time": "c.1170..1237-04-03",
+  "summary": "French knight who became king of Jerusalem by marriage, led the Fifth Crusade and ended as Latin co-emperor.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "michael-i-komnenos-doukas",
+  "type": "person",
+  "title": "Michael I Komnenos Doukas",
+  "time": "c.1170..1215",
+  "summary": "Founder of the despotate of Epirus after 1204.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "theodore-komnenos-doukas",
+  "type": "person",
+  "title": "Theodore Komnenos Doukas",
+  "time": "c.1180..c.1253",
+  "summary": "Ruler of Epirus who took Thessalonica (1224) and was crowned emperor, but was captured and blinded by Ivan Asen II at Klokotnitsa.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "michael-ii-komnenos-doukas",
+  "type": "person",
+  "title": "Michael II Komnenos Doukas",
+  "time": "c.1206..1268",
+  "summary": "Despot of Epirus, defeated at Pelagonia (1259).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alexios-i-of-trebizond",
+  "type": "person",
+  "title": "Alexios I of Trebizond",
+  "time": "c.1182..1222-02-08",
+  "summary": "Grandson of Andronikos I who seized Trebizond with Georgian help in 1204 and founded the empire of the Grand Komnenoi.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "william-of-villehardouin",
+  "type": "person",
+  "title": "William of Villehardouin",
+  "time": "c.1211..1278-05-08",
+  "summary": "Prince of Achaea who built Mistra, was captured at Pelagonia and ransomed for three castles.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "marino-sanudo-torsello",
+  "type": "person",
+  "title": "Marino Sanudo Torsello",
+  "time": "c.1270..1343",
+  "summary": "Venetian traveller and crusade planner, author of the Secrets of the Faithful of the Cross.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "boril-of-bulgaria",
+  "type": "person",
+  "title": "Boril",
+  "time": "c.1180..c.1220",
+  "summary": "Nephew of Kaloyan who called the synod against the Bogomils (1211) and was deposed by Ivan Asen II.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "asen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "1207-11..1218"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ivan-asen-ii",
+  "type": "person",
+  "title": "Ivan Asen II",
+  "time": "c.1190..1241-07-01",
+  "summary": "Tsar who won at Klokotnitsa (1230), ruled from the Black Sea to the Adriatic and restored the Bulgarian patriarchate; the greatest of the Asens.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "asen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "1218..1241-07-01"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kaliman-i-of-bulgaria",
+  "type": "person",
+  "title": "Kaliman I Asen",
+  "time": "1234..1246-08",
+  "summary": "Boy tsar during the Mongol invasion.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "asen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "1241-07-02..1246-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "michael-asen-i",
+  "type": "person",
+  "title": "Michael II Asen",
+  "time": "c.1239..1256-12",
+  "summary": "Child tsar who lost Thrace and Macedonia to Nicaea; murdered.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "asen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "1246-09..1256-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "constantine-tikh",
+  "type": "person",
+  "title": "Constantine Tikh Asen",
+  "time": "c.1210..1277",
+  "summary": "Boyar elected tsar, crippled in a fall, killed by the swineherd rebel Ivailo.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "asen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "1257..1277"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ivailo-of-bulgaria",
+  "type": "person",
+  "title": "Ivailo",
+  "time": "c.1240..1281",
+  "summary": "Swineherd who led a peasant rising against the Mongols, killed Tsar Constantine, married his widow and reigned until betrayed.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "asen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "1278..1279"
+    }
+   ]
+  }
+ },
+ {
+  "key": "george-i-terter",
+  "type": "person",
+  "title": "George I Terter",
+  "time": "c.1230..c.1308",
+  "summary": "Cuman-Bulgarian boyar tsar who became a vassal of Nogai.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "asen-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tsar"
+     },
+     "time": "1280..1292"
+    }
+   ]
+  }
+ },
+ {
+  "key": "stefan-radoslav",
+  "type": "person",
+  "title": "Stefan Radoslav",
+  "time": "c.1192..c.1235",
+  "summary": "King driven out by his nobles.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nemanjic-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1228-10-02..1234"
+    }
+   ]
+  }
+ },
+ {
+  "key": "stefan-vladislav",
+  "type": "person",
+  "title": "Stefan Vladislav",
+  "time": "c.1198..c.1264",
+  "summary": "Son-in-law of Ivan Asen II, who brought Saint Sava's relics to Mileševa.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nemanjic-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1234..1243"
+    }
+   ]
+  }
+ },
+ {
+  "key": "stefan-uros-i",
+  "type": "person",
+  "title": "Stefan Uroš I",
+  "time": "c.1223..1280-05-08",
+  "summary": "King who opened the silver mines of Brskovo to Saxon miners and founded Sopoćani.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nemanjic-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1243..1276"
+    }
+   ]
+  }
+ },
+ {
+  "key": "stefan-dragutin",
+  "type": "person",
+  "title": "Stefan Dragutin",
+  "time": "c.1253..1316-03-20",
+  "summary": "King who overthrew his father and then gave the throne to his brother after a riding accident.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nemanjic-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1276..1282"
+    }
+   ]
+  }
+ },
+ {
+  "key": "stefan-milutin",
+  "type": "person",
+  "title": "Stefan Uroš II Milutin",
+  "time": "c.1253..1321-11-06",
+  "summary": "King who pushed Serbia into Macedonia and built many churches, among them Gračanica.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "nemanjic-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1282..1321-11-06"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yuri-ii-of-vladimir",
+  "type": "person",
+  "title": "Yuri II of Vladimir",
+  "time": "1189-12-03..1238-03-11",
+  "summary": "Grand prince of Vladimir who founded Nizhny Novgorod and was killed by the Mongols on the Sit river.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yaroslav-ii-of-vladimir",
+  "type": "person",
+  "title": "Yaroslav II of Vladimir",
+  "time": "1191-02-15..1246-10-07",
+  "summary": "Grand prince of Vladimir after the Mongol storm, poisoned at Karakorum.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "alexander-nevsky",
+  "type": "person",
+  "title": "Alexander Nevsky",
+  "time": "1221-05-20..1263-11-21",
+  "summary": "Prince of Novgorod who beat the Swedes on the Neva (1240) and the Livonian knights on Lake Peipus (1242), and as grand prince of Vladimir kept peace with the Golden Horde.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Alexander, son of [[yaroslav-ii-of-vladimir]], was prince of Novgorod from 1236. In 1240 he defeated a Swedish force at the mouth of the [[neva-river]], which gave him the name Nevsky, and in April 1242 he beat the knights of the Livonian Order on the ice of [[lake-peipus]], ending their push to the east.\n\nThe Mongol conquest of 1237-1240 had left the Rus' principalities tributaries of the [[golden-horde]]. Alexander chose submission over resistance: he travelled to Batu at Sarai and to Karakorum, and in 1252 the khan made him grand prince of Vladimir in place of his brother [[andrey-ii-of-vladimir]], who had rebelled.\n\nAs grand prince he helped the Mongols take a census of Novgorod for tribute (1257-1259) and put down risings against the tax collectors, while asking the khan to free Rus' from sending soldiers to Mongol wars. He died at Gorodets on his way home from the Horde in 1263.\n\nThe church venerated him as a saint who had defended Orthodoxy against the Latin West, and later Muscovite princes, descended from his son [[daniel-of-moscow]], made him a symbol of Russian statehood."
+ },
+ {
+  "key": "andrey-ii-of-vladimir",
+  "type": "person",
+  "title": "Andrey II of Vladimir",
+  "time": "c.1222..1264",
+  "summary": "Brother of Alexander, grand prince until driven out by the Mongols in 1252.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "daniel-of-moscow",
+  "type": "person",
+  "title": "Daniel of Moscow",
+  "time": "1261..1303-03-13",
+  "summary": "Youngest son of Alexander Nevsky, first prince of Moscow.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "mstislav-the-bold",
+  "type": "person",
+  "title": "Mstislav Mstislavich the Bold",
+  "time": "c.1180..1228",
+  "summary": "Rus' prince of Novgorod and Galicia who led the coalition defeated on the Kalka.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "roman-mstislavich",
+  "type": "person",
+  "title": "Roman the Great",
+  "time": "c.1160..1205-06-26",
+  "summary": "Prince who united Galicia and Volhynia and was killed fighting the Poles at Zawichost.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "daniel-of-galicia",
+  "type": "person",
+  "title": "Daniel of Galicia",
+  "time": "1201..1264",
+  "summary": "Prince of Galicia-Volhynia who submitted to Batu, built new towns and was crowned king by a papal legate in 1253.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lev-i-of-galicia",
+  "type": "person",
+  "title": "Lev I of Galicia",
+  "time": "c.1228..c.1301",
+  "summary": "Son of Daniel, who moved his capital to Lviv.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "mindaugas",
+  "type": "person",
+  "title": "Mindaugas",
+  "time": "c.1203..1263-09-19",
+  "summary": "Duke who united Lithuania, was baptised in 1251 and crowned its only king in 1253, and was murdered by his kinsmen.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "treniota",
+  "type": "person",
+  "title": "Treniota",
+  "time": "c.1210..1264",
+  "summary": "Nephew of Mindaugas who murdered him and ruled for a year before being killed in turn.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "vaisvilkas",
+  "type": "person",
+  "title": "Vaišvilkas",
+  "time": "c.1223..1267-04-25",
+  "summary": "Son of Mindaugas, monk turned grand duke, who handed power to Shvarn of Galicia.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "traidenis",
+  "type": "person",
+  "title": "Traidenis",
+  "time": "c.1230..1282",
+  "summary": "Pagan grand duke who fought the Teutonic Order and Galicia.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "vytenis",
+  "type": "person",
+  "title": "Vytenis",
+  "time": "c.1260..c.1315",
+  "summary": "Grand duke who built up Lithuania's power and allied with Riga against the Order.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "herkus-monte",
+  "type": "person",
+  "title": "Herkus Monte",
+  "time": "c.1225..1273",
+  "summary": "Natangian noble raised in Germany who led the Great Prussian Uprising.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "maria-of-montferrat",
+  "type": "person",
+  "title": "Maria of Montferrat",
+  "time": "1192..1212-11",
+  "summary": "Queen of Jerusalem, daughter of Isabella I and Conrad of Montferrat, wife of John of Brienne.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "isabella-ii-of-jerusalem",
+  "type": "person",
+  "title": "Isabella II (Yolande) of Jerusalem",
+  "time": "1212..1228-05-11",
+  "summary": "Queen of Jerusalem and wife of Frederick II, who died in childbirth at sixteen.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hugh-i-of-cyprus",
+  "type": "person",
+  "title": "Hugh I of Cyprus",
+  "time": "1194..1218-01-17",
+  "summary": "Son of Aimery, who joined the Fifth Crusade.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-lusignan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1205-04-09..1218-01-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "henry-i-of-cyprus",
+  "type": "person",
+  "title": "Henry I the Fat",
+  "time": "1217-05-10..1253-01-25",
+  "summary": "King from infancy, whose barons defeated the imperialists of Frederick II.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-lusignan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1218-01-18..1253-01-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hugh-ii-of-cyprus",
+  "type": "person",
+  "title": "Hugh II",
+  "time": "1252..1267-12-12",
+  "summary": "Child king who died at fourteen.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-lusignan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1253-01-26..1267-12-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hugh-iii-of-cyprus",
+  "type": "person",
+  "title": "Hugh III the Great",
+  "time": "c.1235..1284-03-31",
+  "summary": "King of Cyprus and from 1268 of Jerusalem, who could not command the quarrelling factions of Acre.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-lusignan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1267-12-13..1284-03-31"
+    }
+   ]
+  }
+ },
+ {
+  "key": "john-i-of-cyprus",
+  "type": "person",
+  "title": "John I of Cyprus",
+  "time": "c.1267..1285-05-27",
+  "summary": "Son of Hugh III, who reigned a year.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-lusignan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1284-04-01..1285-05-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "henry-ii-of-cyprus",
+  "type": "person",
+  "title": "Henry II of Cyprus",
+  "time": "1270..1324-04-08",
+  "summary": "Last king of Jerusalem to hold land in Palestine, an epileptic who fled Acre in 1291.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-lusignan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1285-05-28..1324-04-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "bohemond-iv-of-antioch",
+  "type": "person",
+  "title": "Bohemond IV the One-Eyed",
+  "time": "c.1175..1233-03",
+  "summary": "Count of Tripoli who fought a long war of succession for Antioch against the Armenians.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bohemond-vi-of-antioch",
+  "type": "person",
+  "title": "Bohemond VI",
+  "time": "1237..1275-05-18",
+  "summary": "Prince of Antioch and count of Tripoli who submitted to the Mongols and lost Antioch to Baybars in 1268.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bohemond-vii-of-tripoli",
+  "type": "person",
+  "title": "Bohemond VII",
+  "time": "1261..1287-10-26",
+  "summary": "Last count of Tripoli of his line.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "john-of-ibelin",
+  "type": "person",
+  "title": "John of Ibelin, the Old Lord of Beirut",
+  "time": "c.1179..1236",
+  "summary": "Leader of the barons of Outremer against Frederick II's lieutenants.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "william-of-beaujeu",
+  "type": "person",
+  "title": "William of Beaujeu",
+  "time": "c.1233..1291-05-25",
+  "summary": "Grand master of the Templars, killed defending Acre.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jacques-de-molay",
+  "type": "person",
+  "title": "Jacques de Molay",
+  "time": "c.1243..1314-03-26",
+  "summary": "Last grand master of the Templars, burned in Paris on the orders of Philip IV.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "leo-i-of-armenia",
+  "type": "person",
+  "title": "Leo I of Armenia",
+  "time": "1150..1219-05-09",
+  "summary": "Rubenid prince crowned first king of Armenian Cilicia in 1198 with a crown from the emperor.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "isabella-of-armenia",
+  "type": "person",
+  "title": "Isabella of Armenia",
+  "time": "1216..1252",
+  "summary": "Queen of Cilician Armenia, wife of Hethum I.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hethum-i",
+  "type": "person",
+  "title": "Hethum I of Armenia",
+  "time": "1213..1270-10-28",
+  "summary": "King of Cilician Armenia who went to Karakorum in 1254 and allied with the Mongols.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "leo-ii-of-armenia",
+  "type": "person",
+  "title": "Leo II of Armenia",
+  "time": "1236..1289-02-13",
+  "summary": "Son of Hethum, captured by the Mamluks at Mari (1266).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hethum-ii",
+  "type": "person",
+  "title": "Hethum II of Armenia",
+  "time": "1266..1307-11-25",
+  "summary": "Franciscan king of Armenia, several times king and abdicated.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "george-iv-of-georgia",
+  "type": "person",
+  "title": "George IV Lasha",
+  "time": "1191..1223-01-25",
+  "summary": "Son of Tamar, defeated by Subutai and Jebe in 1221 and wounded, dying soon after.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "bagrationi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1213-01-26..1223-01-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rusudan-of-georgia",
+  "type": "person",
+  "title": "Rusudan",
+  "time": "1194..1245",
+  "summary": "Queen of Georgia, daughter of Tamar, who lost Tbilisi to Jalal al-Din (1226) and submitted to the Mongols.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "bagrationi"
+   }
+  }
+ },
+ {
+  "key": "david-vii-ulu",
+  "type": "person",
+  "title": "David VII Ulu",
+  "time": "1215..1270",
+  "summary": "Son of George IV, made king by the Mongols together with his cousin David Narin, and later rebel against them.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "bagrationi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1247..1270"
+    }
+   ]
+  }
+ },
+ {
+  "key": "demetrius-ii-of-georgia",
+  "type": "person",
+  "title": "Demetrius II the Self-Sacrificer",
+  "time": "1259..1289-03-19",
+  "summary": "King who gave himself up to the Ilkhan to spare his country and was beheaded.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "bagrationi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "rex"
+     },
+     "time": "1271..1289-03-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "david-vi-narin",
+  "type": "person",
+  "title": "David VI Narin",
+  "time": "1225..1293",
+  "summary": "Son of Rusudan, co-king of Georgia and from 1259 king of Imereti in the west.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "bagrationi"
+   }
+  }
+ },
+ {
+  "key": "toregene",
+  "type": "person",
+  "title": "Töregene Khatun",
+  "time": "c.1185..1246",
+  "summary": "Naiman wife of Ögedei who ruled the empire as regent for five years and secured the throne for her son Güyük.",
+  "importance": 6,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "oghul-qaimish",
+  "type": "person",
+  "title": "Oghul Qaimish",
+  "time": "c.1202..1252",
+  "summary": "Widow of Güyük and regent, executed after Möngke's accession.",
+  "importance": 3,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sorghaghtani-beki",
+  "type": "person",
+  "title": "Sorghaghtani Beki",
+  "time": "c.1190..1252",
+  "summary": "Kereit princess, Christian widow of Tolui and mother of Möngke, Kublai, Hülegü and Ariq Böke, who won the throne for her sons.",
+  "importance": 8,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "subutai",
+  "type": "person",
+  "title": "Subutai",
+  "time": "1175..1248",
+  "summary": "Uriankhai general of Genghis Khan and Ögedei, who planned the campaigns from China to Hungary and won the Kalka and Mohi.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jebe",
+  "type": "person",
+  "title": "Jebe",
+  "time": "c.1180..1223",
+  "summary": "Taichiud archer who wounded Genghis and became one of his greatest generals; he hunted down Kuchlug and rode round the Caspian with Subutai.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yelu-chucai",
+  "type": "person",
+  "title": "Yelü Chucai",
+  "time": "1190-07-31..1244-06-27",
+  "summary": "Khitan scholar-statesman who served Genghis and Ögedei and persuaded them to tax northern China rather than empty it.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "qiu-chuji",
+  "type": "person",
+  "title": "Qiu Chuji (Changchun)",
+  "time": "1148..1227-07-30",
+  "summary": "Daoist master of the Quanzhen school who travelled to Genghis Khan in the Hindu Kush in 1222.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "batu-khan",
+  "type": "person",
+  "title": "Batu Khan",
+  "time": "c.1205..1255",
+  "summary": "Son of Jochi, leader of the western campaign of 1236-1242 and founder of the Golden Horde.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "guyuk-khan",
+  "type": "person",
+  "title": "Güyük Khan",
+  "time": "1206..1248-04-27",
+  "summary": "Son of Ögedei, great khan for less than two years, who died marching against Batu.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "mongke-khan",
+  "type": "person",
+  "title": "Möngke Khan",
+  "time": "1209-01-17..1259-08-18",
+  "summary": "Son of Tolui, great khan who purged the Ögedeids, ordered a census of the empire, sent Hülegü west and died besieging Diaoyu.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kublai-khan",
+  "type": "person",
+  "title": "Kublai Khan",
+  "time": "1215-09-30..1294-02-25",
+  "summary": "Son of Tolui who won the throne in a civil war, proclaimed the Yuan dynasty, built Dadu, conquered the Song and twice failed against Japan.",
+  "importance": 10,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  },
+  "body": "Kublai, the fourth son of [[tolui]] and [[sorghaghtani-beki]], grew up among Chinese advisers on his appanage in northern China. His brother [[mongke-khan]] gave him command of the war against the Song and of the conquest of the Dali kingdom (1253).\n\nWhen Möngke died in 1259, Kublai had himself elected great khan at Kaiping ([[shangdu]]) in 1260, while his brother [[ariq-boke]] was elected at Karakorum. Kublai won the civil war by cutting Karakorum off from Chinese grain, but the western khanates no longer obeyed the great khan in practice, and [[kaidu]] fought him for thirty years.\n\nIn 1271 he took the Chinese dynastic name Yuan and built a new capital, [[dadu]], on the site of modern Beijing. His armies took [[xiangyang]] after a five-year siege (1268-1273), entered Lin'an in 1276 and destroyed the last Song fleet at [[yamen]] in 1279, uniting China for the first time since the Tang.\n\nHis later wars were failures: the invasions of Japan in 1274 and 1281 were wrecked by storms and samurai, and campaigns against Đại Việt, Champa, Burma and Java brought little. He ruled through a hierarchy that placed Mongols and Central Asians above northern and southern Chinese, patronised Tibetan Buddhism through [[phagpa]], and welcomed foreigners such as [[marco-polo]]. He died at Dadu in 1294."
+ },
+ {
+  "key": "ariq-boke",
+  "type": "person",
+  "title": "Ariq Böke",
+  "time": "c.1219..1266",
+  "summary": "Youngest son of Tolui, elected great khan at Karakorum in 1260 and defeated by Kublai.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hulegu",
+  "type": "person",
+  "title": "Hülegü",
+  "time": "c.1217..1265-02-15",
+  "summary": "Son of Tolui who destroyed the Assassins, sacked Baghdad and founded the Ilkhanate.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "doquz-khatun",
+  "type": "person",
+  "title": "Doquz Khatun",
+  "time": "c.1215..1265",
+  "summary": "Kereit Christian wife of Hülegü who protected the Christians of Iran.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kitbuqa",
+  "type": "person",
+  "title": "Kitbuqa",
+  "time": "c.1200..1260-09-10",
+  "summary": "Naiman Christian general of Hülegü, killed at Ayn Jalut.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "berke-khan",
+  "type": "person",
+  "title": "Berke",
+  "time": "c.1216..1266",
+  "summary": "Brother of Batu, khan of the Golden Horde and the first Muslim Mongol ruler, who allied with the Mamluks against Hülegü.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "nogai",
+  "type": "person",
+  "title": "Nogai",
+  "time": "c.1249..1299",
+  "summary": "Mongol general and kingmaker of the Golden Horde, ruler of the western steppe, killed by Tokhta.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tokhta",
+  "type": "person",
+  "title": "Tokhta",
+  "time": "c.1262..1312",
+  "summary": "Khan of the Golden Horde who defeated Nogai.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kaidu",
+  "type": "person",
+  "title": "Kaidu",
+  "time": "c.1230..1301",
+  "summary": "Grandson of Ögedei who held Central Asia against Kublai for thirty years.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abaqa-khan",
+  "type": "person",
+  "title": "Abaqa",
+  "time": "1234..1282-04-08",
+  "summary": "Second Ilkhan, who beat the Chagatayids at Herat and was beaten by the Mamluks at Homs.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "arghun-khan",
+  "type": "person",
+  "title": "Arghun",
+  "time": "c.1258..1291-03-17",
+  "summary": "Ilkhan who sent the monk Rabban Sauma to Europe to seek an alliance against the Mamluks.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ghazan-khan",
+  "type": "person",
+  "title": "Ghazan",
+  "time": "1271-11-12..1304-05-19",
+  "summary": "Ilkhan who converted to Islam in 1295, reformed taxes and had Rashid al-Din write the history of the world.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rabban-sauma",
+  "type": "person",
+  "title": "Rabban Sauma",
+  "time": "c.1220..1294-01",
+  "summary": "Uyghur or Öngüd monk of the Church of the East who travelled from Dadu to Rome, Paris and Bordeaux as Arghun's envoy.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bayan-of-the-baarin",
+  "type": "person",
+  "title": "Bayan of the Baarin",
+  "time": "1236..1295-01-18",
+  "summary": "Kublai's commander who took Xiangyang's sister cities, crossed the Yangzi and received the surrender of Lin'an (1276).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "chabi",
+  "type": "person",
+  "title": "Chabi",
+  "time": "1227..1281",
+  "summary": "Kublai's chief empress, a Buddhist and adviser.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "phagpa",
+  "type": "person",
+  "title": "Drogön Chögyal Phagpa",
+  "time": "1235-03-13..1280-12-22",
+  "summary": "Nephew of Sakya Pandita, imperial preceptor of Kublai and ruler of Tibet's Buddhist order, who made the 'Phags-pa script.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "koten",
+  "type": "person",
+  "title": "Köten",
+  "time": "1206..1251",
+  "summary": "Son of Ögedei, prince in Gansu who invited Sakya Pandita in 1244.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rashid-al-din",
+  "type": "person",
+  "title": "Rashid al-Din Hamadani",
+  "time": "1247..1318-07-26",
+  "summary": "Jewish-born physician and vizier of Ghazan who wrote the Compendium of Chronicles, a history of the whole world.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ata-malik-juvayni",
+  "type": "person",
+  "title": "Ata-Malik Juvayni",
+  "time": "1226..1283",
+  "summary": "Persian official of the Mongols, governor of Baghdad, author of the History of the World Conqueror.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "nasir-al-din-al-tusi",
+  "type": "person",
+  "title": "Nasir al-Din al-Tusi",
+  "time": "1201-02-25..1274-07-03",
+  "summary": "Persian polymath who served the Nizaris and then Hülegü, founded the Maragheh observatory and devised the Tusi couple.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "temur-khan",
+  "type": "person",
+  "title": "Temür Khan (Chengzong)",
+  "time": "1265-10-22..1307-02-18",
+  "summary": "Grandson of Kublai, who made peace with Kaidu's heirs and the western khanates.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "borjigin"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1294-05-17..1307-02-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sartaq",
+  "type": "person",
+  "title": "Sartaq",
+  "time": "c.1206..1256",
+  "summary": "Son of Batu, a Nestorian Christian, who died on his way home from Karakorum.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "borjigin"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "1255..1256"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mengu-timur",
+  "type": "person",
+  "title": "Mengu-Timur",
+  "time": "c.1230..1280",
+  "summary": "Grandson of Batu, who issued the first charter protecting the Russian church.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "borjigin"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khan"
+     },
+     "time": "1266..1280"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jalal-al-din-mingburnu",
+  "type": "person",
+  "title": "Jalal al-Din Mingburnu",
+  "time": "c.1199..1231-08-22",
+  "summary": "Last Khwarazmshah, who fought the Mongols at Parwan and the Indus, wandered from India to Georgia and was killed by a Kurd.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "anushteginids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "khwarazmshah"
+     },
+     "time": "1220-12..1231-08-22"
+    }
+   ]
+  }
+ },
+ {
+  "key": "az-zahir-abbasid",
+  "type": "person",
+  "title": "al-Zahir",
+  "time": "1176..1226-07-17",
+  "summary": "Son of al-Nasir, caliph for nine months, remembered for his justice.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "1225-10-13..1226-07-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-mustansir-abbasid",
+  "type": "person",
+  "title": "al-Mustansir",
+  "time": "1192-11-24..1242-12-09",
+  "summary": "Caliph who founded the Mustansiriyya college.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "1226-07-18..1242-12-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-mustasim",
+  "type": "person",
+  "title": "al-Musta'sim",
+  "time": "1213..1258-02-27",
+  "summary": "Last Abbasid caliph of Baghdad, killed by the Mongols after the fall of the city, rolled in a carpet and trampled by horses.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "abbasids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "1242-12-10..1258-02-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-mustansir-ii",
+  "type": "person",
+  "title": "al-Mustansir II",
+  "time": "c.1211..1261-12-05",
+  "summary": "Abbasid prince set up as caliph in Cairo by Baybars, killed trying to retake Baghdad.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-hakim-i-cairo",
+  "type": "person",
+  "title": "al-Hakim I",
+  "time": "c.1252..1302-01-27",
+  "summary": "Abbasid caliph in Cairo from 1262, a figurehead of the Mamluk sultans.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hasan-iii-nizari",
+  "type": "person",
+  "title": "Jalal al-Din Hasan III",
+  "time": "c.1187..1221",
+  "summary": "Nizari imam who returned to Sunni observance and allied with the caliph.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rukn-al-din-khurshah",
+  "type": "person",
+  "title": "Rukn al-Din Khurshah",
+  "time": "c.1207..1257",
+  "summary": "Last Nizari imam of Alamut, who surrendered to Hülegü and was killed on his way back from Karakorum.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-kamil",
+  "type": "person",
+  "title": "al-Kamil",
+  "time": "c.1177..1238-03-13",
+  "summary": "Sultan of Egypt who defeated the Fifth Crusade at Damietta, received Francis of Assisi and gave Jerusalem to Frederick II by treaty (1229).",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ayyubids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1218-09-08..1238-03-13"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-adil-ii",
+  "type": "person",
+  "title": "al-Adil II",
+  "time": "c.1221..1248",
+  "summary": "Son of al-Kamil, deposed by his brother.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ayyubids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1238-03-14..1240-05"
+    }
+   ]
+  }
+ },
+ {
+  "key": "as-salih-ayyub",
+  "type": "person",
+  "title": "al-Salih Ayyub",
+  "time": "1205-11-12..1249-11-29",
+  "summary": "Sultan who built up the Bahri Mamluk regiment, retook Jerusalem with Khwarazmian help (1244) and died as Louis IX advanced into Egypt.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ayyubids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1240-06..1249-11-29"
+    }
+   ]
+  }
+ },
+ {
+  "key": "turanshah-ayyubid",
+  "type": "person",
+  "title": "al-Mu'azzam Turanshah",
+  "time": "c.1229..1250-05-09",
+  "summary": "Last Ayyubid sultan of Egypt, who captured Louis IX and was murdered by his father's Mamluks.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ayyubids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1249-11-30..1250-05-09"
+    }
+   ]
+  }
+ },
+ {
+  "key": "az-zahir-ghazi",
+  "type": "person",
+  "title": "al-Zahir Ghazi",
+  "time": "1172..1216-10-15",
+  "summary": "Son of Saladin and ruler of Aleppo, who rebuilt its citadel.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-muazzam-isa",
+  "type": "person",
+  "title": "al-Mu'azzam Isa",
+  "time": "1176..1227-11-19",
+  "summary": "Son of al-Adil and ruler of Damascus, who dismantled the walls of Jerusalem (1219).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "an-nasir-yusuf",
+  "type": "person",
+  "title": "al-Nasir Yusuf",
+  "time": "1228..1260",
+  "summary": "Last Ayyubid ruler of Aleppo and Damascus, who fled the Mongols and was killed by Hülegü.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "shajar-al-durr",
+  "type": "person",
+  "title": "Shajar al-Durr",
+  "time": "c.1207..1257-05-05",
+  "summary": "Turkic slave-wife of al-Salih Ayyub who hid his death, ruled Egypt as sultana for three months and was murdered after killing her husband Aybak.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "baybars",
+  "type": "person",
+  "title": "Baybars",
+  "time": "1223-07-26..1277-07-08",
+  "summary": "Kipchak Mamluk who fought at al-Mansura and Ayn Jalut, killed Qutuz, made the Mamluk state, and took Caesarea, Safed, Antioch and the Krak des Chevaliers.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "qutuz",
+  "type": "person",
+  "title": "Qutuz",
+  "time": "c.1210..1260-10-31",
+  "summary": "Mamluk sultan who defeated the Mongols at Ayn Jalut and was murdered by Baybars on the way home.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "qalawun",
+  "type": "person",
+  "title": "Qalawun",
+  "time": "c.1222..1290-11-17",
+  "summary": "Mamluk sultan who beat the Mongols at Homs (1281), took Tripoli and built the great hospital of Cairo.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-ashraf-khalil",
+  "type": "person",
+  "title": "al-Ashraf Khalil",
+  "time": "c.1262..1293-12-21",
+  "summary": "Son of Qalawun, who took Acre in 1291 and ended the crusader states; murdered by his emirs.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "an-nasir-muhammad",
+  "type": "person",
+  "title": "al-Nasir Muhammad",
+  "time": "1285..1341-06-15",
+  "summary": "Son of Qalawun, three times sultan, whose long third reign was the height of Mamluk Cairo.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-al-athir",
+  "type": "person",
+  "title": "Ibn al-Athir",
+  "time": "1160-05-20..1233",
+  "summary": "Historian of Mosul whose Complete History runs from creation to 1231 and describes the Mongol invasion as the greatest disaster ever to befall Islam.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yaqut-al-hamawi",
+  "type": "person",
+  "title": "Yaqut al-Hamawi",
+  "time": "1179..1229-08-27",
+  "summary": "Greek-born former slave and bookseller who wrote the Dictionary of Countries.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-al-nafis",
+  "type": "person",
+  "title": "Ibn al-Nafis",
+  "time": "1213..1288-12-24",
+  "summary": "Damascene physician of Cairo who described the circulation of the blood through the lungs.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-khallikan",
+  "type": "person",
+  "title": "Ibn Khallikan",
+  "time": "1211-09-29..1282-11-06",
+  "summary": "Judge of Damascus and author of the biographical dictionary Deaths of the Eminent.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-taymiyya",
+  "type": "person",
+  "title": "Ibn Taymiyya",
+  "time": "1263-01-29..1328-10-04",
+  "summary": "Hanbali scholar of Damascus who preached jihad against the Mongols and attacked Sufi saint-cults.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-busiri",
+  "type": "person",
+  "title": "al-Busiri",
+  "time": "1211..1294",
+  "summary": "Berber Sufi poet of Egypt, author of the Burda ode in praise of the Prophet.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-al-baitar",
+  "type": "person",
+  "title": "Ibn al-Baitar",
+  "time": "1197..1248",
+  "summary": "Andalusi botanist and pharmacologist of Cairo and Damascus.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "abu-l-fida",
+  "type": "person",
+  "title": "Abu al-Fida",
+  "time": "1273-11..1331-11-04",
+  "summary": "Ayyubid prince of Hama, soldier at the sieges of Tripoli and Acre, geographer and historian.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "aybak",
+  "type": "person",
+  "title": "Aybak",
+  "time": "c.1207..1257-04-17",
+  "summary": "First Mamluk sultan, husband of Shajar al-Durr, who had him murdered in his bath.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1250-08-07..1257-04-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kaykaus-i",
+  "type": "person",
+  "title": "Kaykaus I",
+  "time": "c.1170..1220",
+  "summary": "Seljuk sultan who took Sinop on the Black Sea (1214).",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seljuks"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1211..1220"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kayqubad-i",
+  "type": "person",
+  "title": "Kayqubad I",
+  "time": "c.1188..1237-06-07",
+  "summary": "The greatest Seljuk sultan of Rum, who took Alanya, built caravanserais and received Rumi's family at Konya.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seljuks"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1220..1237-06-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kaykhusraw-ii",
+  "type": "person",
+  "title": "Kaykhusraw II",
+  "time": "c.1196..1246",
+  "summary": "Sultan who put down Baba Ishak's revolt and lost to the Mongols at Köse Dağ.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "seljuks"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1237-06..1246"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rumi",
+  "type": "person",
+  "title": "Jalal al-Din Rumi",
+  "time": "1207-10-07..1273-12-24",
+  "summary": "Persian poet and Sufi master of Konya, whose Masnavi and lyric Divan sing of divine love; his followers became the Mevlevi order.",
+  "importance": 10,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "shams-tabrizi",
+  "type": "person",
+  "title": "Shams-i Tabrizi",
+  "time": "1185..1248",
+  "summary": "Wandering dervish whose friendship transformed Rumi, and who vanished from Konya.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "baha-al-din-walad",
+  "type": "person",
+  "title": "Baha al-Din Walad",
+  "time": "c.1150..1231",
+  "summary": "Father of Rumi, preacher of Balkh who fled the Mongols to Konya.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "haji-bektash",
+  "type": "person",
+  "title": "Haji Bektash Veli",
+  "time": "c.1209..1271",
+  "summary": "Khorasani mystic of Anatolia, patron saint of the Bektashi dervishes and the Janissaries.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yunus-emre",
+  "type": "person",
+  "title": "Yunus Emre",
+  "time": "c.1238..1320",
+  "summary": "Turkish folk poet of divine love.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "baba-ishak",
+  "type": "person",
+  "title": "Baba Ishak",
+  "time": "c.1190..1240",
+  "summary": "Turkmen preacher who led a messianic revolt against the Seljuks.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ertugrul",
+  "type": "person",
+  "title": "Ertuğrul",
+  "time": "c.1230..c.1280",
+  "summary": "Turkmen chief of Söğüt on the Byzantine frontier, father of Osman.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "osman-i",
+  "type": "person",
+  "title": "Osman I",
+  "time": "c.1258..1324",
+  "summary": "Turkmen chief of the Bithynian frontier who founded the Ottoman state.",
+  "importance": 9,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yusuf-ii-almohad",
+  "type": "person",
+  "title": "Yusuf II al-Mustansir",
+  "time": "1203..1224-01-13",
+  "summary": "Boy caliph after Las Navas, under whom the empire began to break up.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "muminids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "1214..1224-01-13"
+    }
+   ]
+  }
+ },
+ {
+  "key": "idris-al-mamun",
+  "type": "person",
+  "title": "Idris al-Ma'mun",
+  "time": "c.1185..1232-10-24",
+  "summary": "Caliph who renounced the Mahdi Ibn Tumart and massacred the Almohad shaykhs.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "muminids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "1229..1232-10-24"
+    }
+   ]
+  }
+ },
+ {
+  "key": "umar-al-murtada",
+  "type": "person",
+  "title": "Umar al-Murtada",
+  "time": "c.1216..1266",
+  "summary": "Caliph whose power hardly reached beyond Marrakesh.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "muminids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "1248..1266"
+    }
+   ]
+  }
+ },
+ {
+  "key": "abu-dabbus",
+  "type": "person",
+  "title": "Idris Abu Dabbus",
+  "time": "c.1219..1269",
+  "summary": "Last Almohad caliph, killed by the Marinids.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "muminids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "caliph"
+     },
+     "time": "1266..1269"
+    }
+   ]
+  }
+ },
+ {
+  "key": "abu-yahya-abu-bakr",
+  "type": "person",
+  "title": "Abu Yahya Abu Bakr",
+  "time": "c.1208..1258-07",
+  "summary": "Zenata chief who took Fes (1248) and began the Marinid state.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "marinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1244..1258-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "abu-yusuf-yaqub",
+  "type": "person",
+  "title": "Abu Yusuf Yaqub",
+  "time": "c.1212..1286-03-27",
+  "summary": "Marinid sultan who took Marrakesh (1269), ended the Almohads and crossed four times into Spain.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "marinids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1258-07..1286-03-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "abu-zakariya-yahya",
+  "type": "person",
+  "title": "Abu Zakariya Yahya I",
+  "time": "1203..1249-10-12",
+  "summary": "Almohad governor of Tunis who declared himself independent and founded the Hafsid dynasty.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hafsids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1229..1249-10-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "al-mustansir-hafsid",
+  "type": "person",
+  "title": "Muhammad I al-Mustansir",
+  "time": "1228..1277-05-23",
+  "summary": "Hafsid ruler who took the title of caliph (1253) and outlasted Louis IX's crusade against Tunis.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "hafsids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1249-10-13..1277-05-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "yaghmurasen",
+  "type": "person",
+  "title": "Yaghmurasen ibn Zayyan",
+  "time": "1206..1283",
+  "summary": "Berber chief who founded the kingdom of Tlemcen.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "zayyanids"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1236..1283"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ibn-arabi-later",
+  "type": "person",
+  "title": "Ibn Sab'in",
+  "time": "1217..1269",
+  "summary": "Andalusi Sufi philosopher who answered Frederick II's 'Sicilian Questions'.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-shushtari",
+  "type": "person",
+  "title": "Abu al-Hasan al-Shushtari",
+  "time": "1212..1269",
+  "summary": "Andalusi Sufi poet of strophic songs in the vernacular.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ibn-al-banna",
+  "type": "person",
+  "title": "Ibn al-Banna al-Marrakushi",
+  "time": "1257-01-05..c.1321",
+  "summary": "Mathematician and astronomer of Marrakesh.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "qutb-ud-din-aibak",
+  "type": "person",
+  "title": "Qutb al-Din Aibak",
+  "time": "c.1150..1210-11",
+  "summary": "Turkish slave-general of Muhammad of Ghor, first sultan of Delhi, who began the Qutb Minar and died falling from his horse at polo.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mamluk-dynasty-delhi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1206-07-02..1210-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "aram-shah",
+  "type": "person",
+  "title": "Aram Shah",
+  "time": "c.1161..1211",
+  "summary": "Successor of Aibak, overthrown by Iltutmish.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mamluk-dynasty-delhi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1210-11..1211"
+    }
+   ]
+  }
+ },
+ {
+  "key": "iltutmish",
+  "type": "person",
+  "title": "Shams al-Din Iltutmish",
+  "time": "c.1180..1236-05-07",
+  "summary": "Slave of Aibak who became sultan, received the caliph's recognition (1229), resisted the Mongols by diplomacy and named his daughter Razia his heir.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mamluk-dynasty-delhi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1211..1236-05-07"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rukn-ud-din-firuz",
+  "type": "person",
+  "title": "Rukn al-Din Firuz",
+  "time": "c.1186..1236-11-26",
+  "summary": "Son of Iltutmish, deposed after seven months.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mamluk-dynasty-delhi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1236-05-07..1236-11-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "razia-sultana",
+  "type": "person",
+  "title": "Razia Sultana",
+  "time": "c.1205..1240-10-22",
+  "summary": "Daughter of Iltutmish, the only woman to rule the Delhi sultanate, who rode in men's dress and was deposed and killed by Turkish nobles.",
+  "importance": 8,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mamluk-dynasty-delhi"
+   }
+  }
+ },
+ {
+  "key": "nasir-ud-din-mahmud",
+  "type": "person",
+  "title": "Nasir al-Din Mahmud",
+  "time": "c.1229..1266-02-25",
+  "summary": "Pious sultan who left government to Balban.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mamluk-dynasty-delhi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1246-06-17..1266-02-25"
+    }
+   ]
+  }
+ },
+ {
+  "key": "balban",
+  "type": "person",
+  "title": "Ghiyas al-Din Balban",
+  "time": "c.1216..1287",
+  "summary": "Slave and minister who became sultan, broke the Forty Turkish nobles and made the court a place of fearful ceremony.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "mamluk-dynasty-delhi"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1266-02-26..1287"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jalal-ud-din-khalji",
+  "type": "person",
+  "title": "Jalal al-Din Firuz Khalji",
+  "time": "c.1220..1296-07-26",
+  "summary": "Elderly Khalji noble who ended the Mamluk dynasty and was murdered by his nephew.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khalji-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1290-06-20..1296-07-26"
+    }
+   ]
+  }
+ },
+ {
+  "key": "alauddin-khalji",
+  "type": "person",
+  "title": "Ala al-Din Khalji",
+  "time": "c.1266..1316-01-12",
+  "summary": "Sultan who raided Devagiri, killed his uncle, defeated the Mongols, controlled prices and conquered Gujarat, Ranthambore and Chittor.",
+  "importance": 8,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khalji-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "sultan"
+     },
+     "time": "1296-07-27..1316-01-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "moinuddin-chishti",
+  "type": "person",
+  "title": "Mu'in al-Din Chishti",
+  "time": "1143..1236-03-22",
+  "summary": "Persian Sufi who settled at Ajmer and founded the Chishti order in India.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "nizamuddin-auliya",
+  "type": "person",
+  "title": "Nizam al-Din Awliya",
+  "time": "1238..1325-04-11",
+  "summary": "Chishti saint of Delhi, famed for his love of the poor and of music.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "amir-khusrau",
+  "type": "person",
+  "title": "Amir Khusrau",
+  "time": "1253..1325-10",
+  "summary": "Persian and Hindavi poet, musician and court poet of seven Delhi sultans, disciple of Nizam al-Din.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "minhaj-i-siraj",
+  "type": "person",
+  "title": "Minhaj-i Siraj Juzjani",
+  "time": "1193..c.1266",
+  "summary": "Historian of Delhi, author of the Tabaqat-i Nasiri.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "madhvacharya",
+  "type": "person",
+  "title": "Madhvacharya",
+  "time": "c.1238..c.1317",
+  "summary": "Tulu Brahmin of Udupi, founder of Dvaita Vedanta.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jnaneshwar",
+  "type": "person",
+  "title": "Dnyaneshwar",
+  "time": "1275..1296",
+  "summary": "Marathi poet-saint who wrote the Dnyaneshwari commentary on the Gita and took samadhi at 21.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hemadri",
+  "type": "person",
+  "title": "Hemadri Pandit",
+  "time": "c.1240..c.1310",
+  "summary": "Minister of the Yadava king Ramachandra, writer on dharma and builder of temples.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rudrama-devi",
+  "type": "person",
+  "title": "Rudrama Devi",
+  "time": "c.1239..1289",
+  "summary": "Kakatiya queen who ruled in her own right, admired by Marco Polo, and fought the Yadavas.",
+  "importance": 7,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ganapati-deva",
+  "type": "person",
+  "title": "Ganapati Deva",
+  "time": "c.1212..1262",
+  "summary": "Kakatiya king who brought most of the Telugu country under one rule.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "prataparudra",
+  "type": "person",
+  "title": "Prataparudra",
+  "time": "c.1273..1323",
+  "summary": "Last Kakatiya king, defeated by the Tughluqs.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "singhana-ii",
+  "type": "person",
+  "title": "Singhana II",
+  "time": "c.1197..1247",
+  "summary": "Yadava king of Devagiri who conquered much of the Deccan.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ramachandra-yadava",
+  "type": "person",
+  "title": "Ramachandra",
+  "time": "c.1261..c.1311",
+  "summary": "Yadava king forced to pay tribute to Alauddin Khalji after the raid of 1296.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "narasimhadeva-i",
+  "type": "person",
+  "title": "Narasimhadeva I",
+  "time": "c.1214..1264",
+  "summary": "Eastern Ganga king of Orissa who raided Bengal and built the Konark Sun Temple.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jatavarman-sundara-pandyan",
+  "type": "person",
+  "title": "Jatavarman Sundara Pandyan I",
+  "time": "c.1218..1268",
+  "summary": "Pandya king who ended Chola power and ruled the whole Tamil land.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "maravarman-kulasekara-i",
+  "type": "person",
+  "title": "Maravarman Kulasekara Pandyan I",
+  "time": "c.1258..1308",
+  "summary": "Pandya king whose rich kingdom Marco Polo visited.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "rajendra-chola-iii",
+  "type": "person",
+  "title": "Rajendra Chola III",
+  "time": "c.1229..1279",
+  "summary": "Last Chola king, subordinate to the Pandyas.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sukaphaa",
+  "type": "person",
+  "title": "Sukaphaa",
+  "time": "c.1218..1268",
+  "summary": "Tai prince from Mong Mao who crossed the Patkai hills and founded the Ahom kingdom in Assam (1228).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kalinga-magha",
+  "type": "person",
+  "title": "Kalinga Magha",
+  "time": "c.1205..c.1255",
+  "summary": "Invader from Kalinga who seized Polonnaruwa in 1215 and persecuted the Buddhist clergy.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "indravarman-ii-khmer",
+  "type": "person",
+  "title": "Indravarman II",
+  "time": "c.1193..1243",
+  "summary": "Son of Jayavarman VII, who finished his father's buildings.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khmer-royal-house"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.1219..1243"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jayavarman-viii",
+  "type": "person",
+  "title": "Jayavarman VIII",
+  "time": "c.1245..1295",
+  "summary": "Shaivite king who defaced Buddhist images and paid tribute to Kublai.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "khmer-royal-house"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1243..1295"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zhou-daguan",
+  "type": "person",
+  "title": "Zhou Daguan",
+  "time": "c.1266..c.1346",
+  "summary": "Chinese envoy of Temür Khan who spent a year at Angkor (1296-1297) and described its customs.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "htilominlo",
+  "type": "person",
+  "title": "Htilominlo",
+  "time": "c.1185..1235",
+  "summary": "Last great temple-builder of Pagan.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pagan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1211..1235"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kyaswa",
+  "type": "person",
+  "title": "Kyaswa",
+  "time": "c.1201..1251",
+  "summary": "Pious and scholarly king of Pagan.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pagan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1235..1251"
+    }
+   ]
+  }
+ },
+ {
+  "key": "narathihapate",
+  "type": "person",
+  "title": "Narathihapate",
+  "time": "c.1237..1287-07-08",
+  "summary": "King who fled the Mongols ('the king who ran from the Chinese') and was poisoned by his son.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "pagan-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1256..1287-07-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "si-inthrathit",
+  "type": "person",
+  "title": "Si Inthrathit",
+  "time": "c.1220..c.1270",
+  "summary": "Tai chief who threw off Khmer rule and founded Sukhothai.",
+  "importance": 4,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "phra-ruang-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.1238..c.1270"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ban-mueang",
+  "type": "person",
+  "title": "Ban Mueang",
+  "time": "c.1229..1279",
+  "summary": "Elder son of Si Inthrathit.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "phra-ruang-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "c.1270..1279"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ram-khamhaeng",
+  "type": "person",
+  "title": "Ram Khamhaeng",
+  "time": "c.1237..1298",
+  "summary": "King of Sukhothai who extended its power widely, received Theravada monks and, by tradition, made the Thai script.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "phra-ruang-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1279..1298"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mangrai",
+  "type": "person",
+  "title": "Mangrai",
+  "time": "1238-10-09..1311",
+  "summary": "Tai prince who conquered the Mon kingdom of Haripunchai and founded Chiang Mai (1296).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1292..1311"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ly-hue-tong",
+  "type": "person",
+  "title": "Lý Huệ Tông",
+  "time": "1194..1226",
+  "summary": "Mentally ill emperor dominated by the Trần, who abdicated to his daughter.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ly-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1210..1224"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ly-chieu-hoang",
+  "type": "person",
+  "title": "Lý Chiêu Hoàng",
+  "time": "1218..1278",
+  "summary": "The only empress regnant of Vietnam, made to marry Trần Cảnh and hand him the throne.",
+  "importance": 4,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "ly-dynasty"
+   }
+  }
+ },
+ {
+  "key": "tran-thai-tong",
+  "type": "person",
+  "title": "Trần Thái Tông",
+  "time": "1218..1277",
+  "summary": "First Trần emperor, who beat back the first Mongol invasion (1258).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tran-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1226-01-17..1258"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tran-thanh-tong",
+  "type": "person",
+  "title": "Trần Thánh Tông",
+  "time": "1240..1290",
+  "summary": "Emperor who ruled as retired emperor through the Mongol wars.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tran-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1258..1278"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tran-nhan-tong",
+  "type": "person",
+  "title": "Trần Nhân Tông",
+  "time": "1258..1308",
+  "summary": "Emperor of the victories of 1285 and 1288, who became a monk and founded the Trúc Lâm Zen school.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tran-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1278..1293"
+    }
+   ]
+  }
+ },
+ {
+  "key": "tran-hung-dao",
+  "type": "person",
+  "title": "Trần Hưng Đạo",
+  "time": "1228..1300-09-28",
+  "summary": "Prince and commander-in-chief of Đại Việt, who defeated the Mongol invasions of 1285 and 1288, the second time with stakes in the Bạch Đằng river.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ken-arok",
+  "type": "person",
+  "title": "Ken Arok (Rajasa)",
+  "time": "c.1177..1227",
+  "summary": "Commoner who killed the governor of Tumapel, married his widow Ken Dedes, defeated Kediri and founded Singhasari; legend says he was killed with the kris he had used.",
+  "importance": 5,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rajasa-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1222..1227"
+    }
+   ]
+  }
+ },
+ {
+  "key": "anusapati",
+  "type": "person",
+  "title": "Anusapati",
+  "time": "c.1198..1248",
+  "summary": "Stepson of Ken Arok, who had him killed and was killed in turn.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rajasa-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1227..1248"
+    }
+   ]
+  }
+ },
+ {
+  "key": "vishnuvardhana-singhasari",
+  "type": "person",
+  "title": "Vishnuvardhana",
+  "time": "c.1218..1268",
+  "summary": "King of Singhasari.",
+  "importance": 2,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rajasa-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1248..1268"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kertanegara",
+  "type": "person",
+  "title": "Kertanegara",
+  "time": "c.1242..1292",
+  "summary": "King who sent an expedition to Sumatra (1275), mutilated Kublai's envoy and was killed by Jayakatwang.",
+  "importance": 6,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rajasa-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1268..1292"
+    }
+   ]
+  }
+ },
+ {
+  "key": "raden-wijaya",
+  "type": "person",
+  "title": "Raden Wijaya (Kertarajasa)",
+  "time": "c.1259..1309",
+  "summary": "Son-in-law of Kertanegara who used Kublai's invading army to destroy Jayakatwang and then drove the Mongols out, founding Majapahit.",
+  "importance": 7,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "rajasa-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "maharaja"
+     },
+     "time": "1293-11-17..1309"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jayakatwang",
+  "type": "person",
+  "title": "Jayakatwang",
+  "time": "c.1243..1293",
+  "summary": "Prince of Kediri who killed Kertanegara and was destroyed by Raden Wijaya and the Mongols.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "malik-al-salih",
+  "type": "person",
+  "title": "Malik al-Salih",
+  "time": "c.1247..1297",
+  "summary": "First Muslim ruler of Samudra Pasai in Sumatra, whose gravestone is dated 1297.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "song-lizong",
+  "type": "person",
+  "title": "Emperor Lizong",
+  "time": "1205..1264-11-23",
+  "summary": "Emperor put on the throne by Shi Miyuan, who allied with the Mongols against the Jin and made Neo-Confucianism the orthodoxy.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-song"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1224-09-25..1264-11-23"
+    }
+   ]
+  }
+ },
+ {
+  "key": "song-duzong",
+  "type": "person",
+  "title": "Emperor Duzong",
+  "time": "1240..1274-08-19",
+  "summary": "Weak emperor who left the state to Jia Sidao as Xiangyang fell.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-song"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1264-11-24..1274-08-19"
+    }
+   ]
+  }
+ },
+ {
+  "key": "song-gongdi",
+  "type": "person",
+  "title": "Emperor Gong",
+  "time": "1271..1323",
+  "summary": "Child emperor who surrendered Lin'an to Bayan and later became a Buddhist monk in Tibet.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-song"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1274-08-19..1276-02-11"
+    }
+   ]
+  }
+ },
+ {
+  "key": "song-duanzong",
+  "type": "person",
+  "title": "Emperor Duanzong",
+  "time": "1269..1278-05-15",
+  "summary": "Boy emperor proclaimed by Song loyalists in Fuzhou, who died in flight on the southern coast.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-song"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1276-06-21..1278-05-15"
+    }
+   ]
+  }
+ },
+ {
+  "key": "zhao-bing",
+  "type": "person",
+  "title": "Zhao Bing",
+  "time": "1272..1279-03-26",
+  "summary": "Last Song emperor, who drowned at Yamen in the arms of Lu Xiufu.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "house-of-song"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1278-05-17..1279-03-26"
+    }
+   ]
+  }
+ },
+ {
+  "key": "shi-miyuan",
+  "type": "person",
+  "title": "Shi Miyuan",
+  "time": "1164..1233",
+  "summary": "Chief councillor of the Southern Song for 25 years, who arranged the murder of Han Tuozhou and chose Lizong as emperor.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jia-sidao",
+  "type": "person",
+  "title": "Jia Sidao",
+  "time": "1213..1275",
+  "summary": "Chief councillor and imperial in-law blamed for the loss of Xiangyang, killed on his way into exile.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "meng-gong",
+  "type": "person",
+  "title": "Meng Gong",
+  "time": "1195..1246",
+  "summary": "Song general who joined the Mongols in taking Caizhou (1234) and then held the middle Yangzi against them.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wen-tianxiang",
+  "type": "person",
+  "title": "Wen Tianxiang",
+  "time": "1236-06-13..1283-01-16",
+  "summary": "Top examination graduate and minister who fought on for the Song, was captured and refused for four years to serve Kublai; his 'Song of Righteousness' is learned by every Chinese schoolchild.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "lu-xiufu",
+  "type": "person",
+  "title": "Lu Xiufu",
+  "time": "1236..1279-03-26",
+  "summary": "Song minister who leapt into the sea at Yamen with the last child emperor.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhang-shijie",
+  "type": "person",
+  "title": "Zhang Shijie",
+  "time": "c.1229..1279",
+  "summary": "Song commander of the last fleet at Yamen, drowned in a storm after the defeat.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "qin-jiushao",
+  "type": "person",
+  "title": "Qin Jiushao",
+  "time": "1202..1261",
+  "summary": "Mathematician of the Nine Chapters on Mathematical Treatises (1247).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yang-hui",
+  "type": "person",
+  "title": "Yang Hui",
+  "time": "c.1238..1298",
+  "summary": "Mathematician of Hangzhou who presented Pascal's triangle and magic squares.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "li-zhi-mathematician",
+  "type": "person",
+  "title": "Li Ye (Li Zhi)",
+  "time": "1192..1279",
+  "summary": "Jin and Yuan mathematician of the 'celestial element' algebra.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yuan-haowen",
+  "type": "person",
+  "title": "Yuan Haowen",
+  "time": "1190-08-28..1257-10-19",
+  "summary": "Poet and historian who mourned the fall of the Jin.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "guan-hanqing",
+  "type": "person",
+  "title": "Guan Hanqing",
+  "time": "c.1241..c.1320",
+  "summary": "Playwright of Dadu, master of the Yuan zaju drama, author of The Injustice to Dou E.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "zhao-mengfu",
+  "type": "person",
+  "title": "Zhao Mengfu",
+  "time": "1254..1322",
+  "summary": "Song prince who served the Yuan and became the greatest painter and calligrapher of his age.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "guo-shoujing",
+  "type": "person",
+  "title": "Guo Shoujing",
+  "time": "1231..1316",
+  "summary": "Yuan astronomer and engineer who made the Shoushi calendar (1281) and the canal to Dadu.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "huang-daopo",
+  "type": "person",
+  "title": "Huang Daopo",
+  "time": "c.1245..c.1330",
+  "summary": "Woman of Songjiang who brought cotton-weaving techniques from Hainan.",
+  "importance": 5,
+  "fields": {
+   "gender": "Female",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "wanyan-yongji",
+  "type": "person",
+  "title": "Wanyan Yongji (Prince of Wei-Shao)",
+  "time": "c.1163..1213-09-18",
+  "summary": "Emperor under whom the Mongols overran northern China; killed by a general.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wanyan-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1209-01-06..1213-09-18"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jin-xuanzong",
+  "type": "person",
+  "title": "Emperor Xuanzong of Jin",
+  "time": "1163..1224-01-21",
+  "summary": "Emperor who moved the capital from Zhongdu to Kaifeng (1214).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wanyan-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1213-09-29..1224-01-21"
+    }
+   ]
+  }
+ },
+ {
+  "key": "jin-aizong",
+  "type": "person",
+  "title": "Emperor Aizong of Jin",
+  "time": "1198..1234-02-16",
+  "summary": "Emperor who held out at Kaifeng and Caizhou and hanged himself as the city fell.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wanyan-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1224-01-22..1234-02-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-anquan",
+  "type": "person",
+  "title": "Li Anquan (Xiangzong)",
+  "time": "1170..1211",
+  "summary": "Emperor who submitted to Genghis Khan in 1209 and gave him a daughter.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-of-xia"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1206..1211"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-zunxu",
+  "type": "person",
+  "title": "Li Zunxu (Shenzong)",
+  "time": "1163..1226",
+  "summary": "Emperor who fought both Jin and Mongols, then abdicated.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-of-xia"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1211..1223"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-dewang",
+  "type": "person",
+  "title": "Li Dewang (Xianzong)",
+  "time": "1181..1226",
+  "summary": "Emperor who defied the Mongols.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-of-xia"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1223..1226"
+    }
+   ]
+  }
+ },
+ {
+  "key": "li-xian",
+  "type": "person",
+  "title": "Li Xian (Mo)",
+  "time": "c.1177..1227",
+  "summary": "Last Xia emperor, killed by the Mongols after surrendering.",
+  "importance": 3,
+  "tags": [
+   "birth-estimated"
+  ],
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "tuoba-of-xia"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "huangdi"
+     },
+     "time": "1226..1227"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kuchlug",
+  "type": "person",
+  "title": "Kuchlug",
+  "time": "c.1168..1218",
+  "summary": "Naiman prince who fled Genghis, usurped the Qara Khitai throne, persecuted Muslims and was hunted down by Jebe.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "huijong-of-goryeo",
+  "type": "person",
+  "title": "Huijong",
+  "time": "1181..1237",
+  "summary": "King deposed after a failed plot against Choe Chung-heon.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "1204-02-23..1211-12"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gangjong-of-goryeo",
+  "type": "person",
+  "title": "Gangjong",
+  "time": "1152..1213-08",
+  "summary": "Elderly king set up by the Choe.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "1211-12..1213-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "gojong-of-goryeo",
+  "type": "person",
+  "title": "Gojong",
+  "time": "1192-02-10..1259-07-28",
+  "summary": "King during the 28 years of Mongol invasions, when the court lived on Ganghwa Island.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "1213-08..1259-07-28"
+    }
+   ]
+  }
+ },
+ {
+  "key": "wonjong-of-goryeo",
+  "type": "person",
+  "title": "Wonjong",
+  "time": "1219..1274-07-30",
+  "summary": "King who made peace with Kublai and returned the court to Gaeseong.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "1259-07-29..1274-07-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "chungnyeol-of-goryeo",
+  "type": "person",
+  "title": "Chungnyeol",
+  "time": "1236-04-10..1308-08-25",
+  "summary": "First king married to a Mongol princess, who joined the invasions of Japan.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "wang-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "wang"
+     },
+     "time": "1274-07-31..1298"
+    }
+   ]
+  }
+ },
+ {
+  "key": "choe-u",
+  "type": "person",
+  "title": "Choe U",
+  "time": "c.1199..1249",
+  "summary": "Son of Choe Chung-heon, military dictator who moved the court to Ganghwa and had the Tripitaka recarved.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "iryeon",
+  "type": "person",
+  "title": "Iryeon",
+  "time": "1206..1289",
+  "summary": "Seon monk who compiled the Samguk yusa, with the Dangun founding legend.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "bae-jung-son",
+  "type": "person",
+  "title": "Bae Jung-son",
+  "time": "c.1221..1271",
+  "summary": "Officer who led the Sambyeolcho revolt against peace with the Mongols.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "emperor-juntoku",
+  "type": "person",
+  "title": "Emperor Juntoku",
+  "time": "1197..1242",
+  "summary": "Son of Go-Toba, who abdicated to join his father's war and was exiled to Sado.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "1210-12-19..1221-05-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-go-horikawa",
+  "type": "person",
+  "title": "Emperor Go-Horikawa",
+  "time": "1212..1234",
+  "summary": "Emperor chosen by the Hōjō after the Jōkyū War.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "1221-08-05..1232"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-go-saga",
+  "type": "person",
+  "title": "Emperor Go-Saga",
+  "time": "1220..1272",
+  "summary": "Emperor whose sons' quarrel split the imperial line in two.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "1242..1246"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-kameyama",
+  "type": "person",
+  "title": "Emperor Kameyama",
+  "time": "1249..1305",
+  "summary": "Emperor who prayed at Ise for deliverance from the Mongols.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "1260..1274"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-go-uda",
+  "type": "person",
+  "title": "Emperor Go-Uda",
+  "time": "1267..1324",
+  "summary": "Emperor of the Daikakuji line during the Mongol invasions.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "1274..1287"
+    }
+   ]
+  }
+ },
+ {
+  "key": "emperor-fushimi",
+  "type": "person",
+  "title": "Emperor Fushimi",
+  "time": "1265..1317",
+  "summary": "Emperor of the Jimyōin line and a fine calligrapher.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "tenno"
+     },
+     "time": "1287..1298"
+    }
+   ]
+  }
+ },
+ {
+  "key": "minamoto-no-yoriie",
+  "type": "person",
+  "title": "Minamoto no Yoriie",
+  "time": "1182-09-18..1204-08-21",
+  "summary": "Elder son of Yoritomo, set aside by the Hōjō and murdered at Shuzen-ji.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "minamoto-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "shogun"
+     },
+     "time": "1202-08-18..1203-10-30"
+    }
+   ]
+  }
+ },
+ {
+  "key": "minamoto-no-sanetomo",
+  "type": "person",
+  "title": "Minamoto no Sanetomo",
+  "time": "1192-09-24..1219-02-20",
+  "summary": "Poet-shogun murdered on the steps of the Tsurugaoka shrine by his nephew, ending Yoritomo's line.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "minamoto-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "shogun"
+     },
+     "time": "1203-10-31..1219-02-20"
+    }
+   ]
+  }
+ },
+ {
+  "key": "kujo-yoritsune",
+  "type": "person",
+  "title": "Kujō Yoritsune",
+  "time": "1218..1256",
+  "summary": "Fujiwara child brought to Kamakura as shogun, removed when he grew independent.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "fujiwara-clan"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "shogun"
+     },
+     "time": "1226..1244"
+    }
+   ]
+  }
+ },
+ {
+  "key": "prince-munetaka",
+  "type": "person",
+  "title": "Prince Munetaka",
+  "time": "1242..1274",
+  "summary": "Son of Go-Saga, the first imperial prince to be shogun.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "shogun"
+     },
+     "time": "1252..1266"
+    }
+   ]
+  }
+ },
+ {
+  "key": "prince-koreyasu",
+  "type": "person",
+  "title": "Prince Koreyasu",
+  "time": "1264..1326",
+  "summary": "Shogun during the Mongol invasions, a puppet of the Hōjō regents.",
+  "importance": 2,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   },
+   "house": {
+    "entry": "yamato-dynasty"
+   },
+   "titles": [
+    {
+     "value": {
+      "entry": "shogun"
+     },
+     "time": "1266..1289"
+    }
+   ]
+  }
+ },
+ {
+  "key": "hojo-yoshitoki",
+  "type": "person",
+  "title": "Hōjō Yoshitoki",
+  "time": "1163..1224-07-08",
+  "summary": "Second regent of Kamakura, who won the Jōkyū War against Go-Toba (1221).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hojo-yasutoki",
+  "type": "person",
+  "title": "Hōjō Yasutoki",
+  "time": "1183..1242-07-21",
+  "summary": "Regent who issued the Goseibai Shikimoku, the first warrior law code (1232).",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hojo-tokiyori",
+  "type": "person",
+  "title": "Hōjō Tokiyori",
+  "time": "1227-06-21..1263-12-31",
+  "summary": "Regent and Zen patron who destroyed the Miura clan (1247).",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hojo-tokimune",
+  "type": "person",
+  "title": "Hōjō Tokimune",
+  "time": "1251-06-12..1284-04-27",
+  "summary": "Regent who refused Kublai's demands and organised Japan's defence against the Mongol invasions.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "hojo-sadatoki",
+  "type": "person",
+  "title": "Hōjō Sadatoki",
+  "time": "1272..1311",
+  "summary": "Regent who issued the debt-cancelling Act of Grace (1297).",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dogen",
+  "type": "person",
+  "title": "Dōgen",
+  "time": "1200-01-26..1253-09-29",
+  "summary": "Monk who brought Sōtō Zen from China, wrote the Shōbōgenzō and founded Eihei-ji.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "nichiren",
+  "type": "person",
+  "title": "Nichiren",
+  "time": "1222-04-06..1282-11-28",
+  "summary": "Monk who taught that the Lotus Sutra alone saves, prophesied foreign invasion and was twice exiled.",
+  "importance": 8,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "ippen",
+  "type": "person",
+  "title": "Ippen",
+  "time": "1239..1289",
+  "summary": "Wandering Pure Land preacher of the dancing nembutsu, founder of the Ji school.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "takezaki-suenaga",
+  "type": "person",
+  "title": "Takezaki Suenaga",
+  "time": "c.1246..c.1314",
+  "summary": "Warrior of Higo who fought both Mongol invasions and had the Mōko Shūrai Ekotoba scrolls painted to record his deeds.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "kujo-kanezane",
+  "type": "person",
+  "title": "Kujō Kanezane",
+  "time": "1149..1207-05-10",
+  "summary": "Regent and diarist of the Gyokuyō.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "jien",
+  "type": "person",
+  "title": "Jien",
+  "time": "1155..1225-11-04",
+  "summary": "Tendai abbot and poet whose Gukanshō is a philosophy of Japanese history.",
+  "importance": 5,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sundiata-keita",
+  "type": "person",
+  "title": "Sundiata Keita",
+  "time": "c.1217..c.1255",
+  "summary": "Founder of the Mali empire, the crippled prince of the epic who defeated Sumanguru at Kirina; his dates are traditional.",
+  "importance": 9,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sumanguru-kante",
+  "type": "person",
+  "title": "Sumanguru Kanté",
+  "time": "c.1185..c.1235",
+  "summary": "Smith-king of Sosso, remembered in the Sundiata epic as a sorcerer-tyrant.",
+  "importance": 6,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "mansa-uli",
+  "type": "person",
+  "title": "Mansa Uli",
+  "time": "c.1220..c.1270",
+  "summary": "Son of Sundiata, who made the pilgrimage to Mecca under Baybars.",
+  "importance": 4,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "sakura-of-mali",
+  "type": "person",
+  "title": "Sakura",
+  "time": "c.1250..c.1300",
+  "summary": "Freed slave who seized the throne of Mali and extended its power, killed on his way back from Mecca.",
+  "importance": 4,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "dunama-dabbalemi",
+  "type": "person",
+  "title": "Dunama Dabbalemi",
+  "time": "c.1209..c.1259",
+  "summary": "King of Kanem who extended its power to the Fezzan and broke open the sacred mune, according to later tradition.",
+  "importance": 5,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yekuno-amlak",
+  "type": "person",
+  "title": "Yekuno Amlak",
+  "time": "c.1235..1285-06-26",
+  "summary": "Amhara lord who overthrew the Zagwe in 1270 and founded the Solomonic dynasty, claiming descent from Solomon and the Queen of Sheba.",
+  "importance": 7,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "yagbe-u-seyon",
+  "type": "person",
+  "title": "Yagbe'u Seyon",
+  "time": "c.1244..1294",
+  "summary": "Son of Yekuno Amlak, emperor of Ethiopia.",
+  "importance": 3,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "tekle-haymanot",
+  "type": "person",
+  "title": "Tekle Haymanot",
+  "time": "c.1215..c.1313",
+  "summary": "Monk of Shewa, founder of Debre Libanos, credited with helping the Solomonic restoration.",
+  "importance": 6,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "al-hasan-ibn-sulaiman",
+  "type": "person",
+  "title": "al-Hasan ibn Sulaiman",
+  "time": "c.1258..c.1308",
+  "summary": "Mahdali sultan of Kilwa who built the Husuni Kubwa palace.",
+  "importance": 4,
+  "status": "draft",
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
+   }
+  }
+ },
+ {
+  "key": "david-of-makuria",
+  "type": "person",
+  "title": "David of Makuria",
+  "time": "c.1226..c.1276",
+  "summary": "King of Makuria who raided Aswan and Aydhab and was overthrown by Baybars's army.",
+  "importance": 4,
+  "fields": {
+   "gender": "Male",
+   "species": {
+    "entry": "human"
    }
   }
  }

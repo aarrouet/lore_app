@@ -2328,5 +2328,333 @@
   "after": [
    "zagwe-kingdom"
   ]
+ },
+ {
+  "kind": "merger",
+  "date": "1230-11-16",
+  "before": [
+   "kingdom-of-castile",
+   "kingdom-of-leon"
+  ],
+  "after": [
+   "crown-of-castile"
+  ]
+ },
+ {
+  "kind": "succession",
+  "date": "1217",
+  "before": [
+   "grand-principality-of-serbia"
+  ],
+  "after": [
+   "kingdom-of-serbia"
+  ],
+  "event": "coronation-of-stefan-1217"
+ },
+ {
+  "kind": "succession",
+  "date": "1206",
+  "before": [
+   "khamag-mongol"
+  ],
+  "after": [
+   "mongol-empire"
+  ],
+  "event": "kurultai-of-1206"
+ },
+ {
+  "kind": "absorption",
+  "date": "1212",
+  "before": [
+   "kara-khanid-khanate"
+  ],
+  "after": [
+   "khwarazmian-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1215",
+  "before": [
+   "ghurid-sultanate"
+  ],
+  "after": [
+   "khwarazmian-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1218",
+  "before": [
+   "qara-khitai"
+  ],
+  "after": [
+   "mongol-empire"
+  ],
+  "event": "mongol-conquest-of-qara-khitai"
+ },
+ {
+  "kind": "absorption",
+  "date": "1227-09",
+  "before": [
+   "xi-xia"
+  ],
+  "after": [
+   "mongol-empire"
+  ],
+  "event": "mongol-conquest-of-xi-xia"
+ },
+ {
+  "kind": "absorption",
+  "date": "1231-08-23",
+  "before": [
+   "khwarazmian-empire"
+  ],
+  "after": [
+   "mongol-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1234-02-17",
+  "before": [
+   "jin-dynasty-jurchen"
+  ],
+  "after": [
+   "mongol-empire"
+  ],
+  "event": "siege-of-caizhou"
+ },
+ {
+  "kind": "absorption",
+  "date": "1237",
+  "before": [
+   "volga-bulgaria"
+  ],
+  "after": [
+   "mongol-empire"
+  ]
+ },
+ {
+  "kind": "dissolution",
+  "date": "1240-12-14",
+  "before": [
+   "kievan-rus"
+  ],
+  "after": [],
+  "event": "siege-of-kiev-1240"
+ },
+ {
+  "kind": "succession",
+  "date": "1250-05-09",
+  "before": [
+   "ayyubid-sultanate"
+  ],
+  "after": [
+   "mamluk-sultanate"
+  ],
+  "event": "murder-of-turanshah"
+ },
+ {
+  "kind": "absorption",
+  "date": "1256-11-27",
+  "before": [
+   "nizari-state"
+  ],
+  "after": [
+   "ilkhanate"
+  ],
+  "event": "fall-of-alamut"
+ },
+ {
+  "kind": "absorption",
+  "date": "1258-02-18",
+  "before": [
+   "abbasid-caliphate"
+  ],
+  "after": [
+   "ilkhanate"
+  ],
+  "event": "siege-of-baghdad-1258"
+ },
+ {
+  "kind": "absorption",
+  "date": "1268-05-26",
+  "before": [
+   "principality-of-antioch"
+  ],
+  "after": [
+   "mamluk-sultanate"
+  ],
+  "event": "siege-of-antioch-1268"
+ },
+ {
+  "kind": "absorption",
+  "date": "1289-05-04",
+  "before": [
+   "county-of-tripoli"
+  ],
+  "after": [
+   "mamluk-sultanate"
+  ],
+  "event": "siege-of-tripoli-1289"
+ },
+ {
+  "kind": "absorption",
+  "date": "1291-05-26",
+  "before": [
+   "kingdom-of-jerusalem"
+  ],
+  "after": [
+   "mamluk-sultanate"
+  ],
+  "event": "siege-of-acre-1291"
+ },
+ {
+  "kind": "breakaway",
+  "date": "1229",
+  "before": [
+   "almohad-caliphate"
+  ],
+  "after": [
+   "hafsid-sultanate"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1269-09-15",
+  "before": [
+   "almohad-caliphate"
+  ],
+  "after": [
+   "marinid-sultanate"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1204-07-01",
+  "before": [
+   "duchy-of-normandy"
+  ],
+  "after": [
+   "kingdom-of-france"
+  ],
+  "event": "french-conquest-of-normandy"
+ },
+ {
+  "kind": "breakaway",
+  "date": "1204-04",
+  "before": [
+   "eastern-roman-empire"
+  ],
+  "after": [
+   "empire-of-trebizond"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1225",
+  "before": [
+   "kingdom-of-thessalonica"
+  ],
+  "after": [
+   "despotate-of-epirus"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1261-08-01",
+  "before": [
+   "latin-empire"
+  ],
+  "after": [
+   "eastern-roman-empire"
+  ],
+  "event": "recapture-of-constantinople"
+ },
+ {
+  "kind": "succession",
+  "date": "1270-08-17",
+  "before": [
+   "zagwe-kingdom"
+  ],
+  "after": [
+   "ethiopian-empire"
+  ],
+  "event": "solomonic-restoration"
+ },
+ {
+  "kind": "succession",
+  "date": "1222",
+  "before": [
+   "kediri-kingdom"
+  ],
+  "after": [
+   "singhasari-kingdom"
+  ],
+  "event": "battle-of-ganter"
+ },
+ {
+  "kind": "absorption",
+  "date": "1279",
+  "before": [
+   "chola-empire"
+  ],
+  "after": [
+   "pandya-kingdom"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1279-03-27",
+  "before": [
+   "song-dynasty"
+  ],
+  "after": [
+   "yuan-dynasty"
+  ],
+  "event": "battle-of-yamen"
+ },
+ {
+  "kind": "absorption",
+  "date": "1294-02-26",
+  "before": [
+   "mongol-empire"
+  ],
+  "after": [
+   "yuan-dynasty"
+  ]
+ },
+ {
+  "kind": "breakaway",
+  "date": "1282-04-06",
+  "before": [
+   "kingdom-of-sicily"
+  ],
+  "after": [
+   "aragonese-kingdom-of-sicily"
+  ],
+  "event": "sicilian-vespers"
+ },
+ {
+  "kind": "absorption",
+  "date": "1283-06-30",
+  "before": [
+   "gwynedd"
+  ],
+  "after": [
+   "kingdom-of-england"
+  ],
+  "event": "edwardian-conquest-of-wales"
+ },
+ {
+  "kind": "absorption",
+  "date": "c.1240",
+  "before": [
+   "ghana-empire"
+  ],
+  "after": [
+   "mali-empire"
+  ]
  }
 ]

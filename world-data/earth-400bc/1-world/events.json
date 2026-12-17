@@ -60468,5 +60468,7865 @@
     "role": "deceased"
    }
   ]
+ },
+ {
+  "key": "thirteenth-century-ad",
+  "type": "era",
+  "title": "The Thirteenth Century AD",
+  "time": "1201..1300",
+  "summary": "The century of the Mongol conquests from Korea to Hungary, the Fourth Crusade and the end of the crusader states, the friars and the universities, Magna Carta, Thomas Aquinas, Rumi and Kublai Khan.",
+  "importance": 10
+ },
+ {
+  "key": "mongol-conquests",
+  "type": "era",
+  "title": "Mongol conquests",
+  "time": "1206..1294",
+  "summary": "The wars by which Genghis Khan and his heirs built the largest land empire in history.",
+  "importance": 9
+ },
+ {
+  "key": "pax-mongolica",
+  "type": "era",
+  "title": "Pax Mongolica",
+  "time": "c.1250..c.1350",
+  "summary": "The century when Mongol rule made the roads of Eurasia safe for merchants, envoys and missionaries.",
+  "importance": 8
+ },
+ {
+  "key": "great-interregnum",
+  "type": "era",
+  "title": "Great Interregnum",
+  "time": "1250-12-21..1273-10-08",
+  "summary": "The years without an accepted king in Germany after Frederick II's death.",
+  "importance": 5
+ },
+ {
+  "key": "frankokratia",
+  "type": "era",
+  "title": "Latin rule in Constantinople",
+  "time": "1204-04-20..1261-08-01",
+  "summary": "The years when Constantinople was ruled by Latin emperors and the Greek empire lived on at Nicaea.",
+  "importance": 6
+ },
+ {
+  "key": "bahri-mamluk-period",
+  "type": "era",
+  "title": "Bahri Mamluk period",
+  "time": "1250-05-09..1382",
+  "summary": "Egypt and Syria under the Turkic Bahri Mamluks.",
+  "importance": 7
+ },
+ {
+  "key": "delhi-slave-dynasty-period",
+  "type": "era",
+  "title": "Slave dynasty of Delhi",
+  "time": "1206-07-02..1290-06-19",
+  "summary": "The Delhi sultanate under the Turkish mamluk sultans.",
+  "importance": 6
+ },
+ {
+  "key": "high-scholasticism",
+  "type": "era",
+  "title": "High Scholasticism",
+  "time": "c.1220..c.1300",
+  "summary": "The age of Albertus Magnus, Thomas Aquinas and Bonaventure, when the universities joined Aristotle to theology.",
+  "importance": 7
+ },
+ {
+  "key": "fourth-crusade",
+  "type": "event",
+  "title": "Fourth Crusade",
+  "time": "1202-10..1204-04-22",
+  "summary": "Crusade called by Innocent III, which ran into debt with Venice, sacked Zara and then Constantinople, and set up a Latin empire instead of reaching Egypt.",
+  "importance": 9,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "enrico-dandolo",
+    "role": "doge",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "boniface-of-montferrat",
+    "role": "leader",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "baldwin-i-latin",
+    "role": "leader",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "geoffrey-of-villehardouin",
+    "role": "marshal",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "pope-innocent-iii",
+    "role": "proclaimer"
+   },
+   {
+    "key": "alexios-iv-angelos",
+    "role": "pretender"
+   },
+   {
+    "key": "alexios-v-doukas",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Byzantines",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "latin-empire"
+  ]
+ },
+ {
+  "key": "siege-of-zara-1202",
+  "type": "event",
+  "title": "Siege of Zara",
+  "time": "1202-11-17..1202-12-01",
+  "summary": "The crusaders took the Christian city of Zara for Venice to pay their debt, and were excommunicated by the pope.",
+  "importance": 6,
+  "location": "dalmatia",
+  "parent": "fourth-crusade",
+  "participants": [
+   {
+    "key": "enrico-dandolo",
+    "role": "doge",
+    "side": "Venetians and crusaders",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Venetians and crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Hungarian garrison",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-siege-of-constantinople-1203",
+  "type": "event",
+  "title": "First crusader siege of Constantinople",
+  "time": "1203-07-12..1203-07-25",
+  "summary": "The crusaders and Venetians stormed the sea walls; Alexios III fled and Isaac II was restored with his son.",
+  "importance": 7,
+  "location": "byzantium",
+  "parent": "fourth-crusade",
+  "participants": [
+   {
+    "key": "enrico-dandolo",
+    "role": "doge",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "alexios-iii-angelos",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "lost"
+   },
+   {
+    "key": "alexios-iv-angelos",
+    "role": "pretender",
+    "side": "Crusaders",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Byzantines",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-alexios-iv",
+  "type": "event",
+  "title": "Murder of Alexios IV",
+  "time": "1204-02-15",
+  "summary": "Alexios Doukas Mourtzouphlos had the young emperor strangled and took the throne.",
+  "importance": 6,
+  "location": "byzantium",
+  "parent": "fourth-crusade",
+  "participants": [
+   {
+    "key": "alexios-iv-angelos",
+    "role": "victim"
+   },
+   {
+    "key": "alexios-v-doukas",
+    "role": "murderer"
+   }
+  ]
+ },
+ {
+  "key": "sack-of-constantinople-1204",
+  "type": "event",
+  "title": "Crusader capture of Constantinople",
+  "time": "1204-04-19..1204-04-22",
+  "summary": "The crusaders broke into the city and pillaged it for three days, carrying off relics and treasures such as the horses of San Marco.",
+  "importance": 10,
+  "location": "byzantium",
+  "parent": "fourth-crusade",
+  "participants": [
+   {
+    "key": "enrico-dandolo",
+    "role": "doge",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "boniface-of-montferrat",
+    "role": "leader",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "alexios-v-doukas",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "lost"
+   },
+   {
+    "key": "niketas-choniates",
+    "role": "witness"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Byzantines",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-baldwin-of-flanders",
+  "type": "event",
+  "title": "Coronation of Baldwin of Flanders",
+  "time": "1204-05-23",
+  "summary": "Count Baldwin of Flanders was crowned first Latin emperor in Hagia Sophia.",
+  "importance": 6,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "baldwin-i-latin",
+    "role": "crowned"
+   }
+  ],
+  "causes": [
+   "sack-of-constantinople-1204"
+  ]
+ },
+ {
+  "key": "founding-of-the-empire-of-trebizond",
+  "type": "event",
+  "title": "Founding of the Empire of Trebizond",
+  "time": "1204-04",
+  "summary": "Alexios and David Komnenos took Trebizond with Georgian troops sent by Queen Tamar.",
+  "importance": 5,
+  "location": "trebizond",
+  "participants": [
+   {
+    "key": "alexios-i-of-trebizond",
+    "role": "founder"
+   },
+   {
+    "key": "tamar-of-georgia",
+    "role": "patron"
+   }
+  ],
+  "starts": [
+   "empire-of-trebizond"
+  ]
+ },
+ {
+  "key": "battle-of-adrianople-1205",
+  "type": "event",
+  "title": "Battle of Adrianople",
+  "time": "1205-04-21",
+  "summary": "Kaloyan's Bulgarians and Cumans lured the Latin knights into an ambush and captured Emperor Baldwin.",
+  "importance": 7,
+  "location": "adrianople",
+  "participants": [
+   {
+    "key": "kaloyan",
+    "role": "tsar",
+    "side": "Bulgarians",
+    "outcome": "won"
+   },
+   {
+    "key": "baldwin-i-latin",
+    "role": "emperor",
+    "side": "Latins",
+    "outcome": "lost"
+   },
+   {
+    "key": "enrico-dandolo",
+    "role": "doge",
+    "side": "Latins",
+    "outcome": "lost"
+   },
+   {
+    "key": "geoffrey-of-villehardouin",
+    "role": "marshal",
+    "side": "Latins",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Bulgarians",
+    "result": "won"
+   },
+   {
+    "name": "Latins",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-enrico-dandolo",
+  "type": "event",
+  "title": "Death of Enrico Dandolo",
+  "time": "1205-06",
+  "summary": "The blind doge died in Constantinople and was buried in Hagia Sophia.",
+  "importance": 5,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "enrico-dandolo",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "death-of-boniface-of-montferrat",
+  "type": "event",
+  "title": "Death of Boniface of Montferrat",
+  "time": "1207-09-11",
+  "summary": "The king of Thessalonica was killed in a Bulgarian ambush in the Rhodope.",
+  "importance": 4,
+  "location": "thrace",
+  "participants": [
+   {
+    "key": "boniface-of-montferrat",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-theodore-laskaris",
+  "type": "event",
+  "title": "Coronation of Theodore I Laskaris",
+  "time": "1208",
+  "summary": "The new patriarch in exile crowned Theodore emperor of the Romans at Nicaea.",
+  "importance": 6,
+  "location": "nicaea",
+  "participants": [
+   {
+    "key": "theodore-i-laskaris",
+    "role": "crowned"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-klokotnitsa",
+  "type": "event",
+  "title": "Battle of Klokotnitsa",
+  "time": "1230-03-16",
+  "summary": "Ivan Asen II, carrying the broken treaty on his standard, crushed and captured Theodore of Epirus.",
+  "importance": 6,
+  "location": "klokotnitsa",
+  "participants": [
+   {
+    "key": "ivan-asen-ii",
+    "role": "tsar",
+    "side": "Bulgarians",
+    "outcome": "won"
+   },
+   {
+    "key": "theodore-komnenos-doukas",
+    "role": "emperor of Thessalonica",
+    "side": "Epirotes",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Bulgarians",
+    "result": "won"
+   },
+   {
+    "name": "Epirotes",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-pelagonia",
+  "type": "event",
+  "title": "Battle of Pelagonia",
+  "time": "1259-09",
+  "summary": "The army of Nicaea routed the coalition of Epirus, Achaea and Manfred's Sicilians and captured William of Villehardouin.",
+  "importance": 6,
+  "location": "pelagonia",
+  "participants": [
+   {
+    "key": "michael-viii-palaiologos",
+    "role": "emperor",
+    "side": "Nicaea",
+    "outcome": "won"
+   },
+   {
+    "key": "william-of-villehardouin",
+    "role": "prince of Achaea",
+    "side": "Coalition",
+    "outcome": "lost"
+   },
+   {
+    "key": "michael-ii-komnenos-doukas",
+    "role": "despot",
+    "side": "Coalition",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Nicaea",
+    "result": "won"
+   },
+   {
+    "name": "Coalition",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "recapture-of-constantinople",
+  "type": "event",
+  "title": "Recapture of Constantinople",
+  "time": "1261-08-01",
+  "summary": "A small Nicaean force under Alexios Strategopoulos slipped into the city while the Latin garrison was away; Baldwin II fled and Michael VIII entered in August.",
+  "importance": 9,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "michael-viii-palaiologos",
+    "role": "emperor",
+    "side": "Byzantines",
+    "outcome": "won"
+   },
+   {
+    "key": "baldwin-ii-latin",
+    "role": "emperor",
+    "side": "Latins",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Byzantines",
+    "result": "won"
+   },
+   {
+    "name": "Latins",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "latin-empire"
+  ]
+ },
+ {
+  "key": "blinding-of-john-iv",
+  "type": "event",
+  "title": "Blinding of John IV Laskaris",
+  "time": "1262-01-01",
+  "summary": "Michael VIII had the boy emperor blinded on his eleventh birthday; the patriarch Arsenios excommunicated him.",
+  "importance": 5,
+  "location": "byzantium",
+  "participants": [
+   {
+    "key": "john-iv-laskaris",
+    "role": "victim"
+   },
+   {
+    "key": "michael-viii-palaiologos",
+    "role": "perpetrator"
+   }
+  ]
+ },
+ {
+  "key": "second-council-of-lyon",
+  "type": "event",
+  "title": "Second Council of Lyon",
+  "time": "1274-05-14..1274-07-24",
+  "summary": "Council of Gregory X that proclaimed the union of the Greek and Latin churches, accepted by Michael VIII's envoys, and made rules for the conclave.",
+  "importance": 7,
+  "location": "lugdunum",
+  "participants": [
+   {
+    "key": "pope-gregory-x",
+    "role": "pope"
+   },
+   {
+    "key": "bonaventure",
+    "role": "speaker"
+   },
+   {
+    "key": "george-akropolites",
+    "role": "envoy"
+   },
+   {
+    "key": "michael-viii-palaiologos",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "death-of-thomas-aquinas",
+  "type": "event",
+  "title": "Death of Thomas Aquinas",
+  "time": "1274-03-14",
+  "summary": "Aquinas died at Fossanova abbey on his way to the Council of Lyon.",
+  "importance": 7,
+  "location": "campania",
+  "participants": [
+   {
+    "key": "thomas-aquinas",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "sicilian-vespers",
+  "type": "event",
+  "title": "Sicilian Vespers",
+  "time": "1282-04-06",
+  "summary": "At vespers on Easter Monday in Palermo, a French soldier's insult set off a rising in which the Sicilians killed the French; they offered the crown to Peter III of Aragon.",
+  "importance": 9,
+  "location": "panormus",
+  "participants": [
+   {
+    "key": "charles-of-anjou",
+    "role": "king",
+    "side": "Angevins",
+    "outcome": "lost"
+   },
+   {
+    "key": "peter-iii-of-aragon",
+    "role": "claimant",
+    "side": "Sicilians",
+    "outcome": "won"
+   },
+   {
+    "key": "michael-viii-palaiologos",
+    "role": "backer"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sicilians",
+    "result": "won"
+   },
+   {
+    "name": "Angevins",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "aragonese-kingdom-of-sicily"
+  ]
+ },
+ {
+  "key": "war-of-the-sicilian-vespers",
+  "type": "event",
+  "title": "War of the Sicilian Vespers",
+  "time": "1282..1302-09-08",
+  "summary": "War between the Angevins, backed by France and the pope, and Aragon for Sicily, ended by the Peace of Caltabellotta.",
+  "importance": 8,
+  "location": "sicily",
+  "participants": [
+   {
+    "key": "peter-iii-of-aragon",
+    "role": "king",
+    "side": "Aragon and Sicily",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-of-anjou",
+    "role": "king",
+    "side": "Angevins",
+    "outcome": "lost"
+   },
+   {
+    "key": "roger-of-lauria",
+    "role": "admiral",
+    "side": "Aragon and Sicily",
+    "outcome": "won"
+   },
+   {
+    "key": "frederick-iii-of-sicily",
+    "role": "king",
+    "side": "Aragon and Sicily",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-ii-of-naples",
+    "role": "king",
+    "side": "Angevins",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aragon and Sicily",
+    "result": "won"
+   },
+   {
+    "name": "Angevins",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "sicilian-vespers"
+  ]
+ },
+ {
+  "key": "battle-of-the-gulf-of-naples",
+  "type": "event",
+  "title": "Battle of the Gulf of Naples",
+  "time": "1284-06-12",
+  "summary": "Roger of Lauria lured out the Angevin fleet and captured Charles of Salerno, the future Charles II.",
+  "importance": 5,
+  "location": "naples",
+  "parent": "war-of-the-sicilian-vespers",
+  "participants": [
+   {
+    "key": "roger-of-lauria",
+    "role": "admiral",
+    "side": "Aragon",
+    "outcome": "won"
+   },
+   {
+    "key": "charles-ii-of-naples",
+    "role": "commander",
+    "side": "Angevins",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aragon",
+    "result": "won"
+   },
+   {
+    "name": "Angevins",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "aragonese-crusade",
+  "type": "event",
+  "title": "Aragonese Crusade",
+  "time": "1284..1285-10",
+  "summary": "French crusade proclaimed by Martin IV against Peter III, which failed at Girona and at sea; Philip III died on the way home.",
+  "importance": 6,
+  "location": "catalonia",
+  "parent": "war-of-the-sicilian-vespers",
+  "participants": [
+   {
+    "key": "philip-iii-of-france",
+    "role": "king",
+    "side": "French",
+    "outcome": "lost"
+   },
+   {
+    "key": "peter-iii-of-aragon",
+    "role": "king",
+    "side": "Aragon",
+    "outcome": "won"
+   },
+   {
+    "key": "roger-of-lauria",
+    "role": "admiral",
+    "side": "Aragon",
+    "outcome": "won"
+   },
+   {
+    "key": "pope-martin-iv",
+    "role": "proclaimer"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aragon",
+    "result": "won"
+   },
+   {
+    "name": "French",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-anagni",
+  "type": "event",
+  "title": "Treaty of Anagni",
+  "time": "1295-06-27",
+  "summary": "James II gave up Sicily to the pope and Charles II; the Sicilians refused and made his brother Frederick king.",
+  "importance": 5,
+  "location": "latium",
+  "parent": "war-of-the-sicilian-vespers",
+  "participants": [
+   {
+    "key": "james-ii-of-aragon",
+    "role": "king"
+   },
+   {
+    "key": "pope-boniface-viii",
+    "role": "pope"
+   },
+   {
+    "key": "charles-ii-of-naples",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-philip-of-swabia",
+  "type": "event",
+  "title": "Murder of Philip of Swabia",
+  "time": "1208-06-28",
+  "summary": "Otto of Wittelsbach killed King Philip at Bamberg over a broken marriage promise, leaving Otto IV unopposed.",
+  "importance": 6,
+  "location": "bamberg",
+  "participants": [
+   {
+    "key": "philip-of-swabia",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-otto-iv",
+  "type": "event",
+  "title": "Imperial coronation of Otto IV",
+  "time": "1209-10-11",
+  "summary": "Innocent III crowned Otto emperor; Otto at once invaded the kingdom of Sicily and was excommunicated.",
+  "importance": 5,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "otto-iv-hre",
+    "role": "crowned"
+   },
+   {
+    "key": "pope-innocent-iii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-frederick-ii-aachen",
+  "type": "event",
+  "title": "Coronation of Frederick II at Aachen",
+  "time": "1215-08-01",
+  "summary": "Frederick was crowned king at Aachen and took the cross.",
+  "importance": 6,
+  "location": "aachen",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "crowned"
+   }
+  ]
+ },
+ {
+  "key": "imperial-coronation-of-frederick-ii",
+  "type": "event",
+  "title": "Imperial coronation of Frederick II",
+  "time": "1220-11-29",
+  "summary": "Honorius III crowned Frederick emperor in Saint Peter's.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "crowned"
+   },
+   {
+    "key": "pope-honorius-iii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-university-of-naples",
+  "type": "event",
+  "title": "Founding of the University of Naples",
+  "time": "1224-06-12",
+  "summary": "Frederick II founded a university to train lawyers for his service.",
+  "importance": 5,
+  "location": "naples",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "rebellion-of-henry-vii",
+  "type": "event",
+  "title": "Rebellion of Henry (VII)",
+  "time": "1234..1235-07-11",
+  "summary": "Frederick's eldest son allied with the Lombards against his father, was deposed and imprisoned.",
+  "importance": 4,
+  "location": "worms",
+  "participants": [
+   {
+    "key": "henry-vii-of-germany",
+    "role": "rebel",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "frederick-ii-hre",
+    "role": "emperor",
+    "side": "Emperor",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Emperor",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-cortenuova",
+  "type": "event",
+  "title": "Battle of Cortenuova",
+  "time": "1237-12-04",
+  "summary": "Frederick II destroyed the army of the Lombard League and took the Milanese carroccio.",
+  "importance": 6,
+  "location": "cortenuova",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "emperor",
+    "side": "Imperialists",
+    "outcome": "won"
+   },
+   {
+    "key": "ezzelino-da-romano",
+    "role": "ally",
+    "side": "Imperialists",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Imperialists",
+    "result": "won"
+   },
+   {
+    "name": "Lombard League",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "first-council-of-lyon",
+  "type": "event",
+  "title": "First Council of Lyon",
+  "time": "1245-07-05..1245-07-24",
+  "summary": "Innocent IV's council, which deposed Frederick II.",
+  "importance": 7,
+  "location": "lugdunum",
+  "participants": [
+   {
+    "key": "pope-innocent-iv",
+    "role": "pope"
+   },
+   {
+    "key": "frederick-ii-hre",
+    "role": "deposed"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-parma-1247",
+  "type": "event",
+  "title": "Siege of Parma",
+  "time": "1247-06..1248-02-25",
+  "summary": "A sortie by the besieged destroyed Frederick II's camp-city of Victoria and his treasure.",
+  "importance": 5,
+  "location": "lombardy",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "emperor",
+    "side": "Imperialists",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Parmesans",
+    "result": "won"
+   },
+   {
+    "name": "Imperialists",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-fossalta",
+  "type": "event",
+  "title": "Battle of Fossalta",
+  "time": "1249-06-02",
+  "summary": "The Bolognese captured King Enzo, who spent the rest of his life in their palace.",
+  "importance": 4,
+  "location": "bologna",
+  "participants": [
+   {
+    "key": "enzo-of-sardinia",
+    "role": "king",
+    "side": "Imperialists",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Bologna",
+    "result": "won"
+   },
+   {
+    "name": "Imperialists",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-frederick-ii",
+  "type": "event",
+  "title": "Death of Frederick II",
+  "time": "1250-12-20",
+  "summary": "The emperor died of dysentery at Castel Fiorentino in Apulia.",
+  "importance": 8,
+  "location": "apulia",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "double-election-of-1257",
+  "type": "event",
+  "title": "Double election of 1257",
+  "time": "1257-01-20..1257-04-08",
+  "summary": "The electors split between Richard of Cornwall and Alfonso X of Castile.",
+  "importance": 5,
+  "location": "frankfurt",
+  "participants": [
+   {
+    "key": "richard-of-cornwall",
+    "role": "elected king"
+   },
+   {
+    "key": "alfonso-x-of-castile",
+    "role": "elected king"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-montaperti",
+  "type": "event",
+  "title": "Battle of Montaperti",
+  "time": "1260-09-11",
+  "summary": "Siena and the Florentine Ghibelline exiles with Manfred's Germans routed the Guelph army of Florence.",
+  "importance": 6,
+  "location": "montaperti",
+  "participants": [
+   {
+    "key": "farinata-degli-uberti",
+    "role": "leader",
+    "side": "Ghibellines",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghibellines",
+    "result": "won"
+   },
+   {
+    "name": "Guelphs",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-benevento",
+  "type": "event",
+  "title": "Battle of Benevento",
+  "time": "1266-03-05",
+  "summary": "Charles of Anjou defeated and killed Manfred and took the kingdom of Sicily.",
+  "importance": 7,
+  "location": "benevento",
+  "participants": [
+   {
+    "key": "charles-of-anjou",
+    "role": "commander",
+    "side": "Angevins",
+    "outcome": "won"
+   },
+   {
+    "key": "manfred-of-sicily",
+    "role": "king",
+    "side": "Hohenstaufen",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Angevins",
+    "result": "won"
+   },
+   {
+    "name": "Hohenstaufen",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-tagliacozzo",
+  "type": "event",
+  "title": "Battle of Tagliacozzo",
+  "time": "1268-08-30",
+  "summary": "Charles's hidden reserve routed Conradin's army after it broke to plunder.",
+  "importance": 6,
+  "location": "tagliacozzo",
+  "participants": [
+   {
+    "key": "charles-of-anjou",
+    "role": "king",
+    "side": "Angevins",
+    "outcome": "won"
+   },
+   {
+    "key": "conradin",
+    "role": "claimant",
+    "side": "Hohenstaufen",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Angevins",
+    "result": "won"
+   },
+   {
+    "name": "Hohenstaufen",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-conradin",
+  "type": "event",
+  "title": "Execution of Conradin",
+  "time": "1268-11-05",
+  "summary": "Charles of Anjou had the sixteen-year-old Conradin beheaded in the market of Naples, ending the Hohenstaufen line.",
+  "importance": 6,
+  "location": "naples",
+  "participants": [
+   {
+    "key": "conradin",
+    "role": "victim"
+   },
+   {
+    "key": "charles-of-anjou",
+    "role": "perpetrator"
+   }
+  ],
+  "causes": [
+   "battle-of-tagliacozzo"
+  ]
+ },
+ {
+  "key": "election-of-rudolf-of-habsburg",
+  "type": "event",
+  "title": "Election of Rudolf of Habsburg",
+  "time": "1273-10-08",
+  "summary": "The electors at Frankfurt chose Count Rudolf, ending the interregnum.",
+  "importance": 7,
+  "location": "frankfurt",
+  "participants": [
+   {
+    "key": "rudolf-i-of-habsburg",
+    "role": "elected king"
+   }
+  ]
+ },
+ {
+  "key": "battle-on-the-marchfeld",
+  "type": "event",
+  "title": "Battle on the Marchfeld",
+  "time": "1278-09-02",
+  "summary": "Rudolf of Habsburg and Ladislaus IV defeated and killed Ottokar II, and the Habsburgs took Austria.",
+  "importance": 7,
+  "location": "marchfeld",
+  "participants": [
+   {
+    "key": "rudolf-i-of-habsburg",
+    "role": "king",
+    "side": "Habsburgs and Hungarians",
+    "outcome": "won"
+   },
+   {
+    "key": "ladislaus-iv-of-hungary",
+    "role": "king",
+    "side": "Habsburgs and Hungarians",
+    "outcome": "won"
+   },
+   {
+    "key": "ottokar-ii-of-bohemia",
+    "role": "king",
+    "side": "Bohemians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Habsburgs and Hungarians",
+    "result": "won"
+   },
+   {
+    "name": "Bohemians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-worringen",
+  "type": "event",
+  "title": "Battle of Worringen",
+  "time": "1288-06-12",
+  "summary": "Duke John of Brabant and the citizens of Cologne defeated the archbishop of Cologne, freeing the city from his rule.",
+  "importance": 5,
+  "location": "worringen",
+  "sides": [
+   {
+    "name": "Brabant and Cologne citizens",
+    "result": "won"
+   },
+   {
+    "name": "Archbishop of Cologne",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-meloria",
+  "type": "event",
+  "title": "Battle of Meloria",
+  "time": "1284-08-13",
+  "summary": "Genoa destroyed the Pisan fleet, ending Pisa as a sea power.",
+  "importance": 6,
+  "location": "meloria",
+  "sides": [
+   {
+    "name": "Genoa",
+    "result": "won"
+   },
+   {
+    "name": "Pisa",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-gollheim",
+  "type": "event",
+  "title": "Battle of Göllheim",
+  "time": "1298-07-09",
+  "summary": "Albert of Habsburg defeated and killed the deposed king Adolf of Nassau.",
+  "importance": 4,
+  "location": "rhine",
+  "participants": [
+   {
+    "key": "albert-i-of-habsburg",
+    "role": "king",
+    "side": "Habsburgs",
+    "outcome": "won"
+   },
+   {
+    "key": "adolf-of-nassau",
+    "role": "king",
+    "side": "Nassau",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Habsburgs",
+    "result": "won"
+   },
+   {
+    "name": "Nassau",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "serrata-of-the-great-council",
+  "type": "event",
+  "title": "Serrata of the Great Council",
+  "time": "1297-03-07",
+  "summary": "Venice limited its Great Council to families already sitting in it, closing its ruling class.",
+  "importance": 5,
+  "location": "venice",
+  "participants": [
+   {
+    "key": "pietro-gradenigo",
+    "role": "doge"
+   }
+  ]
+ },
+ {
+  "key": "first-jubilee",
+  "type": "event",
+  "title": "First Jubilee",
+  "time": "1300-03-01",
+  "summary": "Boniface VIII proclaimed a plenary indulgence for pilgrims to Rome; perhaps 200,000 came, Dante and Giotto among them.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-boniface-viii",
+    "role": "proclaimer"
+   }
+  ]
+ },
+ {
+  "key": "abdication-of-celestine-v",
+  "type": "event",
+  "title": "Abdication of Celestine V",
+  "time": "1294-12-20",
+  "summary": "The hermit pope resigned after five months, the 'great refusal' that Dante condemned.",
+  "importance": 6,
+  "location": "naples",
+  "participants": [
+   {
+    "key": "pope-celestine-v",
+    "role": "abdicator"
+   }
+  ]
+ },
+ {
+  "key": "travels-of-the-polos",
+  "type": "event",
+  "title": "Journey of Marco Polo",
+  "time": "1271..1295",
+  "summary": "Marco Polo travelled with his father and uncle across Asia to Kublai's court, served him for seventeen years and returned by sea through Sumatra and India.",
+  "importance": 9,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "marco-polo",
+    "role": "traveller"
+   },
+   {
+    "key": "niccolo-polo",
+    "role": "traveller"
+   },
+   {
+    "key": "kublai-khan",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "approval-of-the-franciscan-rule",
+  "type": "event",
+  "title": "Approval of the Franciscan rule",
+  "time": "1209",
+  "summary": "Innocent III approved Francis's simple rule of life orally; Honorius III confirmed the final rule in 1223.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "francis-of-assisi",
+    "role": "founder"
+   },
+   {
+    "key": "pope-innocent-iii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-poor-clares",
+  "type": "event",
+  "title": "Founding of the Poor Clares",
+  "time": "1212-03-25",
+  "summary": "Clare left her family on Palm Sunday night and took the habit from Francis at the Portiuncula.",
+  "importance": 5,
+  "location": "assisi",
+  "participants": [
+   {
+    "key": "clare-of-assisi",
+    "role": "founder"
+   },
+   {
+    "key": "francis-of-assisi",
+    "role": "guide"
+   }
+  ]
+ },
+ {
+  "key": "fourth-lateran-council",
+  "type": "event",
+  "title": "Fourth Lateran Council",
+  "time": "1215-11-18..1215-12-07",
+  "summary": "Innocent III's great council defined transubstantiation, required yearly confession, forbade new orders, ordered Jews to wear distinguishing dress and called the Fifth Crusade.",
+  "importance": 9,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-innocent-iii",
+    "role": "pope"
+   },
+   {
+    "key": "raymond-vi-of-toulouse",
+    "role": "accused"
+   }
+  ]
+ },
+ {
+  "key": "approval-of-the-dominicans",
+  "type": "event",
+  "title": "Approval of the Dominican order",
+  "time": "1216-12-29",
+  "summary": "Honorius III confirmed Dominic's Order of Preachers.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "saint-dominic",
+    "role": "founder"
+   },
+   {
+    "key": "pope-honorius-iii",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "francis-meets-al-kamil",
+  "type": "event",
+  "title": "Francis of Assisi before al-Kamil",
+  "time": "1219-09",
+  "summary": "During the siege of Damietta Francis crossed the lines and preached before the sultan, who received him courteously.",
+  "importance": 6,
+  "location": "damietta",
+  "participants": [
+   {
+    "key": "francis-of-assisi",
+    "role": "preacher"
+   },
+   {
+    "key": "al-kamil",
+    "role": "sultan"
+   }
+  ]
+ },
+ {
+  "key": "stigmata-of-francis",
+  "type": "event",
+  "title": "Stigmata of Francis",
+  "time": "1224-09",
+  "summary": "On Mount La Verna Francis received the marks of Christ's wounds, the first recorded stigmata.",
+  "importance": 6,
+  "location": "tuscany",
+  "participants": [
+   {
+    "key": "francis-of-assisi",
+    "role": "recipient"
+   }
+  ]
+ },
+ {
+  "key": "death-of-francis-of-assisi",
+  "type": "event",
+  "title": "Death of Francis of Assisi",
+  "time": "1226-10-10",
+  "summary": "Francis died lying naked on the ground at the Portiuncula, singing his Canticle.",
+  "importance": 8,
+  "location": "assisi",
+  "participants": [
+   {
+    "key": "francis-of-assisi",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "canonisation-of-francis",
+  "type": "event",
+  "title": "Canonisation of Francis of Assisi",
+  "time": "1228-07-23",
+  "summary": "Gregory IX declared Francis a saint less than two years after his death.",
+  "importance": 6,
+  "location": "assisi",
+  "participants": [
+   {
+    "key": "pope-gregory-ix",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "university-strike-1229",
+  "type": "event",
+  "title": "Great dispersion of the University of Paris",
+  "time": "1229..1231-04-20",
+  "summary": "After the killing of students by royal sergeants, the masters left Paris for two years until Gregory IX's bull Parens scientiarum confirmed their rights.",
+  "importance": 5,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "blanche-of-castile",
+    "role": "regent"
+   },
+   {
+    "key": "pope-gregory-ix",
+    "role": "pope"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-papal-inquisition",
+  "type": "event",
+  "title": "Founding of the papal inquisition",
+  "time": "1231",
+  "summary": "Gregory IX began to appoint friars as papal judges against heresy.",
+  "importance": 7,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-gregory-ix",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-cambridge",
+  "type": "event",
+  "title": "Founding of the University of Cambridge",
+  "time": "1209",
+  "summary": "Masters fleeing Oxford after the hanging of two scholars began to teach at Cambridge.",
+  "importance": 6,
+  "location": "cambridge"
+ },
+ {
+  "key": "aristotle-ban-1210",
+  "type": "event",
+  "title": "Paris ban on Aristotle's natural philosophy",
+  "time": "1210",
+  "summary": "A synod at Paris forbade lectures on Aristotle's books of natural philosophy; the ban faded by the 1240s.",
+  "importance": 5,
+  "location": "lutetia"
+ },
+ {
+  "key": "founding-of-the-sorbonne",
+  "type": "event",
+  "title": "Founding of the Sorbonne",
+  "time": "1257",
+  "summary": "Robert de Sorbon founded a college for poor theology students in Paris.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "robert-de-sorbon",
+    "role": "founder"
+   },
+   {
+    "key": "louis-ix",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "condemnation-of-1277",
+  "type": "event",
+  "title": "Condemnation of 1277",
+  "time": "1277-03-14",
+  "summary": "Bishop Étienne Tempier of Paris condemned 219 propositions of the arts masters, some of them Thomist.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "siger-of-brabant",
+    "role": "condemned"
+   }
+  ]
+ },
+ {
+  "key": "barcelona-disputation",
+  "type": "event",
+  "title": "Disputation of Barcelona",
+  "time": "1263-07-27..1263-08-07",
+  "summary": "Nachmanides defended Judaism against the convert Pablo Christiani before James I.",
+  "importance": 5,
+  "location": "barcelona",
+  "participants": [
+   {
+    "key": "nachmanides",
+    "role": "rabbi"
+   },
+   {
+    "key": "james-i-of-aragon",
+    "role": "judge"
+   },
+   {
+    "key": "raymond-of-penafort",
+    "role": "organiser"
+   }
+  ]
+ },
+ {
+  "key": "burning-of-the-talmud",
+  "type": "event",
+  "title": "Burning of the Talmud in Paris",
+  "time": "1242-06",
+  "summary": "After the disputation of 1240, twenty-four cartloads of Jewish books were burned in Paris.",
+  "importance": 5,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "louis-ix",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "canonisation-of-louis-ix",
+  "type": "event",
+  "title": "Canonisation of Louis IX",
+  "time": "1297-08-18",
+  "summary": "Boniface VIII declared Louis IX a saint.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "pope-boniface-viii",
+    "role": "pope"
+   },
+   {
+    "key": "philip-iv-of-france",
+    "role": "petitioner"
+   }
+  ]
+ },
+ {
+  "key": "alleluia-of-1233",
+  "type": "event",
+  "title": "Great Alleluia",
+  "time": "1233",
+  "summary": "Revival movement in northern Italy, when friars preached peace between cities and factions.",
+  "importance": 4,
+  "location": "lombardy",
+  "participants": [
+   {
+    "key": "salimbene-di-adam",
+    "role": "witness"
+   }
+  ]
+ },
+ {
+  "key": "flagellant-movement-1260",
+  "type": "event",
+  "title": "Flagellant movement of 1260",
+  "time": "1260",
+  "summary": "Processions of penitents whipping themselves spread from Perugia across Italy and into Germany.",
+  "importance": 5,
+  "location": "umbria"
+ },
+ {
+  "key": "french-conquest-of-normandy",
+  "type": "event",
+  "title": "French conquest of Normandy",
+  "time": "1202..1204-07-01",
+  "summary": "Philip Augustus confiscated John's French fiefs and overran Normandy, Anjou, Maine and Touraine.",
+  "importance": 8,
+  "location": "normandy",
+  "participants": [
+   {
+    "key": "philip-ii-augustus",
+    "role": "king",
+    "side": "French",
+    "outcome": "won"
+   },
+   {
+    "key": "john-of-england",
+    "role": "king",
+    "side": "English",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "French",
+    "result": "won"
+   },
+   {
+    "name": "English",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "duchy-of-normandy"
+  ]
+ },
+ {
+  "key": "death-of-arthur-of-brittany",
+  "type": "event",
+  "title": "Disappearance of Arthur of Brittany",
+  "time": "1203-04",
+  "summary": "John's nephew and rival disappeared in his custody at Rouen, probably killed by John himself.",
+  "importance": 5,
+  "status": "draft",
+  "location": "rouen",
+  "parent": "french-conquest-of-normandy",
+  "participants": [
+   {
+    "key": "arthur-of-brittany",
+    "role": "victim"
+   },
+   {
+    "key": "john-of-england",
+    "role": "suspected murderer"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-chateau-gaillard",
+  "type": "event",
+  "title": "Siege of Château Gaillard",
+  "time": "1203-08..1204-03-13",
+  "summary": "Philip's army took Richard's great castle after a winter siege, by way, it is said, of a latrine chute.",
+  "importance": 6,
+  "location": "chateau-gaillard",
+  "parent": "french-conquest-of-normandy",
+  "participants": [
+   {
+    "key": "philip-ii-augustus",
+    "role": "king",
+    "side": "French",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "French",
+    "result": "won"
+   },
+   {
+    "name": "English",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-eleanor-of-aquitaine",
+  "type": "event",
+  "title": "Death of Eleanor of Aquitaine",
+  "time": "1204-04-08",
+  "summary": "Eleanor died at Fontevraud at about eighty.",
+  "importance": 6,
+  "location": "fontevraud",
+  "participants": [
+   {
+    "key": "eleanor-of-aquitaine",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "albigensian-crusade",
+  "type": "event",
+  "title": "Albigensian Crusade",
+  "time": "1209..1229-04-19",
+  "summary": "Crusade proclaimed by Innocent III against the Cathars and their protectors in Languedoc, which broke the power of the count of Toulouse and brought the south under the French crown.",
+  "importance": 9,
+  "location": "languedoc",
+  "participants": [
+   {
+    "key": "simon-de-montfort-elder",
+    "role": "leader",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "arnaud-amalric",
+    "role": "legate",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "raymond-vi-of-toulouse",
+    "role": "count",
+    "side": "Southerners",
+    "outcome": "lost"
+   },
+   {
+    "key": "raymond-vii-of-toulouse",
+    "role": "count",
+    "side": "Southerners",
+    "outcome": "lost"
+   },
+   {
+    "key": "pope-innocent-iii",
+    "role": "proclaimer"
+   },
+   {
+    "key": "louis-viii",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Southerners",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "massacre-at-beziers",
+  "type": "event",
+  "title": "Massacre at Béziers",
+  "time": "1209-07-29",
+  "summary": "The crusaders stormed Béziers and killed most of its people, Catholics and Cathars alike, in the church of the Madeleine and elsewhere.",
+  "importance": 7,
+  "location": "beziers",
+  "parent": "albigensian-crusade",
+  "participants": [
+   {
+    "key": "arnaud-amalric",
+    "role": "legate"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-carcassonne-1209",
+  "type": "event",
+  "title": "Siege of Carcassonne",
+  "time": "1209-08-08..1209-08-22",
+  "summary": "Raymond-Roger Trencavel surrendered Carcassonne and died in prison; Simon de Montfort received his lands.",
+  "importance": 6,
+  "location": "carcassonne",
+  "parent": "albigensian-crusade",
+  "participants": [
+   {
+    "key": "raymond-roger-trencavel",
+    "role": "viscount",
+    "side": "Southerners",
+    "outcome": "lost"
+   },
+   {
+    "key": "simon-de-montfort-elder",
+    "role": "leader",
+    "side": "Crusaders",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Southerners",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-muret",
+  "type": "event",
+  "title": "Battle of Muret",
+  "time": "1213-09-19",
+  "summary": "Simon de Montfort's small force routed the army of Peter II of Aragon and Raymond VI; Peter was killed.",
+  "importance": 7,
+  "location": "muret",
+  "parent": "albigensian-crusade",
+  "participants": [
+   {
+    "key": "simon-de-montfort-elder",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "peter-ii-of-aragon",
+    "role": "king",
+    "side": "Aragon and Toulouse",
+    "outcome": "lost"
+   },
+   {
+    "key": "raymond-vi-of-toulouse",
+    "role": "count",
+    "side": "Aragon and Toulouse",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Aragon and Toulouse",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-simon-de-montfort-elder",
+  "type": "event",
+  "title": "Death of Simon de Montfort the elder",
+  "time": "1218-07-02",
+  "summary": "Simon was killed by a stone from a mangonel during the siege of Toulouse.",
+  "importance": 5,
+  "location": "tolosa",
+  "parent": "albigensian-crusade",
+  "participants": [
+   {
+    "key": "simon-de-montfort-elder",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-paris-1229",
+  "type": "event",
+  "title": "Treaty of Paris (1229)",
+  "time": "1229-04-19",
+  "summary": "Raymond VII submitted to the crown and the church; his daughter was married to Alphonse of Poitiers, so that Toulouse would pass to the king's house.",
+  "importance": 7,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "raymond-vii-of-toulouse",
+    "role": "count"
+   },
+   {
+    "key": "blanche-of-castile",
+    "role": "regent"
+   },
+   {
+    "key": "louis-ix",
+    "role": "king"
+   }
+  ],
+  "causes": [
+   "albigensian-crusade"
+  ]
+ },
+ {
+  "key": "siege-of-montsegur",
+  "type": "event",
+  "title": "Siege of Montségur",
+  "time": "1243-05..1244-03-23",
+  "summary": "After a ten-month siege the Cathar stronghold surrendered and more than two hundred Cathars who refused to recant were burned.",
+  "importance": 6,
+  "location": "montsegur",
+  "sides": [
+   {
+    "name": "French and church",
+    "result": "won"
+   },
+   {
+    "name": "Cathars",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-bouvines",
+  "type": "event",
+  "title": "Battle of Bouvines",
+  "time": "1214-08-03",
+  "summary": "Philip Augustus defeated Otto IV and his Flemish and English allies, securing his conquests and ruining John.",
+  "importance": 9,
+  "location": "bouvines",
+  "participants": [
+   {
+    "key": "philip-ii-augustus",
+    "role": "king",
+    "side": "French",
+    "outcome": "won"
+   },
+   {
+    "key": "otto-iv-hre",
+    "role": "emperor",
+    "side": "Coalition",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "French",
+    "result": "won"
+   },
+   {
+    "name": "Coalition",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "interdict-on-england",
+  "type": "event",
+  "title": "Interdict on England",
+  "time": "1208-03-30..1214-07-09",
+  "summary": "Innocent III closed the churches of England after John refused Stephen Langton as archbishop.",
+  "importance": 6,
+  "location": "canterbury",
+  "participants": [
+   {
+    "key": "pope-innocent-iii",
+    "role": "pope"
+   },
+   {
+    "key": "john-of-england",
+    "role": "king"
+   },
+   {
+    "key": "stephen-langton",
+    "role": "archbishop"
+   }
+  ]
+ },
+ {
+  "key": "john-submits-to-the-pope",
+  "type": "event",
+  "title": "John's submission to the pope",
+  "time": "1213-05-22",
+  "summary": "John surrendered his kingdoms to the papacy and received them back as a vassal.",
+  "importance": 6,
+  "location": "dover",
+  "participants": [
+   {
+    "key": "john-of-england",
+    "role": "king"
+   },
+   {
+    "key": "pope-innocent-iii",
+    "role": "overlord"
+   }
+  ]
+ },
+ {
+  "key": "sealing-of-magna-carta",
+  "type": "event",
+  "title": "Sealing of Magna Carta",
+  "time": "1215-06-22",
+  "summary": "King John agreed to the barons' charter of liberties at Runnymede; the pope annulled it within weeks, but it was reissued by his son.",
+  "importance": 10,
+  "location": "runnymede",
+  "participants": [
+   {
+    "key": "john-of-england",
+    "role": "king"
+   },
+   {
+    "key": "stephen-langton",
+    "role": "mediator"
+   },
+   {
+    "key": "william-marshal",
+    "role": "royal adviser"
+   }
+  ],
+  "things": [
+   {
+    "key": "magna-carta",
+    "role": "text"
+   }
+  ]
+ },
+ {
+  "key": "first-barons-war",
+  "type": "event",
+  "title": "First Barons' War",
+  "time": "1215..1217-09-18",
+  "summary": "The barons invited Prince Louis of France to take the English crown; after John's death the regents of Henry III drove him out.",
+  "importance": 7,
+  "location": "londinium",
+  "participants": [
+   {
+    "key": "john-of-england",
+    "role": "king",
+    "side": "Royalists",
+    "outcome": "won"
+   },
+   {
+    "key": "louis-viii",
+    "role": "prince",
+    "side": "Rebels",
+    "outcome": "lost"
+   },
+   {
+    "key": "william-marshal",
+    "role": "regent",
+    "side": "Royalists",
+    "outcome": "won"
+   },
+   {
+    "key": "alexander-ii-of-scotland",
+    "role": "king",
+    "side": "Rebels",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royalists",
+    "result": "won"
+   },
+   {
+    "name": "Rebels",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "sealing-of-magna-carta"
+  ]
+ },
+ {
+  "key": "death-of-king-john",
+  "type": "event",
+  "title": "Death of King John",
+  "time": "1216-10-26",
+  "summary": "John died of dysentery at Newark after losing his baggage in the Wash.",
+  "importance": 6,
+  "location": "mercia-region",
+  "parent": "first-barons-war",
+  "participants": [
+   {
+    "key": "john-of-england",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lincoln-1217",
+  "type": "event",
+  "title": "Second Battle of Lincoln",
+  "time": "1217-05-27",
+  "summary": "William Marshal, over seventy, routed the rebels and French in the streets of Lincoln.",
+  "importance": 5,
+  "location": "lincoln",
+  "parent": "first-barons-war",
+  "participants": [
+   {
+    "key": "william-marshal",
+    "role": "regent",
+    "side": "Royalists",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royalists",
+    "result": "won"
+   },
+   {
+    "name": "Rebels and French",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "provisions-of-oxford-1258",
+  "type": "event",
+  "title": "Parliament of Oxford",
+  "time": "1258-06",
+  "summary": "The barons forced Henry III to accept the Provisions of Oxford.",
+  "importance": 7,
+  "location": "oxford",
+  "participants": [
+   {
+    "key": "henry-iii-of-england",
+    "role": "king"
+   },
+   {
+    "key": "simon-de-montfort",
+    "role": "reformer"
+   }
+  ],
+  "things": [
+   {
+    "key": "provisions-of-oxford",
+    "role": "text"
+   }
+  ]
+ },
+ {
+  "key": "second-barons-war",
+  "type": "event",
+  "title": "Second Barons' War",
+  "time": "1264..1267",
+  "summary": "War between Henry III and the reforming barons under Simon de Montfort.",
+  "importance": 7,
+  "location": "wessex-region",
+  "participants": [
+   {
+    "key": "simon-de-montfort",
+    "role": "leader",
+    "side": "Barons",
+    "outcome": "lost"
+   },
+   {
+    "key": "henry-iii-of-england",
+    "role": "king",
+    "side": "Royalists",
+    "outcome": "won"
+   },
+   {
+    "key": "edward-i-of-england",
+    "role": "prince",
+    "side": "Royalists",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royalists",
+    "result": "won"
+   },
+   {
+    "name": "Barons",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lewes",
+  "type": "event",
+  "title": "Battle of Lewes",
+  "time": "1264-05-21",
+  "summary": "Simon de Montfort defeated and captured Henry III and Prince Edward.",
+  "importance": 6,
+  "location": "lewes",
+  "parent": "second-barons-war",
+  "participants": [
+   {
+    "key": "simon-de-montfort",
+    "role": "commander",
+    "side": "Barons",
+    "outcome": "won"
+   },
+   {
+    "key": "henry-iii-of-england",
+    "role": "king",
+    "side": "Royalists",
+    "outcome": "lost"
+   },
+   {
+    "key": "edward-i-of-england",
+    "role": "prince",
+    "side": "Royalists",
+    "outcome": "lost"
+   },
+   {
+    "key": "richard-of-cornwall",
+    "role": "king of the Romans",
+    "side": "Royalists",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Barons",
+    "result": "won"
+   },
+   {
+    "name": "Royalists",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "montforts-parliament",
+  "type": "event",
+  "title": "Simon de Montfort's Parliament",
+  "time": "1265-01-27..1265-03",
+  "summary": "Simon summoned knights of the shires and, for the first time, burgesses of the towns to parliament.",
+  "importance": 7,
+  "location": "westminster-abbey",
+  "parent": "second-barons-war",
+  "participants": [
+   {
+    "key": "simon-de-montfort",
+    "role": "convener"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-evesham",
+  "type": "event",
+  "title": "Battle of Evesham",
+  "time": "1265-08-11",
+  "summary": "Prince Edward trapped and killed Simon de Montfort, whose body was mutilated.",
+  "importance": 7,
+  "location": "evesham",
+  "parent": "second-barons-war",
+  "participants": [
+   {
+    "key": "edward-i-of-england",
+    "role": "prince",
+    "side": "Royalists",
+    "outcome": "won"
+   },
+   {
+    "key": "simon-de-montfort",
+    "role": "commander",
+    "side": "Barons",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Royalists",
+    "result": "won"
+   },
+   {
+    "name": "Barons",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "edwardian-conquest-of-wales",
+  "type": "event",
+  "title": "Edwardian conquest of Wales",
+  "time": "1277..1283-06-29",
+  "summary": "Edward I's wars against Llywelyn ap Gruffudd, ending with his death and the capture of Dafydd, followed by the building of great castles.",
+  "importance": 8,
+  "location": "wales",
+  "participants": [
+   {
+    "key": "edward-i-of-england",
+    "role": "king",
+    "side": "English",
+    "outcome": "won"
+   },
+   {
+    "key": "llywelyn-ap-gruffudd",
+    "role": "prince",
+    "side": "Welsh",
+    "outcome": "lost"
+   },
+   {
+    "key": "dafydd-ap-gruffudd",
+    "role": "prince",
+    "side": "Welsh",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English",
+    "result": "won"
+   },
+   {
+    "name": "Welsh",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "gwynedd"
+  ]
+ },
+ {
+  "key": "death-of-llywelyn-ap-gruffudd",
+  "type": "event",
+  "title": "Death of Llywelyn ap Gruffudd",
+  "time": "1282-12-18",
+  "summary": "The last native prince of Wales was killed near Builth; his head was set up on the Tower of London.",
+  "importance": 6,
+  "location": "wales",
+  "parent": "edwardian-conquest-of-wales",
+  "participants": [
+   {
+    "key": "llywelyn-ap-gruffudd",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "building-of-edwards-welsh-castles",
+  "type": "event",
+  "title": "Building of Edward I's Welsh castles",
+  "time": "1283..c.1330",
+  "summary": "Master James of Saint George built Conwy, Caernarfon, Harlech and Beaumaris.",
+  "importance": 6,
+  "location": "caernarfon-castle",
+  "participants": [
+   {
+    "key": "edward-i-of-england",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "expulsion-of-the-jews-from-england",
+  "type": "event",
+  "title": "Expulsion of the Jews from England",
+  "time": "1290-07-25..1290-11-08",
+  "summary": "Edward I expelled the Jews of England, some 2,000 to 3,000 people.",
+  "importance": 7,
+  "location": "londinium",
+  "participants": [
+   {
+    "key": "edward-i-of-england",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "edict-of-expulsion-1290",
+    "role": "decree"
+   }
+  ]
+ },
+ {
+  "key": "death-of-alexander-iii",
+  "type": "event",
+  "title": "Death of Alexander III of Scotland",
+  "time": "1286-03-26",
+  "summary": "The king fell from his horse riding to his queen at Kinghorn on a stormy night.",
+  "importance": 6,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "alexander-iii-of-scotland",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "great-cause",
+  "type": "event",
+  "title": "Great Cause",
+  "time": "1291..1292-11-24",
+  "summary": "Edward I judged between the claimants to the Scottish throne and chose John Balliol.",
+  "importance": 6,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "edward-i-of-england",
+    "role": "judge"
+   },
+   {
+    "key": "john-balliol",
+    "role": "claimant"
+   },
+   {
+    "key": "robert-the-bruce",
+    "role": "claimant's grandson"
+   }
+  ]
+ },
+ {
+  "key": "first-war-of-scottish-independence",
+  "type": "event",
+  "title": "First War of Scottish Independence",
+  "time": "1296-03..1328-05-09",
+  "summary": "War begun by Edward I's invasion of Scotland and ended by the Treaty of Edinburgh-Northampton.",
+  "importance": 8,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "edward-i-of-england",
+    "role": "king",
+    "side": "English",
+    "outcome": "lost"
+   },
+   {
+    "key": "william-wallace",
+    "role": "guardian",
+    "side": "Scots",
+    "outcome": "won"
+   },
+   {
+    "key": "robert-the-bruce",
+    "role": "king",
+    "side": "Scots",
+    "outcome": "won"
+   },
+   {
+    "key": "john-balliol",
+    "role": "king",
+    "side": "Scots",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Scots",
+    "result": "won"
+   },
+   {
+    "name": "English",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-stirling-bridge",
+  "type": "event",
+  "title": "Battle of Stirling Bridge",
+  "time": "1297-09-18",
+  "summary": "Wallace and Moray destroyed the English army as it crossed the narrow bridge over the Forth.",
+  "importance": 7,
+  "location": "stirling-bridge",
+  "parent": "first-war-of-scottish-independence",
+  "participants": [
+   {
+    "key": "william-wallace",
+    "role": "commander",
+    "side": "Scots",
+    "outcome": "won"
+   },
+   {
+    "key": "andrew-moray",
+    "role": "commander",
+    "side": "Scots",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Scots",
+    "result": "won"
+   },
+   {
+    "name": "English",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-falkirk",
+  "type": "event",
+  "title": "Battle of Falkirk",
+  "time": "1298-07-29",
+  "summary": "Edward I's archers and cavalry broke Wallace's schiltrons.",
+  "importance": 6,
+  "location": "falkirk",
+  "parent": "first-war-of-scottish-independence",
+  "participants": [
+   {
+    "key": "edward-i-of-england",
+    "role": "king",
+    "side": "English",
+    "outcome": "won"
+   },
+   {
+    "key": "william-wallace",
+    "role": "guardian",
+    "side": "Scots",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "English",
+    "result": "won"
+   },
+   {
+    "name": "Scots",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-largs",
+  "type": "event",
+  "title": "Battle of Largs",
+  "time": "1263-10-09",
+  "summary": "Scots skirmished with Norwegians landed by a storm, ending Haakon IV's expedition.",
+  "importance": 5,
+  "location": "largs",
+  "participants": [
+   {
+    "key": "alexander-iii-of-scotland",
+    "role": "king",
+    "side": "Scots",
+    "outcome": "won"
+   },
+   {
+    "key": "haakon-iv-of-norway",
+    "role": "king",
+    "side": "Norwegians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Scots",
+    "result": "won"
+   },
+   {
+    "name": "Norwegians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-perth",
+  "type": "event",
+  "title": "Treaty of Perth",
+  "time": "1266-07-09",
+  "summary": "Norway ceded the Hebrides and the Isle of Man to Scotland.",
+  "importance": 5,
+  "location": "caledonia",
+  "participants": [
+   {
+    "key": "magnus-vi-of-norway",
+    "role": "king"
+   },
+   {
+    "key": "alexander-iii-of-scotland",
+    "role": "king"
+   }
+  ],
+  "causes": [
+   "battle-of-largs"
+  ]
+ },
+ {
+  "key": "treaty-of-paris-1259",
+  "type": "event",
+  "title": "Treaty of Paris (1259)",
+  "time": "1259-12-11",
+  "summary": "Henry III gave up Normandy, Anjou and Poitou and did homage to Louis IX for Gascony.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "louis-ix",
+    "role": "king"
+   },
+   {
+    "key": "henry-iii-of-england",
+    "role": "king"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-taillebourg",
+  "type": "event",
+  "title": "Battle of Taillebourg",
+  "time": "1242-07-28",
+  "summary": "Louis IX defeated Henry III and the rebel lords of Poitou.",
+  "importance": 4,
+  "location": "taillebourg",
+  "participants": [
+   {
+    "key": "louis-ix",
+    "role": "king",
+    "side": "French",
+    "outcome": "won"
+   },
+   {
+    "key": "henry-iii-of-england",
+    "role": "king",
+    "side": "English and Poitevins",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "French",
+    "result": "won"
+   },
+   {
+    "name": "English and Poitevins",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "building-of-the-sainte-chapelle",
+  "type": "event",
+  "title": "Building of the Sainte-Chapelle",
+  "time": "1242..1248-05-03",
+  "summary": "Louis IX built a chapel of glass for the Crown of Thorns.",
+  "importance": 6,
+  "location": "sainte-chapelle",
+  "participants": [
+   {
+    "key": "louis-ix",
+    "role": "builder"
+   }
+  ],
+  "things": [
+   {
+    "key": "crown-of-thorns-relic",
+    "role": "relic"
+   }
+  ]
+ },
+ {
+  "key": "conflict-of-philip-iv-and-boniface-viii",
+  "type": "event",
+  "title": "Quarrel of Philip IV and Boniface VIII",
+  "time": "1296..1303-09",
+  "summary": "Dispute over the king's right to tax and judge the clergy, ending with the attack on the pope at Anagni.",
+  "importance": 6,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "philip-iv-of-france",
+    "role": "king"
+   },
+   {
+    "key": "pope-boniface-viii",
+    "role": "pope"
+   }
+  ],
+  "things": [
+   {
+    "key": "clericis-laicos",
+    "role": "bull"
+   }
+  ]
+ },
+ {
+  "key": "annexation-of-toulouse",
+  "type": "event",
+  "title": "Annexation of Toulouse",
+  "time": "1271-08-28",
+  "summary": "On the deaths of Alphonse of Poitiers and Jeanne of Toulouse, the county passed to the French crown.",
+  "importance": 6,
+  "location": "tolosa",
+  "participants": [
+   {
+    "key": "philip-iii-of-france",
+    "role": "king"
+   }
+  ],
+  "ends": [
+   "county-of-toulouse"
+  ]
+ },
+ {
+  "key": "fifth-crusade",
+  "type": "event",
+  "title": "Fifth Crusade",
+  "time": "1217..1221-09-06",
+  "summary": "Crusade called by Innocent III at the Lateran Council, which took Damietta but was trapped by the Nile flood and gave it back.",
+  "importance": 7,
+  "location": "damietta",
+  "participants": [
+   {
+    "key": "andrew-ii-of-hungary",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "leopold-vi-of-austria",
+    "role": "duke",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "john-of-brienne",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "al-kamil",
+    "role": "sultan",
+    "side": "Ayyubids",
+    "outcome": "won"
+   },
+   {
+    "key": "pope-honorius-iii",
+    "role": "sponsor"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "won"
+   }
+  ],
+  "causes": [
+   "fourth-lateran-council"
+  ]
+ },
+ {
+  "key": "siege-of-damietta-1218",
+  "type": "event",
+  "title": "Siege of Damietta",
+  "time": "1218-05..1219-11-12",
+  "summary": "The crusaders besieged Damietta for eighteen months and found its people dying of plague and hunger when they entered.",
+  "importance": 6,
+  "location": "damietta",
+  "parent": "fifth-crusade",
+  "participants": [
+   {
+    "key": "john-of-brienne",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "al-kamil",
+    "role": "sultan",
+    "side": "Ayyubids",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "sixth-crusade",
+  "type": "event",
+  "title": "Sixth Crusade",
+  "time": "1228-06..1229-06",
+  "summary": "Frederick II, excommunicated, sailed to the East and won Jerusalem by negotiation.",
+  "importance": 7,
+  "location": "acre",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "emperor",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "al-kamil",
+    "role": "sultan",
+    "side": "Ayyubids",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-jaffa-1229",
+  "type": "event",
+  "title": "Treaty of Jaffa",
+  "time": "1229-02-25",
+  "summary": "Al-Kamil handed Jerusalem, Bethlehem and Nazareth to Frederick II for ten years, keeping the Temple Mount for Muslims.",
+  "importance": 7,
+  "location": "jaffa",
+  "parent": "sixth-crusade",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "emperor"
+   },
+   {
+    "key": "al-kamil",
+    "role": "sultan"
+   }
+  ]
+ },
+ {
+  "key": "frederick-crowned-in-jerusalem",
+  "type": "event",
+  "title": "Frederick II crowns himself in Jerusalem",
+  "time": "1229-03-25",
+  "summary": "Frederick wore the crown in the Holy Sepulchre, without a bishop.",
+  "importance": 6,
+  "location": "jerusalem",
+  "parent": "sixth-crusade",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "crowned"
+   }
+  ]
+ },
+ {
+  "key": "barons-crusade",
+  "type": "event",
+  "title": "Barons' Crusade",
+  "time": "1239..1241",
+  "summary": "Expeditions of Theobald of Champagne and Richard of Cornwall, which won back lands by treaty.",
+  "importance": 5,
+  "location": "acre",
+  "participants": [
+   {
+    "key": "theobald-i-of-navarre",
+    "role": "leader",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "richard-of-cornwall",
+    "role": "leader",
+    "side": "Crusaders",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "khwarazmian-sack-of-jerusalem",
+  "type": "event",
+  "title": "Khwarazmian capture of Jerusalem",
+  "time": "1244-07-18..1244-08-30",
+  "summary": "Khwarazmian horsemen in Ayyubid pay took Jerusalem, killed many Christians and burned the Holy Sepulchre; the city stayed Muslim until 1917.",
+  "importance": 6,
+  "location": "jerusalem",
+  "participants": [
+   {
+    "key": "as-salih-ayyub",
+    "role": "ally",
+    "side": "Khwarazmians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khwarazmians",
+    "result": "won"
+   },
+   {
+    "name": "Franks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-la-forbie",
+  "type": "event",
+  "title": "Battle of La Forbie",
+  "time": "1244-10-24",
+  "summary": "Baybars and the Khwarazmians destroyed the army of the Franks and their Syrian allies.",
+  "importance": 6,
+  "location": "la-forbie",
+  "participants": [
+   {
+    "key": "baybars",
+    "role": "commander",
+    "side": "Egyptians and Khwarazmians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Egyptians and Khwarazmians",
+    "result": "won"
+   },
+   {
+    "name": "Franks and Damascus",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "seventh-crusade",
+  "type": "event",
+  "title": "Seventh Crusade",
+  "time": "1248-09-01..1254-05-01",
+  "summary": "Louis IX's crusade to Egypt, which took Damietta but ended with the defeat at al-Mansura and the king's capture.",
+  "importance": 8,
+  "location": "mansurah",
+  "participants": [
+   {
+    "key": "louis-ix",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "robert-i-of-artois",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "jean-de-joinville",
+    "role": "knight",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "as-salih-ayyub",
+    "role": "sultan",
+    "side": "Ayyubids",
+    "outcome": "won"
+   },
+   {
+    "key": "turanshah-ayyubid",
+    "role": "sultan",
+    "side": "Ayyubids",
+    "outcome": "won"
+   },
+   {
+    "key": "baybars",
+    "role": "commander",
+    "side": "Ayyubids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-al-mansurah",
+  "type": "event",
+  "title": "Battle of al-Mansura",
+  "time": "1250-02-15..1250-02-18",
+  "summary": "Robert of Artois charged into al-Mansura, where Baybars's Mamluks killed him in the streets; the king held the camp but could not advance.",
+  "importance": 7,
+  "location": "mansurah",
+  "parent": "seventh-crusade",
+  "participants": [
+   {
+    "key": "robert-i-of-artois",
+    "role": "commander",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "baybars",
+    "role": "commander",
+    "side": "Mamluks",
+    "outcome": "won"
+   },
+   {
+    "key": "louis-ix",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-fariskur",
+  "type": "event",
+  "title": "Battle of Fariskur",
+  "time": "1250-04-13",
+  "summary": "The retreating crusader army was destroyed and Louis IX was taken prisoner.",
+  "importance": 6,
+  "location": "egypt",
+  "parent": "seventh-crusade",
+  "participants": [
+   {
+    "key": "louis-ix",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "turanshah-ayyubid",
+    "role": "sultan",
+    "side": "Ayyubids",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ayyubids",
+    "result": "won"
+   },
+   {
+    "name": "Crusaders",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-turanshah",
+  "type": "event",
+  "title": "Murder of Turanshah",
+  "time": "1250-05-09",
+  "summary": "The Bahri Mamluks cut down the last Ayyubid sultan of Egypt in the Nile, beginning Mamluk rule.",
+  "importance": 7,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "turanshah-ayyubid",
+    "role": "victim"
+   },
+   {
+    "key": "baybars",
+    "role": "murderer"
+   },
+   {
+    "key": "shajar-al-durr",
+    "role": "beneficiary"
+   }
+  ],
+  "starts": [
+   "mamluk-sultanate"
+  ],
+  "ends": [
+   "ayyubid-sultanate"
+  ]
+ },
+ {
+  "key": "eighth-crusade",
+  "type": "event",
+  "title": "Eighth Crusade",
+  "time": "1270-07..1270-11",
+  "summary": "Louis IX's crusade against Tunis, where he died of disease.",
+  "importance": 6,
+  "location": "tunis",
+  "participants": [
+   {
+    "key": "louis-ix",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "lost"
+   },
+   {
+    "key": "charles-of-anjou",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "draw"
+   },
+   {
+    "key": "al-mustansir-hafsid",
+    "role": "ruler",
+    "side": "Hafsids",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "draw"
+   },
+   {
+    "name": "Hafsids",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "death-of-louis-ix",
+  "type": "event",
+  "title": "Death of Louis IX",
+  "time": "1270-09-01",
+  "summary": "The king died of dysentery in the camp before Tunis.",
+  "importance": 7,
+  "location": "tunis",
+  "parent": "eighth-crusade",
+  "participants": [
+   {
+    "key": "louis-ix",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "lords-crusade",
+  "type": "event",
+  "title": "Lord Edward's crusade",
+  "time": "1271-05..1272-09",
+  "summary": "Edward of England's small crusade to Acre, where he survived an assassin's poisoned dagger.",
+  "importance": 5,
+  "location": "acre",
+  "participants": [
+   {
+    "key": "edward-i-of-england",
+    "role": "prince",
+    "side": "Crusaders",
+    "outcome": "draw"
+   },
+   {
+    "key": "baybars",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "draw"
+   },
+   {
+    "name": "Mamluks",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-antioch-1268",
+  "type": "event",
+  "title": "Mamluk capture of Antioch",
+  "time": "1268-05-21..1268-05-25",
+  "summary": "Baybars took Antioch and massacred or enslaved its people, ending the principality.",
+  "importance": 7,
+  "location": "antioch",
+  "participants": [
+   {
+    "key": "baybars",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   },
+   {
+    "key": "bohemond-vi-of-antioch",
+    "role": "prince",
+    "side": "Franks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Franks",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "principality-of-antioch"
+  ]
+ },
+ {
+  "key": "siege-of-krak-des-chevaliers",
+  "type": "event",
+  "title": "Siege of the Krak des Chevaliers",
+  "time": "1271-03-10..1271-04-15",
+  "summary": "Baybars took the great Hospitaller castle by a forged letter ordering surrender.",
+  "importance": 6,
+  "location": "krak-des-chevaliers",
+  "participants": [
+   {
+    "key": "baybars",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Hospitallers",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-tripoli-1289",
+  "type": "event",
+  "title": "Siege of Tripoli",
+  "time": "1289-03..1289-05-03",
+  "summary": "Qalawun took and destroyed Tripoli.",
+  "importance": 6,
+  "location": "tripoli-levant",
+  "participants": [
+   {
+    "key": "qalawun",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Franks",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "county-of-tripoli"
+  ]
+ },
+ {
+  "key": "siege-of-acre-1291",
+  "type": "event",
+  "title": "Siege of Acre (1291)",
+  "time": "1291-04-13..1291-05-25",
+  "summary": "Al-Ashraf Khalil stormed Acre, the last great crusader city; the Templar master William of Beaujeu was killed and the other coastal towns were abandoned.",
+  "importance": 9,
+  "location": "acre",
+  "participants": [
+   {
+    "key": "al-ashraf-khalil",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   },
+   {
+    "key": "william-of-beaujeu",
+    "role": "grand master",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "henry-ii-of-cyprus",
+    "role": "king",
+    "side": "Franks",
+    "outcome": "lost"
+   },
+   {
+    "key": "abu-l-fida",
+    "role": "soldier",
+    "side": "Mamluks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Franks",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "kingdom-of-jerusalem"
+  ]
+ },
+ {
+  "key": "battle-of-las-navas-de-tolosa",
+  "type": "event",
+  "title": "Battle of Las Navas de Tolosa",
+  "time": "1212-07-23",
+  "summary": "The kings of Castile, Aragon and Navarre routed the Almohad caliph al-Nasir in the Sierra Morena.",
+  "importance": 9,
+  "location": "las-navas-de-tolosa",
+  "participants": [
+   {
+    "key": "alfonso-viii",
+    "role": "king",
+    "side": "Christian kings",
+    "outcome": "won"
+   },
+   {
+    "key": "peter-ii-of-aragon",
+    "role": "king",
+    "side": "Christian kings",
+    "outcome": "won"
+   },
+   {
+    "key": "sancho-vii-of-navarre",
+    "role": "king",
+    "side": "Christian kings",
+    "outcome": "won"
+   },
+   {
+    "key": "muhammad-al-nasir",
+    "role": "caliph",
+    "side": "Almohads",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Christian kings",
+    "result": "won"
+   },
+   {
+    "name": "Almohads",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "union-of-castile-and-leon",
+  "type": "event",
+  "title": "Union of Castile and León",
+  "time": "1230-11-16",
+  "summary": "On Alfonso IX's death Ferdinand III, already king of Castile, was accepted in León by the Treaty of Benavente.",
+  "importance": 7,
+  "location": "leon",
+  "participants": [
+   {
+    "key": "ferdinand-iii-of-castile",
+    "role": "king"
+   },
+   {
+    "key": "berengaria-of-castile",
+    "role": "negotiator"
+   }
+  ],
+  "starts": [
+   "crown-of-castile"
+  ],
+  "ends": [
+   "kingdom-of-castile",
+   "kingdom-of-leon"
+  ]
+ },
+ {
+  "key": "conquest-of-majorca",
+  "type": "event",
+  "title": "Conquest of Majorca",
+  "time": "1229-09..1230-01-07",
+  "summary": "James I landed on Majorca and stormed Madina Mayurqa on the last day of 1229.",
+  "importance": 6,
+  "location": "palma-de-mallorca",
+  "participants": [
+   {
+    "key": "james-i-of-aragon",
+    "role": "king",
+    "side": "Aragon",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aragon",
+    "result": "won"
+   },
+   {
+    "name": "Almohads",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "conquest-of-cordoba-1236",
+  "type": "event",
+  "title": "Castilian conquest of Córdoba",
+  "time": "1236-07-06",
+  "summary": "Ferdinand III took the old Umayyad capital and turned its great mosque into a cathedral.",
+  "importance": 7,
+  "location": "cordoba",
+  "participants": [
+   {
+    "key": "ferdinand-iii-of-castile",
+    "role": "king",
+    "side": "Castile",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Castile",
+    "result": "won"
+   },
+   {
+    "name": "Andalusis",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "conquest-of-valencia-1238",
+  "type": "event",
+  "title": "Aragonese conquest of Valencia",
+  "time": "1238-10-05",
+  "summary": "James I took Valencia after a siege and made it a kingdom of the Crown of Aragon.",
+  "importance": 7,
+  "location": "valencia",
+  "participants": [
+   {
+    "key": "james-i-of-aragon",
+    "role": "king",
+    "side": "Aragon",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Aragon",
+    "result": "won"
+   },
+   {
+    "name": "Andalusis",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-seville-1248",
+  "type": "event",
+  "title": "Siege of Seville",
+  "time": "1247-08..1248-11-30",
+  "summary": "Ferdinand III took Seville after fifteen months; its Muslims left the city.",
+  "importance": 7,
+  "location": "seville",
+  "participants": [
+   {
+    "key": "ferdinand-iii-of-castile",
+    "role": "king",
+    "side": "Castile",
+    "outcome": "won"
+   },
+   {
+    "key": "muhammad-i-of-granada",
+    "role": "vassal",
+    "side": "Castile",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Castile",
+    "result": "won"
+   },
+   {
+    "name": "Andalusis",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-emirate-of-granada",
+  "type": "event",
+  "title": "Founding of the Emirate of Granada",
+  "time": "1232..1238",
+  "summary": "Muhammad ibn al-Ahmar proclaimed himself ruler at Arjona (1232) and made Granada his capital (1238).",
+  "importance": 6,
+  "location": "granada",
+  "participants": [
+   {
+    "key": "muhammad-i-of-granada",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "emirate-of-granada"
+  ]
+ },
+ {
+  "key": "building-of-the-alhambra",
+  "type": "event",
+  "title": "Building of the Alhambra",
+  "time": "1238..c.1390",
+  "summary": "The Nasrids built their palace-city on the Sabika hill above Granada.",
+  "importance": 7,
+  "location": "alhambra",
+  "participants": [
+   {
+    "key": "muhammad-i-of-granada",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "mudejar-revolt",
+  "type": "event",
+  "title": "Mudéjar revolt",
+  "time": "1264..1266",
+  "summary": "The Muslims of Andalusia and Murcia rose against Castile with Granadan and Marinid help; after its defeat many were expelled.",
+  "importance": 5,
+  "location": "murcia",
+  "participants": [
+   {
+    "key": "alfonso-x-of-castile",
+    "role": "king",
+    "side": "Castile",
+    "outcome": "won"
+   },
+   {
+    "key": "james-i-of-aragon",
+    "role": "ally",
+    "side": "Castile",
+    "outcome": "won"
+   },
+   {
+    "key": "muhammad-i-of-granada",
+    "role": "backer",
+    "side": "Mudéjars",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Castile",
+    "result": "won"
+   },
+   {
+    "name": "Mudéjars",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "marinid-conquest-of-marrakesh",
+  "type": "event",
+  "title": "Marinid conquest of Marrakesh",
+  "time": "1269-09-15",
+  "summary": "Abu Yusuf Yaqub took Marrakesh and ended the Almohad caliphate.",
+  "importance": 6,
+  "location": "marrakesh",
+  "participants": [
+   {
+    "key": "abu-yusuf-yaqub",
+    "role": "sultan",
+    "side": "Marinids",
+    "outcome": "won"
+   },
+   {
+    "key": "abu-dabbus",
+    "role": "caliph",
+    "side": "Almohads",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Marinids",
+    "result": "won"
+   },
+   {
+    "name": "Almohads",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "almohad-caliphate"
+  ]
+ },
+ {
+  "key": "hafsid-independence",
+  "type": "event",
+  "title": "Hafsid independence",
+  "time": "1229",
+  "summary": "Abu Zakariya, Almohad governor of Ifriqiya, dropped the caliph's name and founded the Hafsid state.",
+  "importance": 5,
+  "location": "tunis",
+  "participants": [
+   {
+    "key": "abu-zakariya-yahya",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "hafsid-sultanate"
+  ]
+ },
+ {
+  "key": "revolt-of-sancho-iv",
+  "type": "event",
+  "title": "Revolt of Sancho against Alfonso X",
+  "time": "1282..1284-04-11",
+  "summary": "Prince Sancho rebelled against his father over the succession; Alfonso X died disinheriting him, but Sancho took the throne.",
+  "importance": 5,
+  "location": "castile",
+  "participants": [
+   {
+    "key": "sancho-iv-of-castile",
+    "role": "rebel",
+    "side": "Sancho",
+    "outcome": "won"
+   },
+   {
+    "key": "alfonso-x-of-castile",
+    "role": "king",
+    "side": "Alfonso",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Sancho",
+    "result": "won"
+   },
+   {
+    "name": "Alfonso",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-tarifa-1294",
+  "type": "event",
+  "title": "Siege of Tarifa",
+  "time": "1294",
+  "summary": "Alonso Pérez de Guzmán held Tarifa against the Marinids, even when they killed his son before the walls.",
+  "importance": 5,
+  "location": "gades",
+  "sides": [
+   {
+    "name": "Castile",
+    "result": "won"
+   },
+   {
+    "name": "Marinids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "treaty-of-alcanices",
+  "type": "event",
+  "title": "Treaty of Alcañices",
+  "time": "1297-09-19",
+  "summary": "Castile and Portugal fixed their border, one of the oldest in Europe.",
+  "importance": 5,
+  "location": "iberia",
+  "participants": [
+   {
+    "key": "denis-of-portugal",
+    "role": "king"
+   },
+   {
+    "key": "ferdinand-iv-of-castile",
+    "role": "king"
+   },
+   {
+    "key": "maria-de-molina",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-university-of-coimbra",
+  "type": "event",
+  "title": "Founding of the university of Lisbon-Coimbra",
+  "time": "1290-03-08",
+  "summary": "King Denis founded a general study at Lisbon, later moved to Coimbra.",
+  "importance": 5,
+  "location": "lisbon",
+  "participants": [
+   {
+    "key": "denis-of-portugal",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-riga",
+  "type": "event",
+  "title": "Founding of Riga",
+  "time": "1201",
+  "summary": "Bishop Albert moved his see to a new German town on the Daugava.",
+  "importance": 6,
+  "location": "riga",
+  "participants": [
+   {
+    "key": "albert-of-riga",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-sword-brothers",
+  "type": "event",
+  "title": "Founding of the Sword Brothers",
+  "time": "1202",
+  "summary": "Bishop Albert founded a military order to conquer Livonia.",
+  "importance": 5,
+  "location": "riga",
+  "participants": [
+   {
+    "key": "albert-of-riga",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "livonian-crusade",
+  "type": "event",
+  "title": "Livonian crusade",
+  "time": "1198..1290",
+  "summary": "German and Danish conquest of the Livs, Latvians, Estonians, Couronians and Semigallians.",
+  "importance": 7,
+  "location": "livonia",
+  "participants": [
+   {
+    "key": "albert-of-riga",
+    "role": "leader",
+    "side": "Crusaders",
+    "outcome": "won"
+   },
+   {
+    "key": "valdemar-ii",
+    "role": "king",
+    "side": "Crusaders",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Crusaders",
+    "result": "won"
+   },
+   {
+    "name": "Baltic peoples",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-lyndanisse",
+  "type": "event",
+  "title": "Battle of Lyndanisse",
+  "time": "1219-06-22",
+  "summary": "Valdemar II's Danes beat the Estonians at Reval; tradition says the Danish flag fell from the sky.",
+  "importance": 5,
+  "location": "reval",
+  "parent": "livonian-crusade",
+  "participants": [
+   {
+    "key": "valdemar-ii",
+    "role": "king",
+    "side": "Danes",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Danes",
+    "result": "won"
+   },
+   {
+    "name": "Estonians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-saule",
+  "type": "event",
+  "title": "Battle of Saule",
+  "time": "1236-09-29",
+  "summary": "Samogitians and Semigallians destroyed the Sword Brothers, who joined the Teutonic Order the next year.",
+  "importance": 6,
+  "location": "lithuania",
+  "parent": "livonian-crusade",
+  "sides": [
+   {
+    "name": "Samogitians",
+    "result": "won"
+   },
+   {
+    "name": "Sword Brothers",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "golden-bull-of-rimini",
+  "type": "event",
+  "title": "Golden Bull of Rimini",
+  "time": "1226-03",
+  "summary": "Frederick II granted the Teutonic Order sovereign rights over the lands it would conquer in Prussia.",
+  "importance": 6,
+  "location": "italy",
+  "participants": [
+   {
+    "key": "frederick-ii-hre",
+    "role": "emperor"
+   },
+   {
+    "key": "hermann-von-salza",
+    "role": "grand master"
+   }
+  ]
+ },
+ {
+  "key": "prussian-crusade",
+  "type": "event",
+  "title": "Prussian crusade",
+  "time": "1230..1283",
+  "summary": "The Teutonic Knights' conquest of the pagan Prussians.",
+  "importance": 7,
+  "location": "prussia",
+  "participants": [
+   {
+    "key": "hermann-von-salza",
+    "role": "grand master",
+    "side": "Teutonic Order",
+    "outcome": "won"
+   },
+   {
+    "key": "ottokar-ii-of-bohemia",
+    "role": "crusader",
+    "side": "Teutonic Order",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Teutonic Order",
+    "result": "won"
+   },
+   {
+    "name": "Prussians",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "state-of-the-teutonic-order"
+  ]
+ },
+ {
+  "key": "great-prussian-uprising",
+  "type": "event",
+  "title": "Great Prussian Uprising",
+  "time": "1260..1274",
+  "summary": "The Prussians under Herkus Monte rose against the Teutonic Order after its defeat at Durbe.",
+  "importance": 6,
+  "location": "prussia",
+  "parent": "prussian-crusade",
+  "participants": [
+   {
+    "key": "herkus-monte",
+    "role": "leader",
+    "side": "Prussians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Teutonic Order",
+    "result": "won"
+   },
+   {
+    "name": "Prussians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-konigsberg",
+  "type": "event",
+  "title": "Founding of Königsberg",
+  "time": "1255",
+  "summary": "The Teutonic Knights built a castle at Twangste in Sambia and named it for Ottokar II.",
+  "importance": 5,
+  "location": "konigsberg",
+  "parent": "prussian-crusade",
+  "participants": [
+   {
+    "key": "ottokar-ii-of-bohemia",
+    "role": "namesake"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-neva",
+  "type": "event",
+  "title": "Battle of the Neva",
+  "time": "1240-07-22",
+  "summary": "Alexander of Novgorod surprised a Swedish force at the mouth of the Izhora.",
+  "importance": 6,
+  "location": "neva-river",
+  "participants": [
+   {
+    "key": "alexander-nevsky",
+    "role": "prince",
+    "side": "Novgorod",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Novgorod",
+    "result": "won"
+   },
+   {
+    "name": "Swedes",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-on-the-ice",
+  "type": "event",
+  "title": "Battle on the Ice",
+  "time": "1242-04-12",
+  "summary": "Alexander Nevsky defeated the knights of the Livonian Order on frozen Lake Peipus.",
+  "importance": 7,
+  "location": "lake-peipus",
+  "participants": [
+   {
+    "key": "alexander-nevsky",
+    "role": "prince",
+    "side": "Novgorod",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Novgorod",
+    "result": "won"
+   },
+   {
+    "name": "Livonian Order",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-bornhoved",
+  "type": "event",
+  "title": "Battle of Bornhöved",
+  "time": "1227-07-29",
+  "summary": "North German princes and Lübeck defeated Valdemar II and ended Danish rule south of the Eider.",
+  "importance": 5,
+  "location": "bornhoved",
+  "participants": [
+   {
+    "key": "valdemar-ii",
+    "role": "king",
+    "side": "Danes",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "North German princes",
+    "result": "won"
+   },
+   {
+    "name": "Danes",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-mindaugas",
+  "type": "event",
+  "title": "Coronation of Mindaugas",
+  "time": "1253-07",
+  "summary": "Mindaugas, baptised in 1251, was crowned king of Lithuania with Innocent IV's blessing.",
+  "importance": 7,
+  "location": "lithuania",
+  "participants": [
+   {
+    "key": "mindaugas",
+    "role": "crowned"
+   },
+   {
+    "key": "pope-innocent-iv",
+    "role": "sponsor"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-mindaugas",
+  "type": "event",
+  "title": "Murder of Mindaugas",
+  "time": "1263-09-19",
+  "summary": "Mindaugas and two sons were killed by Treniota and Daumantas.",
+  "importance": 6,
+  "location": "lithuania",
+  "participants": [
+   {
+    "key": "mindaugas",
+    "role": "victim"
+   },
+   {
+    "key": "treniota",
+    "role": "murderer"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-durbe",
+  "type": "event",
+  "title": "Battle of Durbe",
+  "time": "1260-07-20",
+  "summary": "Samogitians routed the Teutonic and Livonian knights, setting off the Prussian and Couronian uprisings.",
+  "importance": 6,
+  "location": "livonia",
+  "sides": [
+   {
+    "name": "Samogitians",
+    "result": "won"
+   },
+   {
+    "name": "Teutonic Order",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "golden-bull-1222-event",
+  "type": "event",
+  "title": "Grant of the Golden Bull",
+  "time": "1222",
+  "summary": "Andrew II, pressed by the nobles, issued the Golden Bull.",
+  "importance": 6,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "andrew-ii-of-hungary",
+    "role": "king"
+   }
+  ],
+  "things": [
+   {
+    "key": "golden-bull-of-1222",
+    "role": "text"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-gertrude-of-merania",
+  "type": "event",
+  "title": "Murder of Gertrude of Merania",
+  "time": "1213-10-05",
+  "summary": "Hungarian lords killed the queen while Andrew II was campaigning in Galicia.",
+  "importance": 5,
+  "location": "pannonian-basin",
+  "participants": [
+   {
+    "key": "gertrude-of-merania",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "coronation-of-stefan-1217",
+  "type": "event",
+  "title": "Coronation of Stefan the First-Crowned",
+  "time": "1217",
+  "summary": "Stefan Nemanjić was crowned king of Serbia with a crown sent by Honorius III.",
+  "importance": 6,
+  "location": "zica",
+  "participants": [
+   {
+    "key": "stefan-the-first-crowned",
+    "role": "crowned"
+   },
+   {
+    "key": "pope-honorius-iii",
+    "role": "sponsor"
+   }
+  ],
+  "starts": [
+   "kingdom-of-serbia"
+  ]
+ },
+ {
+  "key": "serbian-church-autocephaly",
+  "type": "event",
+  "title": "Autocephaly of the Serbian church",
+  "time": "1219",
+  "summary": "The patriarch at Nicaea consecrated Sava first archbishop of an independent Serbian church.",
+  "importance": 6,
+  "location": "nicaea",
+  "participants": [
+   {
+    "key": "saint-sava",
+    "role": "archbishop"
+   }
+  ]
+ },
+ {
+  "key": "bulgarian-patriarchate-1235",
+  "type": "event",
+  "title": "Restoration of the Bulgarian patriarchate",
+  "time": "1235",
+  "summary": "The council of Lampsacus recognised the patriarch of Tarnovo, after Ivan Asen II allied with Nicaea.",
+  "importance": 5,
+  "location": "tarnovo",
+  "participants": [
+   {
+    "key": "ivan-asen-ii",
+    "role": "tsar"
+   },
+   {
+    "key": "john-iii-vatatzes",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "uprising-of-ivailo",
+  "type": "event",
+  "title": "Uprising of Ivailo",
+  "time": "1277..1280",
+  "summary": "The swineherd Ivailo raised the peasants against Mongol raiders, beat them, killed the tsar and reigned until driven out.",
+  "importance": 5,
+  "location": "bulgaria-region",
+  "participants": [
+   {
+    "key": "ivailo-of-bulgaria",
+    "role": "leader",
+    "side": "Peasants",
+    "outcome": "lost"
+   },
+   {
+    "key": "constantine-tikh",
+    "role": "tsar",
+    "side": "Boyars",
+    "outcome": "lost"
+   },
+   {
+    "key": "nogai",
+    "role": "enemy",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Peasants",
+    "result": "lost"
+   },
+   {
+    "name": "Mongols",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-stockholm",
+  "type": "event",
+  "title": "Founding of Stockholm",
+  "time": "c.1252",
+  "summary": "Birger Jarl is first named in a letter from Stockholm, a fortified town on the outlet of Lake Mälaren.",
+  "importance": 5,
+  "status": "draft",
+  "location": "svealand",
+  "participants": [
+   {
+    "key": "birger-jarl",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "icelandic-submission-to-norway",
+  "type": "event",
+  "title": "Iceland's submission to Norway",
+  "time": "1262..1264",
+  "summary": "The Old Covenant: the Icelandic chieftains swore allegiance to Haakon IV, ending the commonwealth.",
+  "importance": 6,
+  "location": "iceland",
+  "participants": [
+   {
+    "key": "haakon-iv-of-norway",
+    "role": "king"
+   },
+   {
+    "key": "gissur-thorvaldsson",
+    "role": "earl"
+   }
+  ],
+  "ends": [
+   "icelandic-commonwealth"
+  ]
+ },
+ {
+  "key": "murder-of-snorri-sturluson",
+  "type": "event",
+  "title": "Murder of Snorri Sturluson",
+  "time": "1241-09-30",
+  "summary": "Gissur Þorvaldsson's men killed Snorri in his cellar at Reykholt, on the king of Norway's orders.",
+  "importance": 6,
+  "location": "iceland",
+  "participants": [
+   {
+    "key": "snorri-sturluson",
+    "role": "victim"
+   },
+   {
+    "key": "gissur-thorvaldsson",
+    "role": "murderer"
+   }
+  ]
+ },
+ {
+  "key": "kurultai-of-1206",
+  "type": "event",
+  "title": "Kurultai of 1206",
+  "time": "1206",
+  "summary": "An assembly on the Onon proclaimed Temüjin Chinggis Khan, ruler of all the felt-tent peoples.",
+  "importance": 10,
+  "location": "onon-kherlen",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "proclaimed"
+   }
+  ],
+  "starts": [
+   "mongol-empire"
+  ],
+  "ends": [
+   "khamag-mongol"
+  ]
+ },
+ {
+  "key": "mongol-conquests-war",
+  "type": "event",
+  "title": "Mongol conquests",
+  "time": "1206..1294",
+  "summary": "The wars of Genghis Khan and his heirs across Asia and eastern Europe.",
+  "importance": 10,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "ogedei",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "mongke-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "kublai-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "subutai",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   }
+  ]
+ },
+ {
+  "key": "mongol-invasion-of-xi-xia-1209",
+  "type": "event",
+  "title": "Mongol invasion of Xi Xia",
+  "time": "1209..1210",
+  "summary": "Genghis Khan's first war against a settled state, which made Xi Xia a vassal.",
+  "importance": 6,
+  "location": "xia-region",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "li-anquan",
+    "role": "emperor",
+    "side": "Xi Xia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Xi Xia",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "mongol-conquest-of-jin",
+  "type": "event",
+  "title": "Mongol conquest of the Jin",
+  "time": "1211..1234-02-16",
+  "summary": "Twenty-three years of war in which the Mongols took northern China.",
+  "importance": 9,
+  "location": "central-plain",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "muqali",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "ogedei",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "subutai",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "jin-xuanzong",
+    "role": "emperor",
+    "side": "Jin",
+    "outcome": "lost"
+   },
+   {
+    "key": "jin-aizong",
+    "role": "emperor",
+    "side": "Jin",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "jin-dynasty-jurchen"
+  ]
+ },
+ {
+  "key": "battle-of-yehuling",
+  "type": "event",
+  "title": "Battle of Yehuling",
+  "time": "1211-09",
+  "summary": "The Mongols destroyed a huge Jin army at Badger Pass north of Zhongdu.",
+  "importance": 7,
+  "location": "sixteen-prefectures",
+  "parent": "mongol-conquest-of-jin",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "muqali",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-zhongdu",
+  "type": "event",
+  "title": "Siege of Zhongdu",
+  "time": "1213..1215-05",
+  "summary": "The Mongols took and burned the Jin capital after the court fled to Kaifeng.",
+  "importance": 7,
+  "location": "zhongdu",
+  "parent": "mongol-conquest-of-jin",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "jin-xuanzong",
+    "role": "emperor",
+    "side": "Jin",
+    "outcome": "lost"
+   },
+   {
+    "key": "yelu-chucai",
+    "role": "captive official"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-kaifeng-1232",
+  "type": "event",
+  "title": "Siege of Kaifeng",
+  "time": "1232-04..1233-05",
+  "summary": "Subutai besieged the last Jin capital, which was struck by plague; it surrendered after the emperor fled.",
+  "importance": 6,
+  "location": "bianzhou",
+  "parent": "mongol-conquest-of-jin",
+  "participants": [
+   {
+    "key": "subutai",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "jin-aizong",
+    "role": "emperor",
+    "side": "Jin",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-caizhou",
+  "type": "event",
+  "title": "Siege of Caizhou",
+  "time": "1233-11..1234-02-16",
+  "summary": "Mongols and Song together took the last Jin refuge; Aizong hanged himself.",
+  "importance": 6,
+  "location": "central-plain",
+  "parent": "mongol-conquest-of-jin",
+  "participants": [
+   {
+    "key": "jin-aizong",
+    "role": "emperor",
+    "side": "Jin",
+    "outcome": "lost"
+   },
+   {
+    "key": "meng-gong",
+    "role": "general",
+    "side": "Song and Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Song and Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Jin",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "mongol-conquest-of-qara-khitai",
+  "type": "event",
+  "title": "Mongol conquest of Qara Khitai",
+  "time": "1216..1218",
+  "summary": "Jebe hunted down Kuchlug, welcomed by the Muslims he had persecuted.",
+  "importance": 6,
+  "location": "balasagun",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "jebe",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "kuchlug",
+    "role": "gurkhan",
+    "side": "Qara Khitai",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Qara Khitai",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "qara-khitai"
+  ]
+ },
+ {
+  "key": "otrar-massacre",
+  "type": "event",
+  "title": "Otrar incident",
+  "time": "1218",
+  "summary": "The governor of Otrar killed a Mongol trade caravan as spies; the shah then killed Genghis Khan's envoy.",
+  "importance": 7,
+  "location": "otrar",
+  "participants": [
+   {
+    "key": "muhammad-ii-of-khwarazm",
+    "role": "shah"
+   },
+   {
+    "key": "genghis-khan",
+    "role": "khan"
+   }
+  ]
+ },
+ {
+  "key": "mongol-invasion-of-khwarazm",
+  "type": "event",
+  "title": "Mongol invasion of the Khwarazmian empire",
+  "time": "1219..1221",
+  "summary": "Genghis Khan destroyed the Khwarazmian empire, sacking Bukhara, Samarkand, Gurganj, Merv, Nishapur and Herat with great slaughter.",
+  "importance": 9,
+  "location": "transoxiana",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "jochi",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "chagatai",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "ogedei",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "tolui",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "subutai",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "jebe",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "muhammad-ii-of-khwarazm",
+    "role": "shah",
+    "side": "Khwarazmians",
+    "outcome": "lost"
+   },
+   {
+    "key": "jalal-al-din-mingburnu",
+    "role": "prince",
+    "side": "Khwarazmians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Khwarazmians",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "otrar-massacre"
+  ]
+ },
+ {
+  "key": "siege-of-bukhara-1220",
+  "type": "event",
+  "title": "Siege of Bukhara",
+  "time": "1220-02",
+  "summary": "Genghis Khan took Bukhara and, as Juvayni tells, preached from the mosque pulpit that he was the punishment of God.",
+  "importance": 6,
+  "location": "bukhara",
+  "parent": "mongol-invasion-of-khwarazm",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Khwarazmians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-samarkand-1220",
+  "type": "event",
+  "title": "Siege of Samarkand",
+  "time": "1220-03",
+  "summary": "Samarkand surrendered after its Turkish garrison went over to the Mongols, who then killed them.",
+  "importance": 6,
+  "location": "maracanda",
+  "parent": "mongol-invasion-of-khwarazm",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Khwarazmians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-muhammad-ii-of-khwarazm",
+  "type": "event",
+  "title": "Death of Muhammad II of Khwarazm",
+  "time": "1220-12",
+  "summary": "The fleeing shah died on an island in the Caspian Sea.",
+  "importance": 6,
+  "location": "caspian-sea",
+  "parent": "mongol-invasion-of-khwarazm",
+  "participants": [
+   {
+    "key": "muhammad-ii-of-khwarazm",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-gurganj",
+  "type": "event",
+  "title": "Siege of Gurganj",
+  "time": "1220-11..1221-04",
+  "summary": "Jochi, Chagatai and Ögedei took the Khwarazmian capital after a long siege and flooded it by breaking the dams of the Amu Darya.",
+  "importance": 6,
+  "location": "gurganj",
+  "parent": "mongol-invasion-of-khwarazm",
+  "participants": [
+   {
+    "key": "jochi",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "chagatai",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "ogedei",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Khwarazmians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "sack-of-nishapur-1221",
+  "type": "event",
+  "title": "Mongol massacre at Nishapur",
+  "time": "1221-04",
+  "summary": "Tolui took Nishapur, where Genghis's son-in-law had been killed, and ordered every living thing killed.",
+  "importance": 7,
+  "location": "nishapur",
+  "parent": "mongol-invasion-of-khwarazm",
+  "participants": [
+   {
+    "key": "tolui",
+    "role": "commander"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-parwan",
+  "type": "event",
+  "title": "Battle of Parwan",
+  "time": "1221",
+  "summary": "Jalal al-Din defeated a Mongol army under Shigi Qutuqu north of Kabul.",
+  "importance": 5,
+  "location": "parwan",
+  "parent": "mongol-invasion-of-khwarazm",
+  "participants": [
+   {
+    "key": "jalal-al-din-mingburnu",
+    "role": "shah",
+    "side": "Khwarazmians",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Khwarazmians",
+    "result": "won"
+   },
+   {
+    "name": "Mongols",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-indus",
+  "type": "event",
+  "title": "Battle of the Indus",
+  "time": "1221-12-01",
+  "summary": "Genghis Khan destroyed Jalal al-Din's army; the shah escaped by riding his horse off the bank into the river.",
+  "importance": 6,
+  "location": "indus-crossing",
+  "parent": "mongol-invasion-of-khwarazm",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "jalal-al-din-mingburnu",
+    "role": "shah",
+    "side": "Khwarazmians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Khwarazmians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "subutai-jebe-raid",
+  "type": "event",
+  "title": "Great raid of Subutai and Jebe",
+  "time": "1220..1223",
+  "summary": "Subutai and Jebe rode round the Caspian through Iran, Georgia and the steppe, defeating the Georgians, Alans, Cumans and Rus'.",
+  "importance": 7,
+  "location": "caucasus",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "subutai",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "jebe",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "george-iv-of-georgia",
+    "role": "king",
+    "side": "Georgians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Georgians, Cumans and Rus'",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-kalka-river",
+  "type": "event",
+  "title": "Battle of the Kalka River",
+  "time": "1223-06-07",
+  "summary": "The Mongols routed the Rus' princes and Cumans; captured princes were crushed beneath a feasting platform.",
+  "importance": 8,
+  "location": "kalka-river",
+  "parent": "subutai-jebe-raid",
+  "participants": [
+   {
+    "key": "subutai",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "jebe",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "mstislav-the-bold",
+    "role": "prince",
+    "side": "Rus' and Cumans",
+    "outcome": "lost"
+   },
+   {
+    "key": "daniel-of-galicia",
+    "role": "prince",
+    "side": "Rus' and Cumans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Rus' and Cumans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "genghis-meets-qiu-chuji",
+  "type": "event",
+  "title": "Genghis Khan meets Qiu Chuji",
+  "time": "1222-05",
+  "summary": "The Daoist master travelled from Shandong to the Hindu Kush to talk with the khan about long life.",
+  "importance": 5,
+  "location": "hindu-kush",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "host"
+   },
+   {
+    "key": "qiu-chuji",
+    "role": "guest"
+   }
+  ]
+ },
+ {
+  "key": "mongol-conquest-of-xi-xia",
+  "type": "event",
+  "title": "Mongol conquest of Xi Xia",
+  "time": "1226..1227-09",
+  "summary": "Genghis Khan's last campaign destroyed the Tangut state; he died during the siege of its capital.",
+  "importance": 7,
+  "location": "xingqing",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "li-xian",
+    "role": "emperor",
+    "side": "Xi Xia",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Xi Xia",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "xi-xia"
+  ]
+ },
+ {
+  "key": "death-of-genghis-khan",
+  "type": "event",
+  "title": "Death of Genghis Khan",
+  "time": "1227-08-25",
+  "summary": "Genghis Khan died during the Tangut campaign; he was buried secretly near Burkhan Khaldun.",
+  "importance": 10,
+  "location": "xia-region",
+  "parent": "mongol-conquest-of-xi-xia",
+  "participants": [
+   {
+    "key": "genghis-khan",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "election-of-ogedei",
+  "type": "event",
+  "title": "Election of Ögedei",
+  "time": "1229-09-20",
+  "summary": "The kurultai on the Kherlen confirmed Ögedei as great khan.",
+  "importance": 7,
+  "location": "onon-kherlen",
+  "participants": [
+   {
+    "key": "ogedei",
+    "role": "elected"
+   },
+   {
+    "key": "tolui",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "building-of-karakorum",
+  "type": "event",
+  "title": "Building of Karakorum",
+  "time": "1235",
+  "summary": "Ögedei walled Karakorum on the Orkhon as the capital of the empire.",
+  "importance": 6,
+  "location": "karakorum",
+  "participants": [
+   {
+    "key": "ogedei",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "mongol-invasion-of-europe",
+  "type": "event",
+  "title": "Mongol invasion of Europe",
+  "time": "1236..1242",
+  "summary": "Batu and Subutai conquered the Volga Bulgars, the Rus' principalities and the Cumans and invaded Poland and Hungary.",
+  "importance": 9,
+  "location": "east-slav-lands",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "batu-khan",
+    "role": "commander",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "subutai",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "guyuk-khan",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "mongke-khan",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Rus', Poles and Hungarians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-ryazan-1237",
+  "type": "event",
+  "title": "Siege of Ryazan",
+  "time": "1237-12-23..1237-12-28",
+  "summary": "The first Rus' city to fall to Batu, whose people were massacred.",
+  "importance": 6,
+  "location": "ryazan",
+  "parent": "mongol-invasion-of-europe",
+  "participants": [
+   {
+    "key": "batu-khan",
+    "role": "commander",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Ryazan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-vladimir-1238",
+  "type": "event",
+  "title": "Siege of Vladimir",
+  "time": "1238-02-10..1238-02-15",
+  "summary": "The Mongols stormed Vladimir and burned the grand prince's family in the cathedral.",
+  "importance": 6,
+  "location": "vladimir-on-klyazma",
+  "parent": "mongol-invasion-of-europe",
+  "participants": [
+   {
+    "key": "batu-khan",
+    "role": "commander",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Vladimir",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-the-sit-river",
+  "type": "event",
+  "title": "Battle of the Sit River",
+  "time": "1238-03-11",
+  "summary": "The Mongols surprised and killed Grand Prince Yuri II.",
+  "importance": 6,
+  "location": "sit-river",
+  "parent": "mongol-invasion-of-europe",
+  "participants": [
+   {
+    "key": "yuri-ii-of-vladimir",
+    "role": "grand prince",
+    "side": "Rus'",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Rus'",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-kiev-1240",
+  "type": "event",
+  "title": "Siege of Kiev",
+  "time": "1240-12-05..1240-12-13",
+  "summary": "Batu took and destroyed Kiev; Plano Carpini saw the bones still lying in the fields six years later.",
+  "importance": 8,
+  "location": "kiev",
+  "parent": "mongol-invasion-of-europe",
+  "participants": [
+   {
+    "key": "batu-khan",
+    "role": "commander",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "mongke-khan",
+    "role": "prince",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Kiev",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "kievan-rus"
+  ]
+ },
+ {
+  "key": "battle-of-legnica",
+  "type": "event",
+  "title": "Battle of Legnica",
+  "time": "1241-04-16",
+  "summary": "A Mongol detachment destroyed the army of Henry the Pious of Silesia; the duke's head was carried on a spear.",
+  "importance": 7,
+  "location": "legnica",
+  "parent": "mongol-invasion-of-europe",
+  "participants": [
+   {
+    "key": "henry-ii-the-pious",
+    "role": "duke",
+    "side": "Poles and Germans",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Poles and Germans",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-mohi",
+  "type": "event",
+  "title": "Battle of Mohi",
+  "time": "1241-04-18",
+  "summary": "Batu and Subutai surrounded and destroyed the army of Béla IV on the Sajó.",
+  "importance": 8,
+  "location": "mohi",
+  "parent": "mongol-invasion-of-europe",
+  "participants": [
+   {
+    "key": "batu-khan",
+    "role": "commander",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "subutai",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "bela-iv-of-hungary",
+    "role": "king",
+    "side": "Hungarians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Hungarians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-ogedei",
+  "type": "event",
+  "title": "Death of Ögedei",
+  "time": "1241-12-18",
+  "summary": "The great khan died after a night of drinking; the Mongol army withdrew from Hungary the next year.",
+  "importance": 7,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "ogedei",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-golden-horde",
+  "type": "event",
+  "title": "Founding of the Golden Horde",
+  "time": "1242",
+  "summary": "Returning from Hungary, Batu set up his camp on the lower Volga as ruler of the western steppe.",
+  "importance": 6,
+  "location": "lower-volga",
+  "participants": [
+   {
+    "key": "batu-khan",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "golden-horde"
+  ]
+ },
+ {
+  "key": "battle-of-kose-dag",
+  "type": "event",
+  "title": "Battle of Köse Dağ",
+  "time": "1243-07-03",
+  "summary": "The Mongols under Baiju routed the Seljuks of Rum, who became tributaries.",
+  "importance": 7,
+  "location": "kose-dag",
+  "participants": [
+   {
+    "key": "kaykhusraw-ii",
+    "role": "sultan",
+    "side": "Seljuks",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Seljuks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "enthronement-of-guyuk",
+  "type": "event",
+  "title": "Enthronement of Güyük",
+  "time": "1246-08-31",
+  "summary": "Güyük was enthroned in the presence of envoys from Europe and Asia, among them Plano Carpini.",
+  "importance": 5,
+  "location": "karakorum",
+  "participants": [
+   {
+    "key": "guyuk-khan",
+    "role": "elected"
+   },
+   {
+    "key": "toregene",
+    "role": "regent"
+   },
+   {
+    "key": "giovanni-da-pian-del-carpine",
+    "role": "envoy"
+   }
+  ]
+ },
+ {
+  "key": "enthronement-of-mongke",
+  "type": "event",
+  "title": "Enthronement of Möngke",
+  "time": "1251-07-08",
+  "summary": "Möngke, backed by Batu and his mother Sorghaghtani, became great khan and purged the Ögedeids.",
+  "importance": 6,
+  "location": "onon-kherlen",
+  "participants": [
+   {
+    "key": "mongke-khan",
+    "role": "elected"
+   },
+   {
+    "key": "batu-khan",
+    "role": "kingmaker"
+   },
+   {
+    "key": "sorghaghtani-beki",
+    "role": "supporter"
+   }
+  ]
+ },
+ {
+  "key": "rubruck-at-karakorum",
+  "type": "event",
+  "title": "William of Rubruck at Karakorum",
+  "time": "1254-04..1254-07",
+  "summary": "Rubruck debated Buddhists, Nestorians and Muslims before Möngke.",
+  "importance": 5,
+  "location": "karakorum",
+  "participants": [
+   {
+    "key": "william-of-rubruck",
+    "role": "envoy"
+   },
+   {
+    "key": "mongke-khan",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "hulegus-campaign",
+  "type": "event",
+  "title": "Hülegü's western campaign",
+  "time": "1255..1260",
+  "summary": "Möngke sent Hülegü to destroy the Assassins and subdue the caliph.",
+  "importance": 8,
+  "location": "iranian-plateau",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "hulegu",
+    "role": "commander",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "kitbuqa",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   }
+  ],
+  "starts": [
+   "ilkhanate"
+  ]
+ },
+ {
+  "key": "fall-of-alamut",
+  "type": "event",
+  "title": "Surrender of Alamut",
+  "time": "1256-11-26",
+  "summary": "The Nizari imam Khurshah surrendered to Hülegü and ordered his castles to yield; al-Tusi went over to the Mongols.",
+  "importance": 7,
+  "location": "alamut",
+  "parent": "hulegus-campaign",
+  "participants": [
+   {
+    "key": "hulegu",
+    "role": "commander",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "rukn-al-din-khurshah",
+    "role": "imam",
+    "side": "Nizaris",
+    "outcome": "lost"
+   },
+   {
+    "key": "nasir-al-din-al-tusi",
+    "role": "adviser"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Nizaris",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "nizari-state"
+  ]
+ },
+ {
+  "key": "siege-of-baghdad-1258",
+  "type": "event",
+  "title": "Mongol siege of Baghdad",
+  "time": "1258-02-05..1258-02-17",
+  "summary": "Hülegü took Baghdad, sacked it for a week and killed the last Abbasid caliph, ending the caliphate of Baghdad.",
+  "importance": 10,
+  "location": "baghdad",
+  "parent": "hulegus-campaign",
+  "participants": [
+   {
+    "key": "hulegu",
+    "role": "commander",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "al-mustasim",
+    "role": "caliph",
+    "side": "Abbasids",
+    "outcome": "lost"
+   },
+   {
+    "key": "nasir-al-din-al-tusi",
+    "role": "adviser",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Abbasids",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "abbasid-caliphate"
+  ]
+ },
+ {
+  "key": "death-of-al-mustasim",
+  "type": "event",
+  "title": "Execution of al-Musta'sim",
+  "time": "1258-02-27",
+  "summary": "The last Abbasid caliph of Baghdad was killed, rolled in a carpet and trampled, the Mongols avoiding the spilling of royal blood.",
+  "importance": 7,
+  "location": "baghdad",
+  "parent": "hulegus-campaign",
+  "participants": [
+   {
+    "key": "al-mustasim",
+    "role": "victim"
+   },
+   {
+    "key": "hulegu",
+    "role": "perpetrator"
+   }
+  ]
+ },
+ {
+  "key": "mongol-invasion-of-syria-1260",
+  "type": "event",
+  "title": "Mongol invasion of Syria",
+  "time": "1260-01..1260-09",
+  "summary": "Hülegü took Aleppo and Damascus; he withdrew most of his army on Möngke's death, leaving Kitbuqa.",
+  "importance": 7,
+  "location": "syria",
+  "parent": "hulegus-campaign",
+  "participants": [
+   {
+    "key": "hulegu",
+    "role": "commander",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "kitbuqa",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "an-nasir-yusuf",
+    "role": "ruler",
+    "side": "Ayyubids",
+    "outcome": "lost"
+   },
+   {
+    "key": "hethum-i",
+    "role": "ally",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "bohemond-vi-of-antioch",
+    "role": "ally",
+    "side": "Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Ayyubids",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ain-jalut",
+  "type": "event",
+  "title": "Battle of Ayn Jalut",
+  "time": "1260-09-10",
+  "summary": "Qutuz and Baybars defeated and killed Kitbuqa, the first great defeat of a Mongol army in the open field, saving Egypt.",
+  "importance": 10,
+  "location": "ain-jalut",
+  "participants": [
+   {
+    "key": "qutuz",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   },
+   {
+    "key": "baybars",
+    "role": "commander",
+    "side": "Mamluks",
+    "outcome": "won"
+   },
+   {
+    "key": "kitbuqa",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Mongols",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-qutuz",
+  "type": "event",
+  "title": "Murder of Qutuz",
+  "time": "1260-10-31",
+  "summary": "Baybars and other emirs killed Qutuz on the way back to Cairo, and Baybars became sultan.",
+  "importance": 6,
+  "location": "egypt",
+  "participants": [
+   {
+    "key": "qutuz",
+    "role": "victim"
+   },
+   {
+    "key": "baybars",
+    "role": "murderer"
+   }
+  ]
+ },
+ {
+  "key": "death-of-mongke",
+  "type": "event",
+  "title": "Death of Möngke",
+  "time": "1259-08-18",
+  "summary": "The great khan died before the Diaoyu fortress in Sichuan, of disease or a wound, setting off a succession war.",
+  "importance": 8,
+  "location": "diaoyu-fortress",
+  "participants": [
+   {
+    "key": "mongke-khan",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "toluid-civil-war",
+  "type": "event",
+  "title": "Toluid civil war",
+  "time": "1260..1264-08-28",
+  "summary": "War between Kublai and Ariq Böke for the throne, which split the empire.",
+  "importance": 7,
+  "location": "mongolian-steppe",
+  "participants": [
+   {
+    "key": "kublai-khan",
+    "role": "khan",
+    "side": "Kublai",
+    "outcome": "won"
+   },
+   {
+    "key": "ariq-boke",
+    "role": "khan",
+    "side": "Ariq Böke",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Kublai",
+    "result": "won"
+   },
+   {
+    "name": "Ariq Böke",
+    "result": "lost"
+   }
+  ],
+  "causes": [
+   "death-of-mongke"
+  ]
+ },
+ {
+  "key": "berke-hulegu-war",
+  "type": "event",
+  "title": "Berke-Hülegü war",
+  "time": "1262..1266",
+  "summary": "The first war between Mongol khanates, between the Muslim Berke of the Golden Horde and Hülegü.",
+  "importance": 6,
+  "location": "caucasus",
+  "participants": [
+   {
+    "key": "berke-khan",
+    "role": "khan",
+    "side": "Golden Horde",
+    "outcome": "won"
+   },
+   {
+    "key": "nogai",
+    "role": "general",
+    "side": "Golden Horde",
+    "outcome": "won"
+   },
+   {
+    "key": "hulegu",
+    "role": "ilkhan",
+    "side": "Ilkhanate",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Golden Horde",
+    "result": "won"
+   },
+   {
+    "name": "Ilkhanate",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "proclamation-of-the-yuan",
+  "type": "event",
+  "title": "Proclamation of the Yuan dynasty",
+  "time": "1271-12-25",
+  "summary": "Kublai adopted the dynastic name Da Yuan, 'Great Origin', from the Book of Changes.",
+  "importance": 8,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "kublai-khan",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "yuan-dynasty"
+  ]
+ },
+ {
+  "key": "building-of-dadu",
+  "type": "event",
+  "title": "Building of Dadu",
+  "time": "1267..1285",
+  "summary": "Kublai built a new walled capital beside the ruins of Zhongdu.",
+  "importance": 7,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "kublai-khan",
+    "role": "builder"
+   },
+   {
+    "key": "guo-shoujing",
+    "role": "engineer"
+   }
+  ]
+ },
+ {
+  "key": "mongol-conquest-of-the-song",
+  "type": "event",
+  "title": "Mongol conquest of the Song",
+  "time": "1235..1279-03-26",
+  "summary": "Forty years of war in which the Mongols took Sichuan, the Han river and finally the whole of southern China.",
+  "importance": 9,
+  "location": "jiangdong",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "kublai-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "mongke-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "bayan-of-the-baarin",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "meng-gong",
+    "role": "general",
+    "side": "Song",
+    "outcome": "lost"
+   },
+   {
+    "key": "jia-sidao",
+    "role": "chief councillor",
+    "side": "Song",
+    "outcome": "lost"
+   },
+   {
+    "key": "wen-tianxiang",
+    "role": "minister",
+    "side": "Song",
+    "outcome": "lost"
+   },
+   {
+    "key": "lu-xiufu",
+    "role": "minister",
+    "side": "Song",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Song",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "song-dynasty"
+  ]
+ },
+ {
+  "key": "siege-of-diaoyu-fortress",
+  "type": "event",
+  "title": "Siege of Diaoyu fortress",
+  "time": "1259-02..1259-08",
+  "summary": "The Song garrison of Diaoyu held out against Möngke, who died before its walls.",
+  "importance": 6,
+  "location": "diaoyu-fortress",
+  "parent": "mongol-conquest-of-the-song",
+  "participants": [
+   {
+    "key": "mongke-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Song",
+    "result": "won"
+   },
+   {
+    "name": "Mongols",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "siege-of-xiangyang",
+  "type": "event",
+  "title": "Siege of Xiangyang",
+  "time": "1268..1273-03",
+  "summary": "The Mongols besieged the twin cities of Xiangyang and Fancheng for five years, breaking them at last with Persian counterweight trebuchets.",
+  "importance": 8,
+  "location": "xiangyang",
+  "parent": "mongol-conquest-of-the-song",
+  "participants": [
+   {
+    "key": "kublai-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "jia-sidao",
+    "role": "chief councillor",
+    "side": "Song",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Song",
+    "result": "lost"
+   }
+  ],
+  "things": [
+   {
+    "key": "counterweight-trebuchet",
+    "role": "weapon"
+   }
+  ]
+ },
+ {
+  "key": "surrender-of-lin-an",
+  "type": "event",
+  "title": "Surrender of Lin'an",
+  "time": "1276-02-11",
+  "summary": "The empress dowager surrendered the Song capital and the child emperor to Bayan.",
+  "importance": 8,
+  "location": "lin-an",
+  "parent": "mongol-conquest-of-the-song",
+  "participants": [
+   {
+    "key": "bayan-of-the-baarin",
+    "role": "general",
+    "side": "Mongols",
+    "outcome": "won"
+   },
+   {
+    "key": "song-gongdi",
+    "role": "emperor",
+    "side": "Song",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Song",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-yamen",
+  "type": "event",
+  "title": "Battle of Yamen",
+  "time": "1279-03-26",
+  "summary": "The Yuan fleet destroyed the last Song fleet; Lu Xiufu leapt into the sea with the child emperor, and many thousands drowned.",
+  "importance": 9,
+  "location": "yamen",
+  "parent": "mongol-conquest-of-the-song",
+  "participants": [
+   {
+    "key": "zhao-bing",
+    "role": "emperor",
+    "side": "Song",
+    "outcome": "lost"
+   },
+   {
+    "key": "lu-xiufu",
+    "role": "minister",
+    "side": "Song",
+    "outcome": "lost"
+   },
+   {
+    "key": "zhang-shijie",
+    "role": "commander",
+    "side": "Song",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yuan",
+    "result": "won"
+   },
+   {
+    "name": "Song",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "execution-of-wen-tianxiang",
+  "type": "event",
+  "title": "Execution of Wen Tianxiang",
+  "time": "1283-01-16",
+  "summary": "After four years of refusing to serve Kublai, Wen Tianxiang was beheaded at Dadu, bowing to the south.",
+  "importance": 6,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "wen-tianxiang",
+    "role": "victim"
+   },
+   {
+    "key": "kublai-khan",
+    "role": "judge"
+   }
+  ]
+ },
+ {
+  "key": "mongol-invasions-of-japan",
+  "type": "event",
+  "title": "Mongol invasions of Japan",
+  "time": "1274..1281",
+  "summary": "Kublai's two invasions of Japan from Korea and China, which failed against the samurai and storms that the Japanese called the kamikaze, the 'divine wind'.",
+  "importance": 9,
+  "location": "hakata-bay",
+  "participants": [
+   {
+    "key": "kublai-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "lost"
+   },
+   {
+    "key": "hojo-tokimune",
+    "role": "regent",
+    "side": "Japanese",
+    "outcome": "won"
+   },
+   {
+    "key": "chungnyeol-of-goryeo",
+    "role": "vassal king",
+    "side": "Mongols",
+    "outcome": "lost"
+   },
+   {
+    "key": "takezaki-suenaga",
+    "role": "warrior",
+    "side": "Japanese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Japanese",
+    "result": "won"
+   },
+   {
+    "name": "Mongols",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-bunei",
+  "type": "event",
+  "title": "Battle of Bun'ei",
+  "time": "1274-11-26..1274-11-27",
+  "summary": "The first invasion landed at Hakata Bay; after a day of fighting the fleet withdrew and was struck by a storm.",
+  "importance": 7,
+  "location": "hakata-bay",
+  "parent": "mongol-invasions-of-japan",
+  "participants": [
+   {
+    "key": "takezaki-suenaga",
+    "role": "warrior",
+    "side": "Japanese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Japanese",
+    "result": "won"
+   },
+   {
+    "name": "Mongols",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-koan",
+  "type": "event",
+  "title": "Battle of Kōan",
+  "time": "1281-06..1281-08-22",
+  "summary": "The second invasion with two fleets was held off by a defensive wall at Hakata and destroyed by a typhoon.",
+  "importance": 7,
+  "location": "hakata-bay",
+  "parent": "mongol-invasions-of-japan",
+  "participants": [
+   {
+    "key": "hojo-tokimune",
+    "role": "regent",
+    "side": "Japanese",
+    "outcome": "won"
+   },
+   {
+    "key": "takezaki-suenaga",
+    "role": "warrior",
+    "side": "Japanese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Japanese",
+    "result": "won"
+   },
+   {
+    "name": "Mongols",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "kamikaze-1281",
+  "type": "event",
+  "title": "Typhoon of 1281",
+  "time": "1281-08-22",
+  "summary": "A typhoon wrecked the Mongol fleet off Takashima.",
+  "importance": 7,
+  "location": "kyushu",
+  "parent": "battle-of-koan"
+ },
+ {
+  "key": "mongol-invasions-of-dai-viet",
+  "type": "event",
+  "title": "Mongol invasions of Đại Việt",
+  "time": "1258..1288",
+  "summary": "Three Mongol invasions of Vietnam, all driven out.",
+  "importance": 7,
+  "location": "dai-viet-region",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "tran-hung-dao",
+    "role": "commander",
+    "side": "Vietnamese",
+    "outcome": "won"
+   },
+   {
+    "key": "tran-nhan-tong",
+    "role": "emperor",
+    "side": "Vietnamese",
+    "outcome": "won"
+   },
+   {
+    "key": "kublai-khan",
+    "role": "khan",
+    "side": "Mongols",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vietnamese",
+    "result": "won"
+   },
+   {
+    "name": "Mongols",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-bach-dang-1288",
+  "type": "event",
+  "title": "Battle of Bạch Đằng (1288)",
+  "time": "1288-04-16",
+  "summary": "Trần Hưng Đạo trapped the Yuan fleet on iron-tipped stakes planted in the river bed, as Ngô Quyền had done in 938.",
+  "importance": 7,
+  "location": "bach-dang",
+  "parent": "mongol-invasions-of-dai-viet",
+  "participants": [
+   {
+    "key": "tran-hung-dao",
+    "role": "commander",
+    "side": "Vietnamese",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Vietnamese",
+    "result": "won"
+   },
+   {
+    "name": "Yuan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "mongol-invasion-of-burma",
+  "type": "event",
+  "title": "Mongol invasion of Pagan",
+  "time": "1277..1287",
+  "summary": "Yuan armies defeated the Burmese at Ngasaunggyan and entered the Irrawaddy valley; Pagan's power collapsed.",
+  "importance": 6,
+  "location": "irrawaddy-valley",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "narathihapate",
+    "role": "king",
+    "side": "Pagan",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Yuan",
+    "result": "won"
+   },
+   {
+    "name": "Pagan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "mongol-invasion-of-java",
+  "type": "event",
+  "title": "Mongol invasion of Java",
+  "time": "1292..1293",
+  "summary": "Kublai's punitive fleet helped Raden Wijaya destroy Jayakatwang and was then driven out by him.",
+  "importance": 6,
+  "location": "east-java",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "raden-wijaya",
+    "role": "prince",
+    "side": "Javanese",
+    "outcome": "won"
+   },
+   {
+    "key": "jayakatwang",
+    "role": "king",
+    "side": "Kediri",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Javanese",
+    "result": "won"
+   },
+   {
+    "name": "Yuan",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-majapahit",
+  "type": "event",
+  "title": "Founding of Majapahit",
+  "time": "1293-11-17",
+  "summary": "Raden Wijaya was crowned as Kertarajasa at his new capital.",
+  "importance": 7,
+  "location": "trowulan",
+  "participants": [
+   {
+    "key": "raden-wijaya",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "majapahit"
+  ]
+ },
+ {
+  "key": "mongol-invasions-of-korea",
+  "type": "event",
+  "title": "Mongol invasions of Korea",
+  "time": "1231..1259",
+  "summary": "Six invasions over 28 years, while the Goryeo court held out on Ganghwa Island.",
+  "importance": 7,
+  "location": "korea",
+  "parent": "mongol-conquests-war",
+  "participants": [
+   {
+    "key": "gojong-of-goryeo",
+    "role": "king",
+    "side": "Goryeo",
+    "outcome": "lost"
+   },
+   {
+    "key": "choe-u",
+    "role": "dictator",
+    "side": "Goryeo",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Goryeo",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "carving-of-the-tripitaka-koreana",
+  "type": "event",
+  "title": "Carving of the Tripitaka Koreana",
+  "time": "1237..1248",
+  "summary": "The Goryeo court had the Buddhist canon carved again on 81,258 blocks to win the Buddha's protection.",
+  "importance": 7,
+  "location": "ganghwa-island",
+  "participants": [
+   {
+    "key": "choe-u",
+    "role": "patron"
+   }
+  ],
+  "things": [
+   {
+    "key": "tripitaka-koreana",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "sambyeolcho-rebellion",
+  "type": "event",
+  "title": "Sambyeolcho rebellion",
+  "time": "1270..1273",
+  "summary": "The elite guard refused peace with the Mongols and fought on from Jindo and Jeju.",
+  "importance": 5,
+  "location": "jeju",
+  "participants": [
+   {
+    "key": "bae-jung-son",
+    "role": "leader",
+    "side": "Sambyeolcho",
+    "outcome": "lost"
+   },
+   {
+    "key": "wonjong-of-goryeo",
+    "role": "king",
+    "side": "Goryeo and Mongols",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Goryeo and Mongols",
+    "result": "won"
+   },
+   {
+    "name": "Sambyeolcho",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "sakya-pandita-meets-koten",
+  "type": "event",
+  "title": "Sakya Pandita at the court of Köten",
+  "time": "1247",
+  "summary": "Sakya Pandita met the Mongol prince Köten at Liangzhou and arranged the submission of Tibet.",
+  "importance": 6,
+  "location": "hexi-corridor",
+  "participants": [
+   {
+    "key": "sakya-pandita",
+    "role": "lama"
+   },
+   {
+    "key": "koten",
+    "role": "prince"
+   },
+   {
+    "key": "phagpa",
+    "role": "nephew"
+   }
+  ]
+ },
+ {
+  "key": "phagpa-made-imperial-preceptor",
+  "type": "event",
+  "title": "Phagpa made imperial preceptor",
+  "time": "1260",
+  "summary": "Kublai made Phagpa national preceptor and later imperial preceptor, head of Buddhism and of Tibet.",
+  "importance": 6,
+  "location": "shangdu",
+  "participants": [
+   {
+    "key": "phagpa",
+    "role": "preceptor"
+   },
+   {
+    "key": "kublai-khan",
+    "role": "patron"
+   }
+  ]
+ },
+ {
+  "key": "kaidu-kublai-war",
+  "type": "event",
+  "title": "Kaidu-Kublai war",
+  "time": "1268..1301",
+  "summary": "Kaidu fought Kublai and Temür for Central Asia and Mongolia.",
+  "importance": 6,
+  "location": "central-asia",
+  "participants": [
+   {
+    "key": "kaidu",
+    "role": "khan",
+    "side": "Kaidu",
+    "outcome": "draw"
+   },
+   {
+    "key": "kublai-khan",
+    "role": "khan",
+    "side": "Yuan",
+    "outcome": "draw"
+   },
+   {
+    "key": "bayan-of-the-baarin",
+    "role": "general",
+    "side": "Yuan",
+    "outcome": "draw"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Kaidu",
+    "result": "draw"
+   },
+   {
+    "name": "Yuan",
+    "result": "draw"
+   }
+  ]
+ },
+ {
+  "key": "rabban-sauma-embassy",
+  "type": "event",
+  "title": "Embassy of Rabban Sauma",
+  "time": "1287..1288",
+  "summary": "The Nestorian monk went from the Ilkhan to Constantinople, Rome, Paris and Gascony seeking an alliance against the Mamluks.",
+  "importance": 6,
+  "location": "rome",
+  "participants": [
+   {
+    "key": "rabban-sauma",
+    "role": "envoy"
+   },
+   {
+    "key": "arghun-khan",
+    "role": "sender"
+   },
+   {
+    "key": "philip-iv-of-france",
+    "role": "host"
+   },
+   {
+    "key": "edward-i-of-england",
+    "role": "host"
+   },
+   {
+    "key": "pope-nicholas-iv",
+    "role": "host"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-ghazan",
+  "type": "event",
+  "title": "Conversion of Ghazan",
+  "time": "1295-06",
+  "summary": "Ghazan became a Muslim, and with him the Ilkhanate.",
+  "importance": 7,
+  "location": "iranian-plateau",
+  "participants": [
+   {
+    "key": "ghazan-khan",
+    "role": "convert"
+   }
+  ]
+ },
+ {
+  "key": "conversion-of-berke",
+  "type": "event",
+  "title": "Conversion of Berke",
+  "time": "c.1252",
+  "summary": "Berke became the first Mongol khan to embrace Islam.",
+  "importance": 5,
+  "status": "draft",
+  "location": "lower-volga",
+  "participants": [
+   {
+    "key": "berke-khan",
+    "role": "convert"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-maragheh-observatory",
+  "type": "event",
+  "title": "Founding of the Maragheh observatory",
+  "time": "1259",
+  "summary": "Hülegü built an observatory for al-Tusi at Maragheh.",
+  "importance": 6,
+  "location": "maragheh-observatory",
+  "participants": [
+   {
+    "key": "hulegu",
+    "role": "patron"
+   },
+   {
+    "key": "nasir-al-din-al-tusi",
+    "role": "director"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-homs-1281",
+  "type": "event",
+  "title": "Second Battle of Homs",
+  "time": "1281-11-05",
+  "summary": "Qalawun defeated the Ilkhanid army of Möngke Temür and its Georgian and Armenian allies.",
+  "importance": 6,
+  "location": "emesa",
+  "participants": [
+   {
+    "key": "qalawun",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   },
+   {
+    "key": "leo-ii-of-armenia",
+    "role": "ally",
+    "side": "Mongols",
+    "outcome": "lost"
+   },
+   {
+    "key": "demetrius-ii-of-georgia",
+    "role": "ally",
+    "side": "Mongols",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Mongols",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-kublai-khan",
+  "type": "event",
+  "title": "Death of Kublai Khan",
+  "time": "1294-02-25",
+  "summary": "Kublai died at Dadu at 78 after years of grief and drink.",
+  "importance": 8,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "kublai-khan",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "ghurid-conquest-of-bengal",
+  "type": "event",
+  "title": "Bakhtiyar Khalji's conquest of Bihar and Bengal",
+  "time": "c.1200..1204",
+  "summary": "Bakhtiyar Khalji took Bihar, destroying the monasteries of Nalanda and Vikramashila, and surprised Lakshmana Sena at Nadia.",
+  "importance": 7,
+  "location": "bengal",
+  "participants": [
+   {
+    "key": "bakhtiyar-khalji",
+    "role": "commander",
+    "side": "Ghurids",
+    "outcome": "won"
+   },
+   {
+    "key": "lakshmana-sena",
+    "role": "king",
+    "side": "Senas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Ghurids",
+    "result": "won"
+   },
+   {
+    "name": "Senas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-muhammad-of-ghor",
+  "type": "event",
+  "title": "Assassination of Muhammad of Ghor",
+  "time": "1206-03-22",
+  "summary": "The sultan was killed by Ismaili or Khokhar assassins on the Jhelum.",
+  "importance": 7,
+  "location": "punjab",
+  "participants": [
+   {
+    "key": "muhammad-of-ghor",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-delhi-sultanate",
+  "type": "event",
+  "title": "Founding of the Delhi Sultanate",
+  "time": "1206-07-02",
+  "summary": "Qutb al-Din Aibak was proclaimed sultan at Lahore after Muhammad of Ghor's death.",
+  "importance": 8,
+  "location": "lahore",
+  "participants": [
+   {
+    "key": "qutb-ud-din-aibak",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "delhi-sultanate"
+  ]
+ },
+ {
+  "key": "caliphal-investiture-of-iltutmish",
+  "type": "event",
+  "title": "Caliphal investiture of Iltutmish",
+  "time": "1229-02",
+  "summary": "Envoys of the caliph al-Mustansir brought Iltutmish a robe of honour and recognition as sultan.",
+  "importance": 5,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "iltutmish",
+    "role": "sultan"
+   },
+   {
+    "key": "al-mustansir-abbasid",
+    "role": "caliph"
+   }
+  ]
+ },
+ {
+  "key": "reign-of-razia",
+  "type": "event",
+  "title": "Accession of Razia Sultana",
+  "time": "1236-11-17",
+  "summary": "Razia became sultan; she ruled as sultan, was deposed by the Forty, married her captor Altunia and was killed fleeing.",
+  "importance": 6,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "razia-sultana",
+    "role": "sultan"
+   }
+  ]
+ },
+ {
+  "key": "mongol-raids-on-india",
+  "type": "event",
+  "title": "Mongol raids on India",
+  "time": "1221..1306",
+  "summary": "Repeated Mongol invasions of the Punjab and Sindh, which the Delhi sultans held at the Indus.",
+  "importance": 6,
+  "location": "punjab",
+  "participants": [
+   {
+    "key": "balban",
+    "role": "sultan",
+    "side": "Delhi",
+    "outcome": "won"
+   },
+   {
+    "key": "alauddin-khalji",
+    "role": "sultan",
+    "side": "Delhi",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Delhi",
+    "result": "won"
+   },
+   {
+    "name": "Mongols",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "khalji-revolution",
+  "type": "event",
+  "title": "Khalji seizure of the throne",
+  "time": "1290-06-20",
+  "summary": "Jalal al-Din Khalji overthrew the last Mamluk sultan of Delhi.",
+  "importance": 6,
+  "location": "delhi",
+  "participants": [
+   {
+    "key": "jalal-ud-din-khalji",
+    "role": "usurper"
+   }
+  ]
+ },
+ {
+  "key": "raid-on-devagiri",
+  "type": "event",
+  "title": "Alauddin Khalji's raid on Devagiri",
+  "time": "1296",
+  "summary": "Alauddin crossed the Vindhyas with 8,000 horse and forced Ramachandra to pay an immense ransom.",
+  "importance": 6,
+  "location": "devagiri",
+  "participants": [
+   {
+    "key": "alauddin-khalji",
+    "role": "raider",
+    "side": "Delhi",
+    "outcome": "won"
+   },
+   {
+    "key": "ramachandra-yadava",
+    "role": "king",
+    "side": "Yadavas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Delhi",
+    "result": "won"
+   },
+   {
+    "name": "Yadavas",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-jalal-ud-din-khalji",
+  "type": "event",
+  "title": "Murder of Jalal al-Din Khalji",
+  "time": "1296-07-26",
+  "summary": "Alauddin Khalji had his uncle killed at Kara as he came to embrace him, and took the throne.",
+  "importance": 6,
+  "location": "doab",
+  "participants": [
+   {
+    "key": "jalal-ud-din-khalji",
+    "role": "victim"
+   },
+   {
+    "key": "alauddin-khalji",
+    "role": "murderer"
+   }
+  ]
+ },
+ {
+  "key": "building-of-konark",
+  "type": "event",
+  "title": "Building of the Konark Sun Temple",
+  "time": "c.1250..c.1260",
+  "summary": "Narasimhadeva I built the temple of Surya as a great stone chariot with twelve pairs of wheels.",
+  "importance": 7,
+  "location": "konark-sun-temple",
+  "participants": [
+   {
+    "key": "narasimhadeva-i",
+    "role": "builder"
+   }
+  ]
+ },
+ {
+  "key": "ahom-arrival-in-assam",
+  "type": "event",
+  "title": "Arrival of the Ahom in Assam",
+  "time": "1228",
+  "summary": "Sukaphaa crossed the Patkai with Tai followers and founded the Ahom kingdom.",
+  "importance": 5,
+  "location": "india-north",
+  "participants": [
+   {
+    "key": "sukaphaa",
+    "role": "leader"
+   }
+  ],
+  "starts": [
+   "ahom-kingdom"
+  ]
+ },
+ {
+  "key": "pandya-conquest-of-the-chola",
+  "type": "event",
+  "title": "Pandya conquest of the Chola country",
+  "time": "1251..1279",
+  "summary": "Jatavarman Sundara Pandyan and his heirs overran the Chola lands and ended the dynasty.",
+  "importance": 6,
+  "location": "chola-nadu",
+  "participants": [
+   {
+    "key": "jatavarman-sundara-pandyan",
+    "role": "king",
+    "side": "Pandyas",
+    "outcome": "won"
+   },
+   {
+    "key": "rajendra-chola-iii",
+    "role": "king",
+    "side": "Cholas",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Pandyas",
+    "result": "won"
+   },
+   {
+    "name": "Cholas",
+    "result": "lost"
+   }
+  ],
+  "ends": [
+   "chola-empire"
+  ]
+ },
+ {
+  "key": "invasion-of-kalinga-magha",
+  "type": "event",
+  "title": "Invasion of Kalinga Magha",
+  "time": "1215",
+  "summary": "Magha of Kalinga took Polonnaruwa with a large army and ruled northern Sri Lanka harshly.",
+  "importance": 5,
+  "location": "polonnaruwa",
+  "participants": [
+   {
+    "key": "kalinga-magha",
+    "role": "invader"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Kalinga Magha",
+    "result": "won"
+   },
+   {
+    "name": "Sinhalese",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "jalal-al-din-in-the-caucasus",
+  "type": "event",
+  "title": "Campaigns of Jalal al-Din",
+  "time": "1225..1231-08-22",
+  "summary": "The exiled Khwarazmshah took Tabriz and Tbilisi (1226), fought the Seljuks and Ayyubids and was killed in Kurdistan while fleeing the Mongols.",
+  "importance": 6,
+  "location": "caucasus",
+  "participants": [
+   {
+    "key": "jalal-al-din-mingburnu",
+    "role": "shah",
+    "side": "Khwarazmians",
+    "outcome": "lost"
+   },
+   {
+    "key": "rusudan-of-georgia",
+    "role": "queen",
+    "side": "Georgians",
+    "outcome": "lost"
+   },
+   {
+    "key": "kayqubad-i",
+    "role": "sultan",
+    "side": "Seljuks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seljuks and Ayyubids",
+    "result": "won"
+   },
+   {
+    "name": "Khwarazmians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-yassi-chemen",
+  "type": "event",
+  "title": "Battle of Yassıçemen",
+  "time": "1230-08",
+  "summary": "Kayqubad I and al-Ashraf defeated Jalal al-Din near Erzincan.",
+  "importance": 5,
+  "location": "armenia",
+  "parent": "jalal-al-din-in-the-caucasus",
+  "participants": [
+   {
+    "key": "kayqubad-i",
+    "role": "sultan",
+    "side": "Seljuks and Ayyubids",
+    "outcome": "won"
+   },
+   {
+    "key": "jalal-al-din-mingburnu",
+    "role": "shah",
+    "side": "Khwarazmians",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seljuks and Ayyubids",
+    "result": "won"
+   },
+   {
+    "name": "Khwarazmians",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "babai-revolt",
+  "type": "event",
+  "title": "Revolt of Baba Ishak",
+  "time": "1239..1240",
+  "summary": "Turkmen followers of Baba Ishak rose against the Seljuks and were crushed with Frankish mercenaries.",
+  "importance": 5,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "baba-ishak",
+    "role": "leader",
+    "side": "Babais",
+    "outcome": "lost"
+   },
+   {
+    "key": "kaykhusraw-ii",
+    "role": "sultan",
+    "side": "Seljuks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Seljuks",
+    "result": "won"
+   },
+   {
+    "name": "Babais",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "rumi-meets-shams",
+  "type": "event",
+  "title": "Rumi meets Shams-i Tabrizi",
+  "time": "1244-12-06",
+  "summary": "The meeting in Konya that turned the jurist Rumi into a mystic poet.",
+  "importance": 7,
+  "location": "iconium",
+  "participants": [
+   {
+    "key": "rumi",
+    "role": "disciple"
+   },
+   {
+    "key": "shams-tabrizi",
+    "role": "master"
+   }
+  ]
+ },
+ {
+  "key": "death-of-rumi",
+  "type": "event",
+  "title": "Death of Rumi",
+  "time": "1273-12-24",
+  "summary": "Rumi died at Konya; Muslims, Christians and Jews followed his bier. His followers call the day his 'wedding night' with God.",
+  "importance": 7,
+  "location": "iconium",
+  "participants": [
+   {
+    "key": "rumi",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-mamluk-sultanate",
+  "type": "event",
+  "title": "Shajar al-Durr proclaimed sultana",
+  "time": "1250-05-09",
+  "summary": "The Mamluks made Shajar al-Durr ruler of Egypt; under pressure from Syria and Baghdad she married Aybak and abdicated after three months.",
+  "importance": 6,
+  "location": "cairo",
+  "participants": [
+   {
+    "key": "shajar-al-durr",
+    "role": "sultana"
+   },
+   {
+    "key": "aybak",
+    "role": "consort"
+   }
+  ]
+ },
+ {
+  "key": "abbasid-caliphate-in-cairo",
+  "type": "event",
+  "title": "Abbasid caliphate restored in Cairo",
+  "time": "1261-06-20",
+  "summary": "Baybars installed an Abbasid survivor as caliph in Cairo, giving his rule legitimacy.",
+  "importance": 6,
+  "location": "cairo",
+  "participants": [
+   {
+    "key": "baybars",
+    "role": "patron"
+   },
+   {
+    "key": "al-mustansir-ii",
+    "role": "caliph"
+   }
+  ]
+ },
+ {
+  "key": "baybars-campaigns",
+  "type": "event",
+  "title": "Baybars's wars against the Franks",
+  "time": "1263..1271",
+  "summary": "Baybars took Caesarea, Arsuf, Safed, Jaffa, Antioch and the Krak.",
+  "importance": 7,
+  "location": "levant",
+  "participants": [
+   {
+    "key": "baybars",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Franks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-elbistan",
+  "type": "event",
+  "title": "Battle of Elbistan",
+  "time": "1277-04-22",
+  "summary": "Baybars defeated a Mongol and Seljuk army in Anatolia.",
+  "importance": 5,
+  "location": "anatolia",
+  "participants": [
+   {
+    "key": "baybars",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Mongols and Seljuks",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "death-of-baybars",
+  "type": "event",
+  "title": "Death of Baybars",
+  "time": "1277-07-08",
+  "summary": "Baybars died at Damascus, perhaps from poison meant for another.",
+  "importance": 6,
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "baybars",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "mamluk-invasion-of-makuria",
+  "type": "event",
+  "title": "Mamluk invasion of Makuria",
+  "time": "1276",
+  "summary": "Baybars's army took Dongola, deposed King David and made Makuria a tributary.",
+  "importance": 5,
+  "location": "old-dongola",
+  "participants": [
+   {
+    "key": "baybars",
+    "role": "sultan",
+    "side": "Mamluks",
+    "outcome": "won"
+   },
+   {
+    "key": "david-of-makuria",
+    "role": "king",
+    "side": "Makuria",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Mamluks",
+    "result": "won"
+   },
+   {
+    "name": "Makuria",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-the-ottoman-beylik",
+  "type": "event",
+  "title": "Rise of Osman's principality",
+  "time": "c.1299",
+  "summary": "Osman, son of Ertuğrul, threw off Seljuk overlordship and began raiding Byzantine Bithynia, according to later Ottoman tradition.",
+  "importance": 7,
+  "status": "draft",
+  "location": "bithynia",
+  "participants": [
+   {
+    "key": "osman-i",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "ottoman-beylik"
+  ]
+ },
+ {
+  "key": "death-of-ibn-arabi",
+  "type": "event",
+  "title": "Death of Ibn Arabi",
+  "time": "1240-11-23",
+  "summary": "The greatest Sufi thinker died at Damascus.",
+  "importance": 6,
+  "location": "damascus",
+  "participants": [
+   {
+    "key": "ibn-arabi",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "death-of-sakya-pandita",
+  "type": "event",
+  "title": "Death of Sakya Pandita",
+  "time": "1251-12-05",
+  "summary": "Sakya Pandita died at Liangzhou at the Mongol court.",
+  "importance": 5,
+  "location": "hexi-corridor",
+  "participants": [
+   {
+    "key": "sakya-pandita",
+    "role": "deceased"
+   }
+  ]
+ },
+ {
+  "key": "hiki-incident",
+  "type": "event",
+  "title": "Hiki incident",
+  "time": "1203-10",
+  "summary": "Hōjō Tokimasa destroyed the Hiki family and deposed the shogun Yoriie in favour of his brother Sanetomo.",
+  "importance": 5,
+  "location": "kamakura",
+  "participants": [
+   {
+    "key": "hojo-tokimasa",
+    "role": "plotter"
+   },
+   {
+    "key": "minamoto-no-yoriie",
+    "role": "victim"
+   },
+   {
+    "key": "minamoto-no-sanetomo",
+    "role": "beneficiary"
+   },
+   {
+    "key": "hojo-masako",
+    "role": "plotter"
+   }
+  ]
+ },
+ {
+  "key": "murder-of-sanetomo",
+  "type": "event",
+  "title": "Murder of Minamoto no Sanetomo",
+  "time": "1219-02-20",
+  "summary": "The shogun was killed by his nephew Kugyō at the Tsurugaoka Hachiman shrine, ending Yoritomo's line.",
+  "importance": 6,
+  "location": "kamakura",
+  "participants": [
+   {
+    "key": "minamoto-no-sanetomo",
+    "role": "victim"
+   }
+  ]
+ },
+ {
+  "key": "jokyu-war",
+  "type": "event",
+  "title": "Jōkyū War",
+  "time": "1221-06..1221-07",
+  "summary": "Retired emperor Go-Toba rose against the Kamakura regent Hōjō Yoshitoki, was defeated within a month and exiled to the Oki islands.",
+  "importance": 7,
+  "location": "heian-kyo",
+  "participants": [
+   {
+    "key": "emperor-go-toba",
+    "role": "retired emperor",
+    "side": "Court",
+    "outcome": "lost"
+   },
+   {
+    "key": "emperor-juntoku",
+    "role": "retired emperor",
+    "side": "Court",
+    "outcome": "lost"
+   },
+   {
+    "key": "hojo-yoshitoki",
+    "role": "regent",
+    "side": "Kamakura",
+    "outcome": "won"
+   },
+   {
+    "key": "hojo-masako",
+    "role": "nun-shogun",
+    "side": "Kamakura",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Kamakura",
+    "result": "won"
+   },
+   {
+    "name": "Court",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "goseibai-shikimoku-issued",
+  "type": "event",
+  "title": "Issue of the Goseibai Shikimoku",
+  "time": "1232",
+  "summary": "Hōjō Yasutoki issued the warrior law code.",
+  "importance": 6,
+  "location": "kamakura",
+  "participants": [
+   {
+    "key": "hojo-yasutoki",
+    "role": "lawgiver"
+   }
+  ],
+  "things": [
+   {
+    "key": "goseibai-shikimoku",
+    "role": "text"
+   }
+  ]
+ },
+ {
+  "key": "dogen-returns-from-china",
+  "type": "event",
+  "title": "Dōgen returns from China",
+  "time": "1227",
+  "summary": "Dōgen came back from China and began teaching Sōtō Zen.",
+  "importance": 5,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "dogen",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "nichiren-proclaims-the-lotus",
+  "type": "event",
+  "title": "Nichiren's first proclamation",
+  "time": "1253-05-05",
+  "summary": "Nichiren first chanted the title of the Lotus Sutra at Seichō-ji.",
+  "importance": 6,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "nichiren",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "exile-of-nichiren-to-sado",
+  "type": "event",
+  "title": "Exile of Nichiren to Sado",
+  "time": "1271..1274",
+  "summary": "After escaping execution at Tatsunokuchi, Nichiren was exiled to the island of Sado.",
+  "importance": 5,
+  "location": "japan",
+  "participants": [
+   {
+    "key": "nichiren",
+    "role": "exile"
+   },
+   {
+    "key": "hojo-tokimune",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "eihei-ji-founded",
+  "type": "event",
+  "title": "Founding of Eihei-ji",
+  "time": "1244",
+  "summary": "Dōgen founded his monastery in Echizen.",
+  "importance": 5,
+  "location": "eihei-ji",
+  "participants": [
+   {
+    "key": "dogen",
+    "role": "founder"
+   }
+  ]
+ },
+ {
+  "key": "tokusei-1297",
+  "type": "event",
+  "title": "Act of Grace of 1297",
+  "time": "1297",
+  "summary": "The shogunate cancelled the debts of its housemen ruined by the Mongol wars.",
+  "importance": 4,
+  "location": "kamakura",
+  "participants": [
+   {
+    "key": "hojo-sadatoki",
+    "role": "regent"
+   }
+  ]
+ },
+ {
+  "key": "song-mongol-alliance",
+  "type": "event",
+  "title": "Song-Mongol alliance against the Jin",
+  "time": "1232..1234",
+  "summary": "The Song joined the Mongols to destroy the Jin, then tried to retake Kaifeng and Luoyang in 1234 and were driven out.",
+  "importance": 5,
+  "location": "central-plain",
+  "participants": [
+   {
+    "key": "song-lizong",
+    "role": "emperor"
+   },
+   {
+    "key": "ogedei",
+    "role": "khan"
+   },
+   {
+    "key": "meng-gong",
+    "role": "general"
+   }
+  ]
+ },
+ {
+  "key": "founding-of-sukhothai",
+  "type": "event",
+  "title": "Founding of Sukhothai",
+  "time": "c.1238",
+  "summary": "Tai chiefs drove out the Khmer governor and made Si Inthrathit king.",
+  "importance": 6,
+  "location": "sukhothai",
+  "participants": [
+   {
+    "key": "si-inthrathit",
+    "role": "founder"
+   }
+  ],
+  "starts": [
+   "sukhothai-kingdom"
+  ]
+ },
+ {
+  "key": "founding-of-chiang-mai",
+  "type": "event",
+  "title": "Founding of Chiang Mai",
+  "time": "1296",
+  "summary": "Mangrai, with Ram Khamhaeng and Ngam Mueang, laid out the new capital of Lan Na.",
+  "importance": 6,
+  "location": "chiang-mai",
+  "participants": [
+   {
+    "key": "mangrai",
+    "role": "founder"
+   },
+   {
+    "key": "ram-khamhaeng",
+    "role": "adviser"
+   }
+  ]
+ },
+ {
+  "key": "tran-takeover",
+  "type": "event",
+  "title": "Trần takeover of Đại Việt",
+  "time": "1225-12..1226-01-17",
+  "summary": "Trần Thủ Độ married the child empress Lý Chiêu Hoàng to his nephew Trần Cảnh and made him emperor.",
+  "importance": 5,
+  "location": "thang-long",
+  "participants": [
+   {
+    "key": "ly-chieu-hoang",
+    "role": "empress"
+   },
+   {
+    "key": "tran-thai-tong",
+    "role": "emperor"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-ganter",
+  "type": "event",
+  "title": "Battle of Ganter",
+  "time": "1222",
+  "summary": "Ken Arok defeated King Kertajaya of Kediri and founded Singhasari.",
+  "importance": 5,
+  "location": "east-java",
+  "participants": [
+   {
+    "key": "ken-arok",
+    "role": "commander",
+    "side": "Tumapel",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Tumapel",
+    "result": "won"
+   },
+   {
+    "name": "Kediri",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "singhasari-kingdom"
+  ],
+  "ends": [
+   "kediri-kingdom"
+  ]
+ },
+ {
+  "key": "pamalayu-expedition",
+  "type": "event",
+  "title": "Pamalayu expedition",
+  "time": "1275..1293",
+  "summary": "Kertanegara's expedition to Malayu in Sumatra.",
+  "importance": 5,
+  "location": "sumatra",
+  "participants": [
+   {
+    "key": "kertanegara",
+    "role": "king",
+    "side": "Singhasari",
+    "outcome": "won"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Singhasari",
+    "result": "won"
+   },
+   {
+    "name": "Malayu",
+    "result": "lost"
+   }
+  ]
+ },
+ {
+  "key": "zhou-daguan-at-angkor",
+  "type": "event",
+  "title": "Zhou Daguan at Angkor",
+  "time": "1296..1297",
+  "summary": "The Chinese envoy lived at Angkor and wrote the only eyewitness account of it.",
+  "importance": 5,
+  "location": "yashodharapura",
+  "participants": [
+   {
+    "key": "zhou-daguan",
+    "role": "envoy"
+   }
+  ]
+ },
+ {
+  "key": "battle-of-kirina",
+  "type": "event",
+  "title": "Battle of Kirina",
+  "time": "c.1235",
+  "summary": "Sundiata Keita defeated Sumanguru of Sosso, according to the oral epic, founding the Mali empire.",
+  "importance": 7,
+  "status": "draft",
+  "location": "kirina",
+  "participants": [
+   {
+    "key": "sundiata-keita",
+    "role": "king",
+    "side": "Malinke",
+    "outcome": "won"
+   },
+   {
+    "key": "sumanguru-kante",
+    "role": "king",
+    "side": "Sosso",
+    "outcome": "lost"
+   }
+  ],
+  "sides": [
+   {
+    "name": "Malinke",
+    "result": "won"
+   },
+   {
+    "name": "Sosso",
+    "result": "lost"
+   }
+  ],
+  "starts": [
+   "mali-empire"
+  ]
+ },
+ {
+  "key": "kurukan-fuga-assembly",
+  "type": "event",
+  "title": "Assembly of Kurukan Fuga",
+  "time": "c.1236",
+  "summary": "Sundiata's assembly, as tradition tells, divided the duties of the clans of Mali.",
+  "importance": 5,
+  "status": "draft",
+  "location": "upper-niger",
+  "participants": [
+   {
+    "key": "sundiata-keita",
+    "role": "convener"
+   }
+  ],
+  "things": [
+   {
+    "key": "charter-of-kurukan-fuga",
+    "role": "charter"
+   }
+  ]
+ },
+ {
+  "key": "solomonic-restoration",
+  "type": "event",
+  "title": "Solomonic restoration",
+  "time": "1270-08-17",
+  "summary": "Yekuno Amlak overthrew the last Zagwe king and founded the Solomonic dynasty.",
+  "importance": 7,
+  "location": "aksum-highlands",
+  "participants": [
+   {
+    "key": "yekuno-amlak",
+    "role": "usurper"
+   },
+   {
+    "key": "tekle-haymanot",
+    "role": "supporter"
+   }
+  ],
+  "starts": [
+   "ethiopian-empire"
+  ],
+  "ends": [
+   "zagwe-kingdom"
+  ]
+ },
+ {
+  "key": "pilgrimage-of-mansa-uli",
+  "type": "event",
+  "title": "Hajj of Mansa Uli",
+  "time": "c.1260..c.1270",
+  "summary": "Sundiata's son made the pilgrimage to Mecca in the time of Baybars, as Ibn Khaldun reports.",
+  "importance": 4,
+  "status": "draft",
+  "location": "mecca",
+  "participants": [
+   {
+    "key": "mansa-uli",
+    "role": "pilgrim"
+   }
+  ]
+ },
+ {
+  "key": "rise-of-great-zimbabwe",
+  "type": "event",
+  "title": "Rise of Great Zimbabwe",
+  "time": "c.1220..c.1300",
+  "summary": "As Mapungubwe declined, Great Zimbabwe grew into the capital of the gold trade, with its stone enclosures.",
+  "importance": 6,
+  "status": "draft",
+  "location": "great-zimbabwe"
+ },
+ {
+  "key": "mexica-at-chapultepec",
+  "type": "event",
+  "title": "Mexica settlement at Chapultepec",
+  "time": "c.1250..c.1299",
+  "summary": "The Mexica settled on the hill of Chapultepec and were driven out by their neighbours; dates are from later traditions.",
+  "importance": 5,
+  "status": "draft",
+  "location": "chapultepec"
+ },
+ {
+  "key": "founding-of-mayapan",
+  "type": "event",
+  "title": "Rise of Mayapán",
+  "time": "c.1220",
+  "summary": "Mayapán became the chief city of northern Yucatán after Chichén Itzá; dates are uncertain.",
+  "importance": 5,
+  "status": "draft",
+  "location": "mayapan",
+  "starts": [
+   "mayapan-state"
+  ]
+ },
+ {
+  "key": "great-drought-southwest",
+  "type": "event",
+  "title": "Great Drought",
+  "time": "1276..1299",
+  "summary": "A long drought in the American Southwest, after which the Ancestral Puebloans left Mesa Verde.",
+  "importance": 6,
+  "location": "mesa-verde"
+ },
+ {
+  "key": "samalas-eruption",
+  "type": "event",
+  "title": "Eruption of Samalas",
+  "time": "1257",
+  "summary": "The volcano on Lombok erupted in one of the largest eruptions of the last ten thousand years, cooling the climate; it was identified from ice cores and Javanese texts.",
+  "importance": 7,
+  "location": "java"
+ },
+ {
+  "key": "liber-abaci-published",
+  "type": "event",
+  "title": "Publication of the Liber abaci",
+  "time": "1202",
+  "summary": "Fibonacci brought Hindu-Arabic numerals to Latin Europe.",
+  "importance": 7,
+  "location": "pisa",
+  "participants": [
+   {
+    "key": "fibonacci",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "liber-abaci",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "summa-theologiae-written",
+  "type": "event",
+  "title": "Writing of the Summa theologiae",
+  "time": "1265..1273-12-13",
+  "summary": "Aquinas wrote the Summa until a vision made him stop, saying all he had written seemed like straw.",
+  "importance": 8,
+  "location": "lutetia",
+  "participants": [
+   {
+    "key": "thomas-aquinas",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "summa-theologiae",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "invention-of-eyeglasses",
+  "type": "event",
+  "title": "Invention of eyeglasses",
+  "time": "c.1286",
+  "summary": "Spectacles were made in northern Italy, as a Pisan friar preached in 1306.",
+  "importance": 6,
+  "location": "tuscany",
+  "things": [
+   {
+    "key": "eyeglasses",
+    "role": "invention"
+   }
+  ]
+ },
+ {
+  "key": "tusi-couple-devised",
+  "type": "event",
+  "title": "Devising of the Tusi couple",
+  "time": "1247",
+  "summary": "Al-Tusi described his device of two circles.",
+  "importance": 5,
+  "location": "iranian-plateau",
+  "participants": [
+   {
+    "key": "nasir-al-din-al-tusi",
+    "role": "inventor"
+   }
+  ],
+  "things": [
+   {
+    "key": "tusi-couple",
+    "role": "invention"
+   }
+  ]
+ },
+ {
+  "key": "shoushi-calendar-issued",
+  "type": "event",
+  "title": "Issue of the Shoushi calendar",
+  "time": "1281",
+  "summary": "Guo Shoujing's calendar was adopted by the Yuan.",
+  "importance": 5,
+  "location": "dadu",
+  "participants": [
+   {
+    "key": "guo-shoujing",
+    "role": "author"
+   }
+  ],
+  "things": [
+   {
+    "key": "shoushi-calendar",
+    "role": "work"
+   }
+  ]
+ },
+ {
+  "key": "marco-polo-in-prison",
+  "type": "event",
+  "title": "Marco Polo dictates his travels",
+  "time": "1298..1299",
+  "summary": "Captured by Genoa, Marco Polo told his travels to Rustichello in prison.",
+  "importance": 7,
+  "location": "genoa",
+  "participants": [
+   {
+    "key": "marco-polo",
+    "role": "author"
+   },
+   {
+    "key": "rustichello-da-pisa",
+    "role": "writer"
+   }
+  ],
+  "things": [
+   {
+    "key": "travels-of-marco-polo",
+    "role": "work"
+   }
+  ]
  }
 ]

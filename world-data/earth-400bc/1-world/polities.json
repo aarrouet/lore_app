@@ -2809,7 +2809,20 @@
     {
      "value": {
       "entry": "byzantium"
-     }
+     },
+     "time": "395-01-18..1204-04-19"
+    },
+    {
+     "value": {
+      "entry": "nicaea"
+     },
+     "time": "1204-04-20..1261-07-31"
+    },
+    {
+     "value": {
+      "entry": "byzantium"
+     },
+     "time": "1261-08-01.."
     }
    ],
    "government_type": {
@@ -4401,7 +4414,7 @@
   "key": "gwynedd",
   "type": "state",
   "title": "Gwynedd",
-  "time": "c.450..1283",
+  "time": "c.450..1283-06-29",
   "summary": "British kingdom of north-west Wales.",
   "importance": 4,
   "fields": {
@@ -4593,7 +4606,7 @@
   "key": "abbasid-caliphate",
   "type": "state",
   "title": "Abbasid Caliphate",
-  "time": "750-01..1258",
+  "time": "750-01..1258-02-17",
   "summary": "Caliphate of the Prophet's uncle's descendants, who overthrew the Umayyads and ruled from Baghdad.",
   "importance": 10,
   "fields": {
@@ -5593,7 +5606,7 @@
   "key": "kievan-rus",
   "type": "state",
   "title": "Kievan Rus'",
-  "time": "c.862..1240",
+  "time": "c.862..1240-12-13",
   "summary": "State of the Rus' princes of Novgorod and, from 882, of Kiev.",
   "importance": 8,
   "fields": {
@@ -6294,7 +6307,7 @@
   "key": "duchy-of-normandy",
   "type": "state",
   "title": "Duchy of Normandy",
-  "time": "911..1204",
+  "time": "911..1204-06-30",
   "summary": "Land on the lower Seine granted to Rollo's Vikings in 911, which became a strong duchy under the French crown.",
   "importance": 7,
   "fields": {
@@ -6554,7 +6567,7 @@
   "key": "kingdom-of-leon",
   "type": "state",
   "title": "Kingdom of León",
-  "time": "910-07..1230",
+  "time": "910-07..1230-11-15",
   "summary": "The Christian kingdom of the north-west, successor of Asturias, with its seat at León.",
   "importance": 7,
   "fields": {
@@ -7652,7 +7665,7 @@
   "key": "kingdom-of-castile",
   "type": "state",
   "title": "Kingdom of Castile",
-  "time": "1065-12-31..1230",
+  "time": "1065-12-31..1230-11-15",
   "summary": "The kingdom of the Castilians from the partition of Ferdinand I's realms.",
   "importance": 8,
   "fields": {
@@ -8068,7 +8081,7 @@
   "key": "nizari-state",
   "type": "state",
   "title": "Nizari Isma'ili state",
-  "time": "1090-09-10..1256",
+  "time": "1090-09-10..1256-11-26",
   "summary": "Network of Nizari Isma'ili fortresses in Iran and Syria, centred on Alamut.",
   "importance": 6,
   "fields": {
@@ -8091,7 +8104,7 @@
   "key": "principality-of-antioch",
   "type": "state",
   "title": "Principality of Antioch",
-  "time": "1098-06-09..1268",
+  "time": "1098-06-09..1268-05-25",
   "summary": "Crusader state of Bohemond of Taranto in northern Syria.",
   "importance": 6,
   "fields": {
@@ -8137,7 +8150,7 @@
   "key": "kingdom-of-jerusalem",
   "type": "state",
   "title": "Kingdom of Jerusalem",
-  "time": "1099-07-28..1291",
+  "time": "1099-07-28..1291-05-25",
   "summary": "Crusader kingdom founded after the capture of Jerusalem in 1099.",
   "importance": 8,
   "fields": {
@@ -8160,7 +8173,7 @@
   "key": "xi-xia",
   "type": "state",
   "title": "Xi Xia (Great Xia)",
-  "time": "982..1227",
+  "time": "982..1227-08",
   "summary": "State of the Tanguts in the Ordos and Gansu corridor, a Song vassal under Li Jiqian and Li Deming and an empire from 1038.",
   "importance": 7,
   "fields": {
@@ -8303,7 +8316,7 @@
   "key": "kediri-kingdom",
   "type": "state",
   "title": "Kediri",
-  "time": "1045..1222",
+  "time": "1045..1221",
   "summary": "East Javanese kingdom of Airlangga's heirs.",
   "importance": 5,
   "fields": {
@@ -8403,7 +8416,14 @@
     {
      "value": {
       "entry": "panormus"
-     }
+     },
+     "time": "1131-01-08..1266-03-05"
+    },
+    {
+     "value": {
+      "entry": "naples"
+     },
+     "time": "1266-03-06.."
     }
    ],
    "government_type": {
@@ -8581,7 +8601,7 @@
   "key": "grand-principality-of-serbia",
   "type": "state",
   "title": "Grand Principality of Serbia (Raška)",
-  "time": "c.1091..1217",
+  "time": "c.1091..1216",
   "summary": "Serbian principality of the Raška highlands, united and enlarged by Stefan Nemanja.",
   "importance": 6,
   "fields": {
@@ -8790,7 +8810,7 @@
   "key": "almohad-caliphate",
   "type": "state",
   "title": "Almohad caliphate",
-  "time": "1121..1269",
+  "time": "1121..1269-09-14",
   "summary": "Berber state of the followers of Ibn Tumart, which conquered the Maghreb and al-Andalus.",
   "importance": 8,
   "fields": {
@@ -8820,7 +8840,7 @@
   "key": "khwarazmian-empire",
   "type": "state",
   "title": "Khwarazmian empire",
-  "time": "1077..1231",
+  "time": "1077..1231-08-22",
   "summary": "State of the Anushteginid Khwarazmshahs on the lower Oxus, an empire from Tekish.",
   "importance": 7,
   "fields": {
@@ -8952,7 +8972,7 @@
   "key": "zagwe-kingdom",
   "type": "state",
   "title": "Zagwe kingdom",
-  "time": "c.1137..1270",
+  "time": "c.1137..1270-08-16",
   "summary": "Ethiopian Christian kingdom of the Agaw Zagwe dynasty, successor of Aksum.",
   "importance": 6,
   "fields": {
@@ -9114,6 +9134,915 @@
    },
    "religion": {
     "entry": "vaishnavism"
+   }
+  }
+ },
+ {
+  "key": "mongol-empire",
+  "type": "state",
+  "title": "Mongol Empire",
+  "time": "1206..1294-02-25",
+  "summary": "Empire founded by Genghis Khan at the kurultai of 1206, the largest contiguous land empire in history; after Kublai's death the great khan's authority over the western khanates ended.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "karakorum"
+     },
+     "time": "1235..1260"
+    },
+    {
+     "value": {
+      "entry": "shangdu"
+     },
+     "time": "1260..1267"
+    },
+    {
+     "value": {
+      "entry": "dadu"
+     },
+     "time": "1267.."
+    }
+   ],
+   "government_type": {
+    "entry": "mongol-ulus-system"
+   }
+  }
+ },
+ {
+  "key": "yuan-dynasty",
+  "type": "state",
+  "title": "Yuan dynasty",
+  "time": "1271-12-25..1368",
+  "summary": "Kublai Khan's Chinese dynasty, which conquered the Song and ruled all China.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "dadu"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "yuan-imperial-state"
+   }
+  }
+ },
+ {
+  "key": "golden-horde",
+  "type": "state",
+  "title": "Golden Horde (Ulus of Jochi)",
+  "time": "1242..1502",
+  "summary": "Mongol khanate of the western steppe, from the Irtysh to the Danube, overlord of the Rus' princes.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sarai"
+     },
+     "time": "c.1250.."
+    }
+   ],
+   "government_type": {
+    "entry": "mongol-ulus-system"
+   }
+  }
+ },
+ {
+  "key": "chagatai-khanate",
+  "type": "state",
+  "title": "Chagatai Khanate",
+  "time": "1225..1680",
+  "summary": "Mongol khanate of Central Asia, the appanage of Genghis Khan's second son.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "mongol-ulus-system"
+   }
+  }
+ },
+ {
+  "key": "ilkhanate",
+  "type": "state",
+  "title": "Ilkhanate",
+  "time": "1256..1335",
+  "summary": "Mongol state of Hülegü and his descendants in Iran, Iraq and Anatolia.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "maragheh"
+     },
+     "time": "1256..1265"
+    },
+    {
+     "value": {
+      "entry": "tabriz"
+     },
+     "time": "1265.."
+    }
+   ],
+   "government_type": {
+    "entry": "mongol-ulus-system"
+   }
+  }
+ },
+ {
+  "key": "mamluk-sultanate",
+  "type": "state",
+  "title": "Mamluk Sultanate",
+  "time": "1250-05-09..1517-02-01",
+  "summary": "State of the Turkic and Circassian slave soldiers in Egypt and Syria, which stopped the Mongols and ended the crusader states.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cairo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "mamluk-military-rule"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "delhi-sultanate",
+  "type": "state",
+  "title": "Delhi Sultanate",
+  "time": "1206-07-02..1526-05-01",
+  "summary": "Muslim sultanate of northern India founded by the Ghurid slave-general Qutb al-Din Aibak.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "lahore"
+     },
+     "time": "1206..1210"
+    },
+    {
+     "value": {
+      "entry": "delhi"
+     },
+     "time": "1210.."
+    }
+   ],
+   "government_type": {
+    "entry": "mamluk-military-rule"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "crown-of-castile",
+  "type": "state",
+  "title": "Crown of Castile",
+  "time": "1230-11-16..1715",
+  "summary": "The united kingdoms of Castile and León under Ferdinand III and his heirs.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "toledo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "emirate-of-granada",
+  "type": "state",
+  "title": "Emirate of Granada",
+  "time": "1232..1492-01-11",
+  "summary": "Last Muslim state of Iberia, founded by Muhammad ibn al-Ahmar, often a tributary of Castile.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "granada"
+     },
+     "time": "1238.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "aragonese-kingdom-of-sicily",
+  "type": "state",
+  "title": "Kingdom of Sicily (Trinacria)",
+  "time": "1282-04-06..1816",
+  "summary": "The island of Sicily after the Vespers, ruled by kings of the house of Barcelona.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "panormus"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "latin-empire",
+  "type": "state",
+  "title": "Latin Empire of Constantinople",
+  "time": "1204-04-20..1261-07-31",
+  "summary": "Empire set up by the Fourth Crusade in Constantinople, under Flemish and French emperors.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "byzantium"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "despotate-of-epirus",
+  "type": "state",
+  "title": "Despotate of Epirus",
+  "time": "1205..1479",
+  "summary": "Byzantine successor state in western Greece founded by Michael Komnenos Doukas.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "arta"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "empire-of-trebizond",
+  "type": "state",
+  "title": "Empire of Trebizond",
+  "time": "1204-04..1461-08-24",
+  "summary": "Byzantine successor state of the Grand Komnenoi on the Black Sea coast.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "trebizond"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "principality-of-achaea",
+  "type": "state",
+  "title": "Principality of Achaea",
+  "time": "1205..1432",
+  "summary": "Frankish principality of the Peloponnese under the Villehardouins.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "duchy-of-athens",
+  "type": "state",
+  "title": "Duchy of Athens",
+  "time": "1205..1458",
+  "summary": "Frankish lordship of Athens and Thebes under the de la Roche family.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "athens-duchy-seat"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-thessalonica",
+  "type": "state",
+  "title": "Kingdom of Thessalonica",
+  "time": "1204..1224",
+  "summary": "Crusader kingdom of Boniface of Montferrat, taken by Epirus in 1224.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "thessalonica"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-serbia",
+  "type": "state",
+  "title": "Kingdom of Serbia",
+  "time": "1217..1346",
+  "summary": "The Nemanjić kingdom from Stefan's coronation in 1217.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ras"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "galicia-volhynia-state",
+  "type": "state",
+  "title": "Kingdom of Galicia-Volhynia",
+  "time": "1199..1349",
+  "summary": "South-western Rus' state united by Roman Mstislavich and made a kingdom by Daniel.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "galich"
+     },
+     "time": "1199..1272"
+    },
+    {
+     "value": {
+      "entry": "lviv"
+     },
+     "time": "1272.."
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "grand-duchy-of-lithuania",
+  "type": "state",
+  "title": "Grand Duchy of Lithuania",
+  "time": "c.1236..1795",
+  "summary": "Lithuanian state united by Mindaugas, pagan until 1387.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kernave"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "lithuanian-paganism"
+   }
+  }
+ },
+ {
+  "key": "armenian-kingdom-of-cilicia",
+  "type": "state",
+  "title": "Armenian Kingdom of Cilicia",
+  "time": "1198-01-13..1375",
+  "summary": "Armenian kingdom of the Rubenids and Hethumids in Cilicia, ally of the crusaders and the Mongols.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sis"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "armenian-church"
+   }
+  }
+ },
+ {
+  "key": "state-of-the-teutonic-order",
+  "type": "state",
+  "title": "State of the Teutonic Order",
+  "time": "1230..1525",
+  "summary": "Crusader state of the Teutonic Knights in Prussia.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "marienburg"
+     },
+     "time": "1309.."
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "terra-mariana",
+  "type": "state",
+  "title": "Terra Mariana (Livonia)",
+  "time": "1207..1561",
+  "summary": "Church lands of Livonia, held by the bishops of Riga and the Sword Brothers, later the Livonian Order.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "riga"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "marinid-sultanate",
+  "type": "state",
+  "title": "Marinid Sultanate",
+  "time": "1244..1465",
+  "summary": "Zenata Berber state of Morocco that replaced the Almohads.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "fes"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "hafsid-sultanate",
+  "type": "state",
+  "title": "Hafsid Sultanate",
+  "time": "1229..1574",
+  "summary": "Almohad successor state of Ifriqiya with its capital at Tunis.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tunis"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "zayyanid-kingdom",
+  "type": "state",
+  "title": "Zayyanid Kingdom of Tlemcen",
+  "time": "1235..1556",
+  "summary": "Berber kingdom of the central Maghreb.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tlemcen"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "mali-empire",
+  "type": "state",
+  "title": "Mali Empire",
+  "time": "c.1235..c.1600",
+  "summary": "West African empire of the Keita mansas, heir of Ghana, rich in gold.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "niani"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   }
+  }
+ },
+ {
+  "key": "ethiopian-empire",
+  "type": "state",
+  "title": "Ethiopian Empire (Solomonic)",
+  "time": "1270-08-17..1974",
+  "summary": "Christian empire of the Solomonic dynasty in the Ethiopian highlands.",
+  "importance": 8,
+  "fields": {
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "miaphysite-church"
+   }
+  }
+ },
+ {
+  "key": "kilwa-sultanate",
+  "type": "city-state",
+  "title": "Kilwa Sultanate",
+  "time": "c.1000..1513",
+  "summary": "Swahili trading city-state that controlled the gold trade of Sofala.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "kilwa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "sukhothai-kingdom",
+  "type": "state",
+  "title": "Sukhothai Kingdom",
+  "time": "c.1238..1438",
+  "summary": "First Tai kingdom of Siam.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "sukhothai"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "lan-na",
+  "type": "state",
+  "title": "Lan Na",
+  "time": "1292..1775",
+  "summary": "Tai kingdom of northern Siam founded by Mangrai.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "chiang-mai"
+     },
+     "time": "1296.."
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "singhasari-kingdom",
+  "type": "state",
+  "title": "Singhasari",
+  "time": "1222..1292",
+  "summary": "East Javanese kingdom of Ken Arok and Kertanegara.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "singhasari"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "majapahit",
+  "type": "state",
+  "title": "Majapahit",
+  "time": "1293-11-17..c.1527",
+  "summary": "Javanese empire founded by Raden Wijaya.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "trowulan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "ahom-kingdom",
+  "type": "state",
+  "title": "Ahom Kingdom",
+  "time": "1228..1826",
+  "summary": "Tai kingdom of the Brahmaputra valley in Assam.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "seuna-yadava-kingdom",
+  "type": "state",
+  "title": "Seuna (Yadava) kingdom",
+  "time": "c.1187..1317",
+  "summary": "Kingdom of the western Deccan with its capital at Devagiri.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "devagiri"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "vaishnavism"
+   }
+  }
+ },
+ {
+  "key": "eastern-ganga-kingdom",
+  "type": "state",
+  "title": "Eastern Ganga kingdom",
+  "time": "c.1078..1434",
+  "summary": "Kingdom of Orissa, builders of Puri and Konark.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "vaishnavism"
+   }
+  }
+ },
+ {
+  "key": "pandya-kingdom",
+  "type": "state",
+  "title": "Later Pandya kingdom",
+  "time": "c.1190..1345",
+  "summary": "Tamil kingdom of Madurai that replaced the Cholas as the leading power of the south.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "madurai"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "ottoman-beylik",
+  "type": "state",
+  "title": "Ottoman beylik",
+  "time": "c.1299..1922",
+  "summary": "Turkmen frontier principality of Osman in Bithynia, the core of the later Ottoman empire.",
+  "importance": 9,
+  "fields": {
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-cusco",
+  "type": "state",
+  "title": "Kingdom of Cusco",
+  "time": "c.1200..1438",
+  "summary": "Small Inca state of the Cusco valley before its expansion under Pachacuti.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "cusco"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "tribal-confederation"
+   }
+  }
+ },
+ {
+  "key": "mayapan-state",
+  "type": "city-state",
+  "title": "League of Mayapán",
+  "time": "c.1220..c.1441",
+  "summary": "Walled city that dominated northern Yucatán after Chichén Itzá.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mayapan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   }
+  }
+ },
+ {
+  "key": "kingdom-of-zimbabwe",
+  "type": "state",
+  "title": "Kingdom of Zimbabwe",
+  "time": "c.1220..c.1450",
+  "summary": "Shona state ruled from Great Zimbabwe, which controlled the gold trade to the coast.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "great-zimbabwe"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   }
+  }
+ },
+ {
+  "key": "county-of-toulouse",
+  "type": "state",
+  "title": "County of Toulouse",
+  "time": "c.849..1271-08-28",
+  "summary": "Lands of the counts of Toulouse in Languedoc, overrun in the Albigensian Crusade and joined to the crown in 1271.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tolosa"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
    }
   }
  }

@@ -19013,5 +19013,1842 @@
     "key": "austria-region"
    }
   ]
+ },
+ {
+  "key": "estonia",
+  "type": "place",
+  "title": "Estonia",
+  "time": "-20000..",
+  "summary": "Land of the Estonians on the Gulf of Finland, conquered by the Danes and the Sword Brothers (1208-1227).",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "baltic-sea"
+   }
+  ]
+ },
+ {
+  "key": "lithuania",
+  "type": "place",
+  "title": "Lithuania",
+  "time": "-20000..",
+  "summary": "Forest land of the pagan Lithuanians on the Neris and Nemunas, united by Mindaugas.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "gotland",
+  "type": "place",
+  "title": "Gotland",
+  "time": "-20000..",
+  "summary": "Baltic island of rich peasant-merchants, with the walled town of Visby.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "baltic-sea"
+   }
+  ]
+ },
+ {
+  "key": "majorca",
+  "type": "place",
+  "title": "Majorca",
+  "time": "-20000..",
+  "summary": "Largest of the Balearic islands, taken from the Almohads by James I of Aragon in 1229.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "Mallorca"
+   }
+  ],
+  "parents": [
+   {
+    "key": "mediterranean-sea"
+   }
+  ]
+ },
+ {
+  "key": "fujian",
+  "type": "place",
+  "title": "Fujian",
+  "time": "-20000..",
+  "summary": "Mountainous coastal province of south-east China, whose ports traded across the Indian Ocean.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "china-region"
+   }
+  ]
+ },
+ {
+  "key": "sichuan-basin",
+  "type": "place",
+  "title": "Sichuan basin",
+  "time": "-20000..",
+  "summary": "Rich basin of the upper Yangzi, defended by the Song against the Mongols for forty years.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "ba-shu"
+   }
+  ]
+ },
+ {
+  "key": "chao-phraya-valley",
+  "type": "place",
+  "title": "Upper Chao Phraya valley",
+  "time": "-20000..",
+  "summary": "River plains of central Siam where the Tai founded Sukhothai.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "upper-niger",
+  "type": "place",
+  "title": "Upper Niger (Manden)",
+  "time": "-20000..",
+  "summary": "Gold-bearing land of the Malinke on the upper Niger, heart of the Mali empire.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sahel"
+   }
+  ]
+ },
+ {
+  "key": "azerbaijan-region",
+  "type": "place",
+  "title": "Azerbaijan (Adurbadagan)",
+  "time": "-20000..",
+  "summary": "North-western Iran around Tabriz, the base of the Ilkhans.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "media"
+   }
+  ]
+ },
+ {
+  "key": "transoxiana",
+  "type": "place",
+  "title": "Transoxiana (Mawarannahr)",
+  "time": "-20000..",
+  "summary": "The lands beyond the Oxus, with Bukhara and Samarkand.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "sogdiana"
+   }
+  ]
+ },
+ {
+  "key": "rajputana",
+  "type": "place",
+  "title": "Rajputana",
+  "time": "-20000..",
+  "summary": "Desert and hill country west of the Yamuna held by Rajput clans.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "western-india"
+   }
+  ]
+ },
+ {
+  "key": "orissa",
+  "type": "place",
+  "title": "Orissa (Utkala)",
+  "time": "-20000..",
+  "summary": "Coastal land of the Eastern Ganga kings on the Bay of Bengal.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "kalinga"
+   }
+  ]
+ },
+ {
+  "key": "pandya-country",
+  "type": "place",
+  "title": "Pandya country",
+  "time": "-20000..",
+  "summary": "The far south of the Tamil land around Madurai.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "south-india"
+   }
+  ]
+ },
+ {
+  "key": "dhofar",
+  "type": "place",
+  "title": "Yemen highlands",
+  "time": "-20000..",
+  "summary": "Highlands of Yemen around Taizz and Zabid, held by the Rasulids.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "yemen"
+   }
+  ]
+ },
+ {
+  "key": "runnymede",
+  "type": "place",
+  "title": "Runnymede",
+  "time": "-20000..",
+  "summary": "Meadow on the Thames where King John sealed Magna Carta in 1215.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "lewes",
+  "type": "place",
+  "title": "Lewes",
+  "time": "-20000..",
+  "summary": "Sussex town where Simon de Montfort defeated Henry III in 1264.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "evesham",
+  "type": "place",
+  "title": "Evesham",
+  "time": "-20000..",
+  "summary": "Town on the Avon where Simon de Montfort was killed in 1265.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "cambridge",
+  "type": "place",
+  "title": "Cambridge",
+  "time": "c.900..",
+  "summary": "Town on the Cam where scholars fleeing Oxford began to teach in 1209.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "east-anglia-region"
+   }
+  ]
+ },
+ {
+  "key": "salisbury-cathedral",
+  "type": "place",
+  "title": "Salisbury Cathedral",
+  "time": "1220..",
+  "summary": "Early English Gothic cathedral built in one campaign from 1220 to 1258.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "conwy-castle",
+  "type": "place",
+  "title": "Conwy Castle",
+  "time": "1283..",
+  "summary": "Castle and walled town built by Edward I after the conquest of Gwynedd.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "wales"
+   }
+  ]
+ },
+ {
+  "key": "caernarfon-castle",
+  "type": "place",
+  "title": "Caernarfon Castle",
+  "time": "1283..",
+  "summary": "Edward I's castle with banded towers, birthplace of Edward II.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "wales"
+   }
+  ]
+ },
+ {
+  "key": "harlech-castle",
+  "type": "place",
+  "title": "Harlech Castle",
+  "time": "1283..",
+  "summary": "Concentric castle on a crag above the sea built for Edward I by Master James of Saint George.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "wales"
+   }
+  ]
+ },
+ {
+  "key": "stirling-bridge",
+  "type": "place",
+  "title": "Stirling Bridge",
+  "time": "-20000..",
+  "summary": "Crossing of the Forth where Wallace and Moray beat the English in 1297.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "falkirk",
+  "type": "place",
+  "title": "Falkirk",
+  "time": "-20000..",
+  "summary": "Place where Edward I defeated Wallace in 1298.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "largs",
+  "type": "place",
+  "title": "Largs",
+  "time": "-20000..",
+  "summary": "Shore of the Firth of Clyde where the Scots fought Haakon IV's Norwegians in 1263.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "carcassonne",
+  "type": "place",
+  "title": "Carcassonne",
+  "time": "c.-100..",
+  "summary": "Walled hill town of the Trencavel viscounts, taken by the crusaders in 1209.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "languedoc"
+   }
+  ]
+ },
+ {
+  "key": "beziers",
+  "type": "place",
+  "title": "Béziers",
+  "time": "c.-575..",
+  "summary": "Town sacked by the crusaders in 1209, when its people were massacred.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "languedoc"
+   }
+  ]
+ },
+ {
+  "key": "muret",
+  "type": "place",
+  "title": "Muret",
+  "time": "-20000..",
+  "summary": "Town south of Toulouse where Simon de Montfort killed Peter II of Aragon in 1213.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "languedoc"
+   }
+  ]
+ },
+ {
+  "key": "montsegur",
+  "type": "place",
+  "title": "Montségur",
+  "time": "c.1204..",
+  "summary": "Mountain castle, the last refuge of the Cathar clergy, taken in 1244.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "languedoc"
+   }
+  ]
+ },
+ {
+  "key": "albi",
+  "type": "place",
+  "title": "Albi",
+  "time": "-20000..",
+  "summary": "Town on the Tarn that gave its name to the Albigensian Crusade.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "languedoc"
+   }
+  ]
+ },
+ {
+  "key": "avignon",
+  "type": "place",
+  "title": "Avignon",
+  "time": "c.-500..",
+  "summary": "Town on the Rhône, besieged by Louis VIII in 1226.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "provence"
+   }
+  ]
+ },
+ {
+  "key": "aigues-mortes",
+  "type": "place",
+  "title": "Aigues-Mortes",
+  "time": "1240..",
+  "summary": "Walled port built by Louis IX for his crusades.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "languedoc"
+   }
+  ]
+ },
+ {
+  "key": "sainte-chapelle",
+  "type": "place",
+  "title": "Sainte-Chapelle",
+  "time": "1248..",
+  "summary": "Palace chapel of glass built by Louis IX for the Crown of Thorns.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lutetia"
+   }
+  ]
+ },
+ {
+  "key": "amiens-cathedral",
+  "type": "place",
+  "title": "Amiens Cathedral",
+  "time": "1220..",
+  "summary": "The largest Gothic cathedral in France, begun in 1220.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "northern-gaul"
+   }
+  ]
+ },
+ {
+  "key": "reims-cathedral",
+  "type": "place",
+  "title": "Reims Cathedral",
+  "time": "1211..",
+  "summary": "Coronation cathedral of the French kings, rebuilt from 1211.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "reims"
+   }
+  ]
+ },
+ {
+  "key": "bruges",
+  "type": "place",
+  "title": "Bruges",
+  "time": "c.900..",
+  "summary": "Cloth town of Flanders linked to the sea by the Zwin, chief market of northern Europe.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "flanders"
+   }
+  ]
+ },
+ {
+  "key": "courtrai",
+  "type": "place",
+  "title": "Courtrai (Kortrijk)",
+  "time": "-20000..",
+  "summary": "Town where Flemish militia beat the French knights in the Battle of the Golden Spurs (1302).",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "flanders"
+   }
+  ]
+ },
+ {
+  "key": "taillebourg",
+  "type": "place",
+  "title": "Taillebourg",
+  "time": "-20000..",
+  "summary": "Bridge on the Charente where Louis IX beat Henry III in 1242.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "aquitaine"
+   }
+  ]
+ },
+ {
+  "key": "las-navas-de-tolosa",
+  "type": "place",
+  "title": "Las Navas de Tolosa",
+  "time": "-20000..",
+  "summary": "Pass of the Sierra Morena where the Christian kings routed the Almohads in 1212.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "al-andalus-south"
+   }
+  ]
+ },
+ {
+  "key": "palma-de-mallorca",
+  "type": "place",
+  "title": "Palma (Madina Mayurqa)",
+  "time": "c.-120..",
+  "summary": "Port of Majorca stormed by James I on 31 December 1229.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "majorca"
+   }
+  ]
+ },
+ {
+  "key": "alhambra",
+  "type": "place",
+  "title": "Alhambra",
+  "time": "1238..",
+  "summary": "Red fortress-palace of the Nasrid sultans on the Sabika hill.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "granada"
+   }
+  ]
+ },
+ {
+  "key": "murcia",
+  "type": "place",
+  "title": "Murcia",
+  "time": "825..",
+  "summary": "Town on the Segura, a taifa under Ibn Hud, taken by Castile in 1243-1266.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "al-andalus-south"
+   }
+  ]
+ },
+ {
+  "key": "jaen",
+  "type": "place",
+  "title": "Jaén",
+  "time": "-20000..",
+  "summary": "Town surrendered by Ibn al-Ahmar to Ferdinand III in 1246.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "al-andalus-south"
+   }
+  ]
+ },
+ {
+  "key": "siena",
+  "type": "place",
+  "title": "Siena",
+  "time": "c.-30..",
+  "summary": "Ghibelline banking city of Tuscany.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "tuscany"
+   }
+  ]
+ },
+ {
+  "key": "assisi",
+  "type": "place",
+  "title": "Assisi",
+  "time": "c.-300..",
+  "summary": "Hill town of Saint Francis, with the basilica begun in 1228.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "umbria"
+   }
+  ]
+ },
+ {
+  "key": "padua",
+  "type": "place",
+  "title": "Padua",
+  "time": "c.-400..",
+  "summary": "City of the Veneto whose university was founded by students from Bologna in 1222.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "montaperti",
+  "type": "place",
+  "title": "Montaperti",
+  "time": "-20000..",
+  "summary": "Hill near Siena where the Sienese Ghibellines routed Florence in 1260.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "tuscany"
+   }
+  ]
+ },
+ {
+  "key": "tagliacozzo",
+  "type": "place",
+  "title": "Tagliacozzo",
+  "time": "-20000..",
+  "summary": "Plain in the Abruzzi where Charles of Anjou beat Conradin in 1268.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "italy"
+   }
+  ]
+ },
+ {
+  "key": "cortenuova",
+  "type": "place",
+  "title": "Cortenuova",
+  "time": "-20000..",
+  "summary": "Place where Frederick II crushed the Lombard League in 1237.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "lucera",
+  "type": "place",
+  "title": "Lucera",
+  "time": "-20000..",
+  "summary": "Apulian town where Frederick II settled the Muslims of Sicily.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "apulia"
+   }
+  ]
+ },
+ {
+  "key": "castel-del-monte",
+  "type": "place",
+  "title": "Castel del Monte",
+  "time": "c.1240..",
+  "summary": "Octagonal castle of Frederick II.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "apulia"
+   }
+  ]
+ },
+ {
+  "key": "palazzo-pubblico-siena",
+  "type": "place",
+  "title": "Palazzo Pubblico of Siena",
+  "time": "1297..",
+  "summary": "Town hall of the Nine on the Campo.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "siena"
+   }
+  ]
+ },
+ {
+  "key": "meloria",
+  "type": "place",
+  "title": "Meloria",
+  "time": "-20000..",
+  "summary": "Shoal off Livorno where Genoa destroyed the Pisan fleet in 1284.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "tyrrhenian-sea"
+   }
+  ]
+ },
+ {
+  "key": "riga",
+  "type": "place",
+  "title": "Riga",
+  "time": "1201..",
+  "summary": "Town on the Daugava founded by Bishop Albert in 1201.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "livonia"
+   }
+  ]
+ },
+ {
+  "key": "reval",
+  "type": "place",
+  "title": "Reval (Tallinn)",
+  "time": "1219..",
+  "summary": "Danish castle and town founded in 1219 on the Estonian hill fort of Lindanise.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "Tallinn"
+   }
+  ],
+  "parents": [
+   {
+    "key": "estonia"
+   }
+  ]
+ },
+ {
+  "key": "marienburg",
+  "type": "place",
+  "title": "Marienburg (Malbork)",
+  "time": "1274..",
+  "summary": "Brick castle on the Nogat, seat of the Teutonic grand masters from 1309.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "prussia"
+   }
+  ]
+ },
+ {
+  "key": "konigsberg",
+  "type": "place",
+  "title": "Königsberg",
+  "time": "1255..",
+  "summary": "Castle founded by the Teutonic Order in 1255 and named after Ottokar II.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "prussia"
+   }
+  ]
+ },
+ {
+  "key": "kernave",
+  "type": "place",
+  "title": "Kernavė",
+  "time": "c.1000..",
+  "summary": "Hill-fort town of early Lithuanian rulers on the Neris.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "lithuania"
+   }
+  ]
+ },
+ {
+  "key": "legnica",
+  "type": "place",
+  "title": "Legnica (Liegnitz)",
+  "time": "-20000..",
+  "summary": "Silesian town where the Mongols killed Henry the Pious in 1241.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "silesia"
+   }
+  ]
+ },
+ {
+  "key": "wroclaw",
+  "type": "place",
+  "title": "Wrocław (Breslau)",
+  "time": "c.1000..",
+  "summary": "Seat of the Piast dukes of Silesia, rebuilt under German law after 1241.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "silesia"
+   }
+  ]
+ },
+ {
+  "key": "mohi",
+  "type": "place",
+  "title": "Mohi",
+  "time": "-20000..",
+  "summary": "Plain by the Sajó river where the Mongols destroyed the army of Béla IV in 1241.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pannonian-basin"
+   }
+  ]
+ },
+ {
+  "key": "buda",
+  "type": "place",
+  "title": "Buda",
+  "time": "1247..",
+  "summary": "Hill town on the Danube fortified by Béla IV after the Mongol invasion.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pannonian-basin"
+   }
+  ]
+ },
+ {
+  "key": "marchfeld",
+  "type": "place",
+  "title": "Marchfeld",
+  "time": "-20000..",
+  "summary": "Plain east of Vienna where Rudolf of Habsburg defeated Ottokar II in 1278.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "austria-region"
+   }
+  ]
+ },
+ {
+  "key": "worringen",
+  "type": "place",
+  "title": "Worringen",
+  "time": "-20000..",
+  "summary": "Place near Cologne, scene of the battle of 1288.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "rhine"
+   }
+  ]
+ },
+ {
+  "key": "bornhoved",
+  "type": "place",
+  "title": "Bornhöved",
+  "time": "-20000..",
+  "summary": "Holstein field where Valdemar II's Baltic empire was broken in 1227.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "saxony"
+   }
+  ]
+ },
+ {
+  "key": "lake-peipus",
+  "type": "place",
+  "title": "Lake Peipus",
+  "time": "-20000..",
+  "summary": "Frozen lake where Alexander Nevsky beat the Livonian knights in 1242.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "neva-river",
+  "type": "place",
+  "title": "Neva",
+  "time": "-20000..",
+  "summary": "River at whose mouth Alexander of Novgorod beat the Swedes in 1240.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "kalka-river",
+  "type": "place",
+  "title": "Kalka river",
+  "time": "-20000..",
+  "summary": "Steppe river near the Sea of Azov where the Mongols routed the Rus' and Cumans in 1223.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "sit-river",
+  "type": "place",
+  "title": "Sit river",
+  "time": "-20000..",
+  "summary": "River where the Mongols killed Grand Prince Yuri II in 1238.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "vladimir-suzdal-region"
+   }
+  ]
+ },
+ {
+  "key": "ryazan",
+  "type": "place",
+  "title": "Ryazan",
+  "time": "c.1095..",
+  "summary": "First Rus' city destroyed by Batu, in December 1237.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "vladimir-suzdal-region"
+   }
+  ]
+ },
+ {
+  "key": "galich",
+  "type": "place",
+  "title": "Halych",
+  "time": "c.1100..",
+  "summary": "Seat of the princes of Galicia on the Dniester.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "galicia-volhynia"
+   }
+  ]
+ },
+ {
+  "key": "lviv",
+  "type": "place",
+  "title": "Lviv",
+  "time": "c.1250..",
+  "summary": "Town founded by Daniel of Galicia and named after his son Lev.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "galicia-volhynia"
+   }
+  ]
+ },
+ {
+  "key": "sarai",
+  "type": "place",
+  "title": "Sarai",
+  "time": "c.1250..",
+  "summary": "Tent city and then town on the Akhtuba founded by Batu as the capital of the Golden Horde.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lower-volga"
+   }
+  ]
+ },
+ {
+  "key": "trebizond",
+  "type": "place",
+  "title": "Trebizond",
+  "time": "c.-756..",
+  "summary": "Black Sea port, capital of the Grand Komnenoi from 1204.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Trapezous"
+   }
+  ],
+  "parents": [
+   {
+    "key": "pontus"
+   }
+  ]
+ },
+ {
+  "key": "arta",
+  "type": "place",
+  "title": "Arta",
+  "time": "-20000..",
+  "summary": "Capital of the despots of Epirus.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "epirus"
+   }
+  ]
+ },
+ {
+  "key": "mistra",
+  "type": "place",
+  "title": "Mistra",
+  "time": "1249..",
+  "summary": "Castle built by William of Villehardouin near Sparta in 1249, given to the Byzantines in 1262.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "laconia"
+   }
+  ]
+ },
+ {
+  "key": "klokotnitsa",
+  "type": "place",
+  "title": "Klokotnitsa",
+  "time": "-20000..",
+  "summary": "Place near Haskovo where Ivan Asen II captured Theodore of Epirus in 1230.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "pelagonia",
+  "type": "place",
+  "title": "Pelagonia",
+  "time": "-20000..",
+  "summary": "Plain where Nicaea defeated Achaea and Epirus in 1259.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "zica",
+  "type": "place",
+  "title": "Žiča Monastery",
+  "time": "c.1207..",
+  "summary": "Seat of the first Serbian archbishop Sava, where Stefan was crowned king.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "raska"
+   }
+  ]
+ },
+ {
+  "key": "sopocani",
+  "type": "place",
+  "title": "Sopoćani Monastery",
+  "time": "c.1260..",
+  "summary": "Monastery of Uroš I with frescoes.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "raska"
+   }
+  ]
+ },
+ {
+  "key": "kose-dag",
+  "type": "place",
+  "title": "Köse Dağ",
+  "time": "-20000..",
+  "summary": "Mountain near Sivas where the Mongols broke the Seljuks of Rum in 1243.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "sivas",
+  "type": "place",
+  "title": "Sivas",
+  "time": "-20000..",
+  "summary": "Seljuk caravan city of central Anatolia.",
+  "importance": 4,
+  "aliases": [
+   {
+    "name": "Sebasteia"
+   }
+  ],
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "alanya",
+  "type": "place",
+  "title": "Alanya (Alaiye)",
+  "time": "1221..",
+  "summary": "Mediterranean port taken by Kayqubad I in 1221 and named after him.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "sultan-han",
+  "type": "place",
+  "title": "Sultan Han",
+  "time": "1229..",
+  "summary": "Great caravanserai on the Konya-Aksaray road built by Kayqubad I.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "mevlana-tomb",
+  "type": "place",
+  "title": "Tomb of Mevlana",
+  "time": "1274..",
+  "summary": "Green-domed shrine of Rumi at Konya.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "iconium"
+   }
+  ]
+ },
+ {
+  "key": "sis",
+  "type": "place",
+  "title": "Sis",
+  "time": "-20000..",
+  "summary": "Capital of the Armenian kings of Cilicia.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "cilicia"
+   }
+  ]
+ },
+ {
+  "key": "tabriz",
+  "type": "place",
+  "title": "Tabriz",
+  "time": "c.800..",
+  "summary": "Trading city of north-western Iran, capital of the Ilkhans from 1265.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "azerbaijan-region"
+   }
+  ]
+ },
+ {
+  "key": "maragheh",
+  "type": "place",
+  "title": "Maragheh",
+  "time": "-20000..",
+  "summary": "Town where Hülegü built the observatory of Nasir al-Din al-Tusi.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "azerbaijan-region"
+   }
+  ]
+ },
+ {
+  "key": "maragheh-observatory",
+  "type": "place",
+  "title": "Maragheh observatory",
+  "time": "1259..",
+  "summary": "Observatory and library founded for al-Tusi in 1259.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "maragheh"
+   }
+  ]
+ },
+ {
+  "key": "otrar",
+  "type": "place",
+  "title": "Otrar",
+  "time": "-20000..",
+  "summary": "Town on the Syr Darya where the governor killed Genghis Khan's merchants in 1218.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "transoxiana"
+   }
+  ]
+ },
+ {
+  "key": "parwan",
+  "type": "place",
+  "title": "Parwan",
+  "time": "-20000..",
+  "summary": "Valley north of Kabul where Jalal al-Din beat a Mongol army in 1221.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "hindu-kush"
+   }
+  ]
+ },
+ {
+  "key": "indus-crossing",
+  "type": "place",
+  "title": "Indus crossing",
+  "time": "-20000..",
+  "summary": "Bank of the Indus where Genghis Khan destroyed Jalal al-Din's army in 1221.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "punjab"
+   }
+  ]
+ },
+ {
+  "key": "bamiyan",
+  "type": "place",
+  "title": "Bamiyan",
+  "time": "-20000..",
+  "summary": "Valley town with the great carved Buddhas, destroyed by the Mongols in 1221.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hindu-kush"
+   }
+  ]
+ },
+ {
+  "key": "mansurah",
+  "type": "place",
+  "title": "al-Mansura",
+  "time": "1219..",
+  "summary": "Camp-town on the Nile founded by al-Kamil, where Louis IX's army was trapped in 1250.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "egypt"
+   }
+  ]
+ },
+ {
+  "key": "ain-jalut",
+  "type": "place",
+  "title": "Ayn Jalut",
+  "time": "-20000..",
+  "summary": "Spring in the Jezreel valley where the Mamluks defeated the Mongols in 1260.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "galilee"
+   }
+  ]
+ },
+ {
+  "key": "la-forbie",
+  "type": "place",
+  "title": "La Forbie (Harbiyya)",
+  "time": "-20000..",
+  "summary": "Place near Gaza where the Ayyubids and Khwarazmians crushed the Franks in 1244.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "judea"
+   }
+  ]
+ },
+ {
+  "key": "montfort-castle",
+  "type": "place",
+  "title": "Montfort Castle",
+  "time": "c.1226..",
+  "summary": "Castle and seat of the Teutonic Knights in Galilee, taken by Baybars in 1271.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "galilee"
+   }
+  ]
+ },
+ {
+  "key": "taizz",
+  "type": "place",
+  "title": "Taizz",
+  "time": "-20000..",
+  "summary": "Mountain capital of the Rasulid sultans of Yemen.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "dhofar"
+   }
+  ]
+ },
+ {
+  "key": "madrasa-al-mustansiriyya",
+  "type": "place",
+  "title": "al-Mustansiriyya madrasa",
+  "time": "1233..",
+  "summary": "College founded by the caliph al-Mustansir for all four Sunni schools of law.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "baghdad"
+   }
+  ]
+ },
+ {
+  "key": "citadel-of-aleppo",
+  "type": "place",
+  "title": "Citadel of Aleppo",
+  "time": "c.1200..",
+  "summary": "Fortress rebuilt by Saladin's son al-Zahir Ghazi.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "aleppo"
+   }
+  ]
+ },
+ {
+  "key": "karakorum",
+  "type": "place",
+  "title": "Karakorum",
+  "time": "1235..",
+  "summary": "Capital of the Mongol empire on the Orkhon, walled by Ögedei in 1235.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "mongolian-steppe"
+   }
+  ]
+ },
+ {
+  "key": "shangdu",
+  "type": "place",
+  "title": "Shangdu (Xanadu)",
+  "time": "1256..",
+  "summary": "Summer capital of Kublai Khan north of the Great Wall.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Xanadu"
+   },
+   {
+    "name": "Kaiping"
+   }
+  ],
+  "parents": [
+   {
+    "key": "mongolian-steppe"
+   }
+  ]
+ },
+ {
+  "key": "dadu",
+  "type": "place",
+  "title": "Dadu (Khanbaliq)",
+  "time": "1267..",
+  "summary": "New capital built by Kublai beside the old Jin Zhongdu, later Beijing.",
+  "importance": 8,
+  "aliases": [
+   {
+    "name": "Khanbaliq"
+   }
+  ],
+  "parents": [
+   {
+    "key": "sixteen-prefectures"
+   }
+  ]
+ },
+ {
+  "key": "xiangyang",
+  "type": "place",
+  "title": "Xiangyang",
+  "time": "c.-200..",
+  "summary": "Twin fortress-city on the Han river besieged by the Mongols from 1268 to 1273.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "jingchu"
+   }
+  ]
+ },
+ {
+  "key": "diaoyu-fortress",
+  "type": "place",
+  "title": "Diaoyu fortress",
+  "time": "1243..",
+  "summary": "Song mountain fortress at Hechuan where Möngke died during the siege of 1259.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sichuan-basin"
+   }
+  ]
+ },
+ {
+  "key": "quanzhou",
+  "type": "place",
+  "title": "Quanzhou (Zayton)",
+  "time": "c.700..",
+  "summary": "The greatest seaport of Song and Yuan China, Marco Polo's Zayton.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Zayton"
+   }
+  ],
+  "parents": [
+   {
+    "key": "fujian"
+   }
+  ]
+ },
+ {
+  "key": "yamen",
+  "type": "place",
+  "title": "Yamen",
+  "time": "-20000..",
+  "summary": "Bay at the mouth of the Pearl river where the last Song fleet was destroyed in 1279.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "lingnan"
+   }
+  ]
+ },
+ {
+  "key": "hakata-bay",
+  "type": "place",
+  "title": "Hakata Bay",
+  "time": "-20000..",
+  "summary": "Bay in northern Kyūshū where the Mongol fleets landed in 1274 and 1281.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "kyushu"
+   }
+  ]
+ },
+ {
+  "key": "eihei-ji",
+  "type": "place",
+  "title": "Eihei-ji",
+  "time": "1244..",
+  "summary": "Sōtō Zen monastery founded by Dōgen in the mountains of Echizen.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "kotoku-in",
+  "type": "place",
+  "title": "Great Buddha of Kamakura",
+  "time": "1252..",
+  "summary": "Bronze statue of Amida cast from 1252.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "kamakura"
+   }
+  ]
+ },
+ {
+  "key": "ganghwa-island",
+  "type": "place",
+  "title": "Ganghwa Island",
+  "time": "-20000..",
+  "summary": "Island off the Han estuary where the Goryeo court took refuge from the Mongols (1232-1270).",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "jeju",
+  "type": "place",
+  "title": "Jeju Island",
+  "time": "-20000..",
+  "summary": "Southern island where the Sambyeolcho made their last stand in 1273.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "haein-sa",
+  "type": "place",
+  "title": "Haeinsa",
+  "time": "802..",
+  "summary": "Mountain temple that keeps the Tripitaka Koreana woodblocks.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "ranthambore",
+  "type": "place",
+  "title": "Ranthambore",
+  "time": "c.944..",
+  "summary": "Hill fort of the Chauhans, taken by Iltutmish (1226) and Alauddin Khalji (1301).",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "rajputana"
+   }
+  ]
+ },
+ {
+  "key": "chittor",
+  "type": "place",
+  "title": "Chittor",
+  "time": "c.700..",
+  "summary": "Great hill fort of the Guhila rulers of Mewar.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rajputana"
+   }
+  ]
+ },
+ {
+  "key": "devagiri",
+  "type": "place",
+  "title": "Devagiri",
+  "time": "c.1187..",
+  "summary": "Fortress capital of the Yadavas, raided by Alauddin Khalji in 1296.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "konark-sun-temple",
+  "type": "place",
+  "title": "Konark Sun Temple",
+  "time": "c.1250..",
+  "summary": "Temple built as the chariot of the Sun by Narasimhadeva I of the Eastern Gangas.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "orissa"
+   }
+  ]
+ },
+ {
+  "key": "puri-jagannath",
+  "type": "place",
+  "title": "Jagannath temple of Puri",
+  "time": "c.1135..",
+  "summary": "Great pilgrimage temple of the Eastern Ganga kings.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "orissa"
+   }
+  ]
+ },
+ {
+  "key": "ramappa-temple",
+  "type": "place",
+  "title": "Ramappa temple",
+  "time": "1213..",
+  "summary": "Kakatiya temple at Palampet named after its sculptor.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "uch",
+  "type": "place",
+  "title": "Uch",
+  "time": "-20000..",
+  "summary": "Town of Qabacha, ruler of Sindh, and of Sufi shrines.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sindh"
+   }
+  ]
+ },
+ {
+  "key": "sukhothai",
+  "type": "place",
+  "title": "Sukhothai",
+  "time": "c.1238..",
+  "summary": "First capital of the Tai kingdom of Sukhothai.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "chao-phraya-valley"
+   }
+  ]
+ },
+ {
+  "key": "singhasari",
+  "type": "place",
+  "title": "Singhasari",
+  "time": "1222..",
+  "summary": "Capital of the kingdom of Ken Arok and Kertanegara.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "east-java"
+   }
+  ]
+ },
+ {
+  "key": "trowulan",
+  "type": "place",
+  "title": "Trowulan (Majapahit)",
+  "time": "1293..",
+  "summary": "Capital of Majapahit, founded by Raden Wijaya in 1293.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "east-java"
+   }
+  ]
+ },
+ {
+  "key": "samudra-pasai",
+  "type": "place",
+  "title": "Samudra Pasai",
+  "time": "c.1267..",
+  "summary": "Port on the north coast of Sumatra, the first Muslim sultanate of the archipelago.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "sumatra"
+   }
+  ]
+ },
+ {
+  "key": "niani",
+  "type": "place",
+  "title": "Niani",
+  "time": "c.1230..",
+  "summary": "Traditional capital of the Mali empire on the Sankarani; its site is disputed.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "upper-niger"
+   }
+  ]
+ },
+ {
+  "key": "kirina",
+  "type": "place",
+  "title": "Kirina",
+  "time": "-20000..",
+  "summary": "Place where Sundiata is said to have defeated Sumanguru of Sosso about 1235.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "upper-niger"
+   }
+  ]
+ },
+ {
+  "key": "timbuktu",
+  "type": "place",
+  "title": "Timbuktu",
+  "time": "c.1100..",
+  "summary": "Trading town at the Niger bend where the desert caravans met the river boats.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "sahel"
+   }
+  ]
+ },
+ {
+  "key": "walata",
+  "type": "place",
+  "title": "Walata",
+  "time": "-20000..",
+  "summary": "Desert caravan town on the route from Morocco to Mali.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "sahel"
+   }
+  ]
+ },
+ {
+  "key": "debre-libanos",
+  "type": "place",
+  "title": "Debre Libanos",
+  "time": "c.1284..",
+  "summary": "Monastery founded by Saint Tekle Haymanot in Shewa.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "aksum-highlands"
+   }
+  ]
+ },
+ {
+  "key": "husuni-kubwa",
+  "type": "place",
+  "title": "Husuni Kubwa",
+  "time": "c.1300..",
+  "summary": "Great palace of the sultans of Kilwa above the sea.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "kilwa"
+   }
+  ]
+ },
+ {
+  "key": "cusco",
+  "type": "place",
+  "title": "Cusco",
+  "time": "c.1200..",
+  "summary": "Valley town of the Inca in the southern Andes, centre of their small kingdom before 1438.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Qusqu"
+   }
+  ],
+  "parents": [
+   {
+    "key": "andes"
+   }
+  ]
+ },
+ {
+  "key": "chapultepec",
+  "type": "place",
+  "title": "Chapultepec",
+  "time": "-20000..",
+  "summary": "Wooded hill on Lake Texcoco where the Mexica stayed until driven out about 1299.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "valley-of-mexico"
+   }
+  ]
+ },
+ {
+  "key": "moundville",
+  "type": "place",
+  "title": "Moundville",
+  "time": "c.1120..",
+  "summary": "Mississippian town on the Black Warrior river with 29 platform mounds around a plaza.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mississippi-valley"
+   }
+  ]
+ },
+ {
+  "key": "etowah",
+  "type": "place",
+  "title": "Etowah",
+  "time": "c.1000..",
+  "summary": "Mississippian mound town in the Georgia hills.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mississippi-valley"
+   }
+  ]
+ },
+ {
+  "key": "kuelap",
+  "type": "place",
+  "title": "Kuélap",
+  "time": "c.500..",
+  "summary": "Walled hill settlement of the Chachapoya.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "andes"
+   }
+  ]
+ },
+ {
+  "key": "tunis",
+  "type": "place",
+  "title": "Tunis",
+  "time": "c.-400..",
+  "summary": "City on the lake of Tunis near ruined Carthage, capital of the Hafsids.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "ifriqiya"
+   }
+  ]
+ },
+ {
+  "key": "chiang-mai",
+  "type": "place",
+  "title": "Chiang Mai",
+  "time": "1296..",
+  "summary": "'New city' founded by Mangrai in 1296 as the capital of Lan Na.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "athens-duchy-seat",
+  "type": "place",
+  "title": "Thebes (Frankish)",
+  "time": "-20000..",
+  "summary": "Seat of the de la Roche dukes of Athens and Thebes.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "boeotia"
+   }
+  ]
  }
 ]
