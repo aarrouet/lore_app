@@ -7261,7 +7261,7 @@
   "key": "goryeo",
   "type": "state",
   "title": "Goryeo",
-  "time": "918-07-30..1392",
+  "time": "918-07-30..1392-08-12",
   "summary": "Korean kingdom founded by Wang Geon, which reunited the peninsula in 936 and gave Korea its name.",
   "importance": 8,
   "fields": {
@@ -8624,7 +8624,7 @@
   "key": "second-bulgarian-empire",
   "type": "state",
   "title": "Second Bulgarian Empire",
-  "time": "1185-10..1396",
+  "time": "1185-10..1393-07-25",
   "summary": "Bulgarian state restored by the brothers Peter and Asen after their rising against Byzantium.",
   "importance": 7,
   "fields": {
@@ -8952,7 +8952,7 @@
   "key": "kamakura-shogunate",
   "type": "state",
   "title": "Kamakura shogunate",
-  "time": "1185..1333",
+  "time": "1185..1333-07-12",
   "summary": "Warrior government founded by Minamoto no Yoritomo at Kamakura, shogun from 1192.",
   "importance": 8,
   "fields": {
@@ -9174,7 +9174,7 @@
   "key": "yuan-dynasty",
   "type": "state",
   "title": "Yuan dynasty",
-  "time": "1271-12-25..1368",
+  "time": "1271-12-25..1368-09-17",
   "summary": "Kublai Khan's Chinese dynasty, which conquered the Song and ruled all China.",
   "importance": 9,
   "fields": {
@@ -9228,7 +9228,7 @@
   "key": "ilkhanate",
   "type": "state",
   "title": "Ilkhanate",
-  "time": "1256..1335",
+  "time": "1256..1335-12-08",
   "summary": "Mongol state of Hülegü and his descendants in Iran, Iraq and Anatolia.",
   "importance": 8,
   "fields": {
@@ -9509,7 +9509,7 @@
   "key": "kingdom-of-serbia",
   "type": "state",
   "title": "Kingdom of Serbia",
-  "time": "1217..1346",
+  "time": "1217..1346-04-23",
   "summary": "The Nemanjić kingdom from Stefan's coronation in 1217.",
   "importance": 7,
   "fields": {
@@ -9532,7 +9532,7 @@
   "key": "galicia-volhynia-state",
   "type": "state",
   "title": "Kingdom of Galicia-Volhynia",
-  "time": "1199..1349",
+  "time": "1199..1349-09",
   "summary": "South-western Rus' state united by Roman Mstislavich and made a kingdom by Daniel.",
   "importance": 6,
   "fields": {
@@ -9571,6 +9571,12 @@
      "value": {
       "entry": "kernave"
      }
+    },
+    {
+     "value": {
+      "entry": "vilnius"
+     },
+     "time": "c.1323.."
     }
    ],
    "government_type": {
@@ -9585,7 +9591,7 @@
   "key": "armenian-kingdom-of-cilicia",
   "type": "state",
   "title": "Armenian Kingdom of Cilicia",
-  "time": "1198-01-13..1375",
+  "time": "1198-01-13..1375-04-21",
   "summary": "Armenian kingdom of the Rubenids and Hethumids in Cilicia, ally of the crusaders and the Mongols.",
   "importance": 6,
   "fields": {
@@ -9960,7 +9966,21 @@
    },
    "religion": {
     "entry": "sunni-islam"
-   }
+   },
+   "capital": [
+    {
+     "value": {
+      "entry": "bursa"
+     },
+     "time": "1326-04-14..c.1369"
+    },
+    {
+     "value": {
+      "entry": "adrianople"
+     },
+     "time": "c.1369.."
+    }
+   ]
   }
  },
  {
@@ -10043,6 +10063,831 @@
    },
    "religion": {
     "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "republic-of-florence",
+  "type": "city-state",
+  "title": "Republic of Florence",
+  "time": "c.1115..1532",
+  "summary": "Commune of Florence, ruled by its guilds and priors, banker of Europe and home of Dante, Giotto, Petrarch and Boccaccio.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "florence"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "italian-commune"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "visconti-milan",
+  "type": "state",
+  "title": "Lordship of Milan (Visconti)",
+  "time": "1277..1447-08-22",
+  "summary": "Signoria of the Visconti over Milan and Lombardy, raised to a duchy by King Wenceslaus in 1395.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mediolanum"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "kalmar-union",
+  "type": "state",
+  "title": "Kalmar Union",
+  "time": "1397-06-25..1523-06-16",
+  "summary": "Union of Denmark, Norway and Sweden under one king, created by Queen Margaret with the coronation of Eric of Pomerania at Kalmar.",
+  "importance": 7,
+  "fields": {
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "serbian-empire",
+  "type": "state",
+  "title": "Serbian Empire",
+  "time": "1346-04-24..1371-12-12",
+  "summary": "Empire of Stefan Dušan, crowned emperor of the Serbs and Greeks at Skopje, which held Macedonia, Albania, Epirus and Thessaly.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "skopje"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "moravian-serbia",
+  "type": "state",
+  "title": "Moravian Serbia",
+  "time": "1371..1402",
+  "summary": "Principality of Prince Lazar in the Morava valley, the largest Serbian state after the empire broke up.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "bosnia-state",
+  "type": "state",
+  "title": "Banate and Kingdom of Bosnia",
+  "time": "c.1154..1463-06",
+  "summary": "Bosnian state of the Kotromanić bans, made a kingdom by Tvrtko I in 1377.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "feudal-kingship"
+   }
+  }
+ },
+ {
+  "key": "principality-of-wallachia",
+  "type": "state",
+  "title": "Principality of Wallachia",
+  "time": "c.1310..1859",
+  "summary": "Romanian principality between the Carpathians and the Danube, independent of Hungary after Posada (1330).",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "curtea-de-arges"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "principality-of-moldavia",
+  "type": "state",
+  "title": "Principality of Moldavia",
+  "time": "c.1346..1859",
+  "summary": "Romanian principality east of the Carpathians, independent of Hungary under Bogdan I.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "suceava"
+     },
+     "time": "c.1388.."
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "despotate-of-the-morea",
+  "type": "state",
+  "title": "Despotate of the Morea",
+  "time": "1349..1460",
+  "summary": "Byzantine appanage of the Peloponnese ruled from Mistra by sons of the emperors.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "mistra"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "tsardom-of-vidin",
+  "type": "state",
+  "title": "Tsardom of Vidin",
+  "time": "1356..1396-09",
+  "summary": "Bulgarian realm of Ivan Sratsimir, split from Tarnovo.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vidin"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "feudal-kingship"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "grand-principality-of-moscow",
+  "type": "state",
+  "title": "Grand Principality of Moscow",
+  "time": "c.1263..1547-01-26",
+  "summary": "Rus' principality of Daniel's descendants, which won the patent for the grand principality of Vladimir from the khans and gathered the Rus' lands.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "moscow"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "princely-rule"
+   },
+   "religion": {
+    "entry": "eastern-orthodox-church"
+   }
+  }
+ },
+ {
+  "key": "hospitaller-rhodes",
+  "type": "state",
+  "title": "Knights Hospitaller of Rhodes",
+  "time": "1310-08-23..1522-12-31",
+  "summary": "State of the Knights of St John on Rhodes and the Dodecanese, a Christian outpost against the Turks.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "rhodes-castle"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "military-order-rule"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "old-swiss-confederacy",
+  "type": "state",
+  "title": "Old Swiss Confederacy",
+  "time": "1291-08..1798",
+  "summary": "League of the forest cantons Uri, Schwyz and Unterwalden, joined by Lucerne, Zürich, Glarus, Zug and Bern by 1353, which defeated the Habsburgs.",
+  "importance": 6,
+  "fields": {
+   "government_type": {
+    "entry": "swiss-confederation"
+   },
+   "religion": {
+    "entry": "nicene-church"
+   }
+  }
+ },
+ {
+  "key": "jalayirid-sultanate",
+  "type": "state",
+  "title": "Jalayirid Sultanate",
+  "time": "1336..1432",
+  "summary": "Mongol successor state of the Ilkhanate in Iraq and Azerbaijan.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "baghdad"
+     },
+     "time": "1336..1360"
+    },
+    {
+     "value": {
+      "entry": "tabriz"
+     },
+     "time": "1360.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "muzaffarid-state",
+  "type": "state",
+  "title": "Muzaffarids",
+  "time": "1314..1393",
+  "summary": "Arab-descended dynasty of Yazd, Kerman and Fars, patrons of Hafez, destroyed by Timur.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "shiraz"
+     },
+     "time": "1353.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "timurid-empire",
+  "type": "state",
+  "title": "Timurid Empire",
+  "time": "1370-04-17..1507",
+  "summary": "Empire of Timur, who ruled from Samarkand as emir in the name of puppet Chinggisid khans and conquered from Delhi to Anatolia.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "maracanda"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "northern-yuan",
+  "type": "state",
+  "title": "Northern Yuan",
+  "time": "1368-09-18..1635",
+  "summary": "The Yuan court in Mongolia after its flight from Dadu.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "shangdu"
+     },
+     "time": "1368-09-18..1369-06"
+    },
+    {
+     "value": {
+      "entry": "karakorum"
+     },
+     "time": "1371.."
+    }
+   ],
+   "government_type": {
+    "entry": "mongol-ulus-system"
+   }
+  }
+ },
+ {
+  "key": "ming-dynasty",
+  "type": "state",
+  "title": "Ming dynasty",
+  "time": "1368-01-31..1644-04-25",
+  "summary": "Chinese dynasty founded by Zhu Yuanzhang, the Hongwu emperor, after the Red Turban rebellions drove out the Yuan.",
+  "importance": 10,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "jinling"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "ming-imperial-state"
+   },
+   "religion": {
+    "entry": "neo-confucianism"
+   }
+  }
+ },
+ {
+  "key": "song-red-turban",
+  "type": "state",
+  "title": "Red Turban Song",
+  "time": "1355..1367-01",
+  "summary": "Rebel state of the Red Turbans, which proclaimed Han Lin'er emperor of a restored Song.",
+  "importance": 4
+ },
+ {
+  "key": "chen-han",
+  "type": "state",
+  "title": "Chen Han",
+  "time": "1360..1364-03",
+  "summary": "Rebel state of Chen Youliang on the middle Yangtze.",
+  "importance": 4
+ },
+ {
+  "key": "kingdom-of-wu-zhang",
+  "type": "state",
+  "title": "Wu of Zhang Shicheng",
+  "time": "1354..1367-10-09",
+  "summary": "Salt-smuggler Zhang Shicheng's state in the rich lower Yangtze, centred on Suzhou.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "suzhou"
+     },
+     "time": "1356.."
+    }
+   ]
+  }
+ },
+ {
+  "key": "ashikaga-shogunate",
+  "type": "state",
+  "title": "Ashikaga shogunate",
+  "time": "1338..1573",
+  "summary": "Military government of the Ashikaga shōguns in Kyoto's Muromachi district.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "heian-kyo"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "kamakura-bakufu"
+   }
+  }
+ },
+ {
+  "key": "joseon",
+  "type": "state",
+  "title": "Joseon",
+  "time": "1392-08-13..1897-10-13",
+  "summary": "Korean kingdom founded by the general Yi Seong-gye, which made Neo-Confucianism the creed of the state.",
+  "importance": 9,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "gaeseong"
+     },
+     "time": "1392-08-13..1394"
+    },
+    {
+     "value": {
+      "entry": "hanseong"
+     },
+     "time": "1394.."
+    }
+   ],
+   "government_type": {
+    "entry": "confucian-monarchy"
+   },
+   "religion": {
+    "entry": "neo-confucianism"
+   }
+  }
+ },
+ {
+  "key": "bahmani-sultanate",
+  "type": "state",
+  "title": "Bahmani Sultanate",
+  "time": "1347-08-11..1527",
+  "summary": "Deccan sultanate founded by rebel amirs of Muhammad bin Tughluq.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "gulbarga"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "vijayanagara-empire",
+  "type": "state",
+  "title": "Vijayanagara Empire",
+  "time": "1336..1646",
+  "summary": "South Indian Hindu empire founded by the brothers Harihara and Bukka on the Tungabhadra.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "vijayanagara"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "shaivism"
+   }
+  }
+ },
+ {
+  "key": "bengal-sultanate",
+  "type": "state",
+  "title": "Bengal Sultanate",
+  "time": "1352..1576",
+  "summary": "Independent sultanate of Bengal founded by Shamsuddin Ilyas Shah.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pandua"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "shah-mir-sultanate",
+  "type": "state",
+  "title": "Shah Mir Sultanate of Kashmir",
+  "time": "1339..1561",
+  "summary": "Muslim sultanate of Kashmir founded by Shah Mir.",
+  "importance": 5,
+  "fields": {
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "madurai-sultanate",
+  "type": "state",
+  "title": "Madurai Sultanate",
+  "time": "1335..1378",
+  "summary": "Short-lived sultanate of the Tamil country, broken away from Delhi.",
+  "importance": 4,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "madurai"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "aydinid-beylik",
+  "type": "state",
+  "title": "Aydinid beylik",
+  "time": "1308..1426",
+  "summary": "Turkmen principality of western Anatolia whose fleets raided the Aegean.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "karamanid-beylik",
+  "type": "state",
+  "title": "Karamanid beylik",
+  "time": "c.1250..1487",
+  "summary": "Turkmen principality of south-central Anatolia, heir to the Seljuks of Konya and rival of the Ottomans.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "iconium"
+     },
+     "time": "c.1320.."
+    }
+   ],
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "ayutthaya-kingdom",
+  "type": "state",
+  "title": "Ayutthaya Kingdom",
+  "time": "1351-03-12..1767-04-07",
+  "summary": "Siamese kingdom founded by Ramathibodi I on an island in the Chao Phraya.",
+  "importance": 8,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ayutthaya"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "lan-xang",
+  "type": "state",
+  "title": "Lan Xang",
+  "time": "1353..1707",
+  "summary": "Lao 'kingdom of a million elephants' founded by Fa Ngum.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "luang-prabang"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "ava-kingdom",
+  "type": "state",
+  "title": "Ava Kingdom",
+  "time": "1364..1555",
+  "summary": "Burmese kingdom of Upper Burma founded by Thado Minbya.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "ava"
+     },
+     "time": "1365.."
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "hanthawaddy",
+  "type": "state",
+  "title": "Hanthawaddy (Ramanya)",
+  "time": "1287..1539",
+  "summary": "Mon kingdom of Lower Burma, ruled from Martaban and from 1369 from Pegu.",
+  "importance": 5,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "pegu"
+     },
+     "time": "1369.."
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   },
+   "religion": {
+    "entry": "theravada"
+   }
+  }
+ },
+ {
+  "key": "malacca-sultanate",
+  "type": "state",
+  "title": "Malacca Sultanate",
+  "time": "c.1400..1511-09-03",
+  "summary": "Port kingdom founded by the Palembang prince Parameswara on the Strait of Malacca.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "malacca"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "magadhan-monarchy"
+   }
+  }
+ },
+ {
+  "key": "ifat-sultanate",
+  "type": "state",
+  "title": "Ifat Sultanate",
+  "time": "c.1285..1415",
+  "summary": "Muslim sultanate of the Walashma dynasty in the eastern Shewan highlands, rival of the Ethiopian empire.",
+  "importance": 4,
+  "fields": {
+   "government_type": {
+    "entry": "emirate-government"
+   },
+   "religion": {
+    "entry": "sunni-islam"
+   }
+  }
+ },
+ {
+  "key": "tenochtitlan-state",
+  "type": "city-state",
+  "title": "Tenochtitlan (Mexica)",
+  "time": "c.1325..1521-08-23",
+  "summary": "Island city of the Mexica on Lake Texcoco, at first a tributary of the Tepanecs of Azcapotzalco.",
+  "importance": 7,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tenochtitlan"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "central-mexican-religion"
+   }
+  }
+ },
+ {
+  "key": "azcapotzalco-state",
+  "type": "city-state",
+  "title": "Azcapotzalco (Tepanec)",
+  "time": "c.1250..1428",
+  "summary": "Tepanec city that dominated the Valley of Mexico under Tezozomoc.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "azcapotzalco"
+     }
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
+   },
+   "religion": {
+    "entry": "central-mexican-religion"
+   }
+  }
+ },
+ {
+  "key": "tarascan-state",
+  "type": "state",
+  "title": "Tarascan State",
+  "time": "c.1325..1530",
+  "summary": "Purépecha state of Michoacán built by Tariácuri around Lake Pátzcuaro.",
+  "importance": 6,
+  "fields": {
+   "capital": [
+    {
+     "value": {
+      "entry": "tzintzuntzan"
+     },
+     "time": "c.1400.."
+    }
+   ],
+   "government_type": {
+    "entry": "city-kingship"
    }
   }
  }

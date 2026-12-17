@@ -20850,5 +20850,2382 @@
     "key": "boeotia"
    }
   ]
+ },
+ {
+  "key": "wallachia",
+  "type": "place",
+  "title": "Wallachia",
+  "time": "-20000..",
+  "summary": "Land between the southern Carpathians and the lower Danube, a principality from about 1330.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Țara Românească"
+   }
+  ],
+  "parents": [
+   {
+    "key": "moesia"
+   }
+  ]
+ },
+ {
+  "key": "moldavia",
+  "type": "place",
+  "title": "Moldavia",
+  "time": "-20000..",
+  "summary": "Land east of the Carpathians on the Siret and Prut, a principality from about 1359.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "bosnia",
+  "type": "place",
+  "title": "Bosnia",
+  "time": "-20000..",
+  "summary": "Mountain land of the upper Bosna, a banate and from 1377 a kingdom.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "albania-region",
+  "type": "place",
+  "title": "Albania (Arbanon)",
+  "time": "-20000..",
+  "summary": "Mountains and coast between Epirus and Zeta, home of the Albanians.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "illyria"
+   }
+  ]
+ },
+ {
+  "key": "crimea",
+  "type": "place",
+  "title": "Crimea",
+  "time": "-20000..",
+  "summary": "Peninsula on the Black Sea with the Genoese colony of Caffa and the Horde's town of Solkhat.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "gascony",
+  "type": "place",
+  "title": "Gascony",
+  "time": "-20000..",
+  "summary": "South-western France around Bordeaux, the last French land held by the English kings.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "aquitaine"
+   }
+  ]
+ },
+ {
+  "key": "picardy",
+  "type": "place",
+  "title": "Picardy",
+  "time": "-20000..",
+  "summary": "Open country of northern France on the Somme.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "champagne",
+  "type": "place",
+  "title": "Champagne",
+  "time": "-20000..",
+  "summary": "County east of Paris famous for its fairs, joined to the crown in 1314.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "swiss-forest-cantons",
+  "type": "place",
+  "title": "Forest cantons (Uri, Schwyz, Unterwalden)",
+  "time": "-20000..",
+  "summary": "Alpine valleys around Lake Lucerne whose communities allied in 1291 and beat the Habsburgs.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "alps"
+   }
+  ]
+ },
+ {
+  "key": "holland",
+  "type": "place",
+  "title": "Holland",
+  "time": "-20000..",
+  "summary": "Low-lying county on the North Sea with towns such as Dordrecht, Haarlem and Leiden.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "frisia"
+   }
+  ]
+ },
+ {
+  "key": "brandenburg",
+  "type": "place",
+  "title": "Brandenburg",
+  "time": "-20000..",
+  "summary": "March east of the Elbe, an electorate from 1356.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "masovia",
+  "type": "place",
+  "title": "Masovia",
+  "time": "-20000..",
+  "summary": "Polish duchy on the middle Vistula around Płock and Warsaw.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "muscovy",
+  "type": "place",
+  "title": "Moscow principality",
+  "time": "-20000..",
+  "summary": "Lands of the princes of Moscow between the Oka and the upper Volga.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "anatolian-beyliks",
+  "type": "place",
+  "title": "Western Anatolia",
+  "time": "-20000..",
+  "summary": "Coastal lands of Aydın, Saruhan, Menteşe, Karesi and Germiyan.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "anatolia"
+   }
+  ]
+ },
+ {
+  "key": "hormuz-region",
+  "type": "place",
+  "title": "Hormuz",
+  "time": "-20000..",
+  "summary": "Island and strait at the mouth of the Gulf, the great port of the Indian Ocean trade.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "persis"
+   }
+  ]
+ },
+ {
+  "key": "moghulistan-steppe",
+  "type": "place",
+  "title": "Moghulistan",
+  "time": "-20000..",
+  "summary": "Steppe of the Ili and Issyk Kul ruled by the eastern Chagatai khans.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "central-asia"
+   }
+  ]
+ },
+ {
+  "key": "ma-bar",
+  "type": "place",
+  "title": "Ma'bar (Coromandel)",
+  "time": "-20000..",
+  "summary": "Coromandel coast around Madurai, a sultanate 1335-1378.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "south-india"
+   }
+  ]
+ },
+ {
+  "key": "kampili",
+  "type": "place",
+  "title": "Kampili",
+  "time": "-20000..",
+  "summary": "Small kingdom on the Tungabhadra, ancestor of Vijayanagara.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "karnataka"
+   }
+  ]
+ },
+ {
+  "key": "chinese-north-china",
+  "type": "place",
+  "title": "Hebei",
+  "time": "-20000..",
+  "summary": "North China plain around Dadu and Baoding.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "yoshino-mountains",
+  "type": "place",
+  "title": "Yoshino",
+  "time": "-20000..",
+  "summary": "Mountains south of Nara where Emperor Go-Daigo set up the Southern Court.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "ayutthaya-region",
+  "type": "place",
+  "title": "Lower Chao Phraya",
+  "time": "-20000..",
+  "summary": "Delta plain of central Siam around Ayutthaya, Lopburi and Suphanburi.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "lan-xang-region",
+  "type": "place",
+  "title": "Middle Mekong (Lan Xang)",
+  "time": "-20000..",
+  "summary": "Upper and middle Mekong around Luang Prabang.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "southeast-asia"
+   }
+  ]
+ },
+ {
+  "key": "upper-burma",
+  "type": "place",
+  "title": "Upper Burma",
+  "time": "-20000..",
+  "summary": "Dry zone of the middle Irrawaddy around Ava, Pinya and Sagaing.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "irrawaddy-valley"
+   }
+  ]
+ },
+ {
+  "key": "lower-burma",
+  "type": "place",
+  "title": "Lower Burma (Ramanya)",
+  "time": "-20000..",
+  "summary": "Mon land of the Irrawaddy delta around Pegu and Martaban.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "irrawaddy-valley"
+   }
+  ]
+ },
+ {
+  "key": "mexican-lake",
+  "type": "place",
+  "title": "Lake Texcoco",
+  "time": "-20000..",
+  "summary": "Shallow lake in the Valley of Mexico with Tenochtitlan on an island.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "valley-of-mexico"
+   }
+  ]
+ },
+ {
+  "key": "songhai-region",
+  "type": "place",
+  "title": "Songhai",
+  "time": "-20000..",
+  "summary": "Middle Niger downstream of the bend, around Gao.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "sahel"
+   }
+  ]
+ },
+ {
+  "key": "adal-region",
+  "type": "place",
+  "title": "Ifat and Adal",
+  "time": "-20000..",
+  "summary": "Muslim lands east of Shewa toward Zeila.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "aksum-highlands"
+   }
+  ]
+ },
+ {
+  "key": "bannockburn",
+  "type": "place",
+  "title": "Bannockburn",
+  "time": "-20000..",
+  "summary": "Field below Stirling where Robert the Bruce routed Edward II in 1314.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "stirling-castle",
+  "type": "place",
+  "title": "Stirling Castle",
+  "time": "-20000..",
+  "summary": "Royal castle on a crag commanding the crossing of the Forth.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "halidon-hill",
+  "type": "place",
+  "title": "Halidon Hill",
+  "time": "-20000..",
+  "summary": "Hill above Berwick where Edward III's archers beat the Scots in 1333.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "berwick",
+  "type": "place",
+  "title": "Berwick-upon-Tweed",
+  "time": "c.900..",
+  "summary": "Border port on the Tweed that changed hands thirteen times between England and Scotland.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "nevilles-cross",
+  "type": "place",
+  "title": "Neville's Cross",
+  "time": "-20000..",
+  "summary": "Field outside Durham where David II of Scotland was captured in 1346.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "otterburn",
+  "type": "place",
+  "title": "Otterburn",
+  "time": "-20000..",
+  "summary": "Moorland where the Scots beat Henry Percy by moonlight in 1388.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "northumbria-region"
+   }
+  ]
+ },
+ {
+  "key": "arbroath",
+  "type": "place",
+  "title": "Arbroath Abbey",
+  "time": "1178..",
+  "summary": "Abbey where the Scottish barons' letter to the pope was sealed in 1320.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "smithfield",
+  "type": "place",
+  "title": "Smithfield",
+  "time": "-20000..",
+  "summary": "Open field outside London's walls where Wat Tyler was killed in 1381.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "londinium"
+   }
+  ]
+ },
+ {
+  "key": "berkeley-castle",
+  "type": "place",
+  "title": "Berkeley Castle",
+  "time": "c.1117..",
+  "summary": "Castle where Edward II was imprisoned and died in 1327.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "lutterworth",
+  "type": "place",
+  "title": "Lutterworth",
+  "time": "-20000..",
+  "summary": "Leicestershire parish of John Wycliffe.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "windsor-castle",
+  "type": "place",
+  "title": "Windsor Castle",
+  "time": "c.1070..",
+  "summary": "Royal castle on the Thames, seat of the Order of the Garter.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "kenilworth",
+  "type": "place",
+  "title": "Kenilworth Castle",
+  "time": "c.1120..",
+  "summary": "Great castle of the earls of Lancaster in Warwickshire.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mercia-region"
+   }
+  ]
+ },
+ {
+  "key": "winchester-college",
+  "type": "place",
+  "title": "Winchester College",
+  "time": "1382..",
+  "summary": "School founded by William of Wykeham in 1382.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "wessex-region"
+   }
+  ]
+ },
+ {
+  "key": "bordeaux",
+  "type": "place",
+  "title": "Bordeaux",
+  "time": "c.-300..",
+  "summary": "Wine port on the Garonne, capital of English Gascony.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Burdigala"
+   }
+  ],
+  "parents": [
+   {
+    "key": "gascony"
+   }
+  ]
+ },
+ {
+  "key": "crecy",
+  "type": "place",
+  "title": "Crécy",
+  "time": "-20000..",
+  "summary": "Field in Ponthieu where Edward III's archers destroyed the French army in 1346.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "picardy"
+   }
+  ]
+ },
+ {
+  "key": "calais",
+  "type": "place",
+  "title": "Calais",
+  "time": "c.1000..",
+  "summary": "Channel port taken by Edward III after an eleven-month siege in 1347 and held by England until 1558.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "picardy"
+   }
+  ]
+ },
+ {
+  "key": "sluys",
+  "type": "place",
+  "title": "Sluys",
+  "time": "-20000..",
+  "summary": "Flemish harbour where the English fleet destroyed the French in 1340.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "flanders"
+   }
+  ]
+ },
+ {
+  "key": "poitiers-field",
+  "type": "place",
+  "title": "Poitiers (Maupertuis)",
+  "time": "-20000..",
+  "summary": "Field near Poitiers where the Black Prince captured King John II in 1356.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "aquitaine"
+   }
+  ]
+ },
+ {
+  "key": "bretigny",
+  "type": "place",
+  "title": "Brétigny",
+  "time": "-20000..",
+  "summary": "Village near Chartres where the treaty of 1360 was agreed.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "gaul"
+   }
+  ]
+ },
+ {
+  "key": "auray",
+  "type": "place",
+  "title": "Auray",
+  "time": "-20000..",
+  "summary": "Battlefield where John of Montfort won the Breton succession in 1364.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "brittany"
+   }
+  ]
+ },
+ {
+  "key": "cocherel",
+  "type": "place",
+  "title": "Cocherel",
+  "time": "-20000..",
+  "summary": "Field on the Eure where Du Guesclin beat the Navarrese in 1364.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "normandy"
+   }
+  ]
+ },
+ {
+  "key": "la-rochelle",
+  "type": "place",
+  "title": "La Rochelle",
+  "time": "c.1000..",
+  "summary": "Atlantic port off which the Castilian fleet destroyed an English fleet in 1372.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "aquitaine"
+   }
+  ]
+ },
+ {
+  "key": "meaux",
+  "type": "place",
+  "title": "Meaux",
+  "time": "c.-50..",
+  "summary": "Town on the Marne where the Jacquerie was crushed in 1358.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "champagne"
+   }
+  ]
+ },
+ {
+  "key": "roosebeke",
+  "type": "place",
+  "title": "Roosebeke",
+  "time": "-20000..",
+  "summary": "Field where the French royal army crushed the Flemish townsmen of Philip van Artevelde in 1382.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "flanders"
+   }
+  ]
+ },
+ {
+  "key": "cassel",
+  "type": "place",
+  "title": "Cassel",
+  "time": "-20000..",
+  "summary": "Hill where Philip VI crushed the Flemish peasants in 1328.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "flanders"
+   }
+  ]
+ },
+ {
+  "key": "palais-des-papes",
+  "type": "place",
+  "title": "Palace of the Popes",
+  "time": "1335..",
+  "summary": "Gothic fortress-palace built by Benedict XII and Clement VI at Avignon.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "avignon"
+   }
+  ]
+ },
+ {
+  "key": "pont-saint-benezet",
+  "type": "place",
+  "title": "Pont Saint-Bénézet",
+  "time": "1185..",
+  "summary": "Bridge of Avignon over the Rhône.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "avignon"
+   }
+  ]
+ },
+ {
+  "key": "vincennes",
+  "type": "place",
+  "title": "Château de Vincennes",
+  "time": "1337..",
+  "summary": "Royal castle with the tallest keep in Europe, finished by Charles V.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lutetia"
+   }
+  ]
+ },
+ {
+  "key": "bastille",
+  "type": "place",
+  "title": "Bastille Saint-Antoine",
+  "time": "1370..",
+  "summary": "Fortress built by Charles V to guard the eastern gate of Paris.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lutetia"
+   }
+  ]
+ },
+ {
+  "key": "ghent",
+  "type": "place",
+  "title": "Ghent",
+  "time": "c.650..",
+  "summary": "Great cloth town of Flanders, ruled by its weavers under the Arteveldes.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "flanders"
+   }
+  ]
+ },
+ {
+  "key": "rio-salado",
+  "type": "place",
+  "title": "Río Salado",
+  "time": "-20000..",
+  "summary": "River near Tarifa where Alfonso XI and Afonso IV defeated the Marinids and Granadans in 1340.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "al-andalus-south"
+   }
+  ]
+ },
+ {
+  "key": "algeciras",
+  "type": "place",
+  "title": "Algeciras",
+  "time": "711..",
+  "summary": "Port on the Strait taken by Alfonso XI after a two-year siege in 1344.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "al-andalus-south"
+   }
+  ]
+ },
+ {
+  "key": "gibraltar",
+  "type": "place",
+  "title": "Gibraltar",
+  "time": "-20000..",
+  "summary": "Rock on the Strait, besieged repeatedly in the fourteenth century.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "al-andalus-south"
+   }
+  ]
+ },
+ {
+  "key": "najera",
+  "type": "place",
+  "title": "Nájera",
+  "time": "-20000..",
+  "summary": "Battlefield in La Rioja where the Black Prince won for Pedro the Cruel in 1367.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "castile"
+   }
+  ]
+ },
+ {
+  "key": "montiel",
+  "type": "place",
+  "title": "Montiel",
+  "time": "-20000..",
+  "summary": "Castle where Henry of Trastámara killed his half-brother Pedro in 1369.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "castile"
+   }
+  ]
+ },
+ {
+  "key": "aljubarrota",
+  "type": "place",
+  "title": "Aljubarrota",
+  "time": "-20000..",
+  "summary": "Field where John I of Portugal and Nun'Álvares Pereira beat the Castilians in 1385.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "portugal-region"
+   }
+  ]
+ },
+ {
+  "key": "batalha-monastery",
+  "type": "place",
+  "title": "Batalha Monastery",
+  "time": "1386..",
+  "summary": "Dominican monastery built to give thanks for Aljubarrota.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "portugal-region"
+   }
+  ]
+ },
+ {
+  "key": "castel-sant-angelo",
+  "type": "place",
+  "title": "Castel Sant'Angelo",
+  "time": "139..",
+  "summary": "Hadrian's tomb turned into the papal fortress.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "rome"
+   }
+  ]
+ },
+ {
+  "key": "chioggia",
+  "type": "place",
+  "title": "Chioggia",
+  "time": "c.600..",
+  "summary": "Lagoon town whose capture by Genoa and recapture by Venice decided the war of 1378-1381.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "altopascio",
+  "type": "place",
+  "title": "Altopascio",
+  "time": "-20000..",
+  "summary": "Field where Castruccio Castracani beat Florence in 1325.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "tuscany"
+   }
+  ]
+ },
+ {
+  "key": "palazzo-vecchio",
+  "type": "place",
+  "title": "Palazzo Vecchio",
+  "time": "1299..",
+  "summary": "Town hall of the Florentine republic.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "florence"
+   }
+  ]
+ },
+ {
+  "key": "florence-cathedral",
+  "type": "place",
+  "title": "Florence Cathedral",
+  "time": "1296..",
+  "summary": "Santa Maria del Fiore, begun by Arnolfo di Cambio, with Giotto's bell tower.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "florence"
+   }
+  ]
+ },
+ {
+  "key": "scrovegni-chapel",
+  "type": "place",
+  "title": "Scrovegni Chapel",
+  "time": "1305..",
+  "summary": "Chapel painted by Giotto with the life of Christ and the Virgin.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "padua"
+   }
+  ]
+ },
+ {
+  "key": "doges-palace",
+  "type": "place",
+  "title": "Doge's Palace",
+  "time": "1340..",
+  "summary": "Gothic palace of the doge and the councils of Venice, rebuilt from 1340.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "venice"
+   }
+  ]
+ },
+ {
+  "key": "milan-cathedral",
+  "type": "place",
+  "title": "Milan Cathedral",
+  "time": "1386..",
+  "summary": "Great Gothic cathedral begun under Gian Galeazzo Visconti.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mediolanum"
+   }
+  ]
+ },
+ {
+  "key": "certosa-di-pavia",
+  "type": "place",
+  "title": "Pavia",
+  "time": "c.-100..",
+  "summary": "Lombard city of the Visconti court and university.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lombardy"
+   }
+  ]
+ },
+ {
+  "key": "morgarten",
+  "type": "place",
+  "title": "Morgarten",
+  "time": "-20000..",
+  "summary": "Pass by Lake Ägeri where the men of Schwyz ambushed the Habsburg knights in 1315.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "swiss-forest-cantons"
+   }
+  ]
+ },
+ {
+  "key": "sempach",
+  "type": "place",
+  "title": "Sempach",
+  "time": "-20000..",
+  "summary": "Field where the Swiss killed Duke Leopold III of Austria in 1386.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "swiss-forest-cantons"
+   }
+  ]
+ },
+ {
+  "key": "laupen",
+  "type": "place",
+  "title": "Laupen",
+  "time": "-20000..",
+  "summary": "Field near Bern where Bern and the forest cantons beat the nobles in 1339.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "alps"
+   }
+  ]
+ },
+ {
+  "key": "charles-bridge",
+  "type": "place",
+  "title": "Charles Bridge",
+  "time": "1357..",
+  "summary": "Stone bridge over the Vltava begun by Charles IV.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "prague"
+   }
+  ]
+ },
+ {
+  "key": "st-vitus-cathedral",
+  "type": "place",
+  "title": "St Vitus Cathedral",
+  "time": "1344..",
+  "summary": "Gothic cathedral of Prague begun by Matthias of Arras and Peter Parler.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "prague-castle"
+   }
+  ]
+ },
+ {
+  "key": "karlstejn",
+  "type": "place",
+  "title": "Karlštejn",
+  "time": "1348..",
+  "summary": "Castle built by Charles IV to keep the imperial regalia and relics.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "bohemia"
+   }
+  ]
+ },
+ {
+  "key": "charles-university",
+  "type": "place",
+  "title": "Charles University",
+  "time": "1348..",
+  "summary": "First university of Central Europe, founded by Charles IV in 1348.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "prague"
+   }
+  ]
+ },
+ {
+  "key": "wawel",
+  "type": "place",
+  "title": "Wawel Castle",
+  "time": "c.1000..",
+  "summary": "Royal castle of Kraków, seat and burial place of the Polish kings.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "krakow"
+   }
+  ]
+ },
+ {
+  "key": "vilnius",
+  "type": "place",
+  "title": "Vilnius",
+  "time": "c.1323..",
+  "summary": "Capital of Gediminas, first named in his letters of 1323.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Wilno"
+   },
+   {
+    "name": "Vilna"
+   }
+  ],
+  "parents": [
+   {
+    "key": "lithuania"
+   }
+  ]
+ },
+ {
+  "key": "trakai",
+  "type": "place",
+  "title": "Trakai",
+  "time": "c.1320..",
+  "summary": "Lake castle of Kęstutis and Vytautas.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lithuania"
+   }
+  ]
+ },
+ {
+  "key": "plowce",
+  "type": "place",
+  "title": "Płowce",
+  "time": "-20000..",
+  "summary": "Field where Władysław the Elbow-high fought the Teutonic Knights in 1331.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "germania"
+   }
+  ]
+ },
+ {
+  "key": "vienna-stephansdom",
+  "type": "place",
+  "title": "St Stephen's Cathedral",
+  "time": "1137..",
+  "summary": "Church of Vienna rebuilt in Gothic style by Rudolf IV.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "vienna"
+   }
+  ]
+ },
+ {
+  "key": "heidelberg",
+  "type": "place",
+  "title": "Heidelberg",
+  "time": "1196..",
+  "summary": "Seat of the Count Palatine, with a university from 1386.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "rhine"
+   }
+  ]
+ },
+ {
+  "key": "stralsund",
+  "type": "place",
+  "title": "Stralsund",
+  "time": "1234..",
+  "summary": "Hanseatic town where the peace with Denmark was signed in 1370.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pomerania"
+   }
+  ]
+ },
+ {
+  "key": "rozgonyi",
+  "type": "place",
+  "title": "Rozgony",
+  "time": "-20000..",
+  "summary": "Field where Charles Robert beat the Aba family in 1312.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "pannonian-basin"
+   }
+  ]
+ },
+ {
+  "key": "posada",
+  "type": "place",
+  "title": "Posada",
+  "time": "-20000..",
+  "summary": "Mountain defile where Basarab ambushed Charles Robert in 1330.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "wallachia"
+   }
+  ]
+ },
+ {
+  "key": "curtea-de-arges",
+  "type": "place",
+  "title": "Curtea de Argeș",
+  "time": "c.1300..",
+  "summary": "Early princely seat of Wallachia.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "wallachia"
+   }
+  ]
+ },
+ {
+  "key": "suceava",
+  "type": "place",
+  "title": "Suceava",
+  "time": "c.1380..",
+  "summary": "Seat of the princes of Moldavia.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "moldavia"
+   }
+  ]
+ },
+ {
+  "key": "visegrad",
+  "type": "place",
+  "title": "Visegrád",
+  "time": "c.1250..",
+  "summary": "Royal palace on the Danube bend where the three kings met in 1335.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pannonian-basin"
+   }
+  ]
+ },
+ {
+  "key": "velbazhd",
+  "type": "place",
+  "title": "Velbazhd",
+  "time": "-20000..",
+  "summary": "Field near Kyustendil where Stefan Dečanski crushed the Bulgarians in 1330.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "bulgaria-region"
+   }
+  ]
+ },
+ {
+  "key": "skopje",
+  "type": "place",
+  "title": "Skopje",
+  "time": "c.-100..",
+  "summary": "Town on the Vardar where Stefan Dušan was crowned emperor in 1346.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Scupi"
+   }
+  ],
+  "parents": [
+   {
+    "key": "macedonia"
+   }
+  ]
+ },
+ {
+  "key": "decani-monastery",
+  "type": "place",
+  "title": "Visoki Dečani",
+  "time": "1327..",
+  "summary": "Serbian monastery built by Stefan Dečanski.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "raska"
+   }
+  ]
+ },
+ {
+  "key": "prizren",
+  "type": "place",
+  "title": "Prizren",
+  "time": "c.1000..",
+  "summary": "Town of Dušan's court and burial.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "raska"
+   }
+  ]
+ },
+ {
+  "key": "chernomen",
+  "type": "place",
+  "title": "Chernomen",
+  "time": "-20000..",
+  "summary": "Place on the Maritsa where the Ottomans destroyed the Serbian army in 1371.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Maritsa"
+   }
+  ],
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "kosovo-field",
+  "type": "place",
+  "title": "Kosovo Polje",
+  "time": "-20000..",
+  "summary": "The 'field of blackbirds' where Murad I and Prince Lazar both died in 1389.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "raska"
+   }
+  ]
+ },
+ {
+  "key": "nikopol",
+  "type": "place",
+  "title": "Nicopolis (Nikopol)",
+  "time": "c.600..",
+  "summary": "Danube fortress where Bayezid I destroyed the crusade of 1396.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "bulgaria-region"
+   }
+  ]
+ },
+ {
+  "key": "tarnovo-fort",
+  "type": "place",
+  "title": "Tsarevets",
+  "time": "c.1185..",
+  "summary": "Citadel of the Bulgarian tsars, taken by the Ottomans in 1393.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "tarnovo"
+   }
+  ]
+ },
+ {
+  "key": "vidin",
+  "type": "place",
+  "title": "Vidin",
+  "time": "c.-100..",
+  "summary": "Danube town, seat of the Bulgarian tsardom of Vidin.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "bulgaria-region"
+   }
+  ]
+ },
+ {
+  "key": "gallipoli",
+  "type": "place",
+  "title": "Gallipoli",
+  "time": "c.-500..",
+  "summary": "Town on the Dardanelles, the Ottomans' first European base after the earthquake of 1354.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Kallipolis"
+   }
+  ],
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "didymoteicho",
+  "type": "place",
+  "title": "Didymoteicho",
+  "time": "c.-100..",
+  "summary": "Thracian town, seat of John VI Kantakouzenos and then of the early Ottomans.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "thrace"
+   }
+  ]
+ },
+ {
+  "key": "bursa",
+  "type": "place",
+  "title": "Bursa",
+  "time": "c.-200..",
+  "summary": "City taken by Orhan in 1326, the first Ottoman capital.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Prusa"
+   }
+  ],
+  "parents": [
+   {
+    "key": "bithynia"
+   }
+  ]
+ },
+ {
+  "key": "green-mosque-iznik",
+  "type": "place",
+  "title": "Yeşil Cami (İznik)",
+  "time": "1378..",
+  "summary": "Early Ottoman mosque at Nicaea.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "nicaea"
+   }
+  ]
+ },
+ {
+  "key": "bapheus",
+  "type": "place",
+  "title": "Bapheus",
+  "time": "-20000..",
+  "summary": "Field near Nicomedia where Osman beat a Byzantine army in 1302.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "bithynia"
+   }
+  ]
+ },
+ {
+  "key": "pelekanos",
+  "type": "place",
+  "title": "Pelekanos",
+  "time": "-20000..",
+  "summary": "Field where Orhan beat Andronikos III in 1329.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "bithynia"
+   }
+  ]
+ },
+ {
+  "key": "smyrna",
+  "type": "place",
+  "title": "Smyrna",
+  "time": "c.-1000..",
+  "summary": "Port held by the Aydın beys and taken by the Smyrniote crusade in 1344.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "İzmir"
+   }
+  ],
+  "parents": [
+   {
+    "key": "anatolian-beyliks"
+   }
+  ]
+ },
+ {
+  "key": "chora-church",
+  "type": "place",
+  "title": "Chora church",
+  "time": "c.500..",
+  "summary": "Church in Constantinople restored by Theodore Metochites with mosaics and frescoes.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "byzantium"
+   }
+  ]
+ },
+ {
+  "key": "rhodes-castle",
+  "type": "place",
+  "title": "Palace of the Grand Master (Rhodes)",
+  "time": "1309..",
+  "summary": "Seat of the Hospitallers after their conquest of Rhodes.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "rhodes"
+   }
+  ]
+ },
+ {
+  "key": "famagusta",
+  "type": "place",
+  "title": "Famagusta",
+  "time": "c.700..",
+  "summary": "Rich Cypriot port of the Lusignans, seized by Genoa in 1373.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "cyprus"
+   }
+  ]
+ },
+ {
+  "key": "caffa",
+  "type": "place",
+  "title": "Caffa",
+  "time": "c.1266..",
+  "summary": "Genoese colony in Crimea, whose siege in 1346 is said to have brought the Black Death to Europe.",
+  "importance": 6,
+  "aliases": [
+   {
+    "name": "Feodosia"
+   }
+  ],
+  "parents": [
+   {
+    "key": "crimea"
+   }
+  ]
+ },
+ {
+  "key": "tana",
+  "type": "place",
+  "title": "Tana",
+  "time": "c.1300..",
+  "summary": "Venetian and Genoese trading post at the mouth of the Don.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "tver",
+  "type": "place",
+  "title": "Tver",
+  "time": "c.1135..",
+  "summary": "Rival of Moscow on the upper Volga.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "moscow-kremlin",
+  "type": "place",
+  "title": "Moscow Kremlin",
+  "time": "c.1156..",
+  "summary": "Citadel of Moscow, walled in white stone by Dmitry Donskoy in 1367.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "moscow"
+   }
+  ]
+ },
+ {
+  "key": "trinity-lavra",
+  "type": "place",
+  "title": "Trinity monastery of Saint Sergius",
+  "time": "c.1337..",
+  "summary": "Monastery founded by Sergius of Radonezh in the forest north of Moscow.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "muscovy"
+   }
+  ]
+ },
+ {
+  "key": "kulikovo-field",
+  "type": "place",
+  "title": "Kulikovo field",
+  "time": "-20000..",
+  "summary": "Field on the upper Don where Dmitry of Moscow beat Mamai in 1380.",
+  "importance": 7,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "vozha-river",
+  "type": "place",
+  "title": "Vozha",
+  "time": "-20000..",
+  "summary": "River where Dmitry first beat a Tatar army in 1378.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "nizhny-novgorod",
+  "type": "place",
+  "title": "Nizhny Novgorod",
+  "time": "1221..",
+  "summary": "Town at the meeting of the Oka and the Volga.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "east-slav-lands"
+   }
+  ]
+ },
+ {
+  "key": "new-sarai",
+  "type": "place",
+  "title": "New Sarai (Sarai al-Jadid)",
+  "time": "c.1330..",
+  "summary": "Capital of the Golden Horde under Uzbek and Janibek.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "lower-volga"
+   }
+  ]
+ },
+ {
+  "key": "astrakhan",
+  "type": "place",
+  "title": "Astrakhan (Hajji Tarkhan)",
+  "time": "c.1300..",
+  "summary": "Horde town near the mouth of the Volga, sacked by Timur in 1395.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lower-volga"
+   }
+  ]
+ },
+ {
+  "key": "terek-river",
+  "type": "place",
+  "title": "Terek",
+  "time": "-20000..",
+  "summary": "River of the northern Caucasus where Timur crushed Tokhtamysh in 1395.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "caucasus"
+   }
+  ]
+ },
+ {
+  "key": "kondurcha",
+  "type": "place",
+  "title": "Kondurcha",
+  "time": "-20000..",
+  "summary": "River where Timur beat Tokhtamysh in 1391.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "volga"
+   }
+  ]
+ },
+ {
+  "key": "blue-waters",
+  "type": "place",
+  "title": "Blue Waters (Syniukha)",
+  "time": "-20000..",
+  "summary": "River where Algirdas of Lithuania beat three Tatar beys about 1362.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "vorskla-river",
+  "type": "place",
+  "title": "Vorskla",
+  "time": "-20000..",
+  "summary": "River where Edigu and Temür Qutlugh destroyed Vytautas's army in 1399.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "pontic-steppe"
+   }
+  ]
+ },
+ {
+  "key": "soltaniyeh",
+  "type": "place",
+  "title": "Soltaniyeh",
+  "time": "1302..",
+  "summary": "Capital built by Öljaitü, with his great domed tomb.",
+  "importance": 5,
+  "aliases": [
+   {
+    "name": "Sultaniyya"
+   }
+  ],
+  "parents": [
+   {
+    "key": "media"
+   }
+  ]
+ },
+ {
+  "key": "dome-of-soltaniyeh",
+  "type": "place",
+  "title": "Dome of Soltaniyeh",
+  "time": "1302..",
+  "summary": "Mausoleum of Öljaitü, the largest brick dome in the world.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "soltaniyeh"
+   }
+  ]
+ },
+ {
+  "key": "kesh",
+  "type": "place",
+  "title": "Kesh (Shahrisabz)",
+  "time": "c.-500..",
+  "summary": "Town south of Samarkand, home of Timur, where he built the White Palace.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "transoxiana"
+   }
+  ]
+ },
+ {
+  "key": "gur-e-amir",
+  "type": "place",
+  "title": "Gur-e Amir",
+  "time": "1403..",
+  "summary": "Timurid mausoleum in Samarkand.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "maracanda"
+   }
+  ]
+ },
+ {
+  "key": "bibi-khanym",
+  "type": "place",
+  "title": "Bibi-Khanym mosque",
+  "time": "1399..",
+  "summary": "Great mosque begun by Timur after his Indian campaign.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "maracanda"
+   }
+  ]
+ },
+ {
+  "key": "shah-i-zinda",
+  "type": "place",
+  "title": "Shah-i Zinda",
+  "time": "c.1100..",
+  "summary": "Avenue of tiled mausolea in Samarkand.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "maracanda"
+   }
+  ]
+ },
+ {
+  "key": "isfahan-region-fort",
+  "type": "place",
+  "title": "Isfahan citadel",
+  "time": "-20000..",
+  "summary": "Walls of Isfahan, where Timur built towers of skulls in 1387.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "isfahan"
+   }
+  ]
+ },
+ {
+  "key": "madrasa-sultan-hasan",
+  "type": "place",
+  "title": "Mosque-madrasa of Sultan Hasan",
+  "time": "1356..",
+  "summary": "Huge Mamluk mosque and college below the Cairo citadel.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "cairo"
+   }
+  ]
+ },
+ {
+  "key": "qarawiyyin-bou-inania",
+  "type": "place",
+  "title": "Bou Inania madrasa",
+  "time": "1350..",
+  "summary": "Marinid college of Fez built by Abu Inan.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "fes"
+   }
+  ]
+ },
+ {
+  "key": "tughlaqabad",
+  "type": "place",
+  "title": "Tughlaqabad",
+  "time": "1321..",
+  "summary": "Fortress city of Ghiyath al-Din Tughluq near Delhi.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "delhi"
+   }
+  ]
+ },
+ {
+  "key": "firozabad-delhi",
+  "type": "place",
+  "title": "Firozabad (Feroz Shah Kotla)",
+  "time": "1354..",
+  "summary": "Palace city of Firuz Shah Tughluq, with an Ashokan pillar set on top.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "delhi"
+   }
+  ]
+ },
+ {
+  "key": "gulbarga",
+  "type": "place",
+  "title": "Gulbarga",
+  "time": "c.1000..",
+  "summary": "First capital of the Bahmani sultanate (1347).",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "deccan"
+   }
+  ]
+ },
+ {
+  "key": "vijayanagara",
+  "type": "place",
+  "title": "Vijayanagara (Hampi)",
+  "time": "1336..",
+  "summary": "'City of victory' founded on the Tungabhadra by Harihara and Bukka.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Hampi"
+   }
+  ],
+  "parents": [
+   {
+    "key": "karnataka"
+   }
+  ]
+ },
+ {
+  "key": "virupaksha-temple",
+  "type": "place",
+  "title": "Virupaksha temple",
+  "time": "c.700..",
+  "summary": "Shaiva temple at Hampi, patron god of the Vijayanagara kings.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "vijayanagara"
+   }
+  ]
+ },
+ {
+  "key": "pandua",
+  "type": "place",
+  "title": "Pandua",
+  "time": "c.1300..",
+  "summary": "Capital of the Ilyas Shahi sultans of Bengal.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "bengal"
+   }
+  ]
+ },
+ {
+  "key": "adina-mosque",
+  "type": "place",
+  "title": "Adina Mosque",
+  "time": "1373..",
+  "summary": "Vast mosque of Sikandar Shah of Bengal.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "pandua"
+   }
+  ]
+ },
+ {
+  "key": "kalyan-madurai",
+  "type": "place",
+  "title": "Sultanate of Madurai seat",
+  "time": "1335..",
+  "summary": "Palace of the sultans of Ma'bar at Madurai.",
+  "importance": 2,
+  "parents": [
+   {
+    "key": "madurai"
+   }
+  ]
+ },
+ {
+  "key": "husuni-ndogo",
+  "type": "place",
+  "title": "Great Mosque of Kilwa",
+  "time": "c.1000..",
+  "summary": "Mosque of Kilwa with a domed extension of the fourteenth century.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "kilwa"
+   }
+  ]
+ },
+ {
+  "key": "djinguereber",
+  "type": "place",
+  "title": "Djinguereber mosque",
+  "time": "1327..",
+  "summary": "Mud-brick mosque of Timbuktu, said to have been built for Mansa Musa by al-Sahili.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "timbuktu"
+   }
+  ]
+ },
+ {
+  "key": "gao-city",
+  "type": "place",
+  "title": "Gao",
+  "time": "c.800..",
+  "summary": "Songhai capital on the Niger, taken by Mali about 1325.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "songhai-region"
+   }
+  ]
+ },
+ {
+  "key": "lake-poyang",
+  "type": "place",
+  "title": "Lake Poyang",
+  "time": "-20000..",
+  "summary": "Great lake of Jiangxi, scene of the naval battle of 1363.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "jiangdong"
+   }
+  ]
+ },
+ {
+  "key": "fengyang",
+  "type": "place",
+  "title": "Fengyang",
+  "time": "c.-200..",
+  "summary": "Home district of Zhu Yuanzhang in Anhui.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "central-plain"
+   }
+  ]
+ },
+ {
+  "key": "ming-nanjing-palace",
+  "type": "place",
+  "title": "Ming palace of Nanjing",
+  "time": "1366..",
+  "summary": "Palace and walls built by Zhu Yuanzhang, the longest city wall in the world.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "jinling"
+   }
+  ]
+ },
+ {
+  "key": "suzhou",
+  "type": "place",
+  "title": "Suzhou",
+  "time": "c.-500..",
+  "summary": "Silk city of the lower Yangzi, capital of Zhang Shicheng.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "jiangdong"
+   }
+  ]
+ },
+ {
+  "key": "gaoyou",
+  "type": "place",
+  "title": "Gaoyou",
+  "time": "-20000..",
+  "summary": "Town on the Grand Canal where the Yuan siege of Zhang Shicheng collapsed in 1354.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "jiangdong"
+   }
+  ]
+ },
+ {
+  "key": "shangdu-palace",
+  "type": "place",
+  "title": "Xanadu palace",
+  "time": "1256..",
+  "summary": "Summer palace of the Yuan emperors, burned by Ming troops in 1369.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "shangdu"
+   }
+  ]
+ },
+ {
+  "key": "yoshino",
+  "type": "place",
+  "title": "Yoshino",
+  "time": "-20000..",
+  "summary": "Mountain seat of the Southern Court (1336-1392).",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "yoshino-mountains"
+   }
+  ]
+ },
+ {
+  "key": "minatogawa",
+  "type": "place",
+  "title": "Minatogawa",
+  "time": "-20000..",
+  "summary": "River mouth near Kobe where Kusunoki Masashige died in 1336.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "japan"
+   }
+  ]
+ },
+ {
+  "key": "kinkaku-ji",
+  "type": "place",
+  "title": "Kitayama-dono (Golden Pavilion)",
+  "time": "1397..",
+  "summary": "Retirement villa of Ashikaga Yoshimitsu, later the temple of the Golden Pavilion.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "heian-kyo"
+   }
+  ]
+ },
+ {
+  "key": "tenryu-ji",
+  "type": "place",
+  "title": "Tenryū-ji",
+  "time": "1339..",
+  "summary": "Zen temple founded by Ashikaga Takauji for the soul of Go-Daigo.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "heian-kyo"
+   }
+  ]
+ },
+ {
+  "key": "hanyang-seoul",
+  "type": "place",
+  "title": "Hanyang palace (Gyeongbokgung)",
+  "time": "1395..",
+  "summary": "Main palace of the new Joseon capital at Hanyang.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "hanseong"
+   }
+  ]
+ },
+ {
+  "key": "wihwado",
+  "type": "place",
+  "title": "Wihwa island",
+  "time": "-20000..",
+  "summary": "Island on the Yalu where Yi Seong-gye turned his army back in 1388.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "korea"
+   }
+  ]
+ },
+ {
+  "key": "ayutthaya",
+  "type": "place",
+  "title": "Ayutthaya",
+  "time": "1351..",
+  "summary": "Island city founded by Ramathibodi I in 1351, capital of Siam for four centuries.",
+  "importance": 7,
+  "aliases": [
+   {
+    "name": "Ayodhya"
+   }
+  ],
+  "parents": [
+   {
+    "key": "ayutthaya-region"
+   }
+  ]
+ },
+ {
+  "key": "luang-prabang",
+  "type": "place",
+  "title": "Luang Prabang (Xieng Dong Xieng Thong)",
+  "time": "c.1000..",
+  "summary": "Royal town of Lan Xang on the Mekong.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "lan-xang-region"
+   }
+  ]
+ },
+ {
+  "key": "ava",
+  "type": "place",
+  "title": "Ava (Inwa)",
+  "time": "1365..",
+  "summary": "Capital founded by Thado Minbya in 1365.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "upper-burma"
+   }
+  ]
+ },
+ {
+  "key": "pegu",
+  "type": "place",
+  "title": "Pegu (Bago)",
+  "time": "c.825..",
+  "summary": "Mon capital of Hanthawaddy from 1369.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "lower-burma"
+   }
+  ]
+ },
+ {
+  "key": "pinya",
+  "type": "place",
+  "title": "Pinya",
+  "time": "1313..1364",
+  "summary": "Capital of the Myinsaing successors of Pagan.",
+  "importance": 3,
+  "parents": [
+   {
+    "key": "upper-burma"
+   }
+  ]
+ },
+ {
+  "key": "muara-jambi-majapahit",
+  "type": "place",
+  "title": "Bubat",
+  "time": "-20000..",
+  "summary": "Field near Trowulan where the Sundanese royal party was massacred in 1357.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "east-java"
+   }
+  ]
+ },
+ {
+  "key": "malacca",
+  "type": "place",
+  "title": "Malacca",
+  "time": "c.1400..",
+  "summary": "Port founded about 1400 by Parameswara of Palembang.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "malay-peninsula"
+   }
+  ]
+ },
+ {
+  "key": "tenochtitlan",
+  "type": "place",
+  "title": "Tenochtitlan",
+  "time": "c.1325..",
+  "summary": "Island city of the Mexica, founded according to their tradition in 1325.",
+  "importance": 8,
+  "parents": [
+   {
+    "key": "mexican-lake"
+   }
+  ]
+ },
+ {
+  "key": "tlatelolco",
+  "type": "place",
+  "title": "Tlatelolco",
+  "time": "c.1337..",
+  "summary": "Twin city of Tenochtitlan on the same island, with the great market.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "mexican-lake"
+   }
+  ]
+ },
+ {
+  "key": "azcapotzalco",
+  "type": "place",
+  "title": "Azcapotzalco",
+  "time": "c.1000..",
+  "summary": "Tepanec capital, dominant in the valley under Tezozomoc.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "valley-of-mexico"
+   }
+  ]
+ },
+ {
+  "key": "culhuacan",
+  "type": "place",
+  "title": "Culhuacan",
+  "time": "c.900..",
+  "summary": "Old Toltec-descended town that took the Mexica as vassals.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "valley-of-mexico"
+   }
+  ]
+ },
+ {
+  "key": "texcoco",
+  "type": "place",
+  "title": "Texcoco",
+  "time": "c.1200..",
+  "summary": "Acolhua capital on the eastern shore of the lake.",
+  "importance": 5,
+  "parents": [
+   {
+    "key": "valley-of-mexico"
+   }
+  ]
+ },
+ {
+  "key": "templo-mayor",
+  "type": "place",
+  "title": "Templo Mayor",
+  "time": "c.1325..",
+  "summary": "Twin temple of Huitzilopochtli and Tlaloc at the centre of Tenochtitlan.",
+  "importance": 6,
+  "parents": [
+   {
+    "key": "tenochtitlan"
+   }
+  ]
+ },
+ {
+  "key": "tzintzuntzan",
+  "type": "place",
+  "title": "Tzintzuntzan",
+  "time": "c.1300..",
+  "summary": "Capital of the Purépecha (Tarascan) kingdom on Lake Pátzcuaro.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "mesoamerica"
+   }
+  ]
+ },
+ {
+  "key": "kalmar",
+  "type": "place",
+  "title": "Kalmar",
+  "time": "c.1100..",
+  "summary": "Castle town on the Kalmar strait where the union of the three Nordic kingdoms was made in 1397.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "scandinavia"
+   }
+  ]
+ },
+ {
+  "key": "anagni",
+  "type": "place",
+  "title": "Anagni",
+  "time": "c.-400..",
+  "summary": "Hill town south-east of Rome, home of Boniface VIII.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "latium"
+   }
+  ]
+ },
+ {
+  "key": "vienne",
+  "type": "place",
+  "title": "Vienne",
+  "time": "c.-100..",
+  "summary": "Old Roman city on the Rhône where the council of 1311-1312 suppressed the Templars.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "burgundy-region"
+   }
+  ]
+ },
+ {
+  "key": "cephissus-field",
+  "type": "place",
+  "title": "Halmyros (Cephissus)",
+  "time": "-20000..",
+  "summary": "Marshy plain in Boeotia where the Catalan Company destroyed the Frankish knights of Athens in 1311.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "boeotia"
+   }
+  ]
+ },
+ {
+  "key": "dupplin-moor",
+  "type": "place",
+  "title": "Dupplin Moor",
+  "time": "-20000..",
+  "summary": "Moor near Perth where Edward Balliol's 'Disinherited' beat the Scottish regency in 1332.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "caledonia"
+   }
+  ]
+ },
+ {
+  "key": "krewo",
+  "type": "place",
+  "title": "Krėva (Krewo)",
+  "time": "c.1300..",
+  "summary": "Castle where the union of Poland and Lithuania was agreed in 1385.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "lithuania"
+   }
+  ]
+ },
+ {
+  "key": "bubat",
+  "type": "place",
+  "title": "Bubat",
+  "time": "-20000..",
+  "summary": "Square in Majapahit where the Sundanese royal party was killed in 1357, according to the Kidung Sunda.",
+  "importance": 4,
+  "parents": [
+   {
+    "key": "east-java"
+   }
+  ]
  }
 ]

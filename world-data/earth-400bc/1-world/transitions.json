@@ -2656,5 +2656,146 @@
   "after": [
    "mali-empire"
   ]
+ },
+ {
+  "kind": "succession",
+  "date": "1346-04-24",
+  "before": [
+   "kingdom-of-serbia"
+  ],
+  "after": [
+   "serbian-empire"
+  ],
+  "event": "coronation-of-stefan-dusan"
+ },
+ {
+  "kind": "dissolution",
+  "date": "1371-12-13",
+  "before": [
+   "serbian-empire"
+  ],
+  "after": []
+ },
+ {
+  "kind": "succession",
+  "date": "1392-08-13",
+  "before": [
+   "goryeo"
+  ],
+  "after": [
+   "joseon"
+  ],
+  "event": "founding-of-joseon"
+ },
+ {
+  "kind": "succession",
+  "date": "1368-09-18",
+  "before": [
+   "yuan-dynasty"
+  ],
+  "after": [
+   "northern-yuan"
+  ],
+  "event": "fall-of-dadu"
+ },
+ {
+  "kind": "dissolution",
+  "date": "1333-07-13",
+  "before": [
+   "kamakura-shogunate"
+  ],
+  "after": [],
+  "event": "siege-of-kamakura"
+ },
+ {
+  "kind": "dissolution",
+  "date": "1335-12-09",
+  "before": [
+   "ilkhanate"
+  ],
+  "after": []
+ },
+ {
+  "kind": "absorption",
+  "date": "1323",
+  "before": [
+   "kakatiya-kingdom"
+  ],
+  "after": [
+   "delhi-sultanate"
+  ],
+  "event": "siege-of-warangal-1323"
+ },
+ {
+  "kind": "absorption",
+  "date": "1318",
+  "before": [
+   "seuna-yadava-kingdom"
+  ],
+  "after": [
+   "delhi-sultanate"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1344",
+  "before": [
+   "hoysala-kingdom"
+  ],
+  "after": [
+   "vijayanagara-empire"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1375-04-22",
+  "before": [
+   "armenian-kingdom-of-cilicia"
+  ],
+  "after": [
+   "mamluk-sultanate"
+  ],
+  "event": "fall-of-sis"
+ },
+ {
+  "kind": "absorption",
+  "date": "1349-10",
+  "before": [
+   "galicia-volhynia-state"
+  ],
+  "after": [
+   "kingdom-of-poland"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1393-07-26",
+  "before": [
+   "second-bulgarian-empire"
+  ],
+  "after": [
+   "ottoman-beylik"
+  ],
+  "event": "fall-of-tarnovo"
+ },
+ {
+  "kind": "absorption",
+  "date": "1396-10",
+  "before": [
+   "tsardom-of-vidin"
+  ],
+  "after": [
+   "ottoman-beylik"
+  ]
+ },
+ {
+  "kind": "absorption",
+  "date": "1309",
+  "before": [
+   "sultanate-of-rum"
+  ],
+  "after": [
+   "ilkhanate"
+  ]
  }
 ]
